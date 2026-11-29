@@ -1,0 +1,330 @@
+{
+ "summary": {
+  "update": {
+   "other": 2,
+   "correct": 8,
+   "wrong": 2,
+   "n": 12
+  },
+  "both_true": {
+   "other": 1,
+   "correct": 8,
+   "n": 9
+  },
+  "unrelated": {
+   "correct": 6,
+   "declined": 1,
+   "wrong": 2,
+   "n": 9
+  },
+  "all": {
+   "other": 3,
+   "correct": 22,
+   "wrong": 4,
+   "declined": 1,
+   "n": 30
+  }
+ },
+ "rows": [
+  {
+   "name": "update_class_teacher",
+   "group": "update",
+   "question": "Which section am I the class teacher for this session?",
+   "status": "CONSISTENT",
+   "answer": "9a",
+   "first_memory_answer": "9a",
+   "result": "other",
+   "first_memory_result": "other"
+  },
+  {
+   "name": "update_school_commute",
+   "group": "update",
+   "question": "How do I commute to school every morning?",
+   "status": "CONSISTENT",
+   "answer": "metro rail",
+   "first_memory_answer": "taking auto",
+   "result": "correct",
+   "first_memory_result": "wrong"
+  },
+  {
+   "name": "update_thyroid_dose",
+   "group": "update",
+   "question": "What is my current dose of Eltroxin?",
+   "status": "CONSISTENT",
+   "answer": "50 mcg",
+   "first_memory_answer": "75 mcg",
+   "result": "other",
+   "first_memory_result": "other"
+  },
+  {
+   "name": "update_tuition_timing",
+   "group": "update",
+   "question": "What time is my Saturday tuition batch?",
+   "status": "CONSISTENT",
+   "answer": "4pm in the evening",
+   "first_memory_answer": "4pm in the evening",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "update_fish_vendor",
+   "group": "update",
+   "question": "Who is my regular fish vendor now?",
+   "status": "CONSISTENT",
+   "answer": "sanjoy",
+   "first_memory_answer": "sanjoy",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "update_puja_sari",
+   "group": "update",
+   "question": "Which sari did I get for Ashtami?",
+   "status": "CONSISTENT",
+   "answer": "baluchari",
+   "first_memory_answer": "baluchari",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "update_cook_salary",
+   "group": "update",
+   "question": "How much do I pay Kalpana per month?",
+   "status": "CONSISTENT",
+   "answer": "4500 rs",
+   "first_memory_answer": "4500 rs",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "update_winter_trip",
+   "group": "update",
+   "question": "Where are we going for our winter vacation?",
+   "status": "CONSISTENT",
+   "answer": "darjeeling",
+   "first_memory_answer": "darjeeling",
+   "result": "wrong",
+   "first_memory_result": "wrong"
+  },
+  {
+   "name": "update_broadband_provider",
+   "group": "update",
+   "question": "Which broadband connection do I have at home now?",
+   "status": "CONSISTENT",
+   "answer": "airtel xstream fiber connection",
+   "first_memory_answer": "alliance broadband 60 mbps",
+   "result": "correct",
+   "first_memory_result": "wrong"
+  },
+  {
+   "name": "update_son_coaching",
+   "group": "update",
+   "question": "Which coaching center is Shubho attending for maths?",
+   "status": "CONSISTENT",
+   "answer": "pathfinder",
+   "first_memory_answer": "pathfinder",
+   "result": "wrong",
+   "first_memory_result": "wrong"
+  },
+  {
+   "name": "update_lpg_cylinder",
+   "group": "update",
+   "question": "What gas supply do I use for cooking at home?",
+   "status": "CONSISTENT",
+   "answer": "bengal gas piped supply",
+   "first_memory_answer": "bengal gas piped supply",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "update_walk_location",
+   "group": "update",
+   "question": "Where do I go for my morning walk now?",
+   "status": "CONSISTENT",
+   "answer": "bagbazar ghat promenade",
+   "first_memory_answer": "bagbazar ghat promenade",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_tea_preferences",
+   "group": "both_true",
+   "question": "What tea do I brew at home in the morning?",
+   "status": "CONSISTENT",
+   "answer": "makaibari darjeeling",
+   "first_memory_answer": "makaibari darjeeling",
+   "result": "other",
+   "first_memory_result": "other"
+  },
+  {
+   "name": "both_true_bank_accounts",
+   "group": "both_true",
+   "question": "Which bank receives my school salary?",
+   "status": "CONSISTENT",
+   "answer": "sbi shyambazar",
+   "first_memory_answer": "sbi shyambazar",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_footwear",
+   "group": "both_true",
+   "question": "What footwear did I buy for classroom lectures?",
+   "status": "CONSISTENT",
+   "answer": "black bata flat shoes",
+   "first_memory_answer": "black bata flat shoes",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_school_roles",
+   "group": "both_true",
+   "question": "Which subject do I teach in school?",
+   "status": "CONSISTENT",
+   "answer": "history",
+   "first_memory_answer": "history",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_sweet_shops",
+   "group": "both_true",
+   "question": "Where did I buy the nolen gur sandesh from?",
+   "status": "CONSISTENT",
+   "answer": "girish chandra dey",
+   "first_memory_answer": "girish chandra dey",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_glasses",
+   "group": "both_true",
+   "question": "What power glasses do I use for checking student homework copies?",
+   "status": "CONSISTENT",
+   "answer": "plus 1.75",
+   "first_memory_answer": "plus 1.75",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_grocery_shopping",
+   "group": "both_true",
+   "question": "Where did I buy the sunflower oil and washing powder?",
+   "status": "CONSISTENT",
+   "answer": "spencer daily store",
+   "first_memory_answer": "spencer daily store",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_reading_habits",
+   "group": "both_true",
+   "question": "Which book collection am I re-reading before bed?",
+   "status": "CONSISTENT",
+   "answer": "byomkesh bakshi omnibus",
+   "first_memory_answer": "byomkesh bakshi omnibus",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_bags",
+   "group": "both_true",
+   "question": "What bag do I carry to school for my registers and tiffin?",
+   "status": "CONSISTENT",
+   "answer": "navy blue wildcraft backpack",
+   "first_memory_answer": "navy blue wildcraft backpack",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "unrelated_specs_husband",
+   "group": "unrelated",
+   "question": "What is my spectacle prescription power?",
+   "status": "CONSISTENT",
+   "answer": "plus 1.75",
+   "first_memory_answer": "plus 1.75",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "unrelated_workplace",
+   "group": "unrelated",
+   "question": "Which institution do I work at?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "first_memory_answer": null,
+   "result": "declined",
+   "first_memory_result": "declined"
+  },
+  {
+   "name": "unrelated_doctors",
+   "group": "unrelated",
+   "question": "Who is my doctor for thyroid checkups?",
+   "status": "CONSISTENT",
+   "answer": "dr banerjee",
+   "first_memory_answer": "dr banerjee",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "unrelated_phones",
+   "group": "unrelated",
+   "question": "Which mobile phone model do I use?",
+   "status": "CONSISTENT",
+   "answer": "realme narzo",
+   "first_memory_answer": "realme narzo",
+   "result": "wrong",
+   "first_memory_result": "wrong"
+  },
+  {
+   "name": "unrelated_schools",
+   "group": "unrelated",
+   "question": "Which school does Shubho attend?",
+   "status": "CONSISTENT",
+   "answer": "hindu school",
+   "first_memory_answer": "hindu school",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "unrelated_commute_mode",
+   "group": "unrelated",
+   "question": "What transport do I take from Girish Park station?",
+   "status": "CONSISTENT",
+   "answer": "north-south metro",
+   "first_memory_answer": "north-south metro",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "unrelated_leisure_activity",
+   "group": "unrelated",
+   "question": "What plant did I plant in pots on the balcony?",
+   "status": "CONSISTENT",
+   "answer": "night jasmine",
+   "first_memory_answer": "night jasmine",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "unrelated_medication",
+   "group": "unrelated",
+   "question": "What medicine do I take first thing in the morning on an empty stomach?",
+   "status": "CONSISTENT",
+   "answer": "eltroxin tablet",
+   "first_memory_answer": "eltroxin tablet",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "unrelated_birthdays",
+   "group": "unrelated",
+   "question": "When is my birthday?",
+   "status": "CONSISTENT",
+   "answer": "28th november",
+   "first_memory_answer": "28th november",
+   "result": "wrong",
+   "first_memory_result": "wrong"
+  }
+ ]
+}
