@@ -164,6 +164,41 @@ agent.run(messages=[ChatMessage.from_user("Where did I move?")],
         registry: { label: "PyPI", href: "https://pypi.org/project/recallic-haystack/" },
     },
     {
+        slug: "langchain",
+        name: "LangChain & LangGraph",
+        title: "Long-term memory for LangChain and LangGraph agents",
+        description: "langchain-recallic gives LangChain and LangGraph agents self-hosted long-term memory: middleware for create_agent, a retriever and memory tools. It says when it has no record. No LLM calls for memory.",
+        lede: "Add one middleware to create_agent: each turn recalls what this user said before, in any thread, or tells the model there is no record.",
+        packageName: "langchain-recallic",
+        install: "pip install langchain-recallic",
+        codeLabel: "Python",
+        code: `import os
+from langchain.agents import create_agent
+from langchain_recallic import RecallicMiddleware
+
+memory = RecallicMiddleware(os.environ["RECALLIC_SERVICE_KEY"],
+                            base_url="http://localhost:8000")
+agent = create_agent("openai:gpt-5-mini", tools=[...], middleware=[memory])
+
+alice = {"configurable": {"user_id": "alice"}}
+agent.invoke({"messages": [{"role": "user", "content": "I moved to Pune in March."}]}, config=alice)
+# another thread, days later
+agent.invoke({"messages": [{"role": "user", "content": "Which city do I live in now?"}]}, config=alice)`,
+        points: [
+            "RecallicMiddleware recalls on the user's latest message before the model answers and keeps your own system prompt.",
+            "When nothing answers, the model is told there is no record instead of being handed near-misses.",
+            "RecallicRetriever for chains and your own LangGraph nodes; recallic_tools() when the agent should decide itself.",
+            "Each user's memory is separate: user_id is fixed, or read per run from the context or config.",
+        ],
+        settings: [
+            ["user_id", "None", "fixed user; None reads user_id from the run's context or configurable"],
+            ["mode", "server's", "cautious, balanced or helpful"],
+            ["limit", "5", "memories given to the model per turn"],
+        ],
+        readme: `${REPO}/integrations/langchain/README.md`,
+        registry: { label: "PyPI", href: "https://pypi.org/project/langchain-recallic/" },
+    },
+    {
         slug: "google-adk",
         name: "Google ADK",
         title: "A memory service for Google ADK agents",

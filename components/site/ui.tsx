@@ -75,7 +75,7 @@ export function CodeBlock({ code, label }: { code: string; label?: string }) {
         <div className="tone-navy rounded-[20px] bg-code overflow-hidden border border-white/10">
             <div className="flex items-center justify-between px-5 py-3 border-b border-white/10">
                 <span className="type-caption text-night-ink-2">{label}</span>
-                <button className="type-caption text-night-ink-2 hover:text-white"
+                <button className="type-caption text-night-ink-2 hover:text-white" data-track="copy_code" data-track-label={label}
                     onClick={() => { navigator.clipboard?.writeText(code); setCopied(true); setTimeout(() => setCopied(false), 1500); }}>
                     {copied ? "Copied" : "Copy"}
                 </button>

@@ -41,6 +41,8 @@ def main():
     ap.add_argument("out")
     ap.add_argument("--embedder", default="st:BAAI/bge-small-en-v1.5")
     ap.add_argument("--data", default=str(ROOT / "eval/data/dev/updates/scenarios.jsonl"))
+    ap.add_argument("--speaker", default=None,
+                    help='store each message with metadata {"speaker": SPEAKER}, as the integrations do ("User")')
     args = ap.parse_args()
     import run_eval
     env = run_eval.Env(args.embedder)  # noqa: F841 (keeps the engine and storage for the run)
@@ -53,7 +55,8 @@ def main():
         s = json.loads(line)
         user = f"upd-{i}"
         for d, msg in enumerate(s["messages"], 1):
-            mm.store(user, msg, timestamp=DAY0 + d * 86400)
+            mm.store(user, msg, timestamp=DAY0 + d * 86400,
+                     client_metadata={"speaker": args.speaker} if args.speaker else None)
         with contextlib.redirect_stdout(io.StringIO()):
             out = mm.retrieve(user, s["question"], limit=5)
         top = (out.get("answer") or {}).get("text") if out.get("status") == "CONSISTENT" else None

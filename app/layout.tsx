@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import Analytics from "./analytics";
 
 const DESCRIPTION =
   "Persistent, explainable memory for AI agents. Stores what users tell any agent, recalls it by meaning, keeps facts current, and declines when nothing answers. No LLM in the loop.";
@@ -68,6 +69,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(STRUCTURED_DATA).replace(/</g, "\\u003c") }} />
         {children}
+        <Analytics />
       </body>
     </html>
   );

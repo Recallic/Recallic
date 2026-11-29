@@ -179,6 +179,7 @@ python server.py                                # API on 127.0.0.1:8000
 Then create a key (`python -m backend.tools.keys create --user alice`) and use the
 [Python SDK](sdk/python) or [TypeScript SDK](sdk/typescript).
 Integrations: [Open WebUI](integrations/open-webui/README.md) (memory for every chat, one filter, no code),
+[LangChain and LangGraph](integrations/langchain/README.md) (`RecallicMiddleware`, retriever, tools),
 [Google ADK](integrations/google-adk/README.md) (`RecallicMemoryService`),
 [Haystack](integrations/haystack/README.md) (`RecallicMemoryStore`),
 [LlamaIndex](integrations/llama-index/README.md) (`RecallicMemoryBlock`) and the

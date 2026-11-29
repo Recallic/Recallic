@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "langchain-recallic"
+version = "0.1.0"
+description = "Recallic as long-term memory for LangChain and LangGraph agents: self-hosted, no LLM calls for memory, says when it has no record."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = ["langchain>=1.0", "langchain-core>=1.0", "recallic>=0.3.0"]
+
+[project.urls]
+Homepage = "https://github.com/Recallic/Recallic/tree/main/integrations/langchain"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/langchain_recallic"]

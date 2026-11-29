@@ -121,6 +121,15 @@ jobs:
           /tmp/llx/bin/python -m pytest -q -rs integrations/llama-index/tests | tee pytest-llx.txt
           ! grep -q skipped pytest-llx.txt   # a live test that skipped tested nothing
 
+      - name: LangChain / LangGraph
+        if: ${{ !cancelled() }}
+        run: |
+          python -m venv /tmp/lc
+          /tmp/lc/bin/pip install -q -e sdk/python -e integrations/langchain pytest
+          /tmp/lc/bin/pip list 2>/dev/null | grep -iE "^(langchain|langgraph) "
+          /tmp/lc/bin/python -m pytest -q -rs integrations/langchain/tests | tee pytest-lc.txt
+          ! grep -q skipped pytest-lc.txt   # a live test that skipped tested nothing
+
       - name: Vercel AI SDK (with the TypeScript SDK from this commit)
         if: ${{ !cancelled() }}
         working-directory: integrations/vercel-ai

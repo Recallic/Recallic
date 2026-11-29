@@ -41,6 +41,18 @@ _INTERNAL_KEYS = ("_query_slot", "_slot_id", "_slot_value", "features", "semanti
                   "symbolic_match", "pool", "_answer_ok", "_counts")
 
 
+# Speakers that are the person asking: an app stores its user's messages as {"speaker": "User"}, and that user asks
+# in the first person ("Which city do I live in now?"). Their "I" stays "I" for the reader; a named speaker's "I"
+# ("Caroline: I moved...") or an assistant's is still rewritten to the name.
+_ASKER_SPEAKERS = {"user", "human", "me"}
+
+
+def reader_speaker(memory):
+    """memory_speaker(memory), except None for a speaker that is the person asking (see _ASKER_SPEAKERS)."""
+    sp = memory_speaker(memory)
+    return None if sp and sp.strip().lower() in _ASKER_SPEAKERS else sp
+
+
 class RecallEngine:
     def __init__(self, episodic, semantic):
         self.episodic = episodic
@@ -420,7 +432,7 @@ class RecallEngine:
                 verifier = answer_verify.AnswerVerifier.from_config()
                 if verifier is not None:
                     accepted = [m for m in read if m.get("_answer_ok")]
-                    scores = verifier.scores(asked, [answer_verify.premise(m.get("content", ""), memory_speaker(m))
+                    scores = verifier.scores(asked, [answer_verify.premise(m.get("content", ""), reader_speaker(m))
                                                      for m in accepted])
                     vt = answer_verify.config()["threshold"]
                     for m, sc in zip(accepted, scores):
@@ -635,7 +647,7 @@ class RecallEngine:
             meta = m.get("metadata")
             meta = json.loads(meta) if isinstance(meta, str) else (meta or {})
             implied = meta.get("implied") or inference.infer(
-                m.get("content", ""), memory_speaker(m), min_entailment=cfg["question_min_entailment"],
+                m.get("content", ""), reader_speaker(m), min_entailment=cfg["question_min_entailment"],
                 min_similarity=cfg["pattern_similarity"])
             if not implied:
                 continue
@@ -829,7 +841,7 @@ class RecallEngine:
         """
         # the reader sees first-person statements resolved to their recorded speaker, and without
         # clauses about other people the question does not ask about (recall.answer_check.other_people)
-        contexts = [without_other_people(resolve_first_person(RecallEngine._with_dates(m), memory_speaker(m)), query)
+        contexts = [without_other_people(resolve_first_person(RecallEngine._with_dates(m), reader_speaker(m)), query)
                     for m in memories]
         early_exit = threshold > -1e8
         read, best, answered, i = [], float("-inf"), False, 0
