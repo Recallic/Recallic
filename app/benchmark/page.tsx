@@ -158,9 +158,9 @@ export default function BenchmarkPage() {
                     </p>
                     <p>
                         <strong className="text-ink">Measured on {MEM0.date}, with an earlier Recallic.</strong> This comparison has not been
-                        re-run since Recallic&rsquo;s answer reader changed on 2026-11-29 (from deepset/roberta-base-squad2 to
-                        Recallic/recallic-reader, which declines more trick questions). The rest of this page is measured with the current
-                        version; this section still shows the earlier one.
+                        re-run since; the rest of this page is measured with the current version. It used the default (balanced)
+                        mode, whose answer reader is unchanged. Cautious mode now reads with Recallic&rsquo;s own reader
+                        (Recallic/recallic-reader), which declines more trick questions.
                     </p>
                     <p className="text-ink-3">
                         One conversation, so the error bars are wide. The other system ran its open-source release at default settings,

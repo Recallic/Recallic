@@ -151,12 +151,16 @@ recall:
   # else the model's own answer/no-answer boundary.
   answer_check:
     enabled: true
-    # Recallic's reader: deepset/roberta-base-squad2 trained further on lowercased and single-sentence SQuAD 2.0
-    # examples (training/reader). Measured in eval/results/reader_case_aug_v2: on LoCoMo test it declines 121/209
-    # trick questions (base model 66) with higher answer F1, declining 114/778 real questions (base 70).
-    # Must match answer_check.default.json.
-    model: "Recallic/recallic-reader"
-    revision: "bf611f013e6ad0c83fd873b1735dfdc88ae9fd7d"   # pinned Hugging Face commit; change only after re-measuring
+    model: "deepset/roberta-base-squad2"   # chosen on dev data (eval/run_eval.py --fit-answer-check); must match answer_check.default.json
+    # Cautious mode (recall.mode / per request) reads with Recallic's own reader instead: roberta-base-squad2 trained
+    # further on lowercased and single-sentence SQuAD 2.0 examples (training/reader). On LoCoMo test it declines
+    # 121/209 trick questions (this model 66) with higher answer F1, declining 114/778 real questions (this model 70):
+    # eval/results/reader_case_aug_v2.
+    cautious:
+      model: "Recallic/recallic-reader"
+      revision: "bf611f013e6ad0c83fd873b1735dfdc88ae9fd7d"   # pinned Hugging Face commit; change only after re-measuring
+      threshold: -2.721
+      verify: true           # cautious also runs the answer verifier (verify below); see eval/results/cautious_reader
     max_length: 384
     stride: 128
     device: null           # null: a GPU if there is one (CUDA, then Apple), else the CPU; or "cpu" / "cuda" / "mps"

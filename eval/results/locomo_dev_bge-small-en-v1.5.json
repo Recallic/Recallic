@@ -10,38 +10,38 @@
   "systems": {
     "recallix": {
       "multi-hop": {
-        "recall@5": 0.2654,
-        "hit@5": 0.4789,
-        "recall@10": 0.3449,
-        "hit@10": 0.5704,
+        "recall@5": 0.2952,
+        "hit@5": 0.5282,
+        "recall@10": 0.375,
+        "hit@10": 0.6268,
         "n": 142
       },
       "temporal": {
-        "recall@5": 0.7388,
-        "hit@5": 0.7628,
-        "recall@10": 0.8125,
+        "recall@5": 0.7372,
+        "hit@5": 0.7564,
+        "recall@10": 0.8173,
         "hit@10": 0.8269,
         "n": 156
       },
       "open-domain": {
-        "recall@5": 0.2121,
+        "recall@5": 0.2008,
         "hit@5": 0.3182,
-        "recall@10": 0.2689,
-        "hit@10": 0.3636,
+        "recall@10": 0.2803,
+        "hit@10": 0.3864,
         "n": 44
       },
       "single-hop": {
-        "recall@5": 0.6483,
-        "hit@5": 0.6555,
-        "recall@10": 0.7775,
-        "hit@10": 0.7799,
+        "recall@5": 0.6687,
+        "hit@5": 0.677,
+        "recall@10": 0.8122,
+        "hit@10": 0.8158,
         "n": 418
       },
       "overall": {
-        "recall@5": 0.5701,
-        "hit@5": 0.625,
-        "recall@10": 0.6744,
-        "hit@10": 0.7263,
+        "recall@5": 0.5859,
+        "hit@5": 0.6447,
+        "recall@10": 0.7008,
+        "hit@10": 0.7579,
         "n": 760
       }
     },
@@ -158,26 +158,26 @@
     }
   },
   "abstention": {
-    "adversarial_declined": 0.48945147679324896,
-    "answerable_wrongly_declined": 0.1325459317585302,
+    "adversarial_declined": 0.32489451476793246,
+    "answerable_wrongly_declined": 0.07874015748031496,
     "n_adversarial": 237,
     "n_answerable": 762
   },
   "abstention_analysis": {
     "answer_margin": {
-      "auc": 0.7131188670829617,
+      "auc": 0.7034204950936663,
       "operating_points": [
         {
           "max_false_decline": 0.05,
-          "adversarial_declined": 0.15677966101694915
+          "adversarial_declined": 0.1652542372881356
         },
         {
           "max_false_decline": 0.1,
-          "adversarial_declined": 0.288135593220339
+          "adversarial_declined": 0.2457627118644068
         },
         {
           "max_false_decline": 0.2,
-          "adversarial_declined": 0.461864406779661
+          "adversarial_declined": 0.4279661016949153
         }
       ]
     },
@@ -200,12 +200,12 @@
     }
   },
   "timing_seconds": {
-    "recallix_ingest_s": 33.65,
+    "recallix_ingest_s": 36.5,
     "dense_ingest_s": 0.0,
     "bm25_ingest_s": 0.02,
-    "recallix_query_s": 98.23,
+    "recallix_query_s": 110.89,
     "dense_query_s": 0.05,
-    "bm25_query_s": 0.55
+    "bm25_query_s": 0.64
   },
   "embedding_calls_during_ingest": 2824,
   "llm_calls": 0,

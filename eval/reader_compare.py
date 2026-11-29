@@ -51,9 +51,9 @@ def config_for(model, threshold):
     assert sep, "config.yaml answer_check block changed; update reader_compare.py"
     old_model = f'    model: "{CURRENT}"'
     assert old_model in tail and "\n    threshold: null" in tail, "answer_check block layout changed"
+    if model != CURRENT:  # a local folder or another hub model: drop the live reader's pinned revision, if any
+        tail = _re.sub(_re.escape(old_model) + r'[^\n]*\n    revision: "[^"]*"[^\n]*', old_model, tail, count=1)
     tail = tail.replace(old_model, f'    model: "{model}"', 1).replace("\n    threshold: null", f"\n    threshold: {threshold}", 1)
-    if model != CURRENT:  # a local folder or another hub model: drop the live reader's pinned revision
-        tail = _re.sub(r'\n    revision: "[^"]*"[^\n]*', "", tail, count=1)
     f = tempfile.NamedTemporaryFile("w", suffix=".yaml", delete=False)
     f.write(head + sep + tail)
     f.close()

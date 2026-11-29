@@ -32,15 +32,20 @@ DEFAULT_PATH = os.path.join(os.path.dirname(__file__), "answer_check.default.jso
 
 
 def _cfg():
+    from . import modes
     c = settings.get("recall.answer_check", {}) or {}
     enabled = bool(c.get("enabled", False))
     env = os.environ.get("RECALLIC_ANSWER_CHECK")  # "0"/"1" overrides config (CI, eval gate)
     if env is not None:
         enabled = env.strip() not in ("0", "false", "no", "")
-    return {"enabled": enabled, "model": c.get("model"),
+    model, revision, threshold = c.get("model"), c.get("revision"), c.get("threshold")
+    cautious = c.get("cautious") or {}
+    if modes.current() == "cautious" and cautious.get("model"):  # cautious mode reads with its own reader
+        model, revision, threshold = cautious["model"], cautious.get("revision"), cautious.get("threshold")
+    return {"enabled": enabled, "model": model,
             "max_length": int(c.get("max_length", 384)), "stride": int(c.get("stride", 128)),
-            "max_answer_tokens": int(c.get("max_answer_tokens", 30)), "threshold": c.get("threshold"),
-            "device": c.get("device"), "revision": c.get("revision")}
+            "max_answer_tokens": int(c.get("max_answer_tokens", 30)), "threshold": threshold,
+            "device": c.get("device"), "revision": revision}
 
 
 def _pick_device(device):

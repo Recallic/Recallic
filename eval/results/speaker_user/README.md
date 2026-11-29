@@ -21,3 +21,10 @@ Update scenarios gemini_upd1-3 (90; all looked at before), `eval/updates_eval.py
 
 With the fix, messages from the integrations score the same as messages stored without a speaker (the no-speaker
 result is also unchanged from before the fix, 57 / 5 / 16). LoCoMo is not affected: its speakers are names.
+
+## Effect on LongMemEval_S (held out, not used for the decision; measured 2026-11-29 evening)
+
+LongMemEval stores every turn with `{"speaker": "User"|"Assistant"}`, so the fix applies there. Default mode, same
+stored memories, original reader (eval/results/longmemeval_s_bge-small-en-v1.5.json vs the 2026-11-24 publish):
+unanswerable questions declined 17 -> 13 of 30, answerable questions wrongly declined 78 -> 47 of 470. The fix
+answers 31 more real questions and 4 more unanswerable ones there (LoCoMo, whose speakers are names, unchanged).

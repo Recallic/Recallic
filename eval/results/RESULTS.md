@@ -1,14 +1,14 @@
 # Measured results
 
-Generated 2026-11-29 13:14 UTC from commit `cda99466` on Apple M4 (Darwin). Regenerate with the commands in `eval/README.md`.
+Generated 2026-11-29 13:59 UTC from commit `4418788f + uncommitted changes` on Apple M4 (Darwin). Regenerate with the commands in `eval/README.md`.
 
 ## Memory pipeline (eval harness)
 
 | file | split | embedder | facts F1 | schema acc | importance AUC / acc@5 | retrieval hit@1 / hit@3 | false abstain | unanswerable declined | gauntlet | retention@1 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | `dev_all-MiniLM-L6-v2` | dev | st:sentence-transformers/all-MiniLM-L6-v2 | 0.96 | 0.97 | 1.00 / 0.97 | 0.86 / 0.96 | 0.04 | 0.25 | 7/12 | 7/8 |
-| `dev_bge-small-en-v1.5` | dev | st:BAAI/bge-small-en-v1.5 | 0.96 | 0.97 | 1.00 / 0.94 | 1.00 / 1.00 | 0.00 | 0.75 | 9/12 | 7/8 |
-| `dev_hash` | dev | hash | 0.96 | 0.52 | 0.98 / 0.72 | 0.96 / 0.96 | 0.04 | 0.75 | 9/12 | 7/8 |
+| `dev_bge-small-en-v1.5` | dev | st:BAAI/bge-small-en-v1.5 | 0.96 | 0.97 | 1.00 / 0.94 | 0.93 / 0.96 | 0.04 | 1.00 | 8/12 | 7/8 |
+| `dev_hash` | dev | hash | 0.96 | 0.52 | 0.98 / 0.72 | 0.89 / 0.93 | 0.07 | 1.00 | 8/12 | 7/8 |
 | `fresh_dev_batches1-2_all-MiniLM-L6-v2` | fresh | st:sentence-transformers/all-MiniLM-L6-v2 | – | – | – / – | 0.92 / 0.92 | 0.08 | 0.90 | – | – |
 | `fresh_dev_batches1-3_bge-small-en-v1.5` | fresh | st:BAAI/bge-small-en-v1.5 | – | – | – / – | 0.84 / 0.84 | 0.13 | 0.93 | – | – |
 | `fresh_gemini1_all-MiniLM-L6-v2` | fresh | st:sentence-transformers/all-MiniLM-L6-v2 | – | – | – / – | 0.76 / 0.88 | 0.08 | 0.90 | – | – |
@@ -18,8 +18,8 @@ Generated 2026-11-29 13:14 UTC from commit `cda99466` on Apple M4 (Darwin). Rege
 | `fresh_gemini3_all-MiniLM-L6-v2_all_off` | fresh | st:sentence-transformers/all-MiniLM-L6-v2 | – | – | – / – | 0.80 / 0.92 | 0.08 | 1.00 | – | – |
 | `fresh_gemini3_all-MiniLM-L6-v2_before_reader_fix` | fresh | st:sentence-transformers/all-MiniLM-L6-v2 | – | – | – / – | 0.80 / 0.92 | 0.08 | 1.00 | – | – |
 | `test_all-MiniLM-L6-v2` | test | st:sentence-transformers/all-MiniLM-L6-v2 | 0.93 | 0.85 | 1.00 / 0.94 | 0.50 / 0.71 | 0.29 | 0.50 | 7/12 | 7/8 |
-| `test_bge-small-en-v1.5` | test | st:BAAI/bge-small-en-v1.5 | 0.89 | 0.85 | 1.00 / 0.94 | 0.79 / 0.86 | 0.14 | 0.75 | 9/12 | 7/8 |
-| `test_hash` | test | hash | 0.89 | 0.42 | 0.97 / 0.83 | 0.79 / 0.79 | 0.14 | 0.75 | 9/12 | 7/8 |
+| `test_bge-small-en-v1.5` | test | st:BAAI/bge-small-en-v1.5 | 0.89 | 0.85 | 1.00 / 0.94 | 0.86 / 0.93 | 0.07 | 0.75 | 8/12 | 7/8 |
+| `test_hash` | test | hash | 0.89 | 0.42 | 0.97 / 0.83 | 0.86 / 0.86 | 0.07 | 0.75 | 8/12 | 7/8 |
 
 `fresh` rows are retrieval-only runs on the practice batches. Other result files (not pipeline evals): `trust_check_locomo_test.json`, `trust_check_longmemeval.json`, `trust_check_longmemeval_recalibrated.json`.
 
@@ -47,16 +47,16 @@ Generated 2026-11-29 13:14 UTC from commit `cda99466` on Apple M4 (Darwin). Rege
 
 Recallic declined 60.0% of 30 unanswerable questions and wrongly declined 20.0% of 470 answerable ones (AUC: answer margin 0.803, top relevance 0.639).
 
-## LongMemEval_S (fresh held-out: 500 questions, 246,750 turns; embedder st:BAAI/bge-small-en-v1.5, in-process brute force engine, answer check Recallic/recallic-reader; no LLM) — `longmemeval_s_bge-small-en-v1.5.json`
+## LongMemEval_S (fresh held-out: 500 questions, 246,750 turns; embedder st:BAAI/bge-small-en-v1.5, in-process brute force engine, answer check deepset/roberta-base-squad2; no LLM) — `longmemeval_s_bge-small-en-v1.5.json`
 
 | system | recall@5 | recall@10 | hit@10 | knowledge-update recall@10 | multi-session recall@10 | single-session-assistant recall@10 | single-session-preference recall@10 | single-session-user recall@10 | temporal-reasoning recall@10 |
 |---|---|---|---|---|---|---|---|---|---|
-| recallix | 0.677 | 0.749 | 0.815 | 0.926 | 0.585 | 0.786 | 0.761 | 0.984 | 0.668 |
+| recallix | 0.696 | 0.775 | 0.847 | 0.935 | 0.626 | 0.804 | 0.794 | 0.984 | 0.705 |
 | recallix_ranked | 0.745 | 0.860 | 0.940 | 0.963 | 0.748 | 0.964 | 0.717 | 0.977 | 0.838 |
 | dense | 0.648 | 0.798 | 0.908 | 0.903 | 0.737 | 0.946 | 0.828 | 0.898 | 0.674 |
 | bm25 | 0.660 | 0.767 | 0.851 | 0.889 | 0.636 | 0.911 | 0.444 | 0.930 | 0.753 |
 
-Recallic declined 53.3% of 30 unanswerable questions and wrongly declined 13.4% of 470 answerable ones (AUC: answer margin 0.785, top relevance 0.673).
+Recallic declined 43.3% of 30 unanswerable questions and wrongly declined 10.0% of 470 answerable ones (AUC: answer margin 0.804, top relevance 0.673).
 
 ## LongMemEval_S (fresh held-out: 500 questions, 246,750 turns; embedder st:BAAI/bge-small-en-v1.5, real engine, answer check deepset/roberta-base-squad2; no LLM) — `longmemeval_s_bge-small-en-v1.5_before-retrieval-fixes.json`
 
@@ -69,38 +69,38 @@ Recallic declined 53.3% of 30 unanswerable questions and wrongly declined 13.4% 
 
 Recallic declined 53.3% of 30 unanswerable questions and wrongly declined 18.3% of 470 answerable ones (AUC: answer margin 0.782, top relevance 0.672).
 
-## LongMemEval_S (fresh held-out: 500 questions, 246,750 turns; embedder st:BAAI/bge-small-en-v1.5, in-process brute force engine, answer check Recallic/recallic-reader; no LLM) — deep recall — `longmemeval_s_bge-small-en-v1.5_deep.json`
+## LongMemEval_S (fresh held-out: 500 questions, 246,750 turns; embedder st:BAAI/bge-small-en-v1.5, in-process brute force engine, answer check deepset/roberta-base-squad2; no LLM) — deep recall — `longmemeval_s_bge-small-en-v1.5_deep.json`
 
 | system | recall@5 | recall@10 | hit@10 | knowledge-update recall@10 | multi-session recall@10 | single-session-assistant recall@10 | single-session-preference recall@10 | single-session-user recall@10 | temporal-reasoning recall@10 |
 |---|---|---|---|---|---|---|---|---|---|
-| recallix | 0.674 | 0.790 | 0.832 | 0.965 | 0.686 | 0.786 | 0.756 | 0.969 | 0.709 |
+| recallix | 0.687 | 0.814 | 0.862 | 0.979 | 0.729 | 0.804 | 0.789 | 0.953 | 0.742 |
 | recallix_ranked | 0.745 | 0.860 | 0.940 | 0.963 | 0.748 | 0.964 | 0.717 | 0.977 | 0.838 |
 | dense | 0.648 | 0.798 | 0.908 | 0.903 | 0.737 | 0.946 | 0.828 | 0.898 | 0.674 |
 | bm25 | 0.660 | 0.767 | 0.851 | 0.889 | 0.636 | 0.911 | 0.444 | 0.930 | 0.753 |
 
-Recallic declined 53.3% of 30 unanswerable questions and wrongly declined 13.4% of 470 answerable ones (AUC: answer margin 0.785, top relevance 0.673).
+Recallic declined 43.3% of 30 unanswerable questions and wrongly declined 10.0% of 470 answerable ones (AUC: answer margin 0.804, top relevance 0.673).
 
-## LongMemEval_S (fresh held-out: 500 questions, 246,750 turns; embedder st:BAAI/bge-small-en-v1.5, in-process brute force engine, answer check Recallic/recallic-reader; no LLM) — results kept on decline (`recall.keep_results_on_decline`) — `longmemeval_s_bge-small-en-v1.5_keep-on-decline.json`
+## LongMemEval_S (fresh held-out: 500 questions, 246,750 turns; embedder st:BAAI/bge-small-en-v1.5, in-process brute force engine, answer check deepset/roberta-base-squad2; no LLM) — results kept on decline (`recall.keep_results_on_decline`) — `longmemeval_s_bge-small-en-v1.5_keep-on-decline.json`
 
 | system | recall@5 | recall@10 | hit@10 | knowledge-update recall@10 | multi-session recall@10 | single-session-assistant recall@10 | single-session-preference recall@10 | single-session-user recall@10 | temporal-reasoning recall@10 |
 |---|---|---|---|---|---|---|---|---|---|
-| recallix | 0.752 | 0.835 | 0.921 | 0.940 | 0.705 | 0.929 | 0.794 | 0.984 | 0.793 |
+| recallix | 0.750 | 0.834 | 0.919 | 0.935 | 0.704 | 0.929 | 0.794 | 0.984 | 0.794 |
 | recallix_ranked | 0.745 | 0.860 | 0.940 | 0.963 | 0.748 | 0.964 | 0.717 | 0.977 | 0.838 |
 | dense | 0.648 | 0.798 | 0.908 | 0.903 | 0.737 | 0.946 | 0.828 | 0.898 | 0.674 |
 | bm25 | 0.660 | 0.767 | 0.851 | 0.889 | 0.636 | 0.911 | 0.444 | 0.930 | 0.753 |
 
-Recallic declined 53.3% of 30 unanswerable questions and wrongly declined 13.4% of 470 answerable ones (AUC: answer margin 0.785, top relevance 0.673).
+Recallic declined 43.3% of 30 unanswerable questions and wrongly declined 10.0% of 470 answerable ones (AUC: answer margin 0.804, top relevance 0.673).
 
-## LongMemEval_S (fresh held-out: 500 questions, 246,750 turns; embedder st:BAAI/bge-small-en-v1.5, in-process brute force engine, answer check Recallic/recallic-reader; no LLM) — deep recall — results kept on decline (`recall.keep_results_on_decline`) — `longmemeval_s_bge-small-en-v1.5_keep-on-decline_deep.json`
+## LongMemEval_S (fresh held-out: 500 questions, 246,750 turns; embedder st:BAAI/bge-small-en-v1.5, in-process brute force engine, answer check deepset/roberta-base-squad2; no LLM) — deep recall — results kept on decline (`recall.keep_results_on_decline`) — `longmemeval_s_bge-small-en-v1.5_keep-on-decline_deep.json`
 
 | system | recall@5 | recall@10 | hit@10 | knowledge-update recall@10 | multi-session recall@10 | single-session-assistant recall@10 | single-session-preference recall@10 | single-session-user recall@10 | temporal-reasoning recall@10 |
 |---|---|---|---|---|---|---|---|---|---|
-| recallix | 0.749 | 0.876 | 0.938 | 0.979 | 0.806 | 0.929 | 0.789 | 0.969 | 0.834 |
+| recallix | 0.741 | 0.873 | 0.934 | 0.979 | 0.807 | 0.929 | 0.789 | 0.953 | 0.831 |
 | recallix_ranked | 0.745 | 0.860 | 0.940 | 0.963 | 0.748 | 0.964 | 0.717 | 0.977 | 0.838 |
 | dense | 0.648 | 0.798 | 0.908 | 0.903 | 0.737 | 0.946 | 0.828 | 0.898 | 0.674 |
 | bm25 | 0.660 | 0.767 | 0.851 | 0.889 | 0.636 | 0.911 | 0.444 | 0.930 | 0.753 |
 
-Recallic declined 53.3% of 30 unanswerable questions and wrongly declined 13.4% of 470 answerable ones (AUC: answer margin 0.785, top relevance 0.673).
+Recallic declined 43.3% of 30 unanswerable questions and wrongly declined 10.0% of 470 answerable ones (AUC: answer margin 0.804, top relevance 0.673).
 
 ## LoCoMo retrieval, dev split (5 conversations, 2760 turns, 999 questions; embedder st:sentence-transformers/all-MiniLM-L6-v2, real engine; no LLM) — dev conversations were used for fitting
 
@@ -117,12 +117,12 @@ Recallic declined 0.8% of 237 adversarial (unanswerable) questions and wrongly d
 
 | system | recall@5 | recall@10 | hit@10 | multi-hop recall@10 | temporal recall@10 | open-domain recall@10 | single-hop recall@10 |
 |---|---|---|---|---|---|---|---|
-| recallix | 0.570 | 0.674 | 0.726 | 0.345 | 0.812 | 0.269 | 0.777 |
+| recallix | 0.586 | 0.701 | 0.758 | 0.375 | 0.817 | 0.280 | 0.812 |
 | recallix_ranked | 0.591 | 0.673 | 0.741 | 0.379 | 0.816 | 0.394 | 0.750 |
 | dense | 0.512 | 0.602 | 0.660 | 0.420 | 0.736 | 0.339 | 0.641 |
 | bm25 | 0.486 | 0.561 | 0.616 | 0.233 | 0.722 | 0.273 | 0.642 |
 
-Recallic declined 48.9% of 237 adversarial (unanswerable) questions and wrongly declined 13.3% of 762 answerable ones.
+Recallic declined 32.5% of 237 adversarial (unanswerable) questions and wrongly declined 7.9% of 762 answerable ones.
 
 ## LoCoMo retrieval, test split (5 conversations, 3122 turns, 987 questions; embedder st:sentence-transformers/all-MiniLM-L6-v2, real engine; no LLM) — held out from fitting, but evaluated repeatedly during development
 
@@ -139,9 +139,9 @@ Recallic declined 1.0% of 209 adversarial (unanswerable) questions and wrongly d
 
 | system | recall@5 | recall@10 | hit@10 | multi-hop recall@10 | temporal recall@10 | open-domain recall@10 | single-hop recall@10 |
 |---|---|---|---|---|---|---|---|
-| recallix | 0.530 | 0.633 | 0.694 | 0.342 | 0.632 | 0.307 | 0.764 |
+| recallix | 0.535 | 0.659 | 0.727 | 0.363 | 0.650 | 0.340 | 0.793 |
 | recallix_ranked | 0.542 | 0.619 | 0.694 | 0.368 | 0.638 | 0.338 | 0.724 |
 | dense | 0.474 | 0.570 | 0.653 | 0.393 | 0.584 | 0.351 | 0.646 |
 | bm25 | 0.449 | 0.527 | 0.587 | 0.208 | 0.543 | 0.293 | 0.651 |
 
-Recallic declined 57.9% of 209 adversarial (unanswerable) questions and wrongly declined 14.7% of 778 answerable ones.
+Recallic declined 31.6% of 209 adversarial (unanswerable) questions and wrongly declined 9.0% of 778 answerable ones.
