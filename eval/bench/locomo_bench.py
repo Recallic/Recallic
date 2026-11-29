@@ -15,8 +15,8 @@ Answer writer: gemini-3.5-flash-lite (eval/bench/llm.py), temperature 0, one pro
 work out relative dates from each message's date and to reply "Not mentioned" when the text does not answer.
 
 Scoring:
-  categories 1-4 (answerable): two rubrics' verdicts, in one grader call per question (openai/gpt-oss-120b on Groq, a different model family from the
-    answer writer): a lenient prompt like the one vendors use ("touches on the same topic" counts) and a strict one
+  categories 1-4 (answerable): two rubrics' verdicts, in one grader call per question (gpt-4o-mini, a different
+    model family from the answer writer): a lenient prompt like the one vendors use ("touches on the same topic" counts) and a strict one
     (must contain the key facts of the gold answer), plus LoCoMo token F1 with no grader. A decline counts as wrong.
   category 5 (trick questions: the thing asked about was never said): right only if the row declines. No grader.
 
@@ -36,7 +36,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(ROOT), str(ROOT / "eval"), str(ROOT / "eval" / "benchmarks")]
 
-from bench.llm import GEMINI_MODEL, GROQ_MODEL, gemini, groq  # noqa: E402
+from bench.llm import GEMINI_MODEL, OPENAI_MODEL, gemini, openai_chat, openai_spent  # noqa: E402
 
 K = 10
 ANSWER_SYSTEM = ("You answer questions about a conversation between two people, using only the text you are given. "
@@ -80,13 +80,12 @@ GRADE_SYSTEM = ("You grade answers to a question about a conversation, against a
 
 def grade_all(q, gold, answers, i):
     """{answer text: (lenient, strict)} for the distinct answers to one question, in one grader call (same rubrics
-    as LENIENT and STRICT; one call per question keeps within Groq's free daily request limit)."""
+    as LENIENT and STRICT; one call per question keeps the grading small)."""
     distinct = sorted(set(answers))
     if not distinct:
         return {}
     listing = "\n".join(f"{n + 1}. {a}" for n, a in enumerate(distinct))
-    out = groq(GRADE_SYSTEM, f"Question: {q}\nGold answer: {gold}\nAnswers to grade:\n{listing}", max_tokens=1200,
-               key_name=("GROQ_API_KEY", "GROQ_NEW")[i % 2])
+    out = openai_chat(GRADE_SYSTEM, f"Question: {q}\nGold answer: {gold}\nAnswers to grade:\n{listing}", max_tokens=300)
     text = out["text"]
     try:
         grades = json.loads(text[text.index("{"): text.rindex("}") + 1])["grades"]
@@ -170,12 +169,13 @@ def main():
                 row["systems"][s] = r
             rows.append(row)
             if (n + 1) % 10 == 0 or n + 1 == len(qas):
-                print(f"{sample['sample_id']}: {n + 1}/{len(qas)} questions, {time.time() - t_conv:.0f}s", flush=True)
+                print(f"{sample['sample_id']}: {n + 1}/{len(qas)} questions, {time.time() - t_conv:.0f}s, "
+                      f"grader spend so far ~${openai_spent()}", flush=True)
             with open(out / "rows.jsonl", "a" if len(rows) > 1 else "w") as f:
                 f.write(json.dumps(row) + "\n")
 
     summary = {"split": args.split, "conversations": [s["sample_id"] for s in samples], "answer_writer": GEMINI_MODEL,
-               "grader": GROQ_MODEL, "retrieved_per_question": K, "systems": {}}
+               "grader": OPENAI_MODEL, "grader_spend_usd_estimate_this_run": openai_spent(), "retrieved_per_question": K, "systems": {}}
     ans = [r for r in rows if r["category"] != "5"]
     traps = [r for r in rows if r["category"] == "5"]
     for s in SYSTEMS:

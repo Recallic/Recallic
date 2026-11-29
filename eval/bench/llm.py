@@ -12,6 +12,7 @@ or waiting for the same request twice.
 import hashlib
 import json
 import os
+import re
 import time
 import urllib.error
 import urllib.request
@@ -52,10 +53,22 @@ def _post(url, body, headers, tries=8):
             with urllib.request.urlopen(req, timeout=300) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
-            detail = e.read().decode(errors="replace")[:300]
+            detail = e.read().decode(errors="replace")[:600]
             if e.code in (429, 500, 502, 503, 504):
-                wait = min(120, 5 * 2 ** attempt)
-                print(f"  {e.code}; waiting {wait}s ({detail[:120]!r})", flush=True)
+                # wait what the service asks for (Retry-After header or "try again in 7.5s"), else back off
+                hint = e.headers.get("retry-after") if e.headers else None
+                m = re.search(r"try again in (?:(\d+)m)?([\d.]+)s", detail)
+                if m:
+                    hint = (int(m.group(1) or 0) * 60) + float(m.group(2))
+                m = re.search(r'"retryDelay":\s*"(\d+)s"', detail)  # Gemini
+                if m:
+                    hint = float(m.group(1))
+                try:
+                    wait = min(120.0, float(hint) + 1.0) if hint is not None else min(120, 5 * 2 ** attempt)
+                except ValueError:
+                    wait = min(120, 5 * 2 ** attempt)
+                kind = re.search(r"\(([A-Z]{3})\): Limit (\d+), Used (\d+)", detail)
+                print(f"  {e.code}; waiting {wait}s" + (f" [{kind.group(1)} limit {kind.group(2)}, used {kind.group(3)}]" if kind else f" ({detail[:120]!r})"), flush=True)
                 time.sleep(wait)
                 continue
             raise RuntimeError(f"HTTP {e.code}: {detail}")
@@ -89,12 +102,45 @@ GROQ_MODEL = os.environ.get("BENCH_GROQ_MODEL", "openai/gpt-oss-120b")
 
 def groq(system, user, max_tokens=300, model=GROQ_MODEL, key_name="GROQ_API_KEY"):
     """Text from Groq (OpenAI-compatible), temperature 0."""
-    payload = {"model": model, "system": system, "user": user, "max_tokens": max_tokens}
+    payload = {"model": model, "system": system, "user": user, "max_tokens": max_tokens, "reasoning": "low"}
 
     def call():
         body = {"model": model, "temperature": 0, "max_tokens": max_tokens,
                 "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
+        if "gpt-oss" in model:
+            body["reasoning_effort"] = "low"  # grading needs little reasoning; keeps each call small
         out = _post("https://api.groq.com/openai/v1/chat/completions", body,
                     {"Authorization": f"Bearer {_env(key_name)}"})
         return {"text": out["choices"][0]["message"]["content"].strip(), "usage": out.get("usage", {})}
     return _cached("groq", payload, call)
+
+
+OPENAI_MODEL = os.environ.get("BENCH_OPENAI_MODEL", "gpt-4o-mini")
+# list prices per 1M tokens used for the running spend estimate (check the OpenAI dashboard for actual billing)
+OPENAI_PRICE = {"gpt-4o-mini": (0.15, 0.60)}
+SPEND_CAP_USD = float(os.environ.get("BENCH_OPENAI_CAP_USD", "1.0"))  # this harness stops before estimated spend passes it
+_spent = {"usd": 0.0}
+
+
+def openai_chat(system, user, max_tokens=300, model=OPENAI_MODEL, json_mode=True):
+    """Text from OpenAI chat completions, temperature 0. Cached; stops if the estimated spend passes SPEND_CAP_USD."""
+    payload = {"model": model, "system": system, "user": user, "max_tokens": max_tokens, "json": json_mode}
+
+    def call():
+        if _spent["usd"] >= SPEND_CAP_USD:
+            raise SystemExit(f"estimated OpenAI spend reached the harness cap (${SPEND_CAP_USD}); raise BENCH_OPENAI_CAP_USD")
+        body = {"model": model, "temperature": 0, "max_tokens": max_tokens,
+                "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
+        if json_mode:
+            body["response_format"] = {"type": "json_object"}
+        out = _post("https://api.openai.com/v1/chat/completions", body, {"Authorization": f"Bearer {_env('OPENAI_API_KEY')}"})
+        usage = out.get("usage", {})
+        pin, pout = OPENAI_PRICE.get(model, (0.15, 0.60))
+        _spent["usd"] += usage.get("prompt_tokens", 0) * pin / 1e6 + usage.get("completion_tokens", 0) * pout / 1e6
+        return {"text": out["choices"][0]["message"]["content"].strip(), "usage": usage}
+    return _cached("openai", payload, call)
+
+
+def openai_spent():
+    """Estimated USD spent on uncached OpenAI calls in this process."""
+    return round(_spent["usd"], 4)
