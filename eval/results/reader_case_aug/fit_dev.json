@@ -1,0 +1,38 @@
+{
+  "model": "/Users/ayishikdas/Projects/recallix/backend/models/reader-case-aug",
+  "threshold": -2.867,
+  "selection": "dev only: our dev scenarios + LoCoMo dev conversations; threshold = 5% quantile of margins of answerable questions whose evidence is served; model = most unanswerable declined",
+  "embedder": "st:BAAI/bge-small-en-v1.5",
+  "candidates": {
+    "/Users/ayishikdas/Projects/recallix/backend/models/reader-case-aug": {
+      "auc": 0.7260183490055754,
+      "native": {
+        "refused": 0.10721247563352826,
+        "unanswerable_declined": 0.49387755102040815
+      },
+      "policy_threshold": -2.867,
+      "policy": {
+        "refused": 0.04873294346978557,
+        "unanswerable_declined": 0.3224489795918367
+      },
+      "n_answerable_with_evidence_served": 513,
+      "n_unanswerable": 245
+    },
+    "deepset/roberta-base-squad2": {
+      "auc": 0.7316717982857618,
+      "native": {
+        "refused": 0.10136452241715399,
+        "unanswerable_declined": 0.5142857142857142
+      },
+      "policy_threshold": -2.323,
+      "policy": {
+        "refused": 0.04873294346978557,
+        "unanswerable_declined": 0.33877551020408164
+      },
+      "n_answerable_with_evidence_served": 513,
+      "n_unanswerable": 245
+    }
+  },
+  "fitted_at": 1795942632.300572,
+  "current_reader_fit_from": "/private/tmp/claude-501/-Users-ayishikdas-Projects-recallix/817f4239-91dd-4505-90f8-b66051b326da/scratchpad/compare-pilot"
+}

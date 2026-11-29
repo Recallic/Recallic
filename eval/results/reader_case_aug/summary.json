@@ -1,0 +1,228 @@
+{
+ "candidate": "/Users/ayishikdas/Projects/recallix/backend/models/reader-case-aug",
+ "fit_dev": {
+  "/Users/ayishikdas/Projects/recallix/backend/models/reader-case-aug": {
+   "auc": 0.7260183490055754,
+   "policy": {
+    "refused": 0.04873294346978557,
+    "unanswerable_declined": 0.3224489795918367
+   },
+   "threshold": -2.867
+  },
+  "deepset/roberta-base-squad2": {
+   "auc": 0.7316717982857618,
+   "policy": {
+    "refused": 0.04873294346978557,
+    "unanswerable_declined": 0.33877551020408164
+   },
+   "threshold": -2.323
+  }
+ },
+ "settings": {
+  "current_live": {
+   "model": "deepset/roberta-base-squad2",
+   "threshold": -2.721,
+   "gemini_retrieval": {
+    "hit@1": 0.84,
+    "hit@3": 0.8533333333333334,
+    "stale_top": 0,
+    "answer_match": 0.8,
+    "false_abstain_rate": 0.12,
+    "abstain_accuracy": 0.9333333333333333,
+    "embed_calls_per_query": 1.0,
+    "recall_ms_p50": 35.1,
+    "recall_ms_p95": 51.46,
+    "store_ms_p50": 11.3,
+    "store_stage_ms_mean": {
+     "Sensory & Working Memory": 0.644,
+     "Embedding": 8.744,
+     "Fact Extraction": 0.108,
+     "Schema Classification": 3.729,
+     "Importance Scoring": 0.575,
+     "Episodic Storage": 1.608,
+     "Vector Engine": 0.001,
+     "Long-Term Promotion": 0.628,
+     "Date Resolution": 0.0
+    }
+   },
+   "updates": {
+    "gemini_upd1": {
+     "declined": 6,
+     "correct": 19,
+     "other": 5,
+     "n": 30
+    },
+    "gemini_upd2": {
+     "other": 5,
+     "correct": 22,
+     "declined": 2,
+     "wrong": 1,
+     "n": 30
+    },
+    "gemini_upd3": {
+     "wrong": 4,
+     "declined": 8,
+     "other": 2,
+     "correct": 16,
+     "n": 30
+    }
+   },
+   "locomo_dev": {
+    "recall@10": 0.7008,
+    "recall@10_by_cat": {
+     "1": 0.375,
+     "2": 0.8173,
+     "3": 0.2803,
+     "4": 0.8122
+    },
+    "adversarial_declined": 0.3249,
+    "answerable_wrongly_declined": 0.0787,
+    "answer_f1": 0.3758,
+    "answer_f1_by_cat": {
+     "1": 0.2201,
+     "2": 0.561,
+     "3": 0.0543,
+     "4": 0.395
+    },
+    "temporal_reader_answer_matches_gold": "68/156"
+   }
+  },
+  "current_refit": {
+   "model": "deepset/roberta-base-squad2",
+   "threshold": -2.323,
+   "gemini_retrieval": {
+    "hit@1": 0.8266666666666667,
+    "hit@3": 0.84,
+    "stale_top": 0,
+    "answer_match": 0.7866666666666666,
+    "false_abstain_rate": 0.13333333333333333,
+    "abstain_accuracy": 0.9666666666666667,
+    "embed_calls_per_query": 1.0,
+    "recall_ms_p50": 35.3,
+    "recall_ms_p95": 51.96,
+    "store_ms_p50": 11.4,
+    "store_stage_ms_mean": {
+     "Sensory & Working Memory": 0.65,
+     "Embedding": 8.777,
+     "Fact Extraction": 0.11,
+     "Schema Classification": 4.067,
+     "Importance Scoring": 0.635,
+     "Episodic Storage": 1.635,
+     "Vector Engine": 0.002,
+     "Long-Term Promotion": 0.639,
+     "Date Resolution": 0.0
+    }
+   },
+   "updates": {
+    "gemini_upd1": {
+     "declined": 8,
+     "correct": 19,
+     "other": 3,
+     "n": 30
+    },
+    "gemini_upd2": {
+     "other": 5,
+     "correct": 22,
+     "declined": 2,
+     "wrong": 1,
+     "n": 30
+    },
+    "gemini_upd3": {
+     "wrong": 4,
+     "declined": 9,
+     "other": 2,
+     "correct": 15,
+     "n": 30
+    }
+   },
+   "locomo_dev": {
+    "recall@10": 0.6981,
+    "recall@10_by_cat": {
+     "1": 0.375,
+     "2": 0.8173,
+     "3": 0.2803,
+     "4": 0.8074
+    },
+    "adversarial_declined": 0.3333,
+    "answerable_wrongly_declined": 0.0827,
+    "answer_f1": 0.3788,
+    "answer_f1_by_cat": {
+     "1": 0.2178,
+     "2": 0.561,
+     "3": 0.056,
+     "4": 0.4011
+    },
+    "temporal_reader_answer_matches_gold": "68/156"
+   }
+  },
+  "candidate": {
+   "model": "/Users/ayishikdas/Projects/recallix/backend/models/reader-case-aug",
+   "threshold": -2.867,
+   "gemini_retrieval": {
+    "hit@1": 0.8533333333333334,
+    "hit@3": 0.8666666666666667,
+    "stale_top": 0,
+    "answer_match": 0.8133333333333334,
+    "false_abstain_rate": 0.10666666666666667,
+    "abstain_accuracy": 0.8333333333333334,
+    "embed_calls_per_query": 1.0,
+    "recall_ms_p50": 34.7,
+    "recall_ms_p95": 57.54,
+    "store_ms_p50": 10.9,
+    "store_stage_ms_mean": {
+     "Sensory & Working Memory": 0.701,
+     "Embedding": 8.991,
+     "Fact Extraction": 0.16,
+     "Schema Classification": 6.658,
+     "Importance Scoring": 0.68,
+     "Episodic Storage": 1.921,
+     "Vector Engine": 0.006,
+     "Long-Term Promotion": 0.628,
+     "Date Resolution": 0.0
+    }
+   },
+   "updates": {
+    "gemini_upd1": {
+     "declined": 4,
+     "correct": 24,
+     "wrong": 1,
+     "other": 1,
+     "n": 30
+    },
+    "gemini_upd2": {
+     "other": 3,
+     "correct": 25,
+     "wrong": 1,
+     "declined": 1,
+     "n": 30
+    },
+    "gemini_upd3": {
+     "correct": 21,
+     "declined": 7,
+     "wrong": 1,
+     "other": 1,
+     "n": 30
+    }
+   },
+   "locomo_dev": {
+    "recall@10": 0.6879,
+    "recall@10_by_cat": {
+     "1": 0.3679,
+     "2": 0.7869,
+     "3": 0.2803,
+     "4": 0.8026
+    },
+    "adversarial_declined": 0.3671,
+    "answerable_wrongly_declined": 0.0958,
+    "answer_f1": 0.3671,
+    "answer_f1_by_cat": {
+     "1": 0.1967,
+     "2": 0.5515,
+     "3": 0.046,
+     "4": 0.3914
+    },
+    "temporal_reader_answer_matches_gold": "67/156"
+   }
+  }
+ }
+}

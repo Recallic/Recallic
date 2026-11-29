@@ -61,6 +61,9 @@ def main():
     ap.add_argument("candidate", help="folder of the retrained reader (from training/reader/train_case_aug.py)")
     ap.add_argument("out")
     ap.add_argument("--locomo", default=str(ROOT / ".phase6_data/locomo/locomo10.json"))
+    ap.add_argument("--reuse-current", default=None, metavar="EARLIER_OUT_DIR",
+                    help="take the current reader's fit and results from an earlier run (same code and data) and "
+                         "measure only the candidate")
     args = ap.parse_args()
     cand = str(pathlib.Path(args.candidate).resolve())
     out = pathlib.Path(args.out)
@@ -70,12 +73,22 @@ def main():
     live = json.loads(DEFAULT_JSON.read_text())
     assert live["model"] == CURRENT, "answer_check.default.json is not for the current reader"
     fit_file = out / "fit_dev.json"
+    if args.reuse_current:
+        prev = pathlib.Path(args.reuse_current)
+        for f in prev.glob("current_*.json"):
+            if not (out / f.name).exists():
+                shutil.copy(f, out / f.name)
     if not fit_file.exists():
         backup = DEFAULT_JSON.read_bytes()
         try:
+            models = cand if args.reuse_current else f"{CURRENT},{cand}"
             run([PY, "eval/run_eval.py", "--split", "dev", "--embedder", EMB, "--only", "retrieval",
-                 "--fit-answer-check", f"{CURRENT},{cand}", "--locomo", args.locomo], log=log)
-            shutil.copy(DEFAULT_JSON, fit_file)
+                 "--fit-answer-check", models, "--locomo", args.locomo], log=log)
+            fitted = json.loads(DEFAULT_JSON.read_text())
+            if args.reuse_current:
+                fitted["candidates"][CURRENT] = json.loads((prev / "fit_dev.json").read_text())["candidates"][CURRENT]
+                fitted["current_reader_fit_from"] = str(prev)
+            fit_file.write_text(json.dumps(fitted, indent=2))
         finally:
             DEFAULT_JSON.write_bytes(backup)
     fit = json.loads(fit_file.read_text())["candidates"]

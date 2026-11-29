@@ -1,0 +1,32 @@
+W1129 14:25:19.120000 56660 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8544.03it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9747.82it/s]
+/Users/ayishikdas/Projects/recallix/backend/models/reader-case-aug: AUC=0.726 | native(0): refused 10.7%, unanswerable declined 49.4% | policy(t=-2.87, <= 5% refused): refused 4.9%, unanswerable declined 32.2%
+chose /Users/ayishikdas/Projects/recallix/backend/models/reader-case-aug (threshold -2.867); wrote /Users/ayishikdas/Projects/recallix/backend/brain/features/answer_check.default.json
+W1129 14:27:15.357000 56805 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8512.31it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8140.07it/s]
+== split=fresh embedder=st:BAAI/bge-small-en-v1.5 engine=fake ==
+retrieval  hit@1=0.85 hit@3=0.87 answer=0.81 stale-top=0 false-abstain=0.11 | unanswerable abstained=25/30 | 75+30 queries, embed calls/query=1.0
+W1129 14:27:28.533000 56841 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8201.18it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8130.71it/s]
+{"update": {"declined": 3, "correct": 8, "wrong": 1, "n": 12}, "both_true": {"correct": 8, "declined": 1, "n": 9}, "unrelated": {"correct": 8, "other": 1, "n": 9}, "all": {"declined": 4, "correct": 24, "wrong": 1, "other": 1, "n": 30}}
+W1129 14:27:37.019000 56901 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 13301.25it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 13241.11it/s]
+{"update": {"other": 2, "correct": 8, "wrong": 1, "declined": 1, "n": 12}, "both_true": {"correct": 9, "n": 9}, "unrelated": {"correct": 8, "other": 1, "n": 9}, "all": {"other": 3, "correct": 25, "wrong": 1, "declined": 1, "n": 30}}
+W1129 14:27:44.475000 56914 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 20376.11it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 28159.19it/s]
+{"update": {"correct": 8, "declined": 2, "wrong": 1, "other": 1, "n": 12}, "both_true": {"correct": 8, "declined": 1, "n": 9}, "unrelated": {"declined": 4, "correct": 5, "n": 9}, "all": {"correct": 21, "declined": 7, "wrong": 1, "other": 1, "n": 30}}
+W1129 14:27:51.795000 56924 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 18794.56it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8915.28it/s]
+{"recall@10": 0.6879, "recall@10_by_cat": {"1": 0.3679, "2": 0.7869, "3": 0.2803, "4": 0.8026}, "adversarial_declined": 0.3671, "answerable_wrongly_declined": 0.0958, "answer_f1": 0.3671, "answer_f1_by_cat": {"1": 0.1967, "2": 0.5515, "3": 0.046, "4": 0.3914}, "temporal_reader_answer_matches_gold": "67/156"}

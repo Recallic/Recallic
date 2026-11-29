@@ -26,6 +26,7 @@ import math
 import os
 import pathlib
 import random
+import re
 import time
 import urllib.request
 
@@ -63,6 +64,45 @@ def lowercase_copy(row, rng):
     return {**row, "question": q, "context": ctx, "answer": ans}
 
 
+_SENT = re.compile(r"(?<=[.!?])\s+(?=[A-Z0-9\"'(])")
+
+
+def sentences(context):
+    """[(start, end)] character spans of the context's sentences (a simple split; good enough for SQuAD prose)."""
+    spans, start = [], 0
+    for m in _SENT.finditer(context):
+        spans.append((start, m.start()))
+        start = m.end()
+    spans.append((start, len(context)))
+    return [(a, b) for a, b in spans if b - a >= 20]
+
+
+def sentence_examples(rows, rng, n):
+    """
+    Short, memory-sized examples (version 2): Recallic reads single messages, SQuAD has paragraphs.
+    For an answerable question: the sentence holding the answer (answerable) and another sentence of the same
+    paragraph without the answer text (unanswerable: on topic, looks relevant, does not answer).
+    """
+    out = []
+    for r in rows:
+        if len(out) >= n:
+            break
+        if r["answer"] is None:
+            continue
+        spans = sentences(r["context"])
+        a0, a1 = r["start"], r["start"] + len(r["answer"])
+        home = [sp for sp in spans if sp[0] <= a0 and a1 <= sp[1]]
+        if not home:
+            continue
+        h0, h1 = home[0]
+        out.append({"question": r["question"], "context": r["context"][h0:h1], "answer": r["answer"], "start": a0 - h0})
+        others = [sp for sp in spans if sp != home[0] and r["answer"].lower() not in r["context"][sp[0]:sp[1]].lower()]
+        if others:
+            o0, o1 = rng.choice(others)
+            out.append({"question": r["question"], "context": r["context"][o0:o1], "answer": None, "start": None})
+    return out
+
+
 def features(tok, rows, max_len=384, stride=128):
     """Standard SQuAD 2.0 windows: a window without the answer is labelled no-answer (position 0)."""
     enc = tok([r["question"].lstrip() for r in rows], [r["context"] for r in rows], truncation="only_second",
@@ -96,7 +136,8 @@ def smoke(model, tok, device):
     """A few texting-style checks printed before/after; not an evaluation (that is run in the repo)."""
     cases = [("where do i work now?", "moved to infosys last month, left tcs finally"),
              ("whats my sisters name?", "my sister priya is visiting next week lol"),
-             ("what is my dogs name?", "i went to the gym today and did legs")]
+             ("what is my dogs name?", "i went to the gym today and did legs"),
+             ("where does my sister work?", "my sister priya is visiting next week lol")]  # trap: on topic, no answer
     model.eval()
     for q, c in cases:
         enc = tok(q, c, return_tensors="pt", return_offsets_mapping=True, truncation=True, max_length=384)
@@ -120,6 +161,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("out")
     ap.add_argument("--n", type=int, default=40000, help="original examples sampled (each + a lowercased copy)")
+    ap.add_argument("--sentences", type=int, default=0,
+                    help="version 2: this many sentence-level examples (half answerable, half same-topic "
+                         "unanswerable), each also lowercased; 0 = version 1 (paragraphs only)")
     ap.add_argument("--base", default=BASE)
     ap.add_argument("--lr", type=float, default=1e-5)
     ap.add_argument("--batch", type=int, default=16)
@@ -138,7 +182,12 @@ def main():
     rng.shuffle(rows)
     picked = rows[:args.n]
     copies = [c for c in (lowercase_copy(r, rng) for r in picked) if c is not None]
-    data = picked + copies
+    short = sentence_examples(rows[args.n:], rng, args.sentences) if args.sentences else []
+    short_lc = [c for c in (lowercase_copy(r, rng) for r in short) if c is not None]
+    if short:
+        print(f"sentence-level: {len(short)} + {len(short_lc)} lowercased "
+              f"({sum(r['answer'] is None for r in short)} unanswerable)", flush=True)
+    data = picked + copies + short + short_lc
     rng.shuffle(data)
     print(f"examples: {len(picked)} original + {len(copies)} lowercased "
           f"({sum(r['answer'] is None for r in data)} unanswerable)", flush=True)
@@ -185,7 +234,7 @@ def main():
         sched.step()
         if (step + 1) % 50 == 0 or step + 1 == steps:
             el = time.time() - t0
-            print(f"step {step + 1}/{steps} loss {run_loss / 50:.3f} | {el / 60:.1f} min, "
+            print(f"step {step + 1}/{steps} loss {run_loss / ((step % 50) + 1):.3f} | {el / 60:.1f} min, "
                   f"~{el / (step + 1) * (steps - step - 1) / 60:.0f} min left", flush=True)
             run_loss = 0.0
 
@@ -194,7 +243,8 @@ def main():
     out = pathlib.Path(args.out)
     model.save_pretrained(out)
     tok.save_pretrained(out)
-    json.dump({"base": args.base, "n_original": len(picked), "n_lowercased": len(copies), "windows": n_feat,
+    json.dump({"base": args.base, "n_original": len(picked), "n_lowercased": len(copies),
+               "n_sentence": len(short), "n_sentence_lowercased": len(short_lc), "windows": n_feat,
                "steps": steps, "lr": args.lr, "batch": args.batch * args.accum, "epochs": args.epochs,
                "seed": args.seed, "device": device, "minutes": round((time.time() - t0) / 60, 1)},
               open(out / "training_info.json", "w"), indent=1)
