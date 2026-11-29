@@ -1,0 +1,38 @@
+{
+  "model": "/Users/ayishikdas/Projects/recallix/backend/models/reader-case-aug-v2",
+  "threshold": -4.867,
+  "selection": "dev only: our dev scenarios + LoCoMo dev conversations; threshold = 5% quantile of margins of answerable questions whose evidence is served; model = most unanswerable declined",
+  "embedder": "st:BAAI/bge-small-en-v1.5",
+  "candidates": {
+    "/Users/ayishikdas/Projects/recallix/backend/models/reader-case-aug-v2": {
+      "auc": 0.7413351918116002,
+      "native": {
+        "refused": 0.12475633528265107,
+        "unanswerable_declined": 0.5959183673469388
+      },
+      "policy_threshold": -4.867,
+      "policy": {
+        "refused": 0.04873294346978557,
+        "unanswerable_declined": 0.363265306122449
+      },
+      "n_answerable_with_evidence_served": 513,
+      "n_unanswerable": 245
+    },
+    "deepset/roberta-base-squad2": {
+      "auc": 0.7316717982857618,
+      "native": {
+        "refused": 0.10136452241715399,
+        "unanswerable_declined": 0.5142857142857142
+      },
+      "policy_threshold": -2.323,
+      "policy": {
+        "refused": 0.04873294346978557,
+        "unanswerable_declined": 0.33877551020408164
+      },
+      "n_answerable_with_evidence_served": 513,
+      "n_unanswerable": 245
+    }
+  },
+  "fitted_at": 1795951181.344674,
+  "current_reader_fit_from": "eval/results/reader_case_aug"
+}

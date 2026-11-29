@@ -1,0 +1,29 @@
+{
+  "split": "fresh",
+  "embedder": "st:BAAI/bge-small-en-v1.5",
+  "retrieval": {
+    "hit@1": 0.8933333333333333,
+    "hit@3": 0.9066666666666666,
+    "stale_top": 0,
+    "answer_match": 0.8666666666666667,
+    "false_abstain_rate": 0.06666666666666667,
+    "abstain_accuracy": 0.7666666666666667,
+    "embed_calls_per_query": 1.0,
+    "recall_ms_p50": 33.1,
+    "recall_ms_p95": 41.879999999999995,
+    "store_ms_p50": 10.6,
+    "store_stage_ms_mean": {
+      "Sensory & Working Memory": 0.582,
+      "Embedding": 7.875,
+      "Fact Extraction": 0.105,
+      "Schema Classification": 3.522,
+      "Importance Scoring": 0.548,
+      "Episodic Storage": 1.629,
+      "Vector Engine": 0.0,
+      "Long-Term Promotion": 0.583,
+      "Date Resolution": 0.0
+    }
+  },
+  "engine": "in-process brute force",
+  "ranker_model": "eval/data/dev/retrieval.jsonl, embedder=st:BAAI/bge-small-en-v1.5 + LoCoMo dev conversations (5)"
+}
