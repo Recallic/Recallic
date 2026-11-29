@@ -156,6 +156,12 @@ export default function BenchmarkPage() {
                         faster at the median. Extrapolated from its measured cost per message, a million messages would cost about
                         ${perMillion(MEM0).toLocaleString("en-US")} in LLM calls to store; Recallic stays at $0.
                     </p>
+                    <p>
+                        <strong className="text-ink">Measured on {MEM0.date}, with an earlier Recallic.</strong> This comparison has not been
+                        re-run since Recallic&rsquo;s answer reader changed on 2026-11-29 (from deepset/roberta-base-squad2 to
+                        Recallic/recallic-reader, which declines more trick questions). The rest of this page is measured with the current
+                        version; this section still shows the earlier one.
+                    </p>
                     <p className="text-ink-3">
                         One conversation, so the error bars are wide. The other system ran its open-source release at default settings,
                         with gpt-4o-mini extracting memories. Recallic: {MEM0.setup.recallix}. Answers and judging:{" "}
