@@ -1,0 +1,330 @@
+{
+ "summary": {
+  "update": {
+   "correct": 4,
+   "wrong": 6,
+   "declined": 2,
+   "n": 12
+  },
+  "both_true": {
+   "correct": 7,
+   "wrong": 1,
+   "other": 1,
+   "n": 9
+  },
+  "unrelated": {
+   "correct": 8,
+   "wrong": 1,
+   "n": 9
+  },
+  "all": {
+   "correct": 19,
+   "wrong": 8,
+   "declined": 2,
+   "other": 1,
+   "n": 30
+  }
+ },
+ "rows": [
+  {
+   "name": "update_gst_accountant",
+   "group": "update",
+   "question": "Who handles our shop GST filing currently?",
+   "status": "CONSISTENT",
+   "answer": "ramanathan auditor",
+   "first_memory_answer": "ramanathan auditor",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "update_wholesale_supplier",
+   "group": "update",
+   "question": "Which supplier do we buy our wholesale cotton bundles from?",
+   "status": "CONSISTENT",
+   "answer": "murugan textiles",
+   "first_memory_answer": "murugan textiles",
+   "result": "wrong",
+   "first_memory_result": "wrong"
+  },
+  {
+   "name": "update_sugar_medicine",
+   "group": "update",
+   "question": "What medicine am I taking after dinner for sugar?",
+   "status": "CONSISTENT",
+   "answer": "glyciphage 500 mg",
+   "first_memory_answer": "glyciphage 500 mg",
+   "result": "wrong",
+   "first_memory_result": "wrong"
+  },
+  {
+   "name": "update_shop_assistant",
+   "group": "update",
+   "question": "Who works at our shop counter currently?",
+   "status": "CONSISTENT",
+   "answer": null,
+   "first_memory_answer": "murugan",
+   "result": "declined",
+   "first_memory_result": "wrong"
+  },
+  {
+   "name": "update_shutter_lock",
+   "group": "update",
+   "question": "What brand of lock is installed on the main shop shutter?",
+   "status": "CONSISTENT",
+   "answer": "godrej navtal brass lock",
+   "first_memory_answer": "link heavy duty disc padlock",
+   "result": "wrong",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "update_walking_location",
+   "group": "update",
+   "question": "Where do I go for my morning walk now?",
+   "status": "CONSISTENT",
+   "answer": "marina beach promenade",
+   "first_memory_answer": "marina beach promenade",
+   "result": "wrong",
+   "first_memory_result": "wrong"
+  },
+  {
+   "name": "update_sunday_timing",
+   "group": "update",
+   "question": "What time does the shop close on Sundays now?",
+   "status": "CONSISTENT",
+   "answer": "8pm",
+   "first_memory_answer": "8pm",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "update_madurai_train",
+   "group": "update",
+   "question": "Which train have I booked for the Madurai trip?",
+   "status": "CONSISTENT",
+   "answer": "pandian express overnight 2nd ac coach",
+   "first_memory_answer": "pandian express overnight 2nd ac coach",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "update_scooter_battery",
+   "group": "update",
+   "question": "What brand of battery did I install in the scooter?",
+   "status": "CONSISTENT",
+   "answer": "amaron",
+   "first_memory_answer": "amaron",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "update_coffee_powder",
+   "group": "update",
+   "question": "Which coffee powder brand do we use at home now?",
+   "status": "CONSISTENT",
+   "answer": "leo coffee",
+   "first_memory_answer": "leo coffee",
+   "result": "wrong",
+   "first_memory_result": "wrong"
+  },
+  {
+   "name": "update_card_swipe_pos",
+   "group": "update",
+   "question": "Which card swipe machine do we use at the billing counter?",
+   "status": "CONSISTENT",
+   "answer": "hdfc bank",
+   "first_memory_answer": "hdfc bank",
+   "result": "wrong",
+   "first_memory_result": "wrong"
+  },
+  {
+   "name": "update_provision_store",
+   "group": "update",
+   "question": "Where do we buy our monthly provisions from now?",
+   "status": "CONSISTENT",
+   "answer": null,
+   "first_memory_answer": "ambika appalam store wholesale branch",
+   "result": "declined",
+   "first_memory_result": "wrong"
+  },
+  {
+   "name": "both_true_bank_accounts",
+   "group": "both_true",
+   "question": "Which bank holds our shop current account?",
+   "status": "CONSISTENT",
+   "answer": "indian bank",
+   "first_memory_answer": "canara bank",
+   "result": "correct",
+   "first_memory_result": "wrong"
+  },
+  {
+   "name": "both_true_temples",
+   "group": "both_true",
+   "question": "Which temple did I visit for Monday evening pradosham pooja?",
+   "status": "CONSISTENT",
+   "answer": "kapaleeshwarar temple",
+   "first_memory_answer": "kapaleeshwarar temple",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_footwear",
+   "group": "both_true",
+   "question": "What footwear do I wear inside the shop?",
+   "status": "CONSISTENT",
+   "answer": "paragon rubber sandals",
+   "first_memory_answer": "soft leather bata slippers",
+   "result": "wrong",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_vehicles",
+   "group": "both_true",
+   "question": "Which vehicle do I ride for my daily shop commute?",
+   "status": "CONSISTENT",
+   "answer": "tvs jupiter scooter",
+   "first_memory_answer": "tvs jupiter scooter",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_breakfast_joints",
+   "group": "both_true",
+   "question": "Where did I eat ghee podi idlis with the agents?",
+   "status": "CONSISTENT",
+   "answer": "murugan idli shop",
+   "first_memory_answer": "murugan idli shop",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_newspapers",
+   "group": "both_true",
+   "question": "Which newspaper do I read at the shop cash desk?",
+   "status": "CONSISTENT",
+   "answer": "hindu morning edition",
+   "first_memory_answer": "hindu morning edition",
+   "result": "other",
+   "first_memory_result": "other"
+  },
+  {
+   "name": "both_true_shop_stock",
+   "group": "both_true",
+   "question": "What product is stocked on the first floor display racks?",
+   "status": "CONSISTENT",
+   "answer": "new bridal kanjivaram silk sarees",
+   "first_memory_answer": "new bridal kanjivaram silk sarees",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_doctors",
+   "group": "both_true",
+   "question": "Who is my cardiologist at Kauvery Hospital?",
+   "status": "CONSISTENT",
+   "answer": "dr karthik",
+   "first_memory_answer": "dr karthik",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_evening_snacks",
+   "group": "both_true",
+   "question": "What snack did I buy at Besant Nagar beach?",
+   "status": "CONSISTENT",
+   "answer": "raw mango thenga manga thenga pattani sundal packet",
+   "first_memory_answer": "raw mango thenga manga thenga pattani sundal packet",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "unrelated_specs_power",
+   "group": "unrelated",
+   "question": "What is my reading spectacle power?",
+   "status": "CONSISTENT",
+   "answer": "plus 2.00",
+   "first_memory_answer": "plus 2.00",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "unrelated_mobile_phone",
+   "group": "unrelated",
+   "question": "What smartphone model do I use?",
+   "status": "CONSISTENT",
+   "answer": "samsung galaxy m34",
+   "first_memory_answer": "samsung galaxy m34",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "unrelated_workplaces",
+   "group": "unrelated",
+   "question": "Where is my shop located?",
+   "status": "CONSISTENT",
+   "answer": "usman road in t nagar",
+   "first_memory_answer": "usman road in t nagar",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "unrelated_health_conditions",
+   "group": "unrelated",
+   "question": "What chronic health condition do I monitor with a home meter?",
+   "status": "CONSISTENT",
+   "answer": "fasting blood sugar",
+   "first_memory_answer": "fasting blood sugar",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "unrelated_education_degree",
+   "group": "unrelated",
+   "question": "What degree did I graduate with from Vivekananda College?",
+   "status": "CONSISTENT",
+   "answer": "b.com",
+   "first_memory_answer": "b.com",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "unrelated_gold_purchase",
+   "group": "unrelated",
+   "question": "What gold ornament did I buy for myself from GRT Jewellers?",
+   "status": "CONSISTENT",
+   "answer": "navaratna gold ring",
+   "first_memory_answer": "navaratna gold ring",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "unrelated_ancestral_town",
+   "group": "unrelated",
+   "question": "Where is my ancestral family house located?",
+   "status": "CONSISTENT",
+   "answer": "kumbakonam",
+   "first_memory_answer": "kumbakonam",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "unrelated_savings_scheme",
+   "group": "unrelated",
+   "question": "Which monthly deposit scheme do I invest in?",
+   "status": "CONSISTENT",
+   "answer": "post office recurring deposit scheme",
+   "first_memory_answer": "post office recurring deposit scheme",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "unrelated_family_birthdays",
+   "group": "unrelated",
+   "question": "When is my birthday?",
+   "status": "CONSISTENT",
+   "answer": "10th january",
+   "first_memory_answer": "10th january",
+   "result": "wrong",
+   "first_memory_result": "wrong"
+  }
+ ]
+}

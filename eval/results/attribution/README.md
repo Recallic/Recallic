@@ -28,3 +28,21 @@ Gemini retrieval and LoCoMo dev are identical (their questions are mostly third-
 Caveat: designed on gemini_upd4-5 failures; confirmation needs gemini_upd6. Names that are common words in the
 vocabulary ("mummy", "ma", popular names) are not caught; brand names that are not ("zepto") can be taken for a
 person when they are a clause's subject.
+
+## Confirmation on the unseen batch gemini_upd6 (scored once, 2026-11-29)
+
+eval/results/update_set_fresh/upd6/ (30 scenarios, Chennai shop owner):
+
+| | correct | wrong | declined | other | "unrelated" group c / w |
+|---|---|---|---|---|---|
+| balanced, rule off | 15 | 8 | 5 | 2 | 5 / 3 |
+| **balanced, rule on** | **17** | **6** | 5 | 2 | **7 / 1** |
+| cautious, rule off | 17 | 10 | 2 | 1 | 6 / 3 |
+| **cautious, rule on** | **19** | **8** | 2 | 1 | **8 / 1** |
+
+Confirmed: in both modes the rule turns two wrong answers into right ones ("apple iphone 14", karthik's, ->
+"samsung galaxy m34"; "gokulam chits", meenakshi's, -> "post office recurring deposit") and changes nothing else.
+The remaining "unrelated" error ("10th january" for "When is my birthday?", from "archana for meenakshi birthday on
+10th january") has the name as a possessive without 's, not as the subject. Most remaining wrong answers on this
+batch are outdated values in "update" scenarios (5 of 6 in balanced: "murugan textiles", "glyciphage", "marina
+beach", "leo coffee", "hdfc bank"), the target of the update classifier (roadmap step 6).
