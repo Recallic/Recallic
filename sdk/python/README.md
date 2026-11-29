@@ -26,7 +26,7 @@ How readily recall answers is one option (server 0.2.5 or newer; default `"balan
 
 ```python
 mem.recall("Which came first, the Goa trip or the Pune workshop?", mode="helpful")   # fewer refusals, computed_answer
-mem.recall("What dose did the doctor prescribe?", mode="cautious")                     # checks every answer twice
+mem.recall("What dose did the doctor prescribe?", mode="cautious")                     # stricter: declines more
 ```
 
 Storing a whole conversation at once (server 0.2.6 or newer; an older server gets one store per message):

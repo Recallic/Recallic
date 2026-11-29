@@ -33,7 +33,7 @@ export function Reveal({ children, from = "up", delay = 0, className = "", as = 
     const Tag = as;
     return (
         <Tag ref={ref as React.Ref<never>} data-from={from} style={delay ? { transitionDelay: `${delay}s` } : undefined}
-            className={`reveal ${as === "span" ? "block" : ""} ${className}`}>
+            className={`reveal min-w-0 ${as === "span" ? "block" : ""} ${className}`}>
             {children}
         </Tag>
     );

@@ -52,7 +52,7 @@ await agent.run("Which city did I move to?", memory=later)   # "You moved to Pun
 |---|---|---|
 | `user_id` | `None` | Whose memory this is. Needed with a `service` key; leave out with a user's own key. |
 | `agent_id` | `llamaindex` | Recallic agent id; each agent reads back what it wrote (and what any agent shared). |
-| `mode` | server's `recall.mode` | `cautious` checks every answer twice; `helpful` answers more counting, ordering and "how long between" questions and adds a worked-out result. |
+| `mode` | server's `recall.mode` | `cautious` reads with a stricter reader and declines more (more "I don't know"); `helpful` answers more counting, ordering and "how long between" questions and adds a worked-out result. |
 | `limit` | 5 | Memories given to the model per turn. |
 | `store_roles` | `("user",)` | Which message roles are stored. The default stores what users said, not the model's replies. |
 | `store_immediately` | `True` | Store new messages every turn (after recalling). `False`: only when LlamaIndex moves them out of short-term memory. |

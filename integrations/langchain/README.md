@@ -52,7 +52,7 @@ recall runs once per user message.
 |---|---|---|
 | `user_id` | `None` | A fixed user. `None` reads `user_id` per run from the run's `context` (with `context_schema`) or `config["configurable"]`. |
 | `agent_id` | `langchain` | Recallic agent id; each agent reads back what it wrote (and what any agent shared). |
-| `mode` | server's `recall.mode` | `cautious` checks every answer twice; `helpful` answers more counting, ordering and "how long between" questions. |
+| `mode` | server's `recall.mode` | `cautious` reads with a stricter reader and declines more (more "I don't know"); `helpful` answers more counting, ordering and "how long between" questions. |
 | `limit` | 5 | Memories given to the model per turn. |
 | `store_user_messages` | `True` | Store the user's latest message each turn (after recalling). |
 | `tell_model_on_decline` | `True` | When nothing answers, tell the model not to guess about the user's past. |

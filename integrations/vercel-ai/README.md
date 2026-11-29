@@ -54,7 +54,7 @@ It works the same with `streamText`, tools and multi-step calls (a tool loop rec
 | `baseUrl` | `http://localhost:8000` | The Recallic API. |
 | `userId` | none | Whose memory, if fixed; otherwise per call with `providerOptions.recallic.userId`. |
 | `agentId` | `ai-sdk` | Recallic agent id; each agent reads back what it wrote (and what any agent shared). |
-| `mode` | server's `recall.mode` | `cautious` checks every answer twice; `helpful` answers more counting, ordering and "how long between" questions and adds a worked-out result. |
+| `mode` | server's `recall.mode` | `cautious` reads with a stricter reader and declines more (more "I don't know"); `helpful` answers more counting, ordering and "how long between" questions and adds a worked-out result. |
 | `limit` | 5 | Memories given to the model. |
 | `storeUserMessages` | `true` | Store the user's latest message after recalling. |
 | `tellModelOnDecline` | `true` | When nothing answers, tell the model not to guess about the user's past. |

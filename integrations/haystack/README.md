@@ -48,7 +48,7 @@ Or on its own: `store.add_memories(messages=[...], user_id="alice")`,
 |---|---|---|
 | `api_key` | `RECALLIC_API_KEY` | A Haystack `Secret`. Role `service`; `delete_all_memories` needs role `admin`. |
 | `agent_id` | `haystack` | Recallic agent id; each agent reads back what it wrote. Can also be passed per call. |
-| `mode` | server's `recall.mode` | `cautious` checks every answer twice; `helpful` answers more counting, ordering and "how long between" questions and adds a worked-out result first. |
+| `mode` | server's `recall.mode` | `cautious` reads with a stricter reader and declines more (more "I don't know"); `helpful` answers more counting, ordering and "how long between" questions and adds a worked-out result first. |
 | `store_roles` | `("user",)` | Which message roles are stored. The default stores what users said, not the model's replies. |
 
 Notes:

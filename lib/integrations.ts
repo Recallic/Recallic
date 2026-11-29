@@ -43,7 +43,7 @@ https://github.com/Recallic/Recallic/blob/main/integrations/open-webui/recallic_
             "Each user's memories stay apart; if Recallic is down, the chat carries on without memory.",
         ],
         settings: [
-            ["mode", "balanced", "cautious checks every answer twice; helpful answers more counting, ordering and time questions"],
+            ["mode", "balanced", "cautious reads with a stricter reader and declines more; helpful answers more counting, ordering and time questions"],
             ["limit", "5", "memories given to the model per turn"],
             ["store_assistant_replies", "off", "also store the model's replies (off: memories are what the user said)"],
             ["tell_model_on_decline", "on", "when nothing answers, tell the model not to guess"],
@@ -78,7 +78,7 @@ await agent.run("Which city did I move to?", memory=later)   # "You moved to Pun
             "Recalls on the user's latest message, across sessions and agents, and adds it to the agent's context.",
             "When nothing answers, the agent is told there is no record instead of being handed near-misses.",
             "Stores new user messages every turn, not only when they fall out of short-term memory.",
-            "Tested with a real FunctionAgent: a new session answered from memory and declined a question never asked.",
+            "Tested with a real LlamaIndex chat engine: a new session answered from memory and declined a question never asked.",
         ],
         settings: [
             ["user_id", "none", "whose memory this is (needed with a service key)"],

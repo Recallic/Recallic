@@ -102,7 +102,7 @@ function stagePanel(stages: Stage[], timings?: Record<string, number>) {
                 <div key={active} className="swap-in flex-1">
                     <p className="mt-6 type-title">{s.title}</p>
                     {t !== undefined && <p className="mt-1 text-[15px] text-ink-2"><CountUp value={ms(t, 2)} duration={0.6} /> on average</p>}
-                    <pre className="mt-6 text-[13px] leading-relaxed bg-code rounded-[14px] p-4 whitespace-pre-wrap break-words">{s.code}</pre>
+                    <pre className="mt-6 text-[13px] leading-relaxed bg-code rounded-[14px] p-4 whitespace-pre-wrap [overflow-wrap:anywhere]">{s.code}</pre>
                 </div>
                 <div className="mt-6 flex gap-1.5" aria-hidden="true">
                     {stages.map((_, i) => <span key={i} className={`h-1 flex-1 rounded-full transition-colors duration-500 ${i <= active ? "bg-cta" : "bg-white/15"}`} />)}

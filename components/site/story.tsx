@@ -153,7 +153,7 @@ export function MemoryStory({ query, status, memories }: { query: string; status
                         <p className="type-eyebrow mb-3 text-accent">One real run</p>
                         <ol className="space-y-5 md:space-y-7">
                             {steps.map((s, i) => (
-                                <li key={s.t} className="transition-opacity duration-500" style={{ opacity: i === step ? 1 : 0.28 }}>
+                                <li key={s.t} className={`transition-opacity duration-500 ${i === step ? "" : "hidden md:block"}`} style={{ opacity: i === step ? 1 : 0.28 }}>
                                     <p className="type-title">{s.t}</p>
                                     <p className={`mt-1 text-[15px] md:text-[17px] text-ink-2 ${i === step ? "" : "hidden md:block"}`}>{s.d}</p>
                                 </li>
@@ -164,7 +164,7 @@ export function MemoryStory({ query, status, memories }: { query: string; status
                         </div>
                     </div>
 
-                    <div className="relative h-[52vh] md:h-[min(68vh,560px)] rounded-[28px] bg-card">
+                    <div className="relative h-[40vh] md:h-[min(68vh,560px)] rounded-[28px] bg-card">
                         <svg className="absolute inset-0 h-full w-full" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
                             {mems.map((m, i) => {
                                 const isTop = i === top;
@@ -272,7 +272,7 @@ export function PinnedSteps({ eyebrow, title, steps, visual, vhPerStep = 70, ton
                         {title && <h2 className="type-headline mb-6 md:mb-8">{title}</h2>}
                         <ol className="space-y-2.5 md:space-y-3">
                             {steps.map((s, i) => (
-                                <li key={s.title} className="transition-all duration-500" style={{ opacity: i === active ? 1 : i < active ? 0.42 : 0.24 }}>
+                                <li key={s.title} className={`transition-all duration-500 ${i === active ? "" : "hidden md:block"}`} style={{ opacity: i === active ? 1 : i < active ? 0.42 : 0.24 }}>
                                     <p className={`font-semibold tracking-tight transition-all duration-500 ${i === active ? "text-[21px] md:text-[24px]" : "text-[16px] md:text-[17px]"}`}>
                                         <span className="mr-3 text-[13px] font-normal tabular-nums text-ink-3">{String(i + 1).padStart(2, "0")}</span>{s.title}
                                     </p>
@@ -353,7 +353,7 @@ export function TypeCode({ code, label }: { code: string; label?: string }) {
     return (
         <div className="tone-navy rounded-[20px] bg-code overflow-hidden border border-white/10">
             {label && <div className="px-5 py-3 border-b border-white/10 type-caption text-night-ink-2">{label}</div>}
-            <pre ref={ref} className="p-5 text-[13px] leading-relaxed whitespace-pre-wrap break-words">
+            <pre ref={ref} className="p-5 text-[13px] leading-relaxed whitespace-pre-wrap [overflow-wrap:anywhere]">
                 <code>
                     {lines.map((l, i) => (
                         <span key={i} className="block transition-opacity duration-300" style={{ opacity: i < visible ? 1 : 0 }}>

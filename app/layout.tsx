@@ -3,7 +3,7 @@ import "./globals.css";
 import Analytics from "./analytics";
 
 const DESCRIPTION =
-  "Persistent, explainable memory for AI agents. Stores what users tell any agent, recalls it by meaning, keeps facts current, and declines when nothing answers. No LLM in the loop.";
+  "Persistent, explainable memory for AI agents, and a self-hosted alternative to Mem0, Zep and Letta. Stores what users tell any agent, recalls it by meaning, keeps facts current, and declines when nothing answers. No LLM in the loop.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.recallic.com"),

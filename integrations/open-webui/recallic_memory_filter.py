@@ -59,7 +59,7 @@ class Filter:
         api_key: str = Field(default="", description="A Recallic key with role 'service': python -m backend.tools.keys create --user open-webui --role service")
         agent_id: str = Field(default="open-webui", description="Recallic agent id for memories written and read here.")
         mode: Literal["cautious", "balanced", "helpful"] = Field(
-            default="balanced", description="How readily recall answers: cautious checks every answer twice; helpful answers more counting, ordering and time questions.")
+            default="balanced", description="How readily recall answers: cautious reads with a stricter reader and declines more; helpful answers more counting, ordering and time questions.")
         limit: int = Field(default=5, ge=1, le=20, description="Memories given to the model per turn.")
         store_user_messages: bool = Field(default=True, description="Store each new user message in Recallic.")
         store_assistant_replies: bool = Field(default=False, description="Also store the model's replies (off: memories are what the user said).")

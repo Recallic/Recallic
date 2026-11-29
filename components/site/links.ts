@@ -6,7 +6,6 @@ export const NAV_LINKS = [
     { href: "/benchmark", label: "Benchmarks" },
     { href: "/sdk", label: "Developers" },
     { href: "/integrations", label: "Integrations" },
-    { href: "/pricing", label: "Pro & Cloud" },
     { href: "/roadmap", label: "Roadmap" },
     { href: "/observability", label: "Dashboard" },
 ];

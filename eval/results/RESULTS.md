@@ -1,6 +1,6 @@
 # Measured results
 
-Generated 2026-11-29 13:59 UTC from commit `4418788f + uncommitted changes` on Apple M4 (Darwin). Regenerate with the commands in `eval/README.md`.
+Generated 2026-11-29 19:15 UTC from commit `befd1162` on Apple M4 (Darwin). Regenerate with the commands in `eval/README.md`.
 
 ## Memory pipeline (eval harness)
 

@@ -11,7 +11,7 @@ import { largestClustered, ms, pct, results } from "@/lib/results";
 const LAYERS = [
     {
         name: "Memory logic", lang: "Python",
-        summary: "Store and recall pipelines built from rules, embeddings and small fitted models. No LLM anywhere in the loop: the only neural models are small encoders that score text (embeddings, the answer check, the deep-recall re-ranker), run locally on CPU.",
+        summary: "Store and recall pipelines built from rules, embeddings and small fitted models. No LLM anywhere in the loop: the only neural models are small encoders that score text (embeddings, the answer readers, and the optional re-ranker and entailment checks), run locally on CPU.",
         parts: [
             ["RecallEngine", "Full-text, entity and vector candidates, ranked by a learned logistic model, then answer-checked."],
             ["TruthEngine", "One current value per fact: newer values supersede, “X is not V” removes V only."],
@@ -44,7 +44,7 @@ const LAYERS = [
 ];
 
 const STACK = [
-    ["Python 3.11", "FastAPI, Pydantic, NumPy; optional sentence-transformers and a QA reader"],
+    ["Python 3.11+", "FastAPI, Pydantic, NumPy; optional sentence-transformers and a QA reader"],
     ["C++17", "Own HNSW implementation, NEON / AVX2 intrinsics, cpp-httplib, nlohmann-json"],
     ["SQLite", "WAL mode, FTS5 full-text search, JSON1"],
     ["Next.js", "This site — static export, every number read from the evaluation output"],

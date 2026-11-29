@@ -45,7 +45,7 @@ The reply should mention Pune, with the memory shown as a source.
 
 | Valve | Default | What it does |
 |---|---|---|
-| `mode` | `balanced` | How readily recall answers: `cautious` checks every answer twice (more "I don't know"), `helpful` answers more counting, ordering and "how long between" questions and adds the worked-out result. |
+| `mode` | `balanced` | How readily recall answers: `cautious` reads with a stricter reader and declines more (more "I don't know"), `helpful` answers more counting, ordering and "how long between" questions and adds the worked-out result. |
 | `limit` | 5 | Memories given to the model per message. |
 | `store_user_messages` | on | Store what users say. |
 | `store_assistant_replies` | off | Also store the model's replies. Off by default: memories are what the user said, not what a model guessed. |

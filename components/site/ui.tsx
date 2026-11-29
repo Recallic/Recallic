@@ -80,15 +80,32 @@ export function CodeBlock({ code, label }: { code: string; label?: string }) {
                     {copied ? "Copied" : "Copy"}
                 </button>
             </div>
-            <pre className="p-5 text-[13px] leading-relaxed whitespace-pre-wrap break-words"><code>{code}</code></pre>
+            <pre className="p-5 text-[13px] leading-relaxed whitespace-pre-wrap [overflow-wrap:anywhere]"><code>{code}</code></pre>
         </div>
     );
 }
 
-/** Minimal data table in the site's typographic style. */
+/** Minimal data table in the site's typographic style. On phones each row becomes a card ("column: value" lines),
+ *  so nothing has to be scrolled sideways; from the md breakpoint up it is a normal table. */
 export function DataTable({ head, rows, dark = false }: { head: string[]; rows: (React.ReactNode)[][]; dark?: boolean }) {
     return (
-        <div className={`overflow-x-auto rounded-[20px] card-edge`}>
+        <>
+        <div className="md:hidden space-y-3">
+            {rows.map((r, i) => (
+                <div key={i} className="rounded-[20px] card-edge px-5 py-4 text-[14px]">
+                    <div className="font-medium text-ink [overflow-wrap:anywhere]">{r[0]}</div>
+                    <dl className="mt-2 space-y-1">
+                        {r.slice(1).map((c, j) => (
+                            <div key={j} className="flex gap-3">
+                                <dt className={`shrink-0 max-w-[45%] ${dark ? "text-night-ink-2" : "text-ink-2"}`}>{head[j + 1] || ""}</dt>
+                                <dd className="ml-auto text-right tabular-nums [overflow-wrap:anywhere]">{c}</dd>
+                            </div>
+                        ))}
+                    </dl>
+                </div>
+            ))}
+        </div>
+        <div className={`hidden md:block overflow-x-auto rounded-[20px] card-edge`}>
             <table className="w-full text-[14px]">
                 <thead>
                     <tr className={dark ? "text-night-ink-2" : "text-ink-2"}>
@@ -104,5 +121,6 @@ export function DataTable({ head, rows, dark = false }: { head: string[]; rows: 
                 </tbody>
             </table>
         </div>
+        </>
     );
 }

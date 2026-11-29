@@ -48,7 +48,7 @@ await memory.add_session_to_memory(session)
 
 | Argument | Default | What it does |
 |---|---|---|
-| `mode` | server's `recall.mode` | How readily search answers: `cautious` checks every answer twice; `helpful` answers more counting, ordering and "how long between" questions and adds a worked-out result as the first memory. |
+| `mode` | server's `recall.mode` | How readily search answers: `cautious` reads with a stricter reader and declines more (more "I don't know"); `helpful` answers more counting, ordering and "how long between" questions and adds a worked-out result as the first memory. |
 | `limit` | 10 | Memories per search. |
 | `store_authors` | `("user",)` | Which event authors are stored. The default stores what users said; `None` stores every author, including the agent's replies. |
 

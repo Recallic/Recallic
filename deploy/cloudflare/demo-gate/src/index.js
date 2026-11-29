@@ -109,7 +109,7 @@ async function human(env, turnstile, ip) {
 }
 
 /**
- * Pro / Cloud waitlist (https://www.recallic.com/pricing). One entry per plan and email, kept in the Redis hash
+ * Pro / Cloud waitlist (https://www.recallic.com/#pricing). One entry per plan and email, kept in the Redis hash
  * "waitlist" (field "<plan>:<email>", value JSON: plan, email, team size, what they would pay per month, use case,
  * country from Cloudflare, first and last signup time). No IP is stored. Signing up again updates the answers.
  * Read with scripts/waitlist.py; an entry is deleted with `python3 scripts/waitlist.py --delete <email>`.

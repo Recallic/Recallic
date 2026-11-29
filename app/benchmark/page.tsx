@@ -56,8 +56,9 @@ export default function BenchmarkPage() {
                         <Eyebrow>Fresh, held-out test</Eyebrow>
                         <Headline>LongMemEval.</Headline>
                         <Lede className="mt-5">
-                            {longMemEval.questions} questions over {longMemEval.turns.toLocaleString()} chat turns. Never used to fit or choose
-                            anything; each run uses a configuration fixed beforehand (earlier runs stay in the repository). Scored on whether
+                            {longMemEval.questions} questions over {longMemEval.turns.toLocaleString()} chat turns. Never used to fit any model or
+                            threshold; it has been run several times as Recallic changed (every run stays in the repository), so read it as
+                            lightly used rather than unseen. Scored on whether
                             the turns containing the answer are retrieved — no LLM judge.
                         </Lede>
                     </Reveal>
@@ -65,7 +66,7 @@ export default function BenchmarkPage() {
                         <Reveal from="left"><Tile><Stat value={<CountUp value={pct(longMemEval.systems.recallix_ranked?.overall?.["recall@10"], 1)} />} label="evidence recall@10, Recallic ranking"
                             sub={`Vector search ${pct(longMemEval.systems.dense?.overall?.["recall@10"], 1)} · BM25 ${pct(longMemEval.systems.bm25?.overall?.["recall@10"], 1)} · served after the answer check ${pct(longMemEval.systems.recallix?.overall?.["recall@10"], 1)}`} /></Tile></Reveal>
                         <Reveal from="right" delay={0.08}><Tile><Stat value={<CountUp value={pct(longMemEval.abstention.unanswerable_declined)} />} label="of unanswerable questions declined"
-                            sub={`Wrongly declined ${pct(longMemEval.abstention.answerable_wrongly_declined, 1)} of ${longMemEval.abstention.n_answerable} answerable questions. The answer check separates the two well (AUC ${longMemEval.abstention.auc_answer_margin?.toFixed(2) ?? "—"}), but its threshold was set on LoCoMo and declines too often here; it needs calibrating per deployment.`} /></Tile></Reveal>
+                            sub={`Wrongly declined ${pct(longMemEval.abstention.answerable_wrongly_declined, 1)} of ${longMemEval.abstention.n_answerable} answerable questions. The answer check separates the two well (AUC ${longMemEval.abstention.auc_answer_margin?.toFixed(2) ?? "—"}), but its threshold was chosen on development data for 5% wrong refusals and declines about twice that on held-out data (here and on LoCoMo test); it needs calibrating per deployment.`} /></Tile></Reveal>
                     </div>
                     <Reveal className="mt-8">
                         <DataTable head={["System", "recall@5", "recall@10", "hit@10"]}

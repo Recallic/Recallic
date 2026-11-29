@@ -85,7 +85,7 @@ const BEYOND = [
     },
     {
         title: "Move your memory",
-        text: "Export everything in an open format, or bring memories with you from a Mem0 export or a plain list. Imports keep their original timestamps.",
+        text: "Export everything in an open format, or bring memories with you from a Mem0 export or a plain list from any other tool. Imports keep their original timestamps.",
         label: "Python",
         code: `# export everything in the open "recallic-memory" format
 data = mem.export()
@@ -278,7 +278,7 @@ export default function DevelopersPage() {
                             <div className="rounded-[28px] card-edge p-7 h-full">
                                 <p className="text-[13px] text-ink-3 mb-1">Step {i + 1}</p>
                                 <h3 className="type-title mb-4">{s.t}</h3>
-                                <pre className="tone-navy text-[12.5px] bg-code rounded-[14px] p-4 whitespace-pre-wrap break-words">{s.c}</pre>
+                                <pre className="tone-navy text-[12.5px] bg-code rounded-[14px] p-4 whitespace-pre-wrap [overflow-wrap:anywhere]">{s.c}</pre>
                             </div>
                         </Reveal>
                     ))}

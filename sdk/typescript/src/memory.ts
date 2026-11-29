@@ -40,7 +40,7 @@ export interface RecallOptions {
      */
     keepOnDecline?: boolean;
     /**
-     * How readily recall answers: "cautious" verifies every answer (more "I don't know", fewer wrong answers),
+     * How readily recall answers: "cautious" reads with a stricter reader (more "I don't know", fewer wrong answers to trick questions),
      * "balanced" is the default, "helpful" answers more counting / ordering / time questions (fewer refusals).
      * Default: server setting (recall.mode).
      */

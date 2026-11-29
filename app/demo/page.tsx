@@ -54,7 +54,7 @@ const STATUS: Record<Server, string> = {
     checking: "Getting the demo ready…",
     tick: "One quick check: tick the box below.",
     slow: "This is taking longer than usual.",
-    waking: "Waking the demo server, about 20 seconds…",
+    waking: "Waking the demo server, up to about a minute…",
     ready: "Ready. Try it below.",
     down: "The demo is not answering right now. Please try again in a few minutes.",
 };

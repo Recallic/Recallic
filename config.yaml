@@ -128,9 +128,9 @@ memory:
 recall:
   # How readily recall answers (backend/brain/features/modes.py); also per request ("mode" in /memory/recall).
   #   balanced  default: the answer check as configured.
-  #   cautious  also verify every answer with answer_check.verify. LoCoMo test (held out): trick questions declined
-  #             66 -> 122 of 209, real questions wrongly declined 70 -> 224 of 772; LongMemEval_S 16 -> 20 of 30
-  #             and 78 -> 115 of 470. For high-stakes use where "I don't know" is far better than a wrong answer.
+  #   cautious  read with Recallic's own reader at a stricter cut-off (recall.answer_check.cautious below); declines far
+  #             more trick questions and refuses more real ones. Measured in eval/results/cautious_reader and modes.py.
+  #             For high-stakes use where "I don't know" is far better than a wrong answer. Not safer on fact updates.
   #   helpful   also rescue declined counting / ordering / time questions (aggregation_check, rescue). LongMemEval_S
   #             wrongly declined 78 -> 55 of 470, unanswerable declined 16 -> 17 of 30; LoCoMo dev 60 -> 56 of 760.
   mode: balanced
