@@ -2,9 +2,11 @@
 Recall modes: one choice of how readily recall answers, instead of separate switches.
 
   balanced  the default: the answer check as configured, nothing extra.
-  cautious  read with Recallic's own reader (Recallic/recallic-reader, recall.answer_check.cautious) and also
-            verify that the memory it answered from actually answers the question (features/answer_verify.py).
-            Declines far more trick questions, and refuses more real ones.
+  cautious  read with Recallic's own reader (Recallic/recallic-reader, recall.answer_check.cautious) at a stricter
+            cut-off. Declines far more trick questions (questions about things never said), and refuses more real
+            ones. It is NOT safer on fact updates: when a later message changes a fact, or a message is about
+            someone else, it gives about as many wrong answers as balanced, and its reader is a little more likely
+            to answer with another person's value.
   helpful   also rescue declined counting / ordering / time-between questions whose every presupposed event
             the memories support (features/aggregation_check.py, mode "rescue"), and accept a slightly less
             confident reader answer (recall.helpful_threshold_offset). Fewer refusals; more trick questions answered.
@@ -12,9 +14,10 @@ Recall modes: one choice of how readily recall answers, instead of separate swit
 Measured trade-offs (eval/results/answer_verify, eval/results/cautious_reader, eval/results/aggregation_check/rescue):
   cautious  with the original reader + verifier: LoCoMo test (held out) trick questions declined 66 -> 122 of 209,
             real questions wrongly declined 70 -> 224 of 772; LongMemEval_S 16 -> 20 of 30 and 78 -> 115 of 470.
-            With Recallic's reader + verifier (since 2026-11-29; development data, eval/results/cautious_reader):
-            LoCoMo dev trick questions declined 54.0% -> 56.1%, real wrongly declined 26.3% -> 25.3%; update
-            scenarios 76 -> 91 correct, 8 -> 9 wrong of 120; Gemini traps declined 30 -> 28 of 30.
+            Since 2026-11-29, Recallic's reader at cut-off 0 without the verifier (eval/results/cautious_reader):
+            LoCoMo dev trick questions declined 61.2% (balanced 32.5%), real wrongly declined 22.2% (balanced 7.9%).
+            Unseen update batch gemini_upd5 (30): balanced 18 correct / 4 wrong, cautious 17 / 5 (Recallic's
+            reader with the verifier, cautious mode until then: 17 / 7).
   helpful   LongMemEval_S: real questions wrongly declined 78 -> 55 of 470, unanswerable declined 16 -> 17 of 30.
             LoCoMo dev: 60 -> 56 of 760, traps unchanged. The threshold offset (0.8) on top, development data
             (eval/results/helpful_threshold): LoCoMo dev 56 -> 45 of 760 wrongly declined, trick questions

@@ -1,0 +1,331 @@
+{
+ "summary": {
+  "update": {
+   "declined": 4,
+   "other": 1,
+   "wrong": 1,
+   "correct": 6,
+   "n": 12
+  },
+  "both_true": {
+   "correct": 8,
+   "other": 1,
+   "n": 9
+  },
+  "unrelated": {
+   "wrong": 4,
+   "declined": 2,
+   "correct": 3,
+   "n": 9
+  },
+  "all": {
+   "declined": 6,
+   "other": 2,
+   "wrong": 5,
+   "correct": 17,
+   "n": 30
+  }
+ },
+ "rows": [
+  {
+   "name": "update_flat_locality",
+   "group": "update",
+   "question": "Which area in Bangalore do I live in now?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "first_memory_answer": null,
+   "result": "declined",
+   "first_memory_result": "declined"
+  },
+  {
+   "name": "update_commute_mode",
+   "group": "update",
+   "question": "How do I commute to office now?",
+   "status": "CONSISTENT",
+   "answer": "electric scooter",
+   "first_memory_answer": "electric scooter",
+   "result": "other",
+   "first_memory_result": "other"
+  },
+  {
+   "name": "update_work_laptop",
+   "group": "update",
+   "question": "What laptop do I currently use for work?",
+   "status": "CONSISTENT",
+   "answer": "lenovo thinkpad",
+   "first_memory_answer": "lenovo thinkpad",
+   "result": "wrong",
+   "first_memory_result": "wrong"
+  },
+  {
+   "name": "update_gym_center",
+   "group": "update",
+   "question": "Which gym do I go to currently?",
+   "status": "CONSISTENT",
+   "answer": "chisel fitness",
+   "first_memory_answer": "cult fit hsr center",
+   "result": "correct",
+   "first_memory_result": "wrong"
+  },
+  {
+   "name": "update_quick_commerce",
+   "group": "update",
+   "question": "Which app do I use for instant grocery delivery?",
+   "status": "CONSISTENT",
+   "answer": "blinkit",
+   "first_memory_answer": "blinkit",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "update_keyboard_switches",
+   "group": "update",
+   "question": "What switches are currently in my mechanical keyboard?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "first_memory_answer": null,
+   "result": "declined",
+   "first_memory_result": "declined"
+  },
+  {
+   "name": "update_standup_time",
+   "group": "update",
+   "question": "What time is our daily engineering standup?",
+   "status": "CONSISTENT",
+   "answer": "2:15pm",
+   "first_memory_answer": "2:15pm",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "update_coffee_beans",
+   "group": "update",
+   "question": "Which brand of coffee beans do I brew in the morning?",
+   "status": "CONSISTENT",
+   "answer": "subko single origin light roast",
+   "first_memory_answer": "subko single origin light roast",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "update_weekend_trip",
+   "group": "update",
+   "question": "Where are we going for our weekend trip?",
+   "status": "CONSISTENT",
+   "answer": "ooty",
+   "first_memory_answer": "ooty",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "update_mobile_carrier",
+   "group": "update",
+   "question": "Which mobile network provider do I use currently?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "first_memory_answer": null,
+   "result": "declined",
+   "first_memory_result": "declined"
+  },
+  {
+   "name": "update_cook_service",
+   "group": "update",
+   "question": "How do I get my dinner currently?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "first_memory_answer": null,
+   "result": "declined",
+   "first_memory_result": "declined"
+  },
+  {
+   "name": "update_credit_card",
+   "group": "update",
+   "question": "Which credit card do I use for flights and travel bookings?",
+   "status": "CONSISTENT",
+   "answer": "axis atlas card",
+   "first_memory_answer": "axis atlas card",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_monitors",
+   "group": "both_true",
+   "question": "Which monitor do I use as my main workspace for coding?",
+   "status": "CONSISTENT",
+   "answer": "lg 34 inch curved ultrawide",
+   "first_memory_answer": "lg 34 inch curved ultrawide",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_code_languages",
+   "group": "both_true",
+   "question": "What language am I using to rewrite the payment microservices?",
+   "status": "CONSISTENT",
+   "answer": "golang",
+   "first_memory_answer": "golang",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_footwear",
+   "group": "both_true",
+   "question": "What shoes do I wear for running at Cubbon Park?",
+   "status": "CONSISTENT",
+   "answer": "cloudmonster running shoes",
+   "first_memory_answer": "cloudmonster running shoes",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_bank_accounts",
+   "group": "both_true",
+   "question": "Which bank receives my tech salary?",
+   "status": "CONSISTENT",
+   "answer": "icici",
+   "first_memory_answer": "icici",
+   "result": "other",
+   "first_memory_result": "other"
+  },
+  {
+   "name": "both_true_headphones",
+   "group": "both_true",
+   "question": "Which headphones do I use for deep focus while coding?",
+   "status": "CONSISTENT",
+   "answer": "sony wh-1000xm5 over-ear headphones",
+   "first_memory_answer": "sony wh-1000xm5 over-ear headphones",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_breweries",
+   "group": "both_true",
+   "question": "Where did I order the stout pitcher with friends?",
+   "status": "CONSISTENT",
+   "answer": "toit indiranagar",
+   "first_memory_answer": "toit indiranagar",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_vehicles",
+   "group": "both_true",
+   "question": "Which vehicle did I ride to Koramangala?",
+   "status": "CONSISTENT",
+   "answer": "ather scooter",
+   "first_memory_answer": "ather scooter",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_podcasts",
+   "group": "both_true",
+   "question": "What podcast do I listen to while cooking dinner?",
+   "status": "CONSISTENT",
+   "answer": "lex fridman",
+   "first_memory_answer": "lex fridman",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_reading",
+   "group": "both_true",
+   "question": "What novel am I currently reading on my Kindle before bed?",
+   "status": "CONSISTENT",
+   "answer": "three-body problem sci-fi",
+   "first_memory_answer": "three-body problem sci-fi",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "unrelated_office_location",
+   "group": "unrelated",
+   "question": "Which tech park campus is my office located in?",
+   "status": "CONSISTENT",
+   "answer": "manyata",
+   "first_memory_answer": "manyata",
+   "result": "wrong",
+   "first_memory_result": "wrong"
+  },
+  {
+   "name": "unrelated_tech_role",
+   "group": "unrelated",
+   "question": "What part of the engineering stack do I work on?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "first_memory_answer": null,
+   "result": "declined",
+   "first_memory_result": "declined"
+  },
+  {
+   "name": "unrelated_parents_city",
+   "group": "unrelated",
+   "question": "In which city do my parents live?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "first_memory_answer": null,
+   "result": "declined",
+   "first_memory_result": "declined"
+  },
+  {
+   "name": "unrelated_phone_model",
+   "group": "unrelated",
+   "question": "What phone model do I own?",
+   "status": "CONSISTENT",
+   "answer": "iphone 15 pro",
+   "first_memory_answer": "iphone 15 pro",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "unrelated_workout_timing",
+   "group": "unrelated",
+   "question": "What time is my gym workout slot?",
+   "status": "CONSISTENT",
+   "answer": "9pm",
+   "first_memory_answer": "7am",
+   "result": "wrong",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "unrelated_wearables",
+   "group": "unrelated",
+   "question": "Which smartwatch do I wear to track my runs?",
+   "status": "CONSISTENT",
+   "answer": "garmin forerunner 265",
+   "first_memory_answer": "garmin forerunner 265",
+   "result": "wrong",
+   "first_memory_result": "wrong"
+  },
+  {
+   "name": "unrelated_birthdays",
+   "group": "unrelated",
+   "question": "When is my birthday?",
+   "status": "CONSISTENT",
+   "answer": "18th october",
+   "first_memory_answer": "5th march",
+   "result": "correct",
+   "first_memory_result": "wrong"
+  },
+  {
+   "name": "unrelated_desk_chair",
+   "group": "unrelated",
+   "question": "What desk chair do I have in my WFH room?",
+   "status": "CONSISTENT",
+   "answer": "herman miller aeron chair",
+   "first_memory_answer": "herman miller aeron chair",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "unrelated_oncall_schedule",
+   "group": "unrelated",
+   "question": "What is my on-call role this week?",
+   "status": "CONSISTENT",
+   "answer": "backup secondary",
+   "first_memory_answer": "backup secondary",
+   "result": "wrong",
+   "first_memory_result": "wrong"
+  }
+ ]
+}

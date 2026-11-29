@@ -416,6 +416,45 @@ _NOT_A_PERSON = {"i", "it", "this", "that", "there", "what", "which", "who", "we
                  "life", "the", "a", "an", "someone", "somebody"}
 
 
+# "neha works out of manyata tech park", "vikram only goes for 9pm workouts", "aditya is backup on-call": a clause whose
+# subject is a person's name. Texting names are lowercase, so a name is told from a common word by the reader's own
+# vocabulary: common English words are single tokens of RoBERTa's vocabulary ("office", "trainer"), most names are not
+# ("neha", "vikram"). Only for first-person questions, and never for a clause that mentions the user (I / my / our),
+# nor one whose subject word the question uses ("standup is at 10am" for "What time is our standup?").
+# Found on unseen Gemini batches 4-5: "Which smartwatch do I wear?" answered with sameer's garmin.
+_NAMED_VERB = re.compile(r"^([a-z][a-z'’-]{1,})\s+(?:(?:only|also|just|always|never|usually|still|now|even)\s+)?"
+                         r"(?:is|was|has|had|got|gets|bought|took|went|joined|started|switched|moved|uses|used|"
+                         r"[a-z]{2,}[^s\W]s)\b", re.I)
+_USER_WORDS = re.compile(r"\b(?:i|my|me|mine|i'm|i've|im|ive|we|our|ours)\b", re.I)
+_VOCAB = None
+
+
+def _common_word(w):
+    """True when w is a single whole-word token of the reader's vocabulary (an everyday word, not a name)."""
+    global _VOCAB
+    if _VOCAB is None:
+        try:
+            from transformers import AutoTokenizer
+            model = (settings.get("recall.answer_check", {}) or {}).get("model") or "deepset/roberta-base-squad2"
+            _VOCAB = AutoTokenizer.from_pretrained(model).get_vocab()
+        except Exception:  # no tokenizer available: treat every word as common (the rule never fires)
+            _VOCAB = {}
+    return not _VOCAB or ("Ġ" + w.lower()) in _VOCAB or w.lower() in _VOCAB
+
+
+def _named_subject(clause, body, q_words):
+    """The name in "neha works out of manyata" when it is the clause's subject and not the user's own clause."""
+    if _USER_WORDS.search(clause):
+        return None
+    m = _NAMED_VERB.match(body)
+    if not m:
+        return None
+    w = m.group(1).lower()
+    if w in _NOT_A_PERSON or w in q_words or _rel(w) in _RELATIONS or _common_word(w):
+        return None
+    return w
+
+
 def _rel(w):
     w = w.lower().rstrip("'’s") if w.lower().endswith(("'s", "’s")) else w.lower()
     return _SAME.get(w, w)
@@ -436,6 +475,7 @@ def without_other_people(context, question):
     if not cfg.get("enabled", True) or not context:
         return context
     q_words = {_rel(w) for w in _WORD.findall(str(question).lower())}
+    first_person_q = bool(_FIRST_PERSON.search(str(question)))
     parts, last, kept, dropped, prev_other = [], 0, [], False, False
     for m in _CLAUSE.finditer(context):
         parts.append((context[last:m.start()], context[m.start():m.end()]))
@@ -460,6 +500,8 @@ def without_other_people(context, question):
               and not _ADVICE_TO_ME.search(body)):  # "the doctor told me to take vitamin d" is about the user
             other = t.group(1) not in q_words  # "rahul keeps telling me ..." unless the question is about rahul
             rel = rel if not other else t.group(1)  # so a following "he goes there" continues it
+        elif first_person_q and cfg.get("named_subjects", True) and (named := _named_subject(clause, body, q_words)):
+            other, rel = True, named  # "sameer wears garmin forerunner 265" for "Which smartwatch do I wear?"
         prev_other = other if (rel is not None or other) else False
         if other:
             dropped = True

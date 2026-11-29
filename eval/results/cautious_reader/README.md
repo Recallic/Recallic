@@ -36,3 +36,20 @@ At 0, against the current cautious mode: the same 9 wrong update answers, one mo
 (29 vs 28 of 30), 5 points more LoCoMo trick questions declined while refusing fewer real LoCoMo questions, and a
 higher F1; it refuses more on the texting data (updates 17 vs 13 declined, Gemini false declines 0.133 vs 0.107).
 No second model per recall. Not applied; the cut-off is chosen on these sets, so it needs an unseen batch (gemini_upd5).
+
+## Unseen batch gemini_upd5 (scored once, 2026-11-29) and the switch
+
+`eval/updates_eval.py --data eval/data/fresh/updates/gemini_upd5.jsonl` (eval/results/update_set_fresh/upd5/):
+
+| | correct | wrong | declined | other |
+|---|---|---|---|---|
+| balanced (original reader) | 18 | 4 | 7 | 1 |
+| cautious, Recallic reader + verifier @ -2.721 | 17 | 7 | 4 | 2 |
+| **cautious, Recallic reader @ 0, no verifier** | 17 | 5 | 6 | 2 |
+
+The candidate beats the cautious mode it replaces (2 fewer wrong: it declines "gateron red" and "airtel 5g", which
+the other answered with the outdated value), so cautious mode switched to it (`threshold: 0.0`, `verify: false`).
+It is not safer than balanced on update scenarios: Recallic's reader answered "lenovo thinkpad" (outdated laptop)
+and "garmin forerunner 265" (Sameer's watch), which balanced got right; balanced answered the outdated gym. Three
+wrong answers are shared by every mode, all another person's value: "manyata" (Neha's office), "9pm" (Vikram's
+workout), "backup secondary" (Aditya's on-call). Attribution is the next fix for every mode.

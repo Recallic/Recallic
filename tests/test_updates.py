@@ -310,3 +310,27 @@ def test_someone_elses_thing_ended_values_and_stated_changes():
     assert asks_about_now("How much do we pay the cook per month?")
     assert states_change("issued revised circular postponing agm to 29th september", "When is our society AGM scheduled?")
     assert not states_change("I moved to Mumbai in March.", "Where do I work?")
+
+
+def _vocab_available():
+    from backend.brain.memory import updates
+    return bool(updates._common_word("office")) and not updates._common_word("vikram")
+
+
+def test_named_subject_clauses_are_someone_elses():
+    import pytest
+    from backend.brain.memory.updates import without_other_people
+    if not _vocab_available():
+        pytest.skip("needs the reader's tokenizer (downloaded on first use)")
+    # another person's value, lowercase name as subject: dropped for a question about the user
+    assert without_other_people("sameer wears garmin forerunner 265 to track his swim laps",
+                                "Which smartwatch do I wear to track my runs?") == ""
+    assert without_other_people("vikram only goes for late night 9pm workouts", "What time is my gym workout slot?") == ""
+    assert without_other_people("aditya is backup secondary on-call", "What is my on-call role this week?") == ""
+    # kept: the user's own clause, a clause about "our" thing, a subject the question names, a question about the person
+    assert without_other_people("charging my apple watch series 9", "Which smartwatch do I wear?") != ""
+    assert without_other_people("manager moved our daily standup to 2:15pm", "What time is our standup?") != ""
+    assert without_other_people("standup is at 10:30am on google meet", "What time is our standup?") != ""
+    assert without_other_people("neha works out of manyata tech park", "Where does neha work?") != ""
+    # third-person questions (LoCoMo style) are not touched
+    assert without_other_people("Melanie works at the bakery", "Where does Melanie work?") != ""

@@ -152,15 +152,15 @@ recall:
   answer_check:
     enabled: true
     model: "deepset/roberta-base-squad2"   # chosen on dev data (eval/run_eval.py --fit-answer-check); must match answer_check.default.json
-    # Cautious mode (recall.mode / per request) reads with Recallic's own reader instead: roberta-base-squad2 trained
-    # further on lowercased and single-sentence SQuAD 2.0 examples (training/reader). On LoCoMo test it declines
-    # 121/209 trick questions (this model 66) with higher answer F1, declining 114/778 real questions (this model 70):
-    # eval/results/reader_case_aug_v2.
+    # Cautious mode (recall.mode / per request) reads with Recallic's own reader (roberta-base-squad2 trained further
+    # on lowercased and single-sentence SQuAD 2.0 examples, training/reader) at a stricter cut-off, and does not run
+    # the verifier (it added nothing over the reader's margin): eval/results/cautious_reader. Much safer against
+    # trick questions; on fact-update scenarios it is not safer than balanced (see backend/brain/features/modes.py).
     cautious:
       model: "Recallic/recallic-reader"
       revision: "bf611f013e6ad0c83fd873b1735dfdc88ae9fd7d"   # pinned Hugging Face commit; change only after re-measuring
-      threshold: -2.721
-      verify: true           # cautious also runs the answer verifier (verify below); see eval/results/cautious_reader
+      threshold: 0.0
+      verify: false          # true: also run the answer verifier (verify below) in cautious mode
     max_length: 384
     stride: 128
     device: null           # null: a GPU if there is one (CUDA, then Apple), else the CPU; or "cpu" / "cuda" / "mps"
@@ -204,6 +204,8 @@ recall:
     # A memory entirely about someone else then cannot answer (memory/updates.py without_other_people).
     other_people:
       enabled: true
+      named_subjects: true   # also drop clauses whose subject is a lowercase name ("neha works out of manyata") for
+                             # first-person questions; eval/results/attribution
     # "Who said what": when a question names one of the speakers, a memory counts as answering
     # only if the reader finds the answer more strongly for that person than for every other
     # speaker (contrast > min_contrast). LoCoMo dev (999 questions): adversarial questions
