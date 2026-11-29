@@ -34,7 +34,7 @@ from backend.brain.features.answer_check import AnswerChecker
 assert ModelRouter().get_embedding("warm up"), "embedding model failed to load"
 AnswerChecker.from_config()
 from backend.brain.features import modes, answer_verify
-token = modes.use("cautious")  # cautious mode's reader and verifier
+token = modes.use("cautious")
 AnswerChecker.from_config(); answer_verify.AnswerVerifier.from_config()
 modes.reset(token)
 print("models baked into the image")
