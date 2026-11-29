@@ -67,7 +67,8 @@ DEFAULT_MODEL = _load_default()
 
 
 def model_path():
-    return get_db_path("backend/storage/ranker_model.json")
+    # RECALLIC_RANKER_MODEL: a ranker file for experiments (eval/ranker_variant.py); default: the deployment's fit
+    return os.environ.get("RECALLIC_RANKER_MODEL") or get_db_path("backend/storage/ranker_model.json")
 
 
 class Ranker:
