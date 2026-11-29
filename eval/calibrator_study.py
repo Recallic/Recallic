@@ -77,6 +77,26 @@ def signals(out, question):
     return f
 
 
+_VERIFIER = None
+
+
+def verify_signals(out, question):
+    """The answer verifier (cross-encoder/qnli-electra-base, as in cautious mode) on the memories the reader answered
+    from: its score for the memory the answer came from, and the best over the top 3 answered memories (logits)."""
+    global _VERIFIER
+    from backend.brain.features.answer_verify import AnswerVerifier, premise
+    from backend.brain.memory.recall_engine import reader_speaker
+    if _VERIFIER is None:
+        _VERIFIER = AnswerVerifier("cross-encoder/qnli-electra-base")
+    by_id = {c["id"]: c for c in out.get("_candidates") or []}
+    answered = [m for m in out.get("memories") or [] if m.get("answer") and m.get("answer_margin") is not None][:3]
+    if not answered:
+        return {"verify_answer_memory": -12.0, "verify_best_top3": -12.0}
+    prem = [premise(m.get("content", ""), reader_speaker(by_id.get(m["id"], m))) for m in answered]
+    z = [_logit(p) for p in _VERIFIER.scores(question, prem)]
+    return {"verify_answer_memory": max(z[0], -12.0), "verify_best_top3": max(max(z), -12.0)}
+
+
 def collect(locomo_path, ranker=None):
     os.environ["RECALLIC_CONFIG"] = open_config()
     if ranker:
@@ -104,7 +124,7 @@ def collect(locomo_path, ranker=None):
             rows.append({"group": f"dev:{sc.get('name', n)}", "question": q["q"], "label": label,
                          "kind": "trap" if exp is None else "answerable", "answer": ans or None, "gold": exp,
                          "correct": (0 if exp is None else (1 if ans and exp.lower() in ans else (0 if ans else None))),
-                         **signals(out, q["q"])})
+                         **signals(out, q["q"]), **verify_signals(out, q["q"])})
     for sample in locomo.split_samples(json.load(open(locomo_path)), "dev"):
         user, m2d = locomo.ingest(mm, sample)
         for qa in sample["qa"]:
@@ -122,7 +142,7 @@ def collect(locomo_path, ranker=None):
                          "category": str(qa.get("category")), "answer": answer, "gold": qa.get("answer"), "f1": f,
                          # right / wrong answer (LoCoMo token F1 against the gold answer); partial ones left out
                          "correct": 0 if trap else (1 if f >= 0.5 else (0 if answer and f == 0 else None)),
-                         **signals(out, qa["question"])})
+                         **signals(out, qa["question"]), **verify_signals(out, qa["question"])})
     return rows
 
 
@@ -226,6 +246,47 @@ def evaluate_correct(rows):
     return res
 
 
+def curve(rows, keeps=(0.95, 0.90, 0.85, 0.80)):
+    """
+    Right answers kept vs wrong answers declined for several decision rules, compared at exactly the same share of
+    right answers kept. Learned rules are scored out-of-fold (leave one conversation / scenario out); every rule's
+    threshold is then set on the pooled out-of-fold scores, so all rules get the same (slightly optimistic) choice.
+    """
+    from sklearn.linear_model import LogisticRegression
+    from sklearn.preprocessing import StandardScaler
+    lab = [r for r in rows if r.get("correct") is not None]
+    all_feats = [k for k in rows[0] if k not in NON_FEATURES]
+    no_verify = [k for k in all_feats if not k.startswith("verify_")]
+
+    def oof(feats):
+        out = {}
+        for g in sorted({r["group"] for r in lab}):
+            tr = [r for r in lab if r["group"] != g]
+            X = np.array([[r[k] for k in feats] for r in tr]); y = np.array([r["correct"] for r in tr])
+            sc = StandardScaler().fit(X)
+            clf = LogisticRegression(max_iter=2000, class_weight="balanced").fit(sc.transform(X), y)
+            for r in lab:
+                if r["group"] == g:
+                    out[id(r)] = float(clf.decision_function(sc.transform(np.array([[r[k] for k in feats]])))[0])
+        return out
+    rules = {"reader_margin": {id(r): r["counted_margin"] for r in lab},
+             "verifier_alone": {id(r): r["verify_answer_memory"] for r in lab},
+             "calibrator_without_verifier": oof(no_verify),
+             "calibrator_with_verifier": oof(all_feats)}
+    right = [r for r in lab if r["correct"] == 1]
+    traps = [r for r in lab if r["kind"] == "trap"]
+    wrong = [r for r in lab if r["correct"] == 0 and r["kind"] != "trap"]
+    res = {"n_right": len(right), "n_traps": len(traps), "n_wrong_answers": len(wrong), "rules": {}}
+    for name, sc in rules.items():
+        res["rules"][name] = {}
+        for keep in keeps:
+            t = np.sort([sc[id(r)] for r in right])[int((1 - keep) * len(right))]
+            res["rules"][name][f"keep_{int(keep * 100)}"] = {
+                "traps_declined": int(sum(sc[id(r)] < t for r in traps)),
+                "wrong_answers_declined": int(sum(sc[id(r)] < t for r in wrong))}
+    return res
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("locomo")
@@ -236,7 +297,7 @@ def main():
     args = ap.parse_args()
     out = pathlib.Path(args.out_dir)
     out.mkdir(parents=True, exist_ok=True)
-    tag = pathlib.Path(args.ranker).stem if args.ranker else "shipped"
+    tag = (pathlib.Path(args.ranker).stem if args.ranker else "shipped") + "_with_verifier"
     rows_file = out / f"rows_{tag}.json"
     if rows_file.exists():
         rows = json.loads(rows_file.read_text())
@@ -247,7 +308,7 @@ def main():
         drop = [k for k in rows[0] if k.startswith("wh_") or k == "question_words"]
         rows = [{k: v for k, v in r.items() if k not in drop} for r in rows]
         tag += "_no_question_features"
-    res = {"evidence_labels": evaluate(rows), "correctness_labels": evaluate_correct(rows)}
+    res = {"evidence_labels": evaluate(rows), "correctness_labels": evaluate_correct(rows), "equal_keep_curve": curve(rows)}
     (out / f"study_{tag}.json").write_text(json.dumps(res, indent=1))
     print(json.dumps(res, indent=1))
 

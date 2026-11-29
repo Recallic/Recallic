@@ -28,3 +28,27 @@ policy sits**: at 95% and 90% the reader margin alone declines more wrong answer
 which is cautious-mode territory. Not applied. The earlier "53% vs 42%" came from evidence labels, which reward
 answering from the marked message rather than answering correctly. Next: give it information the reader margin
 lacks (the NLI verifier's score for the answering memory, roadmap step 7) and test it as cautious mode's decision.
+
+## With the answer verifier as a signal (roadmap step 7)
+
+`eval/calibrator_study.py ... --no-question-features` now also scores the memories the reader answered from with
+the cautious-mode verifier (cross-encoder/qnli-electra-base, "<speaker> said: <message>"): its logit for the
+answer's memory and the best of the top 3 (rows_shipped_with_verifier.json, study_shipped_with_verifier_*.json).
+Equal share of right answers kept, thresholds on pooled out-of-fold scores (335 right, 245 traps, 332 wrong):
+
+| right kept | reader margin: traps / wrong declined | verifier alone | calibrator without verifier | calibrator with verifier |
+|---|---|---|---|---|
+| 95% | **146 / 119** | 29 / 29 | 134 / 91 | 137 / 108 |
+| 90% | **170 / 156** | 42 / 40 | 162 / 139 | 166 / 144 |
+| 85% | 178 / 170 | 46 / 49 | 186 / 172 | 184 / 178 |
+| 80% | 184 / 179 | 55 / 65 | 197 / 205 | **200 / 203** |
+
+A two-step rule (reader margin AND verifier, both cut-offs chosen out of fold to keep the target share of right
+answers) picks no verifier cut-off at all and matches the reader margin alone (95%: 149 / 122 both). On LoCoMo dev
+the verifier adds no information beyond the reader's own margin.
+
+Consequence for cautious mode: on LoCoMo dev, a stricter reader cut-off alone at the same refusal rate as cautious
+mode (26.3% of real questions declined) declines 63.7% of trick questions; cautious mode with the verifier, end to
+end, 54.0%. The simulation reproduces the live setting (cut-off -2.82: 8.0% / 31.6% vs 7.9% / 32.5% end to end).
+Caveat: thresholds fitted on LoCoMo have not transferred to texting-style data before (the verifier declined 30/30
+Gemini traps); a stricter-threshold cautious mode must be checked on the Gemini and update batches first.
