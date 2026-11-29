@@ -24,6 +24,9 @@ def main():
     ap.add_argument("locomo")
     ap.add_argument("out_dir")
     ap.add_argument("--scales", default="1,0.5")
+    ap.add_argument("--refit", default=None, choices=["by_size", "equal"],
+                    help="instead of scaling: refit the whole ranker with fit_model_cv and this group weighting "
+                         "(equal: each group, i.e. each LoCoMo conversation and each dev scenario, counts the same)")
     args = ap.parse_args()
     import run_eval
     import locomo
@@ -36,6 +39,18 @@ def main():
     for r in run_eval.retrieval_queries(env, "dev", collect=True):
         groups.setdefault(r["scenario"], []).append(r["candidates"])
     groups.update(locomo.labelled_queries(get_memory_manager(), locomo.split_samples(json.load(open(args.locomo)), "dev")))
+    out = pathlib.Path(args.out_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    if args.refit:
+        model = fr.fit_model_cv(groups, source=DEFAULT_MODEL.get("source", "") + f" (refit, group_weighting={args.refit})",
+                                max_candidates=run_eval.RANKER_CANDIDATES_PER_QUERY, group_weighting=args.refit)
+        path = out / f"ranker_refit_{args.refit}.json"
+        path.write_text(json.dumps(model, indent=2))
+        print(f"refit {args.refit}: lam {model['lam']} | threshold {model['threshold']:.4f} | CV hit@{fr.ANSWER_K} "
+              f"{model['cv_hit_at_k']:.4f} | answerable declined {model['cv_answerable_declined']:.3f}, unanswerable "
+              f"declined {model['cv_unanswerable_declined']:.3f} -> {path}")
+        print("weights:", {k: round(v, 3) for k, v in sorted(model["weights"].items(), key=lambda kv: -abs(kv[1]))})
+        return
     prior = fr.prior_weights()
     keep = DEFAULT_MODEL.get("max_candidates_per_query") or run_eval.RANKER_CANDIDATES_PER_QUERY
     groups = {g: [sorted(q, key=lambda fy: -Ranker.score(fy[0], {"weights": prior, "threshold": 0.0}))[:keep] for q in qs]
@@ -47,8 +62,6 @@ def main():
         f, y, w = fr._balanced(groups, [g for g in names if g != held], False)
         folds[held] = logistic.fit(f, y, prior, FEATURES, lam=lam, sample_weight=w)
 
-    out = pathlib.Path(args.out_dir)
-    out.mkdir(parents=True, exist_ok=True)
     rate = fr.max_false_abstain_rate()
     for scale in [float(s) for s in args.scales.split(",")]:
         oof = {"all": [o for held in names for o in
