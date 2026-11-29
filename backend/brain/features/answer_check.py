@@ -40,7 +40,7 @@ def _cfg():
     return {"enabled": enabled, "model": c.get("model"),
             "max_length": int(c.get("max_length", 384)), "stride": int(c.get("stride", 128)),
             "max_answer_tokens": int(c.get("max_answer_tokens", 30)), "threshold": c.get("threshold"),
-            "device": c.get("device")}
+            "device": c.get("device"), "revision": c.get("revision")}
 
 
 def _pick_device(device):
@@ -82,11 +82,12 @@ class AnswerChecker:
     _instances = {}
     _lock = threading.Lock()
 
-    def __init__(self, model_name, max_length=384, stride=128, max_answer_tokens=30, device=None):
+    def __init__(self, model_name, max_length=384, stride=128, max_answer_tokens=30, device=None, revision=None):
         from transformers import AutoModelForQuestionAnswering, AutoTokenizer
         self.model_name = model_name
-        self.tokenizer = AutoTokenizer.from_pretrained(model_name)
-        self.model = AutoModelForQuestionAnswering.from_pretrained(model_name)
+        # revision: a Hugging Face commit to pin (recall.answer_check.revision), so the weights never change silently
+        self.tokenizer = AutoTokenizer.from_pretrained(model_name, revision=revision)
+        self.model = AutoModelForQuestionAnswering.from_pretrained(model_name, revision=revision)
         self.device = _pick_device(device)
         self.model.to(self.device)
         self.model.eval()
@@ -99,12 +100,12 @@ class AnswerChecker:
         cfg = _cfg()
         if not cfg["enabled"] or not cfg["model"]:
             return None
-        key = (cfg["model"], cfg["max_length"], cfg["stride"], cfg["max_answer_tokens"], cfg["device"])
+        key = (cfg["model"], cfg["max_length"], cfg["stride"], cfg["max_answer_tokens"], cfg["device"], cfg["revision"])
         with cls._lock:
             if key not in cls._instances:
                 try:
                     cls._instances[key] = cls(cfg["model"], cfg["max_length"], cfg["stride"], cfg["max_answer_tokens"],
-                                              cfg["device"])
+                                              cfg["device"], cfg["revision"])
                 except Exception as e:  # missing transformers/torch, no network for the first download, ...
                     print(f"[AnswerChecker] disabled: cannot load {cfg['model']}: {e}")
                     cls._instances[key] = None

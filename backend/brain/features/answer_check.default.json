@@ -1,8 +1,14 @@
 {
-  "model": "deepset/roberta-base-squad2",
+  "model": "Recallic/recallic-reader",
   "threshold": -2.721,
-  "selection": "dev only: our dev scenarios + LoCoMo dev conversations; threshold = 5% quantile of margins of answerable questions whose evidence is served; model = most unanswerable declined",
+  "selection": "Recallic/recallic-reader (case-augmented roberta-base-squad2, reader version 2) at -2.721, the previous reader's live threshold. Chosen on development data (Gemini update and retrieval batches, LoCoMo dev; the dev-policy fit gave -4.867, which answered more texting-style trick questions) and confirmed once on LoCoMo test and the unseen batch gemini_upd4: eval/results/reader_case_aug_v2.",
   "embedder": "st:BAAI/bge-small-en-v1.5",
+  "previous": {
+    "model": "deepset/roberta-base-squad2",
+    "threshold": -2.721,
+    "selection": "dev only: our dev scenarios + LoCoMo dev conversations; threshold = 5% quantile of margins of answerable questions whose evidence is served; model = most unanswerable declined",
+    "embedder": "st:BAAI/bge-small-en-v1.5"
+  },
   "candidates": {
     "deepset/roberta-base-squad2": {
       "auc": 0.7253162186901889,
@@ -18,6 +24,5 @@
       "n_answerable_with_evidence_served": 513,
       "n_unanswerable": 245
     }
-  },
-  "fitted_at": 1795373434.236817
+  }
 }

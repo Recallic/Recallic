@@ -1,4 +1,4 @@
-"""LoCoMo DEV only: evidence recall, declines, and whether the reader's answer matches a time question's gold."""
+"""LoCoMo DEV (or, as a third argument, "test" for a one-off confirmation): evidence recall, declines, and whether the reader's answer matches a time question's gold."""
 import contextlib, io, json, re, sys
 sys.path[:0] = [".", "eval", "eval/benchmarks"]
 import numpy as np
@@ -20,7 +20,8 @@ def matches(answer, gold):
     return bool(key) and all(t in a for t in key)
 
 rows = []
-for sample in locomo.split_samples(json.load(open(sys.argv[1])), "dev"):
+SPLIT = sys.argv[3] if len(sys.argv) > 3 else "dev"  # "test" only for a one-off confirmation
+for sample in locomo.split_samples(json.load(open(sys.argv[1])), SPLIT):
     user, m2d = locomo.ingest(mm, sample)
     for qa in sample["qa"]:
         with contextlib.redirect_stdout(io.StringIO()):

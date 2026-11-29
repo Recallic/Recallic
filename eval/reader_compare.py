@@ -28,7 +28,9 @@ import tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 PY = sys.executable
-CURRENT = "deepset/roberta-base-squad2"
+import re as _re
+_CFG = (pathlib.Path(__file__).resolve().parents[1] / "config.yaml").read_text()
+CURRENT = _re.search(r'  answer_check:\n    enabled: true\n(?:    #[^\n]*\n)*    model: "([^"]+)"', _CFG).group(1)  # the live reader
 EMB = "st:BAAI/bge-small-en-v1.5"
 DEFAULT_JSON = ROOT / "backend/brain/features/answer_check.default.json"
 UPDATES = ["gemini_upd1", "gemini_upd2", "gemini_upd3"]
@@ -48,8 +50,10 @@ def config_for(model, threshold):
     head, sep, tail = text.partition("  answer_check:\n    enabled: true\n")
     assert sep, "config.yaml answer_check block changed; update reader_compare.py"
     old_model = f'    model: "{CURRENT}"'
-    assert tail.startswith(old_model) and "\n    threshold: null" in tail, "answer_check block layout changed"
+    assert old_model in tail and "\n    threshold: null" in tail, "answer_check block layout changed"
     tail = tail.replace(old_model, f'    model: "{model}"', 1).replace("\n    threshold: null", f"\n    threshold: {threshold}", 1)
+    if model != CURRENT:  # a local folder or another hub model: drop the live reader's pinned revision
+        tail = _re.sub(r'\n    revision: "[^"]*"[^\n]*', "", tail, count=1)
     f = tempfile.NamedTemporaryFile("w", suffix=".yaml", delete=False)
     f.write(head + sep + tail)
     f.close()

@@ -25,3 +25,36 @@ Fewer wrong answers overall, more refusals: in line with "a wrong answer is wors
 
 Caveat: -2.721 was picked after looking at these sets (all development data). Before it ships: an unseen update
 batch (gemini_upd4) and one run on LoCoMo test, version 2 @ -2.721 vs the current reader.
+
+## Confirmation on LoCoMo test (conversations 5-9), run once for this decision
+
+`eval/results/date_resolution/measure.py locomo10.json OUT test` (locomo_test/), the current reader at the live
+threshold vs version 2 at -2.721, nothing else changed:
+
+| | trick questions declined | real questions declined | answer F1 | recall@10 | F1 multi-hop / temporal / open / single-hop |
+|---|---|---|---|---|---|
+| current @ -2.721 | 66 / 209 (31.6%) | 70 / 778 (9.0%) | 0.3449 | 0.6587 | 0.171 / 0.457 / 0.034 / 0.396 |
+| version 2 @ -2.721 | **121 / 209 (57.9%)** | 114 / 778 (14.6%) | **0.3567** | 0.6327 | 0.177 / 0.460 / 0.035 / 0.414 |
+
+The dev result holds on test: 55 fewer trick questions answered (wrong answers), higher F1 in every category, for
+44 more real questions declined (recall@10 counts served memories, so declines lower it). Still to come: the unseen
+update batch gemini_upd4.
+
+## Unseen update batch gemini_upd4 (scored once, 2026-11-29)
+
+`eval/updates_eval.py --data eval/data/fresh/updates/gemini_upd4.jsonl` (eval/results/update_set_fresh/upd4/):
+
+| | correct | wrong | declined | other |
+|---|---|---|---|---|
+| current @ -2.721 | 19 | 3 | 2 | 6 |
+| version 2 @ -2.721 | **22** | 4 | **1** | **3** |
+
+Looked at after both totals were recorded: the wrong answers are the same in both (winter trip "darjeeling", coaching
+"pathfinder", birthday "28th november") except one new one for version 2: "Which mobile phone model do I use?"
+answered "realme narzo" (the son's phone) where the current reader answered "redmi" (scored "other", in fact right).
+Both also answer the thyroid question with the old "50 mcg" (scored "other" because the key forbids "eltroxin 50 mcg").
+Version 2 turns "bengal" -> "bengal gas piped supply", "hindu" -> "hindu school" and a decline ("plus 1.75") into
+correct answers.
+
+All four update batches (120): current 76 correct / 8 wrong; version 2 92 / 9. With LoCoMo test (55 fewer trick
+questions answered), version 2 gives far fewer wrong answers overall, but on update scenarios it adds one.
