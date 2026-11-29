@@ -5,6 +5,7 @@
  *   GET  /health                         (token)      wakes the demo server
  *   POST /store    { content }           (token)      at most 5 messages per visitor per day
  *   POST /recall   { query }             (token)
+ *   POST /waitlist { turnstile, plan, email, team_size, pay_monthly, use_case }   Pro / Cloud waitlist (no token)
  *
  * Every limit lives in Upstash Redis, so it survives the demo server sleeping or being redeployed:
  *   messages:  5 per session and 5 per IP per day          requests: 20 per IP per minute
@@ -21,6 +22,10 @@ const REQUESTS_PER_MINUTE = 20;
 const SESSIONS_PER_IP_PER_DAY = 20;
 const DAILY_REQUESTS = 3000;
 const SESSION_HOURS = 24;
+const WAITLIST_PER_IP_PER_DAY = 10;
+const PLANS = ["pro", "cloud"];
+const TEAM_SIZES = ["just me", "2-10", "11-50", "51-500", "500+"];
+const PAY_OPTIONS = ["nothing", "under $20", "$20-100", "$100-500", "$500+", "not sure"];
 
 const enc = new TextEncoder();
 
@@ -97,6 +102,41 @@ function track(ctx, env, ip, fields) {
     if (ctx && ctx.waitUntil) ctx.waitUntil(work);
 }
 
+async function human(env, turnstile, ip) {
+    const form = new FormData();
+    form.append("secret", env.TURNSTILE_SECRET); form.append("response", turnstile); form.append("remoteip", ip);
+    return (await (await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", { method: "POST", body: form })).json()).success;
+}
+
+/**
+ * Pro / Cloud waitlist (https://www.recallic.com/pricing). One entry per plan and email, kept in the Redis hash
+ * "waitlist" (field "<plan>:<email>", value JSON: plan, email, team size, what they would pay per month, use case,
+ * country from Cloudflare, first and last signup time). No IP is stored. Signing up again updates the answers.
+ * Read with scripts/waitlist.py; an entry is deleted with `python3 scripts/waitlist.py --delete <email>`.
+ */
+async function waitlist(request, env, ip, origin) {
+    const b = await request.json().catch(() => ({}));
+    if (!b.turnstile || typeof b.turnstile !== "string") return reply(400, { detail: "Missing the human check." }, origin);
+    const plan = String(b.plan || "").toLowerCase(), email = String(b.email || "").trim().toLowerCase();
+    if (!PLANS.includes(plan)) return reply(422, { detail: "Unknown plan." }, origin);
+    if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/.test(email)) return reply(422, { detail: "Please enter a valid email address." }, origin);
+    const team = TEAM_SIZES.includes(b.team_size) ? b.team_size : null;
+    const pay = PAY_OPTIONS.includes(b.pay_monthly) ? b.pay_monthly : null;
+    const useCase = typeof b.use_case === "string" ? b.use_case.trim().slice(0, 500) : "";
+    if (!(await human(env, b.turnstile, ip))) return reply(403, { detail: "The human check did not pass. Please reload the page." }, origin);
+    const day = new Date().toISOString().slice(0, 10);
+    const [n] = await redis(env, [["INCR", `rl:wl:${ip}:${day}`], ["EXPIRE", `rl:wl:${ip}:${day}`, "172800"]]);
+    if (n > WAITLIST_PER_IP_PER_DAY) return reply(429, { detail: "Too many signups from you today; please try again tomorrow." }, origin);
+    const field = `${plan}:${email}`, now = new Date().toISOString();
+    const [old] = await redis(env, [["HGET", "waitlist", field]]);
+    let first = now;
+    try { first = old ? JSON.parse(old).first_signup || now : now; } catch { /* keep now */ }
+    const entry = { plan, email, team_size: team, pay_monthly: pay, use_case: useCase,
+                    country: request.headers.get("CF-IPCountry") || null, first_signup: first, last_signup: now };
+    await redis(env, [["HSET", "waitlist", field, JSON.stringify(entry)]]);
+    return reply(200, { ok: true, updated: Boolean(old) }, origin);
+}
+
 async function forward(env, path, init, ip) {
     const headers = { "Content-Type": "application/json", "X-Demo-Gate": env.GATE_SECRET, "X-Demo-Client": ip };
     const r = await fetch(`${env.DEMO_ORIGIN}${path}`, { ...init, headers });
@@ -109,13 +149,11 @@ export default {
         if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(origin) });
         const ip = request.headers.get("CF-Connecting-IP") || "unknown";
         try {
+            if (url.pathname === "/waitlist" && request.method === "POST") return await waitlist(request, env, ip, origin);
             if (url.pathname === "/session" && request.method === "POST") {
                 const { turnstile } = await request.json().catch(() => ({}));
                 if (!turnstile || typeof turnstile !== "string") return reply(400, { detail: "Missing the human check." }, origin);
-                const form = new FormData();
-                form.append("secret", env.TURNSTILE_SECRET); form.append("response", turnstile); form.append("remoteip", ip);
-                const check = await (await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", { method: "POST", body: form })).json();
-                if (!check.success) return reply(403, { detail: "The human check did not pass. Please reload the page." }, origin);
+                if (!(await human(env, turnstile, ip))) return reply(403, { detail: "The human check did not pass. Please reload the page." }, origin);
                 const day = new Date().toISOString().slice(0, 10);
                 const [sessions] = await redis(env, [["INCR", `rl:s:${ip}:${day}`], ["EXPIRE", `rl:s:${ip}:${day}`, "172800"]]);
                 if (sessions > SESSIONS_PER_IP_PER_DAY) return reply(429, { detail: "Too many new visits from you today; come back tomorrow." }, origin);
