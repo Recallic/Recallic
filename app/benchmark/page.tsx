@@ -112,20 +112,20 @@ export default function BenchmarkPage() {
                 </Section>
             )}
 
-            {/* Head-to-head with an existing LLM-based memory layer (not named on the site, by choice):
+            {/* Head-to-head with Mem0 (named on the site since 30 Nov 2026, by the owner's choice):
                 every number from eval/results/mem0_comparison/summary.json */}
             <Section tone="cloud" id="head-to-head">
                 <Reveal>
                     <Eyebrow tone="muted">Head to head</Eyebrow>
-                    <Headline className="max-w-[760px]">Recallic vs an existing memory layer, same questions.</Headline>
+                    <Headline className="max-w-[760px]">Recallic vs Mem0, same questions.</Headline>
                     <Lede className="mt-5 max-w-[680px]">
-                        Recallic and a widely used open-source memory layer that calls an LLM on every write both stored the same held-out LoCoMo conversation ({n(MEM0.scope.messages)} messages), never inspected while building Recallic, and answered the
+                        Recallic and Mem0 (mem0ai {MEM0.setup.mem0.split(" ")[1]}, a widely used memory layer that calls an LLM on every write) both stored the same held-out LoCoMo conversation ({n(MEM0.scope.messages)} messages), never inspected while building Recallic, and answered the
                         same {MEM0.scope.questions} questions. One model wrote every final answer and one judge marked them, so only the
                         memory layer differs. The protocol was written before the run.
                     </Lede>
                 </Reveal>
                 <Reveal from="right" className="mt-10">
-                    <DataTable head={["", "Recallic", "Recallic, deep recall", "LLM-based memory layer"]} rows={[
+                    <DataTable head={["", "Recallic", "Recallic, deep recall", "Mem0"]} rows={[
                         ...([["Accuracy, all questions", "accuracy_overall"], ["Accuracy, answerable questions", "accuracy_answerable"],
                              ["Trick questions declined", "adversarial_declined"]] as const).map(([label, k]) =>
                             [label, pct(MEM0.accuracy.recallix[k], 1), pct(MEM0.accuracy.recallix_deep[k], 1), pct(MEM0.accuracy.mem0[k], 1)]),
@@ -137,13 +137,24 @@ export default function BenchmarkPage() {
                         ["Answer one question, median", `${n(MEM0.recall_ms.recallix.p50)} ms`, `${n(MEM0.recall_ms.recallix_deep.p50)} ms`, `${n(MEM0.recall_ms.mem0.p50)} ms`],
                     ]} />
                 </Reveal>
+                {MEM0.accuracy.recallix_cautious && MEM0.accuracy.recallix_helpful && (
+                    <Reveal className="mt-8">
+                        <p className="mb-3 text-[14px] text-ink-2"><strong className="text-ink">Recallic&rsquo;s modes</strong> on the same questions
+                            (each on fresh storage, same answering and judging):</p>
+                        <DataTable head={["", "Balanced (default)", "Cautious", "Helpful", "Deep recall", "Mem0"]} rows={
+                            ([["Accuracy, all questions", "accuracy_overall"], ["Accuracy, answerable questions", "accuracy_answerable"],
+                              ["Trick questions declined", "adversarial_declined"]] as const).map(([label, k]) =>
+                                [label, ...(["recallix", "recallix_cautious", "recallix_helpful", "recallix_deep", "mem0"] as const)
+                                    .map(x => pct(MEM0.accuracy[x]![k], 1))])} />
+                    </Reveal>
+                )}
                 <div className="mt-6 max-w-[760px] space-y-3 text-[14px] text-ink-2">
                     <p>
                         <strong className="text-ink">Default recall ties; deep recall leads, not yet significantly.</strong> Recallic alone was right on{" "}
-                        {MEM0.significance.recallix.all.only_recallix_right} questions, the other system alone on {MEM0.significance.recallix.all.only_mem0_right}{" "}
+                        {MEM0.significance.recallix.all.only_recallix_right} questions, Mem0 alone on {MEM0.significance.recallix.all.only_mem0_right}{" "}
                         (exact McNemar p = {MEM0.significance.recallix.all.p.toFixed(2)}). With deep recall: {MEM0.significance.recallix_deep.all.only_recallix_right} vs{" "}
                         {MEM0.significance.recallix_deep.all.only_mem0_right} (p = {MEM0.significance.recallix_deep.all.p.toFixed(2)}), so one conversation is not enough
-                        to call it. The other system declines more trick questions.
+                        to call it. Mem0 declines more trick questions.
                     </p>
                     <p>
                         <strong className="text-ink">Earlier run.</strong> On a first conversation ({n(MEM0.earlier_run.scope.questions)} questions) the result was also a
@@ -152,21 +163,21 @@ export default function BenchmarkPage() {
                         Recallic, so it no longer counts as held out.
                     </p>
                     <p>
-                        <strong className="text-ink">Cost and speed are not close.</strong> Recallic stores without calling an LLM; the other
-                        system made about {MEM0.mem0_store_cost.llm_calls_per_message} model calls per message (measured on {n(MEM0.mem0_store_cost.messages)} messages). Writes were about {writeSpeedup(MEM0)}×
+                        <strong className="text-ink">Cost and speed are not close.</strong> Recallic stores without calling an LLM; Mem0
+                        made about {MEM0.mem0_store_cost.llm_calls_per_message} model calls per message (measured on {n(MEM0.mem0_store_cost.messages)} messages). Writes were about {writeSpeedup(MEM0)}×
                         faster at the median. Extrapolated from its measured cost per message, a million messages would cost about
                         ${perMillion(MEM0).toLocaleString("en-US")} in LLM calls to store; Recallic stays at $0.
                     </p>
                     <p>
-                        <strong className="text-ink">Measured on {MEM0.date}, with an earlier Recallic.</strong> This comparison has not been
-                        re-run since; the rest of this page is measured with the current version. It used the default (balanced)
-                        mode, whose answer reader is unchanged. Cautious mode now reads with Recallic&rsquo;s own reader
-                        (Recallic/recallic-reader), which declines more trick questions.
+                        <strong className="text-ink">Recallic as of {MEM0.dates.recallix}; Mem0 results from {MEM0.dates.mem0}.</strong>{" "}
+                        Mem0 was not re-run: mem0ai 2.2.1 is still its latest release, so its searches, answers and grades were reused
+                        with the same answering and judging model. Recallic ran in its default (balanced) mode; cautious mode reads with
+                        Recallic&rsquo;s own reader (Recallic/recallic-reader), which declines more trick questions.
                     </p>
                     <p className="text-ink-3">
-                        One conversation, so the error bars are wide. The other system ran its open-source release at default settings,
+                        One conversation, so the error bars are wide. Mem0 ran its open-source release at default settings,
                         with gpt-4o-mini extracting memories. Recallic: {MEM0.setup.recallix}. Answers and judging:{" "}
-                        {MEM0.setup.answer_and_judge}. Recallic was timed in-process on an Apple M4; the other system’s times include its
+                        {MEM0.setup.answer_and_judge}. Recallic was timed in-process on an Apple M4; Mem0’s times include its
                         model calls. Its cost is estimated from token usage at list prices, measured on {MEM0.mem0_store_cost.measured_on}.
                     </p>
                 </div>

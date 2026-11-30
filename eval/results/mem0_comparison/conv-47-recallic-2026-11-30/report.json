@@ -1,0 +1,98 @@
+{
+ "convs": [
+  "conv-47"
+ ],
+ "not_judged_mem0_incomplete": [],
+ "complete": true,
+ "stopped": null,
+ "systems": {
+  "recallix": {
+   "questions": 190,
+   "accuracy_overall": 0.5947,
+   "accuracy_answerable": 0.5133,
+   "adversarial_declined": 0.9,
+   "answerable_said_idk": 0.3933,
+   "by_category": {
+    "multi-hop": 0.2,
+    "temporal": 0.4118,
+    "open-domain": 0.2308,
+    "single-hop": 0.6747,
+    "adversarial": 0.9
+   }
+  },
+  "mem0": {
+   "questions": 190,
+   "accuracy_overall": 0.6,
+   "accuracy_answerable": 0.5,
+   "adversarial_declined": 0.975,
+   "answerable_said_idk": 0.3533,
+   "by_category": {
+    "multi-hop": 0.25,
+    "temporal": 0.3235,
+    "open-domain": 0.2308,
+    "single-hop": 0.6747,
+    "adversarial": 0.975
+   }
+  },
+  "recallix_cautious": {
+   "questions": 190,
+   "accuracy_overall": 0.6158,
+   "accuracy_answerable": 0.5333,
+   "adversarial_declined": 0.925,
+   "answerable_said_idk": 0.36,
+   "by_category": {
+    "multi-hop": 0.2,
+    "temporal": 0.4412,
+    "open-domain": 0.3077,
+    "single-hop": 0.6867,
+    "adversarial": 0.925
+   }
+  },
+  "recallix_deep": {
+   "questions": 190,
+   "accuracy_overall": 0.6579,
+   "accuracy_answerable": 0.5867,
+   "adversarial_declined": 0.925,
+   "answerable_said_idk": 0.32,
+   "by_category": {
+    "multi-hop": 0.3,
+    "temporal": 0.4412,
+    "open-domain": 0.3077,
+    "single-hop": 0.759,
+    "adversarial": 0.925
+   }
+  },
+  "recallix_helpful": {
+   "questions": 190,
+   "accuracy_overall": 0.6053,
+   "accuracy_answerable": 0.5333,
+   "adversarial_declined": 0.875,
+   "answerable_said_idk": 0.3867,
+   "by_category": {
+    "multi-hop": 0.2,
+    "temporal": 0.4118,
+    "open-domain": 0.2308,
+    "single-hop": 0.7108,
+    "adversarial": 0.875
+   }
+  }
+ },
+ "ledger": {
+  "usd": 0.058946,
+  "calls": 964,
+  "by_purpose": {
+   "answer": {
+    "usd": 0.0369,
+    "calls": 580,
+    "tokens_in": 212209,
+    "tokens_out": 2842
+   },
+   "judge": {
+    "usd": 0.022045,
+    "calls": 384,
+    "tokens_in": 125599,
+    "tokens_out": 1981
+   }
+  }
+ }
+}

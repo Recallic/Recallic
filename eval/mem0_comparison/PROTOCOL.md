@@ -121,3 +121,20 @@ Corrections from reading mem0ai 2.2.1's source, plus one Recallic change measure
   answers "I don't know").
 - **Budget:** unchanged cap and ledger; Mem0's storage runs first, and answering starts only if the remaining
   budget covers it.
+
+## Amendment 6: Recallic re-run on conv-47 (2026-11-30)
+
+Recallic had changed since 2026-11-24 (a case-augmented reader for cautious mode, the attribution rule, the
+relative/pet question fix, the off-by-default update classifier). Mem0 had not: mem0ai 2.2.1 was still its latest
+release.
+
+- **Recallic:** re-run on conv-47 as shipped on 2026-11-30 (default balanced mode, and deep recall), fresh storage,
+  same runner (run_recallix.py). Output: eval/results/mem0_comparison/conv-47-recallic-2026-11-30/.
+- **Mem0:** not re-run. Its 2026-11-24 searches, answers and grades were copied into the new folder and reused
+  unchanged; the answer and judge model and prompts are the same, so its scores are identical by construction.
+- **Answering and judging:** unchanged; only Recallic's answers were written and graded (OpenAI spend $0.03, own ledger
+  in that folder).
+- The 2026-11-24 Recallic run stays in conv-47/ and is reported in summary.json as recallix_as_of_2026_11_24.
+- **Modes (same day):** Recallic also re-run in cautious and helpful mode (recall.mode, each on fresh storage),
+  answered and judged the same way (recallix_cautious.json, recallix_helpful.json). Total spend for amendment 6:
+  $0.06. Reported alongside, not replacing, the default (balanced) headline.

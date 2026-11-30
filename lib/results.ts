@@ -2,6 +2,7 @@
 // harness and the C++ benchmark. Pages read numbers from here — never type them in.
 import summary from "@/eval/results/summary.json";
 import mem0Summary from "@/eval/results/mem0_comparison/summary.json";
+import plainConv47 from "@/eval/results/bench_locomo/test_all/plain_conv-47.json";
 
 export interface HnswResult {
     impl?: string; n: number; dim: number; data: string; M: number; efConstruction: number; efSearch: number;
@@ -87,11 +88,12 @@ type Significance = Record<"all" | "answerable", { only_recallix_right: number; 
 type Scope = { dataset: string; conversations: string[]; messages: number; questions: number; answerable: number; adversarial: number;
                per_category: Record<string, number> };
 export interface Mem0Comparison {
-    date: string; protocol: string; headline_conversation: string; openai_spend_total_usd: number; notes: string[];
+    date: string; dates: { recallix: string; mem0: string; note?: string }; protocol: string; headline_conversation: string;
+    openai_spend_total_usd: number; notes: string[];
     scope: Scope;
     setup: { mem0: string; recallix: string; answer_and_judge: string };
-    accuracy: Record<"recallix" | "recallix_deep" | "mem0", Accuracy>;
-    significance: Record<"recallix" | "recallix_deep", Significance>;
+    accuracy: Record<"recallix" | "recallix_deep" | "mem0", Accuracy> & Partial<Record<"recallix_cautious" | "recallix_helpful", Accuracy>>;
+    significance: Record<"recallix" | "recallix_deep", Significance> & Partial<Record<"recallix_cautious" | "recallix_helpful", Significance>>;
     store: Record<"recallix" | "mem0", { llm_calls: number; usd: number; ms_p50: number; ms_p95: number }>;
     mem0_store_cost: { measured_on: string; messages: number; llm_calls: number; usd: number; usd_per_message: number; llm_calls_per_message: number };
     recall_ms: Record<"recallix" | "recallix_deep" | "mem0", { p50: number; p95: number }>;
@@ -153,3 +155,12 @@ export function headlineBenchmark() {
         nUnanswerable: t.abstention.n_adversarial,
     };
 }
+
+
+/* Plain numbers for the home page (eval/bench/plain_numbers.py): one held-out LoCoMo conversation, the same AI writing
+   every answer, out of every 100 real questions and every 10 trick questions. */
+export type PlainSystem = { label: string; right: number; wrong: number; dont_know: number; tricked: number;
+    right_per_100: number; wrong_per_100: number; dont_know_per_100: number; tricked_per_10: number; tokens_per_question: number };
+export interface PlainBench { conversation: string; real_questions: number; trick_questions: number; answer_writer: string | null;
+    systems: Record<"recallic+llm" | "bm25+llm" | "full+llm" | "recallic", PlainSystem> }
+export const plainBench = plainConv47 as unknown as PlainBench;
