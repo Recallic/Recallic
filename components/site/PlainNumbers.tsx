@@ -1,4 +1,4 @@
-import { Eyebrow, Headline, Lede, Reveal, Section, Stat, Tile } from "@/components/site/ui";
+import { AppleCard, Eyebrow, Headline, Lede, Reveal, Section, Stat, Tile } from "@/components/site/ui";
 import { mem0Comparison as m, plainBench as b, type PlainSystem } from "@/lib/results";
 
 const GH = "https://github.com/Recallic/Recallic/tree/main/eval/results";
@@ -74,18 +74,18 @@ export function PlainNumbers() {
             </Reveal>
 
             <div className="mt-5 grid gap-5 md:grid-cols-3">
-                <Reveal from="left" className="h-full"><Tile className="h-full">
+                <AppleCard lag={0} className="h-full"><Tile className="apple-card h-full">
                     <Stat value={`${Math.round(r.tricked_per_10)} in 10`} label="trick questions it fell for"
                         sub={`With the whole chat: ${Math.round(full.tricked_per_10)} in 10. A trick question asks about something that was never said; the right answer is “I don’t know”.`} />
-                </Tile></Reveal>
-                <Reveal delay={0.06} className="h-full"><Tile className="h-full">
+                </Tile></AppleCard>
+                <AppleCard lag={1} className="h-full"><Tile className="apple-card h-full">
                     <Stat value={`${lessText}× less`} label="text sent to the AI per question"
                         sub={`About ${r.tokens_per_question.toLocaleString("en-US")} tokens instead of ${full.tokens_per_question.toLocaleString("en-US")}: a smaller AI bill and faster replies.`} />
-                </Tile></Reveal>
-                <Reveal from="right" delay={0.12} className="h-full"><Tile className="h-full">
+                </Tile></AppleCard>
+                <AppleCard lag={2} className="h-full"><Tile className="apple-card h-full">
                     <Stat value="0" label="AI calls to save or find a memory"
                         sub="Saving and searching run on small models on your own server, so they cost nothing per message." />
-                </Tile></Reveal>
+                </Tile></AppleCard>
             </div>
 
             <Reveal delay={0.1}>

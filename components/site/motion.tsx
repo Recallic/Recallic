@@ -79,6 +79,20 @@ export function ScrollZoom({ children, className = "", from = 0.86 }: { children
     return <div ref={ref} className={`origin-top will-change-transform ${className}`}>{children}</div>;
 }
 
+/**
+ * Apple-style card entrance: as the card scrolls into view it rises, scales up from slightly smaller and fades in,
+ * eased; `lag` (0, 1, 2 for cards side by side) starts each card a little later so a row arrives as a cascade.
+ * Pair with the `apple-card` class on the card itself for the hover lift. Off with prefers-reduced-motion.
+ */
+export function AppleCard({ children, className = "", lag = 0 }: { children: React.ReactNode; className?: string; lag?: number }) {
+    const ref = useScrollProgress<HTMLDivElement>((p, el) => {
+        const eased = 1 - Math.pow(1 - p, 3);
+        el.style.transform = `translate3d(0, ${(1 - eased) * 48}px, 0) scale(${0.92 + 0.08 * eased})`;
+        el.style.opacity = String(0.25 + 0.75 * eased);
+    }, 1.02 - lag * 0.06, 0.62 - lag * 0.06);
+    return <div ref={ref} className={`origin-bottom will-change-transform ${className}`}>{children}</div>;
+}
+
 /** A statement whose words light up one by one as it is scrolled through. */
 export function ScrollWords({ text, className = "" }: { text: string; className?: string }) {
     const words = text.split(" ");

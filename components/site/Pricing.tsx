@@ -19,7 +19,7 @@ const OPEN_SOURCE = [
     "Says when it doesn't know instead of guessing",
     "Facts stay current when they change",
     "Receipts for every answer and verifiable deletion",
-    "Python and TypeScript SDKs, MCP, and integrations for LangChain, LlamaIndex, Haystack, Google ADK, Vercel AI SDK and Open WebUI",
+    "Python and TypeScript SDKs, MCP, and integrations for LangChain, LlamaIndex, Haystack, CrewAI, Pydantic AI, Microsoft Agent Framework, Google ADK, Vercel AI SDK, n8n, Dify, Langflow, Flowise, Open WebUI and LibreChat",
 ];
 const PRO = [
     "Everything in the self-hosted version, on your own servers",
@@ -147,7 +147,7 @@ function WaitlistForm({ plan }: { plan: Plan }) {
 function Card({ title, tag, sub, features, children, highlight = false }:
     { title: string; tag: string; sub: string; features: string[]; children: React.ReactNode; highlight?: boolean }) {
     return (
-        <div className={`rounded-[28px] p-7 md:p-8 card-edge text-ink flex flex-col ${highlight ? "ring-2 ring-accent" : ""}`}>
+        <div className={`apple-card rounded-[28px] p-7 md:p-8 card-edge text-ink flex flex-col ${highlight ? "ring-2 ring-accent" : ""}`}>
             <p className="type-eyebrow text-accent">{tag}</p>
             <h3 className="mt-2 text-[26px] font-semibold">{title}</h3>
             <p className="mt-2 text-[15px] text-ink-2">{sub}</p>

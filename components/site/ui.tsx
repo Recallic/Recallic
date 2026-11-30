@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 
-export { CountUp, Reveal, ScrollFade, ScrollWords, ScrollZoom } from "./motion";
+export { AppleCard, CountUp, Reveal, ScrollFade, ScrollWords, ScrollZoom } from "./motion";
 
 type Tone = "paper" | "cloud" | "night";
 const toneClass: Record<Tone, string> = {
