@@ -317,6 +317,20 @@ recall:
   # bought") cues added on batch 2 (development); LoCoMo dev unchanged. To be confirmed on batch 3.
   updates:
     enabled: true
+    # Updates without a cue word (memory/update_classifier.py): a cross-encoder reads the question and two memories
+    # and scores whether the later one replaces the earlier one; at or above `threshold` it counts as an update like
+    # a cue word would. OFF by default: a false "replaces" hides a memory that is still true. Trained on generated
+    # pairs (training/update_classifier); results in eval/results/update_classifier.
+    classifier:
+      enabled: false
+      model: null            # a local folder or a Hugging Face id
+      revision: null         # pin a Hugging Face commit
+      threshold: 0.8
+      questions: not_history   # which questions it acts on: not_history (no "was", "did", "used to", "originally", ...),
+                               # now (first-person questions about the present only) or all
+      require_shared_word: false   # true: also apply the cue route's same-subject guards
+      veto_below: null       # a number: a cue-word update the classifier scores below it is not treated as one
+      device: null
   # Questions about the user in the third person ("Which hospital does she work at?", "the
   # user's job") are searched as first person ("do I work", "my job") unless they name someone
   # else first. The answer check still reads the question as asked.

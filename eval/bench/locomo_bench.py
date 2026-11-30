@@ -36,7 +36,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(ROOT), str(ROOT / "eval"), str(ROOT / "eval" / "benchmarks")]
 
-from bench.llm import GEMINI_MODEL, OPENAI_MODEL, gemini, openai_chat, openai_spent  # noqa: E402
+from bench.llm import GEMINI_MODEL, OPENAI_MODEL, DailyLimit, gemini, openai_chat, openai_spent  # noqa: E402
 
 K = 10
 ANSWER_SYSTEM = ("You answer questions about a conversation between two people, using only the text you are given. "
@@ -122,59 +122,67 @@ def main():
 
     samples = locomo.split_samples(json.load(open(args.locomo)), args.split)[: args.conversations]
     rows, n_graded = [], 0
-    for sample in samples:
-        turns = locomo.turns_of(sample)
-        texts = [t for _, t, _ in turns]
-        full = "\n".join(texts)
-        bm25 = locomo.BM25(texts)
-        user, _ = locomo.ingest(mm, sample)
-        qas = sample["qa"][: args.max_questions]
-        t_conv = time.time()
-        for n, qa in enumerate(qas):
-            q, cat = qa["question"], str(qa["category"])
-            trap = cat == "5"
-            gold = None if trap else str(qa.get("answer"))
-            with contextlib.redirect_stdout(io.StringIO()):
-                rec = mm.retrieve(user, q, limit=K)
-            ok = rec.get("status") == "CONSISTENT"
-            mems = rec.get("memories") or []
-            ext = ((rec.get("answer") or {}).get("text") or (mems[0].get("answer") if mems else None)) if ok else None
-            answers, ctx_tokens = {"recallic": ext}, {"recallic": 0}
-            if ok:
-                answers["recallic+llm"], ctx_tokens["recallic+llm"] = ask(
-                    "Messages from the conversation (with their dates)", "\n".join(m.get("content", "") for m in mems), q)
-            else:
-                answers["recallic+llm"], ctx_tokens["recallic+llm"] = "Not mentioned", 0
-            idx = sorted(bm25.top(q, K))
-            answers["bm25+llm"], ctx_tokens["bm25+llm"] = ask(
-                "Messages from the conversation (with their dates)", "\n".join(texts[i] for i in idx), q)
-            answers["full+llm"], ctx_tokens["full+llm"] = ask("Conversation", full, q)
-            row = {"conversation": sample["sample_id"], "category": cat, "question": q, "gold": gold,
-                   "recallic_status": rec.get("status"), "systems": {}}
-            to_grade = [answers[s] for s in SYSTEMS if not trap and not declined(answers[s])]
-            graded = grade_all(q, gold, to_grade, n_graded) if to_grade else {}
-            n_graded += 1 if to_grade else 0
-            for s in SYSTEMS:
-                a = answers[s]
-                d = declined(a)
-                r = {"answer": a, "declined": d, "context_tokens": ctx_tokens[s]}
-                if trap:
-                    r["correct_lenient"] = r["correct_strict"] = d
+    stopped = None
+    try:
+        for sample in samples:
+            turns = locomo.turns_of(sample)
+            texts = [t for _, t, _ in turns]
+            full = "\n".join(texts)
+            bm25 = locomo.BM25(texts)
+            user, _ = locomo.ingest(mm, sample)
+            qas = sample["qa"][: args.max_questions]
+            t_conv = time.time()
+            for n, qa in enumerate(qas):
+                q, cat = qa["question"], str(qa["category"])
+                trap = cat == "5"
+                gold = None if trap else str(qa.get("answer"))
+                with contextlib.redirect_stdout(io.StringIO()):
+                    rec = mm.retrieve(user, q, limit=K)
+                ok = rec.get("status") == "CONSISTENT"
+                mems = rec.get("memories") or []
+                ext = ((rec.get("answer") or {}).get("text") or (mems[0].get("answer") if mems else None)) if ok else None
+                answers, ctx_tokens = {"recallic": ext}, {"recallic": 0}
+                if ok:
+                    answers["recallic+llm"], ctx_tokens["recallic+llm"] = ask(
+                        "Messages from the conversation (with their dates)", "\n".join(m.get("content", "") for m in mems), q)
                 else:
-                    r["f1"] = 0.0 if d else f1(a, gold)
-                    if d:
-                        r["correct_lenient"] = r["correct_strict"] = False
+                    answers["recallic+llm"], ctx_tokens["recallic+llm"] = "Not mentioned", 0
+                idx = sorted(bm25.top(q, K))
+                answers["bm25+llm"], ctx_tokens["bm25+llm"] = ask(
+                    "Messages from the conversation (with their dates)", "\n".join(texts[i] for i in idx), q)
+                answers["full+llm"], ctx_tokens["full+llm"] = ask("Conversation", full, q)
+                row = {"conversation": sample["sample_id"], "category": cat, "question": q, "gold": gold,
+                       "recallic_status": rec.get("status"), "systems": {}}
+                to_grade = [answers[s] for s in SYSTEMS if not trap and not declined(answers[s])]
+                graded = grade_all(q, gold, to_grade, n_graded) if to_grade else {}
+                n_graded += 1 if to_grade else 0
+                for s in SYSTEMS:
+                    a = answers[s]
+                    d = declined(a)
+                    r = {"answer": a, "declined": d, "context_tokens": ctx_tokens[s]}
+                    if trap:
+                        r["correct_lenient"] = r["correct_strict"] = d
                     else:
-                        r["correct_lenient"], r["correct_strict"] = graded.get(a, (False, False))
-                row["systems"][s] = r
-            rows.append(row)
-            if (n + 1) % 10 == 0 or n + 1 == len(qas):
-                print(f"{sample['sample_id']}: {n + 1}/{len(qas)} questions, {time.time() - t_conv:.0f}s, "
-                      f"grader spend so far ~${openai_spent()}", flush=True)
-            with open(out / "rows.jsonl", "a" if len(rows) > 1 else "w") as f:
-                f.write(json.dumps(row) + "\n")
+                        r["f1"] = 0.0 if d else f1(a, gold)
+                        if d:
+                            r["correct_lenient"] = r["correct_strict"] = False
+                        else:
+                            r["correct_lenient"], r["correct_strict"] = graded.get(a, (False, False))
+                    row["systems"][s] = r
+                rows.append(row)
+                if (n + 1) % 10 == 0 or n + 1 == len(qas):
+                    print(f"{sample['sample_id']}: {n + 1}/{len(qas)} questions, {time.time() - t_conv:.0f}s, "
+                          f"grader spend so far ~${openai_spent()}", flush=True)
+                with open(out / "rows.jsonl", "a" if len(rows) > 1 else "w") as f:
+                    f.write(json.dumps(row) + "\n")
+    except DailyLimit as e:  # keep everything done so far; rerunning resumes from the cache
+        stopped = f"daily limit reached ({e}); rerun after it resets to continue"
+        print(stopped, flush=True)
 
-    summary = {"split": args.split, "conversations": [s["sample_id"] for s in samples], "answer_writer": GEMINI_MODEL,
+    done = [c for c in [x["sample_id"] for x in samples] if any(r["conversation"] == c for r in rows)]
+    summary = {"split": args.split, "conversations": [x["sample_id"] for x in samples], "complete": stopped is None,
+               "stopped_because": stopped, "questions_per_conversation": {c: sum(r["conversation"] == c for r in rows) for c in done},
+               "answer_writer": GEMINI_MODEL,
                "grader": OPENAI_MODEL, "grader_spend_usd_estimate_this_run": openai_spent(), "retrieved_per_question": K, "systems": {}}
     ans = [r for r in rows if r["category"] != "5"]
     traps = [r for r in rows if r["category"] == "5"]

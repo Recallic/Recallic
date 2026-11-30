@@ -334,3 +334,57 @@ def test_named_subject_clauses_are_someone_elses():
     assert without_other_people("neha works out of manyata tech park", "Where does neha work?") != ""
     # third-person questions (LoCoMo style) are not touched
     assert without_other_people("Melanie works at the bakery", "Where does Melanie work?") != ""
+
+
+# --- recall.updates.classifier (memory/update_classifier.py), with a stub in place of the model ---
+
+def _with_classifier(monkeypatch, score, **cfg):
+    """Turn the classifier on with a stub scoring every (earlier, later) pair by `score(earlier, later)`."""
+    from backend import settings
+    from backend.brain.memory import update_classifier
+    real = settings.get
+    conf = dict({"enabled": True, "model": "stub", "threshold": 0.8, "questions": "not_history"}, **cfg)
+
+    def get(path, default=None):
+        if path == "recall.updates":
+            return dict(real(path, {}) or {}, classifier=conf)
+        return real(path, default)
+
+    class Stub:
+        def scores(self, question, pairs):
+            return [score(e, l) for e, l in pairs]
+    monkeypatch.setattr(settings, "get", get)
+    monkeypatch.setattr(update_classifier, "settings", settings)
+    monkeypatch.setattr(update_classifier.UpdateClassifier, "from_config", classmethod(lambda cls: Stub()))
+
+
+def _gym():
+    return _ranked([(1, "started going to cult fit hsr center for morning strength workouts", 1, 0.6, 0.7),
+                    (2, "joined chisel fitness near my apartment, much better squat racks", 5, 0.4, 0.5)])
+
+
+def test_without_the_classifier_an_update_without_a_cue_word_is_not_promoted():
+    assert [m["id"] for m in promote_updates(_gym(), "Which gym do I go to currently?")] == [1, 2]
+
+
+def test_the_classifier_promotes_an_update_without_a_cue_word(monkeypatch):
+    _with_classifier(monkeypatch, lambda e, l: 0.99 if "chisel" in l else 0.0)
+    out = promote_updates(_gym(), "Which gym do I go to currently?")
+    assert [m["id"] for m in out] == [2, 1] and out[0]["update_of"] == 1
+
+
+def test_the_classifier_below_its_threshold_promotes_nothing(monkeypatch):
+    _with_classifier(monkeypatch, lambda e, l: 0.7)
+    assert [m["id"] for m in promote_updates(_gym(), "Which gym do I go to currently?")] == [1, 2]
+
+
+def test_the_classifier_is_not_used_for_questions_about_the_past(monkeypatch):
+    _with_classifier(monkeypatch, lambda e, l: 0.99)
+    assert [m["id"] for m in promote_updates(_gym(), "Which gym did I go to in March?")] == [1, 2]
+
+
+def test_the_classifier_can_veto_a_cue_word_update(monkeypatch):
+    ranked = _ranked([(1, "meera has ballet on tuesdays 4pm at indiranagar club", 1, 0.5, 0.7),
+                      (2, "update: ballet got rescheduled to wednesday afternoons", 4, 0.1, 0.6)])
+    _with_classifier(monkeypatch, lambda e, l: 0.01, veto_below=0.05)
+    assert [m["id"] for m in promote_updates(ranked, "What day does Meera have ballet now?")] == [1, 2]

@@ -1,0 +1,18 @@
+{
+ "split": "LoCoMo dev (5 conversations, 999 questions)",
+ "classifier_off": {
+  "answerable": 762,
+  "answer_f1": 0.3717,
+  "answered": 698,
+  "traps_answered": 159,
+  "classifier_fired": 0
+ },
+ "classifier_on": {
+  "answerable": 762,
+  "answer_f1": 0.3717,
+  "answered": 698,
+  "traps_answered": 159,
+  "classifier_fired": 2
+ },
+ "answers_changed": 0
+}

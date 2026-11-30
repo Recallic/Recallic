@@ -1,0 +1,36 @@
+{
+ "first_grader": "gpt-4o-mini",
+ "second_grader": "openai/gpt-oss-120b (Groq)",
+ "conversation": "conv-47",
+ "answers_compared": 295,
+ "unparsed_gradings": 0,
+ "stopped_because": null,
+ "agreement_lenient": 0.9288,
+ "agreement_strict": 0.9051,
+ "correct_rate_first": {
+  "lenient": 0.7966,
+  "strict": 0.6068
+ },
+ "correct_rate_second": {
+  "lenient": 0.7322,
+  "strict": 0.6339
+ },
+ "by_system": {
+  "recallic": {
+   "n": 84,
+   "agreement_strict": 0.9286
+  },
+  "recallic+llm": {
+   "n": 65,
+   "agreement_strict": 0.9077
+  },
+  "bm25+llm": {
+   "n": 55,
+   "agreement_strict": 0.9273
+  },
+  "full+llm": {
+   "n": 91,
+   "agreement_strict": 0.8681
+  }
+ }
+}

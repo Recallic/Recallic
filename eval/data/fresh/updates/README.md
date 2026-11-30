@@ -12,10 +12,12 @@ eval/data/dev/updates (eval/updates_eval.py --data ...). Messages, questions and
 | gemini_upd4 | 2026-11-29 | 30 (12 update, 9 both_true, 9 unrelated); persona: a 41-year-old school teacher in Kolkata | same checks, all pass | `431b3161c8d97265da4b40b1ee00d2cf9c580ba29eb76b090596f99f09d4fb3f` |
 | gemini_upd5 | 2026-11-29 | 30 (12 update, 9 both_true, 9 unrelated); persona: a 29-year-old software engineer in Bangalore | same checks, all pass | `8b9f0d1e1abb8c4ddda3560d8e169c0b322219d3e770e28baa84a1b7a7d1737a` |
 | gemini_upd6 | 2026-11-29 | 30 (12 update, 9 both_true, 9 unrelated); persona: a 52-year-old shop owner in Chennai | same checks, all pass | `d88a2dd196eb78dc95681b5547a82dee59446c6f501e5f2b70ccea9cfb2c4b3c` |
+| gemini_upd7 | 2026-11-30 | 30 (12 update, 9 both_true, 9 unrelated); persona: a 23-year-old college student in Jaipur | same checks, all pass | `c14703229ce3650e30b9e078ccf1d2f33357672806eb0fde28065bea2a9afae2` |
 
 Protocol: a batch is scored once with the frozen code; after its failures have been looked at it counts as development
 data, and fixes motivated by it must be confirmed on a later batch. gemini_upd1, gemini_upd2 and gemini_upd3 are now
 development data (looked at 2026-11-28). gemini_upd4 was scored once on 2026-11-29 (current reader vs reader
 version 2; eval/results/update_set_fresh/upd4) and is now development data. gemini_upd5 was scored once on 2026-11-29 (balanced vs two cautious variants;
 eval/results/update_set_fresh/upd5) and is now development data. gemini_upd6 was scored once on 2026-11-29 (both modes, attribution rule on and off;
-eval/results/update_set_fresh/upd6) and is now development data; gemini_upd7 is the next unseen batch.
+eval/results/update_set_fresh/upd6) and is now development data. gemini_upd7 was scored once on 2026-11-30 (update classifier off vs on;
+eval/results/update_classifier) and is now development data; gemini_upd8 is the next unseen batch.

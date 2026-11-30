@@ -44,6 +44,10 @@ def _cached(kind, payload, call):
     return out
 
 
+class DailyLimit(RuntimeError):
+    """A free tier's daily request or token limit is used up; retrying today is pointless."""
+
+
 def _post(url, body, headers, tries=8):
     data = json.dumps(body).encode()
     for attempt in range(tries):
@@ -53,7 +57,10 @@ def _post(url, body, headers, tries=8):
             with urllib.request.urlopen(req, timeout=300) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
-            detail = e.read().decode(errors="replace")[:600]
+            detail = e.read().decode(errors="replace")[:4000]
+            if e.code == 429 and ("PerDay" in detail or "(TPD)" in detail or "(RPD)" in detail):
+                quota = re.findall(r'"quotaId":\s*"([^"]+)"', detail) or ["daily limit"]
+                raise DailyLimit(f"{url.split('/')[2]}: {quota[0]}")
             if e.code in (429, 500, 502, 503, 504):
                 # wait what the service asks for (Retry-After header or "try again in 7.5s"), else back off
                 hint = e.headers.get("retry-after") if e.headers else None

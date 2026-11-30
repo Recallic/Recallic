@@ -107,15 +107,28 @@ def promote_updates(ranked, query="", window=5, consider_top=3, max_share=0.3, m
     topics = {id(m): {w for w in _topic_words(m.get("content", "")) if df.get(w, 0) <= limit} for m in head}
     asked = {w for w in _topic_words(query) if df.get(w, 0) <= limit}
     named = _named_in(query)
+    replaces = _classifier_scores(head, query)  # recall.updates.classifier (off by default): updates without a cue word
+
+    def is_update(a, b):
+        clf = replaces.get((id(a), id(b)))
+        if _CHANGE_CUE.search(str(b.get("content", ""))):
+            shared = _same_subject(a, b, topics, asked, named, min_meaning_ratio)
+            if shared and clf is not None and clf["veto"] and clf["score"] < clf["veto"]:
+                return set()  # the classifier is confident the later message does not replace this one
+            return shared
+        if clf is None or clf["score"] < clf["threshold"]:
+            return set()
+        if clf["guarded"]:
+            return _same_subject(a, b, topics, asked, named, min_meaning_ratio)
+        return {"(classifier)"}
+
     for _ in range(window):  # repeat until stable: chains of updates (A -> B -> C)
         moved = False
         for i, a in enumerate(head[:consider_top]):
             for b in head[i + 1:]:
                 if float(b.get("timestamp") or 0) <= float(a.get("timestamp") or 0):
                     continue
-                if not _CHANGE_CUE.search(str(b.get("content", ""))):
-                    continue
-                shared = _same_subject(a, b, topics, asked, named, min_meaning_ratio)
+                shared = is_update(a, b)
                 if not shared:
                     continue
                 b["update_of"] = a.get("id")
@@ -132,18 +145,45 @@ def promote_updates(ranked, query="", window=5, consider_top=3, max_share=0.3, m
     # A later update that already ranks above what it updates needs no move, but it is still an update: mark it
     # (same tests as above), so the outdated memory's span is never shown as the answer (RecallEngine._best_answer).
     for b in head:
-        if b.get("update_of") is not None or not _CHANGE_CUE.search(str(b.get("content", ""))):
+        if b.get("update_of") is not None:
             continue
         for a in head[head.index(b) + 1:consider_top]:
             if float(b.get("timestamp") or 0) <= float(a.get("timestamp") or 0):
                 continue
-            shared = _same_subject(a, b, topics, asked, named, min_meaning_ratio)
+            shared = is_update(a, b)
             if shared:
                 b["update_of"] = a.get("id")
                 b["update_shared_words"] = sorted(shared)[:3]
                 break
     ranked[:window] = head
     return ranked
+
+def _classifier_scores(head, query):
+    """
+    {(id(earlier), id(later)): {"score", "threshold", "guarded", "veto"}} for every pair in `head` where the later
+    memory is stored later, scored by the update classifier (memory/update_classifier.py); {} when it is off.
+    """
+    from .update_classifier import UpdateClassifier, _cfg
+    cfg = (settings.get("recall.updates", {}) or {}).get("classifier") or {}
+    if not cfg.get("enabled"):
+        return {}
+    questions = cfg.get("questions", "not_history")
+    q = str(query or "")
+    if questions == "now" and not asks_about_now(q):
+        return {}  # first-person questions about the present only ("Which gym do I go to?")
+    if questions == "not_history" and (_HISTORY.search(q) or asks_for_earlier(q)):
+        return {}  # "Who WAS the attending physician?" asks about then, not about what replaced it
+    clf = UpdateClassifier.from_config()
+    if clf is None:
+        return {}
+    pairs = [(a, b) for a in head for b in head
+             if a is not b and float(b.get("timestamp") or 0) > float(a.get("timestamp") or 0)]
+    probs = clf.scores(query, [(str(a.get("content", "")), str(b.get("content", ""))) for a, b in pairs])
+    veto = cfg.get("veto_below")
+    base = {"threshold": _cfg()["threshold"], "guarded": bool(cfg.get("require_shared_word", False)),
+            "veto": float(veto) if veto is not None else None}
+    return {(id(a), id(b)): dict(base, score=p) for (a, b), p in zip(pairs, probs)}
+
 
 _EARLIER = re.compile(r"\b(?:originally|initially|at first|original|previous|previously|earlier|used to|"
                       r"before (?:switching|changing|the change|moving|replacing|returning|exchanging|it was))\b", re.I)

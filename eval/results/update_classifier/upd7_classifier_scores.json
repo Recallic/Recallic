@@ -1,0 +1,242 @@
+[
+ {
+  "question": "Where am I doing my part-time work now?",
+  "earlier": "started remote content writing internship for craftsvilla earning 8000 per month",
+  "later": "quit that and joined edtech startup testbook as freelance question reviewer",
+  "label": 1,
+  "group": "update",
+  "score": 0.9998
+ },
+ {
+  "question": "How do I commute to college now?",
+  "earlier": "taking low floor bus number 9a from mansarovar to campus every morning",
+  "later": "taking jaipur metro from mansarovar to sindhi camp and walking the rest",
+  "label": 1,
+  "group": "update",
+  "score": 0.0004
+ },
+ {
+  "question": "Which elective course am I enrolled in this semester?",
+  "earlier": "submitted my elective form choosing cloud computing for final semester",
+  "later": "submitted change request form and got digital marketing approved instead",
+  "label": 1,
+  "group": "update",
+  "score": 0.9998
+ },
+ {
+  "question": "Where do I stay currently in Jaipur?",
+  "earlier": "living in double sharing room at shree ram pg near gopalpura bypass",
+  "later": "shifted to a 2bhk flat in malviya nagar sharing rent with rohit",
+  "label": 1,
+  "group": "update",
+  "score": 0.9998
+ },
+ {
+  "question": "Where do I go to study with my laptop?",
+  "earlier": "sitting at tapri central c-scheme rooftop with laptop for exam prep",
+  "later": "found quiet library study spot at curious life coffee roasters near deer park",
+  "label": 1,
+  "group": "update",
+  "score": 0.0001
+ },
+ {
+  "question": "Which gym do I go to now?",
+  "earlier": "joined gold gym malviya nagar using college student discount pass",
+  "later": "switched to anytime fitness raja park center because it stays open 24 hours",
+  "label": 1,
+  "group": "update",
+  "score": 0.9998
+ },
+ {
+  "question": "What brand of battery is installed in my laptop now?",
+  "earlier": "my dell inspiron original battery dies within twenty minutes of unplugging",
+  "later": "got compatible lapcare battery installed with one year on-site replacement warranty",
+  "label": 1,
+  "group": "update",
+  "score": 0.9997
+ },
+ {
+  "question": "Where are my college friends and I traveling for the weekend?",
+  "earlier": "planning weekend road trip to pushkar with college friends on three bikes",
+  "later": "cancelled pushkar, heading to udaipur lake city by rstc volvo bus instead",
+  "label": 1,
+  "group": "update",
+  "score": 0.9998
+ },
+ {
+  "question": "Which telecom network am I on now?",
+  "earlier": "using vodafone idea 299 monthly recharge pack for mobile data",
+  "later": "ported my sim card to airtel 5g unlimited student plan yesterday",
+  "label": 1,
+  "group": "update",
+  "score": 0.9998
+ },
+ {
+  "question": "Where do I take my Activa for servicing now?",
+  "earlier": "gave activa for servicing at official honda service center in tonk road",
+  "later": "found honest local mechanic at sharma auto clinic near mahesh nagar",
+  "label": 1,
+  "group": "update",
+  "score": 0.9983
+ },
+ {
+  "question": "Who is supervising my final year project?",
+  "earlier": "assigned dr verma as final year btech capstone project faculty guide",
+  "later": "department assigned prof meena as our new project supervisor",
+  "label": 1,
+  "group": "update",
+  "score": 0.2902
+ },
+ {
+  "question": "Where do I get my daily meals from now?",
+  "earlier": "eating daily thali at annapurna bhojnalaya for 2400 per month",
+  "later": "subscribed to marwar tiffin center for light homestyle dal roti meals",
+  "label": 1,
+  "group": "update",
+  "score": 0.0101
+ },
+ {
+  "question": "Where do I go to drink kulhad chai and bun maska?",
+  "earlier": "sipping cutting kulhad chai and bun maska at tapri central on jln marg",
+  "later": "watching late night movie show at world trade park cinepolis mall",
+  "label": 0,
+  "group": "both_true",
+  "score": 0.0001
+ },
+ {
+  "question": "Which bank account do I use for my daily UPI payments?",
+  "earlier": "using zero balance kotak 811 savings account for all gpay and food scan qr codes",
+  "later": "state merit scholarship amount gets deposited directly in sbi university branch account",
+  "label": 0,
+  "group": "both_true",
+  "score": 0.0001
+ },
+ {
+  "question": "What bag do I carry to college for lectures?",
+  "earlier": "carrying black fastrack backpack for college lectures and laptop charger",
+  "later": "packing gym shaker and extra sneakers in decathlon duffle bag",
+  "label": 0,
+  "group": "both_true",
+  "score": 0.0001
+ },
+ {
+  "question": "What shoes do I wear daily to college classes?",
+  "earlier": "wearing white sparx casual sneakers daily to college classes",
+  "later": "wearing waterproof bata floaters when roads get waterlogged near sindhi camp",
+  "label": 0,
+  "group": "both_true",
+  "score": 0.0001
+ },
+ {
+  "question": "Where did I eat the crispy pyaaz kachori?",
+  "earlier": "ate two crispy hot pyaaz kachori at rawat mishtan bhandar near station",
+  "later": "had saffron pista faluda ice cream at gulab ji chai wale corner",
+  "label": 0,
+  "group": "both_true",
+  "score": 0.0001
+ },
+ {
+  "question": "What game do I play competitively on my laptop?",
+  "earlier": "grinding ranked competitive matches in valorant on my laptop with discord friends",
+  "later": "played five matches of fifa 24 on rohit playstation in the living room",
+  "label": 0,
+  "group": "both_true",
+  "score": 0.0001
+ },
+ {
+  "question": "Which subject's scheduling algorithms am I revising notes for?",
+  "earlier": "preparing sem exam revision notes for operating systems scheduling algorithms",
+  "later": "practicing sql query joins and normalization questions for database management systems",
+  "label": 0,
+  "group": "both_true",
+  "score": 0.0001
+ },
+ {
+  "question": "Which app did I use to book the bus to visit my parents?",
+  "earlier": "booked sleeper bus on redbus app to visit parents in alwar this weekend",
+  "later": "booked double decker train ticket on irctc portal for tech fest in delhi",
+  "label": 0,
+  "group": "both_true",
+  "score": 0.0001
+ },
+ {
+  "question": "Which earphones do I use while commuting on my scooty?",
+  "earlier": "wearing boat rockerz neckband while riding scooty and listening to podcasts",
+  "later": "plugged in hyperx cloud wired headset for late night coding and gaming discord calls",
+  "label": 0,
+  "group": "both_true",
+  "score": 0.0001
+ },
+ {
+  "question": "What is my engineering branch?",
+  "earlier": "submitted my computer science lab file assignment on socket programming",
+  "later": "rohit has his manufacturing workshop practical viva in mechanical department",
+  "label": 0,
+  "group": "unrelated",
+  "score": 0.0001
+ },
+ {
+  "question": "What phone model do I own?",
+  "earlier": "dropped my redmi note 12 on hostel stairs, back glass got a hairline crack",
+  "later": "rohit bought a new oneplus nord ce4 during amazon great indian festival sale",
+  "label": 0,
+  "group": "unrelated",
+  "score": 0.0048
+ },
+ {
+  "question": "Where is my hometown?",
+  "earlier": "taking rstc express bus to my hometown alwar to celebrate diwali with family",
+  "later": "rohit boarded mandore express train to visit his parents in jodhpur",
+  "label": 0,
+  "group": "unrelated",
+  "score": 0.0001
+ },
+ {
+  "question": "How much do I earn from my freelance work monthly?",
+  "earlier": "credited with 8000 rs in my bank for monthly freelance content tasks",
+  "later": "aman earns 15000 rs doing evening web development for an agency in vaishali nagar",
+  "label": 0,
+  "group": "unrelated",
+  "score": 0.0001
+ },
+ {
+  "question": "What is my eye prescription power?",
+  "earlier": "lenskart vision test report says my eye power is minus 1.50 in both eyes",
+  "later": "rohit tested his eyes, doctor prescribed him minus 3.25 lenses",
+  "label": 0,
+  "group": "unrelated",
+  "score": 0.0001
+ },
+ {
+  "question": "What two-wheeler do I own?",
+  "earlier": "filled 400 rs petrol in my grey honda activa scooty at ioc bunk",
+  "later": "aman rode his royal enfield classic 350 to nahargarh fort for sunset photos",
+  "label": 0,
+  "group": "unrelated",
+  "score": 0.0001
+ },
+ {
+  "question": "When is my birthday?",
+  "earlier": "threw a maggi and cold drink party for my 23rd birthday on 14th june",
+  "later": "rohit birthday is coming up on 25th november, collecting money for cake from friends",
+  "label": 0,
+  "group": "unrelated",
+  "score": 0.0001
+ },
+ {
+  "question": "Which competitive exam am I preparing for?",
+  "earlier": "solving past ten years solved papers for gate computer science exam",
+  "later": "aman joined time institute weekend batch to prepare for cat mba entrance",
+  "label": 0,
+  "group": "unrelated",
+  "score": 0.0001
+ },
+ {
+  "question": "What is my father's profession?",
+  "earlier": "papa is a government school headmaster in alwar district teaching science",
+  "later": "rohit father runs a wholesale marble and granite business in makrana",
+  "label": 0,
+  "group": "unrelated",
+  "score": 0.0001
+ }
+]
