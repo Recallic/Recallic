@@ -1,5 +1,7 @@
 # recallic-ai-sdk: Recallic memory for the Vercel AI SDK
 
+Website: [recallic.com](https://www.recallic.com)
+
 *Formerly `recallix-ai-sdk` (0.1.x); renamed with the project, nothing else changed.*
 
 `recallicMemory()` is AI SDK middleware that gives any model a self-hosted

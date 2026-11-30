@@ -1,5 +1,7 @@
 # recallic-adk: Recallic memory for Google ADK agents
 
+Website: [recallic.com](https://www.recallic.com)
+
 *Formerly `recallix-adk` (0.1.x); renamed with the project, nothing else changed.*
 
 `RecallicMemoryService` plugs a self-hosted [Recallic](https://github.com/Recallic/Recallic) server into

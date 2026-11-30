@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "recallic"
-version = "0.3.0"
+version = "0.3.1"
 description = "Python client and MCP server for Recallic, an LLM-free memory layer for AI agents"
 readme = "README.md"
 requires-python = ">=3.9"
@@ -13,7 +13,7 @@ license = { text = "Apache-2.0" }
 keywords = ["memory", "ai-agents", "llm", "mcp", "rag"]
 
 [project.urls]
-Homepage = "https://github.com/Recallic/Recallic"
+Homepage = "https://www.recallic.com"
 Source = "https://github.com/Recallic/Recallic"
 
 [project.scripts]

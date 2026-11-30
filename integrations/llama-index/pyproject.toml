@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "llama-index-memory-recallic"
-version = "0.2.0"
+version = "0.2.1"
 description = "Recallic as long-term memory of LlamaIndex agents: self-hosted, no LLM calls for memory, says when it has no record."
 readme = "README.md"
 license = "Apache-2.0"
@@ -12,7 +12,8 @@ requires-python = ">=3.10"
 dependencies = ["llama-index-core>=0.12.40", "recallic>=0.3.0"]
 
 [project.urls]
-Homepage = "https://github.com/Recallic/Recallic/tree/main/integrations/llama-index"
+Homepage = "https://www.recallic.com"
+Source = "https://github.com/Recallic/Recallic/tree/main/integrations/llama-index"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/llama_index"]

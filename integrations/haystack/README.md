@@ -1,5 +1,7 @@
 # recallic-haystack: Recallic memory for Haystack agents
 
+Website: [recallic.com](https://www.recallic.com)
+
 *Formerly `recallix-haystack` (0.1.x); renamed with the project, nothing else changed.*
 
 `RecallicMemoryStore` plugs a self-hosted [Recallic](https://github.com/Recallic/Recallic) server into

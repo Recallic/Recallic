@@ -1,5 +1,7 @@
 # llama-index-memory-recallic: Recallic memory for LlamaIndex agents
 
+Website: [recallic.com](https://www.recallic.com)
+
 *Formerly `llama-index-memory-recallix` (0.1.x); renamed with the project, nothing else changed.*
 
 `RecallicMemoryBlock` plugs a self-hosted [Recallic](https://github.com/Recallic/Recallic) server into

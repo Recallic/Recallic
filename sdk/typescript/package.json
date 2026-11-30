@@ -1,6 +1,6 @@
 {
     "name": "recallic",
-    "version": "0.3.0",
+    "version": "0.3.1",
     "description": "TypeScript client for Recallic, an LLM-free memory layer for AI agents",
     "main": "dist/index.js",
     "types": "dist/index.d.ts",
@@ -20,6 +20,7 @@
         "rag"
     ],
     "license": "Apache-2.0",
+    "homepage": "https://www.recallic.com",
     "repository": {
         "type": "git",
         "url": "git+https://github.com/Recallic/Recallic.git",

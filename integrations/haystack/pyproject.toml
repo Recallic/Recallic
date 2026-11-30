@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "recallic-haystack"
-version = "0.2.0"
+version = "0.2.1"
 description = "Recallic as the memory store of Haystack agents: self-hosted, no LLM calls for memory, says when it has no record."
 readme = "README.md"
 license = "Apache-2.0"
@@ -15,7 +15,8 @@ dependencies = ["haystack-ai>=2.18", "recallic>=0.3.0"]
 agent = ["haystack-experimental>=0.15", "haystack-ai<2.24"]  # the experimental Agent does not run on newer haystack-ai yet
 
 [project.urls]
-Homepage = "https://github.com/Recallic/Recallic/tree/main/integrations/haystack"
+Homepage = "https://www.recallic.com"
+Source = "https://github.com/Recallic/Recallic/tree/main/integrations/haystack"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/recallic_haystack"]

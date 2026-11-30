@@ -1,5 +1,7 @@
 # langchain-recallic: Recallic memory for LangChain and LangGraph
 
+Website: [recallic.com](https://www.recallic.com)
+
 Long-term memory for [LangChain](https://www.langchain.com) and [LangGraph](https://www.langchain.com/langgraph)
 agents, backed by a self-hosted [Recallic](https://github.com/Recallic/Recallic) server.
 

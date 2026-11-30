@@ -1,5 +1,7 @@
 # recallic (TypeScript)
 
+Website: [recallic.com](https://www.recallic.com)
+
 Client for [Recallic](https://github.com/Recallic/Recallic): an LLM-free memory layer for AI
 agents. Recallic runs on your own machine, needs no LLM calls, and declines instead of guessing.
 
