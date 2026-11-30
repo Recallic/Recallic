@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.recallic/recallic",
+  "title": "Recallic",
+  "description": "Self-hosted long-term memory for AI agents: keeps facts current, says when it does not know.",
+  "websiteUrl": "https://www.recallic.com",
+  "repository": {"url": "https://github.com/Recallic/Recallic", "source": "github", "subfolder": "sdk/python"},
+  "version": "0.3.2",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "recallic",
+      "version": "0.3.2",
+      "runtimeHint": "uvx",
+      "transport": {"type": "stdio"},
+      "environmentVariables": [
+        {"name": "RECALLIC_API_KEY", "description": "API key created on your self-hosted Recallic server", "isRequired": true, "isSecret": true, "format": "string"},
+        {"name": "RECALLIC_URL", "description": "Base URL of your Recallic server", "isRequired": false, "format": "string", "default": "http://localhost:8000"},
+        {"name": "RECALLIC_AGENT_ID", "description": "Agent name for memories written through this client", "isRequired": false, "format": "string", "default": "mcp"}
+      ]
+    }
+  ]
+}

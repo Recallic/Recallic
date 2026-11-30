@@ -1,5 +1,6 @@
 """Recallic memory for Haystack agents."""
 from .memory_store import RecallicMemoryStore
+from .tools import recallic_tools
 
-__all__ = ["RecallicMemoryStore"]
-__version__ = "0.2.1"
+__all__ = ["RecallicMemoryStore", "recallic_tools"]
+__version__ = "0.3.0"

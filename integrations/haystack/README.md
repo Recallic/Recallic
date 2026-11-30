@@ -4,9 +4,13 @@ Website: [recallic.com](https://www.recallic.com)
 
 *Formerly `recallix-haystack` (0.1.x); renamed with the project, nothing else changed.*
 
-`RecallicMemoryStore` plugs a self-hosted [Recallic](https://github.com/Recallic/Recallic) server into
-[Haystack](https://haystack.deepset.ai) agents as their memory store. It follows Haystack's `MemoryStore`
-protocol (`haystack_experimental.memory_stores`), so it drops in where the Mem0 store goes.
+Long-term memory for [Haystack](https://haystack.deepset.ai) agents from a self-hosted
+[Recallic](https://github.com/Recallic/Recallic) server, two ways:
+
+* **`recallic_tools(store)`**: `recall_memory` and `save_memory` tools for Haystack's core `Agent`
+  (Haystack 2.x and 3.x). The agent looks things up and keeps facts when it decides to.
+* **`RecallicMemoryStore`**: Haystack's `MemoryStore` protocol (`haystack_experimental.memory_stores`), so it drops
+  in where the Mem0 store goes in the experimental Agent.
 
 * **No LLM calls for memory.** Storing and searching use Recallic's local models.
 * **Honest search.** When nothing answers the query, `search_memories` returns no memories instead of
@@ -18,7 +22,8 @@ protocol (`haystack_experimental.memory_stores`), so it drops in where the Mem0 
 ## Install
 
 ```bash
-pip install "recallic-haystack[agent]"     # haystack-ai, haystack-experimental (for Agent) and the recallic SDK
+pip install recallic-haystack              # with haystack-ai 2.18+ or 3.x and the recallic SDK
+pip install "recallic-haystack[agent]"     # also haystack-experimental, for its Agent with memory_store=
 ```
 
 Run Recallic ([quickstart](../../docs/quickstart.md)) and create a key with role `service` (it acts for each user):
@@ -28,7 +33,27 @@ python -m backend.tools.keys create --user my-haystack-app --role service
 export RECALLIC_API_KEY=rx_...
 ```
 
-## Use with a Haystack agent
+## Use with Haystack's Agent (tools)
+
+```python
+from haystack.components.agents import Agent
+from haystack.components.generators.chat import OpenAIChatGenerator
+from haystack.dataclasses import ChatMessage
+from recallic_haystack import RecallicMemoryStore, recallic_tools
+
+store = RecallicMemoryStore(base_url="http://localhost:8000")
+agent = Agent(chat_generator=OpenAIChatGenerator(), tools=recallic_tools(store),
+              system_prompt="Use recall_memory for anything the user told you before; save_memory for new facts.",
+              state_schema={"user_id": {"type": str}})          # the user comes from each run
+
+agent.run(messages=[ChatMessage.from_user("I moved to Pune in March.")], user_id="alice")
+agent.run(messages=[ChatMessage.from_user("Where did I move?")], user_id="alice")    # recall_memory -> Pune
+```
+
+`recall_memory` answers "No stored memory answers this" when nothing does, so the model is not handed near-misses.
+`recallic_tools(store, user_id="alice")` fixes the user instead of reading it from the run.
+
+## Use with the experimental Agent (memory store)
 
 ```python
 from haystack.components.generators.chat import OpenAIChatGenerator
@@ -62,13 +87,14 @@ Notes:
 * A message's original time can be given as `meta={"timestamp": <unix seconds>}`.
 * Needs Recallic server 0.2.5 or newer. `add_memories` sends the messages in one request per 100 on server 0.2.6
   or newer, and one request per message before that.
-* Tested with haystack-ai 2.23 + haystack-experimental 0.19 (store and Agent), and with haystack-ai 3.5 (store; the
-  experimental Agent does not yet run on Haystack 3.x, which is a Haystack-side pairing, not this package). If the
-  Agent import fails, pin `haystack-ai` to the release matching your `haystack-experimental`.
+* Tested with haystack-ai 3.5 (core Agent with `recallic_tools`, and the store) and with haystack-ai 2.23 +
+  haystack-experimental 0.19 (experimental Agent with `memory_store=`; it does not yet run on Haystack 3.x, a
+  Haystack-side pairing). If that Agent's import fails, pin `haystack-ai` to the release matching your
+  `haystack-experimental`.
 
 ## Tests
 
 Against a running Recallic: `RECALLIC_URL=... RECALLIC_SERVICE_KEY=rx_... [RECALLIC_ADMIN_KEY=rx_...] pytest tests`.
-They include a real `haystack_experimental` Agent run with a scripted model.
+They include real Agent runs (core Agent with the tools; experimental Agent with the store) with a scripted model.
 
 Licence: Apache-2.0.

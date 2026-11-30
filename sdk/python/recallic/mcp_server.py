@@ -26,7 +26,15 @@ import json
 import os
 import sys
 
-SERVER_INFO = {"name": "recallic", "version": "1.0.0"}
+def _version():
+    try:
+        from importlib.metadata import version
+        return version("recallic")
+    except Exception:  # running from a source checkout without the package installed
+        return "0.0.0"
+
+
+SERVER_INFO = {"name": "recallic", "version": _version()}
 SUPPORTED_VERSIONS = ("2025-06-18", "2025-03-26", "2024-11-05")
 
 INSTRUCTIONS = (

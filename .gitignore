@@ -67,3 +67,10 @@ storage/
 
 # Phase 6 training data (some sources are CC BY-SA; never committed)
 .phase6_data/
+
+# built Python packages (python -m build / pyproject-build)
+integrations/*/dist/
+legacy/*/dist/
+
+# private submission drafts
+submissions/

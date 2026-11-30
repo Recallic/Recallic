@@ -223,7 +223,7 @@ Recallic does not).
 
 ## License
 
-- **Recallic (server, engine, everything in this repository except the SDKs):**
+- **Recallic (server, engine, everything in this repository except the SDKs and integrations):**
   [Functional Source License 1.1, ALv2 Future License](LICENSE) (FSL-1.1-ALv2).
   - **What you may do:** use, modify and self-host it for anything, including inside your own commercial
     products.
@@ -232,6 +232,9 @@ Recallic does not).
   - **Each version becomes Apache 2.0** two years after release.
 - **Client SDKs** ([`sdk/python`](sdk/python), [`sdk/typescript`](sdk/typescript)), published as `recallic` on PyPI and
   npm: [Apache 2.0](sdk/python/LICENSE).
+- **Integrations** ([`integrations/`](integrations): LangChain, LlamaIndex, Haystack, Google ADK, Vercel AI SDK, Open WebUI),
+  published as `langchain-recallic`, `llama-index-memory-recallic`, `recallic-haystack`, `recallic-adk` and
+  `recallic-ai-sdk`: [Apache 2.0](integrations/langchain/LICENSE), each folder with its own LICENSE file.
 - **Earlier releases:** versions up to commit `e5fddcd0` (2026-11-24) were released under Apache 2.0 and stay available
   under it.
 

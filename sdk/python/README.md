@@ -2,6 +2,8 @@
 
 Website: [recallic.com](https://www.recallic.com)
 
+<!-- mcp-name: com.recallic/recallic -->
+
 Client and MCP server for [Recallic](https://github.com/Recallic/Recallic): an LLM-free memory
 layer for AI agents. Recallic runs on your own machine, needs no LLM calls, and declines
 instead of guessing.
