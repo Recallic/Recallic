@@ -30,7 +30,7 @@
    "tokens_per_question": 646
   },
   "full+llm": {
-   "label": "The whole chat history + the AI",
+   "label": "The whole chat history + the AI (only for short histories, 70\u00d7 the cost)",
    "right": 122,
    "wrong": 16,
    "dont_know": 12,

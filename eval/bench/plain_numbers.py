@@ -42,6 +42,9 @@ def main():
             "dont_know_per_100": round(100 * idk / len(real)),
             "tricked_per_10": round(10 * tricked / max(1, len(trick)), 1),
             "tokens_per_question": round(tokens)}
+    # sending the whole history only works while it fits in one AI request, and costs this many times more per question
+    ratio = round(out["systems"]["full+llm"]["tokens_per_question"] / max(1, out["systems"]["recallic+llm"]["tokens_per_question"]) / 10) * 10
+    out["systems"]["full+llm"]["label"] += f" (only for short histories, {ratio}× the cost)"
     path = Path(args.run_dir) / f"plain_{args.conversation}.json"
     path.write_text(json.dumps(out, indent=1) + "\n")
     print(json.dumps(out, indent=1))
