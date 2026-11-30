@@ -130,35 +130,34 @@ const { text } = await generateText({
     {
         slug: "haystack",
         name: "Haystack",
-        title: "A memory store for Haystack agents",
-        description: "RecallicMemoryStore follows Haystack's MemoryStore protocol: agents remember what each user said, re-adding a conversation is safe, and searches return nothing rather than near-misses when nothing answers.",
-        lede: "A Haystack MemoryStore backed by your own Recallic server. The agent searches before it answers and adds the conversation after.",
+        title: "Long-term memory for Haystack agents",
+        description: "recallic_tools gives Haystack's Agent (2.x and 3.x) recall_memory and save_memory tools over your own Recallic server; RecallicMemoryStore follows the MemoryStore protocol. Searches say when there is no record. No LLM calls for memory.",
+        lede: "Memory tools for Haystack's Agent, per user from each run, or a MemoryStore for the experimental Agent. Backed by your own Recallic server.",
         packageName: "recallic-haystack",
-        install: "pip install \"recallic-haystack[agent]\"",
+        install: "pip install recallic-haystack",
         codeLabel: "Python",
-        code: `from haystack.components.generators.chat import OpenAIChatGenerator
+        code: `from haystack.components.agents import Agent
+from haystack.components.generators.chat import OpenAIChatGenerator
 from haystack.dataclasses import ChatMessage
-from haystack_experimental.components.agents import Agent
-from recallic_haystack import RecallicMemoryStore
+from recallic_haystack import RecallicMemoryStore, recallic_tools
 
 store = RecallicMemoryStore(base_url="http://localhost:8000")   # key from RECALLIC_API_KEY
-agent = Agent(chat_generator=OpenAIChatGenerator(), memory_store=store,
-              system_prompt="You are a helpful assistant.")
+agent = Agent(chat_generator=OpenAIChatGenerator(), tools=recallic_tools(store),
+              system_prompt="Use recall_memory for anything the user told you before; save_memory for new facts.",
+              state_schema={"user_id": {"type": str}})
 
-agent.run(messages=[ChatMessage.from_user("I moved to Pune in March.")],
-          memory_store_kwargs={"user_id": "alice"})
-agent.run(messages=[ChatMessage.from_user("Where did I move?")],
-          memory_store_kwargs={"user_id": "alice"})`,
+agent.run(messages=[ChatMessage.from_user("I moved to Pune in March.")], user_id="alice")
+agent.run(messages=[ChatMessage.from_user("Where did I move?")], user_id="alice")`,
         points: [
-            "Follows the MemoryStore protocol of haystack-experimental: add, search, delete, and serialization with a Secret.",
-            "When nothing answers, search returns no memories instead of near-misses for the model to guess from.",
-            "The agent hands over the whole conversation after each run; Recallic stores each message once.",
-            "Tested with a real Haystack Agent run (haystack-ai 2.23 with haystack-experimental 0.19).",
+            "recallic_tools: recall_memory and save_memory for Haystack's core Agent; the user comes from each run's state.",
+            "When nothing answers, recall_memory says there is no record instead of passing near-misses.",
+            "RecallicMemoryStore follows haystack-experimental's MemoryStore protocol, where the Mem0 store goes.",
+            "Tested with real Agent runs on haystack-ai 3.5 and 2.23.",
         ],
         settings: [
             ["agent_id", "haystack", "Recallic agent id; each agent reads back what it wrote"],
             ["mode", "server's", "cautious, balanced or helpful"],
-            ["store_roles", "(\"user\",)", "which message roles are stored"],
+            ["user_id", "from the run", "recallic_tools(store, user_id=...) fixes it instead"],
         ],
         readme: `${REPO}/integrations/haystack/README.md`,
         registry: { label: "PyPI", href: "https://pypi.org/project/recallic-haystack/" },
@@ -237,6 +236,285 @@ await memory.add_session_to_memory(session)`,
         registry: { label: "PyPI", href: "https://pypi.org/project/recallic-adk/" },
     },
     {
+        slug: "agent-framework",
+        name: "Microsoft Agent Framework",
+        title: "Long-term memory for Microsoft Agent Framework agents",
+        description: "RecallicContextProvider gives Microsoft Agent Framework agents long-term memory from your own Recallic server: it recalls what each user said before every run, says when there is no record, and needs no LLM calls for memory.",
+        lede: "A context provider. Before each run it recalls what this user said before and adds it to the agent's instructions; after the run it stores what they said.",
+        packageName: "agent-framework-recallic",
+        install: "pip install agent-framework-recallic",
+        codeLabel: "Python",
+        code: `import os
+from agent_framework import Agent
+from agent_framework.openai import OpenAIChatClient
+from agent_framework_recallic import RecallicContextProvider
+
+memory = RecallicContextProvider(os.environ["RECALLIC_SERVICE_KEY"], base_url="http://localhost:8000")
+agent = Agent(client=OpenAIChatClient(), instructions="You are a helpful assistant.",
+              context_providers=[memory])
+
+session = agent.create_session()
+session.state["user_id"] = "alice"
+await agent.run("I moved to Pune in March.", session=session)
+
+later = agent.create_session()                     # days later, a new session
+later.state["user_id"] = "alice"
+await agent.run("Which city did I move to?", session=later)   # "Pune."`,
+        points: [
+            "Recalls on the user's latest message before each run and adds the memories to the instructions; your own instructions are kept.",
+            "When nothing answers, the model is told there is no record instead of being handed near-misses.",
+            "Stores the user's messages after the run (not the model's replies). The user comes from the session state, the run, or a fixed id.",
+            "Optional recall_memory and save_memory tools. Tested with a real Agent run on agent-framework-core 1.26.",
+        ],
+        settings: [
+            ["user_id", "None", "the user when the session and run name none"],
+            ["agent_id", "agent-framework", "Recallic agent id; each agent reads back what it wrote"],
+            ["mode", "server's", "cautious, balanced or helpful"],
+            ["limit", "5", "memories given to the model per run"],
+            ["add_tools", "False", "also give the model recall_memory and save_memory tools"],
+        ],
+        readme: `${REPO}/integrations/agent-framework/README.md`,
+        registry: { label: "PyPI", href: "https://pypi.org/project/agent-framework-recallic/" },
+    },
+    {
+        slug: "pydantic-ai",
+        name: "Pydantic AI",
+        title: "Long-term memory for Pydantic AI agents",
+        description: "RecallicMemory is a Pydantic AI capability that gives agents long-term memory from your own Recallic server: it recalls what each user said before, says when there is no record, and needs no LLM calls for memory.",
+        lede: "A Pydantic AI capability. Each run it recalls what this user said before that bears on their prompt, then stores the prompt. The user comes from the run's deps.",
+        packageName: "recallic-pydantic-ai",
+        install: "pip install recallic-pydantic-ai",
+        codeLabel: "Python",
+        code: `import os
+from pydantic_ai import Agent
+from recallic_pydantic_ai import RecallicMemory
+
+memory = RecallicMemory(os.environ["RECALLIC_SERVICE_KEY"], base_url="http://localhost:8000")
+agent = Agent("openai:gpt-5-mini", instructions="You are a helpful assistant.", deps_type=str,
+              capabilities=[memory])
+
+agent.run_sync("I moved to Pune in March.", deps="alice")
+
+# days later, a new conversation
+agent.run_sync("Which city did I move to?", deps="alice").output   # "Pune."`,
+        points: [
+            "Recalled memories go in before the prompt as data written by the user, not as instructions, as Pydantic AI recommends for memory.",
+            "When nothing answers, the model is told there is no record instead of guessing.",
+            "Optional recall_memory and save_memory tools, also available on their own with recallic_toolset().",
+            "Works with agent specs. Tested with Pydantic AI 2.77 using its test models.",
+        ],
+        settings: [
+            ["user_id", "None", "the user when the run's deps name none"],
+            ["agent_id", "pydantic-ai", "Recallic agent id; each agent reads back what it wrote"],
+            ["mode", "server's", "cautious, balanced or helpful"],
+            ["limit", "5", "memories given to the model per run"],
+            ["tools", "False", "also give the model recall_memory and save_memory tools"],
+        ],
+        readme: `${REPO}/integrations/pydantic-ai/README.md`,
+        registry: { label: "PyPI", href: "https://pypi.org/project/recallic-pydantic-ai/" },
+    },
+    {
+        slug: "crewai",
+        name: "CrewAI",
+        title: "Long-term memory tools for CrewAI agents",
+        description: "recall_memory and save_memory tools give CrewAI agents long-term memory from your own Recallic server. Recall says when there is no record instead of returning near-misses; no LLM calls for memory.",
+        lede: "Two tools for CrewAI agents: recall_memory looks up what the user told you before, save_memory keeps a new fact.",
+        packageName: "crewai-recallic",
+        install: "pip install crewai-recallic",
+        codeLabel: "Python",
+        code: `import os
+from crewai import Agent, Crew, Task
+from crewai_recallic import recallic_tools
+
+tools = recallic_tools(api_key=os.environ["RECALLIC_SERVICE_KEY"], user_id="alice",
+                       base_url="http://localhost:8000")       # recall_memory, save_memory
+
+assistant = Agent(role="Personal assistant", goal="Help Alice, using what she told you before",
+                  backstory="Look things up with recall_memory before answering; save new facts with save_memory.",
+                  tools=tools, llm="openai/gpt-5-mini")
+task = Task(description="Alice says: {message}", expected_output="A short reply.", agent=assistant)
+crew = Crew(agents=[assistant], tasks=[task])
+
+crew.kickoff(inputs={"message": "I moved to Pune in March."})
+crew.kickoff(inputs={"message": "Which city did I move to?"})      # "Pune."`,
+        points: [
+            "recall_memory returns what this user said before that answers the question, or tells the agent there is no record so it does not guess.",
+            "save_memory stores a fact the user stated about themselves.",
+            "Tools, not CrewAI's memory backend: that backend expects records embedded and scoped by an LLM, which Recallic does without.",
+            "The user is fixed per tool set. Tested with a real Crew run on CrewAI 1.15.",
+        ],
+        settings: [
+            ["user_id", "None", "whose memory the tools read and write"],
+            ["agent_id", "crewai", "Recallic agent id; each agent reads back what it wrote"],
+            ["mode", "server's", "cautious, balanced or helpful (recall)"],
+            ["limit", "5", "memories per lookup"],
+        ],
+        readme: `${REPO}/integrations/crewai/README.md`,
+        registry: { label: "PyPI", href: "https://pypi.org/project/crewai-recallic/" },
+    },
+    {
+        slug: "langflow",
+        name: "Langflow",
+        title: "Long-term memory components for Langflow",
+        description: "Recallic Recall and Recallic Save components give Langflow flows and agents long-term memory from your own Recallic server, with an honest 'no record' when nothing answers. No LLM calls for memory.",
+        lede: "Two components: Recallic Recall returns what this user said before that answers the query, Recallic Save stores their message. Both work as agent tools.",
+        packageName: "langflow-recallic",
+        install: "pip install langflow-recallic",
+        codeLabel: "Setup",
+        code: `# 1. On the Recallic server: a key that acts for each user
+python -m backend.tools.keys create --user my-langflow-app --role service
+
+# 2. In the same environment as Langflow
+pip install langflow-recallic        # Langflow finds the components on its own
+
+# 3. In a flow: Recallic Recall (Query, User ID, URL, API key)
+#    -> Memories (text, or a no-record note)  /  Memory Data (empty when nothing answers)
+#    Recallic Save stores the user's message. Turn on Tool Mode to give either to an Agent.`,
+        points: [
+            "Recallic Recall returns the memories, or a no-record note when nothing answers, so the model is not handed near-misses.",
+            "Installs as a Langflow extension, or paste a single component file into Langflow's custom component editor.",
+            "Each user's memories stay apart (User ID per run; one service key serves everyone).",
+            "Tested with lfx 1.13 against a live Recallic server.",
+        ],
+        settings: [
+            ["User ID", "empty", "whose memory; needed with a service key"],
+            ["Agent ID", "langflow", "Recallic agent id"],
+            ["Mode", "server default", "cautious, balanced or helpful"],
+            ["Max Memories", "5", "memories returned per lookup"],
+        ],
+        readme: `${REPO}/integrations/langflow/README.md`,
+        registry: { label: "PyPI", href: "https://pypi.org/project/langflow-recallic/" },
+    },
+    {
+        slug: "n8n",
+        name: "n8n",
+        title: "Long-term memory for n8n workflows and AI agents",
+        description: "The Recallic community node lets n8n workflows and AI Agents store and recall each user's long-term memory on your own server, and says when it has no record. No LLM calls for memory.",
+        lede: "A community node with Store and Recall operations. It also works as a tool for n8n's AI Agent.",
+        packageName: "n8n-nodes-recallic",
+        install: "Settings → Community nodes → n8n-nodes-recallic",
+        codeLabel: "Setup",
+        code: `# 1. On the Recallic server: a key that acts for each user
+python -m backend.tools.keys create --user my-n8n --role service
+
+# 2. n8n → Settings → Community nodes → Install: n8n-nodes-recallic
+
+# 3. Credentials → Recallic API: URL (from n8n in Docker: http://host.docker.internal:8000), API key
+# 4. Recallic node → Memory → Store or Recall; User ID can be an expression such as {{ $json.userId }}`,
+        points: [
+            "Recall returns answered: false, no memories and a plain 'no stored memory answers this' when nothing answers.",
+            "Store keeps what the user said; Recall takes a mode (cautious, balanced, helpful) and a limit.",
+            "Usable as a tool by n8n's AI Agent. No runtime dependencies; passes n8n's community package scan.",
+            "MIT licence, as n8n requires for community nodes.",
+        ],
+        settings: [
+            ["User ID", "required", "whose memory (an expression works)"],
+            ["Agent ID", "n8n", "Recallic agent id"],
+            ["Mode", "server default", "cautious, balanced or helpful"],
+            ["Max Memories", "5", "memories returned per recall"],
+        ],
+        readme: `${REPO}/integrations/n8n/README.md`,
+    },
+    {
+        slug: "dify",
+        name: "Dify",
+        title: "Long-term memory tools for Dify",
+        description: "A Dify tool plugin with Store memory and Recall memory, backed by your own Recallic server: agents, chatflows and workflows remember each user and say when there is no record. No LLM calls for memory.",
+        lede: "Two tools for Dify agents, chatflows and workflows: Store memory keeps what a user said, Recall memory answers from it or says there is no record.",
+        packageName: "Recallic plugin",
+        install: "Plugins → Install plugin → Local package file",
+        codeLabel: "Setup",
+        code: `# 1. On the Recallic server: a key that acts for each user
+python -m backend.tools.keys create --user my-dify-app --role service
+
+# 2. Build the plugin package (dify CLI) from integrations/dify, then in Dify:
+#    Plugins → Install plugin → Local package file → recallic-0.0.1.difypkg
+
+# 3. Tools → Recallic → Authorize: URL (from Dify in Docker: http://host.docker.internal:8000), API key
+# 4. Add Store memory / Recall memory to an agent, chatflow or workflow`,
+        points: [
+            "Recall memory answers from the user's stored memories, or says 'No stored memory answers this' instead of near-misses.",
+            "The user is set by the app builder (or is the Dify user running the app), never chosen by the model.",
+            "Credentials are checked when saved; a wrong key is rejected.",
+            "Tested end to end in Dify Community Edition. Being submitted to the Dify Marketplace.",
+        ],
+        settings: [
+            ["user_id", "the Dify user", "whose memories to use"],
+            ["agent_id", "default_agent", "Recallic agent id"],
+            ["mode", "server's", "cautious, balanced or helpful"],
+            ["limit", "5", "maximum memories returned"],
+        ],
+        readme: `${REPO}/integrations/dify/README.md`,
+    },
+    {
+        slug: "flowise",
+        name: "Flowise",
+        title: "A long-term memory node for Flowise",
+        description: "A Recallic node for Flowise's Memory category: chains and agents recall what each user said before, are told when there is no record, and store new messages. No LLM calls for memory.",
+        lede: "A memory node. Before each answer it puts what this user said before at the start of the chat history; then it stores what they said.",
+        packageName: "Recallic memory node",
+        install: "Proposed for Flowise; build from source meanwhile",
+        codeLabel: "Setup (until it ships in Flowise)",
+        code: `# 1. On the Recallic server: a key that acts for each user
+python -m backend.tools.keys create --user my-flowise --role service
+
+# 2. Flowise from source, with the Recallic node added
+git clone https://github.com/FlowiseAI/Flowise.git && cd Flowise
+cp -r /path/to/Recallic/integrations/flowise/packages .
+pnpm install && pnpm build && pnpm start
+
+# 3. Memory → Recallic; Credentials → Recallic API`,
+        points: [
+            "Recalled memories go first in the chat history, followed by the chat's recent messages.",
+            "When nothing answers, the model is told there is no record instead of being handed near-misses.",
+            "Stores what the user said, not the replies; Search Only turns storing off. The user can be the Flowise chat ID.",
+            "Tested against Flowise's own code and loads in Flowise 3.1.4; proposed for inclusion in Flowise.",
+        ],
+        settings: [
+            ["User ID", "empty", "whose memory (or use the Flowise chat ID)"],
+            ["Agent ID", "flowise", "Recallic agent id"],
+            ["Mode", "server default", "cautious, balanced or helpful"],
+            ["Search Only", "off", "recall only; do not store"],
+        ],
+        readme: `${REPO}/integrations/flowise/README.md`,
+    },
+    {
+        slug: "librechat",
+        name: "LibreChat",
+        title: "Long-term memory for LibreChat",
+        description: "Give LibreChat long-term memory from your own Recallic server through Recallic's MCP server: one entry in librechat.yaml, each user's memories kept apart, honest 'no record' answers. No LLM calls for memory.",
+        lede: "No code to install in LibreChat: one entry in librechat.yaml starts Recallic's MCP server, and each user brings their own key.",
+        packageName: "recallic (MCP server)",
+        install: "librechat.yaml → mcpServers",
+        codeLabel: "librechat.yaml",
+        code: `mcpServers:
+  recallic:
+    type: stdio
+    command: uvx
+    args: ["recallic"]
+    env:
+      RECALLIC_URL: "http://localhost:8000"
+      RECALLIC_API_KEY: "{{RECALLIC_API_KEY}}"
+      RECALLIC_AGENT_ID: "librechat"
+    customUserVars:
+      RECALLIC_API_KEY:
+        title: "Recallic API key"
+        description: "Your personal Recallic key (starts with rx_)."
+        sensitive: true`,
+        points: [
+            "The model gets recall_memory, store_memory, update_memory, forget_memory and more.",
+            "Each user enters their own key once, so memories stay apart.",
+            "Needs uvx (or pip install recallic) where LibreChat runs; the stock LibreChat Docker image is Node-only.",
+            "LibreChat's own Memories feature is separate and unchanged.",
+        ],
+        settings: [
+            ["RECALLIC_API_KEY", "per user", "each user's own Recallic key"],
+            ["RECALLIC_URL", "http://localhost:8000", "where Recallic runs"],
+            ["RECALLIC_AGENT_ID", "librechat", "name for memories written through LibreChat"],
+        ],
+        readme: `${REPO}/integrations/librechat/README.md`,
+    },
+    {
         slug: "mcp",
         name: "MCP (Claude Desktop, Cursor)",
         title: "An MCP memory server for Claude Desktop and Cursor",
@@ -261,6 +539,7 @@ await memory.add_session_to_memory(session)`,
             ["RECALLIC_API_KEY", "required", "your Recallic key"],
             ["RECALLIC_URL", "http://localhost:8000", "where Recallic runs"],
             ["RECALLIC_AGENT_ID", "mcp", "name for memories written through this client"],
+            ["RECALLIC_USER_ID", "the key's user", "with a service key: the user this server acts for"],
         ],
         readme: `${REPO}/docs/quickstart.md`,
         registry: { label: "PyPI", href: "https://pypi.org/project/recallic/" },

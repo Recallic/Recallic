@@ -1,8 +1,9 @@
 name: Integrations
 
 # Runs every integration's tests against a real Recallic server (engine + API, local embedder):
-# Google ADK, Haystack, LlamaIndex (Python) and the Vercel AI SDK (TypeScript). The Open WebUI filter is
-# tested in the main suite (backend.yml). Weekly as well, so a framework release that breaks an adapter
+# Google ADK, Haystack (2.x and 3.x), LlamaIndex, LangChain, Microsoft Agent Framework, Pydantic AI, CrewAI, Langflow
+# and the Dify plugin (Python); the Vercel AI SDK and the n8n node (TypeScript). The Open WebUI filter is tested in
+# the main suite (backend.yml). The Flowise node's tests need Flowise's monorepo and run there (integrations/flowise). Weekly as well, so a framework release that breaks an adapter
 # shows up within a week even when nothing here changed.
 
 on:
@@ -36,7 +37,7 @@ jobs:
   integrations:
     name: Adapters against a live server
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     defaults:
       run:
         shell: bash   # -eo pipefail: a failing test command fails the step even when piped to tee
@@ -139,6 +140,71 @@ jobs:
           npm ls ai recallic
           npm test | tee node-test.txt
           ! grep -q '# SKIP' node-test.txt   # the live test must have run
+
+      - name: Haystack 3.x (latest haystack-ai; recallic_tools with the core Agent)
+        if: ${{ !cancelled() }}
+        run: |
+          python -m venv /tmp/hay3
+          /tmp/hay3/bin/pip install -q -e sdk/python -e integrations/haystack haystack-ai pytest
+          /tmp/hay3/bin/pip list 2>/dev/null | grep -iE "^haystack"
+          # the experimental Agent does not run on Haystack 3.x; its test runs in the 2.23 step above
+          /tmp/hay3/bin/python -m pytest -q -rs integrations/haystack/tests -k "not haystack_agent" | tee pytest-hay3.txt
+          ! grep -q skipped pytest-hay3.txt
+
+      - name: Microsoft Agent Framework
+        if: ${{ !cancelled() }}
+        run: |
+          python -m venv /tmp/maf
+          /tmp/maf/bin/pip install -q -e sdk/python -e integrations/agent-framework pytest
+          /tmp/maf/bin/pip list 2>/dev/null | grep -iE "^agent-framework-core "
+          /tmp/maf/bin/python -m pytest -q -rs integrations/agent-framework/tests | tee pytest-maf.txt
+          ! grep -q skipped pytest-maf.txt
+
+      - name: Pydantic AI
+        if: ${{ !cancelled() }}
+        run: |
+          python -m venv /tmp/pyd
+          /tmp/pyd/bin/pip install -q -e sdk/python -e integrations/pydantic-ai pytest
+          /tmp/pyd/bin/pip list 2>/dev/null | grep -iE "^pydantic-ai-slim "
+          /tmp/pyd/bin/python -m pytest -q -rs integrations/pydantic-ai/tests | tee pytest-pyd.txt
+          ! grep -q skipped pytest-pyd.txt
+
+      - name: CrewAI
+        if: ${{ !cancelled() }}
+        run: |
+          python -m venv /tmp/crew
+          /tmp/crew/bin/pip install -q -e sdk/python -e integrations/crewai pytest
+          /tmp/crew/bin/pip list 2>/dev/null | grep -iE "^crewai "
+          /tmp/crew/bin/python -m pytest -q -rs integrations/crewai/tests | tee pytest-crew.txt
+          ! grep -q skipped pytest-crew.txt
+
+      - name: Langflow (lfx component classes)
+        if: ${{ !cancelled() }}
+        run: |
+          python -m venv /tmp/lf
+          /tmp/lf/bin/pip install -q -e sdk/python -e integrations/langflow pytest
+          /tmp/lf/bin/pip list 2>/dev/null | grep -iE "^lfx "
+          /tmp/lf/bin/python -m pytest -q -rs integrations/langflow/tests | tee pytest-lf.txt
+          ! grep -q skipped pytest-lf.txt
+
+      - name: Dify plugin
+        if: ${{ !cancelled() }}
+        run: |
+          python -m venv /tmp/dify
+          /tmp/dify/bin/pip install -q -r integrations/dify/requirements.txt pytest
+          /tmp/dify/bin/pip list 2>/dev/null | grep -iE "^dify[_-]plugin "
+          /tmp/dify/bin/python -m pytest -q -rs integrations/dify/tests | tee pytest-dify.txt
+          ! grep -q skipped pytest-dify.txt
+
+      - name: n8n node
+        if: ${{ !cancelled() }}
+        working-directory: integrations/n8n
+        run: |
+          npm ci --ignore-scripts
+          npm run lint
+          npm run build
+          npm test | tee node-test.txt
+          grep -q '# skipped 0\|ℹ skipped 0' node-test.txt   # the live test must have run
 
       - name: Server logs
         if: ${{ failure() }}

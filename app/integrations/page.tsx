@@ -5,7 +5,7 @@ import { Footer } from "@/components/site/Footer";
 import { Eyebrow, Headline, Lede, Section } from "@/components/site/ui";
 import { INTEGRATIONS } from "@/lib/integrations";
 
-const DESCRIPTION = "Recallic plugs into Open WebUI, LangChain and LangGraph, LlamaIndex, the Vercel AI SDK, Haystack, Google ADK and any MCP client (Claude Desktop, Cursor) as self-hosted long-term memory that says when it doesn't know.";
+const DESCRIPTION = "Recallic plugs into LangChain and LangGraph, LlamaIndex, Haystack, CrewAI, Pydantic AI, Microsoft Agent Framework, Google ADK, the Vercel AI SDK, Open WebUI, LibreChat, n8n, Dify, Flowise, Langflow and any MCP client as self-hosted long-term memory that says when it doesn't know.";
 
 export const metadata: Metadata = {
     title: "Integrations",

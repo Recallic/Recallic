@@ -23,6 +23,7 @@ Output: .phase6_data/update_pairs/<model>.jsonl (appended; rerun to add more), o
 """
 import argparse
 import json
+import re
 import random
 import sys
 import threading
@@ -34,6 +35,14 @@ from phase6.common import DATA, Teacher, env  # noqa: E402
 
 OUT = DATA / "update_pairs"
 KINDS = {"replaces": 4, "not_yet": 2, "both_true": 2, "other_person": 2}
+# --focus implicit: the classifier's misses (30 Nov, eval/results/update_classifier) are updates where the new value
+# just appears with no change word; the look-alikes it must still reject are a second, also-true fact on the same
+# topic and the same kind of fact about a family member ("ma" vs "baba").
+KINDS_IMPLICIT = {"replaces_implicit": 4, "both_true_lookalike": 2, "other_person_family": 2, "not_yet": 2}
+LABEL = {"replaces_implicit": "replaces", "both_true_lookalike": "both_true", "other_person_family": "other_person"}
+CHANGE_WORDS = re.compile(r"\b(?:switch\w*|instead|chang\w*|mov(?:e|ed|ing)|shift\w*|replac\w*|no longer|anymore|"
+                          r"stopp?\w*|quit|left|cancel\w*|new|now|from now|updat\w*|transferr?\w*|gave up|dropp?ed|"
+                          r"not .{0,20} any ?more|earlier|before|old)\b", re.I)
 
 AGES = list(range(19, 72, 3))
 JOBS = ["nurse", "bank clerk", "uber driver", "college student", "school principal", "ca intern", "data analyst",
@@ -75,14 +84,30 @@ KIND_TEXT = {
                   "a second item, another context or time, an additional thing. Both stay true"),
     "other_person": ("the later message gives the same kind of fact about SOMEONE ELSE (a named friend, relative or "
                      "colleague, often lowercase in texting). The user's own fact from the earlier message stays true"),
+    "replaces_implicit": ("the later message replaces the fact WITHOUT any change word. It must fill the SAME slot as "
+                          "the earlier one: the same purpose, the same owner, the same occasion, where only one value can "
+                          "be true at a time (the gym I go to; how I get to work; who cooks my lunch; my landlord; my "
+                          "current phone). It just states the new value as the user's present situation, the way people "
+                          "text ('joined chisel fitness near my flat' after 'going to cult fit for workouts'; 'taking the "
+                          "metro to office these days' after 'bus to office every morning'). NOT a second item for a "
+                          "different purpose (that is both_true). The question must ask about that same slot. Do NOT use "
+                          "words like switched, instead, changed, moved, shifted, replaced, new, now, no longer, "
+                          "anymore, stopped, quit, left, cancelled, earlier, old"),
+    "both_true_lookalike": ("the later message names a DIFFERENT place, brand or person of the same type as the earlier "
+                            "one, for a different purpose or occasion, so it looks like a switch but both stay true "
+                            "(earlier: daily gym; later: a weekend swimming pool. earlier: phone for work; later: a "
+                            "phone bought for mom). No change words"),
+    "other_person_family": ("the later message gives the same kind of fact about a FAMILY MEMBER, named by relation the "
+                            "way people text (ma, mom, papa, baba, dadi, bhaiya, didi, my sister, hubby, my son), e.g. "
+                            "the user's medicine earlier, baba's medicine later. The user's own fact stays true"),
 }
 
 
-def request_text(rng):
+def request_text(rng, focus=None):
     persona = f"a {rng.choice(AGES)}-year-old {rng.choice(JOBS)} in {rng.choice(PLACES)}"
     style = rng.choice(STYLES)
     topics = rng.sample(TOPICS, 5)
-    kinds = [k for k, n in KINDS.items() for _ in range(n)]
+    kinds = [k for k, n in (KINDS_IMPLICIT if focus == "implicit" else KINDS).items() for _ in range(n)]
     rng.shuffle(kinds)
     lines = "\n".join(f"{i + 1}. kind \"{k}\": {KIND_TEXT[k]}" for i, k in enumerate(kinds))
     return persona, style, f"""Persona: {persona}. Writing style: {style}.
@@ -98,15 +123,22 @@ Each pair is an object with:
 - "later": the user's later message, days or weeks after (same rules)
 - "question": what the user might ask afterwards about their OWN current fact (first person)
 - "old_value": the user's value in the earlier message (a short exact phrase copied from "earlier")
-- "new_value": for "replaces", the new value (a short exact phrase copied from "later"); for "other_person" and
-  "both_true", the other fact's value (copied from "later"); for "not_yet", "" (empty)
+- "new_value": for "replaces" and "replaces_implicit", the new value (a short exact phrase copied from "later");
+  for the other kinds except "not_yet", the other fact's value (copied from "later"); for "not_yet", "" (empty)
 
-The question's correct answer is "new_value" for "replaces" and "old_value" for the other kinds. Make the messages
+The question's correct answer is "new_value" for "replaces" and "replaces_implicit", and "old_value" for the other
+kinds. Make the messages
 varied and realistic, with real-sounding names, brands and places. Don't reuse the same wording between pairs."""
 
 
 def valid(p):
     try:
+        if p.get("kind") == "replaces_implicit" and CHANGE_WORDS.search(str(p.get("later", ""))):
+            return False  # it must be an update WITHOUT a change word
+        if p.get("kind") == "both_true_lookalike" and CHANGE_WORDS.search(str(p.get("later", ""))):
+            return False
+        p["subkind"] = p.get("kind")
+        p["kind"] = LABEL.get(p.get("kind"), p.get("kind"))
         kind, early, late = p["kind"], p["earlier"].strip(), p["later"].strip()
         old, new = p["old_value"].strip().lower(), (p.get("new_value") or "").strip().lower()
     except (KeyError, AttributeError):
@@ -122,16 +154,16 @@ def valid(p):
     return not (kind == "replaces" and new in early.lower())
 
 
-def worker(model, key_name, n_requests, seed, dry_run, lock, counts):
+def worker(model, key_name, n_requests, seed, dry_run, lock, counts, focus=None):
     key = env().get(key_name)
     if not key:
         print(f"{model}: {key_name} not set, skipped", flush=True)
         return
     teacher = Teacher(key=key, model=model)
     rng = random.Random(seed)
-    out = OUT / f"{model.split('/')[-1]}.jsonl"
+    out = OUT / f"{model.split('/')[-1]}{'_' + focus if focus else ''}.jsonl"
     for i in range(n_requests):
-        persona, style, text = request_text(rng)
+        persona, style, text = request_text(rng, focus)
         res = teacher.chat(SYSTEM, text, max_tokens=3500, temperature=0.9) or {}
         pairs = res.get("pairs") if isinstance(res, dict) else None
         good = [dict(p, persona=persona, style=style, generator=model) for p in (pairs or []) if isinstance(p, dict) and valid(p)]
@@ -154,6 +186,8 @@ def main():
     ap.add_argument("--requests", type=int, default=200, help="requests per generator (10 pairs each)")
     ap.add_argument("--seed", type=int, default=7, help="use a new seed when adding to earlier output (new personas)")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--focus", choices=["implicit"], default=None,
+                    help="implicit: updates with no change word plus their look-alikes (written to <model>_implicit.jsonl)")
     ap.add_argument("--models", default=None,
                     help="comma-separated subset of generator models to run (e.g. qwen/qwen3.8-27b), default all")
     args = ap.parse_args()
@@ -165,7 +199,7 @@ def main():
     if args.models:
         keep = set(args.models.split(","))
         jobs = [j for j in jobs if j[0] in keep]
-    threads = [threading.Thread(target=worker, args=(m, k, args.requests, args.seed + i, args.dry_run, lock, counts))
+    threads = [threading.Thread(target=worker, args=(m, k, args.requests, args.seed + i, args.dry_run, lock, counts, args.focus))
                for i, (m, k) in enumerate(jobs)]
     for t in threads:
         t.start()
