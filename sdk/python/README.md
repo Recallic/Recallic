@@ -47,6 +47,8 @@ mem.update(memory_id, "I moved to Mumbai in March.")
 
 ## Changes
 
+* **0.3.3**: the MCP server takes `RECALLIC_USER_ID`, so one `service` key can serve many users (one server per user).
+* **0.3.2**: a `recallic` command (what `uvx recallic` runs); the MCP server reports its real version.
 * **0.3.0**: renamed from `recallix` to **`recallic`**: `pip install recallic`, `from recallic import Memory`, `recallic-mcp`.
   Nothing else changed; `RECALLIX_API_KEY` / `RECALLIX_URL` and the `recallix-mcp` command still work.
 * **0.2.7**: `update(memory_id, content)` corrects a memory (`PUT /memory/{id}`); the MCP server has an `update_memory` tool.
@@ -66,6 +68,7 @@ mem.update(memory_id, "I moved to Mumbai in March.")
 ```
 
 Environment: `RECALLIC_API_KEY` (required), `RECALLIC_URL` (default `http://localhost:8000`),
-`RECALLIC_AGENT_ID` (default `mcp`).
+`RECALLIC_AGENT_ID` (default `mcp`), `RECALLIC_USER_ID` (with a `service` key: the end user this server acts for;
+default: the key's own user). `uvx recallic` starts the same server.
 
 License: Apache-2.0.

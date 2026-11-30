@@ -138,7 +138,7 @@ function WaitlistForm({ plan }: { plan: Plan }) {
             </button>
             {state === "error" && <p className="text-warn">{message}</p>}
             <p className="text-[12px] leading-snug text-ink-3">
-                We keep your email and answers only to tell you when it&rsquo;s ready and to ask about your needs. To be removed, write to admin@recallic.com.
+                We keep your email and answers only to tell you when it&rsquo;s ready and to ask about your needs. To be removed, write to hello@recallic.com.
             </p>
         </form>
     );

@@ -1,0 +1,44 @@
+identity:
+  author: recallic
+  name: recallic
+  label:
+    en_US: Recallic
+    zh_Hans: Recallic
+  description:
+    en_US: Store and recall long-term memories on your own Recallic server, separated per user and per agent.
+    zh_Hans: 在您自己的 Recallic 服务器上存储和召回长期记忆，按用户和智能体隔离。
+  icon: icon.svg
+  tags:
+    - rag
+credentials_for_provider:
+  recallic_url:
+    type: text-input
+    required: true
+    label:
+      en_US: Recallic URL
+      zh_Hans: Recallic 地址
+    placeholder:
+      en_US: https://recallic.example.com
+      zh_Hans: https://recallic.example.com
+    help:
+      en_US: Base URL of your Recallic server, reachable from the Dify plugin runtime. For Dify in Docker and Recallic on the same machine, use http://host.docker.internal:8000.
+      zh_Hans: 您的 Recallic 服务器地址，需能被 Dify 插件运行环境访问。若 Dify 运行在 Docker 中且 Recallic 在同一台机器上，请使用 http://host.docker.internal:8000。
+  api_key:
+    type: secret-input
+    required: true
+    label:
+      en_US: API key
+      zh_Hans: API 密钥
+    placeholder:
+      en_US: A Recallic key with role "service"
+      zh_Hans: 角色为 "service" 的 Recallic 密钥
+    help:
+      en_US: Create one on the Recallic server with python -m backend.tools.keys create --user my-dify-app --role service
+      zh_Hans: 在 Recallic 服务器上运行 python -m backend.tools.keys create --user my-dify-app --role service 创建
+    url: https://github.com/Recallic/Recallic
+tools:
+  - tools/recall_memory.yaml
+  - tools/store_memory.yaml
+extra:
+  python:
+    source: provider/recallic.py

@@ -1,0 +1,46 @@
+identity:
+  name: store_memory
+  author: recallic
+  label:
+    en_US: Store memory
+    zh_Hans: 存储记忆
+description:
+  human:
+    en_US: Save something the user said so it can be recalled in later conversations.
+    zh_Hans: 保存用户说过的内容，以便在之后的对话中召回。
+  llm: Keep a fact the user stated about themselves (where they live, a plan, a preference) for later conversations, in the user's own words.
+parameters:
+  - name: content
+    type: string
+    required: true
+    form: llm
+    label:
+      en_US: Content
+      zh_Hans: 内容
+    human_description:
+      en_US: The text to remember, ideally the user's own words.
+      zh_Hans: 需要记住的文本，最好是用户的原话。
+    llm_description: The fact to keep, in the user's own words, for example "I moved to Lisbon in March.".
+  - name: user_id
+    type: string
+    required: false
+    form: form
+    label:
+      en_US: User ID
+      zh_Hans: 用户 ID
+    human_description:
+      en_US: Whose memory this is. Leave empty to use the Dify user running the app.
+      zh_Hans: 这条记忆属于哪个用户。留空则使用正在运行应用的 Dify 用户。
+  - name: agent_id
+    type: string
+    required: false
+    form: form
+    label:
+      en_US: Agent ID
+      zh_Hans: 智能体 ID
+    human_description:
+      en_US: Store as this agent's private memory. Leave empty for Recallic's default agent.
+      zh_Hans: 作为该智能体的私有记忆存储。留空则使用 Recallic 默认智能体。
+extra:
+  python:
+    source: tools/store_memory.py

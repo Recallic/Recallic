@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "crewai-recallic"
+version = "0.1.0"
+description = "Recallic memory tools for CrewAI agents: self-hosted, no LLM calls for memory, says when it has no record."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10,<3.14"
+dependencies = ["crewai>=1.0", "recallic>=0.3.0"]
+
+[project.urls]
+Homepage = "https://www.recallic.com"
+Source = "https://github.com/Recallic/Recallic/tree/main/integrations/crewai"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/crewai_recallic"]

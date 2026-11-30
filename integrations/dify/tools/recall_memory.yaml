@@ -1,0 +1,82 @@
+identity:
+  name: recall_memory
+  author: recallic
+  label:
+    en_US: Recall memory
+    zh_Hans: 召回记忆
+description:
+  human:
+    en_US: Look up what this user told the app before. Returns the stored memories that answer the question, or says that no stored memory answers it.
+    zh_Hans: 查找该用户之前告诉过应用的内容。返回能回答问题的已存储记忆，若没有则明确说明。
+  llm: Look up what this user told you in earlier conversations (their facts, plans, preferences). Ask a question, for example "Where does the user live?". When nothing stored answers it, the result says so; then tell the user you have no record instead of guessing.
+parameters:
+  - name: query
+    type: string
+    required: true
+    form: llm
+    label:
+      en_US: Query
+      zh_Hans: 查询
+    human_description:
+      en_US: The question to answer from stored memories.
+      zh_Hans: 需要根据已存储记忆回答的问题。
+    llm_description: The question about the user's past, for example "Where does the user live?".
+  - name: user_id
+    type: string
+    required: false
+    form: form
+    label:
+      en_US: User ID
+      zh_Hans: 用户 ID
+    human_description:
+      en_US: Whose memories to search. Leave empty to use the Dify user running the app.
+      zh_Hans: 要搜索哪个用户的记忆。留空则使用正在运行应用的 Dify 用户。
+  - name: agent_id
+    type: string
+    required: false
+    form: form
+    label:
+      en_US: Agent ID
+      zh_Hans: 智能体 ID
+    human_description:
+      en_US: Recall as this agent (its private memories plus shared ones). Leave empty for Recallic's default agent.
+      zh_Hans: 以该智能体身份召回（其私有记忆及共享记忆）。留空则使用 Recallic 默认智能体。
+  - name: mode
+    type: select
+    required: false
+    form: form
+    label:
+      en_US: Mode
+      zh_Hans: 模式
+    human_description:
+      en_US: How readily recall answers. Leave empty for the server setting.
+      zh_Hans: 召回作答的倾向。留空则使用服务器设置。
+    options:
+      - value: cautious
+        label:
+          en_US: Cautious (fewer wrong answers, more refusals)
+          zh_Hans: 谨慎（错误回答更少，拒答更多）
+      - value: balanced
+        label:
+          en_US: Balanced
+          zh_Hans: 平衡
+      - value: helpful
+        label:
+          en_US: Helpful (answers more counting and time questions)
+          zh_Hans: 积极（回答更多计数和时间类问题）
+  - name: limit
+    type: number
+    required: false
+    form: form
+    default: 5
+    min: 1
+    max: 100
+    label:
+      en_US: Limit
+      zh_Hans: 数量上限
+    human_description:
+      en_US: Maximum number of memories returned.
+      zh_Hans: 返回记忆的最大数量。
+extra:
+  python:
+    source: tools/recall_memory.py

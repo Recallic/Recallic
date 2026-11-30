@@ -99,12 +99,14 @@ def _log(*args):
 
 
 class RecallicMCP:
-    def __init__(self, memory, agent_id="mcp"):
-        self.memory, self.agent_id = memory, agent_id
+    def __init__(self, memory, agent_id="mcp", user_id=None):
+        # user_id: with a "service" key, the end user this server acts for (RECALLIC_USER_ID); None: the key's own user
+        self.memory, self.agent_id, self.user_id = memory, agent_id, user_id or None
+        self._u = {"user_id": self.user_id} if self.user_id else {}  # passed only when set
 
     # -- tools ------------------------------------------------------------
     def _recall(self, query, limit=5, deep=False):
-        out = self.memory.recall(query, limit=int(limit), agent_id=self.agent_id, **({"deep": True} if deep else {}))
+        out = self.memory.recall(query, limit=int(limit), agent_id=self.agent_id, **self._u, **({"deep": True} if deep else {}))
         lines = [f"status: {out.get('status')}", f"reason: {(out.get('receipt') or {}).get('reason', '')}",
                  f"recall_id: {out.get('recall_id')}"]
         for m in out.get("memories", []):
@@ -113,27 +115,27 @@ class RecallicMCP:
         return "\n".join(lines)
 
     def _store(self, content, memory_type="shared"):
-        out = self.memory.store(content, agent_id=self.agent_id, memory_type=memory_type)
+        out = self.memory.store(content, agent_id=self.agent_id, memory_type=memory_type, **self._u)
         return f"{out.get('status')}: memory {out.get('memory_id')}"
 
     def _confirm(self, recall_id, memory_ids):
-        out = self.memory.feedback(recall_id, [int(i) for i in memory_ids])
+        out = self.memory.feedback(recall_id, [int(i) for i in memory_ids], **self._u)
         return f"confirmed ({out.get('labelled_candidates')} candidates labelled)"
 
     def _relevant(self, message):
-        rows = self.memory.proactive(message, agent_id=self.agent_id)
+        rows = self.memory.proactive(message, agent_id=self.agent_id, **self._u)
         return "\n".join(f"- [memory {r['memory_id']}] {r['content']} ({r['why']})" for r in rows) or "nothing relevant"
 
     def _update(self, memory_id, content):
-        out = self.memory.update(int(memory_id), content)
+        out = self.memory.update(int(memory_id), content, **self._u)
         return f"{out.get('status')}: memory {memory_id} is now memory {out.get('memory_id')}"
 
     def _forget(self, memory_id):
-        self.memory.delete(int(memory_id))
+        self.memory.delete(int(memory_id), **self._u)
         return f"memory {memory_id} deleted"
 
     def _export(self):
-        return json.dumps(self.memory.export(), ensure_ascii=False)
+        return json.dumps(self.memory.export(**self._u), ensure_ascii=False)
 
     def call_tool(self, name, args):
         handlers = {"recall_memory": self._recall, "store_memory": self._store, "confirm_answer": self._confirm,
@@ -198,7 +200,8 @@ def main():
         return 1
     memory = Memory(api_key=key, base_url=(os.environ.get("RECALLIC_URL") or os.environ.get("RECALLIX_URL") or "http://localhost:8000"))
     _log(f"recallic MCP server ready ({os.environ.get('RECALLIC_URL') or os.environ.get('RECALLIX_URL') or 'http://localhost:8000'})")
-    RecallicMCP(memory, (os.environ.get("RECALLIC_AGENT_ID") or os.environ.get("RECALLIX_AGENT_ID") or "mcp")).serve()
+    RecallicMCP(memory, (os.environ.get("RECALLIC_AGENT_ID") or os.environ.get("RECALLIX_AGENT_ID") or "mcp"),
+                os.environ.get("RECALLIC_USER_ID")).serve()
     return 0
 
 

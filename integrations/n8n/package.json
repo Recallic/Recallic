@@ -1,0 +1,56 @@
+{
+  "name": "n8n-nodes-recallic",
+  "version": "0.1.0",
+  "description": "Recallic memory for n8n: store and recall a user's memories on your own server, no LLM calls for memory, says when it has no record",
+  "license": "MIT",
+  "homepage": "https://www.recallic.com",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "recallic",
+    "memory",
+    "ai-agents"
+  ],
+  "author": {
+    "name": "Recallic",
+    "email": "hello@recallic.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Recallic/Recallic.git",
+    "directory": "integrations/n8n"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "build:watch": "tsc --watch",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "test": "node --test test/node.test.mjs",
+    "release": "n8n-node release",
+    "prepublishOnly": "n8n-node prerelease"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/RecallicApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Recallic/Recallic.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "0.58.9",
+    "eslint": "9.39.4",
+    "prettier": "3.8.3",
+    "release-it": "20.2.0",
+    "typescript": "5.9.3"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}

@@ -1,0 +1,47 @@
+# Recallic
+
+> Recallic is long-term memory for AI agents that runs on your own server. It stores what a user tells any of their agents, recalls it later by meaning, keeps facts current when they change, and says "I don't know" when nothing it holds answers the question, instead of returning near-misses. Storing and recalling make no LLM calls: small local models (an embedding model and a reading-comprehension model) run on the CPU.
+
+Key facts:
+
+- Self-hosted: one Docker command (`docker compose up -d`); data stays on your server. Memories are separated per user and per agent.
+- Architecture: FastAPI API, a C++ HNSW vector engine, SQLite. No LLM and no external API calls in the memory pipeline.
+- Recall modes: `balanced` (default), `cautious` (declines more; for high-stakes apps), `helpful` (answers more counting and time-between questions).
+- Licensing: the server is source-available under FSL-1.1-ALv2 (each version becomes Apache-2.0 two years after release). The SDKs and integrations are Apache-2.0 (the n8n node is MIT, as n8n requires).
+- Formerly named Recallix.
+
+## Docs
+
+- [Quickstart](https://github.com/Recallic/Recallic/blob/main/docs/quickstart.md): Docker, keys, first store and recall, recall modes, MCP
+- [API reference](https://github.com/Recallic/Recallic/blob/main/docs/api_reference.md): HTTP endpoints
+- [Architecture](https://www.recallic.com/architecture): how storing and recalling work
+- [Benchmark](https://www.recallic.com/benchmark): measured results and how they were measured
+- [Roadmap](https://www.recallic.com/roadmap): current state, including what still falls short
+
+## SDKs
+
+- [Python SDK](https://pypi.org/project/recallic/): `pip install recallic`; also installs the MCP server (`recallic-mcp`, or `uvx recallic`)
+- [TypeScript SDK](https://www.npmjs.com/package/recallic): `npm install recallic`
+
+## Integrations
+
+- [LangChain and LangGraph](https://github.com/Recallic/Recallic/tree/main/integrations/langchain): `langchain-recallic` (middleware for create_agent, retriever, tools)
+- [LlamaIndex](https://github.com/Recallic/Recallic/tree/main/integrations/llama-index): `llama-index-memory-recallic` (memory block)
+- [Haystack](https://github.com/Recallic/Recallic/tree/main/integrations/haystack): `recallic-haystack` (Agent tools and MemoryStore)
+- [Google ADK](https://github.com/Recallic/Recallic/tree/main/integrations/google-adk): `recallic-adk` (memory service)
+- [Vercel AI SDK](https://github.com/Recallic/Recallic/tree/main/integrations/vercel-ai): `recallic-ai-sdk` (language model middleware)
+- [Open WebUI](https://github.com/Recallic/Recallic/tree/main/integrations/open-webui): memory filter for every chat
+- [Microsoft Agent Framework](https://github.com/Recallic/Recallic/tree/main/integrations/agent-framework): `agent-framework-recallic` (context provider)
+- [Pydantic AI](https://github.com/Recallic/Recallic/tree/main/integrations/pydantic-ai): `recallic-pydantic-ai` (capability and tools)
+- [CrewAI](https://github.com/Recallic/Recallic/tree/main/integrations/crewai): `crewai-recallic` (recall and save tools)
+- [Langflow](https://github.com/Recallic/Recallic/tree/main/integrations/langflow): `langflow-recallic` (recall and save components)
+- [n8n](https://github.com/Recallic/Recallic/tree/main/integrations/n8n): `n8n-nodes-recallic` (community node, usable as an AI Agent tool)
+- [Dify](https://github.com/Recallic/Recallic/tree/main/integrations/dify): tool plugin (recall and store)
+- [Flowise](https://github.com/Recallic/Recallic/tree/main/integrations/flowise): memory node
+- [LibreChat](https://github.com/Recallic/Recallic/tree/main/integrations/librechat): setup through the MCP server
+- [MCP server](https://github.com/Recallic/Recallic/blob/main/docs/quickstart.md#8-your-memory-anywhere): one memory shared by Claude Desktop, Cursor and other MCP clients
+
+## Optional
+
+- [Source code](https://github.com/Recallic/Recallic)
+- [Evaluation results](https://github.com/Recallic/Recallic/tree/main/eval/results): every published number comes from here

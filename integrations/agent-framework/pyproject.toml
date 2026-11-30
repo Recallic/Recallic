@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agent-framework-recallic"
+version = "0.1.0"
+description = "Recallic as long-term memory for Microsoft Agent Framework agents: self-hosted, no LLM calls for memory, says when it has no record."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+dependencies = ["agent-framework-core>=1.26,<2", "recallic>=0.3.0"]
+
+[project.urls]
+Homepage = "https://www.recallic.com"
+Source = "https://github.com/Recallic/Recallic/tree/main/integrations/agent-framework"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agent_framework_recallic"]

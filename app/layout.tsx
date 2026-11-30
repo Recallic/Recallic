@@ -34,7 +34,7 @@ const STRUCTURED_DATA = {
       name: "Recallic",
       url: "https://www.recallic.com",
       logo: "https://www.recallic.com/brand/recallic-icon-navy.png",
-      email: "admin@recallic.com",
+      email: "hello@recallic.com",
       sameAs: ["https://github.com/Recallic"],
     },
     {

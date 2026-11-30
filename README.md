@@ -232,9 +232,10 @@ Recallic does not).
   - **Each version becomes Apache 2.0** two years after release.
 - **Client SDKs** ([`sdk/python`](sdk/python), [`sdk/typescript`](sdk/typescript)), published as `recallic` on PyPI and
   npm: [Apache 2.0](sdk/python/LICENSE).
-- **Integrations** ([`integrations/`](integrations): LangChain, LlamaIndex, Haystack, Google ADK, Vercel AI SDK, Open WebUI),
-  published as `langchain-recallic`, `llama-index-memory-recallic`, `recallic-haystack`, `recallic-adk` and
-  `recallic-ai-sdk`: [Apache 2.0](integrations/langchain/LICENSE), each folder with its own LICENSE file.
+- **Integrations** ([`integrations/`](integrations): LangChain, LlamaIndex, Haystack, Google ADK, Vercel AI SDK, Open WebUI,
+  Microsoft Agent Framework, Pydantic AI, CrewAI, Langflow, Dify, Flowise, LibreChat): [Apache 2.0](integrations/langchain/LICENSE),
+  each folder with its own LICENSE file. The n8n node ([`integrations/n8n`](integrations/n8n)) is MIT, as n8n requires
+  for community nodes.
 - **Earlier releases:** versions up to commit `e5fddcd0` (2026-11-24) were released under Apache 2.0 and stay available
   under it.
 

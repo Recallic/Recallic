@@ -1,0 +1,35 @@
+version: 0.0.1
+type: plugin
+author: recallic
+name: recallic
+repo: https://github.com/Recallic/Recallic
+contact: hello@recallic.com
+label:
+  en_US: Recallic
+  zh_Hans: Recallic
+description:
+  en_US: Long-term memory for Dify agents and workflows, stored on your own self-hosted Recallic server. Recall answers only from what was stored and says so when nothing was.
+  zh_Hans: 为 Dify 智能体和工作流提供长期记忆，数据保存在您自己部署的 Recallic 服务器上。召回只依据已存储的内容作答，没有相关记录时会明确说明。
+icon: icon.svg
+tags:
+  - agent
+  - rag
+resource:
+  memory: 268435456
+  permission: {}
+plugins:
+  tools:
+    - provider/recallic.yaml
+meta:
+  version: 0.0.1
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+  minimum_dify_version: 1.0.0
+created_at: 2026-11-30T00:00:00Z
+privacy: PRIVACY.md
+verified: false
