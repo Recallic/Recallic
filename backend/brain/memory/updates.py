@@ -439,10 +439,17 @@ _RELATIONS = {"roommate", "flatmate", "housemate", "sister", "brother", "sis", "
               "dad", "father", "wife", "husband", "hubby", "son", "daughter", "kid", "kids", "child", "children",
               "friend", "bestie", "coworker", "co-worker", "colleague", "boss", "neighbor", "neighbour", "cousin",
               "uncle", "aunt", "auntie", "partner", "girlfriend", "boyfriend", "fiance", "fiancee", "grandson",
-              "granddaughter", "grandma", "grandpa", "nephew", "niece", "in-law", "classmate", "teammate"}
+              "granddaughter", "grandma", "grandpa", "nephew", "niece", "in-law", "classmate", "teammate",
+              # pets: "my dog is called bruno" is not the user's name
+              "dog", "puppy", "cat", "kitten", "pet"}
 _SAME = {"mom": "mother", "mum": "mother", "dad": "father", "hubby": "husband", "sis": "sister", "bro": "brother",
          "kid": "child", "kids": "child", "children": "child", "son": "child", "daughter": "child",
          "co-worker": "coworker", "colleague": "coworker", "neighbour": "neighbor", "auntie": "aunt"}
+# "What is my dog's name?", "Where does my brother live?", "my sister's job": the question is about a relative or pet
+# (its owner or its subject), not about the user. "Where do I take my dog?" is about the user (the dog is the object).
+_ASKS_ABOUT_REL = re.compile(r"\b(?:my|our)\s+([a-z-]+)(?:'s|’s)|"
+                             r"\b(?:is|are|was|were|does|do|did|has|have|will|can)\s+(?:my|our)\s+([a-z-]+)\b|"
+                             r"^\W*(?:my|our)\s+([a-z-]+)\b", re.I)
 _CLAUSE = re.compile(r"[,;.!?]+\s*|\s+(?:but|and|so|because|while|whereas)\s+", re.I)
 _LEAD = re.compile(r"^(?:(?:btw|uff|ok|so|actually|also|then|our|my|his|her|the|a|an)\s+)*", re.I)
 _PERSON_PRONOUN = re.compile(r"^(?:he|she|they|his|her|their)\b", re.I)
@@ -516,6 +523,17 @@ def without_other_people(context, question):
         return context
     q_words = {_rel(w) for w in _WORD.findall(str(question).lower())}
     first_person_q = bool(_FIRST_PERSON.search(str(question)))
+    asked_rels = {_rel(w) for m in _ASKS_ABOUT_REL.finditer(str(question)) for w in m.groups() if w and _rel(w) in _RELATIONS}
+    if asked_rels and cfg.get("asked_relation", True):
+        # "What is my dog's name?" from "My name is Priya and I live in Pune": a memory that never mentions the dog
+        # cannot answer a question about it (it would answer with the user's own name). Found by the fresh-install test.
+        mentioned = {_rel(w) for w in _WORD.findall(context.lower())}
+        # "my flatmate Aman": a memory about aman answers it without saying "flatmate"
+        # (a capitalised word right after the relation; after "dog's" comes what the dog has, "name", not a name)
+        names = {m.group(2).lower() for m in re.finditer(r"\b([A-Za-z-]+)\s+([A-Z][a-z]+)\b", str(question))
+                 if _rel(m.group(1)) in asked_rels}
+        if not (asked_rels | names) & mentioned:
+            return ""
     parts, last, kept, dropped, prev_other = [], 0, [], False, False
     for m in _CLAUSE.finditer(context):
         parts.append((context[last:m.start()], context[m.start():m.end()]))
@@ -532,6 +550,8 @@ def without_other_people(context, question):
             # manager must not be taken to ask about
             possessive = rel.endswith(("'s", "’s"))
             name = words[words.index(rel) + 1] if not possessive and words.index(rel) + 1 < len(words) else None
+            if name in _stopwords():
+                name = None  # "my dog is called bruno": "is" is not the dog's name (and "What is my name?" has "is")
             asked_about = _rel(rel) in q_words or (name and name in q_words)
             other = not asked_about
         elif prev_other and _PERSON_PRONOUN.match(body):

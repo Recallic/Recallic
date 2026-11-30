@@ -15,7 +15,7 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from backend import settings
+from backend import __version__, settings
 from backend.api.agents.router import router as agents_router
 from backend.api.deps import get_memory_manager, get_scheduler
 from backend.api.internal.internal_api import router as internal_router
@@ -40,7 +40,7 @@ async def lifespan(app: FastAPI):
     get_scheduler().stop()
 
 
-app = FastAPI(title="Recallic API", lifespan=lifespan)
+app = FastAPI(title="Recallic API", version=__version__, lifespan=lifespan)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=settings.cors_origins(),

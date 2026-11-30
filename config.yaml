@@ -204,6 +204,8 @@ recall:
     # A memory entirely about someone else then cannot answer (memory/updates.py without_other_people).
     other_people:
       enabled: true
+      asked_relation: true   # a question about a relative or pet ("What is my dog's name?", "Where does my brother live?")
+                             # is answered only from memories that mention them
       named_subjects: true   # also drop clauses whose subject is a lowercase name ("neha works out of manyata") for
                              # first-person questions; eval/results/attribution
     # "Who said what": when a question names one of the speakers, a memory counts as answering

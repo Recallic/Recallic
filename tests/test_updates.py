@@ -388,3 +388,27 @@ def test_the_classifier_can_veto_a_cue_word_update(monkeypatch):
                       (2, "update: ballet got rescheduled to wednesday afternoons", 4, 0.1, 0.6)])
     _with_classifier(monkeypatch, lambda e, l: 0.01, veto_below=0.05)
     assert [m["id"] for m in promote_updates(ranked, "What day does Meera have ballet now?")] == [1, 2]
+
+
+# --- questions about a relative or pet (found by the fresh-install test, 2026-11-30) ---
+
+def test_a_question_about_my_dog_is_not_answered_from_my_own_name():
+    from backend.brain.memory.updates import without_other_people
+    me = "My name is Priya and I live in Pune."
+    for q in ["What is my dog's name?", "What is my wife's name?", "What is my mom's name?", "Where does my brother live?"]:
+        assert without_other_people(me, q) == "", q
+    assert without_other_people(me, "What is my name?") == me
+    assert without_other_people(me, "Where do I take my dog for walks?") == me  # the dog is the object, not the subject
+
+
+def test_a_question_about_a_relative_is_answered_from_a_memory_that_mentions_them():
+    from backend.brain.memory.updates import without_other_people
+    assert without_other_people("my sis riya lives in delhi", "Where does my sister live?") == "my sis riya lives in delhi"
+    assert without_other_people("My dog is called Bruno.", "What is my dog's name?") == "My dog is called Bruno."
+    aman = "aman is doing his md in pediatrics"
+    assert without_other_people(aman, "What specialty is my flatmate Aman doing?") == aman  # named in the question
+
+
+def test_my_pets_name_does_not_answer_a_question_about_my_name():
+    from backend.brain.memory.updates import without_other_people
+    assert without_other_people("My dog is called Bruno.", "What is my name?") == ""
