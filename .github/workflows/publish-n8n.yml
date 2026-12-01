@@ -2,8 +2,7 @@ name: Publish n8n node
 
 # Publishes integrations/n8n (npm `n8n-nodes-recallic`) with an npm provenance statement, which n8n requires for
 # verified community nodes. Run by pushing a tag like `n8n-nodes-recallic@0.1.0` (the version must match
-# integrations/n8n/package.json). Needs the repository secret NPM_TOKEN (an npm granular token that may publish
-# this package).
+# integrations/n8n/package.json). Authenticates with npm Trusted Publishing (OIDC): no token or secret is needed.
 
 on:
   push:
@@ -38,8 +37,8 @@ jobs:
       # n8n's own release command (as in @n8n/node-cli's publish.yml template): inside GitHub Actions it lints, builds
       # and publishes with provenance (NPM_CONFIG_PROVENANCE, RELEASE_MODE). A plain `npm publish` is blocked by the
       # package's prepublishOnly guard on purpose.
+      # npm Trusted Publishing (OIDC, no token): needs npm 11.5+ and the package's Trusted Publisher on npmjs.com set to
+      # Recallic/Recallic, workflow publish-n8n.yml. The first version (0.1.0) was published by hand to create the package.
+      - run: npm install -g npm@latest
       - name: Release (lint, build, publish with provenance)
         run: npm run release
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
