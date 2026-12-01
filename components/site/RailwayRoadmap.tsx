@@ -61,15 +61,27 @@ function TrainArt() {
     );
 }
 
-/** The train on the track: upright with a slight tilt on the bends, facing the way it is moving. */
+/** The train on the track: rotated along the rails, nose first, kept right side up on every bend. */
 function Train({ x, y, angle }: { x: number; y: number; angle: number }) {
-    // angle is the track direction; the track runs downwards, so its horizontal part tells left from right
-    const rad = (angle * Math.PI) / 180, dx = Math.cos(rad), dy = Math.sin(rad);
-    const facingRight = dx >= 0;
-    const tilt = Math.max(-22, Math.min(22, (Math.atan2(dy, Math.abs(dx)) * 180) / Math.PI * 0.35)) * (facingRight ? 1 : -1);
+    const flip = Math.cos((angle * Math.PI) / 180) < 0;   // heading left: mirror so the roof stays on top
     return (
-        <g transform={`translate(${x} ${y + 4}) rotate(${tilt}) scale(${facingRight ? 1 : -1} 1) scale(0.9)`} aria-hidden="true">
+        <g transform={`translate(${x} ${y}) rotate(${angle}) scale(1 ${flip ? -1 : 1}) scale(0.82) translate(0 20)`} aria-hidden="true">
             <TrainArt />
+        </g>
+    );
+}
+
+/** A railway signal at danger: post, head, red lamp lit. Drawn upright with its foot at (0, 0). */
+function Signal({ x, y, label }: { x: number; y: number; label: string }) {
+    return (
+        <g transform={`translate(${x} ${y})`}>
+            <title>{label}</title>
+            <line x1={0} y1={0} x2={0} y2={-40} className="stroke-[var(--color-navy)]" strokeWidth={3} />
+            <line x1={-7} y1={0} x2={7} y2={0} className="stroke-[var(--color-navy)]" strokeWidth={3} strokeLinecap="round" />
+            <rect x={-8} y={-66} width={16} height={30} rx={6} className="fill-[var(--color-navy)]" />
+            <circle cx={0} cy={-58} r={8} className="fill-[#ff3b30]" opacity={0.25} />
+            <circle cx={0} cy={-58} r={4.5} className="fill-[#ff3b30]" />
+            <circle cx={0} cy={-44} r={4} className="fill-ink-3/50" />
         </g>
     );
 }
@@ -154,14 +166,50 @@ export function RailwayRoadmap({ stations }: { stations: Station[] }) {
     const stopFrac = lens ? lens.at[nowIndex] / lens.total : 1;
     const p = useTrainProgress(wrapRef, stopFrac);
     const trainLen = lens ? p * lens.total : 0;
+    const doneLen = lens ? lens.at[nowIndex] : 0;
     const pos = (() => {
         if (!lens || lens.samples.length < 2) return { x: points[0].x, y: points[0].y, angle: 90 };
         const i = Math.min(lens.samples.length - 2, Math.max(0, Math.round(trainLen / STEP)));
         const a = lens.samples[i], b = lens.samples[i + 1];
         return { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2, angle: (Math.atan2(b.y - a.y, b.x - a.x) * 180) / Math.PI };
     })();
+    // The double track built from the sampled centre line: two rails RAIL units either side, sleepers every few
+    // samples, and a red signal on the inside of the curve just before every station still ahead.
+    const RAIL = 8;
+    const rails = (() => {
+        if (!lens || lens.samples.length < 2) return null;
+        const S = lens.samples, n = S.length;
+        const normal = (i: number) => {
+            const a = S[Math.max(0, i - 1)], b = S[Math.min(n - 1, i + 1)];
+            const tx = b.x - a.x, ty = b.y - a.y, l = Math.hypot(tx, ty) || 1;
+            return { x: -ty / l, y: tx / l };
+        };
+        const railPath = (from: number, to: number, side: 1 | -1) => {
+            if (to - from < 1) return "";
+            let out = "";
+            for (let i = from; i <= to; i++) {
+                const nn = normal(i), x = S[i].x + side * RAIL * nn.x, y = S[i].y + side * RAIL * nn.y;
+                out += `${i === from ? "M" : "L"} ${x.toFixed(1)} ${y.toFixed(1)} `;
+            }
+            return out;
+        };
+        const idx = (L: number) => Math.max(0, Math.min(n - 1, Math.round(L / STEP)));
+        const tI = idx(trainLen), dI = idx(doneLen);
+        const both = (f: number, t: number) => [railPath(f, t, 1), railPath(f, t, -1)];
+        const sleepers = [];
+        for (let i = 0; i < n; i += 8) {
+            const nn = normal(i), e = RAIL + 5;
+            sleepers.push({ x1: S[i].x - e * nn.x, y1: S[i].y - e * nn.y, x2: S[i].x + e * nn.x, y2: S[i].y + e * nn.y });
+        }
+        const signals = stations.flatMap((st, k) => {
+            if (st.done) return [];
+            const i = idx(lens.at[k] - 70), nn = normal(i);
+            const side = (S[i].x + nn.x * 10 - W / 2) ** 2 < (S[i].x - nn.x * 10 - W / 2) ** 2 ? 1 : -1;  // inside of the bend
+            return [{ x: S[i].x + side * 34 * nn.x, y: S[i].y + side * 34 * nn.y + 30, label: `Not built yet: ${st.name}` }];
+        });
+        return { travelled: both(0, tI), waiting: both(tI, dI), ahead: both(dI, n - 1), sleepers, signals };
+    })();
     const litUpTo = lens ? lens.at.filter((L) => L <= trainLen + 4).length - 1 : nowIndex;
-    const doneLen = lens ? lens.at[nowIndex] : 0;
 
     return (
         <div ref={wrapRef}>
@@ -169,15 +217,22 @@ export function RailwayRoadmap({ stations }: { stations: Station[] }) {
             <div className="relative hidden md:block" style={{ aspectRatio: `${W} / ${H}` }}>
                 <svg viewBox={`0 0 ${W} ${H}`} className="absolute inset-0 h-full w-full" role="img"
                      aria-label={`Roadmap as a railway: ${stations.filter((s) => s.done).length} stations done, ${stations.filter((s) => !s.done).length} ahead.`}>
-                    {/* sleepers along the whole line */}
-                    <path d={d} fill="none" className="stroke-line" strokeWidth={18} strokeDasharray="3 13" />
-                    {/* the line ahead: dashed */}
-                    <path ref={pathRef} d={d} fill="none" className="stroke-ink-3" strokeWidth={4} strokeDasharray="10 10" strokeLinecap="round" />
-                    {/* the line already travelled: solid */}
-                    {lens && <path d={d} fill="none" className="stroke-good" strokeWidth={6} strokeLinecap="round"
-                                   strokeDasharray={`${trainLen} ${lens.total}`} />}
-                    {lens && <path d={d} fill="none" className="stroke-good/30" strokeWidth={6} strokeLinecap="round"
-                                   strokeDasharray={`0 ${trainLen} ${Math.max(0, doneLen - trainLen)} ${lens.total}`} />}
+                    {/* measuring line (invisible): the track's centre */}
+                    <path ref={pathRef} d={d} fill="none" stroke="none" />
+                    {rails && (
+                        <>
+                            {/* sleepers between and under the rails */}
+                            {rails.sleepers.map((sl, k) => (
+                                <line key={k} x1={sl.x1} y1={sl.y1} x2={sl.x2} y2={sl.y2} className="stroke-[#c9b79c]" strokeWidth={4} strokeLinecap="round" />
+                            ))}
+                            {/* rails: ahead grey, done-but-not-yet-passed faded green, travelled green */}
+                            {[rails.ahead, rails.waiting, rails.travelled].map((seg, k) => seg.map((d2, r) => (
+                                <path key={`${k}-${r}`} d={d2} fill="none" strokeWidth={3.5} strokeLinecap="round"
+                                      className={k === 0 ? "stroke-ink-3/70" : k === 1 ? "stroke-good/35" : "stroke-good"} />
+                            )))}
+                            {rails.signals.map((sg, k) => <Signal key={k} {...sg} />)}
+                        </>
+                    )}
                     {points.map((pt, i) => {
                         const s = stations[i], lit = i <= litUpTo && s.done;
                         return (
@@ -207,15 +262,29 @@ export function RailwayRoadmap({ stations }: { stations: Station[] }) {
                     return (
                         <li key={i} className="relative pl-12 pb-10">
                             <svg className="absolute left-0 top-0 h-full w-10" viewBox="0 0 40 100" preserveAspectRatio="none" aria-hidden="true">
-                                {i < stations.length - 1 && (
-                                    <path d={`M 20 12 C ${i % 2 ? 6 : 34} 40 ${i % 2 ? 34 : 6} 70 20 100`} fill="none"
-                                          className={stations[i + 1].done ? "stroke-good" : "stroke-ink-3"} strokeWidth={3}
-                                          strokeDasharray={stations[i + 1].done ? undefined : "5 5"} vectorEffect="non-scaling-stroke" />
-                                )}
+                                {i < stations.length - 1 && (() => {
+                                    const seg = `M 20 12 C ${i % 2 ? 6 : 34} 40 ${i % 2 ? 34 : 6} 70 20 100`;
+                                    const done = stations[i + 1].done;
+                                    return (
+                                        <>
+                                            {/* sleepers, then two rails drawn as an outline (a wide stroke covered by a narrower one) */}
+                                            <path d={seg} fill="none" className="stroke-[#c9b79c]" strokeWidth={16} strokeDasharray="3 7" vectorEffect="non-scaling-stroke" />
+                                            <path d={seg} fill="none" className={done ? "stroke-good" : "stroke-ink-3/70"} strokeWidth={10} vectorEffect="non-scaling-stroke" />
+                                            <path d={seg} fill="none" className="stroke-[var(--color-cloud)]" strokeWidth={5} vectorEffect="non-scaling-stroke" />
+                                            <path d={seg} fill="none" className="stroke-[#c9b79c]" strokeWidth={5} strokeDasharray="2 8" vectorEffect="non-scaling-stroke" />
+                                        </>
+                                    );
+                                })()}
                             </svg>
                             <span className={`absolute left-[11px] top-1 h-[18px] w-[18px] rounded-full ${s.done ? (lit ? "bg-good" : "bg-good/40") : "border-[3px] border-accent bg-[var(--color-paper)]"}`} />
+                            {!s.done && (
+                                <svg className="absolute left-[22px] -top-8 h-9 w-4" viewBox="-9 -68 18 70" aria-label={`Not built yet: ${s.name}`}>
+                                    <Signal x={0} y={0} label={`Not built yet: ${s.name}`} />
+                                </svg>
+                            )}
                             {i === nowIndex && (
-                                <svg className="absolute -left-1 -top-11 h-8 w-[66px]" viewBox="-92 -68 140 72" aria-hidden="true">
+                                <svg className="absolute left-[20px] -top-[30px] h-8 w-[66px] -translate-x-1/2 -translate-y-1/2 rotate-90"
+                                     viewBox="-92 -50 140 56" aria-hidden="true">
                                     <TrainArt />
                                 </svg>
                             )}
