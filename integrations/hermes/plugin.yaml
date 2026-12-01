@@ -1,0 +1,5 @@
+name: recallic
+version: 0.1.0
+description: "Recallic: self-hosted long-term memory with no LLM calls for memory; says when it has no record instead of guessing."
+requires_env:
+  - RECALLIC_API_KEY

@@ -1,0 +1,16 @@
+# A Hermes Agent directory plugin, not a pip package: Hermes reads [project] dependencies from this file and
+# installs them into its own environment (`hermes plugins install`, re-applied on `hermes update`). There is
+# deliberately no [build-system]: with one, Hermes would also try to build and install this directory as a package.
+[project]
+name = "hermes-plugin-recallic"
+version = "0.1.0"
+description = "Recallic as the Hermes Agent memory provider: self-hosted, no LLM calls for memory, says when it has no record."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+# Upper bound kept: Hermes refuses a plugin whose requirements cannot resolve against its own exact pins.
+dependencies = ["recallic>=0.3.0,<1"]
+
+[project.urls]
+Homepage = "https://www.recallic.com"
+Source = "https://github.com/Recallic/Recallic/tree/main/integrations/hermes"
