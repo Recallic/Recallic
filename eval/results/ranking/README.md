@@ -158,3 +158,30 @@ LoCoMo test (held out, run once; `locomo_test_c100.json`, current = `locomo_test
 The rule is met on held-out data (a larger gain than on dev). The cost is recall time where re-ranking fires
 (conversations between people): about 1.6x on this run. `recall.rerank.candidates` is also used by deep recall, so
 changing the default changes deep recall too. Not changed yet: owner's decision.
+
+## Evidence that never reaches the top 100, and declines with the evidence in hand (2 Dec 2026, early)
+
+LoCoMo dev, current config (re-rank top 100), no LLM.
+
+**Evidence below rank 100 or not a candidate (39 answerable questions).** About 16 are short replies that only make
+sense after the message before them ("Three times a week; it keeps us on track.", "Alright, see you tomorrow!"),
+about 12 are open-domain inference questions ("Would John be open to moving to another country?") that retrieval
+cannot answer from one message, and 11 are not among the candidates at all. Two variants, same rule as above:
+
+| LoCoMo dev | current (top 100, pool 200) | re-rank top 200 | candidate pool 400 |
+|---|---|---|---|
+| recall@10 | 0.785 | 0.788 | 0.787 |
+| multi-hop recall@10 | 0.476 | 0.475 | 0.479 |
+| answerable wrongly declined (of 762) | 33 | 31 | 29 |
+| trick questions declined (of 237) | 69 | 66 | 67 |
+| recall time, 999 questions | 511 s | 978 s | 612 s |
+
+Both answer more trick questions (rule not met) for gains of 0.002-0.003; neither goes to the test split
+(`locomo_dev_{c200,pool400}.json`). Deeper or wider re-ranking is exhausted.
+
+**Declined although an evidence memory was among the 10 read (22 answerable questions).** In most the reader found
+the right span on the evidence memory but with a low margin ("5K charity run for a homeless shelter" at -9.0, "loss,
+identity, and connection" at -7.5, "the UK" at -6.8; threshold -2.7): long messages with several clauses score low.
+In two, the reader was confident on the evidence (Matt Patterson +6.6, "10 years" +7.4) but the answer check's
+other-people rule lowered the counted margin although the question's subject is the speaker of that memory; worth
+checking for a bug before anything else. Not changed tonight.

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01 19:07 UTC",
-  "git_commit": "68fcb7db + uncommitted changes",
+  "generated_at": "2026-12-01 19:15 UTC",
+  "git_commit": "e4467ad6",
   "machine": {
     "system": "Darwin",
     "machine": "arm64",
@@ -3910,7 +3910,7 @@
     {
       "dataset": "LongMemEval_S (cleaned)",
       "embedder": "st:BAAI/bge-small-en-v1.5",
-      "engine": "in-process brute force",
+      "engine": "real",
       "questions": 500,
       "turns": 246750,
       "answer_check": "deepset/roberta-base-squad2",
@@ -3931,7 +3931,7 @@
         "rerank": {
           "enabled": false,
           "model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
-          "candidates": 50,
+          "candidates": 100,
           "keep": 3,
           "context": true,
           "context_gap_minutes": 60,
@@ -3940,6 +3940,7 @@
           "threads": null,
           "device": null,
           "preload": true,
+          "first": "chat",
           "auto": false
         },
         "answer_check": {
@@ -3948,8 +3949,8 @@
           "cautious": {
             "model": "Recallic/recallic-reader",
             "revision": "bf611f013e6ad0c83fd873b1735dfdc88ae9fd7d",
-            "threshold": -2.721,
-            "verify": true
+            "threshold": 0.0,
+            "verify": false
           },
           "max_length": 384,
           "stride": 128,
@@ -3966,7 +3967,9 @@
           },
           "reject_non_statements": true,
           "other_people": {
-            "enabled": true
+            "enabled": true,
+            "asked_relation": true,
+            "named_subjects": true
           },
           "subject_contrast": {
             "enabled": true,
@@ -4014,17 +4017,17 @@
             "n": 64
           },
           "temporal-reasoning": {
-            "recall@5": 0.732,
-            "hit@5": 0.8504,
-            "recall@10": 0.794,
-            "hit@10": 0.874,
+            "recall@5": 0.7294,
+            "hit@5": 0.8425,
+            "recall@10": 0.7913,
+            "hit@10": 0.8661,
             "n": 127
           },
           "overall": {
-            "recall@5": 0.7498,
-            "hit@5": 0.8617,
-            "recall@10": 0.8344,
-            "hit@10": 0.9191,
+            "recall@5": 0.7491,
+            "hit@5": 0.8596,
+            "recall@10": 0.8337,
+            "hit@10": 0.917,
             "n": 470
           }
         },
@@ -4184,18 +4187,18 @@
       },
       "timing_seconds": {
         "recallix_ingest_s": 0.0,
-        "recallix_query_s": 173.2
+        "recallix_query_s": 143.5
       },
       "llm_calls": 0,
       "api_cost_usd": 0.0,
-      "baselines_from": "lme_baselines_old.json",
+      "baselines_from": "longmemeval_s_bge-small-en-v1.5.json",
       "abstention": {
         "unanswerable_declined": 0.43333333333333335,
-        "answerable_wrongly_declined": 0.1,
+        "answerable_wrongly_declined": 0.09787234042553192,
         "n_unanswerable": 30,
         "n_answerable": 470,
         "auc_top_relevance": 0.672695035460993,
-        "auc_answer_margin": 0.8038105413105413
+        "auc_answer_margin": 0.797934472934473
       },
       "file": "longmemeval_s_bge-small-en-v1.5_keep-on-decline"
     },

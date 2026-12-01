@@ -119,6 +119,8 @@ def main():
     ap.add_argument("--split", default="test", choices=["dev", "test"])
     ap.add_argument("--conversations", type=int, default=None, help="first N conversations of the split")
     ap.add_argument("--max-questions", type=int, default=None, help="per conversation (quick checks)")
+    ap.add_argument("--only", default=None, metavar="CONV",
+                    help="run just these conversations of the split (comma-separated sample ids, e.g. conv-47)")
     ap.add_argument("--locomo", default=str(ROOT / ".phase6_data/locomo/locomo10.json"))
     ap.add_argument("--more-context", type=int, default=0, metavar="K",
                     help="also run two Recallic variants with K memories and deep recall: 'recallic+llm@more' (memories "
@@ -143,6 +145,11 @@ def main():
         mm = get_memory_manager()
 
     samples = locomo.split_samples(json.load(open(args.locomo)), args.split)[: args.conversations]
+    if args.only:
+        want = [c.strip() for c in args.only.split(",") if c.strip()]
+        samples = [x for x in samples if x["sample_id"] in want]
+        if len(samples) != len(want):
+            ap.error(f"--only: not all of {want} are in the {args.split} split")
     rows, n_graded = [], 0
     stopped = None
     try:

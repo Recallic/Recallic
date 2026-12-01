@@ -36,7 +36,7 @@ later by meaning, keep facts up to date, and say "I don't know" instead of guess
 
 ## Measured results
 
-Copied from [`eval/results/RESULTS.md`](eval/results/RESULTS.md) (generated 2026-11-24 on an
+Copied from [`eval/results/RESULTS.md`](eval/results/RESULTS.md) (generated 2026-12-02 on an
 Apple M4; regenerate with the commands in [`eval/README.md`](eval/README.md)). The website's
 Benchmarks page reads the same files. Embeddings: `BAAI/bge-small-en-v1.5`, real engine, no LLM
 anywhere, API cost $0.
@@ -48,16 +48,16 @@ evidence in the top 10:
 | recall@10 | overall | multi-session | temporal | knowledge update | single-session user | preference |
 |---|---|---|---|---|---|---|
 | Recallic ranking | 0.860 | 0.748 | **0.838** | 0.963 | 0.977 | 0.717 |
-| Recallic, served (default) | 0.727 | 0.559 | 0.622 | 0.928 | 0.953 | 0.744 |
-| Recallic, served (deep recall) | 0.763 | 0.649 | 0.668 | 0.965 | 0.922 | 0.722 |
-| Recallic, served, declines keep their results* | 0.838 | 0.718 | 0.786 | 0.942 | **0.984** | 0.811 |
-| Recallic, served, deep recall + declines keep their results* | **0.874** | **0.808** | 0.833 | **0.979** | 0.953 | 0.789 |
+| Recallic, served (default) | 0.777 | 0.626 | 0.702 | 0.935 | **0.984** | 0.794 |
+| Recallic, served (deep recall) | 0.814 | 0.729 | 0.738 | **0.979** | 0.969 | 0.739 |
+| Recallic, served, declines keep their results* | 0.834 | 0.704 | 0.791 | 0.935 | **0.984** | 0.794 |
+| Recallic, served, deep recall + declines keep their results* | **0.871** | **0.807** | 0.827 | **0.979** | 0.969 | 0.739 |
 | Dense vectors (same embeddings) | 0.798 | 0.737 | 0.674 | 0.903 | 0.898 | **0.828** |
 | BM25 | 0.767 | 0.636 | 0.753 | 0.889 | 0.930 | 0.444 |
 
 The ranking puts 8% more evidence in the top 10 than dense search with the same embeddings.
 What is *served* is lower, because recall declines when its answer check finds no answer: it
-declined 56.7% of the 30 unanswerable questions, but also 16.6% of the 470 answerable ones. The
+declined 43.3% of the 30 unanswerable questions, but also 9.8% of the 470 answerable ones. The
 answer check's threshold was set on a different dataset and needs calibrating per deployment.
 
 \* Per-request option `keep_on_decline=True` (off unless asked for; server-wide:
