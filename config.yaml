@@ -269,7 +269,8 @@ recall:
   rerank:
     enabled: false
     model: cross-encoder/ms-marco-MiniLM-L-6-v2
-    candidates: 50
+    candidates: 100     # 50 -> 100 on 2 Dec 2026: LoCoMo test (held out) recall@10 0.744 -> 0.764, declines unchanged;
+                        # ~1.6x recall time where re-ranking runs (eval/results/ranking/README.md)
     keep: 3
     context: true
     context_gap_minutes: 60

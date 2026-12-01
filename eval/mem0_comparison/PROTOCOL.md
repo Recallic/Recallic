@@ -157,3 +157,16 @@ before the default changes. Mem0 has not changed (mem0ai 2.2.1).
   `true`: Recallic was run again under the new default in all five settings and its recalled memories and statuses
   were identical on all 190 questions in every setting. Those files (with their timings) replace the `true` ones;
   the answers and grades already written apply unchanged (no new OpenAI calls).
+
+## Amendment 8: Recallic re-run on conv-47 with re-rank depth 100 (2026-12-02)
+
+Default change approved by the owner after a held-out LoCoMo test run (eval/results/ranking/README.md):
+`recall.rerank.candidates` 50 -> 100 (the cross-encoder re-reads the top 100 instead of the top 50, both for
+re-rank first and deep recall). Mem0 has not changed (mem0ai 2.2.1).
+
+- **Recallic:** re-run on conv-47 with the 2026-12-02 config in balanced, deep recall, cautious, cautious_lite and
+  helpful, each on fresh storage, same runner. Output: eval/results/mem0_comparison/conv-47-recallic-2026-12-02/.
+- **Mem0:** not re-run; its 2026-11-24 entries of answers.json are copied in unchanged, as in amendments 6 and 7.
+- **Answers reused only where nothing changed:** a Recallic answer and grade from the 2026-12-01 run is copied in only
+  when that setting recalled exactly the same memories with the same status for that question (517 of 950); the
+  other 433 were answered and graded afresh (gpt-4o-mini, temperature 0, same prompts; own spend ledger, $0.04).

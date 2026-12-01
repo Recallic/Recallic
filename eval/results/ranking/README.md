@@ -122,3 +122,39 @@ looked at a second time here (first: re-rank first everywhere, above).
 
 Chat only keeps the whole LoCoMo gain and is identical to current on LongMemEval and our own sets (their memories
 are user / assistant turns or carry no speaker). Files: `*_rrchat.json`. Recall time unchanged where it does not fire.
+
+**Default since 1 Dec 2026: `chat`.**
+
+## Next ranking step: where the evidence is now, and three re-rank variants (1 Dec 2026, evening)
+
+Diagnosis (LoCoMo dev, default config, no LLM): 36 of 762 answerable questions declined, and 91 more answered
+with no evidence turn among the 10 served memories. Evidence position in the first ranking (before re-ranking),
+over those 127: top 10: 31, ranks 11-50: 29, 51-100: 28, beyond 100 or not a candidate: 39.
+
+Three variants on LoCoMo dev (`locomo_dev_{c100,l12,bgebase}.json`; current = `locomo_dev_rrchat.json`):
+
+| LoCoMo dev | current (MiniLM-L-6, top 50) | re-rank top 100 | MiniLM-L-12, top 50 | bge-reranker-base, top 50 |
+|---|---|---|---|---|
+| recall@10 | 0.779 | **0.785** | 0.779 | 0.775 |
+| multi-hop recall@10 | 0.469 | 0.476 | 0.459 | 0.476 |
+| answerable wrongly declined (of 762) | 36 | 33 | 32 | 33 |
+| trick questions declined (of 237) | 68 | 69 | 66 | 56 |
+| recall time, 999 questions | 390 s | 511 s | 631 s | 2,099 s |
+
+A stronger re-ranker does not help: bge-reranker-base (278M parameters) answers 12 more trick questions at 5x the
+time; MiniLM-L-12 is flat. Re-ranking the top 100 is the only variant that passes the rule written before the run
+(recall@10 up, wrongly declined not up, trick declined not down), so it got one held-out run.
+
+LoCoMo test (held out, run once; `locomo_test_c100.json`, current = `locomo_test_rrchat.json`):
+
+| LoCoMo test | current (top 50) | re-rank top 100 |
+|---|---|---|
+| recall@10 | 0.744 | **0.764** |
+| multi-hop recall@10 | 0.445 | 0.467 |
+| answerable wrongly declined (of 778) | 33 | 33 |
+| trick questions declined (of 209) | 59 | 60 |
+| recall time, 987 questions | 393 s | 625 s |
+
+The rule is met on held-out data (a larger gain than on dev). The cost is recall time where re-ranking fires
+(conversations between people): about 1.6x on this run. `recall.rerank.candidates` is also used by deep recall, so
+changing the default changes deep recall too. Not changed yet: owner's decision.

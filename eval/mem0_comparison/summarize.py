@@ -73,9 +73,10 @@ def run_summary(folder, conv, systems):
 # prompts); only Recallic's answers were written and graded again.
 # 2026-12-01 (amendment 7): re-run again with recall.rerank.first: chat, the new default; 2026-11-30's run stays in its
 # folder and is counted in the spend.
-RUN_DATE = "2026-12-01"
+# 2026-12-02 (amendment 8): re-run with recall.rerank.candidates 100, the new default.
+RUN_DATE = "2026-12-02"
 RERUN = D / f"conv-47-recallic-{RUN_DATE}"
-EARLIER_RERUNS = [D / "conv-47-recallic-2026-11-30"]
+EARLIER_RERUNS = [D / "conv-47-recallic-2026-11-30", D / "conv-47-recallic-2026-12-01"]
 
 
 def main():

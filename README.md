@@ -86,14 +86,14 @@ from fitting, but evaluated repeatedly during development). Evidence retrieved, 
 
 | recall@10 | overall | multi-hop | temporal | open-domain | single-hop |
 |---|---|---|---|---|---|
-| **Recallic** | **0.744** | **0.445** | **0.736** | **0.431** | **0.880** |
+| **Recallic** | **0.764** | **0.467** | **0.769** | **0.420** | **0.896** |
 | Dense vectors (same embeddings) | 0.570 | 0.393 | 0.584 | 0.351 | 0.646 |
 | BM25 | 0.527 | 0.208 | 0.543 | 0.293 | 0.651 |
 
-Recallic declined 28.2% of LoCoMo's 209 adversarial questions (they attribute something the
+Recallic declined 28.7% of LoCoMo's 209 adversarial questions (they attribute something the
 conversation did discuss to the wrong person) and wrongly declined 4.2% of the 778 answerable
 ones. For conversations between people (memories stored with the speaker's name), recall re-ranks
-its top candidates with a small local cross-encoder before deciding (`recall.rerank.first: chat`,
+its top 100 candidates with a small local cross-encoder before deciding (`recall.rerank.first: chat`,
 since 1 Dec 2026; user / assistant chats are unaffected). Multi-hop questions, whose answer is
 spread over several messages, remain the weak spot. Measurements:
 [`eval/results/ranking/`](eval/results/ranking/README.md).

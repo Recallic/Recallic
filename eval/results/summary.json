@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01 15:33 UTC",
-  "git_commit": "ed860d4b + uncommitted changes",
+  "generated_at": "2026-12-01 19:07 UTC",
+  "git_commit": "68fcb7db + uncommitted changes",
   "machine": {
     "system": "Darwin",
     "machine": "arm64",
@@ -2240,38 +2240,38 @@
       "systems": {
         "recallix": {
           "multi-hop": {
-            "recall@5": 0.4115,
-            "hit@5": 0.6549,
-            "recall@10": 0.4687,
-            "hit@10": 0.7254,
+            "recall@5": 0.4049,
+            "hit@5": 0.669,
+            "recall@10": 0.4757,
+            "hit@10": 0.7465,
             "n": 142
           },
           "temporal": {
-            "recall@5": 0.8381,
-            "hit@5": 0.8654,
-            "recall@10": 0.9038,
+            "recall@5": 0.8355,
+            "hit@5": 0.859,
+            "recall@10": 0.9028,
             "hit@10": 0.9167,
             "n": 156
           },
           "open-domain": {
-            "recall@5": 0.2121,
-            "hit@5": 0.3182,
-            "recall@10": 0.3295,
-            "hit@10": 0.4091,
+            "recall@5": 0.2424,
+            "hit@5": 0.3636,
+            "recall@10": 0.3523,
+            "hit@10": 0.4318,
             "n": 44
           },
           "single-hop": {
-            "recall@5": 0.8254,
-            "hit@5": 0.8301,
-            "recall@10": 0.8852,
-            "hit@10": 0.8876,
+            "recall@5": 0.8421,
+            "hit@5": 0.8469,
+            "recall@10": 0.8923,
+            "hit@10": 0.8947,
             "n": 418
           },
           "overall": {
-            "recall@5": 0.7152,
-            "hit@5": 0.775,
-            "recall@10": 0.779,
-            "hit@10": 0.8355,
+            "recall@5": 0.7243,
+            "hit@5": 0.7882,
+            "recall@10": 0.7854,
+            "hit@10": 0.8447,
             "n": 760
           }
         },
@@ -2388,54 +2388,54 @@
         }
       },
       "abstention": {
-        "adversarial_declined": 0.2869198312236287,
-        "answerable_wrongly_declined": 0.047244094488188976,
+        "adversarial_declined": 0.2911392405063291,
+        "answerable_wrongly_declined": 0.04330708661417323,
         "n_adversarial": 237,
         "n_answerable": 762
       },
       "abstention_analysis": {
         "answer_margin": {
-          "auc": 0.7132777653880464,
+          "auc": 0.7165533006244424,
           "operating_points": [
             {
               "max_false_decline": 0.05,
-              "adversarial_declined": 0.15254237288135594
+              "adversarial_declined": 0.16101694915254236
             },
             {
               "max_false_decline": 0.1,
-              "adversarial_declined": 0.3305084745762712
+              "adversarial_declined": 0.3220338983050847
             },
             {
               "max_false_decline": 0.2,
-              "adversarial_declined": 0.4872881355932203
+              "adversarial_declined": 0.4788135593220339
             }
           ]
         },
         "top_relevance": {
-          "auc": 0.6319063756270973,
+          "auc": 0.6317679435640166,
           "operating_points": [
             {
               "max_false_decline": 0.05,
-              "adversarial_declined": 0.10126582278481013
+              "adversarial_declined": 0.0970464135021097
             },
             {
               "max_false_decline": 0.1,
-              "adversarial_declined": 0.18143459915611815
+              "adversarial_declined": 0.1729957805907173
             },
             {
               "max_false_decline": 0.2,
-              "adversarial_declined": 0.3037974683544304
+              "adversarial_declined": 0.29535864978902954
             }
           ]
         }
       },
       "timing_seconds": {
-        "recallix_ingest_s": 34.44,
+        "recallix_ingest_s": 34.02,
         "dense_ingest_s": 0.0,
         "bm25_ingest_s": 0.02,
-        "recallix_query_s": 390.21,
+        "recallix_query_s": 510.87,
         "dense_query_s": 0.05,
-        "bm25_query_s": 0.56
+        "bm25_query_s": 0.55
       },
       "embedding_calls_during_ingest": 2824,
       "llm_calls": 0,
@@ -2649,38 +2649,38 @@
       "systems": {
         "recallix": {
           "multi-hop": {
-            "recall@5": 0.3776,
-            "hit@5": 0.7,
-            "recall@10": 0.445,
-            "hit@10": 0.7357,
+            "recall@5": 0.4029,
+            "hit@5": 0.7214,
+            "recall@10": 0.4671,
+            "hit@10": 0.7786,
             "n": 140
           },
           "temporal": {
-            "recall@5": 0.6707,
-            "hit@5": 0.7073,
-            "recall@10": 0.7358,
-            "hit@10": 0.7561,
+            "recall@5": 0.6951,
+            "hit@5": 0.7256,
+            "recall@10": 0.7693,
+            "hit@10": 0.7866,
             "n": 164
           },
           "open-domain": {
             "recall@5": 0.3963,
             "hit@5": 0.4444,
-            "recall@10": 0.4315,
+            "recall@10": 0.4204,
             "hit@10": 0.4889,
             "n": 45
           },
           "single-hop": {
-            "recall@5": 0.8069,
-            "hit@5": 0.818,
-            "recall@10": 0.8798,
-            "hit@10": 0.8889,
+            "recall@5": 0.8424,
+            "hit@5": 0.8534,
+            "recall@10": 0.8964,
+            "hit@10": 0.9054,
             "n": 423
           },
           "overall": {
-            "recall@5": 0.6762,
-            "hit@5": 0.7513,
-            "recall@10": 0.7442,
-            "hit@10": 0.8096,
+            "recall@5": 0.7054,
+            "hit@5": 0.7785,
+            "recall@10": 0.7638,
+            "hit@10": 0.8329,
             "n": 772
           }
         },
@@ -2797,54 +2797,54 @@
         }
       },
       "abstention": {
-        "adversarial_declined": 0.2822966507177033,
+        "adversarial_declined": 0.28708133971291866,
         "answerable_wrongly_declined": 0.042416452442159386,
         "n_adversarial": 209,
         "n_answerable": 778
       },
       "abstention_analysis": {
         "answer_margin": {
-          "auc": 0.7273488481313032,
+          "auc": 0.7328517401621515,
           "operating_points": [
             {
               "max_false_decline": 0.05,
-              "adversarial_declined": 0.16826923076923078
+              "adversarial_declined": 0.1875
             },
             {
               "max_false_decline": 0.1,
-              "adversarial_declined": 0.27884615384615385
+              "adversarial_declined": 0.28365384615384615
             },
             {
               "max_false_decline": 0.2,
-              "adversarial_declined": 0.4567307692307692
+              "adversarial_declined": 0.46153846153846156
             }
           ]
         },
         "top_relevance": {
-          "auc": 0.6405271767874934,
+          "auc": 0.6344171658405185,
           "operating_points": [
             {
               "max_false_decline": 0.05,
-              "adversarial_declined": 0.11004784688995216
+              "adversarial_declined": 0.07655502392344497
             },
             {
               "max_false_decline": 0.1,
-              "adversarial_declined": 0.19138755980861244
+              "adversarial_declined": 0.1722488038277512
             },
             {
               "max_false_decline": 0.2,
-              "adversarial_declined": 0.36363636363636365
+              "adversarial_declined": 0.35406698564593303
             }
           ]
         }
       },
       "timing_seconds": {
-        "recallix_ingest_s": 39.43,
+        "recallix_ingest_s": 40.55,
         "dense_ingest_s": 0.0,
         "bm25_ingest_s": 0.02,
-        "recallix_query_s": 393.16,
+        "recallix_query_s": 624.51,
         "dense_query_s": 0.05,
-        "bm25_query_s": 0.61
+        "bm25_query_s": 0.62
       },
       "embedding_calls_during_ingest": 3186,
       "llm_calls": 0,
@@ -3615,7 +3615,7 @@
     {
       "dataset": "LongMemEval_S (cleaned)",
       "embedder": "st:BAAI/bge-small-en-v1.5",
-      "engine": "in-process brute force",
+      "engine": "real",
       "questions": 500,
       "turns": 246750,
       "answer_check": "deepset/roberta-base-squad2",
@@ -3636,7 +3636,7 @@
         "rerank": {
           "enabled": false,
           "model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
-          "candidates": 50,
+          "candidates": 100,
           "keep": 3,
           "context": true,
           "context_gap_minutes": 60,
@@ -3645,6 +3645,7 @@
           "threads": null,
           "device": null,
           "preload": true,
+          "first": "chat",
           "auto": false
         },
         "answer_check": {
@@ -3653,8 +3654,8 @@
           "cautious": {
             "model": "Recallic/recallic-reader",
             "revision": "bf611f013e6ad0c83fd873b1735dfdc88ae9fd7d",
-            "threshold": -2.721,
-            "verify": true
+            "threshold": 0.0,
+            "verify": false
           },
           "max_length": 384,
           "stride": 128,
@@ -3671,7 +3672,9 @@
           },
           "reject_non_statements": true,
           "other_people": {
-            "enabled": true
+            "enabled": true,
+            "asked_relation": true,
+            "named_subjects": true
           },
           "subject_contrast": {
             "enabled": true,
@@ -3698,38 +3701,38 @@
             "n": 121
           },
           "single-session-assistant": {
-            "recall@5": 0.75,
-            "hit@5": 0.75,
-            "recall@10": 0.8036,
-            "hit@10": 0.8036,
+            "recall@5": 0.7679,
+            "hit@5": 0.7679,
+            "recall@10": 0.8214,
+            "hit@10": 0.8214,
             "n": 56
           },
           "single-session-preference": {
             "recall@5": 0.5611,
             "hit@5": 0.6667,
-            "recall@10": 0.7889,
-            "hit@10": 0.8333,
+            "recall@10": 0.7389,
+            "hit@10": 0.8,
             "n": 30
           },
           "single-session-user": {
-            "recall@5": 0.9375,
-            "hit@5": 0.9375,
-            "recall@10": 0.9531,
-            "hit@10": 0.9531,
+            "recall@5": 0.9531,
+            "hit@5": 0.9531,
+            "recall@10": 0.9688,
+            "hit@10": 0.9688,
             "n": 64
           },
           "temporal-reasoning": {
-            "recall@5": 0.6297,
-            "hit@5": 0.7717,
-            "recall@10": 0.742,
+            "recall@5": 0.627,
+            "hit@5": 0.7638,
+            "recall@10": 0.7381,
             "hit@10": 0.8031,
             "n": 127
           },
           "overall": {
-            "recall@5": 0.6872,
-            "hit@5": 0.8191,
+            "recall@5": 0.6907,
+            "hit@5": 0.8213,
             "recall@10": 0.814,
-            "hit@10": 0.8617,
+            "hit@10": 0.8638,
             "n": 470
           }
         },
@@ -3889,18 +3892,18 @@
       },
       "timing_seconds": {
         "recallix_ingest_s": 0.0,
-        "recallix_query_s": 407.2
+        "recallix_query_s": 557.4
       },
       "llm_calls": 0,
       "api_cost_usd": 0.0,
-      "baselines_from": "lme_baselines_old.json",
+      "baselines_from": "longmemeval_s_bge-small-en-v1.5.json",
       "abstention": {
         "unanswerable_declined": 0.43333333333333335,
-        "answerable_wrongly_declined": 0.1,
+        "answerable_wrongly_declined": 0.09787234042553192,
         "n_unanswerable": 30,
         "n_answerable": 470,
         "auc_top_relevance": 0.672695035460993,
-        "auc_answer_margin": 0.8038105413105413
+        "auc_answer_margin": 0.797934472934473
       },
       "file": "longmemeval_s_bge-small-en-v1.5_deep"
     },
@@ -4199,7 +4202,7 @@
     {
       "dataset": "LongMemEval_S (cleaned)",
       "embedder": "st:BAAI/bge-small-en-v1.5",
-      "engine": "in-process brute force",
+      "engine": "real",
       "questions": 500,
       "turns": 246750,
       "answer_check": "deepset/roberta-base-squad2",
@@ -4220,7 +4223,7 @@
         "rerank": {
           "enabled": false,
           "model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
-          "candidates": 50,
+          "candidates": 100,
           "keep": 3,
           "context": true,
           "context_gap_minutes": 60,
@@ -4229,6 +4232,7 @@
           "threads": null,
           "device": null,
           "preload": true,
+          "first": "chat",
           "auto": false
         },
         "answer_check": {
@@ -4237,8 +4241,8 @@
           "cautious": {
             "model": "Recallic/recallic-reader",
             "revision": "bf611f013e6ad0c83fd873b1735dfdc88ae9fd7d",
-            "threshold": -2.721,
-            "verify": true
+            "threshold": 0.0,
+            "verify": false
           },
           "max_length": 384,
           "stride": 128,
@@ -4255,7 +4259,9 @@
           },
           "reject_non_statements": true,
           "other_people": {
-            "enabled": true
+            "enabled": true,
+            "asked_relation": true,
+            "named_subjects": true
           },
           "subject_contrast": {
             "enabled": true,
@@ -4291,28 +4297,28 @@
           "single-session-preference": {
             "recall@5": 0.5611,
             "hit@5": 0.6667,
-            "recall@10": 0.7889,
-            "hit@10": 0.8333,
+            "recall@10": 0.7389,
+            "hit@10": 0.8,
             "n": 30
           },
           "single-session-user": {
-            "recall@5": 0.9375,
-            "hit@5": 0.9375,
-            "recall@10": 0.9531,
-            "hit@10": 0.9531,
+            "recall@5": 0.9531,
+            "hit@5": 0.9531,
+            "recall@10": 0.9688,
+            "hit@10": 0.9688,
             "n": 64
           },
           "temporal-reasoning": {
-            "recall@5": 0.7163,
-            "hit@5": 0.874,
-            "recall@10": 0.8312,
+            "recall@5": 0.7136,
+            "hit@5": 0.8661,
+            "recall@10": 0.8273,
             "hit@10": 0.9055,
             "n": 127
           },
           "overall": {
-            "recall@5": 0.7413,
+            "recall@5": 0.7427,
             "hit@5": 0.8851,
-            "recall@10": 0.8731,
+            "recall@10": 0.871,
             "hit@10": 0.934,
             "n": 470
           }
@@ -4473,18 +4479,18 @@
       },
       "timing_seconds": {
         "recallix_ingest_s": 0.0,
-        "recallix_query_s": 400.7
+        "recallix_query_s": 619.2
       },
       "llm_calls": 0,
       "api_cost_usd": 0.0,
-      "baselines_from": "lme_baselines_old.json",
+      "baselines_from": "longmemeval_s_bge-small-en-v1.5.json",
       "abstention": {
         "unanswerable_declined": 0.43333333333333335,
-        "answerable_wrongly_declined": 0.1,
+        "answerable_wrongly_declined": 0.09787234042553192,
         "n_unanswerable": 30,
         "n_answerable": 470,
         "auc_top_relevance": 0.672695035460993,
-        "auc_answer_margin": 0.8038105413105413
+        "auc_answer_margin": 0.797934472934473
       },
       "file": "longmemeval_s_bge-small-en-v1.5_keep-on-decline_deep"
     }

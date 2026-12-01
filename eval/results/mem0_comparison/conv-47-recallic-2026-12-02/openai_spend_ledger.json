@@ -1,0 +1,18 @@
+{
+ "usd": 0.042578,
+ "calls": 688,
+ "by_purpose": {
+  "answer": {
+   "usd": 0.026646,
+   "calls": 411,
+   "tokens_in": 152741,
+   "tokens_out": 2185
+  },
+  "judge": {
+   "usd": 0.015931,
+   "calls": 277,
+   "tokens_in": 90437,
+   "tokens_out": 1498
+  }
+ }
+}

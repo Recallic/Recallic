@@ -33,7 +33,7 @@ def config():
     if env is not None:
         enabled = env.strip() not in ("0", "false", "no", "")
     return {"enabled": enabled, "model": c.get("model") or "cross-encoder/ms-marco-MiniLM-L-6-v2",
-            "candidates": int(c.get("candidates", 50)), "keep": int(c.get("keep", 3)),
+            "candidates": int(c.get("candidates", 100)), "keep": int(c.get("keep", 3)),
             "max_length": int(c.get("max_length", 256)), "threads": c.get("threads"), "device": c.get("device"),
             "preload": bool(c.get("preload", True)), "auto": bool(c.get("auto", False)),
             "context": bool(c.get("context", True)), "context_gap_minutes": float(c.get("context_gap_minutes", 60)),
