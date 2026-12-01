@@ -94,16 +94,7 @@ const STATIONS: Station[] = [
             { name: "Single API process", detail: "One process owns SQLite and the background jobs. Scaling out needs a shared database." },
             { name: "Tenants share term statistics", detail: "The importance score’s word-rarity feature is counted across all users; fixing it needs a refit." },
             { name: "Deleted vectors linger", detail: "They stay in the graph, filtered out, until a rebuild. Deletion receipts check the vector is unreachable, not physically erased." },
-            { name: "Faster imports and start-up", detail: "Batched storing, a persistent embedding cache, multi-threaded index building and disk-mapped indexes." },
-        ],
-    },
-    {
-        name: "On the horizon", done: false,
-        lede: "Research directions, without a promise attached.",
-        items: [
-            { name: "Vector compression", detail: "8-bit quantisation to cut memory use at very large scale." },
-            { name: "Adaptive search effort", detail: "Spend more search effort only on queries that need it." },
-            { name: "Sharding", detail: "Split indexes across machines." },
+            { name: "Faster start-up and rebuilds", detail: "Batched storing already ships (100 messages per request). Still to do: a persistent embedding cache, multi-threaded index building and disk-mapped indexes, so large histories import and restart faster." },
         ],
     },
 ];
