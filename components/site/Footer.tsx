@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { NAV_LINKS } from "./links";
+import { FOOTER_LINKS } from "./links";
 import { AgentWorld } from "./AgentWorld";
 
 export function Footer({ note }: { note?: React.ReactNode }) {
@@ -9,7 +9,7 @@ export function Footer({ note }: { note?: React.ReactNode }) {
             <div className="mx-auto max-w-[1024px] px-5 py-10 type-caption text-ink-2">
                 {note && <div className="pb-5 mb-5 border-b border-line space-y-2">{note}</div>}
                 <div className="flex flex-wrap gap-x-6 gap-y-2 mb-5">
-                    {NAV_LINKS.map(l => (
+                    {FOOTER_LINKS.map(l => (
                         <Link key={l.href} href={l.href} className="hover:underline">{l.label}</Link>
                     ))}
                     <a href="https://github.com/Recallic/Recallic" className="hover:underline" data-track="github_click">GitHub</a>

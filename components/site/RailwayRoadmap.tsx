@@ -1,0 +1,189 @@
+"use client";
+
+import { useEffect, useMemo, useRef, useState } from "react";
+import { prefersReducedMotion } from "./motion";
+
+export type RailItem = { name: string; detail: string };
+export type Station = { name: string; lede: string; items: RailItem[]; done: boolean };
+
+/*
+ * The roadmap as a railway: stations along a winding track. The train follows the track as the page scrolls,
+ * lighting the stations it passes, and stops at the last done station ("You are here"). Beyond it the track is
+ * dashed: the stations still ahead. Desktop: an S-curve with cards on the outside of each bend. Phones: a gently
+ * winding line on the left with the cards beside it. With reduced motion the train simply waits at "You are here".
+ */
+
+const W = 1000;          // viewBox width (desktop)
+const SEG = 430;         // vertical distance between stations (desktop units)
+const XL = 380, XR = 620; // station x on the left and right bends
+
+function trackPath(points: { x: number; y: number }[]) {
+    let d = `M ${points[0].x} ${points[0].y}`;
+    for (let i = 1; i < points.length; i++) {
+        const a = points[i - 1], b = points[i], h = (b.y - a.y) / 2;
+        d += ` C ${a.x} ${a.y + h} ${b.x} ${b.y - h} ${b.x} ${b.y}`;
+    }
+    return d;
+}
+
+function Train({ x, y, angle }: { x: number; y: number; angle: number }) {
+    return (
+        <g transform={`translate(${x} ${y}) rotate(${angle})`} aria-hidden="true">
+            <rect x={-30} y={-14} width={46} height={28} rx={7} className="fill-accent" />
+            <rect x={-22} y={-9} width={10} height={9} rx={2} className="fill-[var(--color-paper)]" />
+            <rect x={-8} y={-9} width={10} height={9} rx={2} className="fill-[var(--color-paper)]" />
+            <path d="M 16 -14 L 30 -6 L 30 6 L 16 14 Z" className="fill-accent" />
+            <circle cx={30} cy={0} r={3.5} className="fill-[var(--color-cream)]" />
+        </g>
+    );
+}
+
+function StationCard({ s, lit, current }: { s: Station; lit: boolean; current: boolean }) {
+    return (
+        <div className={`rounded-[22px] card-edge p-5 md:p-6 transition-opacity duration-500 ${lit || !s.done ? "opacity-100" : "opacity-60"}`}>
+            <div className="flex items-center gap-2 flex-wrap">
+                <span className={`rounded-full px-2.5 py-0.5 text-[11px] font-semibold ${s.done ? "bg-good/15 text-good" : "bg-accent/15 text-accent"}`}>
+                    {s.done ? "Done" : "Ahead"}
+                </span>
+                {current && <span className="rounded-full px-2.5 py-0.5 text-[11px] font-semibold bg-accent text-cta-ink">You are here</span>}
+            </div>
+            <h3 className="mt-3 text-[20px] font-semibold leading-snug text-ink">{s.name}</h3>
+            <p className="mt-1 text-[14px] text-ink-2">{s.lede}</p>
+            <ul className="mt-3 space-y-1.5">
+                {s.items.map((it) => (
+                    <li key={it.name}>
+                        <details className="group">
+                            <summary className="cursor-pointer list-none text-[14px] text-ink flex gap-2 items-start">
+                                <span className={`mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full ${s.done ? "bg-good" : "bg-accent"}`} />
+                                <span className="group-open:font-semibold">{it.name}</span>
+                            </summary>
+                            <p className="ml-3.5 mt-1 text-[13px] leading-relaxed text-ink-2">{it.detail}</p>
+                        </details>
+                    </li>
+                ))}
+            </ul>
+        </div>
+    );
+}
+
+function useTrainProgress(ref: React.RefObject<HTMLElement | null>, stopAt: number) {
+    // 0..stopAt as the track scrolls past the middle of the screen; the train never runs beyond "You are here"
+    const [p, setP] = useState(stopAt);
+    useEffect(() => {
+        const el = ref.current;
+        if (!el || prefersReducedMotion()) { setP(stopAt); return; }
+        let frame = 0;
+        const update = () => {
+            frame = 0;
+            const r = el.getBoundingClientRect(), mid = window.innerHeight * 0.55;
+            const raw = (mid - r.top) / Math.max(1, r.height);
+            setP(Math.max(0, Math.min(stopAt, raw)));
+        };
+        const onScroll = () => { if (!frame) frame = requestAnimationFrame(update); };
+        update();
+        window.addEventListener("scroll", onScroll, { passive: true });
+        window.addEventListener("resize", onScroll);
+        return () => { window.removeEventListener("scroll", onScroll); window.removeEventListener("resize", onScroll); if (frame) cancelAnimationFrame(frame); };
+    }, [ref, stopAt]);
+    return p;
+}
+
+export function RailwayRoadmap({ stations }: { stations: Station[] }) {
+    const nowIndex = stations.reduce((last, s, i) => (s.done ? i : last), 0);
+    const H = SEG * (stations.length - 1) + 160;
+    const points = useMemo(() => stations.map((_, i) => ({ x: i % 2 === 0 ? XL : XR, y: 80 + i * SEG })), [stations]);
+    const d = useMemo(() => trackPath(points), [points]);
+
+    const pathRef = useRef<SVGPathElement>(null);
+    const wrapRef = useRef<HTMLDivElement>(null);
+    const STEP = 2;
+    // The track sampled once after it is drawn: points every STEP units, its length, and the length at each station.
+    const [lens, setLens] = useState<{ total: number; at: number[]; samples: { x: number; y: number }[] } | null>(null);
+    useEffect(() => {
+        const path = pathRef.current;
+        if (!path) return;
+        const total = path.getTotalLength();
+        const samples: { x: number; y: number }[] = [];
+        const at: number[] = [];
+        let k = 0;
+        for (let L = 0; L <= total; L += STEP) {
+            const pt = path.getPointAtLength(L);
+            samples.push({ x: pt.x, y: pt.y });
+            if (k < points.length && Math.abs(pt.y - points[k].y) < 2) { at.push(L); k++; }
+        }
+        while (at.length < points.length) at.push(total);
+        setLens({ total, at, samples });
+    }, [points]);
+
+    const stopFrac = lens ? lens.at[nowIndex] / lens.total : 1;
+    const p = useTrainProgress(wrapRef, stopFrac);
+    const trainLen = lens ? p * lens.total : 0;
+    const pos = (() => {
+        if (!lens || lens.samples.length < 2) return { x: points[0].x, y: points[0].y, angle: 90 };
+        const i = Math.min(lens.samples.length - 2, Math.max(0, Math.round(trainLen / STEP)));
+        const a = lens.samples[i], b = lens.samples[i + 1];
+        return { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2, angle: (Math.atan2(b.y - a.y, b.x - a.x) * 180) / Math.PI };
+    })();
+    const litUpTo = lens ? lens.at.filter((L) => L <= trainLen + 4).length - 1 : nowIndex;
+    const doneLen = lens ? lens.at[nowIndex] : 0;
+
+    return (
+        <div ref={wrapRef}>
+            {/* Desktop: S-curve, cards on the outside of each bend */}
+            <div className="relative hidden md:block" style={{ aspectRatio: `${W} / ${H}` }}>
+                <svg viewBox={`0 0 ${W} ${H}`} className="absolute inset-0 h-full w-full" role="img"
+                     aria-label={`Roadmap as a railway: ${stations.filter((s) => s.done).length} stations done, ${stations.filter((s) => !s.done).length} ahead.`}>
+                    {/* sleepers along the whole line */}
+                    <path d={d} fill="none" className="stroke-line" strokeWidth={18} strokeDasharray="3 13" />
+                    {/* the line ahead: dashed */}
+                    <path ref={pathRef} d={d} fill="none" className="stroke-ink-3" strokeWidth={4} strokeDasharray="10 10" strokeLinecap="round" />
+                    {/* the line already travelled: solid */}
+                    {lens && <path d={d} fill="none" className="stroke-good" strokeWidth={6} strokeLinecap="round"
+                                   strokeDasharray={`${trainLen} ${lens.total}`} />}
+                    {lens && <path d={d} fill="none" className="stroke-good/30" strokeWidth={6} strokeLinecap="round"
+                                   strokeDasharray={`0 ${trainLen} ${Math.max(0, doneLen - trainLen)} ${lens.total}`} />}
+                    {points.map((pt, i) => {
+                        const s = stations[i], lit = i <= litUpTo && s.done;
+                        return (
+                            <g key={i}>
+                                <circle cx={pt.x} cy={pt.y} r={20} className={s.done ? (lit ? "fill-good" : "fill-good/30") : "fill-[var(--color-paper)] stroke-accent"} strokeWidth={s.done ? 0 : 4} />
+                                <circle cx={pt.x} cy={pt.y} r={7} className={s.done ? "fill-[var(--color-paper)]" : "fill-accent"} />
+                            </g>
+                        );
+                    })}
+                    <Train {...pos} />
+                </svg>
+                {points.map((pt, i) => {
+                    const left = i % 2 === 0;
+                    return (
+                        <div key={i} className="absolute w-[31%]"
+                             style={{ top: `${((pt.y - 60) / H) * 100}%`, ...(left ? { right: `${((W - pt.x + 60) / W) * 100}%` } : { left: `${((pt.x + 60) / W) * 100}%` }) }}>
+                            <StationCard s={stations[i]} lit={i <= litUpTo} current={i === nowIndex} />
+                        </div>
+                    );
+                })}
+            </div>
+
+            {/* Phones: a gently winding line on the left, cards beside it */}
+            <ol className="md:hidden relative">
+                {stations.map((s, i) => {
+                    const lit = s.done && i <= Math.max(litUpTo, 0);
+                    return (
+                        <li key={i} className="relative pl-12 pb-10">
+                            <svg className="absolute left-0 top-0 h-full w-10" viewBox="0 0 40 100" preserveAspectRatio="none" aria-hidden="true">
+                                {i < stations.length - 1 && (
+                                    <path d={`M 20 12 C ${i % 2 ? 6 : 34} 40 ${i % 2 ? 34 : 6} 70 20 100`} fill="none"
+                                          className={stations[i + 1].done ? "stroke-good" : "stroke-ink-3"} strokeWidth={3}
+                                          strokeDasharray={stations[i + 1].done ? undefined : "5 5"} vectorEffect="non-scaling-stroke" />
+                                )}
+                            </svg>
+                            <span className={`absolute left-[11px] top-1 h-[18px] w-[18px] rounded-full ${s.done ? (lit ? "bg-good" : "bg-good/40") : "border-[3px] border-accent bg-[var(--color-paper)]"}`} />
+                            {i === nowIndex && <span className="absolute left-0 -top-6 text-[18px]" aria-hidden="true">🚆</span>}
+                            <StationCard s={s} lit={lit} current={i === nowIndex} />
+                        </li>
+                    );
+                })}
+            </ol>
+        </div>
+    );
+}
