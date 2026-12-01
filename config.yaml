@@ -271,6 +271,18 @@ recall:
     # every recall: 0.444), mean recall 207 -> 279 ms. Off: the pattern misses most such questions.
     auto: false
 
+  # Adaptive effort (recall_engine.adaptive_config): a normal recall first, retried once with more effort only
+  # when it needs it — it declined after the answer check read its memories (the retry reads `limit` memories,
+  # so an answer further down can be found; the answer check still decides), or it answered with a top trust
+  # score below `trust_below`. Easy questions keep normal-recall latency. No LLM calls. Per request: adaptive.
+  # Off by default until measured (eval/results/adaptive).
+  adaptive:
+    enabled: false
+    limit: 20             # memories the retry reads and returns
+    deep: true            # the retry re-ranks what it serves (recall.rerank)
+    on_decline: true
+    trust_below: null     # e.g. 0.5; null: never retry an answered recall
+
   # Second pass: the first `keep` results stay exactly as ranked (so does any later one the reader
   # found the answer in). Of the places after them, `search` go to the memories closest in meaning to
   # the question and the top results together (finds a second fact that shares few words with the

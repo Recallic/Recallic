@@ -112,6 +112,10 @@ def main():
                     help="also run two Recallic variants with K memories and deep recall: 'recallic+llm@more' (memories "
                          "only when Recallic answers, as the default row) and 'recallic+llm@more+keep' (when Recallic "
                          "declines, the memories are still passed, marked as possibly related)")
+    ap.add_argument("--adaptive", action="store_true",
+                    help="also run 'recallic+llm@adaptive': recall.adaptive on (config limit/deep/trust_below), memories "
+                         "passed only when Recallic answers. Its contexts mostly repeat the default and @more ones, so "
+                         "after a --more-context run on the same split it is mostly served from the cache")
     args = ap.parse_args()
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
@@ -135,7 +139,8 @@ def main():
             bm25 = locomo.BM25(texts)
             user, _ = locomo.ingest(mm, sample)
             qas = sample["qa"][: args.max_questions]
-            systems = SYSTEMS + (("recallic+llm@more", "recallic+llm@more+keep") if args.more_context else ())
+            systems = SYSTEMS + (("recallic+llm@more", "recallic+llm@more+keep") if args.more_context else ()) \
+                + (("recallic+llm@adaptive",) if args.adaptive else ())
             t_conv = time.time()
             for n, qa in enumerate(qas):
                 q, cat = qa["question"], str(qa["category"])
@@ -145,6 +150,7 @@ def main():
                     rec = mm.retrieve(user, q, limit=K)
                     more = mm.retrieve(user, q, limit=args.more_context, deep=True, keep_on_decline=True) \
                         if args.more_context else None
+                    adapt = mm.retrieve(user, q, limit=K, adaptive=True) if args.adaptive else None
                 ok = rec.get("status") == "CONSISTENT"
                 mems = rec.get("memories") or []
                 ext = ((rec.get("answer") or {}).get("text") or (mems[0].get("answer") if mems else None)) if ok else None
@@ -169,12 +175,23 @@ def main():
                                 "any of them answers", mm_mems, q)
                         else:
                             answers["recallic+llm@more+keep"], ctx_tokens["recallic+llm@more+keep"] = "Not mentioned", 0
+                if adapt is not None:
+                    ad_mems = adapt.get("memories") or []
+                    if adapt.get("status") == "CONSISTENT" and ad_mems:
+                        answers["recallic+llm@adaptive"], ctx_tokens["recallic+llm@adaptive"] = ask(
+                            "Messages from the conversation (with their dates)", "\n".join(m.get("content", "") for m in ad_mems), q)
+                    else:
+                        answers["recallic+llm@adaptive"], ctx_tokens["recallic+llm@adaptive"] = "Not mentioned", 0
                 idx = sorted(bm25.top(q, K))
                 answers["bm25+llm"], ctx_tokens["bm25+llm"] = ask(
                     "Messages from the conversation (with their dates)", "\n".join(texts[i] for i in idx), q)
                 answers["full+llm"], ctx_tokens["full+llm"] = ask("Conversation", full, q)
                 row = {"conversation": sample["sample_id"], "category": cat, "question": q, "gold": gold,
                        "recallic_status": rec.get("status"), "systems": {}}
+                if adapt is not None:
+                    row["adaptive"] = {**adapt.get("adaptive", {}), "status": adapt.get("status"),
+                                       "latency_ms": adapt.get("latency_ms"),
+                                       "trust": ((adapt.get("memories") or [{}])[0]).get("trust")}
                 to_grade = [answers[s] for s in systems if not trap and not declined(answers[s])]
                 graded = grade_all(q, gold, to_grade, n_graded) if to_grade else {}
                 n_graded += 1 if to_grade else 0

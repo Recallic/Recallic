@@ -314,23 +314,83 @@ class RecallEngine:
 
     # ------------------------------------------------------------------
     def multi_stage_recall(self, user_id, query, agent_id="default_agent", top_k=5, return_candidates=False, deep=None,
-                           keep_on_decline=None, mode=None):
+                           keep_on_decline=None, mode=None, adaptive=None):
         """
         mode: "cautious" | "balanced" | "helpful" for this recall (features/modes.py); None = config recall.mode.
+        adaptive: True / False for this recall; None = config recall.adaptive.enabled (see adaptive_config).
         """
         token = modes.use(mode)
         try:
-            out = self._recall(user_id, query, agent_id, top_k, return_candidates, deep, keep_on_decline)
+            cfg = self.adaptive_config()
+            on = cfg["enabled"] if adaptive is None else bool(adaptive)
+            if not on or deep is not None:  # a caller that chose deep or not has already chosen the effort
+                out = self._recall(user_id, query, agent_id, top_k, return_candidates, deep, keep_on_decline)
+            else:
+                out = self._adaptive_recall(user_id, query, agent_id, top_k, return_candidates, keep_on_decline, cfg)
         finally:
             modes.reset(token)
         return out
 
+    @staticmethod
+    def adaptive_config():
+        """
+        recall.adaptive: spend more effort only on recalls that need it. A normal recall runs first; it is retried
+        once, reading `limit` memories with deep recall, when
+          on_decline   it declined although the answer check read its memories (not: no match, or a question
+                       about someone memory has never heard of): the reader then also reads memories
+                       top_k+1 .. limit, so an answer further down can be found; the answer check still decides;
+          trust_below  it answered, but the top memory's trust score is below this (needs a fitted trust model;
+                       null: never): the caller gets `limit` memories, re-ranked, instead of top_k.
+        A retry that declines returns the first recall unchanged, so a retry never turns an answer into a decline. The result's "adaptive" field says what
+        happened. No LLM calls either way; a retry costs one more recall (about 0.5 s on CPU with deep recall).
+        """
+        c = settings.get("recall.adaptive", {}) or {}
+        tb = c.get("trust_below")
+        return {"enabled": bool(c.get("enabled", False)), "limit": int(c.get("limit", 20)),
+                "deep": bool(c.get("deep", True)), "on_decline": bool(c.get("on_decline", True)),
+                "trust_below": None if tb is None else float(tb)}
+
+    @staticmethod
+    def _escalation_reason(out, cfg):
+        """Why a first recall should be retried with more effort, or None."""
+        if out["status"] == "ABSTAINED" and cfg["on_decline"] and (out["debug"].get("answer_check") is not None):
+            return "declined"
+        if out["status"] == "CONSISTENT" and cfg["trust_below"] is not None and out["memories"]:
+            t = out["memories"][0].get("trust")
+            if t is not None and t < cfg["trust_below"]:
+                return "low_trust"
+        return None
+
+    def _adaptive_recall(self, user_id, query, agent_id, top_k, return_candidates, keep_on_decline, cfg):
+        first = self._recall(user_id, query, agent_id, top_k, return_candidates, None, keep_on_decline, record=False)
+        reason = self._escalation_reason(first, cfg) if cfg["limit"] > top_k or cfg["deep"] else None
+        chosen, info = first, {"escalated": False}
+        if reason is not None:
+            retry = self._recall(user_id, query, agent_id, max(top_k, cfg["limit"]), return_candidates,
+                                 True if cfg["deep"] else None, keep_on_decline, record=False)
+            info = {"escalated": True, "reason": reason, "first_status": first["status"],
+                    "first_latency_ms": first["latency_ms"], "used": "first"}
+            if retry["status"] == "CONSISTENT":  # a retry that declines never replaces the first recall
+                chosen, info["used"] = retry, "retry"
+                retry["latency_ms"] = round(first["latency_ms"] + retry["latency_ms"], 1)
+            else:
+                first["latency_ms"] = round(first["latency_ms"] + retry["latency_ms"], 1)
+        for op in chosen.pop("_record"):  # only the returned recall is logged and reinforces its memories
+            op()
+        for r in (first, chosen):
+            r.pop("_record", None)
+        chosen["adaptive"] = info
+        return chosen
+
     def _recall(self, user_id, query, agent_id="default_agent", top_k=5, return_candidates=False, deep=None,
-                keep_on_decline=None):
+                keep_on_decline=None, record=True):
         """
         deep: True reads the candidates with the re-ranker (recall.rerank: better on questions whose
         answer is spread over several memories, slower); False never; None follows the config.
+        record: False defers the writes (recall log, reinforcement) to result["_record"], a list of
+        callables, so an adaptive recall can run twice and record only the result it returns.
         """
+        ops = []
         from .reasoning_engine import ReasoningEngine
         from .truth_engine import TruthEngine
         t0 = time.time()
@@ -496,12 +556,14 @@ class RecallEngine:
                                          q_vec, analysis, top_k, deep)
 
         recall_id = uuid.uuid4().hex
-        self.recall_log.log(recall_id, user_id, all_scored)
-        self.recall_log.log_query(recall_id, user_id, agent_id, asked)
+        ops.append(lambda: self.recall_log.log(recall_id, user_id, all_scored))
+        ops.append(lambda: self.recall_log.log_query(recall_id, user_id, agent_id, asked))
         if answer_check is not None:
-            self.recall_log.log_answer_check(recall_id, user_id, answer_check["model"], answer_check["counted_margin"],
-                                             [m["id"] for m in read])
-        self._reinforce(final if status == "CONSISTENT" else [])  # kept-on-decline results were not used
+            read_ids = [m["id"] for m in read]
+            ops.append(lambda: self.recall_log.log_answer_check(recall_id, user_id, answer_check["model"],
+                                                                answer_check["counted_margin"], read_ids))
+        used = list(final) if status == "CONSISTENT" else []  # kept-on-decline results were not used
+        ops.append(lambda: self._reinforce(used))
 
         memories = []
         for m in final:
@@ -557,9 +619,15 @@ class RecallEngine:
             result["receipt"]["trust_calibration"] = trust.trust_calibration()
             z = trust.logit(memories[0])
             if z is not None:  # feedback on this recall later labels it: deployment calibration data
-                self.recall_log.log_trust(recall_id, user_id, memories[0]["id"], z)
+                top_id = memories[0]["id"]
+                ops.append(lambda: self.recall_log.log_trust(recall_id, user_id, top_id, z))
         if return_candidates:
             result["_candidates"] = all_scored
+        if record:
+            for op in ops:
+                op()
+        else:
+            result["_record"] = ops
         return result
 
     _PERSON_IN_QUESTION = re.compile(
