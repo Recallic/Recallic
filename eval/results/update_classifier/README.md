@@ -3,7 +3,7 @@
 Does a later message REPLACE the fact a question asks about? Recall's "updates beat originals" step
 (`backend/brain/memory/updates.py` promote_updates) only recognises an update when the later message carries a change
 word ("instead", "switched to", "rescheduled"). The classifier reads the question and both messages and scores it, so an
-update can count without such a word. Setting: `recall.updates.classifier` in `config.yaml`, **off by default**.
+update can count without such a word. Setting: `recall.updates.classifier` in `config.yaml`. **v2 is on in cautious mode** (2026-12-01); off in balanced and helpful.
 
 ## Model
 
@@ -79,3 +79,66 @@ latency is not; worth shipping by default once it also catches implicit updates.
 # variant config: copy config.yaml, set recall.updates.classifier.enabled: true and model: <folder>
 RECALLIC_CONFIG=variant.yaml python eval/updates_eval.py out.json --data eval/data/fresh/updates/gemini_upd7.jsonl
 ```
+
+
+## v2 (2026-12-01): on in cautious mode
+
+**Model:** `Recallic/recallic-update-classifier` on Hugging Face, pinned to revision `49a0e51d88897354543c9a1fefbcd61ba60f9841`.
+Same base and recipe as v1, on 4,864 pairs. The 1,867 new pairs come from `generate.py --focus implicit`:
+- updates with no change word,
+- look-alikes (a second item of the same kind, both still true),
+- family members' facts,
+- "not yet" changes.
+
+The implicit-update and look-alike labels were checked by the other generator model (`verify_pairs.py`); 82 of 708
+"updates" and 3 of 428 look-alikes were dropped where it disagreed. Training took 6.6 minutes on a Kaggle T4.
+Metrics are in `v2/training_metrics.json`.
+
+**The classifier alone, same 210 Gemini scenarios (batches 1-7), cut-off 0.8:**
+
+| | Accuracy | Precision | Recall | False alarms | Misses | Batch 7 recall |
+|---|---|---|---|---|---|---|
+| v1 | 0.914 | 0.985 | 0.80 | 1 | 17 | 0.67 |
+| v2 | 0.938 | 0.949 | 0.89 | 4 | 9 | 1.00 |
+
+**Inside recall, balanced mode (`eval/updates_eval.py`):**
+
+| | Classifier | correct | **wrong** | declined |
+|---|---|---|---|---|
+| Batches 1-7 (210, development) | off | 129 | **21** | 37 |
+| | v1 | 129 | **16** | 42 |
+| | v2 | 130 | **10** | 48 |
+| **Batch 8 (30, unseen, scored once with frozen code)** | off | 16 | **5** | 8 |
+| | v1 | 17 | **2** | 10 |
+| | v2 | 17 | **1** | 11 |
+
+On batch 8, updates answered with the outdated value went 4 -> 0. One look-alike ("What bag do I take to the
+hospital?") went from correct to declined.
+
+**Inside recall, cautious mode (batches 1-8, 240 scenarios):**
+
+| | correct | **wrong** | declined |
+|---|---|---|---|
+| Cautious today | 162 | **26** | 40 |
+| Cautious + v2 | 165 | **11** | 52 |
+
+The same comparison on updates alone: 21 -> 6 wrong of 96.
+
+**LoCoMo dev answers (999 questions):**
+
+| | Answer F1 | Answered | Trick questions answered | Classifier fired | Answers changed |
+|---|---|---|---|---|---|
+| Balanced + v2 | 0.3717 -> 0.3712 | 698 -> 696 | — | 18 | 6 |
+| Cautious + v2 | 0.3694 -> 0.3689 | 586 -> 584 | 91 -> 91 | 15 | 5 |
+
+**Other development sets with v2:**
+
+| Set | Result |
+|---|---|
+| Development update set | 33/39 correct, unchanged |
+| Development retrieval | hit@1 0.93, unchanged |
+| Fresh retrieval | answer 0.80 -> 0.77, as v1 |
+
+**Decision (owner, 2026-12-01):** on in cautious mode (`modes: [cautious]`), where stale answers matter most and slower
+replies are acceptable. Off in balanced and helpful, because of the ~740 MB download and ~60-200 ms per recall on CPU.
+`enabled: true` turns it on everywhere.

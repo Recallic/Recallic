@@ -130,7 +130,8 @@ recall:
   #   balanced  default: the answer check as configured.
   #   cautious  read with Recallic's own reader at a stricter cut-off (recall.answer_check.cautious below); declines far
   #             more trick questions and refuses more real ones. Measured in eval/results/cautious_reader and modes.py.
-  #             For high-stakes use where "I don't know" is far better than a wrong answer. Not safer on fact updates.
+  #             For high-stakes use where "I don't know" is far better than a wrong answer. Also runs the update
+  #             classifier (recall.updates.classifier): fewer stale answers when facts change.
   #   helpful   also rescue declined counting / ordering / time questions (aggregation_check, rescue). LongMemEval_S
   #             wrongly declined 78 -> 55 of 470, unanswerable declined 16 -> 17 of 30; LoCoMo dev 60 -> 56 of 760.
   mode: balanced
@@ -155,7 +156,7 @@ recall:
     # Cautious mode (recall.mode / per request) reads with Recallic's own reader (roberta-base-squad2 trained further
     # on lowercased and single-sentence SQuAD 2.0 examples, training/reader) at a stricter cut-off, and does not run
     # the verifier (it added nothing over the reader's margin): eval/results/cautious_reader. Much safer against
-    # trick questions; on fact-update scenarios it is not safer than balanced (see backend/brain/features/modes.py).
+    # trick questions; with the update classifier (on in this mode) also safer on fact updates (modes.py).
     cautious:
       model: "Recallic/recallic-reader"
       revision: "bf611f013e6ad0c83fd873b1735dfdc88ae9fd7d"   # pinned Hugging Face commit; change only after re-measuring
@@ -321,12 +322,15 @@ recall:
     enabled: true
     # Updates without a cue word (memory/update_classifier.py): a cross-encoder reads the question and two memories
     # and scores whether the later one replaces the earlier one; at or above `threshold` it counts as an update like
-    # a cue word would. OFF by default: a false "replaces" hides a memory that is still true. Trained on generated
-    # pairs (training/update_classifier); results in eval/results/update_classifier.
+    # a cue word would. ON IN CAUTIOUS MODE (owner's decision 2026-12-01): there, on 240 independent Gemini update
+    # scenarios, wrong answers 26 -> 11 and right answers 162 -> 165 (unseen batch 8 in balanced mode: 5 -> 1 wrong).
+    # Off in balanced/helpful (a ~740 MB model and slower recall on CPU); `enabled: true` turns it on everywhere.
+    # Results: eval/results/update_classifier.
     classifier:
-      enabled: false
-      model: null            # a local folder or a Hugging Face id
-      revision: null         # pin a Hugging Face commit
+      enabled: false         # true: on in every mode
+      modes: [cautious]      # on for recalls in these modes
+      model: "Recallic/recallic-update-classifier"   # a Hugging Face id or a local folder
+      revision: "49a0e51d88897354543c9a1fefbcd61ba60f9841"   # pinned Hugging Face commit; change only after re-measuring
       threshold: 0.8
       questions: not_history   # which questions it acts on: not_history (no "was", "did", "used to", "originally", ...),
                                # now (first-person questions about the present only) or all

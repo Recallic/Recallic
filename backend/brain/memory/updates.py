@@ -163,9 +163,9 @@ def _classifier_scores(head, query):
     {(id(earlier), id(later)): {"score", "threshold", "guarded", "veto"}} for every pair in `head` where the later
     memory is stored later, scored by the update classifier (memory/update_classifier.py); {} when it is off.
     """
-    from .update_classifier import UpdateClassifier, _cfg
+    from .update_classifier import UpdateClassifier, _cfg, active
     cfg = (settings.get("recall.updates", {}) or {}).get("classifier") or {}
-    if not cfg.get("enabled"):
+    if not active():
         return {}
     questions = cfg.get("questions", "not_history")
     q = str(query or "")

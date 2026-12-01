@@ -15,9 +15,16 @@ import threading
 from backend import settings
 
 
+def active():
+    """On for this recall: `enabled`, or the recall's mode is listed in `modes` (default: cautious)."""
+    from backend.brain.features import modes
+    c = ((settings.get("recall.updates", {}) or {}).get("classifier") or {})
+    return bool(c.get("enabled", False)) or modes.current() in (c.get("modes") or [])
+
+
 def _cfg():
     c = ((settings.get("recall.updates", {}) or {}).get("classifier") or {})
-    return {"enabled": bool(c.get("enabled", False)), "model": c.get("model"), "revision": c.get("revision"),
+    return {"enabled": active(), "model": c.get("model"), "revision": c.get("revision"),
             "threshold": float(c.get("threshold", 0.8)), "device": c.get("device"), "max_length": int(c.get("max_length", 256))}
 
 

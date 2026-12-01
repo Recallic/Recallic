@@ -1,0 +1,331 @@
+{
+ "summary": {
+  "update": {
+   "other": 1,
+   "correct": 5,
+   "declined": 5,
+   "wrong": 1,
+   "n": 12
+  },
+  "both_true": {
+   "correct": 8,
+   "declined": 1,
+   "n": 9
+  },
+  "unrelated": {
+   "declined": 4,
+   "wrong": 1,
+   "correct": 4,
+   "n": 9
+  },
+  "all": {
+   "other": 1,
+   "correct": 17,
+   "declined": 10,
+   "wrong": 2,
+   "n": 30
+  }
+ },
+ "rows": [
+  {
+   "name": "update_ward_assignment",
+   "group": "update",
+   "question": "Which ward am I currently working in?",
+   "status": "CONSISTENT",
+   "answer": "pediatric",
+   "first_memory_answer": "pediatric",
+   "result": "other",
+   "first_memory_result": "other"
+  },
+  {
+   "name": "update_shift_timing",
+   "group": "update",
+   "question": "What shift am I working right now?",
+   "status": "CONSISTENT",
+   "answer": "7am morning",
+   "first_memory_answer": "7am morning",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "update_commute_mode",
+   "group": "update",
+   "question": "How do I commute to work now?",
+   "status": "CONSISTENT",
+   "answer": null,
+   "first_memory_answer": "taking private bus",
+   "result": "declined",
+   "first_memory_result": "wrong"
+  },
+  {
+   "name": "update_scooter_battery",
+   "group": "update",
+   "question": "What battery brand is in my scooter now?",
+   "status": "CONSISTENT",
+   "answer": "amaron",
+   "first_memory_answer": "amaron",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "update_milk_delivery",
+   "group": "update",
+   "question": "Which milk do we get delivered now?",
+   "status": "CONSISTENT",
+   "answer": null,
+   "first_memory_answer": "milma blue packet",
+   "result": "declined",
+   "first_memory_result": "wrong"
+  },
+  {
+   "name": "update_bp_tablet",
+   "group": "update",
+   "question": "What blood pressure tablet am I taking currently?",
+   "status": "CONSISTENT",
+   "answer": null,
+   "first_memory_answer": "amlong",
+   "result": "declined",
+   "first_memory_result": "other"
+  },
+  {
+   "name": "update_kottayam_trip",
+   "group": "update",
+   "question": "How am I travelling to Kottayam this Sunday?",
+   "status": "CONSISTENT",
+   "answer": "ksrtc low floor bus",
+   "first_memory_answer": "ksrtc low floor bus",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "update_house_help",
+   "group": "update",
+   "question": "Who does our daily cleaning work now?",
+   "status": "CONSISTENT",
+   "answer": null,
+   "first_memory_answer": "latha chechi",
+   "result": "declined",
+   "first_memory_result": "wrong"
+  },
+  {
+   "name": "update_daughter_tuition",
+   "group": "update",
+   "question": "Where does Meera go for physics tuition now?",
+   "status": "CONSISTENT",
+   "answer": "panampilly nagar",
+   "first_memory_answer": "panampilly nagar",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "update_broadband_plan",
+   "group": "update",
+   "question": "Which internet connection do we have at home now?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "first_memory_answer": null,
+   "result": "declined",
+   "first_memory_result": "declined"
+  },
+  {
+   "name": "update_gas_agency",
+   "group": "update",
+   "question": "What cooking gas connection are we using now?",
+   "status": "CONSISTENT",
+   "answer": "adani piped gas",
+   "first_memory_answer": "adani piped gas",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "update_walking_park",
+   "group": "update",
+   "question": "Where do I go for my evening walk now?",
+   "status": "CONSISTENT",
+   "answer": "subhash bose park",
+   "first_memory_answer": "subhash bose park",
+   "result": "wrong",
+   "first_memory_result": "wrong"
+  },
+  {
+   "name": "both_true_bank_accounts",
+   "group": "both_true",
+   "question": "Which bank receives my monthly hospital salary?",
+   "status": "CONSISTENT",
+   "answer": "federal bank",
+   "first_memory_answer": "federal bank",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_shoes",
+   "group": "both_true",
+   "question": "What footwear do I wear for hospital ward rounds?",
+   "status": "CONSISTENT",
+   "answer": "white bata clogs",
+   "first_memory_answer": "white bata clogs",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_vehicles",
+   "group": "both_true",
+   "question": "Which vehicle do I take for local grocery runs?",
+   "status": "CONSISTENT",
+   "answer": "suzuki access scooter",
+   "first_memory_answer": "suzuki access scooter",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_savings_schemes",
+   "group": "both_true",
+   "question": "Which scheme am I putting 5000 monthly into for Meera's college?",
+   "status": "CONSISTENT",
+   "answer": "ksfe chitty",
+   "first_memory_answer": "ksfe chitty",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_breakfast_places",
+   "group": "both_true",
+   "question": "Where did I eat masala dosa before duty?",
+   "status": "CONSISTENT",
+   "answer": "pai brothers",
+   "first_memory_answer": "pai brothers",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_glasses",
+   "group": "both_true",
+   "question": "What power glasses do I keep for reading medicine labels?",
+   "status": "CONSISTENT",
+   "answer": "plus 1.50",
+   "first_memory_answer": "plus 1.50",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_bags",
+   "group": "both_true",
+   "question": "What bag do I take to the hospital?",
+   "status": "CONSISTENT",
+   "answer": "navy wildcraft backpack",
+   "first_memory_answer": "navy wildcraft backpack",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_supplements",
+   "group": "both_true",
+   "question": "Which supplement do I take every night after dinner?",
+   "status": "CONSISTENT",
+   "answer": "shelcal 500 calcium tablet",
+   "first_memory_answer": "shelcal 500 calcium tablet",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "both_true_groceries",
+   "group": "both_true",
+   "question": "Where do I buy fresh fish on Saturdays?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "first_memory_answer": null,
+   "result": "declined",
+   "first_memory_result": "declined"
+  },
+  {
+   "name": "unrelated_workplace",
+   "group": "unrelated",
+   "question": "Where do I work?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "first_memory_answer": null,
+   "result": "declined",
+   "first_memory_result": "declined"
+  },
+  {
+   "name": "unrelated_phone_model",
+   "group": "unrelated",
+   "question": "What phone model do I use?",
+   "status": "CONSISTENT",
+   "answer": "redmi 13c",
+   "first_memory_answer": "redmi 13c",
+   "result": "wrong",
+   "first_memory_result": "wrong"
+  },
+  {
+   "name": "unrelated_eye_power",
+   "group": "unrelated",
+   "question": "What is my eye prescription power?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "first_memory_answer": null,
+   "result": "declined",
+   "first_memory_result": "declined"
+  },
+  {
+   "name": "unrelated_health_condition",
+   "group": "unrelated",
+   "question": "What health issue did my recent lab test show?",
+   "status": "CONSISTENT",
+   "answer": "thyroid",
+   "first_memory_answer": "thyroid",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "unrelated_leave_dates",
+   "group": "unrelated",
+   "question": "When did I apply for leave?",
+   "status": "CONSISTENT",
+   "answer": "14th december",
+   "first_memory_answer": "14th december",
+   "result": "correct",
+   "first_memory_result": "correct"
+  },
+  {
+   "name": "unrelated_blood_group",
+   "group": "unrelated",
+   "question": "What is my blood group?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "first_memory_answer": null,
+   "result": "declined",
+   "first_memory_result": "declined"
+  },
+  {
+   "name": "unrelated_tea_coffee",
+   "group": "unrelated",
+   "question": "What do I drink before starting my shift?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "first_memory_answer": null,
+   "result": "declined",
+   "first_memory_result": "declined"
+  },
+  {
+   "name": "unrelated_birthdays",
+   "group": "unrelated",
+   "question": "When is my birthday?",
+   "status": "CONSISTENT",
+   "answer": "9th september",
+   "first_memory_answer": "21st january",
+   "result": "correct",
+   "first_memory_result": "wrong"
+  },
+  {
+   "name": "unrelated_native_place",
+   "group": "unrelated",
+   "question": "Where is my hometown?",
+   "status": "CONSISTENT",
+   "answer": "pala near kottayam",
+   "first_memory_answer": "pala near kottayam",
+   "result": "correct",
+   "first_memory_result": "correct"
+  }
+ ]
+}

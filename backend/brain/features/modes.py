@@ -4,9 +4,10 @@ Recall modes: one choice of how readily recall answers, instead of separate swit
   balanced  the default: the answer check as configured, nothing extra.
   cautious  read with Recallic's own reader (Recallic/recallic-reader, recall.answer_check.cautious) at a stricter
             cut-off. Declines far more trick questions (questions about things never said), and refuses more real
-            ones. It is NOT safer on fact updates: when a later message changes a fact, or a message is about
-            someone else, it gives about as many wrong answers as balanced, and its reader is a little more likely
-            to answer with another person's value.
+            ones. Since 2026-12-01 it also runs the update classifier (memory/update_classifier.py), which
+            recognises updates said without a change word: on 240 independent Gemini update scenarios, wrong
+            answers 26 -> 11 and right answers 162 -> 165 (eval/results/update_classifier). Its reader is still a
+            little more likely than balanced to answer with another person's value.
   helpful   also rescue declined counting / ordering / time-between questions whose every presupposed event
             the memories support (features/aggregation_check.py, mode "rescue"), and accept a slightly less
             confident reader answer (recall.helpful_threshold_offset). Fewer refusals; more trick questions answered.

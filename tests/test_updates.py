@@ -412,3 +412,22 @@ def test_a_question_about_a_relative_is_answered_from_a_memory_that_mentions_the
 def test_my_pets_name_does_not_answer_a_question_about_my_name():
     from backend.brain.memory.updates import without_other_people
     assert without_other_people("My dog is called Bruno.", "What is my name?") == ""
+
+
+def test_the_classifier_is_on_only_in_the_listed_modes(monkeypatch):
+    from backend import settings
+    from backend.brain.features import modes
+    from backend.brain.memory.update_classifier import active
+    real = settings.get
+
+    def get(path, default=None):
+        if path == "recall.updates":
+            return dict(real(path, {}) or {}, classifier={"enabled": False, "modes": ["cautious"], "model": "stub"})
+        return real(path, default)
+    monkeypatch.setattr(settings, "get", get)
+    for mode, want in (("cautious", True), ("balanced", False), ("helpful", False)):
+        token = modes.use(mode)
+        try:
+            assert active() is want, mode
+        finally:
+            modes.reset(token)
