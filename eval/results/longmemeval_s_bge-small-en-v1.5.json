@@ -1,7 +1,7 @@
 {
   "dataset": "LongMemEval_S (cleaned)",
   "embedder": "st:BAAI/bge-small-en-v1.5",
-  "engine": "in-process brute force",
+  "engine": "real",
   "questions": 500,
   "turns": 246750,
   "answer_check": "deepset/roberta-base-squad2",
@@ -31,6 +31,7 @@
       "threads": null,
       "device": null,
       "preload": true,
+      "first": "chat",
       "auto": false
     },
     "answer_check": {
@@ -39,8 +40,8 @@
       "cautious": {
         "model": "Recallic/recallic-reader",
         "revision": "bf611f013e6ad0c83fd873b1735dfdc88ae9fd7d",
-        "threshold": -2.721,
-        "verify": true
+        "threshold": 0.0,
+        "verify": false
       },
       "max_length": 384,
       "stride": 128,
@@ -57,7 +58,9 @@
       },
       "reject_non_statements": true,
       "other_people": {
-        "enabled": true
+        "enabled": true,
+        "asked_relation": true,
+        "named_subjects": true
       },
       "subject_contrast": {
         "enabled": true,
@@ -84,10 +87,10 @@
         "n": 121
       },
       "single-session-assistant": {
-        "recall@5": 0.7321,
-        "hit@5": 0.7321,
-        "recall@10": 0.8036,
-        "hit@10": 0.8036,
+        "recall@5": 0.75,
+        "hit@5": 0.75,
+        "recall@10": 0.8214,
+        "hit@10": 0.8214,
         "n": 56
       },
       "single-session-preference": {
@@ -105,16 +108,16 @@
         "n": 64
       },
       "temporal-reasoning": {
-        "recall@5": 0.6454,
-        "hit@5": 0.748,
-        "recall@10": 0.7047,
-        "hit@10": 0.7717,
+        "recall@5": 0.6428,
+        "hit@5": 0.7402,
+        "recall@10": 0.7021,
+        "hit@10": 0.7638,
         "n": 127
       },
       "overall": {
-        "recall@5": 0.6957,
+        "recall@5": 0.6971,
         "hit@5": 0.7957,
-        "recall@10": 0.7753,
+        "recall@10": 0.7767,
         "hit@10": 0.8468,
         "n": 470
       }
@@ -275,17 +278,17 @@
   },
   "timing_seconds": {
     "recallix_ingest_s": 0.0,
-    "recallix_query_s": 163.6
+    "recallix_query_s": 142.9
   },
   "llm_calls": 0,
   "api_cost_usd": 0.0,
-  "baselines_from": "lme_baselines_old.json",
+  "baselines_from": "longmemeval_s_bge-small-en-v1.5.json",
   "abstention": {
     "unanswerable_declined": 0.43333333333333335,
-    "answerable_wrongly_declined": 0.1,
+    "answerable_wrongly_declined": 0.09787234042553192,
     "n_unanswerable": 30,
     "n_answerable": 470,
     "auc_top_relevance": 0.672695035460993,
-    "auc_answer_margin": 0.8038105413105413
+    "auc_answer_margin": 0.797934472934473
   }
 }

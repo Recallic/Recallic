@@ -21,6 +21,7 @@ def _result(status, trust=None, latency=100.0, checked=True, log=None, name=""):
 class FakeEngine:
     """Only what _adaptive_recall uses: _recall, answering from a script, recording the calls."""
     _adaptive_recall = RecallEngine._adaptive_recall
+    _rerank_first_pass = staticmethod(lambda: False)
     _escalation_reason = staticmethod(RecallEngine._escalation_reason)
 
     def __init__(self, *results):

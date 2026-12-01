@@ -1,6 +1,6 @@
 # Measured results
 
-Generated 2026-11-29 19:15 UTC from commit `befd1162` on Apple M4 (Darwin). Regenerate with the commands in `eval/README.md`.
+Generated 2026-12-01 15:33 UTC from commit `ed860d4b + uncommitted changes` on Apple M4 (Darwin). Regenerate with the commands in `eval/README.md`.
 
 ## Memory pipeline (eval harness)
 
@@ -47,16 +47,16 @@ Generated 2026-11-29 19:15 UTC from commit `befd1162` on Apple M4 (Darwin). Rege
 
 Recallic declined 60.0% of 30 unanswerable questions and wrongly declined 20.0% of 470 answerable ones (AUC: answer margin 0.803, top relevance 0.639).
 
-## LongMemEval_S (fresh held-out: 500 questions, 246,750 turns; embedder st:BAAI/bge-small-en-v1.5, in-process brute force engine, answer check deepset/roberta-base-squad2; no LLM) — `longmemeval_s_bge-small-en-v1.5.json`
+## LongMemEval_S (fresh held-out: 500 questions, 246,750 turns; embedder st:BAAI/bge-small-en-v1.5, real engine, answer check deepset/roberta-base-squad2; no LLM) — `longmemeval_s_bge-small-en-v1.5.json`
 
 | system | recall@5 | recall@10 | hit@10 | knowledge-update recall@10 | multi-session recall@10 | single-session-assistant recall@10 | single-session-preference recall@10 | single-session-user recall@10 | temporal-reasoning recall@10 |
 |---|---|---|---|---|---|---|---|---|---|
-| recallix | 0.696 | 0.775 | 0.847 | 0.935 | 0.626 | 0.804 | 0.794 | 0.984 | 0.705 |
+| recallix | 0.697 | 0.777 | 0.847 | 0.935 | 0.626 | 0.821 | 0.794 | 0.984 | 0.702 |
 | recallix_ranked | 0.745 | 0.860 | 0.940 | 0.963 | 0.748 | 0.964 | 0.717 | 0.977 | 0.838 |
 | dense | 0.648 | 0.798 | 0.908 | 0.903 | 0.737 | 0.946 | 0.828 | 0.898 | 0.674 |
 | bm25 | 0.660 | 0.767 | 0.851 | 0.889 | 0.636 | 0.911 | 0.444 | 0.930 | 0.753 |
 
-Recallic declined 43.3% of 30 unanswerable questions and wrongly declined 10.0% of 470 answerable ones (AUC: answer margin 0.804, top relevance 0.673).
+Recallic declined 43.3% of 30 unanswerable questions and wrongly declined 9.8% of 470 answerable ones (AUC: answer margin 0.798, top relevance 0.673).
 
 ## LongMemEval_S (fresh held-out: 500 questions, 246,750 turns; embedder st:BAAI/bge-small-en-v1.5, real engine, answer check deepset/roberta-base-squad2; no LLM) — `longmemeval_s_bge-small-en-v1.5_before-retrieval-fixes.json`
 
@@ -117,12 +117,12 @@ Recallic declined 0.8% of 237 adversarial (unanswerable) questions and wrongly d
 
 | system | recall@5 | recall@10 | hit@10 | multi-hop recall@10 | temporal recall@10 | open-domain recall@10 | single-hop recall@10 |
 |---|---|---|---|---|---|---|---|
-| recallix | 0.586 | 0.701 | 0.758 | 0.375 | 0.817 | 0.280 | 0.812 |
+| recallix | 0.715 | 0.779 | 0.836 | 0.469 | 0.904 | 0.330 | 0.885 |
 | recallix_ranked | 0.591 | 0.673 | 0.741 | 0.379 | 0.816 | 0.394 | 0.750 |
 | dense | 0.512 | 0.602 | 0.660 | 0.420 | 0.736 | 0.339 | 0.641 |
 | bm25 | 0.486 | 0.561 | 0.616 | 0.233 | 0.722 | 0.273 | 0.642 |
 
-Recallic declined 32.5% of 237 adversarial (unanswerable) questions and wrongly declined 7.9% of 762 answerable ones.
+Recallic declined 28.7% of 237 adversarial (unanswerable) questions and wrongly declined 4.7% of 762 answerable ones.
 
 ## LoCoMo retrieval, test split (5 conversations, 3122 turns, 987 questions; embedder st:sentence-transformers/all-MiniLM-L6-v2, real engine; no LLM) — held out from fitting, but evaluated repeatedly during development
 
@@ -139,9 +139,9 @@ Recallic declined 1.0% of 209 adversarial (unanswerable) questions and wrongly d
 
 | system | recall@5 | recall@10 | hit@10 | multi-hop recall@10 | temporal recall@10 | open-domain recall@10 | single-hop recall@10 |
 |---|---|---|---|---|---|---|---|
-| recallix | 0.535 | 0.659 | 0.727 | 0.363 | 0.650 | 0.340 | 0.793 |
+| recallix | 0.676 | 0.744 | 0.810 | 0.445 | 0.736 | 0.431 | 0.880 |
 | recallix_ranked | 0.542 | 0.619 | 0.694 | 0.368 | 0.638 | 0.338 | 0.724 |
 | dense | 0.474 | 0.570 | 0.653 | 0.393 | 0.584 | 0.351 | 0.646 |
 | bm25 | 0.449 | 0.527 | 0.587 | 0.208 | 0.543 | 0.293 | 0.651 |
 
-Recallic declined 31.6% of 209 adversarial (unanswerable) questions and wrongly declined 9.0% of 778 answerable ones.
+Recallic declined 28.2% of 209 adversarial (unanswerable) questions and wrongly declined 4.2% of 778 answerable ones.

@@ -71,11 +71,15 @@ def run_summary(folder, conv, systems):
 # 2026-11-30: Recallic re-run on conv-47 as shipped that day. Mem0 was not re-run: mem0ai 2.2.1 was still its latest
 # release, so its 2026-11-24 searches, answers and grades were reused unchanged (same answer and judge model and
 # prompts); only Recallic's answers were written and graded again.
-RERUN = D / "conv-47-recallic-2026-11-30"
+# 2026-12-01 (amendment 7): re-run again with recall.rerank.first: chat, the new default; 2026-11-30's run stays in its
+# folder and is counted in the spend.
+RUN_DATE = "2026-12-01"
+RERUN = D / f"conv-47-recallic-{RUN_DATE}"
+EARLIER_RERUNS = [D / "conv-47-recallic-2026-11-30"]
 
 
 def main():
-    modes = ("recallix_cautious", "recallix_helpful") if (RERUN / "recallix_cautious.json").exists() else ()
+    modes = tuple(m for m in ("recallix_cautious", "recallix_cautious_lite", "recallix_helpful") if (RERUN / f"{m}.json").exists())
     head = run_summary(RERUN if RERUN.exists() else D / "conv-47", "conv-47", ("recallix", "recallix_deep", *modes, "mem0"))
     first = run_summary(D / "conv-47", "conv-47", ("recallix", "recallix_deep", "mem0")) if RERUN.exists() else None
     early = run_summary(D, "conv-44", ("recallix", "mem0"))
@@ -94,21 +98,22 @@ def main():
             "messages": measured, "llm_calls": calls, "usd": round(usd, 3),
             "usd_per_message": round(usd / measured, 5), "llm_calls_per_message": round(calls / measured, 2)}
     summary = {
-        "date": "2026-11-30" if first else "2026-11-24",
-        "dates": ({"recallix": "2026-11-30", "mem0": "2026-11-24", "note": "Mem0 not re-run (mem0ai 2.2.1 still its latest "
+        "date": RUN_DATE if first else "2026-11-24",
+        "dates": ({"recallix": RUN_DATE, "mem0": "2026-11-24", "note": "Mem0 not re-run (mem0ai 2.2.1 still its latest "
                    "release); its 2026-11-24 searches, answers and grades were reused, with the same answer and judge model"}
                   if first else {"recallix": "2026-11-24", "mem0": "2026-11-24"}),
         "protocol": "eval/mem0_comparison/PROTOCOL.md",
         "headline_conversation": "conv-47",
         "scope": head["scope"],
         "setup": {"mem0": "mem0ai 2.2.1 (nlp, extras), gpt-4o-mini, text-embedding-3-small",
-                  "recallix": ("as shipped on 2026-11-30 (default balanced mode): bge-small embeddings, answer check, date "
-                               "resolution, second pass; no LLM. Deep recall: the same with deep=True") if first else
+                  "recallix": (f"as on {RUN_DATE} (default balanced mode): bge-small embeddings, answer check, date "
+                               "resolution, re-rank first for conversations between people (recall.rerank.first: chat), "
+                               "second pass; no LLM. Deep recall: the same with deep=True") if first else
                               ("as shipped on the evening of 2026-11-24: bge-small embeddings, answer check, date resolution, "
                                "second pass; no LLM. Deep recall: the same with deep=True"),
                   "answer_and_judge": "gpt-4o-mini, temperature 0, identical for all systems",
-                  **({"modes": "recallix_cautious / recallix_helpful: the same Recallic with recall.mode cautious / helpful "
-                               "(fresh storage per mode)"} if modes else {})},
+                  **({"modes": " / ".join(modes) + ": the same Recallic with that recall.mode (fresh storage per mode)"}
+                     if modes else {})},
         "accuracy": head["accuracy"],
         "significance": head["significance"],
         # Recallic: measured. Mem0: its measured per-message rate (mem0_store_cost) times this conversation's messages.
@@ -124,8 +129,9 @@ def main():
         "notes": ["Recallic timed in-process on an Apple M4; Mem0 times include OpenAI network calls.",
                   "Mem0 store cost is estimated from the API's token usage at list prices plus 10%.",
                   "A decline counts as \"I don't know\": correct on adversarial questions, wrong on answerable ones."],
-        "openai_spend_total_usd": round(ledger["usd"] + (json.load(open(RERUN / "openai_spend_ledger.json"))["usd"]
-                                                         if first else 0), 2),
+        "openai_spend_total_usd": round(ledger["usd"] + (sum(json.load(open(f / "openai_spend_ledger.json"))["usd"]
+                                                             for f in [RERUN, *EARLIER_RERUNS]
+                                                             if (f / "openai_spend_ledger.json").exists()) if first else 0), 2),
         "recallix_as_of_2026_11_24": ({"accuracy": first["accuracy"], "significance": first["significance"]}
                                       if first else None),
     }
@@ -133,6 +139,15 @@ def main():
     (D / "RESULTS.md").write_text(results_md(summary))
     print(json.dumps({k: summary[k] for k in ("accuracy", "significance", "store", "mem0_store_cost", "recall_ms")}, indent=1))
     print("earlier run:", json.dumps({k: summary["earlier_run"][k] for k in ("accuracy", "significance")})[:600])
+
+
+def verdict(sig):
+    """One sentence from the numbers: who leads, and whether one conversation is enough to call it."""
+    def word(x):
+        b, c, p = sig[x]["all"]["only_recallix_right"], sig[x]["all"]["only_mem0_right"], sig[x]["all"]["p"]
+        lead = "leads" if b > c else ("trails" if b < c else "ties")
+        return lead + ("" if lead == "ties" else (" significantly" if p < 0.05 else ", not significantly"))
+    return f"Default recall {word('recallix')}; deep recall {word('recallix_deep')} (one conversation)."
 
 
 def results_md(s):
@@ -145,7 +160,7 @@ def results_md(s):
            f"Protocol: {s['protocol']} (written before any run; every amendment logged before the answers it concerns).",
            "Generated by eval/mem0_comparison/summarize.py from the raw files in this folder.", "",
            *([f"**Dates:** Recallic {s['dates']['recallix']}, Mem0 {s['dates']['mem0']}. {s['dates']['note']} "
-              "(conv-47-recallic-2026-11-30/; the 2026-11-24 Recallic run stays in conv-47/).", ""]
+              f"(conv-47-recallic-{RUN_DATE}/; earlier Recallic runs stay in conv-47/ and conv-47-recallic-2026-11-30/).", ""]
              if s.get("dates", {}).get("note") else []),
            f"## Held-out run: {', '.join(sc['conversations'])}", "",
            f"{sc['messages']} messages, {sc['questions']} questions ({sc['answerable']} answerable, {sc['adversarial']} adversarial). "
@@ -163,8 +178,9 @@ def results_md(s):
             "| Recall, median / p95 per question | " + " | ".join(
                 f"{s['recall_ms'][x]['p50']:.0f} / {s['recall_ms'][x]['p95']:.0f} ms" for x in ("recallix", "recallix_deep", "mem0")) + " |", ""]
     if "recallix_cautious" in a:
-        cols = (("balanced (default)", "recallix"), ("cautious", "recallix_cautious"), ("helpful", "recallix_helpful"),
-                ("deep recall", "recallix_deep"), ("Mem0", "mem0"))
+        cols = tuple(c for c in (("balanced (default)", "recallix"), ("cautious", "recallix_cautious"),
+                                 ("cautious_lite", "recallix_cautious_lite"), ("helpful", "recallix_helpful"),
+                                 ("deep recall", "recallix_deep"), ("Mem0", "mem0")) if c[1] in a)
         out += ["**Recallic's modes** (recall.mode; each on fresh storage, same answering and judging):", "",
                 "| | " + " | ".join(n for n, _ in cols) + " |", "|---" * (len(cols) + 1) + "|"]
         out += [f"| {label} | " + " | ".join(pc(a[x][k]) for _, x in cols) + " |" for label, k in rows]
@@ -174,8 +190,9 @@ def results_md(s):
             *[f"- {name}: right where Mem0 was wrong on {sig[x]['all']['only_recallix_right']}, the reverse on "
               f"{sig[x]['all']['only_mem0_right']}, p = {sig[x]['all']['p']} (answerable only: p = {sig[x]['answerable']['p']})."
               for name, x in (("Recallic", "recallix"), ("Recallic, deep recall", "recallix_deep"),
-                              ("Recallic, cautious", "recallix_cautious"), ("Recallic, helpful", "recallix_helpful")) if x in sig],
-            "- Neither difference is significant on one conversation: default recall ties, deep recall leads.", "",
+                              ("Recallic, cautious", "recallix_cautious"), ("Recallic, cautious_lite", "recallix_cautious_lite"),
+                              ("Recallic, helpful", "recallix_helpful")) if x in sig],
+            "- " + verdict(sig), "",
             f"**Mem0's storage cost:** measured on {c['measured_on']}: {c['llm_calls']:,} LLM calls and ${c['usd']:.3f} for "
             f"{c['messages']} messages (${c['usd_per_message']:.5f} and {c['llm_calls_per_message']} calls per message, "
             "estimated from token usage at list prices plus 10%). The conversation figures above are that rate times its messages.", "",

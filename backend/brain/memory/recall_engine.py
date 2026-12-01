@@ -255,6 +255,65 @@ class RecallEngine:
         pool = [m for _, m in sorted(zip(scores, pool), key=lambda t: -t[0])]  # sorted() is stable on ties
         return head + pool + tail
 
+    def _attach_context_turns(self, user_id, agent_id, memories):
+        """
+        recall.context_turns: each served memory also carries the `before` messages stored just before it and the
+        `after` just after it in the same conversation (within max_gap_minutes), as `context_before` /
+        `context_after` lists of text: a reply ("Their name is Luna.") only makes sense next to what it answers.
+        Ranking and the answer-or-decline decision are unchanged. Off by default.
+        """
+        cfg = settings.get("recall.context_turns", {}) or {}
+        if not cfg.get("enabled", False) or not memories:
+            return
+        nb, na = int(cfg.get("before", 1)), int(cfg.get("after", 1))
+        gap = float(cfg.get("max_gap_minutes", 60)) * 60.0
+        for m in memories:
+            rows = self.episodic.neighbours(user_id, m["id"], agent_id, max(nb, na), gap)
+            at = lambda r: (float(r.get("timestamp") or 0.0), int(r["id"]))  # noqa: E731
+            before = sorted((r for r in rows if at(r) < at(m)), key=at)
+            after = sorted((r for r in rows if at(r) > at(m)), key=at)
+            m["context_before"] = [self._with_dates(r) for r in before[len(before) - nb:]] if nb else []
+            m["context_after"] = [self._with_dates(r) for r in after[:na]]
+
+    def _bridge(self, query, ranked, top_k, q_vec, all_scored):
+        """
+        recall.bridge (LLM-free bridge hop, for questions whose answer is in a memory that shares little with the
+        question but much with the top results): the last `slots` of the `top_k` places the answer check reads go
+        to the best candidates further down that mention a name or thing the top `seeds` results mention and the
+        question does not (speakers' names excluded), ranked by closeness in meaning to the question plus those
+        results. by: "entities" (needs a shared name) or "meaning" (closeness alone). Off by default.
+        """
+        cfg = settings.get("recall.bridge", {}) or {}
+        slots = int(cfg.get("slots", 2))
+        if not cfg.get("enabled", False) or q_vec is None or slots <= 0 or len(ranked) <= top_k:
+            return ranked
+        import numpy as np
+        unit = lambda v: v / (float(np.linalg.norm(v)) or 1.0)  # noqa: E731
+        keep = max(1, top_k - slots)
+        seeds = ranked[:int(cfg.get("seeds", 3))]
+        pool = ranked[keep:keep + int(cfg.get("pool", 50))]
+        vecs = self.episodic.get_embeddings([m["id"] for m in seeds + pool], self.semantic.model_name)
+        seed_vecs = [vecs[m["id"]] for m in seeds if m["id"] in vecs]
+        if not seed_vecs:
+            return ranked
+        q2 = unit(unit(np.asarray(q_vec, dtype=np.float32)) + float(cfg.get("weight", 0.5)) * unit(np.mean(seed_vecs, axis=0)))
+        if cfg.get("by", "entities") == "entities":
+            speakers = {norm_id(sp) for sp in (memory_speaker(m) for m in all_scored[:200]) if sp}
+            asked = set(capitalised_entities(query)) | {norm_id(w) for w in re.findall(r"[A-Za-z]+", query)}
+            terms = {e for m in seeds for e in capitalised_entities(m.get("content", ""))} - asked - speakers
+            if not terms:
+                return ranked
+            pool = [m for m in pool if terms & set(capitalised_entities(m.get("content", "")))]
+        sim = {m["id"]: float(np.dot(vecs[m["id"]], q2)) for m in pool if m["id"] in vecs}
+        picked = sorted((m for m in pool if m["id"] in sim), key=lambda m: -sim[m["id"]])[:slots]
+        if not picked:
+            return ranked
+        for m in picked:
+            m["found_by"] = "bridge"
+        ids = {m["id"] for m in picked}
+        head = ranked[:keep]
+        return head + picked + [m for m in ranked[keep:] if m["id"] not in ids]
+
     def _second_pass(self, user_id, agent_id, ordered, n_head, seen_ids, q_vec, analysis):
         """
         recall.second_pass: of the places after the first `n_head`, `search` go to the memories
@@ -316,15 +375,20 @@ class RecallEngine:
     def multi_stage_recall(self, user_id, query, agent_id="default_agent", top_k=5, return_candidates=False, deep=None,
                            keep_on_decline=None, mode=None, adaptive=None):
         """
-        mode: "cautious" | "balanced" | "helpful" for this recall (features/modes.py); None = config recall.mode.
+        mode: "cautious" | "cautious_lite" | "balanced" | "helpful" for this recall (features/modes.py); None = config recall.mode.
         adaptive: True / False for this recall; None = config recall.adaptive.enabled (see adaptive_config).
         """
         token = modes.use(mode)
         try:
             cfg = self.adaptive_config()
             on = cfg["enabled"] if adaptive is None else bool(adaptive)
+            if modes.current() == "cautious_lite":
+                # cautious_lite: cautious plus the re-rank retry on decline (recall.adaptive.cautious_lite)
+                cfg = {**cfg, **self.adaptive_config("cautious_lite")}
+                on = adaptive is not False
             if not on or deep is not None:  # a caller that chose deep or not has already chosen the effort
-                out = self._recall(user_id, query, agent_id, top_k, return_candidates, deep, keep_on_decline)
+                out = self._recall(user_id, query, agent_id, top_k, return_candidates, deep, keep_on_decline,
+                                   rerank_first=self._rerank_first_pass())
             else:
                 out = self._adaptive_recall(user_id, query, agent_id, top_k, return_candidates, keep_on_decline, cfg)
         finally:
@@ -332,8 +396,30 @@ class RecallEngine:
         return out
 
     @staticmethod
-    def adaptive_config():
+    def _rerank_first_pass():
+        """recall.rerank.first: re-rank the candidates with the cross-encoder before the answer check reads them
+        (not only in the adaptive retry). true: every recall; "chat": only when the top candidates are mostly
+        messages between named people (_chat_memories); false: never. Off by default (eval/results/ranking)."""
+        v = (settings.get("recall.rerank", {}) or {}).get("first", False)
+        return "chat" if str(v).strip().lower() == "chat" else bool(v)
+
+    _NOT_CHAT_SPEAKERS = {"user", "assistant", "human", "me", "ai", "system", "bot", "agent"}
+
+    @classmethod
+    def _chat_memories(cls, memories, share=0.5):
+        """Whether at least `share` of these memories were said by a named person (a speaker recorded at store time
+        that is not the user or an assistant): a conversation between people, where the re-ranker helps
+        (LoCoMo), rather than user / assistant turns, where it does not (LongMemEval; eval/results/ranking)."""
+        if not memories:
+            return False
+        named = sum(1 for m in memories if (memory_speaker(m) or "").strip().lower() not in cls._NOT_CHAT_SPEAKERS | {""})
+        return named >= share * len(memories)
+
+    @staticmethod
+    def adaptive_config(profile=None):
         """
+        profile "cautious_lite": the settings under recall.adaptive.cautious_lite (that mode's retry: re-rank, read
+        10, no deep recall, on decline only), whatever recall.adaptive.enabled says.
         recall.adaptive: spend more effort only on recalls that need it. A normal recall runs first; it is retried
         once, reading `limit` memories with deep recall, when
           on_decline   it declined although the answer check read its memories (not: no match, or a question
@@ -347,6 +433,9 @@ class RecallEngine:
         happened. No LLM calls either way; a retry costs one more recall (about 0.5 s on CPU with deep recall).
         """
         c = settings.get("recall.adaptive", {}) or {}
+        if profile is not None:
+            c = {"limit": 10, "deep": False, "on_decline": True, "trust_below": None, "rerank_first": True,
+                 **(c.get(profile) or {}), "enabled": True}
         tb = c.get("trust_below")
         return {"enabled": bool(c.get("enabled", False)), "limit": int(c.get("limit", 20)),
                 "deep": bool(c.get("deep", True)), "on_decline": bool(c.get("on_decline", True)),
@@ -364,7 +453,8 @@ class RecallEngine:
         return None
 
     def _adaptive_recall(self, user_id, query, agent_id, top_k, return_candidates, keep_on_decline, cfg):
-        first = self._recall(user_id, query, agent_id, top_k, return_candidates, None, keep_on_decline, record=False)
+        first = self._recall(user_id, query, agent_id, top_k, return_candidates, None, keep_on_decline, record=False,
+                             rerank_first=self._rerank_first_pass())
         reason = self._escalation_reason(first, cfg) if cfg["limit"] > top_k or cfg["deep"] or cfg.get("rerank_first") \
             else None
         chosen, info = first, {"escalated": False}
@@ -472,8 +562,9 @@ class RecallEngine:
             status = "CONSISTENT" if aggregation["supported"] else "ABSTAINED"
             final = resolved[:top_k] if (aggregation["supported"] or keep_on_decline) else []
         elif checker is not None:
-            if rerank_first:
+            if rerank_first is True or (rerank_first == "chat" and self._chat_memories(resolved[:max(top_k, 10)])):
                 resolved = self._rerank(asked, resolved, 0, user_id, agent_id)
+            resolved = self._bridge(asked, resolved, top_k, q_vec, all_scored)
             final = resolved[:top_k]
             t = checker.threshold()
             if modes.current() == "helpful":
@@ -588,6 +679,7 @@ class RecallEngine:
                 out["content_resolved"] = resolved_text  # memory.resolve_dates: "yesterday [7 May 2023]"
             out["receipt"] = self._memory_receipt(out)
             memories.append(out)
+        self._attach_context_turns(user_id, agent_id, memories)
         fresh = settings.get("recall.freshness", {}) or {}
         if fresh.get("enabled", True):
             freshness.annotate([f for m in memories for f in m["receipt"]["facts"]], self.episodic.db_path,

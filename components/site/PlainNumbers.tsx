@@ -1,5 +1,5 @@
 import { AppleCard, Eyebrow, Headline, Lede, Reveal, Section, Stat, Tile } from "@/components/site/ui";
-import { mem0Comparison as m, plainBench as b, type PlainSystem } from "@/lib/results";
+import { mem0Comparison as m, plainBench as b, versusMem0, type PlainSystem } from "@/lib/results";
 
 const GH = "https://github.com/Recallic/Recallic/tree/main/eval/results";
 
@@ -31,12 +31,18 @@ function Bar({ s, highlight = false }: { s: PlainSystem; highlight?: boolean }) 
 const secs = (ms: number) => (ms < 100 ? (ms / 1000).toFixed(2) : (ms / 1000).toFixed(1));
 const per10 = (x: number) => Math.round(x * 10);
 
+/** "a tie", or who leads; "narrowly" when one conversation is not enough to call it (exact McNemar p >= 0.05). */
+function rightVerdict() {
+    const v = versusMem0(m.significance.recallix);
+    return v.lead === "tie" ? "a tie" : `${v.lead}, narrowly`.replace(", narrowly", v.significant ? "" : ", narrowly");
+}
+
 export function PlainNumbers() {
     const r = b.systems["recallic+llm"], full = b.systems["full+llm"], kw = b.systems["bm25+llm"];
     const lessText = Math.round(full.tokens_per_question / r.tokens_per_question / 10) * 10;
     const moreWrong = (full.wrong / r.wrong).toFixed(1).replace(/\.0$/, "");
     const rows: [string, string, string, string][] = [
-        ["Right answers", `${Math.round(m.accuracy.recallix.accuracy_overall * 100)} of 100`, `${Math.round(m.accuracy.mem0.accuracy_overall * 100)} of 100`, "a tie"],
+        ["Right answers", `${Math.round(m.accuracy.recallix.accuracy_overall * 100)} of 100`, `${Math.round(m.accuracy.mem0.accuracy_overall * 100)} of 100`, rightVerdict()],
         ["Time to save one message", `${secs(m.store.recallix.ms_p50)} s`, `${secs(m.store.mem0.ms_p50)} s`, "Recallic"],
         [`AI cost to save this chat (${m.scope.messages} messages)`, `$${m.store.recallix.usd.toFixed(0)}`, `about $${m.store.mem0.usd.toFixed(2)}`, "Recallic"],
         ["Trick questions it refused to answer", `${per10(m.accuracy.recallix.adversarial_declined)} in 10`, `${per10(m.accuracy.mem0.adversarial_declined)} in 10`, "Mem0"],

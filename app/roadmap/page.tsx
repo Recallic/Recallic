@@ -30,6 +30,7 @@ const STATIONS: Station[] = [
             { name: "Unknown-person check", detail: "A question about someone memory has never heard of no longer returns your own facts." },
             { name: "Other people’s facts", detail: "Clauses about someone else — including names typed in lowercase in texts, like “neha works at …” — are not read as answers about you. Questions about a relative or pet are answered only from memories that mention them." },
             { name: "Cautious mode", detail: "A stricter mode that reads with Recallic’s own reader. It declines about twice as many trick questions as the default, and refuses more real ones." },
+            { name: "Cautious lite mode", detail: "Cautious, with one second try before saying “I don’t know”: the likely memories are re-ordered and read again. On held-out data it refused 103 real questions of 778 instead of 170, and still declined over half of the trick questions." },
             { name: "Trust score", detail: "Every answer carries a probability that it is right, combined from the signals Recallic already computes. Its calibration on the current model still needs re-checking." },
         ],
     },

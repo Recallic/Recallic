@@ -8,6 +8,12 @@ Recall modes: one choice of how readily recall answers, instead of separate swit
             recognises updates said without a change word: on 240 independent Gemini update scenarios, wrong
             answers 26 -> 11 and right answers 162 -> 165 (eval/results/update_classifier). Its reader is still a
             little more likely than balanced to answer with another person's value.
+  cautious_lite
+            cautious, plus one retry when it declines: the candidates are re-ranked with the cross-encoder
+            (recall.rerank) and the answer check reads the new top 10 (recall.adaptive.cautious_lite). LoCoMo test
+            (held out, run once): real questions wrongly declined 170 -> 103 of 778, trick questions declined
+            142 -> 112 of 209 (cautious 68% -> 54%; balanced 32%); recall@10 0.603 -> 0.664
+            (eval/results/bench_locomo/adaptive_conv44). Between cautious and balanced.
   helpful   also rescue declined counting / ordering / time-between questions whose every presupposed event
             the memories support (features/aggregation_check.py, mode "rescue"), and accept a slightly less
             confident reader answer (recall.helpful_threshold_offset). Fewer refusals; more trick questions answered.
@@ -33,7 +39,8 @@ import contextvars
 
 from backend import settings
 
-MODES = ("cautious", "balanced", "helpful")
+MODES = ("cautious", "cautious_lite", "balanced", "helpful")
+CAUTIOUS = ("cautious", "cautious_lite")  # read with the cautious reader
 _current = contextvars.ContextVar("recall_mode", default=None)
 
 
@@ -47,6 +54,11 @@ def resolve(mode=None):
 def current():
     """The mode of the recall being served (balanced outside one)."""
     return _current.get() or resolve()
+
+
+def cautious():
+    """The recall being served reads like cautious mode (cautious or cautious_lite)."""
+    return current() in CAUTIOUS
 
 
 def use(mode):

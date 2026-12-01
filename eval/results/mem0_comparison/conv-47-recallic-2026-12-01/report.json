@@ -1,0 +1,112 @@
+{
+ "convs": [
+  "conv-47"
+ ],
+ "not_judged_mem0_incomplete": [],
+ "complete": true,
+ "stopped": null,
+ "systems": {
+  "recallix": {
+   "questions": 190,
+   "accuracy_overall": 0.6368,
+   "accuracy_answerable": 0.5733,
+   "adversarial_declined": 0.875,
+   "answerable_said_idk": 0.32,
+   "by_category": {
+    "multi-hop": 0.35,
+    "temporal": 0.5,
+    "open-domain": 0.3077,
+    "single-hop": 0.6988,
+    "adversarial": 0.875
+   }
+  },
+  "mem0": {
+   "questions": 190,
+   "accuracy_overall": 0.6,
+   "accuracy_answerable": 0.5,
+   "adversarial_declined": 0.975,
+   "answerable_said_idk": 0.3533,
+   "by_category": {
+    "multi-hop": 0.25,
+    "temporal": 0.3235,
+    "open-domain": 0.2308,
+    "single-hop": 0.6747,
+    "adversarial": 0.975
+   }
+  },
+  "recallix_cautious": {
+   "questions": 190,
+   "accuracy_overall": 0.6474,
+   "accuracy_answerable": 0.5733,
+   "adversarial_declined": 0.925,
+   "answerable_said_idk": 0.34,
+   "by_category": {
+    "multi-hop": 0.3,
+    "temporal": 0.5,
+    "open-domain": 0.3077,
+    "single-hop": 0.7108,
+    "adversarial": 0.925
+   }
+  },
+  "recallix_cautious_lite": {
+   "questions": 190,
+   "accuracy_overall": 0.6474,
+   "accuracy_answerable": 0.5733,
+   "adversarial_declined": 0.925,
+   "answerable_said_idk": 0.3333,
+   "by_category": {
+    "multi-hop": 0.3,
+    "temporal": 0.5,
+    "open-domain": 0.3077,
+    "single-hop": 0.7108,
+    "adversarial": 0.925
+   }
+  },
+  "recallix_deep": {
+   "questions": 190,
+   "accuracy_overall": 0.6632,
+   "accuracy_answerable": 0.5867,
+   "adversarial_declined": 0.95,
+   "answerable_said_idk": 0.3067,
+   "by_category": {
+    "multi-hop": 0.4,
+    "temporal": 0.5,
+    "open-domain": 0.2308,
+    "single-hop": 0.7229,
+    "adversarial": 0.95
+   }
+  },
+  "recallix_helpful": {
+   "questions": 190,
+   "accuracy_overall": 0.6474,
+   "accuracy_answerable": 0.5933,
+   "adversarial_declined": 0.85,
+   "answerable_said_idk": 0.3,
+   "by_category": {
+    "multi-hop": 0.35,
+    "temporal": 0.5,
+    "open-domain": 0.3077,
+    "single-hop": 0.7349,
+    "adversarial": 0.85
+   }
+  }
+ },
+ "ledger": {
+  "usd": 0.080854,
+  "calls": 1299,
+  "by_purpose": {
+   "answer": {
+    "usd": 0.050777,
+    "calls": 788,
+    "tokens_in": 291785,
+    "tokens_out": 3986
+   },
+   "judge": {
+    "usd": 0.030074,
+    "calls": 511,
+    "tokens_in": 171907,
+    "tokens_out": 2577
+   }
+  }
+ }
+}

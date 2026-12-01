@@ -5,10 +5,15 @@ import { Nav } from "@/components/site/Nav";
 import { Footer } from "@/components/site/Footer";
 import { CountUp, DataTable, Eyebrow, Headline, Lede, Reveal, ScrollFade, ScrollWords, ScrollZoom, Section, Stat, Tile } from "@/components/site/ui";
 import { ClosingCTA, MemoryField } from "@/components/site/story";
-import { evalRuns, hnsw, hnswReference, largestClustered, locomoRuns, longMemEval, longMemEvalDeep, longMemEvalKeep, longMemEvalKeepDeep, mem0Comparison, ms, pct, perMillion, results, writeSpeedup } from "@/lib/results";
+import { evalRuns, hnsw, hnswReference, largestClustered, locomoRuns, longMemEval, longMemEvalDeep, longMemEvalKeep, longMemEvalKeepDeep, mem0Comparison, ms, pct, perMillion, results, versusMem0, writeSpeedup } from "@/lib/results";
 
 const MEM0 = mem0Comparison;
 const usd = (x: number) => `$${x.toFixed(2)}`;
+const verdictText = (who: string, s: Parameters<typeof versusMem0>[0]) => {
+    const v = versusMem0(s);
+    if (v.lead === "tie") return `${who} ties`;
+    return `${who} ${v.lead === "Recallic" ? "leads" : "trails"}${v.significant ? "" : ", not yet significantly"}`;
+};
 const n = (x: number) => Math.round(x).toLocaleString("en-US");
 
 /* Every number on this page is read from eval/results/summary.json (eval/publish_results.py). */
@@ -141,16 +146,16 @@ export default function BenchmarkPage() {
                     <Reveal className="mt-8">
                         <p className="mb-3 text-[14px] text-ink-2"><strong className="text-ink">Recallic&rsquo;s modes</strong> on the same questions
                             (each on fresh storage, same answering and judging):</p>
-                        <DataTable head={["", "Balanced (default)", "Cautious", "Helpful", "Deep recall", "Mem0"]} rows={
+                        <DataTable head={["", "Balanced (default)", "Cautious", ...(MEM0.accuracy.recallix_cautious_lite ? ["Cautious lite"] : []), "Helpful", "Deep recall", "Mem0"]} rows={
                             ([["Accuracy, all questions", "accuracy_overall"], ["Accuracy, answerable questions", "accuracy_answerable"],
                               ["Trick questions declined", "adversarial_declined"]] as const).map(([label, k]) =>
-                                [label, ...(["recallix", "recallix_cautious", "recallix_helpful", "recallix_deep", "mem0"] as const)
-                                    .map(x => pct(MEM0.accuracy[x]![k], 1))])} />
+                                [label, ...(["recallix", "recallix_cautious", "recallix_cautious_lite", "recallix_helpful", "recallix_deep", "mem0"] as const)
+                                    .filter(x => MEM0.accuracy[x]).map(x => pct(MEM0.accuracy[x]![k], 1))])} />
                     </Reveal>
                 )}
                 <div className="mt-6 max-w-[760px] space-y-3 text-[14px] text-ink-2">
                     <p>
-                        <strong className="text-ink">Default recall ties; deep recall leads, not yet significantly.</strong> Recallic alone was right on{" "}
+                        <strong className="text-ink">{verdictText("Default recall", MEM0.significance.recallix)}; {verdictText("deep recall", MEM0.significance.recallix_deep)}.</strong> Recallic alone was right on{" "}
                         {MEM0.significance.recallix.all.only_recallix_right} questions, Mem0 alone on {MEM0.significance.recallix.all.only_mem0_right}{" "}
                         (exact McNemar p = {MEM0.significance.recallix.all.p.toFixed(2)}). With deep recall: {MEM0.significance.recallix_deep.all.only_recallix_right} vs{" "}
                         {MEM0.significance.recallix_deep.all.only_mem0_right} (p = {MEM0.significance.recallix_deep.all.p.toFixed(2)}), so one conversation is not enough

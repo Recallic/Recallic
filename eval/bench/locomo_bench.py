@@ -96,6 +96,18 @@ def grade_all(q, gold, answers, i):
         return {a: (False, False) for a in distinct}  # unparseable grading counts as wrong (logged in rows)
 
 
+def memories_text(mems):
+    """The memories as the AI reads them. With recall.context_turns on, each memory comes with the messages
+    around it (context_before / context_after), each line once, in the order given; off, one line per memory."""
+    lines, seen = [], set()
+    for m in mems:
+        for t in (m.get("context_before") or []) + [m.get("content", "")] + (m.get("context_after") or []):
+            if t not in seen:
+                seen.add(t)
+                lines.append(t)
+    return "\n".join(lines)
+
+
 def ask(context_label, context, q):
     r = gemini(ANSWER_SYSTEM, f"{context_label}:\n{context}\n\nQuestion: {q}")
     return r["text"], (r.get("usage") or {}).get("promptTokenCount")
@@ -160,12 +172,12 @@ def main():
                 answers, ctx_tokens = {"recallic": ext}, {"recallic": 0}
                 if ok:
                     answers["recallic+llm"], ctx_tokens["recallic+llm"] = ask(
-                        "Messages from the conversation (with their dates)", "\n".join(m.get("content", "") for m in mems), q)
+                        "Messages from the conversation (with their dates)", memories_text(mems), q)
                 else:
                     answers["recallic+llm"], ctx_tokens["recallic+llm"] = "Not mentioned", 0
                 if more is not None:
                     mm_ok = more.get("status") == "CONSISTENT"
-                    mm_mems = "\n".join(m.get("content", "") for m in (more.get("memories") or []))
+                    mm_mems = memories_text(more.get("memories") or [])
                     if mm_ok and mm_mems:
                         a, t = ask("Messages from the conversation (with their dates)", mm_mems, q)
                         answers["recallic+llm@more"] = answers["recallic+llm@more+keep"] = a
@@ -184,7 +196,7 @@ def main():
                     ad_mems = adapt.get("memories") or []
                     if adapt.get("status") == "CONSISTENT" and ad_mems:
                         answers["recallic+llm@adaptive"], ctx_tokens["recallic+llm@adaptive"] = ask(
-                            "Messages from the conversation (with their dates)", "\n".join(m.get("content", "") for m in ad_mems), q)
+                            "Messages from the conversation (with their dates)", memories_text(ad_mems), q)
                     else:
                         answers["recallic+llm@adaptive"], ctx_tokens["recallic+llm@adaptive"] = "Not mentioned", 0
                 idx = sorted(bm25.top(q, K))

@@ -1,0 +1,183 @@
+{
+  "dataset": "LongMemEval_S (cleaned)",
+  "embedder": "st:BAAI/bge-small-en-v1.5",
+  "engine": "in-process brute force",
+  "questions": 100,
+  "turns": 49823,
+  "answer_check": "deepset/roberta-base-squad2",
+  "ranker_model": "eval/data/dev/retrieval.jsonl, embedder=st:BAAI/bge-small-en-v1.5 + LoCoMo dev conversations (5)",
+  "deep_recall": false,
+  "keep_on_decline": false,
+  "stored_in_earlier_run": false,
+  "recall_settings": {
+    "second_pass": {
+      "enabled": true,
+      "keep": 5,
+      "search": 2,
+      "seeds": 3,
+      "weight": 0.5,
+      "neighbours": 2,
+      "max_gap_minutes": 60
+    },
+    "rerank": {
+      "enabled": false,
+      "model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "candidates": 50,
+      "keep": 3,
+      "context": true,
+      "context_gap_minutes": 60,
+      "context_max_words": null,
+      "max_length": 256,
+      "threads": null,
+      "device": null,
+      "preload": true,
+      "first": true,
+      "auto": false
+    },
+    "answer_check": {
+      "enabled": true,
+      "model": "deepset/roberta-base-squad2",
+      "cautious": {
+        "model": "Recallic/recallic-reader",
+        "revision": "bf611f013e6ad0c83fd873b1735dfdc88ae9fd7d",
+        "threshold": 0.0,
+        "verify": false
+      },
+      "max_length": 384,
+      "stride": 128,
+      "device": null,
+      "max_answer_tokens": 30,
+      "threshold": null,
+      "rerank": true,
+      "restore_case": false,
+      "calculation_questions": true,
+      "verify": {
+        "enabled": false,
+        "model": "cross-encoder/qnli-electra-base",
+        "threshold": 0.001
+      },
+      "reject_non_statements": true,
+      "other_people": {
+        "enabled": true,
+        "asked_relation": true,
+        "named_subjects": true
+      },
+      "subject_contrast": {
+        "enabled": true,
+        "min_contrast": 0.0,
+        "max_alternatives": 3
+      }
+    },
+    "keep_results_on_decline": false
+  },
+  "systems": {
+    "recallix": {
+      "multi-session": {
+        "recall@5": 0.4244,
+        "hit@5": 0.6,
+        "recall@10": 0.4828,
+        "hit@10": 0.6333,
+        "n": 30
+      },
+      "single-session-user": {
+        "recall@5": 0.9531,
+        "hit@5": 0.9531,
+        "recall@10": 0.9844,
+        "hit@10": 0.9844,
+        "n": 64
+      },
+      "overall": {
+        "recall@5": 0.7844,
+        "hit@5": 0.8404,
+        "recall@10": 0.8243,
+        "hit@10": 0.8723,
+        "n": 94
+      }
+    },
+    "recallix_ranked": {
+      "multi-session": {
+        "recall@5": 0.4139,
+        "hit@5": 0.7667,
+        "recall@10": 0.5844,
+        "hit@10": 0.9,
+        "n": 30
+      },
+      "single-session-user": {
+        "recall@5": 0.9141,
+        "hit@5": 0.9219,
+        "recall@10": 0.9766,
+        "hit@10": 0.9844,
+        "n": 64
+      },
+      "overall": {
+        "recall@5": 0.7544,
+        "hit@5": 0.8723,
+        "recall@10": 0.8514,
+        "hit@10": 0.9574,
+        "n": 94
+      }
+    },
+    "dense": {
+      "multi-session": {
+        "recall@5": 0.3961,
+        "hit@5": 0.7667,
+        "recall@10": 0.6272,
+        "hit@10": 0.9333,
+        "n": 30
+      },
+      "single-session-user": {
+        "recall@5": 0.8359,
+        "hit@5": 0.8438,
+        "recall@10": 0.8984,
+        "hit@10": 0.9062,
+        "n": 64
+      },
+      "overall": {
+        "recall@5": 0.6956,
+        "hit@5": 0.8191,
+        "recall@10": 0.8119,
+        "hit@10": 0.9149,
+        "n": 94
+      }
+    },
+    "bm25": {
+      "multi-session": {
+        "recall@5": 0.2961,
+        "hit@5": 0.6667,
+        "recall@10": 0.415,
+        "hit@10": 0.7667,
+        "n": 30
+      },
+      "single-session-user": {
+        "recall@5": 0.8984,
+        "hit@5": 0.9062,
+        "recall@10": 0.9297,
+        "hit@10": 0.9375,
+        "n": 64
+      },
+      "overall": {
+        "recall@5": 0.7062,
+        "hit@5": 0.8298,
+        "recall@10": 0.7654,
+        "hit@10": 0.883,
+        "n": 94
+      }
+    }
+  },
+  "timing_seconds": {
+    "recallix_ingest_s": 1223.6,
+    "recallix_query_s": 74.9,
+    "dense_s": 0.0,
+    "bm25_s": 1.7
+  },
+  "llm_calls": 0,
+  "api_cost_usd": 0.0,
+  "abstention": {
+    "unanswerable_declined": 0.5,
+    "answerable_wrongly_declined": 0.10638297872340426,
+    "n_unanswerable": 6,
+    "n_answerable": 94,
+    "auc_top_relevance": 0.5390070921985816,
+    "auc_answer_margin": 0.9050179211469535
+  }
+}

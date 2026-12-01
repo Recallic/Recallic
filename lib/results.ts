@@ -92,8 +92,8 @@ export interface Mem0Comparison {
     openai_spend_total_usd: number; notes: string[];
     scope: Scope;
     setup: { mem0: string; recallix: string; answer_and_judge: string };
-    accuracy: Record<"recallix" | "recallix_deep" | "mem0", Accuracy> & Partial<Record<"recallix_cautious" | "recallix_helpful", Accuracy>>;
-    significance: Record<"recallix" | "recallix_deep", Significance> & Partial<Record<"recallix_cautious" | "recallix_helpful", Significance>>;
+    accuracy: Record<"recallix" | "recallix_deep" | "mem0", Accuracy> & Partial<Record<"recallix_cautious" | "recallix_cautious_lite" | "recallix_helpful", Accuracy>>;
+    significance: Record<"recallix" | "recallix_deep", Significance> & Partial<Record<"recallix_cautious" | "recallix_cautious_lite" | "recallix_helpful", Significance>>;
     store: Record<"recallix" | "mem0", { llm_calls: number; usd: number; ms_p50: number; ms_p95: number }>;
     mem0_store_cost: { measured_on: string; messages: number; llm_calls: number; usd: number; usd_per_message: number; llm_calls_per_message: number };
     recall_ms: Record<"recallix" | "recallix_deep" | "mem0", { p50: number; p95: number }>;
@@ -116,6 +116,12 @@ export const headline: EvalRun | undefined = evalRuns.find(r => r.split === "tes
 
 /** Largest benchmark on clustered data (closest to real embeddings). */
 export const largestClustered: HnswResult | undefined = [...hnsw].filter(r => r.data === "clustered").sort((a, b) => b.n - a.n)[0];
+
+/** Who leads on the paired comparison, and whether one conversation is enough to call it (exact McNemar p < 0.05). */
+export function versusMem0(s: Significance): { lead: "Recallic" | "Mem0" | "tie"; significant: boolean } {
+    const { only_recallix_right: r, only_mem0_right: m, p } = s.all;
+    return { lead: r > m ? "Recallic" : m > r ? "Mem0" : "tie", significant: p < 0.05 };
+}
 
 export const pct = (x: number | undefined, digits = 0) =>
     x === undefined || x === null || Number.isNaN(x) ? "—" : `${(x * 100).toFixed(digits)}%`;

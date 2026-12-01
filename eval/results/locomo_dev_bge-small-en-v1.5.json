@@ -10,38 +10,38 @@
   "systems": {
     "recallix": {
       "multi-hop": {
-        "recall@5": 0.2952,
-        "hit@5": 0.5282,
-        "recall@10": 0.375,
-        "hit@10": 0.6268,
+        "recall@5": 0.4115,
+        "hit@5": 0.6549,
+        "recall@10": 0.4687,
+        "hit@10": 0.7254,
         "n": 142
       },
       "temporal": {
-        "recall@5": 0.7372,
-        "hit@5": 0.7564,
-        "recall@10": 0.8173,
-        "hit@10": 0.8269,
+        "recall@5": 0.8381,
+        "hit@5": 0.8654,
+        "recall@10": 0.9038,
+        "hit@10": 0.9167,
         "n": 156
       },
       "open-domain": {
-        "recall@5": 0.2008,
+        "recall@5": 0.2121,
         "hit@5": 0.3182,
-        "recall@10": 0.2803,
-        "hit@10": 0.3864,
+        "recall@10": 0.3295,
+        "hit@10": 0.4091,
         "n": 44
       },
       "single-hop": {
-        "recall@5": 0.6687,
-        "hit@5": 0.677,
-        "recall@10": 0.8122,
-        "hit@10": 0.8158,
+        "recall@5": 0.8254,
+        "hit@5": 0.8301,
+        "recall@10": 0.8852,
+        "hit@10": 0.8876,
         "n": 418
       },
       "overall": {
-        "recall@5": 0.5859,
-        "hit@5": 0.6447,
-        "recall@10": 0.7008,
-        "hit@10": 0.7579,
+        "recall@5": 0.7152,
+        "hit@5": 0.775,
+        "recall@10": 0.779,
+        "hit@10": 0.8355,
         "n": 760
       }
     },
@@ -158,54 +158,54 @@
     }
   },
   "abstention": {
-    "adversarial_declined": 0.32489451476793246,
-    "answerable_wrongly_declined": 0.07874015748031496,
+    "adversarial_declined": 0.2869198312236287,
+    "answerable_wrongly_declined": 0.047244094488188976,
     "n_adversarial": 237,
     "n_answerable": 762
   },
   "abstention_analysis": {
     "answer_margin": {
-      "auc": 0.7034204950936663,
+      "auc": 0.7132777653880464,
       "operating_points": [
         {
           "max_false_decline": 0.05,
-          "adversarial_declined": 0.1652542372881356
+          "adversarial_declined": 0.15254237288135594
         },
         {
           "max_false_decline": 0.1,
-          "adversarial_declined": 0.2457627118644068
+          "adversarial_declined": 0.3305084745762712
         },
         {
           "max_false_decline": 0.2,
-          "adversarial_declined": 0.4279661016949153
+          "adversarial_declined": 0.4872881355932203
         }
       ]
     },
     "top_relevance": {
-      "auc": 0.6056236641305913,
+      "auc": 0.6319063756270973,
       "operating_points": [
         {
           "max_false_decline": 0.05,
-          "adversarial_declined": 0.16455696202531644
+          "adversarial_declined": 0.10126582278481013
         },
         {
           "max_false_decline": 0.1,
-          "adversarial_declined": 0.2616033755274262
+          "adversarial_declined": 0.18143459915611815
         },
         {
           "max_false_decline": 0.2,
-          "adversarial_declined": 0.4050632911392405
+          "adversarial_declined": 0.3037974683544304
         }
       ]
     }
   },
   "timing_seconds": {
-    "recallix_ingest_s": 36.5,
+    "recallix_ingest_s": 34.44,
     "dense_ingest_s": 0.0,
     "bm25_ingest_s": 0.02,
-    "recallix_query_s": 110.89,
+    "recallix_query_s": 390.21,
     "dense_query_s": 0.05,
-    "bm25_query_s": 0.64
+    "bm25_query_s": 0.56
   },
   "embedding_calls_during_ingest": 2824,
   "llm_calls": 0,

@@ -138,3 +138,22 @@ release.
 - **Modes (same day):** Recallic also re-run in cautious and helpful mode (recall.mode, each on fresh storage),
   answered and judged the same way (recallix_cautious.json, recallix_helpful.json). Total spend for amendment 6:
   $0.06. Reported alongside, not replacing, the default (balanced) headline.
+
+## Amendment 7: Recallic re-run on conv-47 with re-rank first (2026-12-01, before any answers)
+
+Candidate default change: `recall.rerank.first` (every recall re-ranks its top 50 candidates with the cross-encoder
+before the answer check reads them; eval/results/ranking). The owner asked for the published benchmarks to be re-run
+before the default changes. Mem0 has not changed (mem0ai 2.2.1).
+
+- **Recallic:** re-run on conv-47 with the 2026-12-01 code and config plus `recall.rerank.first: true`, in balanced
+  (the candidate default), deep recall, cautious, cautious_lite (new mode) and helpful, each on fresh storage, same
+  runner (run_recallix.py). Output: eval/results/mem0_comparison/conv-47-recallic-2026-12-01/.
+- **Mem0:** not re-run; its 2026-11-24 searches, answers and grades are copied in unchanged (only Mem0's entries of
+  answers.json), as in amendment 6.
+- **Answering and judging:** unchanged (gpt-4o-mini, temperature 0, same prompts); own spend ledger in that folder.
+- The website keeps the 2026-11-30 figures unless the default is changed; this run is reported in full either way.
+- **Same evening:** the default became `recall.rerank.first: chat` (re-rank first only when the top candidates are
+  mostly messages between named people). Every LoCoMo memory has a named speaker, so on conv-47 this is the same as
+  `true`: Recallic was run again under the new default in all five settings and its recalled memories and statuses
+  were identical on all 190 questions in every setting. Those files (with their timings) replace the `true` ones;
+  the answers and grades already written apply unchanged (no new OpenAI calls).

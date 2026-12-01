@@ -63,7 +63,8 @@ class Memory:
                keep_on_decline: Optional[bool] = None, mode: Optional[str] = None) -> Dict[str, Any]:
         """
         mode: how readily recall answers. "cautious" reads with a stricter reader (more "I don't know", fewer
-        wrong answers to trick questions), "balanced" is the default, "helpful" answers more counting / ordering / time questions (fewer
+        wrong answers to trick questions), "cautious_lite" is cautious with a second, re-ranked try before it
+        declines (fewer refusals, still declines most trick questions; needs a server that has this mode), "balanced" is the default, "helpful" answers more counting / ordering / time questions (fewer
         refusals). Default: server setting (recall.mode).
 
         deep=True re-reads the candidates with a re-ranker: better when the answer is spread over

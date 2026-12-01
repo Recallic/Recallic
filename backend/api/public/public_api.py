@@ -68,9 +68,10 @@ class RecallRequest(BaseModel):
     # A decline (status ABSTAINED) still returns the ranked results, low-confidence, answer null. Only for
     # callers that check `status`. None = config (recall.keep_results_on_decline, off by default).
     keep_on_decline: Optional[bool] = None
-    # How readily recall answers: "cautious" (verify every answer; more "I don't know"), "balanced" (default) or
+    # How readily recall answers: "cautious" (stricter reader; more "I don't know"), "cautious_lite" (cautious plus a
+    # re-ranked retry on decline: fewer refusals, still declines most trick questions), "balanced" (default) or
     # "helpful" (rescue declined counting / ordering / time questions; fewer refusals). None = config recall.mode.
-    mode: Optional[Literal["cautious", "balanced", "helpful"]] = None
+    mode: Optional[Literal["cautious", "cautious_lite", "balanced", "helpful"]] = None
 
 
 class ProactiveRequest(BaseModel):

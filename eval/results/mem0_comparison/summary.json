@@ -1,7 +1,7 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "dates": {
-  "recallix": "2026-11-30",
+  "recallix": "2026-12-01",
   "mem0": "2026-11-24",
   "note": "Mem0 not re-run (mem0ai 2.2.1 still its latest release); its 2026-11-24 searches, answers and grades were reused, with the same answer and judge model"
  },
@@ -26,57 +26,69 @@
  },
  "setup": {
   "mem0": "mem0ai 2.2.1 (nlp, extras), gpt-4o-mini, text-embedding-3-small",
-  "recallix": "as shipped on 2026-11-30 (default balanced mode): bge-small embeddings, answer check, date resolution, second pass; no LLM. Deep recall: the same with deep=True",
+  "recallix": "as on 2026-12-01 (default balanced mode): bge-small embeddings, answer check, date resolution, re-rank first for conversations between people (recall.rerank.first: chat), second pass; no LLM. Deep recall: the same with deep=True",
   "answer_and_judge": "gpt-4o-mini, temperature 0, identical for all systems",
-  "modes": "recallix_cautious / recallix_helpful: the same Recallic with recall.mode cautious / helpful (fresh storage per mode)"
+  "modes": "recallix_cautious / recallix_cautious_lite / recallix_helpful: the same Recallic with that recall.mode (fresh storage per mode)"
  },
  "accuracy": {
   "recallix": {
-   "accuracy_overall": 0.5947,
-   "accuracy_answerable": 0.5133,
-   "adversarial_declined": 0.9,
+   "accuracy_overall": 0.6368,
+   "accuracy_answerable": 0.5733,
+   "adversarial_declined": 0.875,
    "by_category": {
-    "multi-hop": 0.2,
-    "temporal": 0.4118,
-    "open-domain": 0.2308,
-    "single-hop": 0.6747,
-    "adversarial": 0.9
+    "multi-hop": 0.35,
+    "temporal": 0.5,
+    "open-domain": 0.3077,
+    "single-hop": 0.6988,
+    "adversarial": 0.875
    }
   },
   "recallix_deep": {
-   "accuracy_overall": 0.6579,
+   "accuracy_overall": 0.6632,
    "accuracy_answerable": 0.5867,
-   "adversarial_declined": 0.925,
+   "adversarial_declined": 0.95,
    "by_category": {
-    "multi-hop": 0.3,
-    "temporal": 0.4412,
-    "open-domain": 0.3077,
-    "single-hop": 0.759,
-    "adversarial": 0.925
+    "multi-hop": 0.4,
+    "temporal": 0.5,
+    "open-domain": 0.2308,
+    "single-hop": 0.7229,
+    "adversarial": 0.95
    }
   },
   "recallix_cautious": {
-   "accuracy_overall": 0.6158,
-   "accuracy_answerable": 0.5333,
+   "accuracy_overall": 0.6474,
+   "accuracy_answerable": 0.5733,
    "adversarial_declined": 0.925,
    "by_category": {
-    "multi-hop": 0.2,
-    "temporal": 0.4412,
+    "multi-hop": 0.3,
+    "temporal": 0.5,
     "open-domain": 0.3077,
-    "single-hop": 0.6867,
+    "single-hop": 0.7108,
+    "adversarial": 0.925
+   }
+  },
+  "recallix_cautious_lite": {
+   "accuracy_overall": 0.6474,
+   "accuracy_answerable": 0.5733,
+   "adversarial_declined": 0.925,
+   "by_category": {
+    "multi-hop": 0.3,
+    "temporal": 0.5,
+    "open-domain": 0.3077,
+    "single-hop": 0.7108,
     "adversarial": 0.925
    }
   },
   "recallix_helpful": {
-   "accuracy_overall": 0.6053,
-   "accuracy_answerable": 0.5333,
-   "adversarial_declined": 0.875,
+   "accuracy_overall": 0.6474,
+   "accuracy_answerable": 0.5933,
+   "adversarial_declined": 0.85,
    "by_category": {
-    "multi-hop": 0.2,
-    "temporal": 0.4118,
-    "open-domain": 0.2308,
-    "single-hop": 0.7108,
-    "adversarial": 0.875
+    "multi-hop": 0.35,
+    "temporal": 0.5,
+    "open-domain": 0.3077,
+    "single-hop": 0.7349,
+    "adversarial": 0.85
    }
   },
   "mem0": {
@@ -95,50 +107,62 @@
  "significance": {
   "recallix": {
    "all": {
-    "only_recallix_right": 28,
-    "only_mem0_right": 29,
-    "p": 1.0
+    "only_recallix_right": 33,
+    "only_mem0_right": 26,
+    "p": 0.435
    },
    "answerable": {
-    "only_recallix_right": 27,
-    "only_mem0_right": 25,
-    "p": 0.89
+    "only_recallix_right": 32,
+    "only_mem0_right": 21,
+    "p": 0.169
    }
   },
   "recallix_deep": {
    "all": {
-    "only_recallix_right": 34,
-    "only_mem0_right": 23,
-    "p": 0.185
+    "only_recallix_right": 33,
+    "only_mem0_right": 21,
+    "p": 0.134
    },
    "answerable": {
-    "only_recallix_right": 33,
-    "only_mem0_right": 20,
-    "p": 0.098
+    "only_recallix_right": 32,
+    "only_mem0_right": 19,
+    "p": 0.092
    }
   },
   "recallix_cautious": {
    "all": {
-    "only_recallix_right": 30,
-    "only_mem0_right": 27,
-    "p": 0.791
+    "only_recallix_right": 33,
+    "only_mem0_right": 24,
+    "p": 0.289
    },
    "answerable": {
-    "only_recallix_right": 29,
+    "only_recallix_right": 32,
+    "only_mem0_right": 21,
+    "p": 0.169
+   }
+  },
+  "recallix_cautious_lite": {
+   "all": {
+    "only_recallix_right": 33,
     "only_mem0_right": 24,
-    "p": 0.583
+    "p": 0.289
+   },
+   "answerable": {
+    "only_recallix_right": 32,
+    "only_mem0_right": 21,
+    "p": 0.169
    }
   },
   "recallix_helpful": {
    "all": {
-    "only_recallix_right": 30,
-    "only_mem0_right": 29,
-    "p": 1.0
+    "only_recallix_right": 34,
+    "only_mem0_right": 25,
+    "p": 0.298
    },
    "answerable": {
-    "only_recallix_right": 29,
-    "only_mem0_right": 24,
-    "p": 0.583
+    "only_recallix_right": 33,
+    "only_mem0_right": 19,
+    "p": 0.07
    }
   }
  },
@@ -146,8 +170,8 @@
   "recallix": {
    "llm_calls": 0,
    "usd": 0.0,
-   "ms_p50": 11.4,
-   "ms_p95": 19.1
+   "ms_p50": 12.0,
+   "ms_p95": 21.3
   },
   "mem0": {
    "llm_calls": 2480,
@@ -167,20 +191,24 @@
  },
  "recall_ms": {
   "recallix": {
-   "p50": 88.4,
-   "p95": 143.1
+   "p50": 263.7,
+   "p95": 324.9
   },
   "recallix_deep": {
-   "p50": 229.5,
-   "p95": 304.3
+   "p50": 419.8,
+   "p95": 596.2
   },
   "recallix_cautious": {
-   "p50": 87.0,
-   "p95": 141.9
+   "p50": 438.0,
+   "p95": 959.9
+  },
+  "recallix_cautious_lite": {
+   "p50": 606.5,
+   "p95": 1483.1
   },
   "recallix_helpful": {
-   "p50": 86.5,
-   "p95": 138.0
+   "p50": 366.7,
+   "p95": 480.4
   },
   "mem0": {
    "p50": 593.6,
@@ -276,7 +304,7 @@
   "Mem0 store cost is estimated from the API's token usage at list prices plus 10%.",
   "A decline counts as \"I don't know\": correct on adversarial questions, wrong on answerable ones."
  ],
- "openai_spend_total_usd": 2.32,
+ "openai_spend_total_usd": 2.4,
  "recallix_as_of_2026_11_24": {
   "accuracy": {
    "recallix": {

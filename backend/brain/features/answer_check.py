@@ -40,7 +40,7 @@ def _cfg():
         enabled = env.strip() not in ("0", "false", "no", "")
     model, revision, threshold = c.get("model"), c.get("revision"), c.get("threshold")
     cautious = c.get("cautious") or {}
-    if modes.current() == "cautious" and cautious.get("model"):  # cautious mode reads with its own reader
+    if modes.cautious() and cautious.get("model"):  # cautious mode reads with its own reader
         model, revision, threshold = cautious["model"], cautious.get("revision"), cautious.get("threshold")
     return {"enabled": enabled, "model": model,
             "max_length": int(c.get("max_length", 384)), "stride": int(c.get("stride", 128)),

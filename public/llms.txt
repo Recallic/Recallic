@@ -6,7 +6,7 @@ Key facts:
 
 - Self-hosted: one Docker command (`docker compose up -d`); data stays on your server. Memories are separated per user and per agent.
 - Architecture: FastAPI API, a C++ HNSW vector engine, SQLite. No LLM and no external API calls in the memory pipeline.
-- Recall modes: `balanced` (default), `cautious` (declines more; for high-stakes apps), `helpful` (answers more counting and time-between questions).
+- Recall modes: `balanced` (default), `cautious` (declines more; for high-stakes apps), `cautious_lite` (cautious with a second, re-ranked try before declining: fewer refusals), `helpful` (answers more counting and time-between questions).
 - Licensing: the server is source-available under FSL-1.1-ALv2 (each version becomes Apache-2.0 two years after release). The SDKs and integrations are Apache-2.0 (the n8n node is MIT, as n8n requires).
 - Formerly named Recallix.
 

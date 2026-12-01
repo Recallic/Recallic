@@ -148,7 +148,8 @@ recall deep.
 | `mode` | Use it when | What changes |
 |---|---|---|
 | `balanced` (default) | most apps | nothing extra |
-| `cautious` | a wrong answer is far worse than "I don't know" (health, finance, legal) | every answer is checked a second time by a small local model; many more trick questions are declined, and more real questions too |
+| `cautious` | a wrong answer is far worse than "I don't know" (health, finance, legal) | memories are read by Recallic's own stricter reader, and updates said without a change word are recognised; about twice as many trick questions are declined, and many more real questions too |
+| `cautious_lite` | you want cautious, but it refuses too many real questions | cautious, plus one second try before declining: the candidates are re-ranked and the top 10 read again. On held-out LoCoMo it refused 103 real questions of 778 instead of 170, and declined 54% of trick questions instead of 68% (balanced: 32%) |
 | `helpful` | refusals hurt more than the occasional miss | counting, ordering and "how long between" questions the usual check declined are answered when the memories support every event they take for granted; for time and ordering questions `computed_answer` gives the worked-out result ("41 days", or the order) with the dates in `receipt.computed` |
 
 ```python

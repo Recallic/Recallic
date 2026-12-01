@@ -1,0 +1,75 @@
+{
+ "split": "test",
+ "conversations": [
+  "conv-44"
+ ],
+ "complete": false,
+ "stopped_because": "daily limit reached (generativelanguage.googleapis.com: GenerateRequestsPerDayPerProjectPerModel-FreeTier); rerun after it resets to continue",
+ "questions_per_conversation": {
+  "conv-44": 14
+ },
+ "answer_writer": "gemini-3.5-flash-lite",
+ "grader": "gpt-4o-mini",
+ "grader_spend_usd_estimate_this_run": 0.0003,
+ "retrieved_per_question": 10,
+ "systems": {
+  "recallic": {
+   "answerable_accuracy_lenient": 0.5714,
+   "answerable_accuracy_strict": 0.3571,
+   "answerable_token_f1": 0.4599,
+   "answerable_declined": 0.0,
+   "trick_questions_declined": null,
+   "mean_context_tokens": 0.0,
+   "by_category_strict": {
+    "1": 0.0,
+    "2": 0.5,
+    "3": null,
+    "4": null
+   }
+  },
+  "recallic+llm": {
+   "answerable_accuracy_lenient": 0.6429,
+   "answerable_accuracy_strict": 0.5,
+   "answerable_token_f1": 0.4471,
+   "answerable_declined": 0.2857,
+   "trick_questions_declined": null,
+   "mean_context_tokens": 1330.4286,
+   "by_category_strict": {
+    "1": 0.75,
+    "2": 0.4,
+    "3": null,
+    "4": null
+   }
+  },
+  "bm25+llm": {
+   "answerable_accuracy_lenient": 0.3571,
+   "answerable_accuracy_strict": 0.1429,
+   "answerable_token_f1": 0.3082,
+   "answerable_declined": 0.3571,
+   "trick_questions_declined": null,
+   "mean_context_tokens": 701.1429,
+   "by_category_strict": {
+    "1": 0.0,
+    "2": 0.2,
+    "3": null,
+    "4": null
+   }
+  },
+  "full+llm": {
+   "answerable_accuracy_lenient": 0.7857,
+   "answerable_accuracy_strict": 0.5714,
+   "answerable_token_f1": 0.5134,
+   "answerable_declined": 0.0,
+   "trick_questions_declined": null,
+   "mean_context_tokens": 36389.5,
+   "by_category_strict": {
+    "1": 0.5,
+    "2": 0.6,
+    "3": null,
+    "4": null
+   }
+  }
+ },
+ "n_answerable": 14,
+ "n_trick": 0
+}

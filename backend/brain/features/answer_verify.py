@@ -28,7 +28,7 @@ def config():
     from . import modes
     ac = settings.get("recall.answer_check", {}) or {}
     c = ac.get("verify") or {}
-    in_cautious = modes.current() == "cautious" and (ac.get("cautious") or {}).get("verify", True) is not False
+    in_cautious = modes.cautious() and (ac.get("cautious") or {}).get("verify", True) is not False
     return {"enabled": bool(c.get("enabled", False)) or in_cautious, "model": c.get("model") or _DEFAULT_MODEL,
             "threshold": float(c.get("threshold", 0.001)), "max_length": int(c.get("max_length", 256)),
             "device": c.get("device")}

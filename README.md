@@ -25,9 +25,11 @@ later by meaning, keep facts up to date, and say "I don't know" instead of guess
 * **Deep recall for spread-out answers.** `mem.recall(question, deep=True)` re-reads 50
   candidates with a small local re-ranker: slower, but finds more of the evidence when the
   answer is spread over several memories. Measurements: [`eval/results/retrieval_fixes/`](eval/results/retrieval_fixes/).
-* **You choose how cautious it is.** `mem.recall(question, mode="cautious" | "balanced" | "helpful")`
-  (default `balanced`; server-wide `recall.mode`). `cautious` checks every answer a second time and
-  says "I don't know" far more often; `helpful` answers more counting, ordering and "how long between"
+* **You choose how cautious it is.** `mem.recall(question, mode="cautious" | "cautious_lite" | "balanced" | "helpful")`
+  (default `balanced`; server-wide `recall.mode`). `cautious` reads with Recallic's own stricter reader and
+  says "I don't know" far more often; `cautious_lite` is cautious with one re-ranked second try before it
+  declines (fewer refusals, still declines most trick questions:
+  [`eval/results/bench_locomo/adaptive_conv44/`](eval/results/bench_locomo/adaptive_conv44/README.md)); `helpful` answers more counting, ordering and "how long between"
   questions and, when it can do so safely, returns the worked-out result (`computed_answer`: "41 days",
   or the order, with the dates in the receipt). Each mode's measured trade-off is in
   [`eval/results/aggregation_check/`](eval/results/aggregation_check/README.md).
@@ -84,15 +86,17 @@ from fitting, but evaluated repeatedly during development). Evidence retrieved, 
 
 | recall@10 | overall | multi-hop | temporal | open-domain | single-hop |
 |---|---|---|---|---|---|
-| **Recallic** | **0.659** | 0.363 | **0.650** | 0.340 | **0.793** |
-| Dense vectors (same embeddings) | 0.570 | **0.393** | 0.584 | **0.351** | 0.646 |
+| **Recallic** | **0.744** | **0.445** | **0.736** | **0.431** | **0.880** |
+| Dense vectors (same embeddings) | 0.570 | 0.393 | 0.584 | 0.351 | 0.646 |
 | BM25 | 0.527 | 0.208 | 0.543 | 0.293 | 0.651 |
 
-Recallic declined 31.6% of LoCoMo's 209 adversarial questions (they attribute something the
-conversation did discuss to the wrong person) and wrongly declined 9.0% of the 778 answerable
-ones. Multi-hop questions, whose answer is spread over several messages, are the weak spot;
-deep recall (`deep=True`) raises them most. Measurements:
-[`eval/results/retrieval_fixes/`](eval/results/retrieval_fixes/).
+Recallic declined 28.2% of LoCoMo's 209 adversarial questions (they attribute something the
+conversation did discuss to the wrong person) and wrongly declined 4.2% of the 778 answerable
+ones. For conversations between people (memories stored with the speaker's name), recall re-ranks
+its top candidates with a small local cross-encoder before deciding (`recall.rerank.first: chat`,
+since 1 Dec 2026; user / assistant chats are unaffected). Multi-hop questions, whose answer is
+spread over several messages, remain the weak spot. Measurements:
+[`eval/results/ranking/`](eval/results/ranking/README.md).
 
 The legacy gauntlet and retention benchmarks are the pre-existing ones from this repository.
 Earlier versions of this README reported 10/12 and 75% for them. Those scores depended on

@@ -141,6 +141,9 @@ recall:
   #             more trick questions and refuses more real ones. Measured in eval/results/cautious_reader and modes.py.
   #             For high-stakes use where "I don't know" is far better than a wrong answer. Also runs the update
   #             classifier (recall.updates.classifier): fewer stale answers when facts change.
+  #   cautious_lite  cautious, plus one re-ranked retry before declining (recall.adaptive.cautious_lite): refuses far
+  #             fewer real questions than cautious, still declines most trick questions. LoCoMo test (held out):
+  #             real wrongly declined 170 -> 103 of 778, trick declined 142 -> 112 of 209 (cautious -> cautious_lite).
   #   helpful   also rescue declined counting / ordering / time questions (aggregation_check, rescue). LongMemEval_S
   #             wrongly declined 78 -> 55 of 470, unanswerable declined 16 -> 17 of 30; LoCoMo dev 60 -> 56 of 760.
   mode: balanced
@@ -275,6 +278,13 @@ recall:
     threads: null         # torch CPU threads for this model (null = torch default)
     device: null          # null = GPU if available (cuda / Apple mps), else CPU
     preload: true         # load at startup (one ~90 MB download on first start) so deep recalls are not slow
+    # first: re-rank the top `candidates` with this model BEFORE the answer check reads them (the adaptive retry's
+    # rerank_first, on the first pass). true: every recall; chat: only when the top candidates are mostly messages
+    # between named people (speaker recorded at store time, not user / assistant); false: never. Measured
+    # (eval/results/ranking): true helps conversations between people (LoCoMo test recall@10 0.659 -> 0.744) but not
+    # user / assistant chats (LongMemEval_S: 4 more of 30 unanswerable questions answered). About 4x recall time.
+    # Default chat since 2026-12-01: same as true on LoCoMo, identical to false on LongMemEval and our own sets.
+    first: chat
     # auto: deep recall without being asked for questions that look spread out ("what kinds of...",
     # "what has she done...", "X and Y", "in common"). LoCoMo dev: multi-hop 0.375 -> 0.400 (deep on
     # every recall: 0.444), mean recall 207 -> 279 ms. Off: the pattern misses most such questions.
@@ -286,12 +296,40 @@ recall:
   # score below `trust_below`. Easy questions keep normal-recall latency. No LLM calls. Per request: adaptive.
   # Off by default until measured (eval/results/adaptive).
   adaptive:
+    # Mode cautious_lite (features/modes.py) always uses this retry, whatever `enabled` says: on decline only,
+    # re-rank the candidates, the answer check reads the new top 10. LoCoMo test (held out, run once), against
+    # cautious: real wrongly declined 170 -> 103 of 778, trick declined 142 -> 112 of 209
+    # (eval/results/bench_locomo/adaptive_conv44).
+    cautious_lite:
+      limit: 10
+      deep: false
+      rerank_first: true
     enabled: false
     limit: 20             # memories the retry reads and returns
     deep: true            # the retry re-ranks what it serves (recall.rerank)
     on_decline: true
     trust_below: null     # e.g. 0.5; null: never retry an answered recall
     rerank_first: false   # the retry re-ranks before the answer check reads (LoCoMo dev: 30 more answered, 24 more traps)
+
+  # Bridge hop (recall_engine._bridge; LLM-free): the last `slots` of the places the answer check reads go to
+  # candidates further down that mention a name the top `seeds` results mention and the question does not
+  # (by: entities; or by: meaning, closeness alone), ranked by closeness to the question plus those results.
+  # For multi-hop questions. Off until measured (eval/results/ranking).
+  bridge:
+    enabled: false
+    by: entities
+    slots: 2
+    seeds: 3
+    weight: 0.5
+    pool: 50
+  # Context turns (recall_engine._attach_context_turns): each served memory also carries the messages just
+  # before / after it in the same conversation (context_before / context_after), for the AI that writes the
+  # answer: a reply only makes sense next to what it answers. Ranking and declines unchanged. Off until measured.
+  context_turns:
+    enabled: false
+    before: 1
+    after: 1
+    max_gap_minutes: 60
 
   # Second pass: the first `keep` results stay exactly as ranked (so does any later one the reader
   # found the answer in). Of the places after them, `search` go to the memories closest in meaning to
@@ -350,7 +388,7 @@ recall:
     # Results: eval/results/update_classifier.
     classifier:
       enabled: false         # true: on in every mode
-      modes: [cautious]      # on for recalls in these modes
+      modes: [cautious, cautious_lite]      # on for recalls in these modes
       model: "Recallic/recallic-update-classifier"   # a Hugging Face id or a local folder
       revision: "49a0e51d88897354543c9a1fefbcd61ba60f9841"   # pinned Hugging Face commit; change only after re-measuring
       threshold: 0.8

@@ -78,3 +78,22 @@ In cautious mode (our reader + verifier), the same re-rank retry, LoCoMo dev:
 About two answerable questions rescued per trick question answered: the best ratio found, but it still adds
 answers to trick questions (and not every rescue is a right answer), so it stays off. An option for the owner to
 weigh for cautious mode; it would need a held-out run (LoCoMo test, once) before any decision.
+
+### Cautious-mode re-rank retry on LoCoMo test (held out, run once)
+
+**Rule, written before the run:** turn it on for cautious mode only if, on LoCoMo test, it rescues at least twice
+as many answerable questions as it adds answered trick questions (the dev ratio), and recall@10 does not fall.
+Otherwise it stays off. Run: `RECALLIC_CONFIG=<cautious, ± adaptive rerank_first limit 10> eval/benchmarks/locomo.py
+--split test` (`../../index_key/locomo_test_caut*.json`).
+
+Result (1 Dec 2026, run once; `../../index_key/locomo_test_caut.json`, `locomo_test_caut_rf10.json`):
+
+| cautious, LoCoMo test | Answerable wrongly declined (of 778) | Trick declined (of 209) | recall@10 | multi-hop | Recall time |
+|---|---|---|---|---|---|
+| current | 170 (21.9%) | 142 (67.9%) | 0.603 | 0.325 | 251 s |
+| retry: re-rank, read 10 | 103 (13.2%) | 112 (53.6%) | 0.664 | 0.348 | 440 s |
+
+67 answerable questions rescued against 30 more trick questions answered (2.2 to 1; dev 2.0 to 1) and recall@10
+up: **the rule above is met.** Still a trade (cautious mode declines fewer trick questions: 68% -> 54%, still well
+above balanced mode's 32%) and not every rescue is a right answer (this measures retrieval, not answers), so it
+goes to the owner as an option for cautious mode, not on for balanced or helpful.
