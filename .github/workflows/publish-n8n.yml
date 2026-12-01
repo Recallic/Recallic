@@ -33,9 +33,13 @@ jobs:
           have="$(node -p "require('./package.json').version")"
           [ "$want" = "$have" ] || { echo "tag $want != package.json $have"; exit 1; }
       - run: npm ci --ignore-scripts
-      - run: npm run lint
       - run: npm run build
       - run: npm test
-      - run: npm publish --provenance --access public
+      # n8n's own release command (as in @n8n/node-cli's publish.yml template): inside GitHub Actions it lints, builds
+      # and publishes with provenance (NPM_CONFIG_PROVENANCE, RELEASE_MODE). A plain `npm publish` is blocked by the
+      # package's prepublishOnly guard on purpose.
+      - name: Release (lint, build, publish with provenance)
+        run: npm run release
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
