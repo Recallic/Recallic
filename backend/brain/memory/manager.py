@@ -21,6 +21,7 @@ from ..features.facts import extract_triads, resolve_definite, to_slots, with_le
 from ..features.learned_facts import LearnedExtractor
 from ..features import dates as date_resolution
 from ..features.schemas import SchemaClassifier
+from . import index_key
 from ..features.implicit import ImplicitInference, rules_config as implicit_config
 
 MEMORY_TYPES = ("private", "shared")
@@ -86,10 +87,6 @@ class MemoryManager:
         log("python", "Sensory & Working Memory", "Updated sliding windows", s)
 
         s = time.time()
-        vector = self.semantic.embed(message)
-        log("embedding", "Embedding", "OK" if vector is not None else "Unavailable (lexical only)", s)
-
-        s = time.time()
         metadata_slots = resolve_definite(
             to_slots(with_learned(message, extract_triads(message), LearnedExtractor.from_config()), timestamp=ts),
             lambda rel: self.episodic.latest_entity_for_relation(user_id, rel, agent_id, ts))
@@ -98,6 +95,14 @@ class MemoryManager:
         resolved_dates = date_resolution.resolve(message, ts) if date_resolution.enabled() else []
         if resolved_dates:
             log("python", "Date Resolution", ", ".join(f"{d['text']} = {d['value']}" for d in resolved_dates), time.time())
+
+        s = time.time()
+        # memory.index_key: what the message is embedded under (the message itself unless configured)
+        key = index_key.build(message, (client_metadata or {}).get("speaker"), metadata_slots, resolved_dates) \
+            if index_key.enabled() else message
+        vector = self.semantic.embed(key)
+        log("embedding", "Embedding", ("OK" if vector is not None else "Unavailable (lexical only)")
+            + (" (expanded key)" if key != message else ""), s)
 
         conflicts = self._conflicts(user_id, agent_id, metadata_slots, ts)
         if conflicts:
@@ -181,7 +186,8 @@ class MemoryManager:
         results = [None] * len(items)
         for start in range(0, len(order), self._BATCH_EMBED):
             chunk = order[start:start + self._BATCH_EMBED]
-            self.semantic.embed_many([items[i]["content"] for i in chunk])
+            if not index_key.enabled():  # expanded keys are built inside store(); nothing to batch ahead
+                self.semantic.embed_many([items[i]["content"] for i in chunk])
             for i in chunk:
                 it = items[i]
                 mt = it.get("memory_type") if it.get("memory_type") in MEMORY_TYPES else memory_type

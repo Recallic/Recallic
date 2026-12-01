@@ -341,6 +341,8 @@ class RecallEngine:
                        top_k+1 .. limit, so an answer further down can be found; the answer check still decides;
           trust_below  it answered, but the top memory's trust score is below this (needs a fitted trust model;
                        null: never): the caller gets `limit` memories, re-ranked, instead of top_k.
+        rerank_first: the retry re-ranks the candidates before the answer check reads them, instead of only
+                      reading further down the first ranking.
         A retry that declines returns the first recall unchanged, so a retry never turns an answer into a decline. The result's "adaptive" field says what
         happened. No LLM calls either way; a retry costs one more recall (about 0.5 s on CPU with deep recall).
         """
@@ -348,7 +350,7 @@ class RecallEngine:
         tb = c.get("trust_below")
         return {"enabled": bool(c.get("enabled", False)), "limit": int(c.get("limit", 20)),
                 "deep": bool(c.get("deep", True)), "on_decline": bool(c.get("on_decline", True)),
-                "trust_below": None if tb is None else float(tb)}
+                "trust_below": None if tb is None else float(tb), "rerank_first": bool(c.get("rerank_first", False))}
 
     @staticmethod
     def _escalation_reason(out, cfg):
@@ -363,11 +365,13 @@ class RecallEngine:
 
     def _adaptive_recall(self, user_id, query, agent_id, top_k, return_candidates, keep_on_decline, cfg):
         first = self._recall(user_id, query, agent_id, top_k, return_candidates, None, keep_on_decline, record=False)
-        reason = self._escalation_reason(first, cfg) if cfg["limit"] > top_k or cfg["deep"] else None
+        reason = self._escalation_reason(first, cfg) if cfg["limit"] > top_k or cfg["deep"] or cfg.get("rerank_first") \
+            else None
         chosen, info = first, {"escalated": False}
         if reason is not None:
             retry = self._recall(user_id, query, agent_id, max(top_k, cfg["limit"]), return_candidates,
-                                 True if cfg["deep"] else None, keep_on_decline, record=False)
+                                 True if cfg["deep"] else None, keep_on_decline, record=False,
+                                 rerank_first=bool(cfg.get("rerank_first")))
             info = {"escalated": True, "reason": reason, "first_status": first["status"],
                     "first_latency_ms": first["latency_ms"], "used": "first"}
             if retry["status"] == "CONSISTENT":  # a retry that declines never replaces the first recall
@@ -383,12 +387,14 @@ class RecallEngine:
         return chosen
 
     def _recall(self, user_id, query, agent_id="default_agent", top_k=5, return_candidates=False, deep=None,
-                keep_on_decline=None, record=True):
+                keep_on_decline=None, record=True, rerank_first=False):
         """
         deep: True reads the candidates with the re-ranker (recall.rerank: better on questions whose
         answer is spread over several memories, slower); False never; None follows the config.
         record: False defers the writes (recall log, reinforcement) to result["_record"], a list of
         callables, so an adaptive recall can run twice and record only the result it returns.
+        rerank_first: the re-ranker (recall.rerank) reorders the candidates BEFORE the answer check reads
+        them, so a memory the first ranking put just out of reach can be read (adaptive retry option).
         """
         ops = []
         from .reasoning_engine import ReasoningEngine
@@ -466,6 +472,8 @@ class RecallEngine:
             status = "CONSISTENT" if aggregation["supported"] else "ABSTAINED"
             final = resolved[:top_k] if (aggregation["supported"] or keep_on_decline) else []
         elif checker is not None:
+            if rerank_first:
+                resolved = self._rerank(asked, resolved, 0, user_id, agent_id)
             final = resolved[:top_k]
             t = checker.threshold()
             if modes.current() == "helpful":

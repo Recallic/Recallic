@@ -112,6 +112,8 @@ def main():
                     help="also run two Recallic variants with K memories and deep recall: 'recallic+llm@more' (memories "
                          "only when Recallic answers, as the default row) and 'recallic+llm@more+keep' (when Recallic "
                          "declines, the memories are still passed, marked as possibly related)")
+    ap.add_argument("--no-keep", action="store_true",
+                    help="with --more-context: skip the '@more+keep' variant (saves one answer request per declined question)")
     ap.add_argument("--adaptive", action="store_true",
                     help="also run 'recallic+llm@adaptive': recall.adaptive on (config limit/deep/trust_below), memories "
                          "passed only when Recallic answers. Its contexts mostly repeat the default and @more ones, so "
@@ -139,7 +141,8 @@ def main():
             bm25 = locomo.BM25(texts)
             user, _ = locomo.ingest(mm, sample)
             qas = sample["qa"][: args.max_questions]
-            systems = SYSTEMS + (("recallic+llm@more", "recallic+llm@more+keep") if args.more_context else ()) \
+            more_systems = ("recallic+llm@more",) + (() if args.no_keep else ("recallic+llm@more+keep",))
+            systems = SYSTEMS + (more_systems if args.more_context else ()) \
                 + (("recallic+llm@adaptive",) if args.adaptive else ())
             t_conv = time.time()
             for n, qa in enumerate(qas):
@@ -169,7 +172,9 @@ def main():
                         ctx_tokens["recallic+llm@more"] = ctx_tokens["recallic+llm@more+keep"] = t
                     else:
                         answers["recallic+llm@more"], ctx_tokens["recallic+llm@more"] = "Not mentioned", 0
-                        if mm_mems:
+                        if args.no_keep:
+                            pass
+                        elif mm_mems:
                             answers["recallic+llm@more+keep"], ctx_tokens["recallic+llm@more+keep"] = ask(
                                 "Possibly related messages from the conversation (with their dates); memory was not sure "
                                 "any of them answers", mm_mems, q)

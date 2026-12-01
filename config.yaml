@@ -116,6 +116,15 @@ memory:
   # 0.769 -> 0.782; declines unchanged (eval/results/date_resolution/).
   resolve_dates:
     enabled: true
+  # What each memory is embedded under (brain/memory/index_key.py). Off: the message itself. speaker: first-person
+  # statements rewritten with the recorded speaker ("I adopted a puppy" by Melanie -> "Melanie adopted a puppy");
+  # dates: relative dates resolved inline; facts: the rule-extracted facts appended. Only the embedding changes,
+  # not the stored text. Takes effect for memories stored after the change (re-embed with replay to apply it to
+  # old ones). Off until measured (eval/results/index_key).
+  index_key:
+    speaker: false
+    dates: false
+    facts: false
   long_term_min_importance: 8.0   # importance (1-10) at which a memory is promoted to long-term
   decay_unit_hours: 24            # time unit of the Ebbinghaus stability for long-term facts
   sensory_ttl_seconds: 60
@@ -282,6 +291,7 @@ recall:
     deep: true            # the retry re-ranks what it serves (recall.rerank)
     on_decline: true
     trust_below: null     # e.g. 0.5; null: never retry an answered recall
+    rerank_first: false   # the retry re-ranks before the answer check reads (LoCoMo dev: 30 more answered, 24 more traps)
 
   # Second pass: the first `keep` results stay exactly as ranked (so does any later one the reader
   # found the answer in). Of the places after them, `search` go to the memories closest in meaning to

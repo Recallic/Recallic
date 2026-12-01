@@ -26,9 +26,10 @@ class FakeEngine:
     def __init__(self, *results):
         self.results, self.calls = list(results), []
 
-    def _recall(self, user_id, query, agent_id, top_k, return_candidates, deep, keep_on_decline, record=True):
+    def _recall(self, user_id, query, agent_id, top_k, return_candidates, deep, keep_on_decline, record=True,
+                rerank_first=False):
         assert record is False  # an adaptive recall defers every write
-        self.calls.append({"top_k": top_k, "deep": deep})
+        self.calls.append({"top_k": top_k, "deep": deep, **({"rerank_first": True} if rerank_first else {})})
         return self.results.pop(0)
 
 
@@ -89,6 +90,12 @@ def test_low_trust_retry_that_declines_keeps_the_first_answer():
     out = eng._adaptive_recall("u", "q", "a", 5, False, None, CFG)
     assert out["status"] == "CONSISTENT" and out["adaptive"]["used"] == "first"
     assert log == ["first"]
+
+
+def test_rerank_first_retry_reads_the_same_number():
+    eng = FakeEngine(_result("ABSTAINED"), _result("CONSISTENT", trust=0.9))
+    out = eng._adaptive_recall("u", "q", "a", 10, False, None, {**CFG, "limit": 10, "deep": False, "rerank_first": True})
+    assert eng.calls[1] == {"top_k": 10, "deep": None, "rerank_first": True} and out["adaptive"]["used"] == "retry"
 
 
 def test_no_retry_when_it_would_add_nothing():
