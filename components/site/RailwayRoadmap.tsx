@@ -15,7 +15,7 @@ export type Station = { name: string; lede: string; items: RailItem[]; done: boo
 
 const W = 1000;          // viewBox width (desktop)
 const SEG = 430;         // vertical distance between stations (desktop units)
-const XL = 380, XR = 620; // station x on the left and right bends
+const XL = 400, XR = 600; // station x on the left and right bends
 
 function trackPath(points: { x: number; y: number }[]) {
     let d = `M ${points[0].x} ${points[0].y}`;
@@ -26,14 +26,50 @@ function trackPath(points: { x: number; y: number }[]) {
     return d;
 }
 
-function Train({ x, y, angle }: { x: number; y: number; angle: number }) {
+/** A side-view train (locomotive + one carriage), facing right, wheels resting on y = 0. */
+function TrainArt() {
     return (
-        <g transform={`translate(${x} ${y}) rotate(${angle})`} aria-hidden="true">
-            <rect x={-30} y={-14} width={46} height={28} rx={7} className="fill-accent" />
-            <rect x={-22} y={-9} width={10} height={9} rx={2} className="fill-[var(--color-paper)]" />
-            <rect x={-8} y={-9} width={10} height={9} rx={2} className="fill-[var(--color-paper)]" />
-            <path d="M 16 -14 L 30 -6 L 30 6 L 16 14 Z" className="fill-accent" />
-            <circle cx={30} cy={0} r={3.5} className="fill-[var(--color-cream)]" />
+        <g>
+            {/* smoke */}
+            <circle cx={24} cy={-50} r={5} className="fill-ink-3/40" />
+            <circle cx={33} cy={-58} r={7} className="fill-ink-3/30" />
+            <circle cx={45} cy={-63} r={9} className="fill-ink-3/20" />
+            {/* carriage */}
+            <rect x={-86} y={-36} width={44} height={26} rx={5} className="fill-[var(--color-cream)] stroke-[var(--color-navy)]" strokeWidth={2.5} />
+            <rect x={-80} y={-31} width={11} height={9} rx={2} className="fill-[var(--color-navy)]" />
+            <rect x={-64} y={-31} width={11} height={9} rx={2} className="fill-[var(--color-navy)]" />
+            <rect x={-88} y={-40} width={48} height={5} rx={2} className="fill-[var(--color-navy)]" />
+            <line x1={-42} y1={-14} x2={-34} y2={-14} className="stroke-[var(--color-navy)]" strokeWidth={3} />
+            {/* locomotive: cab, roof, boiler, chimney, base, cow-catcher, headlight */}
+            <rect x={-34} y={-40} width={24} height={30} rx={3} className="fill-accent" />
+            <rect x={-37} y={-45} width={30} height={6} rx={2} className="fill-[var(--color-navy)]" />
+            <rect x={-29} y={-35} width={13} height={10} rx={2} className="fill-[var(--color-cream)]" />
+            <rect x={-12} y={-30} width={42} height={20} rx={9} className="fill-accent" />
+            <rect x={16} y={-42} width={8} height={13} rx={1.5} className="fill-[var(--color-navy)]" />
+            <rect x={14} y={-44} width={12} height={4} rx={1.5} className="fill-[var(--color-navy)]" />
+            <rect x={-36} y={-12} width={70} height={5} rx={2} className="fill-[var(--color-navy)]" />
+            <path d="M 34 -12 L 42 -1 L 34 -1 Z" className="fill-[var(--color-navy)]" />
+            <circle cx={31} cy={-22} r={3.5} className="fill-[var(--color-warn)]" />
+            {/* wheels */}
+            {[-76, -52, -26, -8, 12, 26].map((cx) => (
+                <g key={cx}>
+                    <circle cx={cx} cy={-4} r={cx > -40 && cx < 0 ? 7 : 5.5} className="fill-[var(--color-navy)]" />
+                    <circle cx={cx} cy={-4} r={2} className="fill-[var(--color-cream)]" />
+                </g>
+            ))}
+        </g>
+    );
+}
+
+/** The train on the track: upright with a slight tilt on the bends, facing the way it is moving. */
+function Train({ x, y, angle }: { x: number; y: number; angle: number }) {
+    // angle is the track direction; the track runs downwards, so its horizontal part tells left from right
+    const rad = (angle * Math.PI) / 180, dx = Math.cos(rad), dy = Math.sin(rad);
+    const facingRight = dx >= 0;
+    const tilt = Math.max(-22, Math.min(22, (Math.atan2(dy, Math.abs(dx)) * 180) / Math.PI * 0.35)) * (facingRight ? 1 : -1);
+    return (
+        <g transform={`translate(${x} ${y + 4}) rotate(${tilt}) scale(${facingRight ? 1 : -1} 1) scale(0.9)`} aria-hidden="true">
+            <TrainArt />
         </g>
     );
 }
@@ -156,8 +192,8 @@ export function RailwayRoadmap({ stations }: { stations: Station[] }) {
                 {points.map((pt, i) => {
                     const left = i % 2 === 0;
                     return (
-                        <div key={i} className="absolute w-[31%]"
-                             style={{ top: `${((pt.y - 60) / H) * 100}%`, ...(left ? { right: `${((W - pt.x + 60) / W) * 100}%` } : { left: `${((pt.x + 60) / W) * 100}%` }) }}>
+                        <div key={i} className="absolute w-[28%]"
+                             style={{ top: `${((pt.y - 60) / H) * 100}%`, ...(left ? { right: `${((W - pt.x + 110) / W) * 100}%` } : { left: `${((pt.x + 110) / W) * 100}%` }) }}>
                             <StationCard s={stations[i]} lit={i <= litUpTo} current={i === nowIndex} />
                         </div>
                     );
@@ -178,7 +214,11 @@ export function RailwayRoadmap({ stations }: { stations: Station[] }) {
                                 )}
                             </svg>
                             <span className={`absolute left-[11px] top-1 h-[18px] w-[18px] rounded-full ${s.done ? (lit ? "bg-good" : "bg-good/40") : "border-[3px] border-accent bg-[var(--color-paper)]"}`} />
-                            {i === nowIndex && <span className="absolute left-0 -top-6 text-[18px]" aria-hidden="true">🚆</span>}
+                            {i === nowIndex && (
+                                <svg className="absolute -left-1 -top-11 h-8 w-[66px]" viewBox="-92 -68 140 72" aria-hidden="true">
+                                    <TrainArt />
+                                </svg>
+                            )}
                             <StationCard s={s} lit={lit} current={i === nowIndex} />
                         </li>
                     );
