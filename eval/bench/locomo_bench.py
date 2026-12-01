@@ -108,6 +108,10 @@ def main():
     ap.add_argument("--conversations", type=int, default=None, help="first N conversations of the split")
     ap.add_argument("--max-questions", type=int, default=None, help="per conversation (quick checks)")
     ap.add_argument("--locomo", default=str(ROOT / ".phase6_data/locomo/locomo10.json"))
+    ap.add_argument("--more-context", type=int, default=0, metavar="K",
+                    help="also run two Recallic variants with K memories and deep recall: 'recallic+llm@more' (memories "
+                         "only when Recallic answers, as the default row) and 'recallic+llm@more+keep' (when Recallic "
+                         "declines, the memories are still passed, marked as possibly related)")
     args = ap.parse_args()
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
@@ -131,6 +135,7 @@ def main():
             bm25 = locomo.BM25(texts)
             user, _ = locomo.ingest(mm, sample)
             qas = sample["qa"][: args.max_questions]
+            systems = SYSTEMS + (("recallic+llm@more", "recallic+llm@more+keep") if args.more_context else ())
             t_conv = time.time()
             for n, qa in enumerate(qas):
                 q, cat = qa["question"], str(qa["category"])
@@ -138,6 +143,8 @@ def main():
                 gold = None if trap else str(qa.get("answer"))
                 with contextlib.redirect_stdout(io.StringIO()):
                     rec = mm.retrieve(user, q, limit=K)
+                    more = mm.retrieve(user, q, limit=args.more_context, deep=True, keep_on_decline=True) \
+                        if args.more_context else None
                 ok = rec.get("status") == "CONSISTENT"
                 mems = rec.get("memories") or []
                 ext = ((rec.get("answer") or {}).get("text") or (mems[0].get("answer") if mems else None)) if ok else None
@@ -147,16 +154,31 @@ def main():
                         "Messages from the conversation (with their dates)", "\n".join(m.get("content", "") for m in mems), q)
                 else:
                     answers["recallic+llm"], ctx_tokens["recallic+llm"] = "Not mentioned", 0
+                if more is not None:
+                    mm_ok = more.get("status") == "CONSISTENT"
+                    mm_mems = "\n".join(m.get("content", "") for m in (more.get("memories") or []))
+                    if mm_ok and mm_mems:
+                        a, t = ask("Messages from the conversation (with their dates)", mm_mems, q)
+                        answers["recallic+llm@more"] = answers["recallic+llm@more+keep"] = a
+                        ctx_tokens["recallic+llm@more"] = ctx_tokens["recallic+llm@more+keep"] = t
+                    else:
+                        answers["recallic+llm@more"], ctx_tokens["recallic+llm@more"] = "Not mentioned", 0
+                        if mm_mems:
+                            answers["recallic+llm@more+keep"], ctx_tokens["recallic+llm@more+keep"] = ask(
+                                "Possibly related messages from the conversation (with their dates); memory was not sure "
+                                "any of them answers", mm_mems, q)
+                        else:
+                            answers["recallic+llm@more+keep"], ctx_tokens["recallic+llm@more+keep"] = "Not mentioned", 0
                 idx = sorted(bm25.top(q, K))
                 answers["bm25+llm"], ctx_tokens["bm25+llm"] = ask(
                     "Messages from the conversation (with their dates)", "\n".join(texts[i] for i in idx), q)
                 answers["full+llm"], ctx_tokens["full+llm"] = ask("Conversation", full, q)
                 row = {"conversation": sample["sample_id"], "category": cat, "question": q, "gold": gold,
                        "recallic_status": rec.get("status"), "systems": {}}
-                to_grade = [answers[s] for s in SYSTEMS if not trap and not declined(answers[s])]
+                to_grade = [answers[s] for s in systems if not trap and not declined(answers[s])]
                 graded = grade_all(q, gold, to_grade, n_graded) if to_grade else {}
                 n_graded += 1 if to_grade else 0
-                for s in SYSTEMS:
+                for s in systems:
                     a = answers[s]
                     d = declined(a)
                     r = {"answer": a, "declined": d, "context_tokens": ctx_tokens[s]}
@@ -186,7 +208,7 @@ def main():
                "grader": OPENAI_MODEL, "grader_spend_usd_estimate_this_run": openai_spent(), "retrieved_per_question": K, "systems": {}}
     ans = [r for r in rows if r["category"] != "5"]
     traps = [r for r in rows if r["category"] == "5"]
-    for s in SYSTEMS:
+    for s in (list(rows[0]["systems"]) if rows else SYSTEMS):
         m = lambda xs, f: round(sum(f(x) for x in xs) / len(xs), 4) if xs else None
         summary["systems"][s] = {
             "answerable_accuracy_lenient": m(ans, lambda r: r["systems"][s]["correct_lenient"]),
