@@ -19,7 +19,7 @@ const OPEN_SOURCE = [
     "Says when it doesn't know instead of guessing",
     "Facts stay current when they change",
     "Receipts for every answer and verifiable deletion",
-    "Python and TypeScript SDKs, MCP, and integrations for LangChain, LlamaIndex, Haystack, CrewAI, Pydantic AI, Microsoft Agent Framework, Google ADK, Vercel AI SDK, n8n, Dify, Langflow, Flowise, Open WebUI and LibreChat",
+    "Python and TypeScript SDKs, MCP, and integrations for LangChain, LlamaIndex, Haystack, CrewAI, Pydantic AI, Microsoft Agent Framework, Google ADK, Vercel AI SDK, n8n, Dify, Langflow, Flowise, Open WebUI, LibreChat and Hermes Agent",
 ];
 const PRO = [
     "Everything in the self-hosted version, on your own servers",

@@ -515,6 +515,40 @@ pnpm install && pnpm build && pnpm start
         readme: `${REPO}/integrations/librechat/README.md`,
     },
     {
+        slug: "hermes",
+        name: "Hermes Agent",
+        title: "Long-term memory for Hermes Agent",
+        description: "A Hermes Agent memory provider backed by your own Recallic server: recalls what each user said before on every turn, says when there is no record, and needs no LLM calls for memory. Switching from mem0 is a few lines of config.",
+        lede: "A Hermes memory-provider plugin with the same shape as the mem0 provider. Each turn it recalls what this user said before and adds it to their message; afterwards it stores what they said.",
+        packageName: "Recallic/Recallic/integrations/hermes",
+        install: "hermes plugins install Recallic/Recallic/integrations/hermes",
+        codeLabel: "config.yaml and .env",
+        code: `# $HERMES_HOME/config.yaml
+memory:
+  provider: recallic
+
+# $HERMES_HOME/.env
+RECALLIC_API_KEY=rx_...          # a key with role "service"
+RECALLIC_URL=http://localhost:8000
+
+# check it
+hermes memory status`,
+        points: [
+            "Recalls on the user's message at the start of each turn and adds the memories to it; when nothing answers, the model is told there is no record instead of being handed near-misses.",
+            "Stores the user's messages after each turn, off the reply path. The assistant's replies are not stored, so the model's guesses never become memories.",
+            "Tools: recallic_search, recallic_add, recallic_update and recallic_delete (the mem0_* tools, renamed). Cron runs and subagents read memory but never write it.",
+            "User and agent ids work as in the mem0 provider. Tested with Hermes Agent v0.23.5 through its own memory manager.",
+        ],
+        settings: [
+            ["user_id", "gateway user, then hermes-user", "whose memory; set a fixed id to share one memory across gateways"],
+            ["agent_id", "hermes", "Recallic agent id; each agent reads back what it wrote"],
+            ["mode", "server's", "cautious, balanced or helpful"],
+            ["limit", "5", "memories added to the user's message per turn"],
+            ["memory_type", "private", "shared makes stored memories visible to the user's other Recallic agents"],
+        ],
+        readme: `${REPO}/integrations/hermes/README.md`,
+    },
+    {
         slug: "mcp",
         name: "MCP (Claude Desktop, Cursor)",
         title: "An MCP memory server for Claude Desktop and Cursor",

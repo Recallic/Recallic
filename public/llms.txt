@@ -39,6 +39,7 @@ Key facts:
 - [Dify](https://github.com/Recallic/Recallic/tree/main/integrations/dify): tool plugin (recall and store)
 - [Flowise](https://github.com/Recallic/Recallic/tree/main/integrations/flowise): memory node
 - [LibreChat](https://github.com/Recallic/Recallic/tree/main/integrations/librechat): setup through the MCP server
+- [Hermes Agent](https://github.com/Recallic/Recallic/tree/main/integrations/hermes): memory-provider plugin (`hermes plugins install Recallic/Recallic/integrations/hermes`)
 - [MCP server](https://github.com/Recallic/Recallic/blob/main/docs/quickstart.md#8-your-memory-anywhere): one memory shared by Claude Desktop, Cursor and other MCP clients
 
 ## Optional

@@ -2,7 +2,7 @@ name: Integrations
 
 # Runs every integration's tests against a real Recallic server (engine + API, local embedder):
 # Google ADK, Haystack (2.x and 3.x), LlamaIndex, LangChain, Microsoft Agent Framework, Pydantic AI, CrewAI, Langflow
-# and the Dify plugin (Python); the Vercel AI SDK and the n8n node (TypeScript). The Open WebUI filter is tested in
+# the Dify plugin and the Hermes Agent memory provider (Python); the Vercel AI SDK and the n8n node (TypeScript). The Open WebUI filter is tested in
 # the main suite (backend.yml). The Flowise node's tests need Flowise's monorepo and run there (integrations/flowise). Weekly as well, so a framework release that breaks an adapter
 # shows up within a week even when nothing here changed.
 
@@ -195,6 +195,23 @@ jobs:
           /tmp/dify/bin/pip list 2>/dev/null | grep -iE "^dify[_-]plugin "
           /tmp/dify/bin/python -m pytest -q -rs integrations/dify/tests | tee pytest-dify.txt
           ! grep -q skipped pytest-dify.txt
+
+      - name: Hermes Agent (v0.23.5 from its git tag, Python 3.14)
+        if: ${{ !cancelled() }}
+        run: |
+          # Hermes is not installable as a wheel (its setup.py blocks it) and its PyPI release is old, so: the tag, an
+          # editable install, and its own lockfile. --no-deps because that lockfile carries a pin conflict
+          # (browser-harness wants pillow 12.3, the lock has 13.0) that does not affect memory providers.
+          # Python 3.14: on 3.12 Hermes imports ruamel.yaml, which it only declares for 3.14.
+          python -m pip install -q uv
+          git clone -q --depth 1 --branch v0.23.5 https://github.com/NousResearch/hermes-agent /tmp/hermes-src
+          (cd /tmp/hermes-src && uv export -q --frozen --no-dev --no-hashes --no-emit-project -p 3.14 > /tmp/hermes-req.txt)
+          uv venv -q -p 3.14 /tmp/hermes
+          uv pip install -q -p /tmp/hermes/bin/python --no-deps -r /tmp/hermes-req.txt
+          uv pip install -q -p /tmp/hermes/bin/python --no-deps -e /tmp/hermes-src
+          uv pip install -q -p /tmp/hermes/bin/python pytest -e sdk/python
+          /tmp/hermes/bin/python -m pytest -q -rs integrations/hermes/tests | tee pytest-hermes.txt
+          ! grep -q skipped pytest-hermes.txt
 
       - name: n8n node
         if: ${{ !cancelled() }}

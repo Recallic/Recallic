@@ -61,7 +61,7 @@ const STATIONS: Station[] = [
         items: [
             { name: "Verifiable deletion", detail: "Deleting a memory removes every derived copy, checks each store, and returns a receipt in a hash-chained log that never stores the content." },
             { name: "Export, import and MCP", detail: "An open export format, imports from Mem0 exports or plain text, and an MCP server for Claude Desktop, Cursor and other clients." },
-            { name: "Integrations", detail: "LangChain and LangGraph, LlamaIndex, Haystack, CrewAI, Pydantic AI, Microsoft Agent Framework, Google ADK, the Vercel AI SDK, n8n, Dify, Langflow, Flowise, Open WebUI and LibreChat." },
+            { name: "Integrations", detail: "LangChain and LangGraph, LlamaIndex, Haystack, CrewAI, Pydantic AI, Microsoft Agent Framework, Google ADK, the Vercel AI SDK, n8n, Dify, Langflow, Flowise, Open WebUI, LibreChat and Hermes Agent." },
             { name: "Proactive recall", detail: "Given what the user just said, surface facts worth keeping in mind — an allergy when they book a restaurant — each with the reason." },
         ],
     },
