@@ -36,6 +36,7 @@ _DEFAULT_USER_ID = "hermes-user"
 _DEFAULTS = {"base_url": "http://localhost:8000", "agent_id": "hermes", "limit": 5, "memory_type": "private",
              "prefetch_wait_secs": 5.0, "timeout": 30.0, "store_turns": True, "tell_model_on_decline": True}
 _MODES = ("cautious", "cautious_lite", "balanced", "helpful")
+_SHUTDOWN_MARGIN_SECS = 5.0  # shutdown waits for queued stores at most the network timeout plus this
 _MAX_QUERY_CHARS, _MAX_STORE_CHARS = 2000, 20000
 
 HEADER = "## Recallic Memory\nThings this user told you before (newest facts win; use only what bears on their message):"
@@ -141,6 +142,7 @@ class RecallicMemoryProvider(MemoryProvider):
         self._limit, self._memory_type = _DEFAULTS["limit"], _DEFAULTS["memory_type"]
         self._prefetch_wait, self._store_turns, self._tell_on_decline = _DEFAULTS["prefetch_wait_secs"], True, True
         self._writes_enabled = True
+        self._timeout = _DEFAULTS["timeout"]
         self._init_error = ""
         self._prefetch_query, self._prefetch_result, self._prefetch_done = "", "", False
         self._prefetch_count = 0
@@ -207,11 +209,15 @@ class RecallicMemoryProvider(MemoryProvider):
         self._tell_on_decline = _truthy(cfg.get("tell_model_on_decline", True))
         # Cron runs, subagents and flush agents read memory but never write what they were told.
         self._writes_enabled = kwargs.get("agent_context", "primary") in ("primary", None, "")
+        try:
+            self._timeout = max(0.1, float(cfg.get("timeout") or _DEFAULTS["timeout"]))
+        except (TypeError, ValueError):
+            self._timeout = _DEFAULTS["timeout"]
         if not self._injected_client:
             try:
                 from recallic import Memory
                 self._client = Memory(api_key=cfg.get("api_key", ""), base_url=str(cfg.get("base_url")),
-                                      timeout=float(cfg.get("timeout") or _DEFAULTS["timeout"]))
+                                      timeout=self._timeout)
             except Exception as e:  # missing key or SDK: tools report it, turns run without memory
                 logger.error("Recallic client failed to initialize: %s", e)
                 self._init_error, self._client = str(e), None
@@ -428,7 +434,9 @@ class RecallicMemoryProvider(MemoryProvider):
     # -- shutdown ------------------------------------------------------------
 
     def shutdown(self) -> None:
-        """Finish queued stores (bounded by the client's network timeout), then stop the writer."""
+        """Finish queued stores, then stop the writer. The wait is bounded (the client's network timeout plus a
+        small margin), so a long queue against a slow server cannot stall exit; stores still queued then are
+        dropped (the writer is a daemon thread) and logged."""
         thread = self._prefetch_thread
         if thread and thread.is_alive():
             thread.join(timeout=self._prefetch_wait)
@@ -438,7 +446,10 @@ class RecallicMemoryProvider(MemoryProvider):
                 self._writes.put(None)
             self._writer = None
         if writer is not None:
-            writer.join()
+            writer.join(timeout=self._timeout + _SHUTDOWN_MARGIN_SECS)
+            if writer.is_alive():
+                logger.warning("Recallic: shutdown stopped waiting; %d queued store(s) not written",
+                               max(0, self._writes.qsize() - 1))
 
 
 def register(ctx) -> None:

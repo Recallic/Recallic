@@ -1,4 +1,5 @@
 from typing import Any, Dict, Optional
+from urllib.parse import urlsplit
 
 import requests
 
@@ -23,7 +24,15 @@ class MemoryClient:
                 params: Optional[Dict] = None) -> Dict[str, Any]:
         """Returns the response's `data`. Raises RecallicError on HTTP errors."""
         body = {k: v for k, v in data.items() if v is not None} if data else None
-        res = self.session.request(method, f"{self.base_url}{endpoint}", json=body, params=params, timeout=self.timeout)
+        # Redirects are never followed: requests strips only Authorization on a cross-host redirect, so following
+        # one would hand the X-API-Key header to whatever host the Location names.
+        res = self.session.request(method, f"{self.base_url}{endpoint}", json=body, params=params,
+                                   timeout=self.timeout, allow_redirects=False)
+        if res.is_redirect or 300 <= res.status_code < 400:
+            target = urlsplit(res.headers.get("Location", "")).hostname or "an unknown location"
+            raise RecallicError(res.status_code, f"the server redirected to {target}; redirects are not followed, "
+                                                 "so the API key is only sent to base_url. Set base_url to the final "
+                                                 "address (for example https:// instead of http://).")
         if res.status_code >= 400:
             try:
                 detail = res.json().get("detail", res.text)

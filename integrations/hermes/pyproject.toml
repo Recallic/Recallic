@@ -9,7 +9,7 @@ readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.11"
 # Upper bound kept: Hermes refuses a plugin whose requirements cannot resolve against its own exact pins.
-dependencies = ["recallic>=0.3.0,<1"]
+dependencies = ["recallic>=0.3.4,<1"]
 
 [project.urls]
 Homepage = "https://www.recallic.com"

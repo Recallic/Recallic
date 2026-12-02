@@ -5,13 +5,13 @@
   "description": "Self-hosted long-term memory for AI agents: keeps facts current, says when it does not know.",
   "websiteUrl": "https://www.recallic.com",
   "repository": {"url": "https://github.com/Recallic/Recallic", "source": "github", "subfolder": "sdk/python"},
-  "version": "0.3.3",
+  "version": "0.3.4",
   "packages": [
     {
       "registryType": "pypi",
       "registryBaseUrl": "https://pypi.org",
       "identifier": "recallic",
-      "version": "0.3.3",
+      "version": "0.3.4",
       "runtimeHint": "uvx",
       "transport": {"type": "stdio"},
       "environmentVariables": [
