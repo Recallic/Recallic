@@ -1,6 +1,6 @@
 import { AppleCard, Eyebrow, Headline, Lede, Reveal, Section, Tile } from "@/components/site/ui";
 import { INTEGRATIONS } from "@/lib/integrations";
-import { mem0Comparison as m } from "@/lib/results";
+import { mem0Comparison as m, perMillion } from "@/lib/results";
 
 /* "Why it's better", in plain words. Numbers come from eval/results (mem0_comparison/summary.json). */
 export function WhyBetter() {
@@ -14,7 +14,7 @@ export function WhyBetter() {
         {
             title: "Remembering costs nothing.",
             body: `Other memory tools call an AI model every time they save a message, and you pay for each call. Recallic saves without calling any AI: about ${saveSecs} seconds per message, and no bill.`,
-            example: `Saving a ${m.scope.messages}-message chat: $0 with Recallic, about $${m.store.mem0.usd.toFixed(2)} with Mem0.`,
+            example: `Saving a million messages: $0 with Recallic, about $${perMillion(m).toLocaleString("en-US")} with Mem0 (measured on a ${m.scope.messages}-message chat).`,
         },
         {
             title: "It keeps facts up to date.",

@@ -1,5 +1,5 @@
 import { AppleCard, Eyebrow, Headline, Lede, Reveal, Section, Stat, Tile } from "@/components/site/ui";
-import { mem0Comparison as m, plainBench as b, versusMem0, type PlainSystem } from "@/lib/results";
+import { mem0Comparison as m, perMillion, plainBench as b, versusMem0, type PlainSystem } from "@/lib/results";
 
 const GH = "https://github.com/Recallic/Recallic/tree/main/eval/results";
 
@@ -44,7 +44,7 @@ export function PlainNumbers() {
     const rows: [string, string, string, string][] = [
         ["Right answers", `${Math.round(m.accuracy.recallix.accuracy_overall * 100)} of 100`, `${Math.round(m.accuracy.mem0.accuracy_overall * 100)} of 100`, rightVerdict()],
         ["Time to save one message", `${secs(m.store.recallix.ms_p50)} s`, `${secs(m.store.mem0.ms_p50)} s`, "Recallic"],
-        [`AI cost to save this chat (${m.scope.messages} messages)`, `$${m.store.recallix.usd.toFixed(0)}`, `about $${m.store.mem0.usd.toFixed(2)}`, "Recallic"],
+        ["AI cost to save a million messages", `$${m.store.recallix.usd.toFixed(0)}`, `about $${perMillion(m).toLocaleString("en-US")}`, "Recallic"],
         ["Trick questions it refused to answer", `${per10(m.accuracy.recallix.adversarial_declined)} in 10`, `${per10(m.accuracy.mem0.adversarial_declined)} in 10`, "Mem0"],
     ];
     return (
