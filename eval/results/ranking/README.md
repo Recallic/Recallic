@@ -185,3 +185,28 @@ identity, and connection" at -7.5, "the UK" at -6.8; threshold -2.7): long messa
 In two, the reader was confident on the evidence (Matt Patterson +6.6, "10 years" +7.4) but the answer check's
 other-people rule lowered the counted margin although the question's subject is the speaker of that memory; worth
 checking for a bug before anything else. Not changed tonight.
+
+## Two answer-check rules that reject right answers: fixes tried and rejected (2 Dec 2026)
+
+The two confident, correct answers declined on LoCoMo dev (previous section) were each thrown out by a different rule:
+
+- "Who performed at the concert at Melanie's daughter's birthday?" Melanie: "Thanks, Caroline! It was Matt Patterson,
+  he is so talented! ... What's up with you?" (reader margin +6.6). The listener rule (`reject_non_statements`,
+  `_about_the_listener`) reads the whole message: "you" and no "I/my" anywhere, so it is taken to be about Caroline.
+- "How long was Max a part of John's family?" John: "... we had to say goodbye to Max ... 10 years" (+7.4). The
+  subject-contrast check asks the question again with Maria's name; the reader finds the same span, so the memory is
+  not taken as evidence about John.
+
+Fixes, each tried on LoCoMo dev (`locomo_dev_fix{1,2,12}.json`):
+
+| LoCoMo dev | current | fix 1: listener rule judges only the sentences holding the answer | fix 2: the asked person's own first-person message skips the swap test | both |
+|---|---|---|---|---|
+| recall@10 | 0.785 | 0.787 | 0.788 | 0.789 |
+| answerable wrongly declined (of 762) | 33 | 31 | 31 | 30 |
+| trick questions declined (of 237) | 69 | 60 | 68 | 59 |
+
+Fix 1 answers 9 more trick questions. Fix 2 changed three questions: "10 years" now right; the Matt Patterson
+question answered wrongly ("Melanie's fam", from another of her own messages); and the trick question "What type of
+show did Joanna host ...?" answered "cooking" from Joanna's "Congrats on the cooking show, I'll definitely be tuning
+in!" (Nate's show). Both rejected and removed from the code: on balance the current rules stop more wrong answers
+than they cause.
