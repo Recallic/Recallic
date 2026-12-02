@@ -6,6 +6,8 @@
 Persistent memory for AI agents: store what a user tells any of their agents, recall it
 later by meaning, keep facts up to date, and say "I don't know" instead of guessing.
 
+[![Recallic MCP server](https://glama.ai/mcp/servers/Recallic/Recallic/badges/score.svg)](https://glama.ai/mcp/servers/Recallic/Recallic)
+
 [![Watch the 50-second demo: a week of messy texting, three answers, and one honest decline](public/videos/recallic-demo-poster.jpg)](https://www.recallic.com/videos/recallic-demo.mp4)
 
 *50-second demo, narrated (click to play). Every message, answer and timing in it comes from a real run.*
@@ -22,7 +24,7 @@ later by meaning, keep facts up to date, and say "I don't know" instead of guess
   and the abstention threshold are fitted on labelled data, and the ranker refits itself
   nightly from your users' feedback (`mem.used(out)`), keeping a new fit only if it ranks
   better on feedback it was not fitted on.
-* **Deep recall for spread-out answers.** `mem.recall(question, deep=True)` re-reads 50
+* **Deep recall for spread-out answers.** `mem.recall(question, deep=True)` re-reads the top 100
   candidates with a small local re-ranker: slower, but finds more of the evidence when the
   answer is spread over several memories. Measurements: [`eval/results/retrieval_fixes/`](eval/results/retrieval_fixes/).
 * **You choose how cautious it is.** `mem.recall(question, mode="cautious" | "cautious_lite" | "balanced" | "helpful")`
