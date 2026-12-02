@@ -6,6 +6,7 @@ POST /memory/recall. Every request carries the key in the X-API-Key header and h
 from __future__ import annotations
 
 from typing import Any
+from urllib.parse import urlsplit, urlunsplit
 
 import requests
 
@@ -27,6 +28,18 @@ def _base_url(credentials: dict[str, Any]) -> str:
     return url
 
 
+def _display_url(url: str) -> str:
+    """The server URL for messages: scheme, host, port and path only, never a user:password@ part or a query."""
+    try:
+        parts = urlsplit(url)
+        host = parts.hostname or ""
+        if parts.port:
+            host = f"{host}:{parts.port}"
+        return urlunsplit((parts.scheme, host, parts.path, "", ""))
+    except ValueError:
+        return "the configured URL"
+
+
 def _api_key(credentials: dict[str, Any]) -> str:
     key = str(credentials.get("api_key") or "").strip()
     if not key:
@@ -44,7 +57,7 @@ def request(credentials: dict[str, Any], method: str, path: str, body: dict | No
     try:
         res = requests.request(method, url, json=body, params=params, headers=headers, timeout=TIMEOUT)
     except requests.RequestException as e:
-        raise RecallicError(f"Could not reach the Recallic server at {_base_url(credentials)}: "
+        raise RecallicError(f"Could not reach the Recallic server at {_display_url(url)}: "
                             f"{type(e).__name__}.") from None
     if res.status_code >= 400:
         try:

@@ -119,22 +119,28 @@ export function ScrollFade({ children, className = "" }: { children: React.React
     return <div ref={ref} className={`will-change-transform ${className}`}>{children}</div>;
 }
 
+/** Crawlers and headless renderers (Googlebot renders pages but never scrolls, and may not run animation frames). */
+const isBot = () =>
+    typeof navigator !== "undefined" && (navigator.webdriver || /bot|crawl|spider|slurp|lighthouse|headless/i.test(navigator.userAgent));
+
 /** Counts a number such as "0.17 ms", "92.1%" or "+38%" up from zero when it scrolls into view.
- *  The final value is what renders without JavaScript. */
+ *  The final value is in the HTML and stays there until the count actually starts (never a parked "0"), crawlers
+ *  get no animation, and a timer restores the final value if animation frames stall. */
 export function CountUp({ value, duration = 1.4 }: { value: string; duration?: number }) {
     const ref = useRef<HTMLSpanElement>(null);
     useEffect(() => {
         const el = ref.current;
         const m = /^([^\d]*)(\d+(?:\.\d+)?)(.*)$/.exec(value);
-        if (!el || !m || prefersReducedMotion() || !("IntersectionObserver" in window)) return;
+        if (!el || !m || prefersReducedMotion() || isBot() || !("IntersectionObserver" in window)) return;
         const target = parseFloat(m[2]);
         const decimals = (m[2].split(".")[1] || "").length;
         const fmt = (x: number) => `${m[1]}${x.toFixed(decimals)}${m[3]}`;
-        el.textContent = fmt(0);
-        let frame = 0;
+        let frame = 0, timer = 0;
         const io = new IntersectionObserver(([entry]) => {
             if (!entry.isIntersecting) return;
             io.disconnect();
+            el.textContent = fmt(0);
+            timer = window.setTimeout(() => { cancelAnimationFrame(frame); el.textContent = value; }, duration * 1000 + 400);
             const t0 = performance.now();
             const tick = (t: number) => {
                 const k = Math.min(1, (t - t0) / (duration * 1000));
@@ -144,7 +150,7 @@ export function CountUp({ value, duration = 1.4 }: { value: string; duration?: n
             frame = requestAnimationFrame(tick);
         }, { threshold: 0.4 });
         io.observe(el);
-        return () => { io.disconnect(); cancelAnimationFrame(frame); el.textContent = value; };
+        return () => { io.disconnect(); cancelAnimationFrame(frame); clearTimeout(timer); el.textContent = value; };
     }, [value, duration]);
     return <span ref={ref}>{value}</span>;
 }

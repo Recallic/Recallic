@@ -210,3 +210,34 @@ question answered wrongly ("Melanie's fam", from another of her own messages); a
 show did Joanna host ...?" answered "cooking" from Joanna's "Congrats on the cooking show, I'll definitely be tuning
 in!" (Nate's show). Both rejected and removed from the code: on balance the current rules stop more wrong answers
 than they cause.
+
+## Reading long messages one sentence at a time: rejected (2 Dec 2026, afternoon)
+
+Lead from the diagnosis above: in most answerable questions declined with an evidence memory among the 10 read, the
+reader found the right span but scored it low inside a long multi-clause message. Tried: also read each sentence of a
+message of 20+ words on its own (with its "[date] Speaker:" prefix) and keep the better reader result
+(`locomo_dev_sent.json`; current = `locomo_dev_c100.json`).
+
+| LoCoMo dev | current | sentence reading |
+|---|---|---|
+| recall@10 | 0.785 | 0.793 |
+| answerable wrongly declined (of 762) | 33 | 25 |
+| trick questions declined (of 237) | 69 | 54 |
+| recall time, 999 questions | 511 s | 3,094 s |
+
+8 answerable questions rescued against 15 more trick questions answered, at 6x the recall time: out of context, a
+sentence makes the reader more confident on trick questions as well. Rejected; not kept in the code.
+
+## Indexing short replies with the message before them: no effect (2 Dec 2026, afternoon)
+
+Lead: about 16 of the 39 dev misses with evidence below rank 100 are short replies that only make sense after the
+message before them. Tried `memory.index_key.previous`: a message of 12 words or fewer by a named person embedded
+after the message stored just before it (within 60 minutes); stored text unchanged (`locomo_dev_prev.json`).
+
+| LoCoMo dev | current | previous-message key |
+|---|---|---|
+| recall@10 | 0.785 | 0.786 |
+| answerable wrongly declined (of 762) / trick declined (of 237) | 33 / 69 | 33 / 69 |
+
+No measurable gain (re-ranking with the previous message, already on for conversations between people, covers most
+of it). Not kept in the code.

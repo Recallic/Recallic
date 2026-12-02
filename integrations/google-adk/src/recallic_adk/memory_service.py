@@ -46,7 +46,7 @@ class RecallicMemoryService(BaseMemoryService):
     """
     api_key: a Recallic key with role "service" (it acts for each ADK user_id).
     base_url: the Recallic API.
-    mode: "cautious" | "balanced" | "helpful" for every search (None: the server's recall.mode).
+    mode: "cautious" | "cautious_lite" | "balanced" | "helpful" for every search (None: the server's recall.mode).
     limit: memories per search.
     store_authors: which event authors to store: ("user",) by default, so memories are what users said. Pass None
         to store every author, including the agent's own replies.

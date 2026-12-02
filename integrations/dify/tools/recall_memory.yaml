@@ -56,6 +56,10 @@ parameters:
         label:
           en_US: Cautious (fewer wrong answers, more refusals)
           zh_Hans: 谨慎（错误回答更少，拒答更多）
+      - value: cautious_lite
+        label:
+          en_US: Cautious lite (cautious, with a second look before declining)
+          zh_Hans: 轻度谨慎（谨慎模式，拒答前再检查一次）
       - value: balanced
         label:
           en_US: Balanced

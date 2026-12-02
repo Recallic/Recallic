@@ -18,7 +18,7 @@ import { secureFetch } from '../../../src/httpSecurity'
 const NO_RECORD =
     "Recallic memory: no stored memory answers the user's latest message. Do not guess or invent details about the user's past; if they ask, say you have no record of it."
 
-type RecallMode = '' | 'cautious' | 'balanced' | 'helpful'
+type RecallMode = '' | 'cautious' | 'cautious_lite' | 'balanced' | 'helpful'
 
 class Recallic_Memory implements INode {
     label: string
@@ -100,6 +100,7 @@ class Recallic_Memory implements INode {
                 options: [
                     { label: 'Server Default', name: '', description: "The server's recall.mode setting" },
                     { label: 'Cautious', name: 'cautious', description: 'Declines more; fewer wrong answers to trick questions' },
+                    { label: 'Cautious Lite', name: 'cautious_lite', description: 'Cautious, plus one re-ranked second look before declining: fewer refusals (needs a Recallic server from Dec 2026)' },
                     { label: 'Balanced', name: 'balanced' },
                     { label: 'Helpful', name: 'helpful', description: 'Answers more counting, ordering and "how long between" questions' }
                 ],

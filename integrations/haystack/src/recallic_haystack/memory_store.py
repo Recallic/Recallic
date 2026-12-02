@@ -35,7 +35,7 @@ class RecallicMemoryStore:
         `delete_all_memories`.
     :param base_url: the Recallic API.
     :param agent_id: Recallic agent id for memories written and read here (each agent reads back what it wrote).
-    :param mode: "cautious" | "balanced" | "helpful" for every search (None: the server's recall.mode).
+    :param mode: "cautious" | "cautious_lite" | "balanced" | "helpful" for every search (None: the server's recall.mode).
     :param store_roles: roles of the messages to store; ("user",) by default, so memories are what users said.
     """
 

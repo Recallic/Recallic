@@ -6,11 +6,39 @@
 Persistent memory for AI agents: store what a user tells any of their agents, recall it
 later by meaning, keep facts up to date, and say "I don't know" instead of guessing.
 
+[![PyPI](https://img.shields.io/pypi/v/recallic?label=PyPI)](https://pypi.org/project/recallic/)
+[![npm](https://img.shields.io/npm/v/recallic?label=npm)](https://www.npmjs.com/package/recallic)
+[![MCP Registry](https://img.shields.io/badge/MCP_Registry-com.recallic%2Frecallic-0A66C2)](https://registry.modelcontextprotocol.io/v0/servers?search=com.recallic/recallic)
+[![Dify Marketplace](https://img.shields.io/badge/Dify_Marketplace-Recallic-1C64F2)](https://marketplace.dify.ai/plugins/recallic/recallic)
+[![LangChain docs](https://img.shields.io/badge/LangChain_docs-RecallicMiddleware-1C3C3C)](https://docs.langchain.com/oss/python/integrations/middleware)
 [![Recallic MCP server](https://glama.ai/mcp/servers/Recallic/Recallic/badges/score.svg)](https://glama.ai/mcp/servers/Recallic/Recallic)
 
 [![Watch the 50-second demo: a week of messy texting, three answers, and one honest decline](public/videos/recallic-demo-poster.jpg)](https://www.recallic.com/videos/recallic-demo.mp4)
 
 *50-second demo, narrated (click to play). Every message, answer and timing in it comes from a real run.*
+
+## Quick start
+
+```bash
+git clone https://github.com/Recallic/Recallic && cd Recallic
+docker compose up -d                                     # engine + API on localhost:8000
+docker compose logs recallic | grep -A1 "admin API key"  # printed once: save it
+docker compose exec recallic python -m backend.tools.keys create --user alice
+pip install recallic
+```
+
+```python
+from recallic import Memory
+mem = Memory(api_key="rx_...")
+mem.store("I moved to Pune last month.")
+print(mem.recall("Where do I live?")["memories"][0]["content"])   # I moved to Pune last month.
+print(mem.recall("What car do I drive?")["status"])               # ABSTAINED: nothing stored answers it
+```
+
+No install: [try it in your browser](https://www.recallic.com/demo). Other setups (one-click Render, no Docker),
+the TypeScript SDK, MCP and the framework integrations: [Getting started](#getting-started).
+
+## What it is
 
 * **No LLM in the memory pipeline.** Fact extraction, schema tagging, importance, ranking,
   reflections and predictions are rules, embeddings and small fitted models. Nothing generates

@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 
 import { NAV_LINKS } from "./links";
+import { GitHubMark, REPO, StarIcon } from "./GitHubButtons";
 
 export { NAV_LINKS };
 
@@ -42,16 +43,28 @@ export function Nav() {
                             </li>
                         ))}
                     </ul>
-                    <Link href="/sdk" className="hidden md:inline-flex h-10 items-center rounded-full bg-cta px-5 text-[15px] font-semibold text-cta-ink hover:bg-cta-hover transition-colors">
-                        Get started
-                    </Link>
-                    <button className="md:hidden p-2 -mr-2 text-ink" aria-label="Menu" aria-expanded={open} onClick={() => setOpen(!open)}>
+                    <div className="hidden md:flex items-center gap-3">
+                        <a href={REPO} target="_blank" rel="noopener noreferrer" data-track="github_star_click_nav"
+                            className="inline-flex h-10 items-center gap-2 rounded-full border border-white/[0.18] px-4 text-[15px] text-ink/85 hover:text-ink hover:border-white/40 transition-colors">
+                            <GitHubMark /> <StarIcon /> Star
+                        </a>
+                        <Link href="/sdk" className="inline-flex h-10 items-center rounded-full bg-cta px-5 text-[15px] font-semibold text-cta-ink hover:bg-cta-hover transition-colors">
+                            Get started
+                        </Link>
+                    </div>
+                    <div className="md:hidden flex items-center gap-1 -mr-2">
+                    <a href={REPO} target="_blank" rel="noopener noreferrer" data-track="github_star_click_nav"
+                        className="p-2 text-ink/85 hover:text-ink" aria-label="Star Recallic on GitHub">
+                        <GitHubMark />
+                    </a>
+                    <button className="p-2 text-ink" aria-label="Menu" aria-expanded={open} onClick={() => setOpen(!open)}>
                         <svg width="22" height="22" viewBox="0 0 18 18" aria-hidden="true">
                             {open
                                 ? <path d="M4 4l10 10M14 4L4 14" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
                                 : <path d="M2 6h14M2 12h14" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />}
                         </svg>
                     </button>
+                    </div>
                 </nav>
                 {open && (
                     <ul className="md:hidden border-t border-white/[0.07] px-5 pb-3">
@@ -63,6 +76,13 @@ export function Nav() {
                                 </Link>
                             </li>
                         ))}
+                        <li>
+                            <a href={REPO} target="_blank" rel="noopener noreferrer" data-track="github_star_click_nav"
+                                onClick={() => setOpen(false)}
+                                className="flex items-center gap-2 py-3 text-[17px] font-semibold text-ink border-b border-white/[0.07]">
+                                <GitHubMark /> <StarIcon /> Star on GitHub
+                            </a>
+                        </li>
                         <li className="pt-3">
                             <Link href="/sdk" onClick={() => setOpen(false)}
                                 className="flex h-11 items-center justify-center rounded-full bg-cta text-[16px] font-semibold text-cta-ink">

@@ -46,7 +46,7 @@ class RecallicMemoryBlock(BaseMemoryBlock[str]):
     api_key: a Recallic key. Role "service" acts for `user_id`; a "user" key acts for itself (leave user_id None).
     user_id: whose memory this is (Recallic keeps each user's memories apart).
     agent_id: Recallic agent id; each agent reads back what it wrote (and what any agent shared).
-    mode: "cautious" | "balanced" | "helpful" (None: the server's recall.mode).
+    mode: "cautious" | "cautious_lite" | "balanced" | "helpful" (None: the server's recall.mode).
     store_roles: which message roles are stored ("user" by default: memories are what the user said).
     store_immediately: store new messages every turn (after recalling), not only when LlamaIndex moves them out of
         short-term memory, so other sessions and agents see them at once.

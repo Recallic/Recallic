@@ -35,7 +35,7 @@ _BREAKER_THRESHOLD, _BREAKER_COOLDOWN_SECS = 5, 120
 _DEFAULT_USER_ID = "hermes-user"
 _DEFAULTS = {"base_url": "http://localhost:8000", "agent_id": "hermes", "limit": 5, "memory_type": "private",
              "prefetch_wait_secs": 5.0, "timeout": 30.0, "store_turns": True, "tell_model_on_decline": True}
-_MODES = ("cautious", "balanced", "helpful")
+_MODES = ("cautious", "cautious_lite", "balanced", "helpful")
 _MAX_QUERY_CHARS, _MAX_STORE_CHARS = 2000, 20000
 
 HEADER = "## Recallic Memory\nThings this user told you before (newest facts win; use only what bears on their message):"

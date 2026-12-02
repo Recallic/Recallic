@@ -54,7 +54,8 @@ def _post(url, body, headers, tries=8):
         req = urllib.request.Request(url, data=data, headers={"Content-Type": "application/json",
                                                               "User-Agent": "recallic-eval", **headers})
         try:
-            with urllib.request.urlopen(req, timeout=300) as r:
+            # 90 s: a stalled HTTPS read (seen with Gemini on 2 Dec) fails and retries instead of blocking a run for long
+            with urllib.request.urlopen(req, timeout=90) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
             detail = e.read().decode(errors="replace")[:4000]

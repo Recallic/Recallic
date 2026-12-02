@@ -4,7 +4,7 @@ import type { IDataObject, IHttpRequestOptions } from 'n8n-workflow';
 export const NO_RECORD_MESSAGE =
 	"No stored memory answers this. Recallic declined rather than return near-misses; do not guess about the user's past.";
 
-export type RecallMode = '' | 'cautious' | 'balanced' | 'helpful';
+export type RecallMode = '' | 'cautious' | 'cautious_lite' | 'balanced' | 'helpful';
 
 export interface StoreParams {
 	content: string;

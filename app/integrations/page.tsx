@@ -4,6 +4,7 @@ import { Nav } from "@/components/site/Nav";
 import { Footer } from "@/components/site/Footer";
 import { Eyebrow, Headline, Lede, Section } from "@/components/site/ui";
 import { INTEGRATIONS } from "@/lib/integrations";
+import { ListedOn } from "@/components/site/ListedOn";
 
 const DESCRIPTION = "Recallic plugs into LangChain and LangGraph, LlamaIndex, Haystack, CrewAI, Pydantic AI, Microsoft Agent Framework, Google ADK, the Vercel AI SDK, Open WebUI, LibreChat, Hermes Agent, n8n, Dify, Flowise, Langflow and any MCP client as self-hosted long-term memory that says when it doesn't know.";
 
@@ -23,6 +24,7 @@ export default function IntegrationsPage() {
                 <Eyebrow>Integrations</Eyebrow>
                 <Headline as="h1">Memory for the tools you already use.</Headline>
                 <Lede className="mt-6">Each one is a small, tested package over the same self-hosted Recallic server. No LLM is called to store or recall memory, and when nothing answers, your model is told so.</Lede>
+                <ListedOn className="mt-6" />
             </Section>
             <Section tone="cloud">
                 <ul className="grid gap-5 md:grid-cols-2">

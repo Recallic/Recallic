@@ -47,49 +47,76 @@ INSTRUCTIONS = (
 
 TOOLS = [
     {"name": "recall_memory",
-     "description": "Search the user's memory. Returns status (CONSISTENT = an answer was found, ABSTAINED = "
-                    "nothing answers it, NO_MATCH = nothing related), the matching memories with the extracted "
-                    "answer, and the reason for the decision.",
+     "description": "Answer a question from what the user told you in earlier conversations. Use it before answering "
+                    "anything that may depend on the user's past statements (where they live, preferences, plans). "
+                    "For memories the user did not ask about but that matter to their current message, use "
+                    "relevant_memories instead. Read-only. Returns status: CONSISTENT (an answer was found: the "
+                    "matching memories, each with its extracted answer span and relevance), ABSTAINED (related "
+                    "memories exist but none answers the question: tell the user you don't know, don't guess) or "
+                    "NO_MATCH (nothing related); plus the reason for the decision and a recall_id for confirm_answer.",
+     "annotations": {"title": "Recall memory", "readOnlyHint": True, "openWorldHint": False},
      "inputSchema": {"type": "object", "properties": {
-         "query": {"type": "string", "description": "The question, in natural language."},
-         "limit": {"type": "integer", "minimum": 1, "maximum": 20, "default": 5},
+         "query": {"type": "string", "description": "The question in natural language, e.g. \"Where does the user live now?\"."},
+         "limit": {"type": "integer", "minimum": 1, "maximum": 20, "default": 5,
+                   "description": "Maximum number of memories returned (only when status is CONSISTENT)."},
          "deep": {"type": "boolean", "default": False,
                   "description": "Read the candidates more carefully (slower). Use when the answer is spread over "
                                  "several things the user said, e.g. 'what are all the places I've visited?'."}},
          "required": ["query"]}},
     {"name": "store_memory",
-     "description": "Remember something the user said: a fact, preference, plan or decision. Write it as the "
-                    "user would say it, e.g. \"I'm allergic to peanuts.\"",
+     "description": "Save a durable fact, preference, plan or decision the user shared, for later conversations. "
+                    "Write it as the user would say it, e.g. \"I'm allergic to peanuts.\" Don't store small talk or "
+                    "your own replies. To correct an existing memory use update_memory, not a second store. An exact "
+                    "duplicate is not stored again. Storing makes no LLM call. Returns the status and the new memory_id.",
+     "annotations": {"title": "Store memory", "readOnlyHint": False, "destructiveHint": False,
+                     "idempotentHint": True, "openWorldHint": False},
      "inputSchema": {"type": "object", "properties": {
-         "content": {"type": "string"},
+         "content": {"type": "string", "description": "The memory in the user's own words (up to 20,000 characters)."},
          "memory_type": {"type": "string", "enum": ["shared", "private"], "default": "shared",
                          "description": "shared: visible to all of the user's agents; private: only this one."}},
          "required": ["content"]}},
     {"name": "confirm_answer",
-     "description": "Tell Recallic which recalled memories actually answered the question (improves ranking and "
-                    "makes similar future questions find them).",
+     "description": "Report which memories from a recall_memory result actually answered the user, after you used "
+                    "them in your reply. Call it at most once per recall, only with memory ids from that recall; skip "
+                    "it when the recall did not help. It changes no memory text: it trains the ranking so similar "
+                    "questions find these memories first. Returns how many candidates were labelled.",
+     "annotations": {"title": "Confirm answer", "readOnlyHint": False, "destructiveHint": False,
+                     "idempotentHint": True, "openWorldHint": False},
      "inputSchema": {"type": "object", "properties": {
-         "recall_id": {"type": "string"},
-         "memory_ids": {"type": "array", "items": {"type": "integer"}}},
+         "recall_id": {"type": "string", "description": "The recall_id printed by recall_memory."},
+         "memory_ids": {"type": "array", "items": {"type": "integer"},
+                        "description": "Ids of the memories (the [memory N] numbers) that answered the question."}},
          "required": ["recall_id", "memory_ids"]}},
     {"name": "relevant_memories",
      "description": "Given what the user just said, return memories worth keeping in mind even though they did not "
-                    "ask (e.g. an allergy when they mention a restaurant), each with the reason.",
-     "inputSchema": {"type": "object", "properties": {"message": {"type": "string"}}, "required": ["message"]}},
+                    "ask (e.g. an allergy when they mention a restaurant), each with the reason. Use it on a new user "
+                    "message; to answer a question, use recall_memory instead. Read-only.",
+     "annotations": {"title": "Relevant memories", "readOnlyHint": True, "openWorldHint": False},
+     "inputSchema": {"type": "object", "properties": {
+         "message": {"type": "string", "description": "The user's latest message, as they wrote it."}},
+         "required": ["message"]}},
     {"name": "update_memory",
      "description": "Correct a memory the user says is wrong or out of date (e.g. 'it was Mumbai, not Pune'): find "
                     "it with recall_memory, then replace its text. It keeps the date it was originally said; the old "
                     "version is deleted.",
+     "annotations": {"title": "Update memory", "readOnlyHint": False, "destructiveHint": True,
+                     "idempotentHint": True, "openWorldHint": False},
      "inputSchema": {"type": "object", "properties": {
-         "memory_id": {"type": "integer"},
+         "memory_id": {"type": "integer", "description": "The [memory N] id from recall_memory."},
          "content": {"type": "string", "description": "The corrected memory, written as the user would say it."}},
          "required": ["memory_id", "content"]}},
     {"name": "forget_memory",
-     "description": "Delete a memory permanently (its vector, long-term copy and timeline entry too).",
-     "inputSchema": {"type": "object", "properties": {"memory_id": {"type": "integer"}},
+     "description": "Permanently delete one memory, only when the user asks you to forget it. It also removes the "
+                    "memory's search index entry, long-term copy and timeline entry, and cannot be undone. If the "
+                    "memory is wrong rather than unwanted, use update_memory instead. Find the id with recall_memory.",
+     "annotations": {"title": "Forget memory", "readOnlyHint": False, "destructiveHint": True,
+                     "idempotentHint": True, "openWorldHint": False},
+     "inputSchema": {"type": "object", "properties": {
+         "memory_id": {"type": "integer", "description": "The [memory N] id from recall_memory."}},
                      "required": ["memory_id"]}},
     {"name": "export_memories",
      "description": "Export all of the user's memories in the open recallic-memory format.",
+     "annotations": {"title": "Export memories", "readOnlyHint": True, "openWorldHint": False},
      "inputSchema": {"type": "object", "properties": {}}},
 ]
 

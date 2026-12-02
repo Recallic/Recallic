@@ -124,9 +124,8 @@ export class Recallic implements INodeType {
 				type: 'options',
 				options: [
 					{
-						name: 'Server Default',
-						value: '',
-						description: "Use the server's recall.mode setting",
+						name: 'Balanced',
+						value: 'balanced',
 					},
 					{
 						name: 'Cautious',
@@ -134,13 +133,19 @@ export class Recallic implements INodeType {
 						description: 'Stricter reader: declines more, fewer wrong answers to trick questions',
 					},
 					{
-						name: 'Balanced',
-						value: 'balanced',
+						name: 'Cautious Lite',
+						value: 'cautious_lite',
+						description: 'Cautious, plus one re-ranked second look before declining: fewer refusals (needs a Recallic server from Dec 2026)',
 					},
 					{
 						name: 'Helpful',
 						value: 'helpful',
 						description: 'Answers more counting, ordering and "how long between" questions',
+					},
+					{
+						name: 'Server Default',
+						value: '',
+						description: "Use the server's recall.mode setting",
 					},
 				],
 				default: '',

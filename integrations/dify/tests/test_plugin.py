@@ -107,3 +107,15 @@ def test_duplicate_store_is_reported():
     run(store, content="I am allergic to peanuts.", user_id=user)
     text, data = run(store, content="I am allergic to peanuts.", user_id=user)
     assert data["status"] == "skipped_duplicate" and text.startswith("Already saved")
+
+
+def test_unreachable_server_error_hides_url_credentials():
+    """A URL carrying a user:password@ part or a query must not appear in the error with them."""
+    import recallic_client
+    creds = {"recallic_url": "http://admin:s3cr3t@127.0.0.1:9/base?token=abc", "api_key": "rx_test_not_a_key"}
+    with pytest.raises(recallic_client.RecallicError) as err:
+        recallic_client.request(creds, "GET", "/memory/stats")
+    msg = str(err.value)
+    assert "http://127.0.0.1:9/base" in msg
+    for secret in ("admin", "s3cr3t", "token=abc", "rx_test_not_a_key"):
+        assert secret not in msg

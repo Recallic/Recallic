@@ -2,7 +2,7 @@
 
 Website: [recallic.com](https://www.recallic.com)
 
-Author: recallic · Version: 0.0.1 · Type: tool · Source: [github.com/Recallic/Recallic](https://github.com/Recallic/Recallic)
+Author: recallic · Version: 0.0.2 · Type: tool · Source: [github.com/Recallic/Recallic](https://github.com/Recallic/Recallic)
 (plugin folder `integrations/dify`) · Contact: [hello@recallic.com](mailto:hello@recallic.com)
 
 Two tools that give Dify agents, chatflows and workflows long-term memory, stored on a
@@ -14,6 +14,31 @@ Two tools that give Dify agents, chatflows and workflows long-term memory, store
 
 Recallic does not call an LLM to store or recall: it uses its own local models. Memories are kept per user and per
 agent on your server.
+
+## Why Recallic
+
+* **It says "no record" instead of feeding the model near-misses.** Most memory tools return the closest matches
+  even when none answers the question, and the model guesses from them. Recallic checks whether a stored memory
+  actually contains the answer, and declines when none does.
+* **No LLM bill for memory.** Storing and recalling run on Recallic's own small local models, so memory adds no
+  tokens to your model provider's bill.
+* **Your data stays on your server.** Self-hosted; the plugin talks only to the Recallic URL you configure.
+* **Measured.** Recall and answer quality on public benchmarks (LoCoMo, LongMemEval), including a head-to-head with
+  Mem0, are published with the raw files: [recallic.com/benchmark](https://www.recallic.com/benchmark).
+
+## Example
+
+Real output of the two tools for one user (a fresh Recallic server, default settings):
+
+| Tool | Input | `text` output |
+|---|---|---|
+| Store memory | "I moved to Lisbon in March." | `Saved.` |
+| Store memory | "I'm allergic to peanuts." | `Saved.` |
+| Recall memory | "Where do I live now?" | `Answer: Lisbon` followed by the stored memories |
+| Recall memory | "What is my dentist's name?" | `No stored memory answers this. Do not guess about the user's past; say you have no record of it.` |
+
+The second recall is the point: nothing stored answers it, so the model is told to say so rather than given the
+Lisbon and peanut memories to guess from.
 
 ## Requirements
 

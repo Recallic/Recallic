@@ -2,7 +2,7 @@
 // harness and the C++ benchmark. Pages read numbers from here — never type them in.
 import summary from "@/eval/results/summary.json";
 import mem0Summary from "@/eval/results/mem0_comparison/summary.json";
-import plainConv47 from "@/eval/results/bench_locomo/test_all/plain_conv-47.json";
+import plainConv47 from "@/eval/results/bench_locomo/test_conv47_2026-12-02/plain_conv-47.json";
 
 export interface HnswResult {
     impl?: string; n: number; dim: number; data: string; M: number; efConstruction: number; efSearch: number;

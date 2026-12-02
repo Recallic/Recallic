@@ -151,7 +151,7 @@ class RecallicMemory(AbstractCapability[Any]):
     user_id: the user when the run's deps name none. Per run, the deps are read first: a string is the user id,
         otherwise `deps["user_id"]` or `deps.user_id`.
     agent_id: Recallic agent id; each agent reads back what it wrote (and what any agent shared).
-    mode: "cautious" | "balanced" | "helpful" (None: the server's recall.mode).
+    mode: "cautious" | "cautious_lite" | "balanced" | "helpful" (None: the server's recall.mode).
     store_user_messages: store the user's prompt each run, after recalling (so a question never answers itself).
     tell_model_on_decline: when Recallic has no answering memory, tell the model not to guess about the user's past.
     tools: also give the model `recall_memory` and `save_memory` tools.

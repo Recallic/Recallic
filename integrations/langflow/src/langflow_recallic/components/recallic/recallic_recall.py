@@ -127,9 +127,10 @@ class RecallicRecallComponent(Component):
         DropdownInput(
             name="mode",
             display_name="Mode",
-            options=[SERVER_DEFAULT, "cautious", "balanced", "helpful"],
+            options=[SERVER_DEFAULT, "cautious", "cautious_lite", "balanced", "helpful"],
             value=SERVER_DEFAULT,
-            info="'cautious' declines more (more \"I don't know\"); 'helpful' answers more counting, ordering "
+            info="'cautious' declines more (more \"I don't know\"); 'cautious_lite' is cautious with one second look "
+            "before declining (server from Dec 2026); 'helpful' answers more counting, ordering "
             "and 'how long between' questions.",
             advanced=True,
         ),

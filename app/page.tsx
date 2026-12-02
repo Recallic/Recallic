@@ -5,6 +5,8 @@ import { PlainNumbers } from "@/components/site/PlainNumbers";
 import { WhyBetter } from "@/components/site/WhyBetter";
 import { ButtonLink, Headline, Lede, Reveal, Section } from "@/components/site/ui";
 import { MemoryField } from "@/components/site/story";
+import { ListedOn } from "@/components/site/ListedOn";
+import { GitHubButtons } from "@/components/site/GitHubButtons";
 
 /* The home page, short on purpose: what it is, how it compares, why it is better, Pro and Cloud.
    Everything else (the film, the walk-through, privacy, code) is on /features. Every number is read from eval/results. */
@@ -34,6 +36,12 @@ export default function HomePage() {
                         <ButtonLink href="/demo" variant="link">Try it in your browser</ButtonLink>
                         <ButtonLink href="/features" variant="link">See how it works</ButtonLink>
                     </div>
+                </Reveal>
+                <Reveal delay={0.56}>
+                    <GitHubButtons className="mt-6" />
+                </Reveal>
+                <Reveal delay={0.64}>
+                    <ListedOn className="mt-6" />
                 </Reveal>
             </Section>
 

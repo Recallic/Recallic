@@ -119,7 +119,7 @@ class RecallicMiddleware(AgentMiddleware):
     api_key: a Recallic key. Role "service" acts for each user (pass user_id per run); a "user" key acts for itself.
     user_id: fixed user; None reads it per run from `context` ("user_id") or `configurable` ("user_id").
     agent_id: Recallic agent id; each agent reads back what it wrote (and what any agent shared).
-    mode: "cautious" | "balanced" | "helpful" (None: the server's recall.mode).
+    mode: "cautious" | "cautious_lite" | "balanced" | "helpful" (None: the server's recall.mode).
     store_user_messages: store the user's latest message each turn, after recalling.
     tell_model_on_decline: when Recallic has no answering memory, tell the model not to guess about the user's past.
     cache_seconds: a tool loop calls the model several times per turn; recall runs once per user message.

@@ -119,6 +119,9 @@ def main():
     ap.add_argument("--split", default="test", choices=["dev", "test"])
     ap.add_argument("--conversations", type=int, default=None, help="first N conversations of the split")
     ap.add_argument("--max-questions", type=int, default=None, help="per conversation (quick checks)")
+    ap.add_argument("--no-grade", action="store_true",
+                    help="write the answers (cached) but call no grader: correctness is left out (null). Running the same "
+                         "command again without it grades from the cache, with no answer-writer requests repeated")
     ap.add_argument("--only", default=None, metavar="CONV",
                     help="run just these conversations of the split (comma-separated sample ids, e.g. conv-47)")
     ap.add_argument("--locomo", default=str(ROOT / ".phase6_data/locomo/locomo10.json"))
@@ -217,8 +220,8 @@ def main():
                                        "latency_ms": adapt.get("latency_ms"),
                                        "trust": ((adapt.get("memories") or [{}])[0]).get("trust")}
                 to_grade = [answers[s] for s in systems if not trap and not declined(answers[s])]
-                graded = grade_all(q, gold, to_grade, n_graded) if to_grade else {}
-                n_graded += 1 if to_grade else 0
+                graded = grade_all(q, gold, to_grade, n_graded) if to_grade and not args.no_grade else {}
+                n_graded += 1 if to_grade and not args.no_grade else 0
                 for s in systems:
                     a = answers[s]
                     d = declined(a)
@@ -230,7 +233,7 @@ def main():
                         if d:
                             r["correct_lenient"] = r["correct_strict"] = False
                         else:
-                            r["correct_lenient"], r["correct_strict"] = graded.get(a, (False, False))
+                            r["correct_lenient"], r["correct_strict"] = graded.get(a, (None, None) if args.no_grade else (False, False))
                     row["systems"][s] = r
                 rows.append(row)
                 if (n + 1) % 10 == 0 or n + 1 == len(qas):
@@ -246,11 +249,13 @@ def main():
     summary = {"split": args.split, "conversations": [x["sample_id"] for x in samples], "complete": stopped is None,
                "stopped_because": stopped, "questions_per_conversation": {c: sum(r["conversation"] == c for r in rows) for c in done},
                "answer_writer": GEMINI_MODEL,
-               "grader": OPENAI_MODEL, "grader_spend_usd_estimate_this_run": openai_spent(), "retrieved_per_question": K, "systems": {}}
+               "grader": None if args.no_grade else OPENAI_MODEL, "graded": not args.no_grade, "grader_spend_usd_estimate_this_run": openai_spent(), "retrieved_per_question": K, "systems": {}}
     ans = [r for r in rows if r["category"] != "5"]
     traps = [r for r in rows if r["category"] == "5"]
     for s in (list(rows[0]["systems"]) if rows else SYSTEMS):
-        m = lambda xs, f: round(sum(f(x) for x in xs) / len(xs), 4) if xs else None
+        def m(xs, f):  # None when any value is ungraded (--no-grade)
+            vals = [f(x) for x in xs]
+            return None if not vals or any(v is None for v in vals) else round(sum(vals) / len(vals), 4)
         summary["systems"][s] = {
             "answerable_accuracy_lenient": m(ans, lambda r: r["systems"][s]["correct_lenient"]),
             "answerable_accuracy_strict": m(ans, lambda r: r["systems"][s]["correct_strict"]),
