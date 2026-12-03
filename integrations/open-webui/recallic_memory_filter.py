@@ -2,7 +2,7 @@
 title: Recallic Memory
 author: Recallic
 author_url: https://github.com/Recallic/Recallic
-version: 0.1.1
+version: 0.1.2
 license: Apache-2.0
 required_open_webui_version: 0.6.0
 description: Long-term memory for every chat, from a self-hosted Recallic server. No LLM calls for memory: it recalls what each user told any model before, says when it has no record instead of guessing, and stores new messages. Your data stays on your server.
