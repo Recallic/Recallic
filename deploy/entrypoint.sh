@@ -10,14 +10,27 @@ if [ -z "$RECALLIC_INTERNAL_KEY" ]; then
   RECALLIC_INTERNAL_KEY=$(cat /data/.internal_key); export RECALLIC_INTERNAL_KEY
 fi
 
-# first start: create the admin API key and print it once
+# first start: the admin API key. It is never printed (logs are kept and often shipped elsewhere):
+#   RECALLIC_ADMIN_KEY set (hosts without a shell, e.g. Render's generated value) -> that key becomes the admin key
+#   otherwise -> a new key is written to /data/.admin_key, readable only inside the container
 python - <<'PY'
+import os
 from backend.api import keys
 if not keys.list_keys():
-    key = keys.create("admin", role="admin", label="docker first start")
-    print("\n" + "=" * 72 + "\n Recallic admin API key (shown ONCE - store it now):\n   " + key +
-          "\n Create user keys with:  docker compose exec recallic python -m backend.tools.keys create --user <name>\n" +
-          "=" * 72 + "\n", flush=True)
+    given = os.environ.get("RECALLIC_ADMIN_KEY", "").strip()
+    line = "=" * 72
+    if given:
+        keys.register(given, "admin", role="admin", label="RECALLIC_ADMIN_KEY")
+        msg = " Recallic admin API key: the value of RECALLIC_ADMIN_KEY (not printed)."
+    else:
+        key = keys.create("admin", role="admin", label="docker first start")
+        fd = os.open("/data/.admin_key", os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+        with os.fdopen(fd, "w") as f:
+            f.write(key + "\n")
+        msg = (" Recallic admin API key saved to /data/.admin_key (not printed). Read it, store it, then delete it:\n"
+               "   docker compose exec recallic cat /data/.admin_key\n"
+               "   docker compose exec recallic rm /data/.admin_key")
+    print(f"\n{line}\n{msg}\n Create user keys with:  docker compose exec recallic python -m backend.tools.keys create --user <name>\n{line}\n", flush=True)
 PY
 
 # download (first start only, into /data/models) and load the models before taking requests

@@ -93,6 +93,22 @@ def create(user_id, role="user", label=""):
     return key
 
 
+def register(key, user_id, role="user", label=""):
+    """Stores a key chosen by the operator (e.g. RECALLIC_ADMIN_KEY on a host without a shell). Only its hash is kept."""
+    if role not in ROLES:
+        raise ValueError(f"role must be one of {ROLES}")
+    if not user_id:
+        raise ValueError("user_id is required")
+    if not isinstance(key, str) or len(key) < 32 or len(key) > 256 or re.search(r"[\s\x00-\x1f\x7f]", key):
+        raise ValueError("a key must be 32-256 characters with no spaces or control characters")
+    with _lock:
+        keys = dict(_load())
+        keys[hash_key(key)] = {"user_id": user_id, "role": role, "label": label,
+                               "created_at": time.time(), "prefix": key[:8]}
+        _write(keys)
+        _cache["mtime"] = None
+
+
 def revoke(prefix_or_hash):
     with _lock:
         keys = dict(_load())

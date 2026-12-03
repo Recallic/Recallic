@@ -167,7 +167,7 @@ $ python -m backend.tools.audit verify`,
 const SETUP = [
     { t: "Run it (Docker)", c: `git clone https://github.com/Recallic/Recallic && cd Recallic
 docker compose up -d                 # vector engine + API on localhost:8000` },
-    { t: "Get your keys", c: `docker compose logs recallic | grep -A1 "admin API key"   # printed once
+    { t: "Get your keys", c: `docker compose exec recallic cat /data/.admin_key   # your admin key (then: rm it)
 docker compose exec recallic python -m backend.tools.keys create --user alice` },
     { t: "Install the SDK", c: `pip install recallic                 # Python 3.9+, includes recallic-mcp
 npm install recallic                 # TypeScript / Node 18+` },

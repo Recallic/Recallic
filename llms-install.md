@@ -17,7 +17,7 @@ curl -s http://localhost:8000/health
 ```bash
 git clone https://github.com/Recallic/Recallic && cd Recallic
 docker compose up -d
-docker compose logs recallic | grep -A1 "admin API key"      # printed once on the first start
+docker compose exec recallic cat /data/.admin_key      # your admin key (then: rm it)
 ```
 
 ## 2. Get an API key

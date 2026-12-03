@@ -1,6 +1,6 @@
 # Self-hosted Recallic: one container (vector engine + API), data in a named volume.
 #   docker compose up -d
-#   docker compose logs recallic | grep -A2 "admin API key"     # printed once, on first start
+#   docker compose exec recallic cat /data/.admin_key     # your admin key (then: rm it)
 #   curl localhost:8000/health                                 # {"status": "ok", "api": "ok", "engine": "ok"}
 #   docker compose ps                                          # STATUS shows (healthy) once the models have loaded
 services:

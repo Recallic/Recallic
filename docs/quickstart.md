@@ -5,7 +5,7 @@
 ```bash
 git clone https://github.com/Recallic/Recallic && cd Recallic
 docker compose up -d
-docker compose logs recallic | grep -A1 "admin API key"     # printed once, on first start: save it
+docker compose exec recallic cat /data/.admin_key     # your admin key (then: rm it)
 docker compose exec recallic python -m backend.tools.keys create --user alice   # a key for your app
 ```
 
@@ -29,10 +29,12 @@ Recallic is one Docker image with its state on a volume at `/data`, so any host 
 the vector engine adds roughly 1.5–3.5 KB per stored memory.
 
 * **Render, one click:** <https://render.com/deploy?repo=https://github.com/Recallic/Recallic> uses
-  [render.yaml](../render.yaml): a 2 GB web service with a 5 GB disk at `/data`. The admin key is printed once in
-  the Logs; create keys in the Shell: `python -m backend.tools.keys create --user my-app --role service`.
+  [render.yaml](../render.yaml): a 2 GB web service with a 5 GB disk at `/data`. Render generates the admin key:
+  copy `RECALLIC_ADMIN_KEY` from the Environment tab. Create keys in the Shell:
+  `python -m backend.tools.keys create --user my-app --role service`.
 * **Railway:** New project → Deploy from GitHub repo (it reads [railway.json](../railway.json)) → add a volume
-  at `/data` → variable `PORT=8000` → Settings → Networking → generate a domain on port 8000.
+  at `/data` → variables `PORT=8000` and `RECALLIC_ADMIN_KEY` (a long random value, e.g. `openssl rand -base64 32`;
+  it becomes your admin key on the first start) → Settings → Networking → generate a domain on port 8000.
 * **A VPS:** the Docker commands above.
 
 You run it in your own account and pay the host directly; nothing goes through us.

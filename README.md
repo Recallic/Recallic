@@ -22,7 +22,7 @@ later by meaning, keep facts up to date, and say "I don't know" instead of guess
 ```bash
 git clone https://github.com/Recallic/Recallic && cd Recallic
 docker compose up -d                                     # engine + API on localhost:8000
-docker compose logs recallic | grep -A1 "admin API key"  # printed once: save it
+docker compose exec recallic cat /data/.admin_key  # your admin key (then: rm it)
 docker compose exec recallic python -m backend.tools.keys create --user alice
 pip install recallic
 ```
@@ -173,7 +173,7 @@ Diagrams: [`docs/architecture_high_level.puml`](docs/architecture_high_level.pum
 ```bash
 git clone https://github.com/Recallic/Recallic && cd Recallic
 docker compose up -d                                       # engine + API on localhost:8000
-docker compose logs recallic | grep -A1 "admin API key"    # printed once: save it
+docker compose exec recallic cat /data/.admin_key    # your admin key (then: rm it)
 docker compose exec recallic python -m backend.tools.keys create --user alice
 pip install recallic                                       # Python SDK + recallic-mcp
 npm install recallic                                       # TypeScript / Node 18+
@@ -192,8 +192,10 @@ print(mem.recall("Where do I live?")["memories"][0]["content"])
 
 It runs in your own Render account, and you pay Render for it directly. It uses a 2 GB instance (Recallic needs
 about 0.75 GB measured, so the 512 MB instances are too small) and a 5 GB disk for your data and the models.
-The admin API key appears once in the service's Logs after the first start. On **Railway**: New project →
-Deploy from GitHub repo → add a volume mounted at `/data` → set the variable `PORT=8000` → generate a domain.
+Render generates the admin API key for you: copy `RECALLIC_ADMIN_KEY` from the service's Environment tab. On
+**Railway**: New project → Deploy from GitHub repo → add a volume mounted at `/data` → set the variables `PORT=8000`
+and `RECALLIC_ADMIN_KEY` (a long random value, e.g. from `openssl rand -base64 32`; it becomes your admin key) →
+generate a domain. The key is never printed in the logs.
 On any VPS with 2 GB of memory, the Docker commands above work as they are.
 
 **Without Docker:**

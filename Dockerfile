@@ -1,6 +1,6 @@
 # Recallic: vector engine (C++) + memory API (Python) in one image.
 #   docker compose up -d          (see docker-compose.yml)
-#   docker compose logs recallic  (the admin API key is printed once, on first start)
+#   docker compose exec recallic cat /data/.admin_key  (the admin API key, written on first start)
 
 # ---- build the vector engine -------------------------------------------------
 FROM debian:bookworm-slim AS engine

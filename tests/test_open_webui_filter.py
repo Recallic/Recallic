@@ -19,6 +19,7 @@ def load_filter():
 class Response:
     def __init__(self, r):
         self._r = r
+        self.status_code = r.status_code
 
     def raise_for_status(self):
         if self._r.status_code >= 400:
@@ -34,7 +35,7 @@ def owui(client, monkeypatch):
     from backend.api import keys
     mod = load_filter()
     monkeypatch.setattr(mod.requests, "post",
-                        lambda url, json, headers, timeout: Response(client.post(url.split("8000", 1)[1], json=json, headers=headers)))
+                        lambda url, json, headers, timeout, allow_redirects=True: Response(client.post(url.split("8000", 1)[1], json=json, headers=headers)))
     f = mod.Filter()
     f.valves.api_key = keys.create("open-webui", "service")
     return mod, f
