@@ -1,10 +1,13 @@
 # Recallic
 
-*Formerly Recallix: same project, new name. Old setting names (`RECALLIX_*`), export files and the
-`recallix-mcp` command keep working.*
+**Long-term memory for AI agents that never calls an LLM, keeps facts current when they change, and says "I don't
+know" instead of guessing.** Runs inside your Python app or as your own server.
 
-Persistent memory for AI agents: store what a user tells any of their agents, recall it
-later by meaning, keep facts up to date, and say "I don't know" instead of guessing.
+- **No LLM to save or search:** $0 per message, about 10 ms to save one. Mem0 and Zep call an LLM for every message.
+- **The most right answers when facts change** ("Where did I work in 2024?", "Who's my manager now?"): 61 of 71 on a
+  fresh test, against 51 for Mem0 and 50 for Zep's Graphiti, same AI for all ([compare](https://www.recallic.com/compare)).
+- **Says "I don't know"** when nothing it stored answers, instead of handing your model a near miss.
+- **Runs anywhere:** `pip install` into your app, or one Docker command for a server any language can use.
 
 [![PyPI](https://img.shields.io/pypi/v/recallic?label=PyPI)](https://pypi.org/project/recallic/)
 [![npm](https://img.shields.io/npm/v/recallic?label=npm)](https://www.npmjs.com/package/recallic)
@@ -17,14 +20,32 @@ later by meaning, keep facts up to date, and say "I don't know" instead of guess
 
 *50-second demo, narrated (click to play). Every message, answer and timing in it comes from a real run.*
 
-## Quick start
+## Install
+
+**Inside your Python app** (no server, no Docker; [embedded mode](https://www.recallic.com/embedded)):
+
+```bash
+pip install "recallic[local]"
+```
+
+```python
+from recallic import LocalMemory
+
+mem = LocalMemory("./recallic-data")
+mem.store("I worked at Infosys for three years.")
+mem.store("I joined Zoho last week!")
+print(mem.recall("Where do I work?")["answer"]["text"])               # Zoho
+print(mem.recall("When is my dentist appointment?")["status"])        # ABSTAINED: nothing answers it
+```
+
+**As a server** (any language, MCP clients, the [integrations](#getting-started)):
 
 ```bash
 git clone https://github.com/Recallic/Recallic && cd Recallic
-docker compose up -d                                     # engine + API on localhost:8000
-docker compose exec recallic cat /data/.admin_key  # your admin key (then: rm it)
+docker compose up -d                                     # API on localhost:8000
+docker compose exec recallic cat /data/.admin_key        # your admin key (then: rm it)
 docker compose exec recallic python -m backend.tools.keys create --user alice
-pip install recallic
+pip install recallic                                     # or: npm install recallic
 ```
 
 ```python
@@ -32,11 +53,30 @@ from recallic import Memory
 mem = Memory(api_key="rx_...")
 mem.store("I moved to Pune last month.")
 print(mem.recall("Where do I live?")["memories"][0]["content"])   # I moved to Pune last month.
-print(mem.recall("What car do I drive?")["status"])               # ABSTAINED: nothing stored answers it
+res = mem.answer("Where do I live?", llm=my_llm)                  # your LLM + Recallic's own checked answer
 ```
 
-No install: [try it in your browser](https://www.recallic.com/demo). Other setups (one-click Render, no Docker),
-the TypeScript SDK, MCP and the framework integrations: [Getting started](#getting-started).
+No install: [try it in your browser](https://www.recallic.com/demo). One-click Render, no-Docker setup, MCP and the
+LangChain, LlamaIndex, CrewAI, n8n, Dify, Open WebUI and other integrations: [Getting started](#getting-started).
+
+## Recallic vs Mem0, Zep and Letta
+
+| | **Recallic** | Mem0 | Zep | Letta |
+|---|---|---|---|---|
+| Calls an LLM to save memories | **No** | Yes (3.6 calls per message, measured) | Yes (Graphiti extracts facts with an LLM) | Yes (the agent writes memory through tool calls) |
+| Right answers when facts change (71 questions, fresh test, same AI) | **61** (2 wrong) | 51 (0 wrong) | 50 (3 wrong, Graphiti) | not tested |
+| Right answers on LoCoMo conv-47 (190 questions, same AI) | **65 of 100** | 60 of 100 | not tested | not tested |
+| Time to save one message (median) | **0.01 s** | 2.1 s | 7.8 s (Graphiti) | not tested |
+| AI cost to save a million messages | **$0** | about $1,500 | an LLM bill per message | an LLM bill per message |
+| When nothing stored answers | **Says so** (built-in answer check) | Returns the closest matches | Returns search results | The agent decides |
+| Runs | Inside your Python app, or your own server | Library, or managed cloud | Zep Cloud (managed); Graphiti self-hosted with a graph database | Server, or Letta Cloud |
+| Licence | Server: FSL-1.1-ALv2 (source available); SDKs and integrations: Apache-2.0 | Apache-2.0 | Graphiti: Apache-2.0; Zep Cloud: commercial | Apache-2.0 |
+
+Where the others do better: Mem0 gave fewer wrong answers on the changing-facts test (0 vs 2, within noise) and
+declined more LoCoMo trick questions (39 of 40 vs 36); Zep and Letta offer managed clouds. Every run, question and
+answer: [`eval/results/mem0_comparison/`](eval/results/mem0_comparison/); the full comparison:
+[recallic.com/compare](https://www.recallic.com/compare). Zep was tested as Graphiti, its open-source engine; Letta
+was not benchmarked.
 
 ## What it is
 
@@ -276,3 +316,6 @@ Recallic does not).
   under it.
 
 "Recallic" and its logo are trademarks of Ayishik Das; see [NOTICE](NOTICE).
+
+*Formerly Recallix: same project, new name. Old setting names (`RECALLIX_*`), export files and the `recallix-mcp`
+command keep working.*
