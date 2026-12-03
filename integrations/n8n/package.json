@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-recallic",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Recallic memory for n8n: store and recall a user's memories on your own server, no LLM calls for memory, says when it has no record",
   "license": "MIT",
   "homepage": "https://www.recallic.com",

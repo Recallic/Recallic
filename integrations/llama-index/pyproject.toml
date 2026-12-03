@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "llama-index-memory-recallic"
-version = "0.2.1"
+version = "0.2.2"
 description = "Recallic as long-term memory of LlamaIndex agents: self-hosted, no LLM calls for memory, says when it has no record."
 readme = "README.md"
 license = "Apache-2.0"

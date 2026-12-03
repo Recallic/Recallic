@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "crewai-recallic"
-version = "0.1.0"
+version = "0.1.1"
 description = "Recallic memory tools for CrewAI agents: self-hosted, no LLM calls for memory, says when it has no record."
 readme = "README.md"
 license = "Apache-2.0"
