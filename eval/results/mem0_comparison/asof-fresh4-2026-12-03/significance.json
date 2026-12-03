@@ -1,0 +1,13 @@
+{
+ "test": "exact McNemar (two-sided), Recallic combo vs each system, paired by question",
+ "mem0": {
+  "only_recallic_right": 10,
+  "only_other_right": 0,
+  "p": 0.002
+ },
+ "graphiti": {
+  "only_recallic_right": 13,
+  "only_other_right": 2,
+  "p": 0.0074
+ }
+}

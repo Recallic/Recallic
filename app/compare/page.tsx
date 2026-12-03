@@ -2,14 +2,15 @@ import type { Metadata } from "next";
 import { Nav } from "@/components/site/Nav";
 import { Footer } from "@/components/site/Footer";
 import { ButtonLink, DataTable, Eyebrow, Headline, Lede, Section } from "@/components/site/ui";
-import { mem0Comparison as m, perMillion, versusMem0 } from "@/lib/results";
+import { changingFacts as cf, mem0Comparison as m, perMillion, versusMem0 } from "@/lib/results";
 
 /* Recallic vs Mem0, Zep and Letta. Every Mem0 number is read from eval/results/mem0_comparison/summary.json; Zep and Letta
    are described from their own public documentation only (not benchmarked by us), and the page says so. */
 
 const GH = "https://github.com/Recallic/Recallic/tree/main/eval/results/mem0_comparison";
+const GH_CF = GH + "/asof-fresh4-2026-12-03";
 const DESCRIPTION = "How Recallic compares with Mem0, Zep and Letta: a self-hosted memory layer for AI agents that stores and searches " +
-    "without LLM calls and says when it doesn't know. Measured head-to-head with Mem0; Zep and Letta compared by design.";
+    "without LLM calls and says when it doesn't know. Measured head-to-head with Mem0 and Zep's Graphiti; Letta compared by design.";
 
 export const metadata: Metadata = {
     title: "Recallic vs Mem0, Zep and Letta",
@@ -47,7 +48,20 @@ export default function ComparePage() {
             "Returns search results; your model decides", "The agent decides"],
         ["Licence", "Server: FSL-1.1-ALv2 (source available). SDKs and integrations: Apache-2.0", "Apache-2.0",
             "Graphiti: Apache-2.0. Zep Cloud: commercial", "Apache-2.0"],
-        ["Benchmarked by us", "Yes, every run is public", "Yes, head to head (below)", "Not yet", "Not yet"],
+        ["Benchmarked by us", "Yes, every run is public", "Yes, head to head (below)",
+            "Graphiti, Zep's open-source engine: on facts that change over time (below)", "Not yet"],
+    ];
+    const sigM = cf.significance.mem0 as { only_recallic_right: number; only_other_right: number; p: number };
+    const sigG = cf.significance.graphiti as { only_recallic_right: number; only_other_right: number; p: number };
+    const rc = cf.systems.recallic_combo, rp = cf.systems.recallic, m0 = cf.systems.mem0, gz = cf.systems.graphiti;
+    const changingRows: React.ReactNode[][] = [
+        [`Right answers (of ${rc.total} questions)`, <strong key="r">{rc.correct}</strong>, m0.correct, gz.correct],
+        ["Wrong answers", rc.wrong, m0.wrong, gz.wrong],
+        ["Said \u201cI don\u2019t know\u201d", rc.declined, m0.declined, gz.declined],
+        [`Right on questions about a past time (of ${rc.asOf.total})`, rc.asOf.correct, m0.asOf.correct, gz.asOf.correct],
+        ["OpenAI calls to save and search", "0", cf.apiCalls.mem0.toLocaleString("en-US"), cf.apiCalls.graphiti.toLocaleString("en-US")],
+        ["Time to save one message (median)", `${secs(rc.storeMs ?? 0)} s`, `${secs(m0.storeMs ?? 0)} s`, `${secs(gz.storeMs ?? 0)} s`],
+        ["Time to recall (median)", `${secs(rc.recallMs ?? 0)} s`, `${secs(m0.recallMs ?? 0)} s`, `${secs(gz.recallMs ?? 0)} s`],
     ];
     return (
         <main>
@@ -58,7 +72,7 @@ export default function ComparePage() {
                 <Lede className="mt-6 max-w-[720px]">
                     All four give AI agents memory that lasts between chats. Recallic is the one that never calls an LLM to save or
                     search, runs on your own server, and says &ldquo;I don&rsquo;t know&rdquo; when nothing it stored answers. Below:
-                    a measured head-to-head with Mem0, and an honest look at where Zep and Letta are the better fit.
+                    measured head-to-heads with Mem0 and Zep&rsquo;s Graphiti, and an honest look at where each is the better fit.
                 </Lede>
             </Section>
 
@@ -110,6 +124,46 @@ export default function ComparePage() {
             </Section>
 
             <Section tone="cloud">
+                <Eyebrow>Facts that change over time, measured</Eyebrow>
+                <Headline>The most right answers when facts change.</Headline>
+                <Lede className="mt-5 max-w-[760px]">
+                    People change jobs, cities and managers. We asked {rc.total} questions such as &ldquo;Where did I work in
+                    2024?&rdquo;, &ldquo;Who was my manager before Arjun?&rdquo; and &ldquo;Which gym do I go to now?&rdquo; about
+                    short chat histories, on a fresh test set written independently and run once. Recallic, Mem0 and Zep&rsquo;s
+                    open-source engine Graphiti each fed the same AI (gpt-4o-mini), with the same prompt.
+                </Lede>
+                <div className="mt-8">
+                    <DataTable head={["", "Recallic", "Mem0", "Zep (Graphiti)"]} rows={changingRows} />
+                </div>
+                <div className="mt-6 space-y-3 text-[15px] text-ink-2 max-w-[760px] leading-relaxed">
+                    <p>
+                        <strong className="text-ink">How Recallic was used:</strong> <code>mem.answer()</code> from the SDK. Your AI
+                        answers from Recallic&rsquo;s dated memories; when it says it doesn&rsquo;t know, Recallic&rsquo;s own checked
+                        answer is used if its reader is confident. Recallic only as context for the AI got {rp.correct} right
+                        and {rp.wrong} wrong.
+                    </p>
+                    <p>
+                        <strong className="text-ink">Where the others do better:</strong> Mem0 gave {m0.wrong === 0 ? "no" : m0.wrong} wrong
+                        answers to Recallic&rsquo;s {rc.wrong}; on {rc.total} questions that difference is within noise.
+                    </p>
+                    <p>
+                        <strong className="text-ink">How sure is the lead?</strong> Recallic answered {sigM.only_recallic_right} questions
+                        Mem0 missed and Mem0 {sigM.only_other_right} that Recallic missed (p = {sigM.p}); against Graphiti
+                        {" "}{sigG.only_recallic_right} to {sigG.only_other_right} (p = {sigG.p}). Both are statistically significant,
+                        on one test set of {rc.total} questions.
+                    </p>
+                    <p>
+                        <strong className="text-ink">The same as above for cost:</strong> Mem0 and Graphiti call an LLM for every saved
+                        message; Recallic saves with small local models, with no calls. Their timings include their calls to OpenAI.
+                    </p>
+                    <p className="text-[13px] text-ink-3">
+                        Graphiti is what Zep Cloud is built on; we ran the open-source library, not the Zep Cloud service. Every
+                        question, answer and the protocol (written before the run): <a className="text-accent underline" href={GH_CF}>eval/results/mem0_comparison/asof-fresh4-2026-12-03</a>.
+                    </p>
+                </div>
+            </Section>
+
+            <Section>
                 <Eyebrow>Which one should you use?</Eyebrow>
                 <div className="mt-6 grid gap-5 md:grid-cols-2">
                     {[

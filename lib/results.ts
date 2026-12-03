@@ -3,6 +3,8 @@
 import summary from "@/eval/results/summary.json";
 import mem0Summary from "@/eval/results/mem0_comparison/summary.json";
 import plainConv47 from "@/eval/results/bench_locomo/test_conv47_2026-12-02/plain_conv-47.json";
+import changingFactsReport from "@/eval/results/mem0_comparison/asof-fresh4-2026-12-03/report.json";
+import changingFactsSig from "@/eval/results/mem0_comparison/asof-fresh4-2026-12-03/significance.json";
 
 export interface HnswResult {
     impl?: string; n: number; dim: number; data: string; M: number; efConstruction: number; efSearch: number;
@@ -170,3 +172,23 @@ export type PlainSystem = { label: string; right: number; wrong: number; dont_kn
 export interface PlainBench { conversation: string; real_questions: number; trick_questions: number; answer_writer: string | null;
     systems: Record<"recallic+llm" | "bm25+llm" | "full+llm" | "recallic", PlainSystem> }
 export const plainBench = plainConv47 as unknown as PlainBench;
+
+
+/* Facts that change over time: Recallic vs Mem0 vs Zep's Graphiti on a fresh held-out set (PROTOCOL.md amendments 9-11,
+   eval/results/mem0_comparison/asof-fresh4-2026-12-03). Counts per system: correct / wrong / declined / other. */
+type ChangingCounts = { correct?: number; wrong?: number; declined?: number; other?: number };
+type ChangingSystem = { label: string; counts: Record<string, ChangingCounts>; store_ms_median: number | null; recall_ms_median: number | null };
+const changing = changingFactsReport as unknown as { systems: Record<string, ChangingSystem>; spend_usd: number;
+    by_purpose: Record<string, { calls: number; usd: number }> };
+const tally = (c: ChangingCounts = {}) => ({ correct: c.correct ?? 0, wrong: c.wrong ?? 0, declined: c.declined ?? 0,
+    total: (c.correct ?? 0) + (c.wrong ?? 0) + (c.declined ?? 0) + (c.other ?? 0) });
+export const changingFacts = {
+    systems: Object.fromEntries(Object.entries(changing.systems).map(([k, s]) => [k, {
+        ...tally(s.counts.all), asOf: tally(s.counts.as_of), storeMs: s.store_ms_median, recallMs: s.recall_ms_median }])),
+    spendUsd: changing.spend_usd,
+    significance: changingFactsSig as Record<string, { only_recallic_right: number; only_other_right: number; p: number } | string>,
+    // OpenAI calls (LLM and embeddings) to save and search: Mem0's are labelled mem0-store / mem0-search; Graphiti's
+    // ran unlabelled (run_graphiti.py). Answering calls ("answer") are the same for every system and not counted.
+    apiCalls: { mem0: (changing.by_purpose["mem0-store"]?.calls ?? 0) + (changing.by_purpose["mem0-search"]?.calls ?? 0),
+                graphiti: changing.by_purpose["unlabelled"]?.calls ?? 0 },
+};
