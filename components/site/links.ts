@@ -10,6 +10,7 @@ export const NAV_LINKS = [
 
 export const FOOTER_LINKS = [
     ...NAV_LINKS,
+    { href: "/compare", label: "Compare" },
     { href: "/flow-control", label: "How it works" },
     { href: "/architecture", label: "Architecture" },
     { href: "/roadmap", label: "Roadmap" },

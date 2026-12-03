@@ -150,7 +150,8 @@ export function PlainNumbers() {
                         verdict. Every question, answer and grade is on GitHub:{" "}
                         <a className="text-accent underline" href={`${GH}/bench_locomo`}>the 100-question comparison</a>,{" "}
                         <a className="text-accent underline" href={`${GH}/mem0_comparison`}>the Mem0 comparison</a>.{" "}
-                        For engineers: <a className="text-accent underline" href="/benchmark">the full benchmarks</a>.
+                        For engineers: <a className="text-accent underline" href="/benchmark">the full benchmarks</a>.{" "}
+                        <a className="text-accent underline" href="/compare">How Recallic compares with Mem0, Zep and Letta</a>.
                     </p>
                 </div>
             </Reveal>

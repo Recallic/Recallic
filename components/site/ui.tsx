@@ -87,7 +87,7 @@ export function CodeBlock({ code, label }: { code: string; label?: string }) {
 
 /** Minimal data table in the site's typographic style. On phones each row becomes a card ("column: value" lines),
  *  so nothing has to be scrolled sideways; from the md breakpoint up it is a normal table. */
-export function DataTable({ head, rows, dark = false }: { head: string[]; rows: (React.ReactNode)[][]; dark?: boolean }) {
+export function DataTable({ head, rows, dark = false, wrap = false }: { head: string[]; rows: (React.ReactNode)[][]; dark?: boolean; wrap?: boolean }) {
     return (
         <>
         <div className="md:hidden space-y-3">
@@ -96,9 +96,9 @@ export function DataTable({ head, rows, dark = false }: { head: string[]; rows: 
                     <div className="font-medium text-ink [overflow-wrap:anywhere]">{r[0]}</div>
                     <dl className="mt-2 space-y-1">
                         {r.slice(1).map((c, j) => (
-                            <div key={j} className="flex gap-3">
-                                <dt className={`shrink-0 max-w-[45%] ${dark ? "text-night-ink-2" : "text-ink-2"}`}>{head[j + 1] || ""}</dt>
-                                <dd className="ml-auto text-right tabular-nums [overflow-wrap:anywhere]">{c}</dd>
+                            <div key={j} className={wrap ? "" : "flex gap-3"}>
+                                <dt className={`${wrap ? "mt-2 text-[13px]" : "shrink-0 max-w-[45%]"} ${dark ? "text-night-ink-2" : "text-ink-2"}`}>{head[j + 1] || ""}</dt>
+                                <dd className={wrap ? "text-ink [overflow-wrap:anywhere]" : "ml-auto text-right tabular-nums [overflow-wrap:anywhere]"}>{c}</dd>
                             </div>
                         ))}
                     </dl>
@@ -115,7 +115,7 @@ export function DataTable({ head, rows, dark = false }: { head: string[]; rows: 
                 <tbody>
                     {rows.map((r, i) => (
                         <tr key={i} className={`border-t ${dark ? "border-white/10" : "border-line/60"}`}>
-                            {r.map((c, j) => <td key={j} className={`px-5 py-3.5 whitespace-nowrap tabular-nums ${j === 0 ? "font-medium" : ""}`}>{c}</td>)}
+                            {r.map((c, j) => <td key={j} className={`px-5 py-3.5 tabular-nums ${wrap ? "align-top leading-snug" : "whitespace-nowrap"} ${j === 0 ? "font-medium" : ""}`}>{c}</td>)}
                         </tr>
                     ))}
                 </tbody>
