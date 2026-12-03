@@ -44,7 +44,7 @@ DOWNLOADS = {
     "cross-encoder/ms-marco-MiniLM-L-6-v2": ("cross-encoder/ms-marco-MiniLM-L-6-v2",
                                              "233902d25c440f23af6f7d6e94d2946bac0bee0a", "onnx/model.onnx", None, None,
                                              None),
-    "deepset/roberta-base-squad2": ("Recallic/roberta-base-squad2-onnx", None, "model.onnx",
+    "deepset/roberta-base-squad2": ("Recallic/roberta-base-squad2-onnx", "0d275c7541ba0ec05434d5e4d18f76996fe3b342", "model.onnx",
                                     "deepset/roberta-base-squad2", "adc3b06f79f797d1c575d5479d6f5efe54a9e3b4", None),
 }
 

@@ -12,7 +12,7 @@ mem.recall("Where do I live?")
 ```
 
 The same pipeline as the Recallic server (facts, dates, answer check, re-ranking, deletion receipts), with no LLM
-calls. On first use it downloads three small models (about 650 MB in all) from the Hugging Face Hub and runs them with
+calls. On first use it downloads three small models (about 700 MB in all) from the Hugging Face Hub and runs them with
 ONNX Runtime on the CPU. If torch is installed, it is used instead (faster on a GPU). One process should own a data
 folder at a time; for several processes or apps, run the server.
 
