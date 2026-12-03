@@ -239,11 +239,28 @@ class RecallicMemoryExtended extends FlowiseMemory implements MemoryMethods {
     }
 
     private async request(path: string, body: ICommonObject): Promise<ICommonObject> {
-        const res = await secureFetch(`${this.baseURL}${path}`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json', 'X-API-Key': this.apiKey },
-            body: JSON.stringify(body)
-        })
+        // maxRedirects 0: secureFetch follows redirects itself and keeps the headers, which would send X-API-Key to
+        // whatever host a redirect names. A redirect is reported instead.
+        let res: Awaited<ReturnType<typeof secureFetch>>
+        try {
+            res = await secureFetch(
+                `${this.baseURL}${path}`,
+                {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json', 'X-API-Key': this.apiKey },
+                    body: JSON.stringify(body)
+                },
+                0
+            )
+        } catch (e) {
+            if (e instanceof Error && e.message === 'Too many redirects') {
+                throw new Error(
+                    'Recallic: the server redirected; redirects are not followed, so the API key is only sent to the configured URL. ' +
+                        'Set the Recallic URL to the final address (for example https:// instead of http://).'
+                )
+            }
+            throw e
+        }
         if (!res.ok) {
             throw new Error(`Recallic ${path} returned ${res.status}: ${(await res.text()).slice(0, 300)}`)
         }

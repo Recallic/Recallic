@@ -27,11 +27,20 @@ export class MemoryClient {
     // eslint-disable-next-line @typescript-eslint/no-explicit-any -- untyped JSON by default, see above
     async request<T = any>(method: string, endpoint: string, data?: Record<string, unknown>): Promise<T> {
         const body = data ? JSON.stringify(Object.fromEntries(Object.entries(data).filter(([, v]) => v !== undefined))) : undefined;
+        // Redirects are never followed: fetch strips only Authorization on a cross-origin redirect, so following one
+        // would send the X-API-Key header to whatever host the Location names.
         const response = await fetch(`${this.baseUrl}${endpoint}`, {
             method,
             headers: { "X-API-Key": this.apiKey, "Content-Type": "application/json" },
             body,
+            redirect: "manual",
         });
+        if (response.type === "opaqueredirect" || (response.status >= 300 && response.status < 400)) {
+            let target = "another address";
+            try { target = new URL(response.headers.get("location") ?? "", this.baseUrl).host || target; } catch { /* unreadable */ }
+            throw new RecallicError(response.status, `the server redirected to ${target}; redirects are not followed, so the ` +
+                "API key is only sent to baseUrl. Set baseUrl to the final address (for example https:// instead of http://).");
+        }
         const json: { data?: unknown; detail?: string } = await response.json().catch(() => ({}));
         if (!response.ok) throw new RecallicError(response.status, json.detail ?? response.statusText);
         return json.data as T;

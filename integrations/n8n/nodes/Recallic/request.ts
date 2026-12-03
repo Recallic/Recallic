@@ -41,6 +41,8 @@ export function storeRequest(url: string, params: StoreParams): IHttpRequestOpti
 		method: 'POST',
 		url: `${baseUrl(url)}/memory/store`,
 		json: true,
+		// Never follow redirects: the X-API-Key header would go to whatever host a redirect names.
+		disableFollowRedirect: true,
 		body: compact({
 			content: params.content,
 			user_id: params.userId,
@@ -55,6 +57,8 @@ export function recallRequest(url: string, params: RecallParams): IHttpRequestOp
 		method: 'POST',
 		url: `${baseUrl(url)}/memory/recall`,
 		json: true,
+		// Never follow redirects: the X-API-Key header would go to whatever host a redirect names.
+		disableFollowRedirect: true,
 		body: compact({
 			query: params.query,
 			user_id: params.userId,

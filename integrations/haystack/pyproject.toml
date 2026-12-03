@@ -9,7 +9,7 @@ description = "Recallic as the memory store of Haystack agents: self-hosted, no 
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.10"
-dependencies = ["haystack-ai>=2.18", "recallic>=0.3.0"]
+dependencies = ["haystack-ai>=2.18", "recallic>=0.3.4"]
 
 [project.optional-dependencies]
 agent = ["haystack-experimental>=0.15", "haystack-ai<2.24"]  # the experimental Agent does not run on newer haystack-ai yet

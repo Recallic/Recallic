@@ -9,7 +9,7 @@ description = "Recallic as long-term memory for Pydantic AI agents: self-hosted,
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.11"
-dependencies = ["pydantic-ai-slim>=2.77,<3", "recallic>=0.3.0"]
+dependencies = ["pydantic-ai-slim>=2.77,<3", "recallic>=0.3.4"]
 
 [project.urls]
 Homepage = "https://www.recallic.com"

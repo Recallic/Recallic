@@ -9,7 +9,7 @@ description = "Recallic as long-term memory of LlamaIndex agents: self-hosted, n
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.10"
-dependencies = ["llama-index-core>=0.12.40", "recallic>=0.3.0"]
+dependencies = ["llama-index-core>=0.12.40", "recallic>=0.3.4"]
 
 [project.urls]
 Homepage = "https://www.recallic.com"

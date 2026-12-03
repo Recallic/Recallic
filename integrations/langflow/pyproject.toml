@@ -9,7 +9,7 @@ description = "Recallic memory components for Langflow: self-hosted, no LLM call
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.10"
-dependencies = ["lfx>=1.13", "recallic>=0.3.0"]
+dependencies = ["lfx>=1.13", "recallic>=0.3.4"]
 
 [project.urls]
 Homepage = "https://www.recallic.com"

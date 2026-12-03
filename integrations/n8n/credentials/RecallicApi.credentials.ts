@@ -51,6 +51,7 @@ export class RecallicApi implements ICredentialType {
 			baseURL: '={{$credentials.url.replace(/\\/+$/, "")}}',
 			url: '/memory/stats',
 			method: 'GET',
+			disableFollowRedirect: true,
 		},
 	};
 }

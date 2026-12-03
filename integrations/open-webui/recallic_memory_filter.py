@@ -77,8 +77,14 @@ class Filter:
     # ---------------------------------------------------------------- Recallic calls
 
     def _post(self, path, payload):
+        # allow_redirects=False: requests strips only Authorization on a cross-host redirect, so following one would
+        # send X-API-Key to whatever host the Location names.
         r = requests.post(self.valves.recallic_url.rstrip("/") + path, json=payload,
-                          headers={"X-API-Key": self.valves.api_key}, timeout=self.valves.timeout_seconds)
+                          headers={"X-API-Key": self.valves.api_key}, timeout=self.valves.timeout_seconds,
+                          allow_redirects=False)
+        if 300 <= r.status_code < 400:
+            raise RuntimeError(f"Recallic answered with a redirect (HTTP {r.status_code}); redirects are not followed, so the "
+                               "API key is only sent to the configured URL. Set the Recallic URL to the final address.")
         r.raise_for_status()
         return r.json().get("data", {})
 

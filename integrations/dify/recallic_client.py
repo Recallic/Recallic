@@ -55,10 +55,17 @@ def request(credentials: dict[str, Any], method: str, path: str, body: dict | No
     if body is not None:
         body = {k: v for k, v in body.items() if v is not None and v != ""}
     try:
-        res = requests.request(method, url, json=body, params=params, headers=headers, timeout=TIMEOUT)
+        # Redirects are never followed: requests strips only Authorization on a cross-host redirect, so following
+        # one would send X-API-Key to whatever host the Location names.
+        res = requests.request(method, url, json=body, params=params, headers=headers, timeout=TIMEOUT,
+                               allow_redirects=False)
     except requests.RequestException as e:
         raise RecallicError(f"Could not reach the Recallic server at {_display_url(url)}: "
                             f"{type(e).__name__}.") from None
+    if 300 <= res.status_code < 400:
+        raise RecallicError(f"The Recallic server at {_display_url(url)} answered with a redirect (HTTP {res.status_code}). "
+                            "Redirects are not followed, so the API key is only sent to the configured URL: set the "
+                            "Recallic URL to the final address (for example https:// instead of http://).")
     if res.status_code >= 400:
         try:
             detail = res.json().get("detail", res.text)

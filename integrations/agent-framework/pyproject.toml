@@ -9,7 +9,7 @@ description = "Recallic as long-term memory for Microsoft Agent Framework agents
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.11"
-dependencies = ["agent-framework-core>=1.26,<2", "recallic>=0.3.0"]
+dependencies = ["agent-framework-core>=1.26,<2", "recallic>=0.3.4"]
 
 [project.urls]
 Homepage = "https://www.recallic.com"

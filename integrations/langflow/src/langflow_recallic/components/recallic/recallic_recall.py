@@ -26,6 +26,16 @@ HEADER = "Things this user told you before (newest facts win; use only what bear
 SERVER_DEFAULT = "Server default"
 
 
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    """urllib keeps custom headers on a redirect, so following one would send X-API-Key to another host."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):  # noqa: ARG002
+        return None
+
+
+_NO_REDIRECTS = urllib.request.build_opener(_NoRedirect)
+
+
 def _recallic_post(base_url: str, api_key: str, path: str, body: dict, timeout: float) -> dict:
     """POST to Recallic and return the response's `data`. Uses the SDK when installed."""
     body = {k: v for k, v in body.items() if v is not None}
@@ -42,9 +52,13 @@ def _recallic_post(base_url: str, api_key: str, path: str, body: dict, timeout: 
         method="POST",
     )
     try:
-        with urllib.request.urlopen(req, timeout=timeout) as res:  # noqa: S310 (the URL is the user's server)
+        with _NO_REDIRECTS.open(req, timeout=timeout) as res:  # (the URL is the user's server)
             return json.loads(res.read().decode()).get("data")
     except urllib.error.HTTPError as e:
+        if 300 <= e.code < 400:
+            msg = (f"Recallic answered with a redirect (HTTP {e.code}); redirects are not followed, so the API key is "
+                   "only sent to the configured URL. Set the Recallic URL to the final address.")
+            raise RuntimeError(msg) from None
         detail = e.read().decode(errors="replace")
         msg = f"Recallic returned HTTP {e.code}: {detail[:300]}"
         raise RuntimeError(msg) from e
