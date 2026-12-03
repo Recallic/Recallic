@@ -13,7 +13,8 @@
  */
 import { Memory } from "recallic";
 
-export type RecallMode = "cautious" | "balanced" | "helpful";
+/** "cautious_lite": cautious, with a second re-ranked try before it declines (needs a Recallic server with that mode). */
+export type RecallMode = "cautious" | "cautious_lite" | "balanced" | "helpful";
 
 export interface RecallicMemoryOptions {
     /** A Recallic key. Role "service" acts for each userId; a user's own key acts for itself. */
