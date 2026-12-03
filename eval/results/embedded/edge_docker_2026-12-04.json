@@ -1,0 +1,12 @@
+{
+ "what": "recallic[local] 0.3.5 (no torch) in Docker, linux/arm64, python:3.11-slim, 4 CPUs of an Apple M4, no swap; 1,000 text event-log messages + 3 facts, then 4 questions x3",
+ "date": "2026-12-04",
+ "memory_cap_1gb": {"ok": true, "peak_rss_mb": 985, "peak_rss_mb_after_start": 46, "peak_rss_mb_after_1003_stores": 328,
+                    "store_ms_median": 13.0, "store_ms_p95": 74.9, "recall_ms_median": 211.5,
+                    "answers": {"What was pump C replaced with?": "Grundfos CR10 unit (right)",
+                                "What is the valve 7 seal made of?": "'Anita lubricated' (WRONG: the fact was 'Valve 7 seal was changed to Viton')",
+                                "Who is the night shift supervisor?": "Farhan (right)",
+                                "When was the boiler last serviced?": "declined (right: never mentioned)"}},
+ "memory_cap_768mb": {"ok": false, "result": "killed for running out of memory (exit 137)"},
+ "note": "Peak memory is reached when the answer-check reader (roberta-base, ~500 MB) loads on the first recall. Speeds are inside Docker on a Mac, not on a Raspberry Pi; a Pi 5 core is slower."
+}
