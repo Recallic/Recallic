@@ -1,0 +1,13 @@
+{
+ "what": "pip install \"recallic[local]\" (recallic 0.3.5 + recallic-engine 0.1.0 from PyPI), Python 3.11, Apple M-series, no torch",
+ "date": "2026-12-03",
+ "environment_mb": 225,
+ "torch_installed": false,
+ "models_download_mb": 690,
+ "models": ["BAAI/bge-small-en-v1.5 (ONNX, upstream)", "cross-encoder/ms-marco-MiniLM-L-6-v2 (ONNX, upstream)", "Recallic/roberta-base-squad2-onnx (our export of deepset/roberta-base-squad2)"],
+ "first_start_with_downloads_s": 29,
+ "start_s": 0.9,
+ "store_ms_median": 5.7,
+ "recall_ms_median": 23.8,
+ "answers": {"Where do I live?": "Pune", "What am I allergic to?": "peanuts", "Where do I work? (after 'I joined Zoho')": "Zoho", "Who is my manager?": "Kavya", "What car do I drive?": "Honda City", "When is my dentist appointment?": null}
+}

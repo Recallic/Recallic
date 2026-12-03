@@ -5,6 +5,9 @@ import mem0Summary from "@/eval/results/mem0_comparison/summary.json";
 import plainConv47 from "@/eval/results/bench_locomo/test_conv47_2026-12-02/plain_conv-47.json";
 import changingFactsReport from "@/eval/results/mem0_comparison/asof-fresh4-2026-12-03/report.json";
 import changingFactsSig from "@/eval/results/mem0_comparison/asof-fresh4-2026-12-03/significance.json";
+import embeddedPackage from "@/eval/results/embedded/package_2026-12-03.json";
+import embeddedLocomoOnnx from "@/eval/results/embedded/locomo_dev_onnx.json";
+import embeddedLocomoTorch from "@/eval/results/ranking/locomo_dev_c100.json";
 
 export interface HnswResult {
     impl?: string; n: number; dim: number; data: string; M: number; efConstruction: number; efSearch: number;
@@ -191,4 +194,19 @@ export const changingFacts = {
     // ran unlabelled (run_graphiti.py). Answering calls ("answer") are the same for every system and not counted.
     apiCalls: { mem0: (changing.by_purpose["mem0-store"]?.calls ?? 0) + (changing.by_purpose["mem0-search"]?.calls ?? 0),
                 graphiti: changing.by_purpose["unlabelled"]?.calls ?? 0 },
+};
+
+
+/* Embedded mode (pip install "recallic[local]"): eval/results/embedded. The package measurement, and LoCoMo dev with the
+   ONNX models (no torch) against the same run with torch. */
+type LocomoAbst = { systems: { recallix_ranked: { overall: { "recall@10": number } } };
+    abstention: { adversarial_declined: number; answerable_wrongly_declined: number; n_adversarial: number; n_answerable: number } };
+const locomoLine = (r: LocomoAbst) => ({ recall10: r.systems.recallix_ranked.overall["recall@10"],
+    wronglyDeclined: Math.round(r.abstention.answerable_wrongly_declined * r.abstention.n_answerable), answerable: r.abstention.n_answerable,
+    trickDeclined: Math.round(r.abstention.adversarial_declined * r.abstention.n_adversarial), trick: r.abstention.n_adversarial });
+export const embedded = {
+    pkg: embeddedPackage as { environment_mb: number; models_download_mb: number; first_start_with_downloads_s: number;
+        start_s: number; store_ms_median: number; recall_ms_median: number; answers: Record<string, string | null> },
+    onnx: locomoLine(embeddedLocomoOnnx as unknown as LocomoAbst),
+    torch: locomoLine(embeddedLocomoTorch as unknown as LocomoAbst),
 };

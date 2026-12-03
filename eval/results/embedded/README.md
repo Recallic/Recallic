@@ -1,4 +1,4 @@
-# Embedded mode (prototype, 3 Dec 2026)
+# Embedded mode (3 Dec 2026; released as `recallic[local]`)
 
 `pip install` + `LocalMemory("./data")`: Recallic in the caller's process, with no server, no Docker, no C++ engine
 and, optionally, no torch.
@@ -39,8 +39,14 @@ LocalMemory stored three messages and answered "Where do I live?" Pune, "What am
 "Where do I work?" Zoho (the update), and declined "What is my dentist's name?". Warm recalls 42-71 ms; 4.9 s in
 total including model loading; torch never imported.
 
-## Not done yet
+## Packaged (3 Dec 2026, night): `pip install "recallic[local]"`
 
-Packaging: the server code is not in the `recallic` pip package (which is the SDK). Shipping embedded mode means
-an extra (e.g. `pip install recallic[local]`) carrying the backend, plus downloading the ONNX exports on first use.
-One process per data folder.
+`recallic-engine` 0.1.0 (FSL, built by `packaging/engine/build.py`) carries the pipeline; `recallic[local]` installs it and
+`from recallic import LocalMemory` imports it. On first use the three models download from the Hugging Face Hub, pinned
+to a revision: the embedder and re-ranker as their authors' own ONNX files (checked identical to our exports), the
+reader as our export (`Recallic/roberta-base-squad2-onnx`, same weights, CC BY 4.0).
+
+Installed from PyPI into a fresh Python 3.11 environment on an Apple M-series Mac, no torch (`package_2026-12-03.json`):
+225 MB environment, 690 MB of models downloaded once (first start 29 s), then 0.9 s to start, 5.7 ms median to store a
+message, 23.8 ms median to recall; answers Pune / peanuts / Zoho (after "I joined Zoho") / Kavya / Honda City, and declines
+the dentist question. One process per data folder.
