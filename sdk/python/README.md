@@ -46,8 +46,23 @@ Correcting a memory keeps when it was said; the memory gets a new id (server 0.2
 mem.update(memory_id, "I moved to Mumbai in March.")
 ```
 
+With an LLM: `context()` gives the recalled memories as prompt text, and `answer()` combines your LLM with
+Recallic's own checked answer (it asks your LLM first and uses Recallic's answer when the LLM says it does not know):
+
+```python
+text = mem.context("Where do I live?")          # dated memories, kept even when Recallic is unsure (with a note)
+res = mem.answer("Where do I live?", llm=lambda system, user: my_llm(system, user))
+print(res["answer"], res["source"])             # "llm", "recallic" or "none"
+```
+
+On questions about facts that change over time (a held-out test of 71 questions, gpt-4o-mini), `answer()` got 61 right
+and 2 wrong; Mem0 with the same model 51 / 0, Zep's Graphiti 50 / 3.
+
 ## Changes
 
+* **0.3.5**: `context()` and `answer()` (above); the MCP `recall_memory` tool also shows dated memories when Recallic
+  is unsure, marked as such; `pip install "recallic[local]"` adds `LocalMemory` (Recallic in your own process, no server).
+* **0.3.4**: redirects are never followed (an API key is never sent to another host).
 * **0.3.3**: the MCP server takes `RECALLIC_USER_ID`, so one `service` key can serve many users (one server per user).
 * **0.3.2**: a `recallic` command (what `uvx recallic` runs); the MCP server reports its real version.
 * **0.3.0**: renamed from `recallix` to **`recallic`**: `pip install recallic`, `from recallic import Memory`, `recallic-mcp`.

@@ -8,9 +8,10 @@ Recallic as long-term memory for Pydantic AI agents, as a capability.
     agent.run_sync("Which city did I move to?", deps="alice")
 
 At the start of each run the capability recalls what this user said before that bears on their prompt and puts it in
-front of the model, before the prompt, as data. When nothing answers, it tells the model there is no record (so it
-does not guess). Then it stores the prompt. Storing, searching and declining use Recallic's local models: no LLM calls
-for memory.
+front of the model, before the prompt, as data, each memory dated. When Recallic declines but found memories, they
+come with a note that Recallic is not sure they answer; when it finds nothing, it tells the model there is no record
+(so it does not guess). Then it stores the prompt. Storing, searching and declining use Recallic's local models: no
+LLM calls for memory.
 """
 from __future__ import annotations
 
@@ -31,6 +32,9 @@ from recallic import Memory as RecallicClient
 DECLINE_NOTE = ("None of this user's earlier messages answers their latest message. If it depends on something "
                 "they would have told you before, say you don't have a record of it rather than guess.")
 HEADER = "Things this user told you before (newest facts win; use only what bears on their message):"
+VALIDITY_NOTE = "(Each memory is dated. A fact stays true until a later memory changes it.)"
+NOT_SURE_NOTE = ("Recallic is not sure these answer the message: if none of them does, say you don't have a record "
+                 "of it rather than guess.")
 
 
 @dataclass(repr=False, kw_only=True)
@@ -59,27 +63,35 @@ def _when(ts: Any) -> str:
         return ""
 
 
-def _answered(out: dict) -> bool:
-    return out.get("status") == "CONSISTENT" and bool(out.get("memories"))
-
-
 def _lines(out: dict, limit: int) -> list[str]:
-    lines = []
-    for m in out["memories"][:limit]:
+    """The dated memories (with the validity note, any worked-out result and, on a decline, the "not sure" note)."""
+    memories = (out.get("memories") or [])[:limit]
+    if not memories:
+        return []
+    lines = [VALIDITY_NOTE]
+    for m in memories:
         when = _when(m.get("timestamp"))
         lines.append(f"- {('[' + when + '] ') if when else ''}{m.get('content_resolved') or m.get('content', '')}")
     computed = out.get("computed_answer")
     if computed and computed.get("text"):
         lines.append(f"Worked out from these memories: {computed['text']} "
                      f"({(out.get('receipt') or {}).get('computed', '')}).")
+    if out.get("status") != "CONSISTENT":
+        lines.append(NOT_SURE_NOTE)
     return lines
 
 
 def format_memories(out: dict, limit: int = 5, tell_model_on_decline: bool = True) -> str:
-    """A recall result as text for a model: the memories, newest facts first, or the no-record note."""
-    if not _answered(out):
+    """
+    A recall result as text for a model: the dated memories, or the no-record note when there are none.
+
+    A recall made with keep_on_decline=True brings back memories even when Recallic declines; they are shown, with a
+    note that Recallic is not sure they answer the message.
+    """
+    lines = _lines(out, limit)
+    if not lines:
         return DECLINE_NOTE if tell_model_on_decline else ""
-    return "\n".join([HEADER, *_lines(out, limit)])
+    return "\n".join([HEADER, *lines])
 
 
 def user_from_deps(deps: Any) -> str | None:
@@ -110,10 +122,11 @@ def _client(api_key: str | None, base_url: str, timeout: float) -> RecallicClien
 def recallic_toolset(api_key: str | None = None, *, base_url: str = "http://localhost:8000",
                      user_id: str | None = None, agent_id: str = "pydantic-ai", mode: str | None = None,
                      limit: int = 5, timeout: float = 30.0, client: RecallicClient | None = None,
-                     ) -> FunctionToolset[Any]:
+                     keep_on_decline: bool = True) -> FunctionToolset[Any]:
     """
     A toolset with `recall_memory(query)` and `save_memory(fact)`. The user comes from the run's deps (a string, or
-    `user_id` on the deps), else `user_id`. recall_memory answers "no record" instead of returning near-misses.
+    `user_id` on the deps), else `user_id`. recall_memory answers "no record" when Recallic finds nothing; when it
+    declines but found memories (keep_on_decline), it returns them dated, with a note that Recallic is not sure.
     """
     rc = client or _client(api_key, base_url, timeout)
     toolset: FunctionToolset[Any] = FunctionToolset()
@@ -125,7 +138,8 @@ def recallic_toolset(api_key: str | None = None, *, base_url: str = "http://loca
     def recall_memory(ctx: RunContext[Any], query: str) -> str:
         """Look up what this user told you in earlier conversations. Use for anything about the user's own life,
         plans or preferences."""
-        out = rc.recall(query[:2000], limit=limit, agent_id=agent_id, user_id=_uid(ctx), mode=mode)
+        out = rc.recall(query[:2000], limit=limit, agent_id=agent_id, user_id=_uid(ctx), mode=mode,
+                        keep_on_decline=keep_on_decline)
         return format_memories(out, limit, tell_model_on_decline=True)
 
     @toolset.tool
@@ -153,7 +167,9 @@ class RecallicMemory(AbstractCapability[Any]):
     agent_id: Recallic agent id; each agent reads back what it wrote (and what any agent shared).
     mode: "cautious" | "cautious_lite" | "balanced" | "helpful" (None: the server's recall.mode).
     store_user_messages: store the user's prompt each run, after recalling (so a question never answers itself).
-    tell_model_on_decline: when Recallic has no answering memory, tell the model not to guess about the user's past.
+    tell_model_on_decline: when Recallic finds no memory at all, tell the model not to guess about the user's past.
+    keep_on_decline: when Recallic declines but found memories, still give them to the model (dated, with a note that
+        Recallic is not sure they answer the message). False: a decline gives the no-record note only.
     tools: also give the model `recall_memory` and `save_memory` tools.
     """
 
@@ -165,6 +181,7 @@ class RecallicMemory(AbstractCapability[Any]):
     limit: int = 5
     store_user_messages: bool = True
     tell_model_on_decline: bool = True
+    keep_on_decline: bool = True
     tools: bool = False
     timeout: float = 30.0
     client: RecallicClient | None = field(default=None, repr=False)
@@ -181,10 +198,11 @@ class RecallicMemory(AbstractCapability[Any]):
         if not self.tools:
             return None
         return recallic_toolset(user_id=self.user_id, agent_id=self.agent_id, mode=self.mode, limit=self.limit,
-                                client=self._rc)
+                                client=self._rc, keep_on_decline=self.keep_on_decline)
 
     def _recall_and_store(self, text: str, user: str | None) -> dict:
-        out = self._rc.recall(text[:2000], limit=self.limit, agent_id=self.agent_id, user_id=user, mode=self.mode)
+        out = self._rc.recall(text[:2000], limit=self.limit, agent_id=self.agent_id, user_id=user, mode=self.mode,
+                              keep_on_decline=self.keep_on_decline)
         if self.store_user_messages:  # after recalling: the question must not answer itself
             self._rc.store(text[:20000], agent_id=self.agent_id, user_id=user,
                            metadata={"speaker": "User", "source": "pydantic-ai"})
@@ -196,8 +214,9 @@ class RecallicMemory(AbstractCapability[Any]):
         if ctx.run_step != 1 or not text:  # once per run, on the user's prompt
             return request_context
         out = await asyncio.to_thread(self._recall_and_store, text, self._user(ctx))
-        if _answered(out):
-            ctx.enqueue(RecalledMemoriesPart(content="\n".join(_lines(out, self.limit)), source=UserSource()),
+        lines = _lines(out, self.limit)
+        if lines:
+            ctx.enqueue(RecalledMemoriesPart(content="\n".join(lines), source=UserSource()),
                         placement="before_prompt")
         elif self.tell_model_on_decline:
             ctx.enqueue(NoRecordPart(content=OperatorText(DECLINE_NOTE), source=OperatorSource()))

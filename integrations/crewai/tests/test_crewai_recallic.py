@@ -17,7 +17,7 @@ os.environ.setdefault("OTEL_SDK_DISABLED", "true")
 import pytest  # noqa: E402
 from crewai import Agent, Crew, Task  # noqa: E402
 from crewai.llms.base_llm import BaseLLM  # noqa: E402
-from crewai_recallic import (DECLINE_NOTE, RecallicRecallTool, RecallicSaveTool,  # noqa: E402
+from crewai_recallic import (DECLINE_NOTE, NOT_SURE_NOTE, RecallicRecallTool, RecallicSaveTool,  # noqa: E402
                              recallic_tools)
 
 URL, KEY = os.environ.get("RECALLIC_URL"), os.environ.get("RECALLIC_SERVICE_KEY")
@@ -65,14 +65,16 @@ def test_tools_save_recall_and_decline():
         == "Already remembered."
     assert "Pune" in recall.run(query="Which city did I move to?")
     never = recall.run(query="What is my brother's name?")
-    assert never == DECLINE_NOTE and "don't have a record" in never
+    # a decline that still found memories (keep_on_decline) shows them with the "not sure" note
+    assert never == DECLINE_NOTE or never.endswith(NOT_SURE_NOTE)
+    assert "don't have a record" in never
 
 
 def test_users_are_kept_apart():
     a, b = _user(), _user()
     _tools(a)[1].run(fact="My dog is called Bruno.")
     out = _tools(b)[0].run(query="What is my dog called?")
-    assert "Bruno" not in out and out == DECLINE_NOTE
+    assert "Bruno" not in out and out == DECLINE_NOTE  # b has no memories at all
 
 
 def test_async_run():

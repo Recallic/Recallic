@@ -33,6 +33,8 @@ class ConfigError(RuntimeError):
 @lru_cache(maxsize=1)
 def config():
     path = Path(os.environ.get("RECALLIC_CONFIG") or PROJECT_ROOT / "config.yaml")
+    if not os.environ.get("RECALLIC_CONFIG") and not path.exists() and (Path(__file__).parent / "config.yaml").exists():
+        path = Path(__file__).parent / "config.yaml"  # installed package (recallic-engine): the bundled defaults
     try:
         with open(path) as f:
             return yaml.safe_load(f) or {}
@@ -77,6 +79,11 @@ def storage_path(*parts, is_dir=False):
 # ---------------------------------------------------------------------------
 def engine_url():
     return (os.environ.get("RECALLIC_ENGINE_URL") or get("engine.url") or "").rstrip("/")
+
+
+def engine_mode():
+    """"http" (the C++ engine, default) or "embedded" (in-process index, no engine process, no internal key)."""
+    return (os.environ.get("RECALLIC_ENGINE") or get("engine.mode") or "http").strip().lower()
 
 
 def engine_timeout():

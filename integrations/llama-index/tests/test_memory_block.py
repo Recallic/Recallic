@@ -11,7 +11,7 @@ import pytest
 from llama_index.core.base.llms.types import ChatMessage, CompletionResponse, LLMMetadata
 from llama_index.core.llms.custom import CustomLLM
 from llama_index.core.memory import Memory
-from llama_index.memory.recallic import RecallicMemoryBlock
+from llama_index.memory.recallic import NOT_SURE_NOTE, RecallicMemoryBlock
 
 URL, KEY = os.environ.get("RECALLIC_URL"), os.environ.get("RECALLIC_SERVICE_KEY")
 pytestmark = pytest.mark.skipif(not (URL and KEY), reason="needs RECALLIC_URL and RECALLIC_SERVICE_KEY")
@@ -44,7 +44,9 @@ def test_recalls_across_sessions_and_declines_honestly():
     found, never = asyncio.run(run())
     assert "Pune" in _system_text(found)
     text = _system_text(never)
-    assert "don't have a record" in text and "Pune" not in text
+    assert "don't have a record" in text
+    # a decline that still found memories (keep_on_decline) shows them with the "not sure" note
+    assert "Pune" not in text or NOT_SURE_NOTE in text
 
 
 def test_the_question_is_not_recalled_as_its_own_answer():

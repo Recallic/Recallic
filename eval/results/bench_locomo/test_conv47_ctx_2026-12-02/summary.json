@@ -3,74 +3,74 @@
  "conversations": [
   "conv-47"
  ],
- "complete": false,
- "stopped_because": "daily limit reached (generativelanguage.googleapis.com: GenerateRequestsPerDayPerProjectPerModel-FreeTier); rerun after it resets to continue",
+ "complete": true,
+ "stopped_because": null,
  "questions_per_conversation": {
-  "conv-47": 118
+  "conv-47": 190
  },
  "answer_writer": "gemini-3.5-flash-lite",
- "grader": null,
- "graded": false,
- "grader_spend_usd_estimate_this_run": 0.0,
+ "grader": "gpt-4o-mini",
+ "graded": true,
+ "grader_spend_usd_estimate_this_run": 0.0035,
  "retrieved_per_question": 10,
  "systems": {
   "recallic": {
-   "answerable_accuracy_lenient": null,
-   "answerable_accuracy_strict": null,
-   "answerable_token_f1": 0.4668,
-   "answerable_declined": 0.0932,
-   "trick_questions_declined": null,
+   "answerable_accuracy_lenient": 0.6,
+   "answerable_accuracy_strict": 0.4333,
+   "answerable_token_f1": 0.5014,
+   "answerable_declined": 0.0867,
+   "trick_questions_declined": 0.35,
    "mean_context_tokens": 0.0,
    "by_category_strict": {
-    "1": null,
-    "2": null,
-    "3": null,
-    "4": null
+    "1": 0.15,
+    "2": 0.4706,
+    "3": 0.0,
+    "4": 0.5542
    }
   },
   "recallic+llm": {
-   "answerable_accuracy_lenient": null,
-   "answerable_accuracy_strict": null,
-   "answerable_token_f1": 0.5601,
-   "answerable_declined": 0.2627,
-   "trick_questions_declined": null,
-   "mean_context_tokens": 1111.0847,
+   "answerable_accuracy_lenient": 0.7333,
+   "answerable_accuracy_strict": 0.6067,
+   "answerable_token_f1": 0.6158,
+   "answerable_declined": 0.2267,
+   "trick_questions_declined": 0.9,
+   "mean_context_tokens": 1048.8526,
    "by_category_strict": {
-    "1": null,
-    "2": null,
-    "3": null,
-    "4": null
+    "1": 0.55,
+    "2": 0.5294,
+    "3": 0.1538,
+    "4": 0.7229
    }
   },
   "bm25+llm": {
-   "answerable_accuracy_lenient": null,
-   "answerable_accuracy_strict": null,
-   "answerable_token_f1": 0.3725,
-   "answerable_declined": 0.5085,
-   "trick_questions_declined": null,
-   "mean_context_tokens": 643.4153,
+   "answerable_accuracy_lenient": 0.5,
+   "answerable_accuracy_strict": 0.42,
+   "answerable_token_f1": 0.4419,
+   "answerable_declined": 0.44,
+   "trick_questions_declined": 0.9,
+   "mean_context_tokens": 645.0789,
    "by_category_strict": {
-    "1": null,
-    "2": null,
-    "3": null,
-    "4": null
+    "1": 0.15,
+    "2": 0.3235,
+    "3": 0.1538,
+    "4": 0.5663
    }
   },
   "full+llm": {
-   "answerable_accuracy_lenient": null,
-   "answerable_accuracy_strict": null,
-   "answerable_token_f1": 0.5846,
-   "answerable_declined": 0.1017,
-   "trick_questions_declined": null,
-   "mean_context_tokens": 35421.1525,
+   "answerable_accuracy_lenient": 0.7867,
+   "answerable_accuracy_strict": 0.6067,
+   "answerable_token_f1": 0.651,
+   "answerable_declined": 0.08,
+   "trick_questions_declined": 0.725,
+   "mean_context_tokens": 35422.0053,
    "by_category_strict": {
-    "1": null,
-    "2": null,
-    "3": null,
-    "4": null
+    "1": 0.5,
+    "2": 0.2353,
+    "3": 0.4615,
+    "4": 0.8072
    }
   }
  },
- "n_answerable": 118,
- "n_trick": 0
+ "n_answerable": 150,
+ "n_trick": 40
 }

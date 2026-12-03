@@ -1,0 +1,918 @@
+{
+ "s0-1|0": {
+  "memories": [
+   "User has been living in Lisbon since last August. (valid from 2023-08-01 to present)",
+   "User finally moved up to Porto, where the rent is way cheaper and they are right by the river. (valid from 2023-02-18 to 2023-08-01)"
+  ],
+  "ms": 438.6,
+  "store_ms": [
+   9916.8,
+   4309.2,
+   10321.7
+  ],
+  "store_errors": 0
+ },
+ "s0-2|0": {
+  "memories": [
+   "User joined Anytime Fitness for 24/7 access, which is beneficial for night owls. (valid from 2021-05-29 to present)",
+   "User cancelled their PureGym membership because the place is always packed after 5. (valid from 2021-05-17 to 2021-05-29)",
+   "User signed up for PureGym near work for \u00a324 a month. (valid from 2019-09-03 to 2021-05-17)"
+  ],
+  "ms": 286.8,
+  "store_ms": [
+   9875.6,
+   8565.9,
+   10394.4,
+   4433.2
+  ],
+  "store_errors": 0
+ },
+ "s0-2|1": {
+  "memories": [
+   "User signed up for PureGym near work for \u00a324 a month. (valid from 2019-09-03 to 2021-05-17)",
+   "User joined Anytime Fitness for 24/7 access, which is beneficial for night owls. (valid from 2021-05-29 to present)",
+   "User cancelled their PureGym membership because the place is always packed after 5. (valid from 2021-05-17 to 2021-05-29)"
+  ],
+  "ms": 282.5,
+  "store_ms": null,
+  "store_errors": 0
+ },
+ "s0-0|0": {
+  "memories": [
+   "User started working at Shopify. (valid from 2019-04-12 to 2022-01-20)",
+   "User is in Toronto for work. (valid from 2019-04-12 to present)",
+   "User is moving to the Dublin office in March. (valid from 2022-01-20 to present)",
+   "4 overripe bananas are used in banana bread. (valid from 2020-06-02 to present)",
+   "User's last day at Shopify is Friday. (valid from 2022-01-20 to present)"
+  ],
+  "ms": 274.9,
+  "store_ms": [
+   11368.2,
+   9462.7,
+   13741.5
+  ],
+  "store_errors": 0
+ },
+ "s0-0|1": {
+  "memories": [
+   "User accepted the offer from Stripe. (valid from 2022-01-20 to present)",
+   "User is in Toronto for work. (valid from 2019-04-12 to present)",
+   "User started working at Shopify. (valid from 2019-04-12 to 2022-01-20)",
+   "User's last day at Shopify is Friday. (valid from 2022-01-20 to present)",
+   "User is moving to the Dublin office in March. (valid from 2022-01-20 to present)"
+  ],
+  "ms": 281.8,
+  "store_ms": null,
+  "store_errors": 0
+ },
+ "s0-3|0": {
+  "memories": [
+   "User picked up a Kia Niro hybrid (valid from 2022-08-14 to present)",
+   "User's 2012 Honda Civic has passed its inspection with 180k miles and is still functioning well. (valid from 2018-10-22 to 2022-08-14)",
+   "User sold the Honda Civic to a college kid for 4 grand (valid from 2022-08-14 to present)"
+  ],
+  "ms": 256.1,
+  "store_ms": [
+   9894.8,
+   10862.9,
+   14703.1
+  ],
+  "store_errors": 0
+ },
+ "s0-5|0": {
+  "memories": [
+   "User switched from Pixel 4a to iPhone 14 after the screen cracked for the second time. (valid from 2023-01-27 to present)",
+   "User switched to iPhone 14 and is still learning where everything is. (valid from 2023-01-27 to present)",
+   "User has the pixel 4a, and the camera is as good as phones twice the price. (valid from 2020-10-10 to 2023-01-27)"
+  ],
+  "ms": 274.2,
+  "store_ms": [
+   6504.8,
+   4498.8,
+   12009.3
+  ],
+  "store_errors": 0
+ },
+ "s0-5|1": {
+  "memories": [
+   "User switched from Pixel 4a to iPhone 14 after the screen cracked for the second time. (valid from 2023-01-27 to present)",
+   "User has the pixel 4a, and the camera is as good as phones twice the price. (valid from 2020-10-10 to 2023-01-27)",
+   "User switched to iPhone 14 and is still learning where everything is. (valid from 2023-01-27 to present)"
+  ],
+  "ms": 284.7,
+  "store_ms": null,
+  "store_errors": 0
+ },
+ "s0-7|0": {
+  "memories": [
+   "User switched to Dr. Priya Raman for therapy due to insurance issues. (valid from 2022-09-12 to 2023-10-05)",
+   "Dr. Ingrid Solberg does CBT with User (valid from 2023-10-05 to present)",
+   "User had a session with Dr. Ingrid Solberg (valid from 2023-10-05 to present)"
+  ],
+  "ms": 310.6,
+  "store_ms": [
+   7388.7,
+   10544.4,
+   4401.6
+  ],
+  "store_errors": 0
+ },
+ "s0-7|1": {
+  "memories": [
+   "User switched to Dr. Priya Raman for therapy due to insurance issues. (valid from 2022-09-12 to 2023-10-05)",
+   "Dr. Ingrid Solberg does CBT with User (valid from 2023-10-05 to present)",
+   "User had a session with Dr. Ingrid Solberg (valid from 2023-10-05 to present)"
+  ],
+  "ms": 266.8,
+  "store_ms": null,
+  "store_errors": 0
+ },
+ "s0-4|0": {
+  "memories": [
+   "User and Mateo broke up, and it was mutual. (valid from 2020-01-11 to present)",
+   "User has been seeing Kenji for a couple of months and he spoils User with food. (valid from 2021-06-03 to present)",
+   "User and Mateo are going to Valencia for a week this summer. (valid from 2019-04-30 to 2020-01-11)"
+  ],
+  "ms": 268.3,
+  "store_ms": [
+   10587.2,
+   8349.4,
+   4386.6,
+   10290.4
+  ],
+  "store_errors": 0
+ },
+ "s0-4|1": {
+  "memories": [
+   "User and Mateo broke up, and it was mutual. (valid from 2020-01-11 to present)",
+   "User has been seeing Kenji for a couple of months and he spoils User with food. (valid from 2021-06-03 to present)"
+  ],
+  "ms": 268.4,
+  "store_ms": null,
+  "store_errors": 0
+ },
+ "s0-6|0": {
+  "memories": [
+   "The landlord of the new place in Walthamstow is Mr. Haddad. (valid from 2022-03-15 to present)",
+   "Mr. Haddad seems way more responsive than the previous landlord. (valid from 2022-03-15 to present)",
+   "User is moving to a new place in Walthamstow. (valid from 2022-03-15 to present)",
+   "User is moving out of the Peckham flat at the end of the month. (valid from 2022-03-15 to present)",
+   "Mrs. Okafor fixed the boiler for User after 3 weeks, which involved sending about 12 emails. (valid from 2020-12-02 to present)"
+  ],
+  "ms": 391.5,
+  "store_ms": [
+   6444.1,
+   16012.6,
+   4183.5
+  ],
+  "store_errors": 0
+ },
+ "s0-11|0": {
+  "memories": [
+   "User started at Zalando as a junior data analyst. (valid from 2020-02-03 to 2023-04-01)",
+   "User is officially recognized as a senior data scientist now after skipping the regular data scientist level. (valid from 2023-04-01 to present)"
+  ],
+  "ms": 254.8,
+  "store_ms": [
+   5712.8,
+   4350.1,
+   8067.5
+  ],
+  "store_errors": 0
+ },
+ "s0-10|0": {
+  "memories": [
+   "User opened a monzo account (valid from 2018-06-14 to 2021-09-01)",
+   "User closed their Monzo account yesterday. (valid from 2021-09-01 to present)",
+   "User moved all their money over to Revolut because the currency exchange is better for travel. (valid from 2021-09-01 to present)"
+  ],
+  "ms": 267.4,
+  "store_ms": [
+   6042.7,
+   11527.5,
+   4537.5
+  ],
+  "store_errors": 0
+ },
+ "s0-8|0": {
+  "memories": [
+   "User's new manager Fatima Zahra is much better than the last manager. (valid from 2021-11-08 to 2023-07-14)",
+   "User will be reporting to Tomasz Nowak from Monday after Fatima Zahra moves to the platform org. (valid from 2023-07-14 to present)"
+  ],
+  "ms": 274.8,
+  "store_ms": [
+   6688.2,
+   13241.0,
+   4585.2
+  ],
+  "store_errors": 0
+ },
+ "s0-8|1": {
+  "memories": [
+   "User will be reporting to Tomasz Nowak from Monday after Fatima Zahra moves to the platform org. (valid from 2023-07-14 to present)",
+   "User's new manager Fatima Zahra is much better than the last manager. (valid from 2021-11-08 to 2023-07-14)",
+   "Fatima Zahra blocks off time for 1:1s with the User. (valid from 2021-11-08 to present)"
+  ],
+  "ms": 281.2,
+  "store_ms": null,
+  "store_errors": 0
+ },
+ "s0-9|0": {
+  "memories": [
+   "User has returned to eating everything after being off the pescatarian diet since around Christmas. (valid from 2023-02-02 to present)",
+   "User is adding fish back into their diet after having low iron levels, indicating a change to a pescatarian diet. (valid from 2020-05-21 to present)",
+   "User has gone vegetarian for 10 days (valid from 2018-01-10 to 2020-05-21)"
+  ],
+  "ms": 269.9,
+  "store_ms": [
+   6113.3,
+   8729.9,
+   8460.1,
+   8094.5
+  ],
+  "store_errors": 0
+ },
+ "s0-9|1": {
+  "memories": [
+   "User has returned to eating everything after being off the pescatarian diet since around Christmas. (valid from 2023-02-02 to present)",
+   "User is adding fish back into their diet after having low iron levels, indicating a change to a pescatarian diet. (valid from 2020-05-21 to present)",
+   "User has gone vegetarian for 10 days (valid from 2018-01-10 to 2020-05-21)"
+  ],
+  "ms": 391.1,
+  "store_ms": null,
+  "store_errors": 0
+ },
+ "s0-13|0": {
+  "memories": [
+   "User is enrolled in Mechanical Engineering at TU Delft. (valid from 2017-09-08 to 2018-07-02)",
+   "User switches from Mechanical Engineering to Industrial Design Engineering at Delft (valid from 2018-07-02 to present)"
+  ],
+  "ms": 279.9,
+  "store_ms": [
+   9471.0,
+   10410.5,
+   4590.7
+  ],
+  "store_errors": 0
+ },
+ "s0-12|0": {
+  "memories": [
+   "User is paying for Netflix due to the Kdramas. (valid from 2019-01-18 to 2021-11-25)",
+   "User canceled Netflix and switched to Disney+ for Marvel content during nephew's visits. (valid from 2021-11-25 to present)"
+  ],
+  "ms": 271.9,
+  "store_ms": [
+   8604.0,
+   13174.5,
+   4122.5
+  ],
+  "store_errors": 0
+ },
+ "s0-14|0": {
+  "memories": [
+   "User completed the Berlin marathon in 3:41. (valid from 2022-09-25 to present)",
+   "User hired running coach Kwame Mensah to get ready for the Berlin marathon in September (valid from 2022-03-14 to 2022-12-05)",
+   "Kwame Mensah moved to Accra, so User is now working with Sofia Lindqvist for the London marathon next year, as she is focused on strength work. (valid from 2022-12-05 to present)",
+   "Kwame's plan helped User achieve their marathon goal. (valid from 2022-09-25 to present)"
+  ],
+  "ms": 287.6,
+  "store_ms": [
+   8510.6,
+   11836.6,
+   11207.1,
+   4496.1
+  ],
+  "store_errors": 0
+ },
+ "s0-15|0": {
+  "memories": [
+   "User is learning Japanese on Duolingo with a streak of 100 days. (valid from 2019-05-20 to present)",
+   "User has a streak of 100 days on Duolingo for learning Japanese. (valid from 2019-05-20 to present)",
+   "User's understanding of Hiragana is finally clicking after 100 days on Duolingo. (valid from 2019-05-20 to present)",
+   "User is doing Korean now because their boyfriend's family is from Busan. (valid from 2021-02-14 to present)"
+  ],
+  "ms": 274.0,
+  "store_ms": [
+   9149.6,
+   8522.4,
+   9901.9
+  ],
+  "store_errors": 0
+ },
+ "s0-15|1": {
+  "memories": [
+   "User is doing Korean now because their boyfriend's family is from Busan. (valid from 2021-02-14 to present)",
+   "User's understanding of Hiragana is finally clicking after 100 days on Duolingo. (valid from 2019-05-20 to present)",
+   "User is learning Japanese on Duolingo with a streak of 100 days. (valid from 2019-05-20 to present)",
+   "User has a streak of 100 days on Duolingo for learning Japanese. (valid from 2019-05-20 to present)"
+  ],
+  "ms": 289.2,
+  "store_ms": null,
+  "store_errors": 0
+ },
+ "s0-17|0": {
+  "memories": [
+   "User lives in Berlin. (valid from 2018-07-07 to 2024-01-08)",
+   "User moved to Munich for a new job and finds it cleaner than Berlin. (valid from 2024-01-08 to present)",
+   "User misses Berlin's chaos after moving to Munich. (valid from 2024-01-08 to present)"
+  ],
+  "ms": 267.9,
+  "store_ms": [
+   7764.6,
+   4228.1,
+   10781.6
+  ],
+  "store_errors": 0
+ },
+ "s0-16|0": {
+  "memories": [
+   "User is at Thoughtworks now. (valid from 2022-06-20 to present)",
+   "User switched to Wipro for a better package in Bangalore. (valid from 2019-10-15 to 2022-06-20)",
+   "User left Wipro. (valid from 2022-06-20 to 2022-05-20)",
+   "User joined Infosys in Bangalore. (valid from 2017-08-01 to 2022-06-20)",
+   "User joined Infosys as a systems engineer. (valid from 2017-08-01 to 2022-06-20)"
+  ],
+  "ms": 264.4,
+  "store_ms": [
+   10194.2,
+   10406.8,
+   4712.7,
+   11225.3
+  ],
+  "store_errors": 0
+ },
+ "s0-18|0": {
+  "memories": [
+   "User got a MacBook Air M2 through the work refresh, which is silent and has a battery that lasts all day. (valid from 2023-03-30 to present)",
+   "User's brother says the old Dell is still overheating (valid from 2024-05-12 to present)",
+   "User's Dell XPS 13 keeps overheating when running docker. (valid from 2021-02-11 to 2024-05-12)",
+   "User is passing the XPS down to their little brother for school. (valid from 2023-03-30 to present)",
+   "User is passing the XPS down to their little brother for school. (valid from 2023-03-30 to present)"
+  ],
+  "ms": 269.2,
+  "store_ms": [
+   6124.2,
+   14459.5,
+   10230.6
+  ],
+  "store_errors": 0
+ },
+ "s0-19|0": {
+  "memories": [
+   "User had a trek bike that was stolen outside the station even though it was secured with a d-lock. (valid from 2022-10-18 to present)",
+   "User bought a trek fx3 for commuting, so much better than the tube. (valid from 2019-04-02 to present)",
+   "User owns a brompton so they can fold it and bring it inside the office. (valid from 2022-11-05 to present)",
+   "User is seeking advice on how to patch an inner tube. (valid from 2023-06-14 to present)"
+  ],
+  "ms": 282.2,
+  "store_ms": [
+   7036.5,
+   10263.2,
+   10181.3,
+   7784.0
+  ],
+  "store_errors": 0
+ },
+ "s0-20|0": {
+  "memories": [
+   "User's car insurance with Allianz renews in November. (valid from 2021-09-20 to 2021-11-02)",
+   "User switched the car insurance to HUK-Coburg and saved almost 300 euros a year. (valid from 2021-11-02 to present)"
+  ],
+  "ms": 275.0,
+  "store_ms": [
+   5830.4,
+   12208.8,
+   7624.0
+  ],
+  "store_errors": 0
+ },
+ "s0-21|0": {
+  "memories": [
+   "User met Dr. Luis Alvarez today as their new GP. (valid from 2022-07-19 to present)",
+   "User has been treated by Dr. Mwangi as their GP for 10 years, and Dr. Mwangi is retiring next month. (valid from 2022-05-03 to 2022-06-03)"
+  ],
+  "ms": 255.9,
+  "store_ms": [
+   6438.5,
+   10700.4,
+   4476.9
+  ],
+  "store_errors": 0
+ },
+ "s0-22|0": {
+  "memories": [
+   "User is drumming for a new band called Velvet Monsoon now, way more psych rock vibes. (valid from 2021-08-27 to present)",
+   "User has a gig with The Paper Lanterns on Saturday, playing drums (valid from 2018-11-09 to 2021-04-03)",
+   "User quit The Paper Lanterns due to creative differences, referring to the singer as a nightmare. (valid from 2021-04-03 to 2021-08-27)"
+  ],
+  "ms": 260.3,
+  "store_ms": [
+   6998.3,
+   9077.1,
+   10900.0,
+   4438.0
+  ],
+  "store_errors": 0
+ },
+ "s0-23|0": {
+  "memories": [
+   "User moved to Apple Music since it's bundled in Apple One (valid from 2024-03-06 to present)",
+   "User dropped Spotify (valid from 2024-03-06 to present)",
+   "User listened to 60,000 minutes on Spotify this year. (valid from 2020-12-02 to 2024-03-06)"
+  ],
+  "ms": 269.5,
+  "store_ms": [
+   7035.5,
+   7873.4,
+   13475.3
+  ],
+  "store_errors": 0
+ },
+ "s0-24|0": {
+  "memories": [
+   "User's girlfriend is Aisha (valid from 2019-06-21 to 2022-02-08)",
+   "User is taking Lena to the ramen place for their 6 month anniversary. (valid from 2023-09-15 to present)",
+   "Aisha is making biryani tonight (valid from 2019-06-21 to present)",
+   "User and Aisha are no longer together after being in a relationship for 4 years. (valid from 2022-02-08 to 2023-09-15)"
+  ],
+  "ms": 271.8,
+  "store_ms": [
+   7636.2,
+   8617.8,
+   4654.8,
+   14254.3
+  ],
+  "store_errors": 0
+ },
+ "s0-25|0": {
+  "memories": [
+   "User is on the payments team at Nubank (valid from 2021-03-12 to 2023-05-26)",
+   "User finally got the internal transfer to the fraud detection team, which they've wanted for a year. (valid from 2023-05-26 to 2024-08-09)",
+   "User is mostly working on PIX integrations (valid from 2021-03-12 to 2024-08-09)",
+   "User was invited to an offsite event by old payments teammates. (valid from 2024-08-09 to present)"
+  ],
+  "ms": 291.8,
+  "store_ms": [
+   6788.4,
+   10758.3,
+   8592.7
+  ],
+  "store_errors": 0
+ },
+ "s0-29|0": {
+  "memories": [
+   "User has been with Nubank since 2018. (valid from 2018-01-01 to present)"
+  ],
+  "ms": 256.0,
+  "store_ms": [
+   8089.9,
+   4152.1
+  ],
+  "store_errors": 0
+ },
+ "s0-27|0": {
+  "memories": [
+   "User switched to jio for better signal coverage (valid from 2023-08-17 to present)",
+   "User experiences poor signal strength with vodafone. (valid from 2019-12-04 to 2023-08-17)"
+  ],
+  "ms": 278.3,
+  "store_ms": [
+   9183.8,
+   10205.5,
+   4368.5
+  ],
+  "store_errors": 0
+ },
+ "s0-26|0": {
+  "memories": [
+   "User participates in Sunday long runs along the water of Leith organized by Leith Runners. (valid from 2023-02-19 to present)",
+   "User joined Leith Runners. (valid from 2023-02-19 to present)",
+   "User participated in intervals training with Hackney Harriers that was exhausting. (valid from 2020-08-11 to 2023-02-19)",
+   "User is moving up to Edinburgh in the new year (valid from 2022-11-30 to present)"
+  ],
+  "ms": 269.6,
+  "store_ms": [
+   5947.1,
+   8389.9,
+   11604.6,
+   4580.9
+  ],
+  "store_errors": 0
+ },
+ "s0-26|1": {
+  "memories": [
+   "User is moving up to Edinburgh in the new year (valid from 2022-11-30 to present)",
+   "User participated in intervals training with Hackney Harriers that was exhausting. (valid from 2020-08-11 to 2023-02-19)",
+   "User participates in Sunday long runs along the water of Leith organized by Leith Runners. (valid from 2023-02-19 to present)"
+  ],
+  "ms": 303.8,
+  "store_ms": null,
+  "store_errors": 0
+ },
+ "s0-28|0": {
+  "memories": [
+   "User adopted Pepper from the shelter (valid from 2019-05-11 to present)"
+  ],
+  "ms": 260.5,
+  "store_ms": [
+   7334.9,
+   10281.4,
+   4516.9
+  ],
+  "store_errors": 0
+ },
+ "s0-28|1": {
+  "memories": [
+   "User is planning a 3-day itinerary in Kyoto. (valid from 2022-10-04 to present)",
+   "User adopted Pepper from the shelter (valid from 2019-05-11 to present)"
+  ],
+  "ms": 249.5,
+  "store_ms": null,
+  "store_errors": 0
+ },
+ "s0-31|0": {
+  "memories": [
+   "User visited Dr. Hiroshi Tanaka for dental care and needs a filling. (valid from 2021-04-19 to present)"
+  ],
+  "ms": 328.2,
+  "store_ms": [
+   6196.9,
+   4609.9
+  ],
+  "store_errors": 0
+ },
+ "s0-30|0": {
+  "memories": [
+   "User started learning Portuguese with a tutor in S\u00e3o Paulo over Zoom. (valid from 2020-09-01 to present)"
+  ],
+  "ms": 262.5,
+  "store_ms": [
+   6717.3,
+   4608.4,
+   4387.7
+  ],
+  "store_errors": 0
+ },
+ "s0-33|0": {
+  "memories": [
+   "User has been a fan of supercl\u00e1sico since birth. (valid from 2018-10-25 to present)"
+  ],
+  "ms": 278.6,
+  "store_ms": [
+   7054.0,
+   4279.9
+  ],
+  "store_errors": 0
+ },
+ "s0-34|0": {
+  "memories": [
+   "User has been employed at Siemens Healthineers since 2021, working on MRI software. (valid from 2022-01-17 to present)"
+  ],
+  "ms": 276.4,
+  "store_ms": [
+   9591.4,
+   4494.8,
+   4265.1
+  ],
+  "store_errors": 0
+ },
+ "s0-36|0": {
+  "memories": [
+   "User had therapy with dr elena petrova, which was rough but useful. (valid from 2022-08-24 to present)",
+   "User suggests a 20-minute yoga routine. (valid from 2025-03-01 to present)"
+  ],
+  "ms": 279.0,
+  "store_ms": [
+   6039.4,
+   7609.8
+  ],
+  "store_errors": 0
+ },
+ "s0-32|0": {
+  "memories": [
+   "User test drove a Hyundai Ioniq 5 for fun, which is way out of budget. (valid from 2023-09-16 to present)",
+   "User bought a used 2016 Toyota Corolla with 60k km, describing it as reliable but nothing fancy. (valid from 2020-07-08 to present)"
+  ],
+  "ms": 267.5,
+  "store_ms": [
+   6598.9,
+   10430.1,
+   9967.2,
+   8067.7
+  ],
+  "store_errors": 0
+ },
+ "s0-35|0": {
+  "memories": [
+   "User has moved into a flat in Kilimani. (valid from 2021-03-28 to present)",
+   "The user's cousin has relocated to Mombasa for work. (valid from 2022-11-02 to present)"
+  ],
+  "ms": 266.8,
+  "store_ms": [
+   9928.2,
+   10391.4,
+   9371.7
+  ],
+  "store_errors": 0
+ },
+ "s0-37|0": {
+  "memories": [
+   "User's flatmate tried climbing once and now he only goes to the Kletterzentrum. (valid from 2023-05-12 to present)",
+   "User has a yearly pass at Boulderwelt M\u00fcnchen Ost (valid from 2023-01-09 to present)",
+   "User visits Boulderwelt M\u00fcnchen Ost three times a week (valid from 2023-01-09 to present)"
+  ],
+  "ms": 295.4,
+  "store_ms": [
+   7403.3,
+   11216.0,
+   4332.8
+  ],
+  "store_errors": 0
+ },
+ "s0-38|0": {
+  "memories": [
+   "User picked up a Specialized Allez for road riding, marking their first proper road bike. (valid from 2019-03-17 to present)",
+   "A 50km ride roughly burns a certain number of calories. (valid from 2021-07-22 to present)",
+   "User is planning a sportive in Girona next spring. (valid from 2025-11-04 to present)"
+  ],
+  "ms": 297.4,
+  "store_ms": [
+   6653.9,
+   7785.5,
+   7771.4
+  ],
+  "store_errors": 0
+ },
+ "s0-40|0": {
+  "memories": [
+   "User's sister just got a job at Unilever in their marketing team (valid from 2022-05-14 to present)"
+  ],
+  "ms": 270.4,
+  "store_ms": [
+   8846.5,
+   4219.1
+  ],
+  "store_errors": 0
+ },
+ "s0-39|0": {
+  "memories": [
+   "User went fully vegan in January, feeling great two months into the change. (valid from 2018-01-01 to present)",
+   "User's partner is doing keto now, which makes cooking dinner together interesting. (valid from 2021-02-20 to present)"
+  ],
+  "ms": 263.4,
+  "store_ms": [
+   6049.9,
+   7573.2,
+   4260.8
+  ],
+  "store_errors": 0
+ },
+ "s0-41|0": {
+  "memories": [
+   "User is apartment hunting in Leslieville. (valid from 2022-09-06 to present)",
+   "User moved to Toronto last week. (valid from 2022-09-06 to present)"
+  ],
+  "ms": 255.0,
+  "store_ms": [
+   7340.4,
+   7831.8
+  ],
+  "store_errors": 0
+ },
+ "s0-42|0": {
+  "memories": [],
+  "ms": 305.4,
+  "store_ms": [
+   6123.5,
+   4275.3,
+   4605.0
+  ],
+  "store_errors": 0
+ },
+ "s0-44|0": {
+  "memories": [
+   "Ola keeps telling the User to see her therapist Dr. Marguerite Lefebvre. (valid from 2023-03-07 to present)"
+  ],
+  "ms": 256.0,
+  "store_ms": [
+   9104.2,
+   4620.3
+  ],
+  "store_errors": 0
+ },
+ "s0-45|0": {
+  "memories": [
+   "User wants a black cat and will call it something ridiculous (valid from 2022-10-31 to present)"
+  ],
+  "ms": 255.5,
+  "store_ms": [
+   5738.0,
+   4571.7
+  ],
+  "store_errors": 0
+ },
+ "s0-43|0": {
+  "memories": [
+   "User decided to hold off on getting a car and is sticking with the tram due to high prices (valid from 2024-06-02 to present)",
+   "User is torn between getting a Polestar 2. (valid from 2024-04-18 to 2024-06-02)",
+   "User is thinking about finally getting a Tesla Model 3. (valid from 2024-04-18 to 2024-06-02)"
+  ],
+  "ms": 257.7,
+  "store_ms": [
+   7649.3,
+   8474.1,
+   8134.5
+  ],
+  "store_errors": 0
+ },
+ "s0-46|0": {
+  "memories": [
+   "User works in Canary Wharf (valid from 2023-01-16 to present)",
+   "User joined Barclays as a risk analyst (valid from 2023-01-16 to present)"
+  ],
+  "ms": 277.7,
+  "store_ms": [
+   7239.9,
+   4490.8
+  ],
+  "store_errors": 0
+ },
+ "s0-47|0": {
+  "memories": [
+   "Tomas pays for Hulu (valid from 2023-07-21 to present)"
+  ],
+  "ms": 327.6,
+  "store_ms": [
+   9487.9,
+   4892.8
+  ],
+  "store_errors": 0
+ },
+ "s0-48|0": {
+  "memories": [
+   "User started Italian classes last month (valid from 2023-02-12 to present)"
+  ],
+  "ms": 268.2,
+  "store_ms": [
+   7369.0,
+   4324.8
+  ],
+  "store_errors": 0
+ },
+ "s0-49|0": {
+  "memories": [
+   "User has an ongoing issue with the landlord regarding mould in the bathroom that has not been fixed for 2 months. (valid from 2021-12-10 to 2022-01-05)"
+  ],
+  "ms": 372.2,
+  "store_ms": [
+   5815.6,
+   4386.7,
+   8703.5
+  ],
+  "store_errors": 0
+ },
+ "s0-51|0": {
+  "memories": [
+   "Luna is obsessed with Max, a golden dog. (valid from 2021-09-01 to present)",
+   "User's dog Luna, a husky, is shedding everywhere. (valid from 2020-04-15 to present)"
+  ],
+  "ms": 283.4,
+  "store_ms": [
+   5644.4,
+   10877.8,
+   4378.9
+  ],
+  "store_errors": 0
+ },
+ "s0-51|1": {
+  "memories": [
+   "Luna is obsessed with Max, a golden dog. (valid from 2021-09-01 to present)",
+   "User's dog Luna, a husky, is shedding everywhere. (valid from 2020-04-15 to present)"
+  ],
+  "ms": 268.7,
+  "store_ms": null,
+  "store_errors": 0
+ },
+ "s0-52|0": {
+  "memories": [
+   "Headingley is lively in Leeds (valid from 2019-10-02 to present)",
+   "User finds living in Leeds great (valid from 2019-10-02 to present)",
+   "Callum moved to Manchester for his PhD. (valid from 2021-09-20 to present)"
+  ],
+  "ms": 406.6,
+  "store_ms": [
+   6804.5,
+   9681.3,
+   4346.6
+  ],
+  "store_errors": 0
+ },
+ "s0-50|0": {
+  "memories": [
+   "Wei Jie just started working at Shopee. (valid from 2022-03-04 to present)",
+   "User is a product designer at Grab. (valid from 2020-01-01 to present)"
+  ],
+  "ms": 257.2,
+  "store_ms": [
+   7479.8,
+   12189.7,
+   12845.0
+  ],
+  "store_errors": 0
+ },
+ "s0-54|0": {
+  "memories": [
+   "User's wife has Dr. Brennan as her GP at a different practice. (valid from 2023-02-14 to present)",
+   "User saw Dr. Kofi Osei about their knee and received a referral to physiotherapy. (valid from 2023-02-13 to present)"
+  ],
+  "ms": 280.2,
+  "store_ms": [
+   6795.0,
+   10124.4
+  ],
+  "store_errors": 0
+ },
+ "s0-53|0": {
+  "memories": [
+   "Dad purchased a BMW X5 during a midlife crisis. (valid from 2022-06-17 to present)",
+   "User's Mazda 3 needs new tyres (valid from 2022-02-08 to present)",
+   "Mum is not happy about the BMW X5 purchase. (valid from 2022-06-17 to present)"
+  ],
+  "ms": 254.7,
+  "store_ms": [
+   7169.1,
+   15309.2,
+   4551.4
+  ],
+  "store_errors": 0
+ },
+ "s0-56|0": {
+  "memories": [
+   "Rania is learning Arabic for her trip to Amman. (valid from 2023-10-05 to present)",
+   "User is grinding Mandarin tones every morning before work. (valid from 2023-10-05 to present)"
+  ],
+  "ms": 284.2,
+  "store_ms": [
+   11308.7,
+   4926.9
+  ],
+  "store_errors": 0
+ },
+ "s0-55|0": {
+  "memories": [
+   "User's boyfriend supports Corinthians, making matchdays tense in their house. (valid from 2022-08-14 to present)",
+   "User supports flamengo. (valid from 2019-11-23 to present)",
+   "User supports MENG\u00c3O CAMPE\u00c3O. (valid from 2019-11-23 to present)"
+  ],
+  "ms": 282.6,
+  "store_ms": [
+   7092.4,
+   10882.3,
+   9867.2
+  ],
+  "store_errors": 0
+ },
+ "s0-58|0": {
+  "memories": [
+   "User upgraded to the samsung galaxy s23, which has impressive zoom capabilities. (valid from 2023-03-18 to present)",
+   "User got iPhone 15 for her mother's birthday. (valid from 2023-11-02 to present)"
+  ],
+  "ms": 308.2,
+  "store_ms": [
+   6531.4,
+   10212.7,
+   4197.2
+  ],
+  "store_errors": 0
+ },
+ "s0-57|0": {
+  "memories": [
+   "Ines quit and her new manager is apparently Holly Brandt, much better (valid from 2024-07-09 to present)",
+   "Ines is thinking of quitting because her manager Dev Patel sounds like a nightmare. (valid from 2024-03-22 to 2024-07-09)",
+   "Rachel Goldberg wants User to lead the Q2 migration (valid from 2024-03-04 to present)"
+  ],
+  "ms": 284.2,
+  "store_ms": [
+   5923.8,
+   11146.8,
+   10131.2
+  ],
+  "store_errors": 0
+ },
+ "s0-59|0": {
+  "memories": [
+   "Jordan cancelled membership at Equinox and joined Fitness First instead (valid from 2024-09-02 to present)",
+   "User loves F45 crew (valid from 2023-05-10 to present)",
+   "User signed up at F45 in Bondi. (valid from 2022-02-21 to present)",
+   "F45 is located in Bondi. (valid from 2022-02-21 to present)"
+  ],
+  "ms": 261.0,
+  "store_ms": [
+   7953.5,
+   13145.8,
+   10803.2,
+   4257.1
+  ],
+  "store_errors": 0
+ }
+}

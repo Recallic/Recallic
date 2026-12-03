@@ -19,7 +19,9 @@ agent on your server.
 
 * **It says "no record" instead of feeding the model near-misses.** Most memory tools return the closest matches
   even when none answers the question, and the model guesses from them. Recallic checks whether a stored memory
-  actually contains the answer, and declines when none does.
+  actually contains the answer, and declines when none does. On a decline the tool still returns the dated
+  memories it found, flagged "not sure", so the model can answer from an older fact that still holds or say it
+  has no record (turn off with `keep_on_decline`).
 * **No LLM bill for memory.** Storing and recalling run on Recallic's own small local models, so memory adds no
   tokens to your model provider's bill.
 * **Your data stays on your server.** Self-hosted; the plugin talks only to the Recallic URL you configure.
@@ -86,11 +88,14 @@ before the LLM node (query: the user's message), then put the recall node's `tex
 | `agent_id` | app builder | Recall as this agent (its private memories plus shared ones). Empty: Recallic's `default_agent`. |
 | `mode` | app builder | `cautious` declines more (fewer wrong answers), `helpful` answers more counting and time questions; empty: the server's `recall.mode`. |
 | `limit` | app builder | Maximum memories returned (1–100, default 5). |
+| `keep_on_decline` | app builder | On (default): when Recallic is not sure its memories answer, still return them with a "not sure" note. Off: only the no-record message. |
 
-Output: `text` with the answer span (when Recallic found one) and the stored memories, or the no-record message; and
+Output: `text` with the answer span (when Recallic found one) and the dated stored memories (plus a "not sure" note
+when Recallic declined), or the no-record message when there are none; and
 `json`: `{status, found, answer, memories: [{id, content, timestamp, relevance, trust, answer}], recall_id}`.
 `status` is Recallic's `CONSISTENT`, `ABSTAINED` (it declined: nothing it found answers the question with enough
-confidence) or `NO_MATCH`; only `CONSISTENT` returns memories.
+confidence) or `NO_MATCH`; `found` is true only for `CONSISTENT`. A declined recall still lists its memories
+unless `keep_on_decline` is off.
 
 **Store memory**
 

@@ -41,6 +41,9 @@ from recallic import Memory as RecallicClient
 DECLINE_NOTE = ("None of this user's earlier messages answers their latest message. If it depends on something "
                 "they would have told you before, say you don't have a record of it rather than guess.")
 HEADER = "Things this user told you before (newest facts win; use only what bears on their message):"
+VALIDITY_NOTE = "(Each memory is dated. A fact stays true until a later memory changes it.)"
+NOT_SURE_NOTE = ("Recallic is not sure these answer the message: if none of them does, say you don't have a record "
+                 "of it rather than guess.")
 
 
 # ---------------------------------------------------------------- shared helpers
@@ -71,17 +74,25 @@ def _answered(out: dict) -> bool:
 
 
 def format_memories(out: dict, limit: int = 5, tell_model_on_decline: bool = True) -> str:
-    """A recall result as text for a model: the memories, newest facts first, or the no-record note."""
-    if not _answered(out):
+    """
+    A recall result as text for a model: the dated memories, or the no-record note when there are none.
+
+    A recall made with keep_on_decline=True brings back memories even when Recallic declines; they are shown, with a
+    note that Recallic is not sure they answer the message.
+    """
+    memories = (out.get("memories") or [])[:limit]
+    if not memories:
         return DECLINE_NOTE if tell_model_on_decline else ""
-    lines = [HEADER]
-    for m in out["memories"][:limit]:
+    lines = [HEADER, VALIDITY_NOTE]
+    for m in memories:
         when = _when(m.get("timestamp"))
         lines.append(f"- {('[' + when + '] ') if when else ''}{m.get('content_resolved') or m.get('content', '')}")
     computed = out.get("computed_answer")
     if computed and computed.get("text"):
         lines.append(f"Worked out from these memories: {computed['text']} "
                      f"({(out.get('receipt') or {}).get('computed', '')}).")
+    if out.get("status") != "CONSISTENT":
+        lines.append(NOT_SURE_NOTE)
     return "\n".join(lines)
 
 
@@ -121,19 +132,22 @@ class RecallicMiddleware(AgentMiddleware):
     agent_id: Recallic agent id; each agent reads back what it wrote (and what any agent shared).
     mode: "cautious" | "cautious_lite" | "balanced" | "helpful" (None: the server's recall.mode).
     store_user_messages: store the user's latest message each turn, after recalling.
-    tell_model_on_decline: when Recallic has no answering memory, tell the model not to guess about the user's past.
+    tell_model_on_decline: when Recallic finds no memory at all, tell the model not to guess about the user's past.
+    keep_on_decline: when Recallic declines but found memories, still give them to the model (dated, with a note that
+        Recallic is not sure they answer the message). False: a decline gives the no-record note only.
     cache_seconds: a tool loop calls the model several times per turn; recall runs once per user message.
     """
 
     def __init__(self, api_key: Optional[str] = None, *, base_url: str = "http://localhost:8000",
                  user_id: Optional[str] = None, agent_id: str = "langchain", mode: Optional[str] = None,
                  limit: int = 5, store_user_messages: bool = True, tell_model_on_decline: bool = True,
-                 cache_seconds: float = 60.0, timeout: float = 30.0, client: Optional[RecallicClient] = None):
+                 keep_on_decline: bool = True, cache_seconds: float = 60.0, timeout: float = 30.0,
+                 client: Optional[RecallicClient] = None):
         super().__init__()
         self._r = _Recallic(api_key, base_url, timeout, client)
         self.user_id, self.agent_id, self.mode, self.limit = user_id, agent_id, mode, limit
         self.store_user_messages, self.tell_model_on_decline = store_user_messages, tell_model_on_decline
-        self.cache_seconds = cache_seconds
+        self.keep_on_decline, self.cache_seconds = keep_on_decline, cache_seconds
         self._notes: "OrderedDict[tuple, tuple]" = OrderedDict()  # (user, text) -> (time, note)
         self._stored: "OrderedDict[tuple, None]" = OrderedDict()
 
@@ -152,7 +166,8 @@ class RecallicMiddleware(AgentMiddleware):
         hit = self._notes.get(key)
         if hit and now - hit[0] < self.cache_seconds:
             return hit[1]
-        out = self._r.client.recall(text[:2000], limit=self.limit, agent_id=self.agent_id, user_id=user, mode=self.mode)
+        out = self._r.client.recall(text[:2000], limit=self.limit, agent_id=self.agent_id, user_id=user,
+                                    mode=self.mode, keep_on_decline=self.keep_on_decline)
         note = format_memories(out, self.limit, self.tell_model_on_decline)
         self._notes[key] = (now, note)
         while len(self._notes) > 1000:
@@ -223,10 +238,12 @@ class RecallicRetriever(BaseRetriever):
 
 def recallic_tools(api_key: Optional[str] = None, *, base_url: str = "http://localhost:8000",
                    user_id: Optional[str] = None, agent_id: str = "langchain", mode: Optional[str] = None,
-                   limit: int = 5, timeout: float = 30.0, client: Optional[RecallicClient] = None) -> List[BaseTool]:
+                   limit: int = 5, timeout: float = 30.0, client: Optional[RecallicClient] = None,
+                   keep_on_decline: bool = True) -> List[BaseTool]:
     """
     `recall_memory(query)` and `save_memory(fact)` tools. The user is `user_id`, or read per run from the run's
-    `configurable` ("user_id"). recall_memory answers "no record" instead of returning near-misses.
+    `configurable` ("user_id"). recall_memory answers "no record" when Recallic finds nothing; when it declines but
+    found memories (keep_on_decline), it returns them dated, with a note that Recallic is not sure they answer.
     """
     r = _Recallic(api_key, base_url, timeout, client)
 
@@ -234,7 +251,8 @@ def recallic_tools(api_key: Optional[str] = None, *, base_url: str = "http://loc
         return user_id or _user_from(config=dict(config) if config else None)
 
     def recall_memory(query: str, config: RunnableConfig) -> str:
-        out = r.client.recall(query[:2000], limit=limit, agent_id=agent_id, user_id=_uid(config), mode=mode)
+        out = r.client.recall(query[:2000], limit=limit, agent_id=agent_id, user_id=_uid(config), mode=mode,
+                              keep_on_decline=keep_on_decline)
         return format_memories(out, limit, tell_model_on_decline=True)
 
     def save_memory(fact: str, config: RunnableConfig) -> str:

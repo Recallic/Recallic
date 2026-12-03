@@ -70,18 +70,32 @@ describe('Recallic memory node', () => {
             user_id: 'alice',
             agent_id: 'flowise',
             limit: 3,
-            mode: 'cautious'
+            mode: 'cautious',
+            keep_on_decline: true
         })
         expect(messages[0].content).toContain('(2026-01-01) I moved to Lisbon last spring.')
+        expect(messages[0].content).toContain('A fact stays true until a later memory changes it.')
+        expect(messages[0].content).not.toContain('Recallic is not sure')
         expect(messages.slice(1).map((m: any) => m.content)).toEqual(['hi', 'hello'])
     })
 
-    it('passes on no near-misses when Recallic declines', async () => {
-        mockSecureFetch.mockResolvedValueOnce(reply({ status: 'ABSTAINED', answer: null, memories: [{ id: 1, content: 'I have a cat.' }] }))
+    it('on a decline with memories, gives them with a not-sure note', async () => {
+        mockSecureFetch.mockResolvedValueOnce(
+            reply({ status: 'ABSTAINED', answer: null, memories: [{ id: 1, content: 'I have a cat.', timestamp: 1767225600 }] })
+        )
         const memory = await init({ userId: 'alice' }, "What is my dog's name?")
         const messages = await memory.getChatMessages('session-1', true)
+        expect(messages[0].content).toContain('(2026-01-01) I have a cat.')
+        expect(messages[0].content).toMatch(/Recallic is not sure these answer the message.*rather than guess\.$/)
+        expect(messages[0].content).not.toMatch(/no stored memory answers/)
+    })
+
+    it('says there is no record when a decline brings no memories (or keepOnDecline is off)', async () => {
+        mockSecureFetch.mockResolvedValueOnce(reply({ status: 'ABSTAINED', answer: null, memories: [] }))
+        const memory = await init({ userId: 'alice', keepOnDecline: false }, "What is my dog's name?")
+        const messages = await memory.getChatMessages('session-1', true)
+        expect(JSON.parse(mockSecureFetch.mock.calls[0][1].body).keep_on_decline).toBe(false)
         expect(messages[0].content).toMatch(/no stored memory answers/)
-        expect(JSON.stringify(messages)).not.toContain('cat')
 
         mockSecureFetch.mockResolvedValueOnce(reply({ status: 'NO_MATCH', memories: [] }))
         const quiet = await init({ userId: 'alice', tellModelOnDecline: false }, 'Anything?')
@@ -138,7 +152,11 @@ describe('Recallic memory node', () => {
             expect(hit[0].content).toContain('I moved to Lisbon last spring.')
 
             const miss = await (await init({ userId }, "What is my dog's name?", LIVE_URL)).getChatMessages('session-live', true)
-            expect(miss[0].content).toMatch(/no stored memory answers/)
+            expect(miss[0].content).toMatch(/no stored memory answers|Recallic is not sure these answer/)
+            const strict = await (
+                await init({ userId, keepOnDecline: false }, "What is my dog's name?", LIVE_URL)
+            ).getChatMessages('session-live', true)
+            expect(strict[0].content).toMatch(/no stored memory answers/)
 
             const other = await (
                 await init({ userId: `${userId}-other` }, 'Which city did I move to?', LIVE_URL)

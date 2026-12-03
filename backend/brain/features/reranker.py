@@ -45,6 +45,12 @@ class Reranker:
     _lock = threading.Lock()
 
     def __init__(self, model_name, max_length=256, threads=None, device=None):
+        from backend.brain.models import onnx_runtime
+        if onnx_runtime.runtime() == "onnx":  # embedded mode: onnxruntime instead of torch
+            self.model_name = model_name
+            self.model = onnx_runtime.OnnxCrossEncoder(model_name, max_length=max_length)
+            self._infer_lock = threading.Lock()
+            return
         from sentence_transformers import CrossEncoder
         if threads:
             import torch

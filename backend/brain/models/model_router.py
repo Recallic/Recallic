@@ -128,8 +128,12 @@ class ModelRouter:
         with ModelRouter._local_lock:  # load once, even under concurrent requests
             model = ModelRouter._local_models.get(self.embedding_model)
             if model is None:
-                from sentence_transformers import SentenceTransformer
-                model = SentenceTransformer(self.embedding_model)
+                from backend.brain.models import onnx_runtime
+                if onnx_runtime.runtime() == "onnx":  # embedded mode: onnxruntime instead of torch
+                    model = onnx_runtime.OnnxEncoder(self.embedding_model)
+                else:
+                    from sentence_transformers import SentenceTransformer
+                    model = SentenceTransformer(self.embedding_model)
                 ModelRouter._local_models[self.embedding_model] = model
         return model
 

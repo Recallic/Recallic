@@ -71,7 +71,7 @@ class FakeMemory:
     def __init__(self):
         self.calls = []
 
-    def recall(self, query, limit=10, agent_id="default_agent"):
+    def recall(self, query, limit=10, agent_id="default_agent", keep_on_decline=None):
         self.calls.append(("recall", query, agent_id))
         return {"status": "CONSISTENT", "recall_id": "r1", "receipt": {"reason": "answer found"},
                 "memories": [{"id": 7, "content": "I'm allergic to peanuts.", "answer": "peanuts", "relevance": 0.9}]}

@@ -13,7 +13,7 @@ from typing import Any
 
 import pytest
 from agent_framework import Agent, BaseChatClient, ChatResponse, Content, FunctionInvocationLayer, Message
-from agent_framework_recallic import RecallicContextProvider
+from agent_framework_recallic import NOT_SURE_NOTE, RecallicContextProvider
 
 URL, KEY = os.environ.get("RECALLIC_URL"), os.environ.get("RECALLIC_SERVICE_KEY")
 pytestmark = pytest.mark.skipif(not (URL and KEY), reason="needs RECALLIC_URL and RECALLIC_SERVICE_KEY")
@@ -69,7 +69,9 @@ def test_recalls_across_sessions_and_declines_honestly():
     first, found, never = client.seen
     assert first.startswith("You are a helpful assistant.")  # the agent's own instructions are kept
     assert found.startswith("You are a helpful assistant.") and "Pune" in found
-    assert "don't have a record" in never and "Pune" not in never
+    assert "don't have a record" in never
+    # a decline that still found memories (keep_on_decline) shows them with the "not sure" note
+    assert "Pune" not in never or NOT_SURE_NOTE in never
 
 
 def test_users_are_kept_apart_and_a_question_does_not_answer_itself():

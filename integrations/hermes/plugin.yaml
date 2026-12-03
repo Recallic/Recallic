@@ -1,5 +1,5 @@
 name: recallic
-version: 0.1.0
+version: 0.1.1
 requires_hermes: ">=0.23.5"   # the release it was tested with (catalog rule 14: declare the floor here too)
 description: "Recallic: self-hosted long-term memory with no LLM calls for memory; says when it has no record instead of guessing."
 requires_env:

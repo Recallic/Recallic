@@ -11,8 +11,9 @@ Recallic as long-term memory for Microsoft Agent Framework agents.
     await agent.run("Which city did I move to?", session=session)
 
 Before each run the provider recalls what this user said before that bears on their latest message and adds it to the
-agent's instructions, or tells the model there is no record (so it does not guess). After the run it stores the
-user's messages. Storing, searching and declining use Recallic's local models: no LLM calls for memory.
+agent's instructions, each memory dated, or tells the model there is no record (so it does not guess). When Recallic
+declines but found memories, they are added with a note that Recallic is not sure they answer. After the run it
+stores the user's messages. Storing, searching and declining use Recallic's local models: no LLM calls for memory.
 """
 from __future__ import annotations
 
@@ -29,6 +30,9 @@ if TYPE_CHECKING:
 DECLINE_NOTE = ("None of this user's earlier messages answers their latest message. If it depends on something "
                 "they would have told you before, say you don't have a record of it rather than guess.")
 HEADER = "Things this user told you before (newest facts win; use only what bears on their message):"
+VALIDITY_NOTE = "(Each memory is dated. A fact stays true until a later memory changes it.)"
+NOT_SURE_NOTE = ("Recallic is not sure these answer the message: if none of them does, say you don't have a record "
+                 "of it rather than guess.")
 
 
 def _when(ts: Any) -> str:
@@ -43,17 +47,25 @@ def _answered(out: dict) -> bool:
 
 
 def format_memories(out: dict, limit: int = 5, tell_model_on_decline: bool = True) -> str:
-    """A recall result as text for a model: the memories, newest facts first, or the no-record note."""
-    if not _answered(out):
+    """
+    A recall result as text for a model: the dated memories, or the no-record note when there are none.
+
+    A recall made with keep_on_decline=True brings back memories even when Recallic declines; they are shown, with a
+    note that Recallic is not sure they answer the message.
+    """
+    memories = (out.get("memories") or [])[:limit]
+    if not memories:
         return DECLINE_NOTE if tell_model_on_decline else ""
-    lines = [HEADER]
-    for m in out["memories"][:limit]:
+    lines = [HEADER, VALIDITY_NOTE]
+    for m in memories:
         when = _when(m.get("timestamp"))
         lines.append(f"- {('[' + when + '] ') if when else ''}{m.get('content_resolved') or m.get('content', '')}")
     computed = out.get("computed_answer")
     if computed and computed.get("text"):
         lines.append(f"Worked out from these memories: {computed['text']} "
                      f"({(out.get('receipt') or {}).get('computed', '')}).")
+    if out.get("status") != "CONSISTENT":
+        lines.append(NOT_SURE_NOTE)
     return "\n".join(lines)
 
 
@@ -77,7 +89,9 @@ class RecallicContextProvider(ContextProvider):
     agent_id: Recallic agent id; each agent reads back what it wrote (and what any agent shared).
     mode: "cautious" | "cautious_lite" | "balanced" | "helpful" (None: the server's recall.mode).
     store_user_messages: store the user's messages after the run (after recalling, so a question never answers itself).
-    tell_model_on_decline: when Recallic has no answering memory, tell the model not to guess about the user's past.
+    tell_model_on_decline: when Recallic finds no memory at all, tell the model not to guess about the user's past.
+    keep_on_decline: when Recallic declines but found memories, still give them to the model (dated, with a note that
+        Recallic is not sure they answer the message). False: a decline gives the no-record note only.
     add_tools: also give the model `recall_memory` and `save_memory` tools for this run's user.
     """
 
@@ -86,7 +100,8 @@ class RecallicContextProvider(ContextProvider):
     def __init__(self, api_key: str | None = None, *, base_url: str = "http://localhost:8000",
                  user_id: str | None = None, agent_id: str = "agent-framework", mode: str | None = None,
                  limit: int = 5, store_user_messages: bool = True, tell_model_on_decline: bool = True,
-                 add_tools: bool = False, timeout: float = 30.0, client: RecallicClient | None = None,
+                 keep_on_decline: bool = True, add_tools: bool = False, timeout: float = 30.0,
+                 client: RecallicClient | None = None,
                  source_id: str = DEFAULT_SOURCE_ID) -> None:
         super().__init__(source_id)
         if client is None and not api_key:
@@ -94,7 +109,7 @@ class RecallicContextProvider(ContextProvider):
         self.client = client or RecallicClient(api_key=api_key, base_url=base_url, timeout=timeout)
         self.user_id, self.agent_id, self.mode, self.limit = user_id, agent_id, mode, limit
         self.store_user_messages, self.tell_model_on_decline = store_user_messages, tell_model_on_decline
-        self.add_tools = add_tools
+        self.keep_on_decline, self.add_tools = keep_on_decline, add_tools
 
     # ------------------------------------------------------------ whose memory
 
@@ -115,7 +130,8 @@ class RecallicContextProvider(ContextProvider):
         if last is None:
             return
         out = await asyncio.to_thread(self.client.recall, _text(last)[:2000], limit=self.limit,
-                                      agent_id=self.agent_id, user_id=user, mode=self.mode)
+                                      agent_id=self.agent_id, user_id=user, mode=self.mode,
+                                      keep_on_decline=self.keep_on_decline)
         note = format_memories(out, self.limit, self.tell_model_on_decline)
         if note:
             context.extend_instructions(self.source_id, note)
@@ -140,7 +156,7 @@ class RecallicContextProvider(ContextProvider):
 
         def recall_memory(query: str) -> str:
             out = self.client.recall(query[:2000], limit=self.limit, agent_id=self.agent_id, user_id=user,
-                                     mode=self.mode)
+                                     mode=self.mode, keep_on_decline=self.keep_on_decline)
             return format_memories(out, self.limit, tell_model_on_decline=True)
 
         def save_memory(fact: str) -> str:

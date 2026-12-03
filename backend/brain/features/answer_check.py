@@ -88,6 +88,15 @@ class AnswerChecker:
     _lock = threading.Lock()
 
     def __init__(self, model_name, max_length=384, stride=128, max_answer_tokens=30, device=None, revision=None):
+        from backend.brain.models import onnx_runtime
+        self.onnx = None
+        if onnx_runtime.runtime() == "onnx":  # embedded mode: onnxruntime instead of torch
+            self.model_name = model_name
+            self.onnx = onnx_runtime.OnnxQA(model_name, max_length=max_length)
+            self.tokenizer, self.model, self.device = self.onnx.tokenizer, None, "cpu"
+            self.max_length, self.stride, self.max_answer_tokens = max_length, stride, max_answer_tokens
+            self._infer_lock = threading.Lock()
+            return
         from transformers import AutoModelForQuestionAnswering, AutoTokenizer
         self.model_name = model_name
         # revision: a Hugging Face commit to pin (recall.answer_check.revision), so the weights never change silently
@@ -151,19 +160,23 @@ class AnswerChecker:
         """[{"margin", "answer"}] per context: best span vs no-answer, over all windows of long contexts."""
         if not contexts:
             return []
-        import torch
         originals = contexts
         if _restore_case_enabled():
             contexts = [restore_case(c) for c in contexts]
         enc = self.tokenizer([question] * len(contexts), contexts, truncation="only_second",
                              max_length=self.max_length, stride=self.stride, return_overflowing_tokens=True,
-                             return_offsets_mapping=True, padding=True, return_tensors="pt")
+                             return_offsets_mapping=True, padding=True, return_tensors="np" if self.onnx else "pt")
         sample_map = enc.pop("overflow_to_sample_mapping").tolist()
         offsets = enc.pop("offset_mapping").tolist()
-        with self._infer_lock, torch.no_grad():
-            out = self.model(**{k: v.to(self.device) for k, v in enc.items()
-                                if k in ("input_ids", "attention_mask", "token_type_ids")})
-        starts, ends = out.start_logits.float().cpu().numpy(), out.end_logits.float().cpu().numpy()
+        if self.onnx is not None:
+            with self._infer_lock:
+                starts, ends = self.onnx.logits(enc)
+        else:
+            import torch
+            with self._infer_lock, torch.no_grad():
+                out = self.model(**{k: v.to(self.device) for k, v in enc.items()
+                                    if k in ("input_ids", "attention_mask", "token_type_ids")})
+            starts, ends = out.start_logits.float().cpu().numpy(), out.end_logits.float().cpu().numpy()
         results = [{"margin": -np.inf, "answer": ""} for _ in contexts]
         for w in range(len(sample_map)):
             seq_ids = enc.sequence_ids(w)

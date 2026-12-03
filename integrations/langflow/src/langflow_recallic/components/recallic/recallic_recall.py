@@ -14,7 +14,7 @@ from datetime import datetime, timezone
 from typing import Any
 
 from lfx.custom.custom_component.component import Component
-from lfx.io import DropdownInput, IntInput, MessageTextInput, Output, SecretStrInput, StrInput
+from lfx.io import BoolInput, DropdownInput, IntInput, MessageTextInput, Output, SecretStrInput, StrInput
 from lfx.schema.data import Data
 from lfx.schema.message import Message
 
@@ -23,6 +23,11 @@ DECLINE_NOTE = (
     "say you don't have a record of it rather than guess about their past."
 )
 HEADER = "Things this user told you before (newest facts win; use only what bears on the question):"
+VALIDITY_NOTE = "(Each memory is dated. A fact stays true until a later memory changes it.)"
+NOT_SURE_NOTE = (
+    "Recallic is not sure these answer the message: if none of them does, say you don't have a record of it "
+    "rather than guess."
+)
 SERVER_DEFAULT = "Server default"
 
 
@@ -81,11 +86,16 @@ def _answered(out: dict) -> bool:
 
 
 def format_memories(out: dict, limit: int = 5) -> str:
-    """A Recallic recall result as text for a model: the memories, or the no-record note."""
-    if not _answered(out):
+    """A Recallic recall result as text for a model: the dated memories, or the no-record note when there are none.
+
+    A recall made with keep_on_decline=True brings back memories even when Recallic declines; they are shown, with a
+    note that Recallic is not sure they answer the message.
+    """
+    memories = (out.get("memories") or [])[:limit]
+    if not memories:
         return DECLINE_NOTE
-    lines = [HEADER]
-    for m in out["memories"][:limit]:
+    lines = [HEADER, VALIDITY_NOTE]
+    for m in memories:
         when = _when(m.get("timestamp"))
         lines.append(f"- {('[' + when + '] ') if when else ''}{m.get('content_resolved') or m.get('content', '')}")
     computed = out.get("computed_answer")
@@ -93,14 +103,17 @@ def format_memories(out: dict, limit: int = 5) -> str:
         lines.append(
             f"Worked out from these memories: {computed['text']} ({(out.get('receipt') or {}).get('computed', '')})."
         )
+    if out.get("status") != "CONSISTENT":
+        lines.append(NOT_SURE_NOTE)
     return "\n".join(lines)
 
 
 class RecallicRecallComponent(Component):
     display_name = "Recallic Recall"
     description = (
-        "Looks up what this user told you before, from a self-hosted Recallic server. When no stored memory "
-        "answers the question, returns a note saying there is no record instead of near-misses."
+        "Looks up what this user told you before, from a self-hosted Recallic server, each memory dated. When "
+        "Recallic finds nothing, returns a note saying there is no record; when it declines but found memories, "
+        "they come with a note that Recallic is not sure they answer."
     )
     documentation: str = "https://github.com/Recallic/Recallic/tree/main/integrations/langflow"
     icon = "brain"
@@ -148,6 +161,15 @@ class RecallicRecallComponent(Component):
             "and 'how long between' questions.",
             advanced=True,
         ),
+        BoolInput(
+            name="keep_on_decline",
+            display_name="Keep Memories On Decline",
+            value=True,
+            info="When Recallic declines but found memories, still put them in Memories, with a note that Recallic "
+            "is not sure they answer. Off: a decline gives the no-record note only. Memory Data stays empty on a "
+            "decline either way.",
+            advanced=True,
+        ),
         IntInput(name="limit", display_name="Max Memories", value=5, advanced=True),
         IntInput(name="timeout", display_name="Timeout (seconds)", value=30, advanced=True),
     ]
@@ -168,6 +190,7 @@ class RecallicRecallComponent(Component):
             "agent_id": self.agent_id or "langflow",
             "user_id": _user(self.recallic_user_id),
             "mode": mode,
+            "keep_on_decline": bool(getattr(self, "keep_on_decline", True)),
         }
         key = json.dumps([self.recallic_url, body], sort_keys=True)
         cached = getattr(self, "_recallic_cache", None)

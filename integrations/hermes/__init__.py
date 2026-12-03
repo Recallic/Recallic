@@ -1,12 +1,12 @@
 """Recallic memory provider for Hermes Agent (MemoryProvider interface).
 
-Long-term memory backed by a self-hosted Recallic server. Storing and recalling make no LLM calls. When nothing
-the user said before answers their message, Recallic declines, and this provider tells the model there is no record
-instead of handing it near-misses.
+Long-term memory backed by a self-hosted Recallic server. Storing and recalling make no LLM calls. When Recallic is
+not sure its memories answer the message, the model still gets them (each dated) with a note to say it has no record
+if none does (keep_on_decline, on by default); when no memory comes back at all, the model is told there is no record.
 
 Secrets live in $HERMES_HOME/.env (RECALLIC_API_KEY, optionally RECALLIC_URL); other settings in
 $HERMES_HOME/recallic.json via `hermes memory setup recallic`: base_url, user_id (unset -> gateway-native id), agent_id,
-mode, limit, memory_type. RECALLIC_* env vars are the defaults; non-empty file settings override them.
+mode, limit, memory_type, keep_on_decline. RECALLIC_* env vars are the defaults; non-empty file settings override them.
 """
 
 from __future__ import annotations
@@ -34,12 +34,16 @@ _BREAKER_THRESHOLD, _BREAKER_COOLDOWN_SECS = 5, 120
 # Same placeholder as the mem0 provider: means "no operator-configured user_id", so gateway-native ids win.
 _DEFAULT_USER_ID = "hermes-user"
 _DEFAULTS = {"base_url": "http://localhost:8000", "agent_id": "hermes", "limit": 5, "memory_type": "private",
-             "prefetch_wait_secs": 5.0, "timeout": 30.0, "store_turns": True, "tell_model_on_decline": True}
+             "prefetch_wait_secs": 5.0, "timeout": 30.0, "store_turns": True, "tell_model_on_decline": True,
+             "keep_on_decline": True}
 _MODES = ("cautious", "cautious_lite", "balanced", "helpful")
 _SHUTDOWN_MARGIN_SECS = 5.0  # shutdown waits for queued stores at most the network timeout plus this
 _MAX_QUERY_CHARS, _MAX_STORE_CHARS = 2000, 20000
 
 HEADER = "## Recallic Memory\nThings this user told you before (newest facts win; use only what bears on their message):"
+VALIDITY = "(Each memory is dated. A fact stays true until a later memory changes it.)"
+NOT_SURE = ("Recallic is not sure these answer the message: if none of them does, say you don't have a record of it "
+            "rather than guess.")
 DECLINE_NOTE = ("## Recallic Memory\nNone of this user's earlier messages answers their latest message. If it depends "
                 "on something they would have told you before, say you don't have a record of it rather than guess.")
 NO_RECORD = "No record of this in memory. Tell the user you don't have it rather than guess."
@@ -80,15 +84,21 @@ def _answered(out: Any) -> bool:
     return isinstance(out, dict) and out.get("status") == "CONSISTENT" and bool(out.get("memories"))
 
 
+def _has_memories(out: Any) -> bool:
+    """The result carries memories, whatever its status (a decline made with keep_on_decline can)."""
+    return isinstance(out, dict) and bool(out.get("memories"))
+
+
 def _memory_text(m: dict) -> str:
     return m.get("content_resolved") or m.get("content", "")
 
 
 def format_memories(out: dict, limit: int = 5, tell_model_on_decline: bool = True) -> str:
-    """A recall result as context for the model: the memories, or the no-record note (never near-misses)."""
-    if not _answered(out):
+    """A recall result as context for the model: the dated memories (with a "not sure" note when Recallic declined),
+    or, when no memory came back, the no-record note."""
+    if not _has_memories(out):
         return DECLINE_NOTE if tell_model_on_decline else ""
-    lines = [HEADER]
+    lines = [HEADER, VALIDITY]
     for m in out["memories"][:limit]:
         when = _when(m.get("timestamp"))
         lines.append(f"- {('[' + when + '] ') if when else ''}{_memory_text(m)}")
@@ -96,6 +106,8 @@ def format_memories(out: dict, limit: int = 5, tell_model_on_decline: bool = Tru
     if computed and computed.get("text"):
         lines.append(f"Worked out from these memories: {computed['text']} "
                      f"({(out.get('receipt') or {}).get('computed', '')}).")
+    if out.get("status") != "CONSISTENT":
+        lines.append(NOT_SURE)
     return "\n".join(lines)
 
 
@@ -107,8 +119,9 @@ def _schema(name: str, description: str, properties: dict, required: list) -> di
 
 TOOL_SCHEMAS = [
     _schema("recallic_search", "Look up what this user told you in earlier conversations (their life, plans, "
-            "preferences, people, projects, past decisions). Returns only memories that answer the query; when none "
-            "does, it says there is no record, and you should tell the user so rather than guess.",
+            "preferences, people, projects, past decisions). Returns dated memories (a fact stays true until a later "
+            "memory changes it); when Recallic is not sure they answer, or finds none, it says so, and if none "
+            "answers you should tell the user you have no record rather than guess.",
             {"query": ("string", "The question to answer from memory, in plain words."),
              "top_k": ("integer", "Max memories to return (default: 5, max: 50).")}, ["query"]),
     _schema("recallic_add", "Remember a durable fact the user told you about themselves, in their words (e.g. "
@@ -141,6 +154,7 @@ class RecallicMemoryProvider(MemoryProvider):
         self._mode: Optional[str] = None
         self._limit, self._memory_type = _DEFAULTS["limit"], _DEFAULTS["memory_type"]
         self._prefetch_wait, self._store_turns, self._tell_on_decline = _DEFAULTS["prefetch_wait_secs"], True, True
+        self._keep_on_decline = True
         self._writes_enabled = True
         self._timeout = _DEFAULTS["timeout"]
         self._init_error = ""
@@ -207,6 +221,7 @@ class RecallicMemoryProvider(MemoryProvider):
             self._prefetch_wait = _DEFAULTS["prefetch_wait_secs"]
         self._store_turns = _truthy(cfg.get("store_turns", True))
         self._tell_on_decline = _truthy(cfg.get("tell_model_on_decline", True))
+        self._keep_on_decline = _truthy(cfg.get("keep_on_decline", True))
         # Cron runs, subagents and flush agents read memory but never write what they were told.
         self._writes_enabled = kwargs.get("agent_context", "primary") in ("primary", None, "")
         try:
@@ -262,7 +277,7 @@ class RecallicMemoryProvider(MemoryProvider):
 
     def _recall(self, query: str, limit: Optional[int] = None) -> dict:
         return self._client.recall(query[:_MAX_QUERY_CHARS], limit=limit or self._limit, agent_id=self._agent_id,
-                                   user_id=self._user_id, mode=self._mode)
+                                   user_id=self._user_id, mode=self._mode, keep_on_decline=self._keep_on_decline)
 
     def on_turn_start(self, turn_number: int, message: str, **kwargs) -> None:
         self._start_prefetch(message)
@@ -275,7 +290,7 @@ class RecallicMemoryProvider(MemoryProvider):
         def _run():
             out = self._try(lambda: self._recall(query), "recall")
             body = "" if out is None else format_memories(out, self._limit, self._tell_on_decline)
-            count = len(out["memories"][:self._limit]) if _answered(out) else 0
+            count = len(out["memories"][:self._limit]) if _has_memories(out) else 0
             with self._prefetch_lock:
                 if self._prefetch_query == query:
                     self._prefetch_result, self._prefetch_done = body, True
@@ -364,11 +379,14 @@ class RecallicMemoryProvider(MemoryProvider):
     def _tool_search(self, args: dict) -> str:
         top_k = max(1, min(int(args.get("top_k") or self._limit), 50))
         out = self._recall(args["query"], top_k)
-        if not _answered(out):  # a decline: no near-misses, just the fact that there is no record
+        if not _has_memories(out):  # nothing came back: just the fact that there is no record
             return json.dumps({"result": NO_RECORD, "status": out.get("status")})
         items = [{"id": str(m.get("id")), "memory": _memory_text(m), "date": _when(m.get("timestamp"))}
                  for m in out["memories"][:top_k]]
-        result: Dict[str, Any] = {"results": items, "count": len(items)}
+        result: Dict[str, Any] = {"results": items, "count": len(items), "note": VALIDITY}
+        if not _answered(out):  # a decline kept with keep_on_decline: the memories, flagged as maybe not answering
+            result["status"] = out.get("status")
+            result["note"] = f"{VALIDITY} {NOT_SURE}"
         answer = out.get("answer") or {}
         if isinstance(answer, dict) and answer.get("text"):
             result["answer"] = answer["text"]

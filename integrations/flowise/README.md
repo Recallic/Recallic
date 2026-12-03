@@ -8,8 +8,10 @@ or chain long-term memory on a self-hosted [Recallic](https://github.com/Recalli
 * **No LLM calls for memory.** Storing and searching use Recallic's local models.
 * **Before each answer**, it recalls what this user said before that bears on their latest message and puts it at
   the start of the chat history, followed by the chat's recent messages.
-* **Says when it has no record.** When Recallic declines (no stored memory answers the message), the model is told
-  so instead of being handed near-misses to guess from.
+* **Says when it has no record.** Each memory is dated, and the model is told a fact stays true until a later
+  memory changes it. When Recallic declines (it is not sure its memories answer the message), the model still gets
+  them, with a note to say it has no record if none does (**Keep Memories On Decline**, on by default); when no
+  memory comes back, the model is told there is no record.
 * **Then it stores** what the user said (not the assistant's replies). Repeats are skipped by Recallic.
 * **Per user, per agent.** One `service` key serves all your users.
 
@@ -57,7 +59,8 @@ agent's or chain's memory input.
 | Agent ID | `flowise` | Recallic agent id; an agent reads back its own private memories and any agent's shared ones. |
 | Max Memories | 5 | Memories given to the model. |
 | Mode | server default | `cautious` declines more (fewer wrong answers to trick questions); `helpful` answers more counting, ordering and "how long between" questions. |
-| Tell Model On Decline | on | When nothing answers, tell the model not to guess about the user's past. |
+| Keep Memories On Decline | on | When Recallic is not sure its memories answer, still give them to the model with a "not sure" note. Off: give nothing then. |
+| Tell Model On Decline | on | When no memory comes back, tell the model not to guess about the user's past. |
 | Search Only | off | Recall only; do not store. |
 | Recent Messages | 10 | Recent messages of this chat kept in the history, besides the recalled memories. |
 | Memory Key | `chat_history` | For chains that read memory by key. |

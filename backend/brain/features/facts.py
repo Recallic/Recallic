@@ -111,6 +111,58 @@ _IMPLIED_FIRST_PERSON = [
     (re.compile(rf"{_LEAD_FILLER}allergic\s+to\s+{_VALUE}", re.I), "allergy"),
 ]
 
+# Change verbs (memory.facts.change_verbs, off by default; prototype 3 Dec 2026). "I joined Zoho", "got a job at
+# Freshworks", "we relocated to Chennai". Endings ("quit X", "left X", "used to work at X") are deliberately NOT facts
+# here: as a negation they hid the rest of the message ("quit Neon Harbor, now drumming for Velvet Monsoon"); the
+# existing ended_values check already drops an ended value from "now" answers. An employer must look like a name (capitalised), so "joined a gym" / "joined the
+# call" yield nothing.
+_NAME_VAL = r"(?P<val>(?-i:[A-Z])[\w&.'-]*(?:\s+(?:(?-i:[A-Z])[\w&.'-]*|&|of|and))*)"  # verbs any case, names capitalised
+_CHANGE_VERBS = [
+    (re.compile(rf"\b(?:I(?:'ve|\s+have)?\s+(?:just\s+|finally\s+|recently\s+)?|{_LEAD_FILLER})joined\s+{_NAME_VAL}", re.I), "employer", False),
+    (re.compile(rf"\b(?:I\s+)?(?:got|landed|accepted)\s+(?:a|the|an)\s+(?:new\s+)?(?:job|role|position|offer)\s+(?:at|with|from)\s+{_NAME_VAL}", re.I), "employer", False),
+    (re.compile(rf"\b(?:my\s+)?new\s+(?:job|role|company|employer)\s+(?:at|with|is)\s+{_NAME_VAL}", re.I), "employer", False),
+    (re.compile(rf"\bI(?:'m|\s+am)\s+(?:now\s+)?(?:working\s+(?:at|for)|employed\s+(?:at|by)|with)\s+{_NAME_VAL}", re.I), "employer", False),
+    # "I've been working at Infosys for three years": the present job. Not "I worked at X" (past: "I worked at Starbucks
+    # in college" must never replace the current employer).
+    (re.compile(rf"\bI(?:'ve|\s+have)\s+been\s+working\s+(?:at|for)\s+{_NAME_VAL}", re.I), "employer", False),
+    (re.compile(rf"\bI(?:'m|\s+am)\s+now\s+at\s+{_NAME_VAL}", re.I), "employer", False),
+    (re.compile(rf"\bstarted\s+(?:at|with)\s+{_NAME_VAL}", re.I), "employer", False),
+    (re.compile(rf"\b(?:I'm\s+|I\s+am\s+)?joining\s+{_NAME_VAL}", re.I), "employer", False),
+    (re.compile(rf"\b(?:I'm|I\s+am|we're|we\s+are)\s+(?:now\s+)?based\s+(?:in|out\s+of)\s+{_NAME_VAL}", re.I), "location", False),
+    (re.compile(rf"\b(?:I|we)(?:'ve|\s+have)?\s+(?:just\s+|finally\s+)?(?:relocated|shifted|moved)\s+(?:to|in)\s+{_NAME_VAL}", re.I), "location", False),
+]
+_NAME_STOP = {"The", "A", "An", "My", "Our", "This", "That", "It", "Them", "Him", "Her", "Work", "Office", "Home"}
+
+
+def change_values(message):
+    """Normalised values a message says the user changed to ("I joined Zoho last week!" -> {"zoho"}); empty when
+    memory.facts.change_verbs is off."""
+    return {" ".join(re.findall(r"\w+", t["value"].lower())) for t in extract_triads(str(message or ""))
+            if t.get("rule") == "change_verb" and not t["value"].startswith("no longer ")}
+
+
+_PAST_STATE = re.compile(r"\b(?:I|we)\s+(?:(?:used\s+to|once)\s+(?:work|live|stay)|worked|lived|stayed|was\s+(?:working|"
+                         r"living|staying)|were\s+(?:working|living|staying))\s+(?:at|for|in|with)\s+(?:the\s+)?", re.I)
+
+
+def says_in_past(message, answer):
+    """The message gives `answer` as a past job or home: "I worked at Starbucks in college", "we used to live in
+    Delhi"."""
+    answer = str(answer or "").strip().lower()
+    if not answer:
+        return False
+    text = str(message or "")
+    return any(text[m.end():].lower().startswith(answer) for m in _PAST_STATE.finditer(text))
+
+
+def _change_verbs_enabled():
+    try:
+        from backend import settings
+        return bool((settings.get("memory.facts", {}) or {}).get("change_verbs", False))
+    except Exception:
+        return False
+
+
 # For first-person location / employer / allergy values: when and why are not part of the value
 # ("Pune last month for the new job" -> "Pune"). Event times keep theirs (different rule).
 _TRAILING_TIME = re.compile(r"\s+(?:(?:last|this|next)\s+(?:week|weekend|month|year|summer|winter)|yesterday|today|tonight|"
@@ -284,6 +336,16 @@ def extract_triads(message):
             if m and not overlaps(m):
                 add(m, "user", rel, _trim_first_person(rel, _clean_value(m.group("val"))), guard=False,
                     rule="first_person_implied")
+        if _change_verbs_enabled():
+            for pattern, rel, ended in _CHANGE_VERBS:
+                m = pattern.search(sentence)
+                if not m or overlaps(m):
+                    continue
+                val = _trim_first_person(rel, _clean_value(m.group("val")))
+                val = re.sub(r"\s+(?:and|&|of)$", "", val).strip()
+                if not val or val.split()[0] in _NAME_STOP:
+                    continue
+                add(m, "user", rel, f"no longer {val}" if ended else val, guard=False, rule="change_verb")
         for pattern, rel in _THIRD_PERSON:
             m = pattern.search(sentence)
             if m and not overlaps(m):

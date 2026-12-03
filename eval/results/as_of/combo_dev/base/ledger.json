@@ -1,0 +1,12 @@
+{
+ "usd": 0.000636,
+ "calls": 31,
+ "by_purpose": {
+  "answer": {
+   "usd": 0.000636,
+   "calls": 31,
+   "tokens_in": 3380,
+   "tokens_out": 123
+  }
+ }
+}

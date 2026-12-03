@@ -7,8 +7,9 @@ memory on a self-hosted [Recallic](https://github.com/Recallic/Recallic) server.
 
 * **No LLM calls for memory.** Storing and searching use Recallic's local models.
 * **Says when it has no record.** When none of the stored memories answers a question, Recallic declines and the
-  node returns `answered: false` with a plain "no stored memory answers this" message and no memories, instead of
-  near-misses an agent would guess from.
+  node returns `answered: false`. The dated memories it found still come back, with a message that Recallic is not
+  sure they answer (so an agent can use an older fact that still holds, or say it has no record); with no memories,
+  or with **Keep Memories on Decline** off, a plain "no stored memory answers this" message and no memories.
 * **Per user, per agent.** One `service` key serves all your users: set **User ID** on the node (an expression
   such as `{{ $json.userId }}` works).
 * **Your data stays on your server.**
@@ -51,8 +52,9 @@ n8n checks the credential with `GET /memory/stats`. The key is sent as the `X-AP
 | `answered` | `true` only when Recallic found a memory that answers the question (status `CONSISTENT`). |
 | `status` | `CONSISTENT`, `ABSTAINED` (it declined) or `NO_MATCH`. |
 | `answer` | The answer span Recallic read from the best memory, or `null`. |
-| `message` | Only when `answered` is `false`: "No stored memory answers this...". |
-| `memories` | `id`, `content`, `relevance`, `trust`, `timestamp`; empty when Recallic declined. |
+| `message` | Only when `answered` is `false`: "Recallic is not sure these answer..." when memories came back, else "No stored memory answers this...". |
+| `note` | When memories came back: "(Each memory is dated. A fact stays true until a later memory changes it.)" |
+| `memories` | `id`, `content`, `date` (e.g. `01 Mar 2024`, UTC), `relevance`, `trust`, `timestamp`. On a decline: the memories Recallic kept, or empty. |
 | `recallId` | For feedback through the Recallic API. |
 
 ### Fields
@@ -66,6 +68,7 @@ n8n checks the credential with `GET /memory/stats`. The key is sent as the `X-AP
 | Mode | server default | Recall: `cautious` declines more (fewer wrong answers to trick questions); `helpful` answers more counting, ordering and "how long between" questions. |
 | Simplify Output | on | Off returns Recallic's full response (receipts, explanations, debug). |
 | Options → Memory Type | `private` | Store: `shared` makes the memory readable by every agent of this user. |
+| Options → Keep Memories on Decline | on | Recall: when Recallic declines, still return its memories with the "not sure" message. Off: none, only "no record". |
 | Options → Deep | off | Recall: re-read the candidates with a re-ranker; better when the answer is spread over several memories, slower. |
 
 ## Use with an AI Agent
@@ -73,7 +76,8 @@ n8n checks the credential with `GET /memory/stats`. The key is sent as the `X-AP
 The node is marked usable as a tool, so it can be attached to n8n's **AI Agent** node as a tool (Recall for
 looking things up, Store for remembering). Let the model fill Query or Content with `$fromAI()`, and set User ID
 from the chat trigger, e.g. `{{ $('When chat message received').item.json.sessionId }}`, so each user only
-reaches their own memory. When the tool returns `answered: false`, the agent is told there is no record.
+reaches their own memory. When the tool returns `answered: false`, the agent is told Recallic is not sure the
+memories answer (or that there is no record), and to say so rather than guess.
 
 ## Compatibility
 

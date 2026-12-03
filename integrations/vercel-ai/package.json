@@ -1,6 +1,6 @@
 {
     "name": "recallic-ai-sdk",
-    "version": "0.2.2",
+    "version": "0.2.3",
     "description": "Recallic memory for the Vercel AI SDK: self-hosted, no LLM calls for memory, says when it has no record",
     "main": "dist/index.js",
     "types": "dist/index.d.ts",

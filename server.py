@@ -27,7 +27,8 @@ from backend.utils.internal_client import EngineError
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    settings.internal_key()  # fail fast if the engine secret is missing
+    if settings.engine_mode() != "embedded":
+        settings.internal_key()  # fail fast if the engine secret is missing (embedded mode has no engine process)
     mm = get_memory_manager()
     try:
         index_sync.sync(mm.episodic, mm.semantic)

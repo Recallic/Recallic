@@ -71,6 +71,8 @@ def main():
     ap.add_argument("--engine-url", default=None)
     ap.add_argument("--k", default="5,10")
     ap.add_argument("--limit", type=int, default=None, help="first N questions (quick runs)")
+    ap.add_argument("--stride", type=int, default=1,
+                    help="every Nth question (a mixed sample: the file is grouped by question type)")
     ap.add_argument("--json", default=None)
     ap.add_argument("--storage", default=None,
                     help="keep the stored memories here (default: a temporary folder, deleted at exit)")
@@ -111,7 +113,7 @@ def main():
             index_sync.sync(mm.episodic, mm.semantic)  # the engine starts empty: rebuild it from the kept SQLite
         print(f"reusing {args.storage}: engine rebuilt in {time.time() - t0:.0f}s", flush=True)
 
-    data = json.load(open(args.data))[: args.limit]
+    data = json.load(open(args.data))[:: max(1, args.stride)][: args.limit]
     systems = ["recallix", "recallix_ranked", "dense", "bm25"]
     per_type = {s: defaultdict(lambda: defaultdict(list)) for s in systems}
     abstain = {"answerable": [], "unanswerable": []}

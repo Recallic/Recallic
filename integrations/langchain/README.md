@@ -57,7 +57,12 @@ recall runs once per user message.
 | `mode` | server's `recall.mode` | `cautious` reads with a stricter reader and declines more (more "I don't know"); `helpful` answers more counting, ordering and "how long between" questions. |
 | `limit` | 5 | Memories given to the model per turn. |
 | `store_user_messages` | `True` | Store the user's latest message each turn (after recalling). |
-| `tell_model_on_decline` | `True` | When nothing answers, tell the model not to guess about the user's past. |
+| `tell_model_on_decline` | `True` | When Recallic finds no memory at all, tell the model not to guess about the user's past. |
+| `keep_on_decline` | `True` | When Recallic declines but found memories, still give them to the model, with a note that Recallic is not sure they answer the message. `False`: a decline gives the no-record note only. |
+
+Every memory is shown with its date, and the model is told that a fact stays true until a later memory changes it,
+so it can use an older fact that nothing has replaced. (`recallic_tools()` takes `keep_on_decline` too; the
+retriever still returns `[]` on a decline.)
 
 ## Retriever: `RecallicRetriever`
 

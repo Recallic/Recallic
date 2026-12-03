@@ -50,7 +50,11 @@ agent.run(messages=[ChatMessage.from_user("I moved to Pune in March.")], user_id
 agent.run(messages=[ChatMessage.from_user("Where did I move?")], user_id="alice")    # recall_memory -> Pune
 ```
 
-`recall_memory` answers "No stored memory answers this" when nothing does, so the model is not handed near-misses.
+`recall_memory` returns the dated memories it found, with "a fact stays true until a later memory changes it".
+When Recallic is not sure they answer (it declined), they still come back with a note telling the model to say it has
+no record if none does; `recallic_tools(store, keep_on_decline=False)` returns only "No stored memory answers this"
+then. When no memory comes back at all, it answers "No stored memory answers this". The memory store below is
+unchanged: `search_memories` still returns nothing on a decline.
 `recallic_tools(store, user_id="alice")` fixes the user instead of reading it from the run.
 
 ## Use with the experimental Agent (memory store)

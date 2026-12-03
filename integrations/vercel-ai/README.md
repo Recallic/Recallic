@@ -59,7 +59,8 @@ It works the same with `streamText`, tools and multi-step calls (a tool loop rec
 | `mode` | server's `recall.mode` | `cautious` reads with a stricter reader and declines more (more "I don't know"); `helpful` answers more counting, ordering and "how long between" questions and adds a worked-out result. |
 | `limit` | 5 | Memories given to the model. |
 | `storeUserMessages` | `true` | Store the user's latest message after recalling. |
-| `tellModelOnDecline` | `true` | When nothing answers, tell the model not to guess about the user's past. |
+| `keepOnDecline` | `true` | When Recallic is not sure its memories answer, still give them to the model (each dated) with a note to say it has no record if none does. `false`: give nothing then. |
+| `tellModelOnDecline` | `true` | When no memory comes back, tell the model not to guess about the user's past. |
 | `specificationVersion` | `"v4"` | `"v4"` for AI SDK 7, `"v3"` for AI SDK 6. |
 | `onError` | `console.warn` | Called when Recallic cannot be reached; the call goes on without memory. |
 

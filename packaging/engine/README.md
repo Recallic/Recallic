@@ -1,0 +1,24 @@
+# recallic-engine
+
+Recallic's memory pipeline inside your own Python process: no server, no Docker, no vector engine, no torch.
+Usually installed through the client: `pip install "recallic[local]"`.
+
+```python
+from recallic import LocalMemory
+
+mem = LocalMemory("./recallic-data")       # a folder; created on first use
+mem.store("I moved to Pune last month.")
+mem.recall("Where do I live?")
+```
+
+The same pipeline as the Recallic server (facts, dates, answer check, re-ranking, deletion receipts), with no LLM
+calls. On first use it downloads three small models (about 650 MB in all) from the Hugging Face Hub and runs them with
+ONNX Runtime on the CPU. If torch is installed, it is used instead (faster on a GPU). One process should own a data
+folder at a time; for several processes or apps, run the server.
+
+Licence: Functional Source License 1.1, ALv2 Future License (FSL-1.1-ALv2): use it for anything except offering it,
+or something substantially similar, as a competing commercial product or service; each version becomes Apache 2.0
+two years after release. The client SDK `recallic` is Apache 2.0. Model licences: bge-small-en-v1.5 (MIT),
+ms-marco-MiniLM-L-6-v2 (Apache 2.0), roberta-base-squad2 by deepset (CC BY 4.0).
+
+Website: https://www.recallic.com

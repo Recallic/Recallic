@@ -1,0 +1,942 @@
+{
+ "s0-0|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2023-01-16] Big news: I resigned from Accenture. Starting at Freshworks in Chennai next Monday [23 January 2023, the Monday after 16 January 2023].",
+   "[2019-08-12] Just joined Accenture in Bangalore as an analyst, first real job!!",
+   "[2021-03-02] can you suggest a good biryani recipe for 6 people"
+  ],
+  "own_answer": "Accenture in Bangalore",
+  "own_margin": 2.951,
+  "ms": 2673.5,
+  "store_ms": [
+   1457.5,
+   26.9,
+   17.2
+  ]
+ },
+ "s0-0|1": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2023-01-16] Big news: I resigned from Accenture. Starting at Freshworks in Chennai next Monday [23 January 2023, the Monday after 16 January 2023].",
+   "[2019-08-12] Just joined Accenture in Bangalore as an analyst, first real job!!",
+   "[2021-03-02] can you suggest a good biryani recipe for 6 people"
+  ],
+  "own_answer": "Accenture",
+  "own_margin": 4.953,
+  "ms": 49.9,
+  "store_ms": null
+ },
+ "s0-1|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2019-05-04] I've been living in Lisbon since 2018, love the light here",
+   "[2020-11-20] what's a good beginner sourdough schedule?"
+  ],
+  "own_answer": "Lisbon",
+  "own_margin": 3.662,
+  "ms": 32.2,
+  "store_ms": [
+   13.6,
+   14.1,
+   11.8
+  ]
+ },
+ "s0-2|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 40.0,
+  "store_ms": [
+   17.7,
+   12.4,
+   14.6
+  ]
+ },
+ "s0-2|1": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2020-02-14] got my first car today [14 February 2020], a used Honda Civic 2015 :)",
+   "[2024-04-21] sold the civic finally, picked up a Tesla Model 3 yesterday [20 April 2024]",
+   "[2022-07-08] how often should tyres be rotated"
+  ],
+  "own_answer": "Honda Civic 2015",
+  "own_margin": 6.585,
+  "ms": 32.9,
+  "store_ms": null
+ },
+ "s0-3|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2026-02-09] Priya left the company last month [January 2026] so I'm reporting to Tomasz now. Different vibe entirely.",
+   "[2023-04-03] My manager Priya wants a project plan by Friday, can you help me structure it?",
+   "[2024-10-11] remind me how to write a polite out-of-office message"
+  ],
+  "own_answer": "Tomasz",
+  "own_margin": -2.718,
+  "ms": 31.8,
+  "store_ms": [
+   11.1,
+   12.4,
+   10.8
+  ]
+ },
+ "s0-4|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2022-06-30] Anyway after the whole knee thing I cancelled PureGym and I'm doing bouldering at The Climbing Hangar now, which my physio actually recommended, plus it's cheaper if you go off-peak which is nice",
+   "[2021-01-11] new year new me, signed up at PureGym on Deansgate",
+   "[2023-02-02] what's a good stretch for tight forearms"
+  ],
+  "own_answer": "PureGym",
+  "own_margin": 5.387,
+  "ms": 38.3,
+  "store_ms": [
+   11.4,
+   13.5,
+   11.4
+  ]
+ },
+ "s0-5|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2024-09-14] Kenji's taking me to Kyoto for our first anniversary next month [October 2024]!",
+   "[2021-03-18] me and Mateo have been together 6 months now, any gift ideas?",
+   "[2023-05-27] we broke up. mateo and i. i dont really want to talk about it",
+   "[2023-06-02] best sad playlists pls"
+  ],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 28.5,
+  "store_ms": [
+   11.1,
+   10.9,
+   10.3,
+   9.6
+  ]
+ },
+ "s0-6|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2019-04-01] Been vegetarian since January, feeling great",
+   "[2024-03-15] update: started eating fish again in feb, so pescatarian now I guess. doctor was worried about my B12",
+   "[2020-09-09] how do i get more iron without meat"
+  ],
+  "own_answer": "vegetarian",
+  "own_margin": -1.223,
+  "ms": 29.4,
+  "store_ms": [
+   10.9,
+   10.1,
+   10.9
+  ]
+ },
+ "s0-6|1": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2024-03-15] update: started eating fish again in feb, so pescatarian now I guess. doctor was worried about my B12",
+   "[2019-04-01] Been vegetarian since January, feeling great",
+   "[2020-09-09] how do i get more iron without meat"
+  ],
+  "own_answer": "feb",
+  "own_margin": 11.452,
+  "ms": 30.4,
+  "store_ms": null
+ },
+ "s0-7|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2023-02-10] gave up on japanese tbh, kanji broke me. switching to korean, hangul is SO much easier",
+   "[2020-04-20] started learning japanese in lockdown, hiragana is fun",
+   "[2021-12-01] what's a good secret santa gift under 20 euros"
+  ],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 28.2,
+  "store_ms": [
+   11.9,
+   11.3,
+   9.5
+  ]
+ },
+ "s0-8|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2024-01-08] reorg happened, I'm on the mobile team now. Kotlin crash course time",
+   "[2021-04-12] I moved over to the data team this month [April 2021], finally doing some actual ML",
+   "[2019-07-01] First week on the infra team at Wise. Lots of terraform.",
+   "[2022-08-19] how do i convince my landlord to fix the boiler"
+  ],
+  "own_answer": "data team",
+  "own_margin": 2.01,
+  "ms": 27.2,
+  "store_ms": [
+   10.8,
+   10.1,
+   10.3,
+   9.5
+  ]
+ },
+ "s0-8|1": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 40.5,
+  "store_ms": null
+ },
+ "s0-9|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2018-10-03] opened a Monzo account today [3 October 2018], the hot coral card is so cute",
+   "[2022-01-22] switching banks \u2014 moving everything over to Starling this weekend [the weekend of 22 January 2022], monzo's been glitchy",
+   "[2023-05-05] explain ISAs to me like I'm five"
+  ],
+  "own_answer": "Monzo",
+  "own_margin": 1.196,
+  "ms": 35.6,
+  "store_ms": [
+   10.4,
+   10.5,
+   11.2
+  ]
+ },
+ "s0-10|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2023-08-29] Moved to Gothenburg for work! Had to register with a new doctor, Dr. Lindqvist at the v\u00e5rdcentral in Majorna",
+   "[2020-03-11] My GP Dr. Okafor says my blood pressure is borderline. Tips?",
+   "[2024-01-15] what's the swedish word for 'prescription'"
+  ],
+  "own_answer": "Dr. Okafor",
+  "own_margin": 5.648,
+  "ms": 31.8,
+  "store_ms": [
+   14.9,
+   11.8,
+   11.2
+  ]
+ },
+ "s0-11|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2025-10-02] work gave me a MacBook Pro M4 so the air is now the couch laptop lol",
+   "[2020-09-01] my thinkpad x1 carbon keyboard is amazing honestly",
+   "[2023-03-12] finally caved and bought a macbook air m2, the thinkpad's going to my nephew",
+   "[2024-06-06] how do I split screen on mac"
+  ],
+  "own_answer": "macbook air m2",
+  "own_margin": -1.464,
+  "ms": 29.3,
+  "store_ms": [
+   10.7,
+   10.5,
+   11.0,
+   9.8
+  ]
+ },
+ "s0-11|1": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2025-10-02] work gave me a MacBook Pro M4 so the air is now the couch laptop lol",
+   "[2023-03-12] finally caved and bought a macbook air m2, the thinkpad's going to my nephew",
+   "[2024-06-06] how do I split screen on mac",
+   "[2020-09-01] my thinkpad x1 carbon keyboard is amazing honestly"
+  ],
+  "own_answer": "MacBook Pro M4",
+  "own_margin": -2.192,
+  "ms": 30.9,
+  "store_ms": null
+ },
+ "s0-12|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2022-11-02] Started working with a running coach, Aisha, aiming for the Valencia marathon next december",
+   "[2023-12-04] VALENCIA DONE. 3:41. aisha cried more than me",
+   "[2024-05-20] Aisha moved to Dubai so she can't coach me anymore :( Bruno from my club is taking over",
+   "[2024-05-22] what are good recovery foods after long runs"
+  ],
+  "own_answer": "Aisha",
+  "own_margin": 5.194,
+  "ms": 28.7,
+  "store_ms": [
+   11.3,
+   11.1,
+   11.3,
+   11.5
+  ]
+ },
+ "s0-13|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2022-08-30] Signed for Hackney Wanderers! Clapton were fun but the new lot actually train",
+   "[2019-09-08] playing sunday league for Clapton Rovers this season, left back",
+   "[2021-02-14] valentines dinner ideas that aren't cringe"
+  ],
+  "own_answer": "Clapton Rovers",
+  "own_margin": 1.891,
+  "ms": 28.3,
+  "store_ms": [
+   12.6,
+   11.7,
+   9.2
+  ]
+ },
+ "s0-14|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2020-02-03] started at Zalando as a junior frontend dev \ud83c\udf89",
+   "[2022-03-28] got promoted to mid-level! raise is decent too",
+   "[2023-07-07] how do I prepare for a salary negotiation",
+   "[2025-01-13] senior engineer as of this month [January 2025]. finally"
+  ],
+  "own_answer": "junior frontend dev",
+  "own_margin": 7.278,
+  "ms": 30.3,
+  "store_ms": [
+   12.0,
+   10.5,
+   11.3,
+   10.7
+  ]
+ },
+ "s0-14|1": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2022-03-28] got promoted to mid-level! raise is decent too",
+   "[2020-02-03] started at Zalando as a junior frontend dev \ud83c\udf89",
+   "[2025-01-13] senior engineer as of this month [January 2025]. finally",
+   "[2023-07-07] how do I prepare for a salary negotiation"
+  ],
+  "own_answer": "mid-level",
+  "own_margin": 0.986,
+  "ms": 28.3,
+  "store_ms": null
+ },
+ "s0-15|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 29.2,
+  "store_ms": [
+   11.7,
+   11.9
+  ]
+ },
+ "s0-15|1": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2023-10-03] ok so long story but I dropped the pixel in the Seine during my Paris trip (yes really) and ended up getting an iPhone 15 at the Apple store on Rue de Rivoli, anyway what museums should I do tomorrow [4 October 2023]",
+   "[2021-05-17] my pixel 6 battery dies by 4pm, normal?"
+  ],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 30.8,
+  "store_ms": null
+ },
+ "s0-16|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 25.1,
+  "store_ms": [
+   12.8,
+   11.2,
+   10.0
+  ]
+ },
+ "s0-17|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 26.7,
+  "store_ms": [
+   11.1,
+   10.4,
+   10.9
+  ]
+ },
+ "s0-18|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2025-11-18] can you help me rewrite this slack message so it doesn't sound passive aggressive? context: since the reorg in october my new manager Dana keeps scheduling 8am calls and I want to push back",
+   "[2022-05-10] my manager Olu is great, really protective of our focus time",
+   "[2025-11-20] what's a good book on managing up"
+  ],
+  "own_answer": "Dana",
+  "own_margin": 4.163,
+  "ms": 33.4,
+  "store_ms": [
+   11.9,
+   11.1,
+   10.5
+  ]
+ },
+ "s0-19|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2020-12-26] got a samsung s21 for xmas!!",
+   "[2024-08-08] switched to a pixel 8, the s21 screen cracked one too many times",
+   "[2024-08-09] how do I transfer whatsapp chats from android to android"
+  ],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 36.2,
+  "store_ms": [
+   12.4,
+   11.1,
+   13.4
+  ]
+ },
+ "s0-20|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2023-09-12] quit anytime fitness. doing yoga at Lotus Flow studio 3x a week instead, my back thanks me",
+   "[2021-02-01] member at Anytime Fitness on Collins St now, 24h access is clutch",
+   "[2023-09-15] best yoga mat under $100?"
+  ],
+  "own_answer": "Lotus Flow studio",
+  "own_margin": -0.353,
+  "ms": 28.6,
+  "store_ms": [
+   11.3,
+   11.9,
+   11.5
+  ]
+ },
+ "s0-21|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2020-07-04] Ana and I are moving in together next month [August 2020]!",
+   "[2023-01-30] ana and i split up. amicable but still sucks",
+   "[2023-11-11] how to plan a first date that isn't drinks",
+   "[2024-06-18] Rhea's birthday is next week [the week after 18 June 2024], she loves ceramics, ideas?"
+  ],
+  "own_answer": "Ana",
+  "own_margin": -0.533,
+  "ms": 26.6,
+  "store_ms": [
+   12.1,
+   11.1,
+   11.5,
+   10.2
+  ]
+ },
+ "s0-22|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 30.7,
+  "store_ms": [
+   9.6,
+   9.6,
+   12.3
+  ]
+ },
+ "s0-23|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2023-05-20] dropped the data science thing, it wasnt for me. Signed up for the UX design bootcamp at General Assembly instead, starts June",
+   "[2023-01-09] Enrolled in the IBM data science certificate on Coursera",
+   "[2023-06-01] figma shortcuts cheat sheet?"
+  ],
+  "own_answer": "UX design bootcamp",
+  "own_margin": -2.592,
+  "ms": 42.4,
+  "store_ms": [
+   13.5,
+   12.0,
+   12.3
+  ]
+ },
+ "s0-24|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2022-04-14] Keto's done, I was miserable. Doing a mediterranean diet now per my cardiologist",
+   "[2021-08-02] day 1 of keto lol pray for me"
+  ],
+  "own_answer": "mediterranean",
+  "own_margin": 9.133,
+  "ms": 33.7,
+  "store_ms": [
+   14.7,
+   11.5
+  ]
+ },
+ "s0-25|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2022-02-17] fechei a conta no ita\u00fa, everything's on Nubank now. no fees",
+   "[2018-11-05] abri conta no Ita\u00fa hoje \u2014 anyway, how do I set up a budget spreadsheet?",
+   "[2022-03-01] what's a good emergency fund size"
+  ],
+  "own_answer": "Nubank",
+  "own_margin": 0.043,
+  "ms": 52.8,
+  "store_ms": [
+   13.3,
+   11.4,
+   14.7
+  ]
+ },
+ "s0-26|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2024-02-02] not doing chess club anymore, too many late nights. joined a book club at the Newtown library instead",
+   "[2019-10-10] joined the Wellington chess club, rated 1200 lol",
+   "[2024-02-05] short novels for a book club pick?"
+  ],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 44.4,
+  "store_ms": [
+   16.2,
+   13.5,
+   13.5
+  ]
+ },
+ "s0-27|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2020-07-07] trip got cancelled so I dropped spanish. picked up french since my company has a Paris office",
+   "[2019-02-01] learning spanish for my trip to Mexico",
+   "[2025-06-15] ok french is on hold, I'm doing Italian now because of my partner's family in Bologna",
+   "[2023-03-03] what's the capital of Mongolia"
+  ],
+  "own_answer": "Italian",
+  "own_margin": 5.725,
+  "ms": 28.7,
+  "store_ms": [
+   12.5,
+   11.3,
+   12.1,
+   10.3
+  ]
+ },
+ "s0-28|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 23.1,
+  "store_ms": [
+   10.8,
+   10.1
+  ]
+ },
+ "s0-29|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 22.3,
+  "store_ms": [
+   12.0,
+   11.8
+  ]
+ },
+ "s0-30|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2019-07-21] we adopted a beagle today [21 July 2019], named him Biscuit",
+   "[2021-01-05] biscuit ate a sock. vet says he'll be fine",
+   "[2024-10-10] best podcast for long drives?"
+  ],
+  "own_answer": "Biscuit",
+  "own_margin": 5.176,
+  "ms": 26.8,
+  "store_ms": [
+   11.8,
+   11.6,
+   10.0
+  ]
+ },
+ "s0-31|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 22.7,
+  "store_ms": [
+   11.7,
+   11.1
+  ]
+ },
+ "s0-32|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 22.2,
+  "store_ms": [
+   12.3,
+   18.1
+  ]
+ },
+ "s0-33|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 22.3,
+  "store_ms": [
+   12.4,
+   10.5
+  ]
+ },
+ "s0-34|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2022-03-01] Started learning Brazilian Portuguese on Duolingo, 30 day streak",
+   "[2024-04-04] what's a quick weeknight pasta"
+  ],
+  "own_answer": "Brazilian Portuguese",
+  "own_margin": 1.175,
+  "ms": 23.9,
+  "store_ms": [
+   12.1,
+   10.9
+  ]
+ },
+ "s0-35|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2023-09-04] Fatima is my new manager, she seems sharp",
+   "[2025-03-11] my teammate Jon moved under Greg after the restructure, glad I didn't get shuffled",
+   "[2025-03-12] template for a 1:1 agenda?"
+  ],
+  "own_answer": "Fatima",
+  "own_margin": 8.016,
+  "ms": 24.2,
+  "store_ms": [
+   10.8,
+   10.2,
+   10.0
+  ]
+ },
+ "s0-36|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2021-04-15] got a membership at Boulderwelt Ost, finally sending V3s",
+   "[2022-12-20] gift ideas for a climber?"
+  ],
+  "own_answer": "Boulderwelt Ost",
+  "own_margin": 2.009,
+  "ms": 25.6,
+  "store_ms": [
+   11.3,
+   10.8
+  ]
+ },
+ "s0-37|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2019-09-21] I married In\u00eas today [21 September 2019] in Porto \ud83d\udc8d",
+   "[2022-02-14] in\u00eas wants a weekend away, somewhere in spain?"
+  ],
+  "own_answer": "In\u00eas",
+  "own_margin": 4.085,
+  "ms": 23.2,
+  "store_ms": [
+   10.9,
+   10.7
+  ]
+ },
+ "s0-38|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2022-11-25] black friday win: Dell XPS 13 for 900 bucks",
+   "[2024-07-07] laptop fan is loud when on zoom, fixes?"
+  ],
+  "own_answer": "Dell XPS 13",
+  "own_margin": 0.306,
+  "ms": 23.3,
+  "store_ms": [
+   11.5,
+   10.9
+  ]
+ },
+ "s0-39|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2021-10-02] seeing a physio called Marek Nowak for my shoulder, twice a week",
+   "[2023-04-18] my sister switched physios to someone in Krak\u00f3w city centre, she says it's way better. I'm sticking with Marek tho"
+  ],
+  "own_answer": "Marek Nowak",
+  "own_margin": 1.333,
+  "ms": 24.4,
+  "store_ms": [
+   10.4,
+   10.3
+  ]
+ },
+ "s0-40|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 21.6,
+  "store_ms": [
+   12.6,
+   9.1
+  ]
+ },
+ "s0-41|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 21.0,
+  "store_ms": [
+   11.9,
+   10.5
+  ]
+ },
+ "s0-42|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 21.0,
+  "store_ms": [
+   12.1,
+   10.0
+  ]
+ },
+ "s0-43|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2021-03-03] my sister's doctor, Dr. Mehta, put her on a new med",
+   "[2021-03-04] what are side effects of metformin"
+  ],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 22.4,
+  "store_ms": [
+   9.5,
+   10.2
+  ]
+ },
+ "s0-44|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 22.3,
+  "store_ms": [
+   10.8,
+   9.1
+  ]
+ },
+ "s0-45|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 21.8,
+  "store_ms": [
+   12.9,
+   10.5
+  ]
+ },
+ "s0-46|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 20.9,
+  "store_ms": [
+   10.1,
+   9.8
+  ]
+ },
+ "s0-47|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 21.5,
+  "store_ms": [
+   11.8,
+   9.9
+  ]
+ },
+ "s0-48|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 21.2,
+  "store_ms": [
+   10.1,
+   11.1
+  ]
+ },
+ "s0-49|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2025-01-01] is german grammar really that bad",
+   "[2024-09-01] started German classes at the Goethe-Institut, A1"
+  ],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 22.8,
+  "store_ms": [
+   10.9,
+   8.7
+  ]
+ },
+ "s0-50|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2022-06-06] my wife just got an offer from Siemens! I'm still at Bosch, so we're both in Stuttgart engineering land",
+   "[2022-06-10] celebration dinner ideas"
+  ],
+  "own_answer": "Bosch",
+  "own_margin": 2.321,
+  "ms": 23.0,
+  "store_ms": [
+   11.2,
+   16.5
+  ]
+ },
+ "s0-51|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2023-01-15] brother moved to Sydney for uni, house feels empty. I'm staying put in Perth",
+   "[2023-02-20] cheap flights perth to sydney?"
+  ],
+  "own_answer": "Perth",
+  "own_margin": 0.767,
+  "ms": 23.7,
+  "store_ms": [
+   10.6,
+   9.3
+  ]
+ },
+ "s0-52|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2024-05-05] my mate Liam got a tesla model y and won't shut up about it. my mazda 3 does the job fine",
+   "[2024-05-06] how long do car batteries last"
+  ],
+  "own_answer": "mazda 3",
+  "own_margin": 2.466,
+  "ms": 26.3,
+  "store_ms": [
+   10.6,
+   9.5
+  ]
+ },
+ "s0-53|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2021-11-11] took mom to Dr. Rao for her knee. My own appointment with Dr. Chen is thursday",
+   "[2021-11-12] what to ask a doctor about recurring migraines"
+  ],
+  "own_answer": "Dr. Chen",
+  "own_margin": 1.954,
+  "ms": 20.7,
+  "store_ms": [
+   12.1,
+   11.6
+  ]
+ },
+ "s0-54|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 22.5,
+  "store_ms": [
+   11.8,
+   10.4
+  ]
+ },
+ "s0-55|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2023-04-04] partner went vegan this month [April 2023], i'm still doing paleo so dinners are... interesting",
+   "[2023-04-05] meals that work for both vegan and paleo?"
+  ],
+  "own_answer": "paleo",
+  "own_margin": 2.256,
+  "ms": 23.3,
+  "store_ms": [
+   9.8,
+   11.0
+  ]
+ },
+ "s0-56|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 26.1,
+  "store_ms": [
+   11.5,
+   10.0,
+   10.0
+  ]
+ },
+ "s0-57|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 22.7,
+  "store_ms": [
+   10.4,
+   11.0
+  ]
+ },
+ "s0-58|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2024-04-01] my best friend Daan just left ING for Adyen, and funny enough I'm leaving Unilever too \u2014 starting at Philips in Eindhoven next month [May 2024]",
+   "[2020-01-10] I'm at Unilever in Rotterdam, been there three years",
+   "[2024-04-03] moving checklist pls"
+  ],
+  "own_answer": "Philips",
+  "own_margin": 3.242,
+  "ms": 25.6,
+  "store_ms": [
+   10.3,
+   11.0,
+   8.9
+  ]
+ },
+ "s0-58|1": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2024-04-01] my best friend Daan just left ING for Adyen, and funny enough I'm leaving Unilever too \u2014 starting at Philips in Eindhoven next month [May 2024]",
+   "[2020-01-10] I'm at Unilever in Rotterdam, been there three years",
+   "[2024-04-03] moving checklist pls"
+  ],
+  "own_answer": "Unilever in Rotterdam",
+  "own_margin": 4.124,
+  "ms": 32.8,
+  "store_ms": null
+ },
+ "s0-59|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2025-09-01] Westpoort folded over the summer, joined AFC Zuid's veterans squad now",
+   "[2025-03-15] My son just joined the Ajax youth academy (!!!). I still play veterans futsal with FC Westpoort on wednesdays",
+   "[2025-03-16] how to talk to a 12 year old about pressure in sport"
+  ],
+  "own_answer": "AFC Zuid",
+  "own_margin": 0.651,
+  "ms": 28.4,
+  "store_ms": [
+   10.8,
+   11.4,
+   11.0
+  ]
+ }
+}

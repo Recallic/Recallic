@@ -80,7 +80,8 @@ With none of these, a `service` key falls back to the key's own user, which ever
 | `mode` | server's `recall.mode` | `cautious` reads with a stricter reader and declines more (more "I don't know"); `helpful` answers more counting, ordering and "how long between" questions. |
 | `limit` | 5 | Memories given to the model per run. |
 | `store_user_messages` | `True` | Store the user's messages after each run (after recalling). |
-| `tell_model_on_decline` | `True` | When nothing answers, tell the model not to guess about the user's past. |
+| `tell_model_on_decline` | `True` | When Recallic finds no memory at all, tell the model not to guess about the user's past. |
+| `keep_on_decline` | `True` | When Recallic declines but found memories, still give them to the model, with a note that Recallic is not sure they answer the message. `False`: a decline gives the no-record note only. Also applies to the `recall_memory` tool. |
 | `add_tools` | `False` | Also give the model `recall_memory(query)` and `save_memory(fact)` tools for this run's user. |
 | `source_id` | `recallic` | The provider's source id in Agent Framework. |
 
@@ -88,6 +89,8 @@ Notes:
 
 * `memory.tools(user_id)` returns the two tools for one user, if you want to add them to an agent yourself.
 * `format_memories(recall_result)` turns any Recallic recall result into the text the provider gives the model.
+* Every memory is shown with its date, and the model is told that a fact stays true until a later memory changes
+  it, so it can use an older fact that nothing has replaced.
 * Only the user's messages are stored, not the model's replies.
 * Needs Recallic server 0.2.5 or newer. Tested with agent-framework-core 1.26.0.
 

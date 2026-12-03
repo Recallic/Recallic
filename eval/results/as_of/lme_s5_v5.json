@@ -1,0 +1,295 @@
+{
+  "dataset": "LongMemEval_S (cleaned)",
+  "embedder": "st:BAAI/bge-small-en-v1.5",
+  "engine": "in-process brute force",
+  "questions": 100,
+  "turns": 49061,
+  "answer_check": "deepset/roberta-base-squad2",
+  "ranker_model": "eval/data/dev/retrieval.jsonl, embedder=st:BAAI/bge-small-en-v1.5 + LoCoMo dev conversations (5)",
+  "deep_recall": false,
+  "keep_on_decline": false,
+  "stored_in_earlier_run": false,
+  "recall_settings": {
+    "second_pass": {
+      "enabled": true,
+      "keep": 5,
+      "search": 2,
+      "seeds": 3,
+      "weight": 0.5,
+      "neighbours": 2,
+      "max_gap_minutes": 60
+    },
+    "rerank": {
+      "enabled": false,
+      "model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "candidates": 100,
+      "keep": 3,
+      "context": true,
+      "context_gap_minutes": 60,
+      "context_max_words": null,
+      "max_length": 256,
+      "threads": null,
+      "device": null,
+      "preload": true,
+      "first": "chat",
+      "auto": false
+    },
+    "answer_check": {
+      "enabled": true,
+      "model": "deepset/roberta-base-squad2",
+      "cautious": {
+        "model": "Recallic/recallic-reader",
+        "revision": "bf611f013e6ad0c83fd873b1735dfdc88ae9fd7d",
+        "threshold": 0.0,
+        "verify": false
+      },
+      "max_length": 384,
+      "stride": 128,
+      "device": null,
+      "max_answer_tokens": 30,
+      "threshold": null,
+      "rerank": true,
+      "restore_case": false,
+      "calculation_questions": true,
+      "verify": {
+        "enabled": false,
+        "model": "cross-encoder/qnli-electra-base",
+        "threshold": 0.001
+      },
+      "reject_non_statements": true,
+      "other_people": {
+        "enabled": true,
+        "asked_relation": true,
+        "named_subjects": true
+      },
+      "subject_contrast": {
+        "enabled": true,
+        "min_contrast": 0.0,
+        "max_alternatives": 3
+      }
+    },
+    "keep_results_on_decline": false
+  },
+  "systems": {
+    "recallix": {
+      "knowledge-update": {
+        "recall@5": 0.8929,
+        "hit@5": 0.9286,
+        "recall@10": 1.0,
+        "hit@10": 1.0,
+        "n": 14
+      },
+      "multi-session": {
+        "recall@5": 0.512,
+        "hit@5": 0.72,
+        "recall@10": 0.5733,
+        "hit@10": 0.72,
+        "n": 25
+      },
+      "single-session-assistant": {
+        "recall@5": 0.8182,
+        "hit@5": 0.8182,
+        "recall@10": 0.9091,
+        "hit@10": 0.9091,
+        "n": 11
+      },
+      "single-session-preference": {
+        "recall@5": 0.5833,
+        "hit@5": 0.6667,
+        "recall@10": 0.75,
+        "hit@10": 0.8333,
+        "n": 6
+      },
+      "single-session-user": {
+        "recall@5": 0.9615,
+        "hit@5": 1.0,
+        "recall@10": 1.0,
+        "hit@10": 1.0,
+        "n": 13
+      },
+      "temporal-reasoning": {
+        "recall@5": 0.66,
+        "hit@5": 0.8,
+        "recall@10": 0.72,
+        "hit@10": 0.8,
+        "n": 25
+      },
+      "overall": {
+        "recall@5": 0.7106,
+        "hit@5": 0.8191,
+        "recall@10": 0.7855,
+        "hit@10": 0.8511,
+        "n": 94
+      }
+    },
+    "recallix_ranked": {
+      "knowledge-update": {
+        "recall@5": 0.8929,
+        "hit@5": 0.9286,
+        "recall@10": 1.0,
+        "hit@10": 1.0,
+        "n": 14
+      },
+      "multi-session": {
+        "recall@5": 0.6187,
+        "hit@5": 0.88,
+        "recall@10": 0.7433,
+        "hit@10": 0.88,
+        "n": 25
+      },
+      "single-session-assistant": {
+        "recall@5": 0.9091,
+        "hit@5": 0.9091,
+        "recall@10": 0.9091,
+        "hit@10": 0.9091,
+        "n": 11
+      },
+      "single-session-preference": {
+        "recall@5": 0.5833,
+        "hit@5": 0.6667,
+        "recall@10": 0.5833,
+        "hit@10": 0.6667,
+        "n": 6
+      },
+      "single-session-user": {
+        "recall@5": 0.8846,
+        "hit@5": 0.9231,
+        "recall@10": 0.9615,
+        "hit@10": 1.0,
+        "n": 13
+      },
+      "temporal-reasoning": {
+        "recall@5": 0.6867,
+        "hit@5": 0.88,
+        "recall@10": 0.8133,
+        "hit@10": 0.88,
+        "n": 25
+      },
+      "overall": {
+        "recall@5": 0.7461,
+        "hit@5": 0.883,
+        "recall@10": 0.8395,
+        "hit@10": 0.9043,
+        "n": 94
+      }
+    },
+    "dense": {
+      "knowledge-update": {
+        "recall@5": 0.6786,
+        "hit@5": 0.9286,
+        "recall@10": 0.9286,
+        "hit@10": 1.0,
+        "n": 14
+      },
+      "multi-session": {
+        "recall@5": 0.4893,
+        "hit@5": 0.88,
+        "recall@10": 0.702,
+        "hit@10": 0.92,
+        "n": 25
+      },
+      "single-session-assistant": {
+        "recall@5": 0.8182,
+        "hit@5": 0.8182,
+        "recall@10": 1.0,
+        "hit@10": 1.0,
+        "n": 11
+      },
+      "single-session-preference": {
+        "recall@5": 0.6667,
+        "hit@5": 0.6667,
+        "recall@10": 0.8333,
+        "hit@10": 0.8333,
+        "n": 6
+      },
+      "single-session-user": {
+        "recall@5": 0.7308,
+        "hit@5": 0.7692,
+        "recall@10": 0.8077,
+        "hit@10": 0.8462,
+        "n": 13
+      },
+      "temporal-reasoning": {
+        "recall@5": 0.4733,
+        "hit@5": 0.6,
+        "recall@10": 0.6067,
+        "hit@10": 0.72,
+        "n": 25
+      },
+      "overall": {
+        "recall@5": 0.5965,
+        "hit@5": 0.7766,
+        "recall@10": 0.7683,
+        "hit@10": 0.8723,
+        "n": 94
+      }
+    },
+    "bm25": {
+      "knowledge-update": {
+        "recall@5": 0.8571,
+        "hit@5": 0.9286,
+        "recall@10": 0.8571,
+        "hit@10": 0.9286,
+        "n": 14
+      },
+      "multi-session": {
+        "recall@5": 0.516,
+        "hit@5": 0.8,
+        "recall@10": 0.644,
+        "hit@10": 0.8,
+        "n": 25
+      },
+      "single-session-assistant": {
+        "recall@5": 0.9091,
+        "hit@5": 0.9091,
+        "recall@10": 0.9091,
+        "hit@10": 0.9091,
+        "n": 11
+      },
+      "single-session-preference": {
+        "recall@5": 0.3333,
+        "hit@5": 0.3333,
+        "recall@10": 0.6667,
+        "hit@10": 0.6667,
+        "n": 6
+      },
+      "single-session-user": {
+        "recall@5": 0.9615,
+        "hit@5": 1.0,
+        "recall@10": 0.9615,
+        "hit@10": 1.0,
+        "n": 13
+      },
+      "temporal-reasoning": {
+        "recall@5": 0.5867,
+        "hit@5": 0.76,
+        "recall@10": 0.72,
+        "hit@10": 0.84,
+        "n": 25
+      },
+      "overall": {
+        "recall@5": 0.6816,
+        "hit@5": 0.8191,
+        "recall@10": 0.7723,
+        "hit@10": 0.8617,
+        "n": 94
+      }
+    }
+  },
+  "timing_seconds": {
+    "recallix_ingest_s": 1184.0,
+    "recallix_query_s": 31.3,
+    "dense_s": 0.1,
+    "bm25_s": 1.7
+  },
+  "llm_calls": 0,
+  "api_cost_usd": 0.0,
+  "abstention": {
+    "unanswerable_declined": 0.3333333333333333,
+    "answerable_wrongly_declined": 0.09574468085106383,
+    "n_unanswerable": 6,
+    "n_answerable": 94,
+    "auc_top_relevance": 0.7313829787234043,
+    "auc_answer_margin": 0.799645390070922
+  }
+}

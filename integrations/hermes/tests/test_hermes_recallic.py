@@ -27,6 +27,8 @@ from agent.memory_manager import MemoryManager  # noqa: E402
 PLUGIN_DIR = Path(__file__).resolve().parents[1]
 FACT = "I moved to Pune in March, and my sister Mira is a pediatrician in Goa."
 DECLINE = "None of this user's earlier messages answers their latest message"
+NOT_SURE = "Recallic is not sure these answer the message"
+VALIDITY = "A fact stays true until a later memory changes it."
 
 
 @pytest.fixture
@@ -109,9 +111,22 @@ def test_another_user_gets_nothing(home, remembered):
     mgr.shutdown_all()
 
 
-def test_decline_gives_no_near_misses(home, remembered):
+def test_decline_keeps_memories_with_a_not_sure_note(home, remembered):
     mgr, _ = _agent(home, remembered)
     context = _turn(mgr, 1, "What is my brother's name?")   # never said; a sister and a city are near-misses
+    assert NOT_SURE in context and VALIDITY in context and DECLINE not in context
+    assert "Mira" in context                                 # keep_on_decline (default): the memories still come back
+
+    found = _search(mgr, "What is my brother's name?")
+    assert found["count"] >= 1 and NOT_SURE in found["note"]
+    mgr.shutdown_all()
+
+
+def test_decline_without_keep_on_decline_gives_no_near_misses(home, remembered):
+    cfg = json.loads((home / "recallic.json").read_text())
+    (home / "recallic.json").write_text(json.dumps({**cfg, "keep_on_decline": False}))
+    mgr, _ = _agent(home, remembered)
+    context = _turn(mgr, 1, "What is my brother's name?")
     assert DECLINE in context
     assert "Mira" not in context and "Pune" not in context
 

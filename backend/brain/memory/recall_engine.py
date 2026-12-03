@@ -53,6 +53,21 @@ def reader_speaker(memory):
     return None if sp and sp.strip().lower() in _ASKER_SPEAKERS else sp
 
 
+class _TimelessReader:
+    """recall.as_of: reads "Where did I live in 2023?" as "Where did I live?" (the truth engine already picked the
+    memory that was true in 2023; the memory itself rarely names the year, which made the reader decline)."""
+
+    def __init__(self, checker, as_of):
+        self._checker, self._as_of = checker, as_of
+
+    def __getattr__(self, name):
+        return getattr(self._checker, name)
+
+    def check(self, question, contexts):
+        from backend.brain.features.as_of import without_time
+        return self._checker.check(without_time(question, self._as_of), contexts)
+
+
 class RecallEngine:
     def __init__(self, episodic, semantic):
         self.episodic = episodic
@@ -504,7 +519,11 @@ class RecallEngine:
         all_scored = list(ranked)
 
         truth = TruthEngine()
-        resolved = truth.resolve(ranked)
+        as_of = None
+        if (settings.get("recall.as_of", {}) or {}).get("enabled", False):  # "Where did I work in 2024?"
+            from backend.brain.features.as_of import parse as parse_as_of
+            as_of = parse_as_of(effective_query)
+        resolved = truth.resolve(ranked, as_of=as_of)
 
         # Multi-hop: pull in facts about an entity the top memories point to;
         # rank them above the source only if they answer the asked relation better.
@@ -531,7 +550,7 @@ class RecallEngine:
                     target["is_hop_result"] = better
                     target["relevance"] = max(target["relevance"], src["relevance"] * (1.01 if better else 0.99))
             ranked.sort(key=lambda x: x["relevance"], reverse=True)
-            resolved = truth.resolve(ranked)
+            resolved = truth.resolve(ranked, as_of=as_of)
 
         # Abstain when the best candidate's relevance (which includes the answer-level
         # attribution features) is below the learned threshold, or the configured override.
@@ -547,6 +566,8 @@ class RecallEngine:
             keep_on_decline = settings.get("recall.keep_results_on_decline", False)
         keep_on_decline = bool(keep_on_decline)
         checker = AnswerChecker.from_config()
+        if as_of and checker is not None:  # the time already chose the memory; the reader reads the question without it
+            checker = _TimelessReader(checker, as_of)
         outsider = self._unknown_person(asked, all_scored)
         # recall.aggregation_check: for counting / ordering / time-between questions, whether the memories
         # support every event the question presupposes. mode "decide": that alone answers or declines.
@@ -692,7 +713,7 @@ class RecallEngine:
             "recall_id": recall_id,
             "intent": self.classify_query(analysis),
             "status": status,
-            "answer": self._best_answer(final, memories, asked) if status == "CONSISTENT" else None,
+            "answer": self._best_answer(final, memories, asked, as_of=as_of) if status == "CONSISTENT" else None,
             "memories": memories,
             "receipt": self._recall_receipt(status, resolved, final, threshold, answer_check, outsider, aggregation),
             "debug": {
@@ -908,7 +929,7 @@ class RecallEngine:
         return False
 
     @staticmethod
-    def _best_answer(final, memories, query=""):
+    def _best_answer(final, memories, query="", as_of=None):
         """
         The answer to show: the span the reader was most confident in among the memories it accepted.
         Measured on LoCoMo dev (eval/results/retrieval_fixes): answer token-F1 0.339 -> 0.375 and
@@ -929,6 +950,29 @@ class RecallEngine:
         accepted = [(m, out) for m, out in accepted if m.get("id", out.get("id")) not in outdated]
         if not accepted:
             return None
+        if as_of and not as_of.get("previous"):
+            # recall.as_of: "Where did I work in 2023?" -- the state at a time is the latest thing the user said up to
+            # then. Answers stated later are not candidates (also for facts no pattern knows: cars, gyms, phones),
+            # and among the user's own confident answers the latest before the time wins.
+            cutoff = as_of.get("at")
+            if as_of.get("before"):
+                target = {w for w in re.findall(r"[a-z0-9]+", as_of["before"].lower()) if len(w) >= 3}
+                from backend.brain.features.as_of import effective_time as _eff
+                starts = [_eff(m) for m in final
+                          if target and target <= set(re.findall(r"[a-z0-9]+", str(m.get("content") or "").lower()))]
+                cutoff = min(starts) - 1e-6 if starts else None
+            from backend.brain.features.as_of import effective_time
+            if cutoff is not None:
+                accepted = [(m, out) for m, out in accepted if effective_time(m) <= cutoff
+                            and not someone_elses(m.get("content"), query)]
+                if not accepted:
+                    return None
+                floor = float((settings.get("recall.answer_conflicts", {}) or {}).get("override_min_margin", -0.5))
+                confident = max(accepted, key=lambda p: p[0].get("answer_margin", float("-inf")))
+                pool = [p for p in accepted if p is confident or
+                        (about_the_user(p[0].get("content")) and float(p[0].get("answer_margin") or -99) >= floor)]
+                m, out = max(pool, key=lambda p: effective_time(p[0]))
+                return {"text": m["answer"], "memory_id": out.get("id"), "margin": m.get("answer_margin")}
         if asks_about_now(query):
             # a value a later message says has ended ("resigned from infosys", "sold the honda") is not the user's
             # present: no answer rather than the outdated one
@@ -941,6 +985,13 @@ class RecallEngine:
             accepted = [(m, out) for m, out in accepted if still_current(m) and not someone_elses(m.get("content"), query)]
             if not accepted:
                 return None
+            # "I worked at Starbucks in college" is not the present when another memory answers in the present
+            # ("I work at Google"); alone it is still read as before (memory.facts.change_verbs)
+            from backend.brain.features.facts import _change_verbs_enabled, says_in_past
+            if _change_verbs_enabled():
+                present = [p for p in accepted if not says_in_past(p[0].get("content"), p[0].get("answer"))]
+                if present and len(present) < len(accepted):
+                    accepted = present
             # "Where do I live?": when memories give different answers, the user's latest statement is their present,
             # even when the two share no words to be paired as an update ("i live in delhi" ... "found a flat in pune
             # near my new office"). eval/results/update_set
@@ -952,9 +1003,14 @@ class RecallEngine:
             confident = max(accepted, key=lambda p: p[0].get("answer_margin", float("-inf")))
             # a memory that says the fact changed ("issued revised circular postponing agm to 29th september") may replace
             # it without the margin floor; it still has to be accepted by the reader
+            # A change verb whose value is the reader's answer ("I joined Zoho last week!" read as "Zoho" for "Where do
+            # I work?") is a stated change too, however unsure the reader is (memory.facts.change_verbs).
+            from backend.brain.features.facts import change_values
             pool = [p for p in accepted if p is confident or
                     (about_the_user(p[0].get("content")) and (float(p[0].get("answer_margin") or -99) >= floor
-                                                              or states_change(p[0].get("content"), query)))]
+                                                              or states_change(p[0].get("content"), query)
+                                                              or _norm_answer(p[0].get("answer"))
+                                                              in change_values(p[0].get("content"))))]
             # "Which credit card do I use for booking flights?": when the question narrows the topic and some memories
             # match it ("hdfc regalia for all flight bookings"), a later one that does not ("sbi cashback card for
             # swiggy orders") is a different fact, not an update. eval/results/update_set_fresh

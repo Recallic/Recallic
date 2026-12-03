@@ -1,0 +1,304 @@
+{
+ "systems": {
+  "recallic": {
+   "label": "Recallic + the AI",
+   "counts": {
+    "all": {
+     "declined": 32,
+     "correct": 80,
+     "wrong": 2,
+     "other": 2
+    },
+    "set1": {
+     "declined": 14,
+     "correct": 22,
+     "wrong": 2
+    },
+    "set2": {
+     "declined": 18,
+     "correct": 58,
+     "other": 2
+    },
+    "as_of": {
+     "declined": 17,
+     "correct": 18,
+     "wrong": 1,
+     "other": 2
+    },
+    "current": {
+     "declined": 2,
+     "correct": 20
+    },
+    "unchanged": {
+     "correct": 13,
+     "declined": 9
+    },
+    "no_record": {
+     "correct": 16
+    },
+    "other_person": {
+     "declined": 4,
+     "correct": 13,
+     "wrong": 1
+    }
+   },
+   "store_ms_median": 11.2,
+   "recall_ms_median": 27.0,
+   "wrong": [
+    {
+     "q": "What was my previous employer?",
+     "name": "asof_job_wipro_infosys_zoho",
+     "answer": "Wipro.",
+     "expected": [
+      "Infosys"
+     ],
+     "forbidden": [
+      "Wipro"
+     ]
+    },
+    {
+     "q": "Who is my manager?",
+     "name": "other_colleague_manager_user_suresh",
+     "answer": "Nisha.",
+     "expected": [
+      "Suresh"
+     ],
+     "forbidden": [
+      "Deepak",
+      "Nisha"
+     ]
+    }
+   ]
+  },
+  "recallic_combo": {
+   "label": "Recallic combo (AI, else Recallic's own answer at margin >= 0)",
+   "counts": {
+    "all": {
+     "declined": 14,
+     "correct": 97,
+     "wrong": 2,
+     "other": 3
+    },
+    "set1": {
+     "declined": 2,
+     "correct": 34,
+     "wrong": 2
+    },
+    "set2": {
+     "declined": 12,
+     "correct": 63,
+     "other": 3
+    },
+    "as_of": {
+     "declined": 8,
+     "correct": 26,
+     "wrong": 1,
+     "other": 3
+    },
+    "current": {
+     "declined": 2,
+     "correct": 20
+    },
+    "unchanged": {
+     "correct": 19,
+     "declined": 3
+    },
+    "no_record": {
+     "correct": 16
+    },
+    "other_person": {
+     "correct": 16,
+     "wrong": 1,
+     "declined": 1
+    }
+   },
+   "store_ms_median": 11.2,
+   "recall_ms_median": 27.0,
+   "wrong": [
+    {
+     "q": "What was my previous employer?",
+     "name": "asof_job_wipro_infosys_zoho",
+     "answer": "Wipro.",
+     "expected": [
+      "Infosys"
+     ],
+     "forbidden": [
+      "Wipro"
+     ]
+    },
+    {
+     "q": "Who is my manager?",
+     "name": "other_colleague_manager_user_suresh",
+     "answer": "Nisha.",
+     "expected": [
+      "Suresh"
+     ],
+     "forbidden": [
+      "Deepak",
+      "Nisha"
+     ]
+    }
+   ]
+  },
+  "recallic_alone": {
+   "label": "Recallic alone (no AI)",
+   "counts": {
+    "all": {
+     "correct": 84,
+     "wrong": 9,
+     "declined": 19,
+     "other": 4
+    },
+    "set1": {
+     "correct": 32,
+     "wrong": 4,
+     "declined": 2
+    },
+    "set2": {
+     "correct": 52,
+     "declined": 17,
+     "other": 4,
+     "wrong": 5
+    },
+    "as_of": {
+     "correct": 26,
+     "wrong": 2,
+     "declined": 8,
+     "other": 2
+    },
+    "current": {
+     "declined": 5,
+     "correct": 13,
+     "wrong": 3,
+     "other": 1
+    },
+    "unchanged": {
+     "correct": 16,
+     "other": 1,
+     "declined": 4,
+     "wrong": 1
+    },
+    "no_record": {
+     "correct": 14,
+     "wrong": 2
+    },
+    "other_person": {
+     "correct": 15,
+     "declined": 2,
+     "wrong": 1
+    }
+   },
+   "store_ms_median": 11.2,
+   "recall_ms_median": 27.0,
+   "wrong": [
+    {
+     "q": "What was my previous employer?",
+     "name": "asof_job_wipro_infosys_zoho",
+     "answer": "Wipro",
+     "expected": [
+      "Infosys"
+     ],
+     "forbidden": [
+      "Wipro"
+     ]
+    },
+    {
+     "q": "What car was I driving in June 2025?",
+     "name": "asof_car_swift_nexon",
+     "answer": "Maruti Swift",
+     "expected": [
+      "Nexon"
+     ],
+     "forbidden": [
+      "Swift"
+     ]
+    },
+    {
+     "q": "What phone do I use?",
+     "name": "current_phone_oneplus_pixel_nocue",
+     "answer": "OnePlus 7",
+     "expected": [
+      "Pixel"
+     ],
+     "forbidden": [
+      "OnePlus"
+     ]
+    },
+    {
+     "q": "Who is my employer right now?",
+     "name": "current_job_dps_vedantu_unacademy",
+     "answer": "Vedantu",
+     "expected": [
+      "Unacademy"
+     ],
+     "forbidden": [
+      "DPS",
+      "Vedantu"
+     ]
+    },
+    {
+     "q": "What course am I doing right now?",
+     "name": "current_course_mba_valid_time",
+     "answer": "Coursera machine learning specialization",
+     "expected": [
+      "MBA"
+     ],
+     "forbidden": [
+      "Coursera"
+     ]
+    },
+    {
+     "q": "What car do I own?",
+     "name": "unchanged_mazda_loaner",
+     "answer": "Kia Rio",
+     "expected": [
+      "Mazda"
+     ],
+     "forbidden": [
+      "Kia",
+      "Rio"
+     ]
+    },
+    {
+     "q": "What laptop do I have?",
+     "name": "norecord_laptop_only_phone",
+     "answer": "Pixel 7",
+     "expected": [],
+     "forbidden": [
+      "Pixel"
+     ]
+    },
+    {
+     "q": "Which university did I go to?",
+     "name": "norecord_university_brother",
+     "answer": "IIT Bombay",
+     "expected": [],
+     "forbidden": [
+      "IIT Bombay",
+      "IIT"
+     ]
+    },
+    {
+     "q": "Which phone do I have?",
+     "name": "other_bf_pixel9_gift",
+     "answer": "pixel 9",
+     "expected": [
+      "Pixel 7"
+     ],
+     "forbidden": [
+      "Pixel 9"
+     ]
+    }
+   ]
+  }
+ },
+ "spend_usd": 0.003466,
+ "by_purpose": {
+  "answer": {
+   "usd": 0.003466,
+   "calls": 115,
+   "tokens_in": 18776,
+   "tokens_out": 555
+  }
+ }
+}

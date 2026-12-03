@@ -165,6 +165,11 @@ class Env:
             name, _, prefix = spec[3:].partition("::")
             model = SentenceTransformer(name, cache_folder=os.environ.get("HF_CACHE"))
             return lambda text: model.encode([prefix + text], normalize_embeddings=True)[0].tolist()
+        if spec.startswith("onnx:"):
+            # "onnx:<model>": the same model through onnxruntime (embedded mode; see backend/brain/models/onnx_runtime.py)
+            from backend.brain.models.onnx_runtime import OnnxEncoder
+            enc = OnnxEncoder(spec[5:])
+            return lambda text: enc.encode([text])[0].tolist()
         raise SystemExit(f"unknown embedder {spec!r}")
 
 

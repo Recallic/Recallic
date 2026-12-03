@@ -6,9 +6,9 @@ identity:
     zh_Hans: 召回记忆
 description:
   human:
-    en_US: Look up what this user told the app before. Returns the stored memories that answer the question, or says that no stored memory answers it.
-    zh_Hans: 查找该用户之前告诉过应用的内容。返回能回答问题的已存储记忆，若没有则明确说明。
-  llm: Look up what this user told you in earlier conversations (their facts, plans, preferences). Ask a question, for example "Where does the user live?". When nothing stored answers it, the result says so; then tell the user you have no record instead of guessing.
+    en_US: Look up what this user told the app before. Returns the dated stored memories for the question, says when Recallic is not sure they answer it, or says that no stored memory answers it.
+    zh_Hans: 查找该用户之前告诉过应用的内容。返回与问题相关的带日期的已存储记忆；若 Recallic 不确定它们能否回答，或没有相关记忆，会明确说明。
+  llm: Look up what this user told you in earlier conversations (their facts, plans, preferences). Ask a question, for example "Where does the user live?". Each memory is dated; a fact stays true until a later memory changes it. When the result says Recallic is not sure, or that nothing stored answers it, and none of the memories answers the question, tell the user you have no record instead of guessing.
 parameters:
   - name: query
     type: string
@@ -81,6 +81,17 @@ parameters:
     human_description:
       en_US: Maximum number of memories returned.
       zh_Hans: 返回记忆的最大数量。
+  - name: keep_on_decline
+    type: boolean
+    required: false
+    form: form
+    default: true
+    label:
+      en_US: Keep memories when not sure
+      zh_Hans: 不确定时仍返回记忆
+    human_description:
+      en_US: When Recallic is not sure its memories answer the question, still return them with a note saying so. Off returns only the no-record message.
+      zh_Hans: 当 Recallic 不确定记忆能否回答问题时，仍返回这些记忆并附上说明。关闭则只返回“无记录”提示。
 extra:
   python:
     source: tools/recall_memory.py

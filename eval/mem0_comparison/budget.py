@@ -107,12 +107,58 @@ def install(ledger_path):
 
     wrap(Completions, "chat")
     wrap(Embeddings, "embed")
-    try:  # the Responses API (used by some models): refuse outright, nothing here should use it
-        from openai.resources.responses import Responses
 
-        def refuse(self, *a, **k):
-            raise BudgetExceeded("Responses API is not priced in this harness")
-        Responses.create = refuse
+    def usage_of(resp, kind):
+        u = getattr(resp, "usage", None)
+        if not u:
+            return 0, 0
+        if kind == "responses":
+            return getattr(u, "input_tokens", 0) or 0, getattr(u, "output_tokens", 0) or 0
+        if kind == "chat":
+            return u.prompt_tokens, u.completion_tokens
+        return getattr(u, "prompt_tokens", 0) or getattr(u, "total_tokens", 0), 0
+
+    def wrap_async(cls, name, kind):
+        """Async clients and the Responses API (Graphiti, amendment 9): priced the same way."""
+        original = getattr(cls, name)
+
+        async def call(self, *args, **kwargs):
+            model = kwargs.get("model", "")
+            _price(model)
+            ledger.check()
+            resp = await original(self, *args, **kwargs)
+            ledger.add(PURPOSE["value"], model, *usage_of(resp, kind))
+            return resp
+        setattr(cls, name, call)
+
+    def wrap_sync(cls, name, kind):
+        original = getattr(cls, name)
+
+        def call(self, *args, **kwargs):
+            model = kwargs.get("model", "")
+            _price(model)
+            ledger.check()
+            resp = original(self, *args, **kwargs)
+            ledger.add(PURPOSE["value"], model, *usage_of(resp, kind))
+            return resp
+        setattr(cls, name, call)
+
+    from openai.resources.chat.completions import AsyncCompletions
+    from openai.resources.embeddings import AsyncEmbeddings
+    wrap_async(AsyncCompletions, "create", "chat")
+    wrap_async(AsyncEmbeddings, "create", "embed")
+    for name in ("parse",):
+        if hasattr(Completions, name):
+            wrap_sync(Completions, name, "chat")
+        if hasattr(AsyncCompletions, name):
+            wrap_async(AsyncCompletions, name, "chat")
+    try:
+        from openai.resources.responses import AsyncResponses, Responses
+        for name in ("create", "parse"):
+            if hasattr(Responses, name):
+                wrap_sync(Responses, name, "responses")
+            if hasattr(AsyncResponses, name):
+                wrap_async(AsyncResponses, name, "responses")
     except ImportError:
         pass
     return ledger

@@ -158,7 +158,7 @@ export class Recallic implements INodeType {
 				type: 'boolean',
 				default: true,
 				description:
-					'Whether to return only the essentials (answer, memories, and a plain "no record" message when Recallic declines) instead of the full response',
+					'Whether to return only the essentials (answer, dated memories, and a "not sure" or "no record" message when Recallic declines) instead of the full response',
 				displayOptions: { show: { resource: ['memory'] } },
 			},
 			{
@@ -200,6 +200,14 @@ export class Recallic implements INodeType {
 						default: false,
 						description:
 							'Whether to re-read the candidates with a re-ranker: better when the answer is spread over several memories, slower',
+					},
+					{
+						displayName: 'Keep Memories on Decline',
+						name: 'keepOnDecline',
+						type: 'boolean',
+						default: true,
+						description:
+							'Whether to still return the memories when Recallic is not sure they answer, with a note saying so (off: only the "no record" message)',
 					},
 				],
 			},
@@ -248,6 +256,7 @@ export class Recallic implements INodeType {
 						limit: this.getNodeParameter('maxMemories', i, 5) as number,
 						mode: this.getNodeParameter('mode', i, '') as RecallMode,
 						deep: recallOptions.deep === true,
+						keepOnDecline: recallOptions.keepOnDecline !== false,
 					});
 					const data = unwrap(
 						await this.helpers.httpRequestWithAuthentication.call(this, 'recallicApi', request),

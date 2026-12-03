@@ -7,8 +7,9 @@ Recallic as long-term memory for CrewAI agents, as two tools.
     agent = Agent(role="Assistant", goal="...", backstory="...",
                   tools=recallic_tools(api_key="rx_...", user_id="alice"))
 
-* RecallicRecallTool (`recall_memory`): what this user said before that answers the query, or a note that there is
-  no record (so the agent does not guess). It never hands back near-misses.
+* RecallicRecallTool (`recall_memory`): what this user said before that bears on the query, each memory dated, or a
+  note that there is no record (so the agent does not guess). When Recallic declines but found memories, they come
+  with a note that Recallic is not sure they answer.
 * RecallicSaveTool (`save_memory`): stores a fact the user told the agent.
 
 Why tools and not a CrewAI memory backend: CrewAI's memory storage receives records the crew has already embedded
@@ -31,6 +32,9 @@ from recallic import Memory as RecallicClient
 DECLINE_NOTE = ("No stored memory of this user answers this. If it depends on something they would have told you "
                 "before, say you don't have a record of it rather than guess about their past.")
 HEADER = "Things this user told you before (newest facts win; use only what bears on the question):"
+VALIDITY_NOTE = "(Each memory is dated. A fact stays true until a later memory changes it.)"
+NOT_SURE_NOTE = ("Recallic is not sure these answer the message: if none of them does, say you don't have a record "
+                 "of it rather than guess.")
 
 
 def _when(ts: Any) -> str:
@@ -45,17 +49,25 @@ def _answered(out: dict) -> bool:
 
 
 def format_memories(out: dict, limit: int = 5) -> str:
-    """A Recallic recall result as text for an agent: the memories, or the no-record note."""
-    if not _answered(out):
+    """
+    A Recallic recall result as text for an agent: the dated memories, or the no-record note when there are none.
+
+    A recall made with keep_on_decline=True brings back memories even when Recallic declines; they are shown, with a
+    note that Recallic is not sure they answer the message.
+    """
+    memories = (out.get("memories") or [])[:limit]
+    if not memories:
         return DECLINE_NOTE
-    lines = [HEADER]
-    for m in out["memories"][:limit]:
+    lines = [HEADER, VALIDITY_NOTE]
+    for m in memories:
         when = _when(m.get("timestamp"))
         lines.append(f"- {('[' + when + '] ') if when else ''}{m.get('content_resolved') or m.get('content', '')}")
     computed = out.get("computed_answer")
     if computed and computed.get("text"):
         lines.append(f"Worked out from these memories: {computed['text']} "
                      f"({(out.get('receipt') or {}).get('computed', '')}).")
+    if out.get("status") != "CONSISTENT":
+        lines.append(NOT_SURE_NOTE)
     return "\n".join(lines)
 
 
@@ -99,8 +111,9 @@ class RecallicRecallTool(_RecallicTool):
     """
     Looks up what this user told the agent before.
 
-    Returns the memories that answer the query, newest facts first, or, when Recallic finds none that does, a note
-    telling the agent there is no record and not to guess.
+    Returns the memories that bear on the query, dated, or, when Recallic finds none, a note telling the agent there
+    is no record and not to guess. keep_on_decline (default True): when Recallic declines but found memories, return
+    them with a note that Recallic is not sure they answer; False returns the no-record note instead.
     """
 
     name: str = "recall_memory"
@@ -109,10 +122,11 @@ class RecallicRecallTool(_RecallicTool):
     args_schema: Type[BaseModel] = RecallInput
     mode: Optional[str] = None
     limit: int = 5
+    keep_on_decline: bool = True
 
     def _run(self, query: str) -> str:
         out = self._client.recall(query[:2000], limit=self.limit, agent_id=self.agent_id, user_id=self.user_id,
-                                  mode=self.mode)
+                                  mode=self.mode, keep_on_decline=self.keep_on_decline)
         return format_memories(out, self.limit)
 
     async def _arun(self, query: str) -> str:
@@ -140,7 +154,8 @@ class RecallicSaveTool(_RecallicTool):
 
 def recallic_tools(api_key: Optional[str] = None, *, user_id: Optional[str] = None,
                    base_url: str = "http://localhost:8000", agent_id: str = "crewai", mode: Optional[str] = None,
-                   limit: int = 5, timeout: float = 30.0, client: Optional[RecallicClient] = None) -> List[BaseTool]:
+                   limit: int = 5, timeout: float = 30.0, client: Optional[RecallicClient] = None,
+                   keep_on_decline: bool = True) -> List[BaseTool]:
     """`recall_memory` and `save_memory` for one user, sharing one Recallic client."""
     if client is None:
         if not api_key:
@@ -148,4 +163,5 @@ def recallic_tools(api_key: Optional[str] = None, *, user_id: Optional[str] = No
         client = RecallicClient(api_key=api_key, base_url=base_url, timeout=timeout)
     common = dict(api_key=api_key, base_url=base_url, user_id=user_id, agent_id=agent_id, timeout=timeout,
                   client=client)
-    return [RecallicRecallTool(mode=mode, limit=limit, **common), RecallicSaveTool(**common)]
+    return [RecallicRecallTool(mode=mode, limit=limit, keep_on_decline=keep_on_decline, **common),
+            RecallicSaveTool(**common)]

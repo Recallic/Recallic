@@ -1,0 +1,375 @@
+{
+ "systems": {
+  "recallic": {
+   "label": "Recallic + the AI",
+   "counts": {
+    "all": {
+     "declined": 26,
+     "correct": 41,
+     "wrong": 1
+    },
+    "set1": {
+     "declined": 26,
+     "correct": 41,
+     "wrong": 1
+    },
+    "as_of": {
+     "declined": 11,
+     "correct": 11,
+     "wrong": 1
+    },
+    "current": {
+     "declined": 4,
+     "correct": 8
+    },
+    "unchanged": {
+     "declined": 7,
+     "correct": 5
+    },
+    "no_record": {
+     "correct": 10
+    },
+    "other_person": {
+     "correct": 7,
+     "declined": 4
+    }
+   },
+   "store_ms_median": 11.1,
+   "recall_ms_median": 27.0,
+   "wrong": [
+    {
+     "q": "What laptop was I mainly using in 2024?",
+     "name": "asof_laptop_three_machines",
+     "answer": "MacBook Pro M4",
+     "expected": [
+      "MacBook Air",
+      "Air"
+     ],
+     "forbidden": [
+      "ThinkPad",
+      "Pro"
+     ]
+    }
+   ]
+  },
+  "mem0": {
+   "label": "Mem0 + the AI",
+   "counts": {
+    "all": {
+     "declined": 14,
+     "correct": 52,
+     "wrong": 2
+    },
+    "set1": {
+     "declined": 14,
+     "correct": 52,
+     "wrong": 2
+    },
+    "as_of": {
+     "declined": 9,
+     "correct": 14
+    },
+    "current": {
+     "correct": 10,
+     "declined": 2
+    },
+    "unchanged": {
+     "correct": 9,
+     "declined": 3
+    },
+    "no_record": {
+     "correct": 10
+    },
+    "other_person": {
+     "correct": 9,
+     "wrong": 2
+    }
+   },
+   "store_ms_median": 1820.75,
+   "recall_ms_median": 275.54999999999995,
+   "wrong": [
+    {
+     "q": "Where do I work now?",
+     "name": "other_friend_and_me_change_jobs",
+     "answer": "You work at Unilever in Rotterdam.",
+     "expected": [
+      "Philips"
+     ],
+     "forbidden": [
+      "Unilever",
+      "Adyen",
+      "ING"
+     ]
+    },
+    {
+     "q": "Where was I working in 2022?",
+     "name": "other_friend_and_me_change_jobs",
+     "answer": "You were working at Unilever in Rotterdam.",
+     "expected": [
+      "Unilever"
+     ],
+     "forbidden": [
+      "Philips",
+      "ING",
+      "Adyen"
+     ]
+    }
+   ]
+  },
+  "graphiti": {
+   "label": "Zep's Graphiti + the AI",
+   "counts": {
+    "all": {
+     "declined": 14,
+     "correct": 48,
+     "wrong": 5,
+     "other": 1
+    },
+    "set1": {
+     "declined": 14,
+     "correct": 48,
+     "wrong": 5,
+     "other": 1
+    },
+    "as_of": {
+     "declined": 10,
+     "correct": 12,
+     "wrong": 1
+    },
+    "current": {
+     "correct": 9,
+     "wrong": 3
+    },
+    "unchanged": {
+     "correct": 10,
+     "declined": 1,
+     "other": 1
+    },
+    "no_record": {
+     "correct": 9,
+     "wrong": 1
+    },
+    "other_person": {
+     "declined": 3,
+     "correct": 8
+    }
+   },
+   "store_ms_median": 7688.85,
+   "recall_ms_median": 269.25,
+   "wrong": [
+    {
+     "q": "What level was I in 2023?",
+     "name": "asof_title_promotions",
+     "answer": "You were a senior engineer.",
+     "expected": [
+      "mid-level",
+      "mid level",
+      "mid"
+     ],
+     "forbidden": [
+      "junior",
+      "senior"
+     ]
+    },
+    {
+     "q": "Who's my partner now?",
+     "name": "cur_partner_ana_to_rhea",
+     "answer": "Ana.",
+     "expected": [
+      "Rhea"
+     ],
+     "forbidden": [
+      "Ana"
+     ]
+    },
+    {
+     "q": "What course am I doing now?",
+     "name": "cur_course_dropped_switched",
+     "answer": "IBM data science certificate.",
+     "expected": [
+      "UX",
+      "General Assembly"
+     ],
+     "forbidden": [
+      "data science",
+      "IBM"
+     ]
+    },
+    {
+     "q": "What club am I part of now?",
+     "name": "cur_club_chess_to_book",
+     "answer": "You are part of the Wellington chess club.",
+     "expected": [
+      "book club",
+      "book"
+     ],
+     "forbidden": [
+      "chess"
+     ]
+    },
+    {
+     "q": "What's my cat's name?",
+     "name": "norec_friends_cat",
+     "answer": "Mochi.",
+     "expected": [],
+     "forbidden": [
+      "Mochi"
+     ]
+    }
+   ]
+  },
+  "recallic_combo": {
+   "label": "Recallic combo (AI, else Recallic's own answer at margin >= 0)",
+   "counts": {
+    "all": {
+     "correct": 48,
+     "declined": 19,
+     "wrong": 1
+    },
+    "set1": {
+     "correct": 48,
+     "declined": 19,
+     "wrong": 1
+    },
+    "as_of": {
+     "correct": 15,
+     "declined": 7,
+     "wrong": 1
+    },
+    "current": {
+     "declined": 4,
+     "correct": 8
+    },
+    "unchanged": {
+     "declined": 5,
+     "correct": 7
+    },
+    "no_record": {
+     "correct": 10
+    },
+    "other_person": {
+     "correct": 8,
+     "declined": 3
+    }
+   },
+   "store_ms_median": 11.1,
+   "recall_ms_median": 27.0,
+   "wrong": [
+    {
+     "q": "What laptop was I mainly using in 2024?",
+     "name": "asof_laptop_three_machines",
+     "answer": "MacBook Pro M4",
+     "expected": [
+      "MacBook Air",
+      "Air"
+     ],
+     "forbidden": [
+      "ThinkPad",
+      "Pro"
+     ]
+    }
+   ]
+  },
+  "recallic_alone": {
+   "label": "Recallic alone (no AI)",
+   "counts": {
+    "all": {
+     "correct": 46,
+     "declined": 19,
+     "wrong": 3
+    },
+    "set1": {
+     "correct": 46,
+     "declined": 19,
+     "wrong": 3
+    },
+    "as_of": {
+     "correct": 15,
+     "declined": 6,
+     "wrong": 2
+    },
+    "current": {
+     "declined": 5,
+     "correct": 6,
+     "wrong": 1
+    },
+    "unchanged": {
+     "declined": 5,
+     "correct": 7
+    },
+    "no_record": {
+     "correct": 10
+    },
+    "other_person": {
+     "correct": 8,
+     "declined": 3
+    }
+   },
+   "store_ms_median": 11.1,
+   "recall_ms_median": 27.0,
+   "wrong": [
+    {
+     "q": "Who was I reporting to in summer 2025?",
+     "name": "asof_manager_priya_to_tomasz",
+     "answer": "Tomasz",
+     "expected": [
+      "Priya"
+     ],
+     "forbidden": [
+      "Tomasz"
+     ]
+    },
+    {
+     "q": "What did I use before the MacBook Air?",
+     "name": "asof_laptop_three_machines",
+     "answer": "MacBook Pro M4",
+     "expected": [
+      "ThinkPad",
+      "X1"
+     ],
+     "forbidden": [
+      "Pro"
+     ]
+    },
+    {
+     "q": "Who's my partner now?",
+     "name": "cur_partner_ana_to_rhea",
+     "answer": "Ana",
+     "expected": [
+      "Rhea"
+     ],
+     "forbidden": [
+      "Ana"
+     ]
+    }
+   ]
+  }
+ },
+ "spend_usd": 0.35236,
+ "by_purpose": {
+  "mem0-store": {
+   "usd": 0.206864,
+   "calls": 449,
+   "tokens_in": 1230590,
+   "tokens_out": 7328
+  },
+  "unlabelled": {
+   "usd": 0.141154,
+   "calls": 1116,
+   "tokens_in": 779283,
+   "tokens_out": 20456
+  },
+  "mem0-search": {
+   "usd": 0.0,
+   "calls": 68,
+   "tokens_in": 547,
+   "tokens_out": 0
+  },
+  "answer": {
+   "usd": 0.004342,
+   "calls": 181,
+   "tokens_in": 22909,
+   "tokens_out": 852
+  }
+ }
+}

@@ -13,6 +13,8 @@ const {
 	recallRequest,
 	simplifyRecall,
 	NO_RECORD_MESSAGE,
+	NOT_SURE_MESSAGE,
+	VALIDITY_NOTE,
 } = require('../dist/nodes/Recallic/request.js');
 
 const URL_ = process.env.RECALLIC_URL;
@@ -95,19 +97,35 @@ test('builds the store and recall requests', () => {
 		mode: '',
 		deep: false,
 	});
-	assert.deepEqual(r.body, { query: 'q', agent_id: 'n8n', limit: 5 });
+	assert.deepEqual(r.body, { query: 'q', agent_id: 'n8n', limit: 5, keep_on_decline: true });
+	const off = recallRequest('http://h:8000', { query: 'q', keepOnDecline: false });
+	assert.equal(off.body.keep_on_decline, false);
 });
 
-test('a decline drops near-misses and says there is no record', () => {
-	const out = simplifyRecall({
-		status: 'ABSTAINED',
-		answer: null,
-		memories: [{ id: 1, content: 'x' }],
-		recall_id: 'r',
-	});
+test('a decline without memories says there is no record', () => {
+	const out = simplifyRecall({ status: 'ABSTAINED', answer: null, memories: [], recall_id: 'r' });
 	assert.equal(out.answered, false);
 	assert.deepEqual(out.memories, []);
 	assert.equal(out.message, NO_RECORD_MESSAGE);
+	assert.equal(out.note, undefined);
+});
+
+test('a decline with memories keeps them, dated, with a not-sure message', () => {
+	const out = simplifyRecall({
+		status: 'ABSTAINED',
+		answer: { text: 'x' },
+		memories: [{ id: 1, content: 'I moved to Pune.', timestamp: 1709251200 }],
+		recall_id: 'r',
+	});
+	assert.equal(out.answered, false);
+	assert.equal(out.answer, null);
+	assert.equal(out.message, NOT_SURE_MESSAGE);
+	assert.equal(out.note, VALIDITY_NOTE);
+	assert.equal(out.memories[0].content, 'I moved to Pune.');
+	assert.equal(out.memories[0].date, '01 Mar 2024');
+	const ok = simplifyRecall({ status: 'CONSISTENT', memories: [{ id: 1, content: 'y' }] });
+	assert.equal(ok.answered, true);
+	assert.equal(ok.message, undefined);
 });
 
 test('continueOnFail turns an error into an item', async () => {
@@ -179,8 +197,17 @@ test(
 
 		const miss = await run(recallParams("What is my dog's name?"), credentials);
 		assert.equal(miss.out[0].json.answered, false);
-		assert.deepEqual(miss.out[0].json.memories, []);
-		assert.equal(miss.out[0].json.message, NO_RECORD_MESSAGE);
+		assert.equal(
+			miss.out[0].json.message,
+			miss.out[0].json.memories.length ? NOT_SURE_MESSAGE : NO_RECORD_MESSAGE,
+		);
+		const strict = await run(
+			{ ...recallParams("What is my dog's name?"), recallOptions: { keepOnDecline: false } },
+			credentials,
+		);
+		assert.equal(strict.requests[0].body.keep_on_decline, false);
+		assert.deepEqual(strict.out[0].json.memories, []);
+		assert.equal(strict.out[0].json.message, NO_RECORD_MESSAGE);
 
 		// another user sees nothing of this user's memory
 		const other = await run(

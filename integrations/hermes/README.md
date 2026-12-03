@@ -10,8 +10,10 @@ the mem0 provider, so switching is a few lines of config.
   and no separate LLM, embedder or vector database to configure.
 * **Across sessions and gateways.** Each turn, what this user said before that bears on their message is added
   to it, whatever session or chat it was said in.
-* **Honest.** When nothing answers it, Hermes tells the model there is no record instead of handing it
-  near-misses to guess from. `recallic_search` does the same.
+* **Honest.** Each memory is dated, and the model is told a fact stays true until a later memory changes it.
+  When Recallic is not sure its memories answer the message, the model still gets them with a note to say it has
+  no record if none does (`keep_on_decline`); when no memory comes back, it is told there is no record.
+  `recallic_search` does the same.
 * **Your data stays on your server**, separated per user and per agent.
 
 ## Install
@@ -79,7 +81,8 @@ Secrets go in the profile's `.env`; other settings in `$HERMES_HOME/recallic.jso
 | `limit` | | 5 | Memories added to the user's message per turn (1 to 50). |
 | `memory_type` | | `private` | `shared` makes stored memories visible to the user's other Recallic agents too. |
 | `store_turns` | | `true` | Store the user's message after each turn. |
-| `tell_model_on_decline` | | `true` | When nothing answers, tell the model not to guess about the user's past. |
+| `keep_on_decline` | | `true` | When Recallic is not sure its memories answer, still add them with a "not sure" note (`false`: add the no-record note instead). |
+| `tell_model_on_decline` | | `true` | When no memory comes back, tell the model not to guess about the user's past. |
 | `prefetch_wait_secs` | | 5 | How long a turn waits for recall before going ahead without it (Hermes itself stops at 8). |
 | `timeout` | | 30 | HTTP timeout for Recallic calls, in seconds. |
 

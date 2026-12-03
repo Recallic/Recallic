@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "agent-framework-recallic"
-version = "0.1.1"
+version = "0.1.2"
 description = "Recallic as long-term memory for Microsoft Agent Framework agents: self-hosted, no LLM calls for memory, says when it has no record."
 readme = "README.md"
 license = "Apache-2.0"

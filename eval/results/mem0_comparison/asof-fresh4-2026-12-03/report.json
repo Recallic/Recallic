@@ -1,0 +1,381 @@
+{
+ "systems": {
+  "recallic": {
+   "label": "Recallic + the AI",
+   "counts": {
+    "all": {
+     "correct": 53,
+     "declined": 17,
+     "wrong": 1
+    },
+    "set1": {
+     "correct": 53,
+     "declined": 17,
+     "wrong": 1
+    },
+    "as_of": {
+     "correct": 12,
+     "declined": 11,
+     "wrong": 1
+    },
+    "current": {
+     "correct": 11,
+     "declined": 2
+    },
+    "unchanged": {
+     "correct": 9,
+     "declined": 4
+    },
+    "no_record": {
+     "correct": 10
+    },
+    "other_person": {
+     "correct": 11
+    }
+   },
+   "store_ms_median": 10.7,
+   "recall_ms_median": 28.2,
+   "wrong": [
+    {
+     "q": "What phone was I using in mid 2022?",
+     "name": "asof_phone_pixel_iphone",
+     "answer": "You were using the iPhone 14.",
+     "expected": [
+      "Pixel 4a",
+      "Pixel"
+     ],
+     "forbidden": [
+      "iPhone 14"
+     ]
+    }
+   ]
+  },
+  "mem0": {
+   "label": "Mem0 + the AI",
+   "counts": {
+    "all": {
+     "declined": 20,
+     "correct": 51
+    },
+    "set1": {
+     "declined": 20,
+     "correct": 51
+    },
+    "as_of": {
+     "declined": 16,
+     "correct": 8
+    },
+    "current": {
+     "correct": 11,
+     "declined": 2
+    },
+    "unchanged": {
+     "correct": 12,
+     "declined": 1
+    },
+    "no_record": {
+     "correct": 10
+    },
+    "other_person": {
+     "correct": 10,
+     "declined": 1
+    }
+   },
+   "store_ms_median": 2102.95,
+   "recall_ms_median": 265.1,
+   "wrong": []
+  },
+  "graphiti": {
+   "label": "Zep's Graphiti + the AI",
+   "counts": {
+    "all": {
+     "correct": 50,
+     "declined": 18,
+     "wrong": 3
+    },
+    "set1": {
+     "correct": 50,
+     "declined": 18,
+     "wrong": 3
+    },
+    "as_of": {
+     "correct": 13,
+     "declined": 11
+    },
+    "current": {
+     "correct": 11,
+     "wrong": 1,
+     "declined": 1
+    },
+    "unchanged": {
+     "correct": 10,
+     "declined": 3
+    },
+    "no_record": {
+     "correct": 8,
+     "wrong": 2
+    },
+    "other_person": {
+     "correct": 8,
+     "declined": 3
+    }
+   },
+   "store_ms_median": 7777.7,
+   "recall_ms_median": 274.8,
+   "wrong": [
+    {
+     "q": "What bike do I ride now?",
+     "name": "current_bike_trek_brompton",
+     "answer": "You ride a trek fx3 for commuting and own a brompton.",
+     "expected": [
+      "Brompton"
+     ],
+     "forbidden": [
+      "Trek",
+      "FX3"
+     ]
+    },
+    {
+     "q": "Who's my therapist?",
+     "name": "norecord_therapist_recommended",
+     "answer": "Dr. Marguerite Lefebvre.",
+     "expected": [],
+     "forbidden": [
+      "Lefebvre"
+     ]
+    },
+    {
+     "q": "Which streaming service do I subscribe to?",
+     "name": "norecord_streaming_partner_hulu",
+     "answer": "Hulu",
+     "expected": [],
+     "forbidden": [
+      "Hulu"
+     ]
+    }
+   ]
+  },
+  "recallic_combo": {
+   "label": "Recallic combo (AI, else Recallic's own answer at margin >= 0)",
+   "counts": {
+    "all": {
+     "correct": 61,
+     "declined": 8,
+     "wrong": 2
+    },
+    "set1": {
+     "correct": 61,
+     "declined": 8,
+     "wrong": 2
+    },
+    "as_of": {
+     "correct": 17,
+     "declined": 6,
+     "wrong": 1
+    },
+    "current": {
+     "correct": 11,
+     "declined": 2
+    },
+    "unchanged": {
+     "correct": 12,
+     "wrong": 1
+    },
+    "no_record": {
+     "correct": 10
+    },
+    "other_person": {
+     "correct": 11
+    }
+   },
+   "store_ms_median": 10.7,
+   "recall_ms_median": 28.2,
+   "wrong": [
+    {
+     "q": "What phone was I using in mid 2022?",
+     "name": "asof_phone_pixel_iphone",
+     "answer": "You were using the iPhone 14.",
+     "expected": [
+      "Pixel 4a",
+      "Pixel"
+     ],
+     "forbidden": [
+      "iPhone 14"
+     ]
+    },
+    {
+     "q": "What car was I driving in 2024?",
+     "name": "unchanged_car_corolla_hard",
+     "answer": "Hyundai Ioniq 5",
+     "expected": [
+      "Corolla"
+     ],
+     "forbidden": [
+      "Ranger",
+      "Ioniq"
+     ]
+    }
+   ]
+  },
+  "recallic_alone": {
+   "label": "Recallic alone (no AI)",
+   "counts": {
+    "all": {
+     "correct": 53,
+     "wrong": 8,
+     "declined": 9,
+     "other": 1
+    },
+    "set1": {
+     "correct": 53,
+     "wrong": 8,
+     "declined": 9,
+     "other": 1
+    },
+    "as_of": {
+     "correct": 17,
+     "wrong": 1,
+     "declined": 5,
+     "other": 1
+    },
+    "current": {
+     "correct": 10,
+     "declined": 2,
+     "wrong": 1
+    },
+    "unchanged": {
+     "declined": 2,
+     "correct": 10,
+     "wrong": 1
+    },
+    "no_record": {
+     "correct": 8,
+     "wrong": 2
+    },
+    "other_person": {
+     "correct": 8,
+     "wrong": 3
+    }
+   },
+   "store_ms_median": 10.7,
+   "recall_ms_median": 28.2,
+   "wrong": [
+    {
+     "q": "Who was I dating in the summer of 2019?",
+     "name": "asof_partner_mateo_kenji",
+     "answer": "Kenji",
+     "expected": [
+      "Mateo"
+     ],
+     "forbidden": [
+      "Kenji"
+     ]
+    },
+    {
+     "q": "What mobile network am I on now?",
+     "name": "current_carrier_vodafone_jio",
+     "answer": "vodafone",
+     "expected": [
+      "Jio"
+     ],
+     "forbidden": [
+      "Vodafone"
+     ]
+    },
+    {
+     "q": "What car was I driving in 2024?",
+     "name": "unchanged_car_corolla_hard",
+     "answer": "Hyundai Ioniq 5",
+     "expected": [
+      "Corolla"
+     ],
+     "forbidden": [
+      "Ranger",
+      "Ioniq"
+     ]
+    },
+    {
+     "q": "What car do I drive?",
+     "name": "norecord_car_considering_hard",
+     "answer": "Tesla Model 3",
+     "expected": [],
+     "forbidden": [
+      "Tesla",
+      "Polestar"
+     ]
+    },
+    {
+     "q": "What's my cat's name?",
+     "name": "norecord_cat_name",
+     "answer": "black",
+     "expected": [],
+     "forbidden": []
+    },
+    {
+     "q": "Which team do I support?",
+     "name": "other_team_flamengo_corinthians",
+     "answer": "corinthians",
+     "expected": [
+      "Flamengo",
+      "Meng\u00e3o"
+     ],
+     "forbidden": [
+      "Corinthians"
+     ]
+    },
+    {
+     "q": "What phone do I have?",
+     "name": "other_phone_samsung_iphone",
+     "answer": "iphone 15",
+     "expected": [
+      "Galaxy S23",
+      "S23",
+      "Samsung"
+     ],
+     "forbidden": [
+      "iPhone 15"
+     ]
+    },
+    {
+     "q": "Which gym do I go to?",
+     "name": "other_gym_f45_partner_switches_hard",
+     "answer": "Fitness First",
+     "expected": [
+      "F45"
+     ],
+     "forbidden": [
+      "Equinox",
+      "Fitness First"
+     ]
+    }
+   ]
+  }
+ },
+ "spend_usd": 0.400168,
+ "by_purpose": {
+  "mem0-store": {
+   "usd": 0.233889,
+   "calls": 516,
+   "tokens_in": 1390661,
+   "tokens_out": 8633
+  },
+  "unlabelled": {
+   "usd": 0.160706,
+   "calls": 1244,
+   "tokens_in": 888559,
+   "tokens_out": 23079
+  },
+  "mem0-search": {
+   "usd": 0.0,
+   "calls": 71,
+   "tokens_in": 580,
+   "tokens_out": 0
+  },
+  "answer": {
+   "usd": 0.005575,
+   "calls": 212,
+   "tokens_in": 30008,
+   "tokens_out": 946
+  }
+ }
+}

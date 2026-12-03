@@ -43,6 +43,16 @@ def _track(response):
 
 
 def _request(method, path, json_data=None):
+    if settings.engine_mode() == "embedded":  # in-process index: same protocol, no HTTP, no internal key
+        from backend.utils.local_engine import engine, INSTANCE
+        local = engine()
+        try:
+            out = local.post(path, json_data) if method == "POST" else local.get(path)
+        except ValueError as e:
+            raise EngineError(f"{method} {path} -> 400: {e}") from e
+        with _state_lock:
+            _state["instance"] = INSTANCE
+        return out
     url = f"{settings.engine_url()}{path}"
     headers = {"X-Internal-Key": settings.internal_key()}
     try:

@@ -49,7 +49,8 @@ The reply should mention Pune, with the memory shown as a source.
 | `limit` | 5 | Memories given to the model per message. |
 | `store_user_messages` | on | Store what users say. |
 | `store_assistant_replies` | off | Also store the model's replies. Off by default: memories are what the user said, not what a model guessed. |
-| `tell_model_on_decline` | on | When nothing answers, tell the model not to guess about the user's past. |
+| `keep_on_decline` | on | When Recallic is not sure its memories answer, still give them to the model (each dated) with a note to say it has no record if none does. Off: give nothing. |
+| `tell_model_on_decline` | on | When no memory comes back at all, tell the model not to guess about the user's past. |
 | `show_sources` | on | Show recalled memories as sources under the reply. |
 | `agent_id` | `open-webui` | Recallic agent id; memories written here are read back here. |
 

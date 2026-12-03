@@ -1,0 +1,919 @@
+{
+ "s0-0|0": {
+  "memories": [
+   "User finished their first week at Shopify in Toronto around April 12, 2019. They found the onboarding to be intense but feel positively about the team.",
+   "User accepted an offer from Stripe and their last day at Shopify is December 9, 2026. They will be moving to the Stripe office in Dublin in March 2027."
+  ],
+  "ms": 271.8,
+  "store_ms": [
+   7822.3,
+   1782.6,
+   2643.7
+  ],
+  "store_errors": 0
+ },
+ "s0-0|1": {
+  "memories": [
+   "User accepted an offer from Stripe and their last day at Shopify is December 9, 2026. They will be moving to the Stripe office in Dublin in March 2027.",
+   "User finished their first week at Shopify in Toronto around April 12, 2019. They found the onboarding to be intense but feel positively about the team."
+  ],
+  "ms": 306.4,
+  "store_ms": null,
+  "store_errors": 0
+ },
+ "s0-1|0": {
+  "memories": [
+   "User has been living in Lisbon since August 2022 and finds the Alfama neighborhood pretty, although the hills are challenging to navigate.",
+   "User moved from Lisbon to Porto around February 18, 2023, where rent is significantly cheaper and they are located right by the river."
+  ],
+  "ms": 273.7,
+  "store_ms": [
+   1711.4,
+   1191.0,
+   2668.8
+  ],
+  "store_errors": 0
+ },
+ "s0-2|0": {
+  "memories": [
+   "User joined Anytime Fitness around May 29, 2021, appreciating the 24/7 access as a game changer for night owls like them.",
+   "User cancelled their PureGym membership on May 17, 2021, because the gym was always packed after 5 PM.",
+   "User signed up for PureGym near work on September 3, 2019, with a membership cost of \u00a324 a month.",
+   "User is seeking tips for beginner deadlift form as they continue their fitness journey."
+  ],
+  "ms": 266.5,
+  "store_ms": [
+   2438.5,
+   2099.6,
+   2656.6,
+   2450.6
+  ],
+  "store_errors": 0
+ },
+ "s0-2|1": {
+  "memories": [
+   "User cancelled their PureGym membership on May 17, 2021, because the gym was always packed after 5 PM.",
+   "User joined Anytime Fitness around May 29, 2021, appreciating the 24/7 access as a game changer for night owls like them.",
+   "User signed up for PureGym near work on September 3, 2019, with a membership cost of \u00a324 a month.",
+   "User is seeking tips for beginner deadlift form as they continue their fitness journey."
+  ],
+  "ms": 273.1,
+  "store_ms": null,
+  "store_errors": 0
+ },
+ "s0-3|0": {
+  "memories": [
+   "User sold their 2012 Honda Civic to a college student for $4,000 and purchased a Kia Niro hybrid, noting that the mileage is unreal.",
+   "User's 2012 Honda Civic passed its inspection again around December 3, 2026, with 180,000 miles and is still going strong."
+  ],
+  "ms": 272.9,
+  "store_ms": [
+   2708.3,
+   2321.8,
+   2856.7
+  ],
+  "store_errors": 0
+ },
+ "s0-4|0": {
+  "memories": [
+   "User and Mateo are going to Valencia for a week in the summer of 2027, marking their first trip together.",
+   "User and Mateo broke up around January 11, 2020, and it was a mutual decision, although it still feels difficult for the user.",
+   "User has been seeing a guy named Kenji for a couple of months as of June 3, 2021, and he is a sous chef who spoils her with food."
+  ],
+  "ms": 274.2,
+  "store_ms": [
+   2201.8,
+   2476.3,
+   1909.2,
+   2473.9
+  ],
+  "store_errors": 0
+ },
+ "s0-4|1": {
+  "memories": [
+   "User has been seeing a guy named Kenji for a couple of months as of June 3, 2021, and he is a sous chef who spoils her with food.",
+   "User and Mateo broke up around January 11, 2020, and it was a mutual decision, although it still feels difficult for the user.",
+   "User and Mateo are going to Valencia for a week in the summer of 2027, marking their first trip together."
+  ],
+  "ms": 249.0,
+  "store_ms": null,
+  "store_errors": 0
+ },
+ "s0-5|0": {
+  "memories": [
+   "User's Pixel 4a screen cracked for the second time around January 27, 2023, leading them to switch to an iPhone 14, which they are still learning to navigate.",
+   "User got a Pixel 4a on October 10, 2020, and finds its camera quality comparable to phones that are twice the price."
+  ],
+  "ms": 282.2,
+  "store_ms": [
+   2335.7,
+   1122.6,
+   2770.5
+  ],
+  "store_errors": 0
+ },
+ "s0-5|1": {
+  "memories": [
+   "User got a Pixel 4a on October 10, 2020, and finds its camera quality comparable to phones that are twice the price.",
+   "User's Pixel 4a screen cracked for the second time around January 27, 2023, leading them to switch to an iPhone 14, which they are still learning to navigate."
+  ],
+  "ms": 257.6,
+  "store_ms": null,
+  "store_errors": 0
+ },
+ "s0-6|0": {
+  "memories": [
+   "User is moving out of their Peckham flat at the end of December 2022 and is relocating to a new place in Walthamstow. The new landlord is a man named Mr. Haddad, who seems more responsive than the previous landlady.",
+   "User's landlady, Mrs. Okafor, fixed the boiler after 3 weeks of communication, which involved sending about 12 emails, around December 2, 2020."
+  ],
+  "ms": 243.7,
+  "store_ms": [
+   1965.2,
+   2677.5,
+   1780.5
+  ],
+  "store_errors": 0
+ },
+ "s0-7|0": {
+  "memories": [
+   "User's insurance stopped covering Dr. Ingrid Solberg, so they had to switch therapists and will start with Dr. Priya Raman next week. User feels nervous about re-explaining everything.",
+   "User had their first session with Dr. Ingrid Solberg on February 7, 2019, and believes that cognitive behavioral therapy (CBT) will help with their anxiety.",
+   "User requested podcast recommendations for a long drive on October 30, 2022."
+  ],
+  "ms": 284.9,
+  "store_ms": [
+   3077.8,
+   2422.8,
+   1855.6
+  ],
+  "store_errors": 0
+ },
+ "s0-7|1": {
+  "memories": [
+   "User had their first session with Dr. Ingrid Solberg on February 7, 2019, and believes that cognitive behavioral therapy (CBT) will help with their anxiety.",
+   "User's insurance stopped covering Dr. Ingrid Solberg, so they had to switch therapists and will start with Dr. Priya Raman next week. User feels nervous about re-explaining everything.",
+   "User requested podcast recommendations for a long drive on October 30, 2022."
+  ],
+  "ms": 268.5,
+  "store_ms": null,
+  "store_errors": 0
+ },
+ "s0-8|0": {
+  "memories": [
+   "User had a long day on July 14, 2023, due to Q3 planning running over and a reorganization announcement. User's manager Fatima Zahra is moving to the platform organization, and starting Monday, user will report to Tomasz Nowak.",
+   "User's new manager is Fatima Zahra, who is significantly better than the previous manager, as she blocks off time for 1:1 meetings.",
+   "User's cat knocked coffee onto their keyboard on July 14, 2023.",
+   "User requested help to draft notes for their first 1:1 meeting with Tomasz Nowak."
+  ],
+  "ms": 252.3,
+  "store_ms": [
+   2501.1,
+   4168.3,
+   1747.2
+  ],
+  "store_errors": 0
+ },
+ "s0-8|1": {
+  "memories": [
+   "User had a long day on July 14, 2023, due to Q3 planning running over and a reorganization announcement. User's manager Fatima Zahra is moving to the platform organization, and starting Monday, user will report to Tomasz Nowak.",
+   "User's new manager is Fatima Zahra, who is significantly better than the previous manager, as she blocks off time for 1:1 meetings.",
+   "User requested help to draft notes for their first 1:1 meeting with Tomasz Nowak.",
+   "User's cat knocked coffee onto their keyboard on July 14, 2023."
+  ],
+  "ms": 325.0,
+  "store_ms": null,
+  "store_errors": 0
+ },
+ "s0-9|0": {
+  "memories": [
+   "User's doctor informed them that their iron levels are low, prompting them to add fish back into their diet and transition to a pescatarian diet as of December 3, 2026.",
+   "User has returned to eating everything and has been off the pescatarian diet since around Christmas 2026.",
+   "User is on Day 10 of going vegetarian as of December 3, 2026, and hasn't missed meat as much as expected."
+  ],
+  "ms": 264.6,
+  "store_ms": [
+   2466.1,
+   2201.7,
+   2791.4,
+   2309.2
+  ],
+  "store_errors": 0
+ },
+ "s0-9|1": {
+  "memories": [
+   "User has returned to eating everything and has been off the pescatarian diet since around Christmas 2026.",
+   "User's doctor informed them that their iron levels are low, prompting them to add fish back into their diet and transition to a pescatarian diet as of December 3, 2026.",
+   "User is on Day 10 of going vegetarian as of December 3, 2026, and hasn't missed meat as much as expected."
+  ],
+  "ms": 252.3,
+  "store_ms": null,
+  "store_errors": 0
+ },
+ "s0-10|0": {
+  "memories": [
+   "User moved all their money over to Revolut around August 31, 2021, due to better currency exchange rates for their frequent work travel and closed their Monzo account on the same day.",
+   "User opened a Monzo account on June 14, 2018, and finds the instant notifications addictive",
+   "User is looking for a name for their sourdough starter."
+  ],
+  "ms": 263.3,
+  "store_ms": [
+   1805.2,
+   2939.0,
+   1716.2
+  ],
+  "store_errors": 0
+ },
+ "s0-11|0": {
+  "memories": [
+   "User started at Zalando as a junior data analyst on February 3, 2020, feeling nervous but excited about the new role.",
+   "User was promoted to Senior Data Scientist on April 1, 2023, skipping the regular Data Scientist level entirely."
+  ],
+  "ms": 243.9,
+  "store_ms": [
+   2268.9,
+   1820.4,
+   2384.9
+  ],
+  "store_errors": 0
+ },
+ "s0-12|0": {
+  "memories": [
+   "User is still paying for Netflix despite the recent price increase on January 18, 2019, because they enjoy watching K-dramas on the platform.",
+   "User cancelled their Netflix subscription around November 25, 2021, and switched to Disney+ to watch Marvel content and for their nephew's visits."
+  ],
+  "ms": 288.1,
+  "store_ms": [
+   2536.9,
+   2904.4,
+   1208.7
+  ],
+  "store_errors": 0
+ },
+ "s0-13|0": {
+  "memories": [
+   "User completed the first week of Mechanical Engineering at TU Delft around September 1-8, 2017 and found Calculus to be brutal.",
+   "User switched from Mechanical Engineering to Industrial Design Engineering at TU Delft around July 2, 2018, expressing that they should have made this change from the start."
+  ],
+  "ms": 259.1,
+  "store_ms": [
+   2064.4,
+   2509.2,
+   1651.8
+  ],
+  "store_errors": 0
+ },
+ "s0-14|0": {
+  "memories": [
+   "User hired a running coach named Kwame Mensah on March 14, 2022, to prepare for the Berlin marathon scheduled for September 2022.",
+   "User completed the Berlin marathon on September 25, 2022, with a finishing time of 3:41, attributing their success to the effective training plan provided by their coach, Kwame Mensah.",
+   "User's running coach, Kwame Mensah, moved to Accra, and now they are working with a new coach named Sofia Lindqvist for the London marathon scheduled for 2023. Sofia focuses more on strength training.",
+   "User is seeking advice on what to eat the night before a long run."
+  ],
+  "ms": 267.5,
+  "store_ms": [
+   2203.9,
+   2171.9,
+   2455.3,
+   1730.1
+  ],
+  "store_errors": 0
+ },
+ "s0-15|0": {
+  "memories": [
+   "User gave up on learning Japanese around February 14, 2021, stating that kanji was too difficult. They are now learning Korean because their boyfriend's family is from Busan.",
+   "User achieved a streak of 100 days on Duolingo learning Japanese as of May 20, 2019, and has finally started to click with hiragana."
+  ],
+  "ms": 265.1,
+  "store_ms": [
+   2762.9,
+   2512.6,
+   1645.3
+  ],
+  "store_errors": 0
+ },
+ "s0-15|1": {
+  "memories": [
+   "User gave up on learning Japanese around February 14, 2021, stating that kanji was too difficult. They are now learning Korean because their boyfriend's family is from Busan.",
+   "User achieved a streak of 100 days on Duolingo learning Japanese as of May 20, 2019, and has finally started to click with hiragana."
+  ],
+  "ms": 248.7,
+  "store_ms": null,
+  "store_errors": 0
+ },
+ "s0-16|0": {
+  "memories": [
+   "User left Wipro around May 2022 and is now working at Thoughtworks, where they are adjusting to daily pair programming.",
+   "User switched from Infosys to Wipro in Bangalore on October 15, 2019 for a better salary package.",
+   "User joined Infosys in Bangalore as a systems engineer on August 1, 2017, after successfully completing campus placement."
+  ],
+  "ms": 263.3,
+  "store_ms": [
+   2562.5,
+   2466.9,
+   1083.4,
+   2302.3
+  ],
+  "store_errors": 0
+ },
+ "s0-17|0": {
+  "memories": [
+   "User loves living in Berlin and thinks Kreuzberg has the best d\u00f6ner.",
+   "User moved to Munich for a new job around January 8, 2024. They find Munich cleaner but miss the chaos of Berlin."
+  ],
+  "ms": 268.4,
+  "store_ms": [
+   1922.8,
+   1107.4,
+   2410.2
+  ],
+  "store_errors": 0
+ },
+ "s0-18|0": {
+  "memories": [
+   "User got a MacBook Air M2 through a work refresh around December 2026, which is silent and has a battery that lasts all day.",
+   "User is passing down their Dell XPS 13 to their little brother for school.",
+   "User's Dell XPS 13 keeps overheating when running Docker and is seeking fixes for this issue.",
+   "User's brother reports that the Dell XPS 13 is still overheating, and user advised him to clean the fans."
+  ],
+  "ms": 264.4,
+  "store_ms": [
+   1678.7,
+   2845.7,
+   2198.7
+  ],
+  "store_errors": 0
+ },
+ "s0-19|0": {
+  "memories": [
+   "User bought a Trek FX3 bicycle for commuting on April 2, 2019, and finds it much better than using the tube.",
+   "User expressed sadness about the theft of their Trek FX3 bicycle.",
+   "User bought a Brompton bicycle around November 5, 2022, so they can fold it and bring it inside the office.",
+   "User's Trek FX3 bicycle was stolen outside the station on October 18, 2022, despite being secured with a D-lock.",
+   "User is seeking information on how to patch an inner tube for their bicycle."
+  ],
+  "ms": 252.5,
+  "store_ms": [
+   1810.3,
+   2311.8,
+   2955.1,
+   1716.0
+  ],
+  "store_errors": 0
+ },
+ "s0-20|0": {
+  "memories": [
+   "User's car insurance with Allianz renews in November 2026 and is considering whether it is worth shopping around for better options.",
+   "User switched their car insurance from Allianz to HUK-Coburg around November 2026 and saved almost 300 euros a year."
+  ],
+  "ms": 306.8,
+  "store_ms": [
+   2496.4,
+   3375.8,
+   1973.2
+  ],
+  "store_errors": 0
+ },
+ "s0-21|0": {
+  "memories": [
+   "User has been seeing Dr. Mwangi as their GP for 10 years, and she is retiring in January 2027, which makes user feel gutted.",
+   "User met their new GP, Dr. Luis Alvarez, on July 19, 2022. The meeting felt a bit rushed, but user thinks he seems fine."
+  ],
+  "ms": 255.5,
+  "store_ms": [
+   2397.6,
+   1969.1,
+   1128.2
+  ],
+  "store_errors": 0
+ },
+ "s0-22|0": {
+  "memories": [
+   "User is drumming for a new band called Velvet Monsoon as of August 27, 2021, which has a psych rock vibe.",
+   "User played drums in a gig with The Paper Lanterns on November 11, 2018, and requested prayers for the performance.",
+   "User quit The Paper Lanterns around April 3, 2021, due to creative differences, specifically citing issues with the singer's behavior as a nightmare.",
+   "User is looking for a good metronome app as of December 3, 2026."
+  ],
+  "ms": 285.2,
+  "store_ms": [
+   2771.1,
+   2227.3,
+   2141.5,
+   2325.5
+  ],
+  "store_errors": 0
+ },
+ "s0-23|0": {
+  "memories": [
+   "User dropped Spotify and moved to Apple Music around March 6, 2024, because it is bundled in Apple One, and it took a long time to transfer their playlists.",
+   "User listened to 60,000 minutes of music on Spotify in 2020, according to their Spotify Wrapped report."
+  ],
+  "ms": 258.8,
+  "store_ms": [
+   1970.8,
+   1241.2,
+   2041.1
+  ],
+  "store_errors": 0
+ },
+ "s0-24|0": {
+  "memories": [
+   "User and their girlfriend Aisha split up after 4 years together on February 8, 2022, and user needs time to process this change.",
+   "User's girlfriend Aisha is making biryani tonight, and user considers her the best cook they know.",
+   "User is taking Lena to a ramen restaurant for their 6-month anniversary on December 3, 2026, and is seeking tips on what to order.",
+   "User is looking for recommendations for a good beginner climbing shoe."
+  ],
+  "ms": 260.7,
+  "store_ms": [
+   2441.3,
+   2062.6,
+   1738.0,
+   2158.8
+  ],
+  "store_errors": 0
+ },
+ "s0-25|0": {
+  "memories": [
+   "User is on the payments team at Nubank and primarily works on PIX integrations.",
+   "User finally got the internal transfer to the fraud detection team at Nubank around May 26, 2023, after wanting it for a year.",
+   "User was invited to an offsite by their old payments teammates and is still planning to attend.",
+   "User requested a book recommendation on anomaly detection.",
+   "User's dishwasher broke around the week of May 22, 2023.",
+   "User's sister got engaged around the week of May 22, 2023."
+  ],
+  "ms": 279.1,
+  "store_ms": [
+   2715.1,
+   4351.9,
+   2222.2
+  ],
+  "store_errors": 0
+ },
+ "s0-26|0": {
+  "memories": [
+   "User joined Leith Runners around February 19, 2023, and enjoys the Sunday long runs along the water of Leith, describing them as gorgeous.",
+   "User participated in intervals training with Hackney Harriers on Tuesday, August 11, 2020, and found it to be very challenging.",
+   "User is moving to Edinburgh in early 2027 and will miss the Hackney Harriers training group."
+  ],
+  "ms": 266.2,
+  "store_ms": [
+   2027.8,
+   1755.0,
+   2261.8,
+   1585.0
+  ],
+  "store_errors": 0
+ },
+ "s0-26|1": {
+  "memories": [
+   "User is moving to Edinburgh in early 2027 and will miss the Hackney Harriers training group.",
+   "User joined Leith Runners around February 19, 2023, and enjoys the Sunday long runs along the water of Leith, describing them as gorgeous.",
+   "User participated in intervals training with Hackney Harriers on Tuesday, August 11, 2020, and found it to be very challenging."
+  ],
+  "ms": 281.5,
+  "store_ms": null,
+  "store_errors": 0
+ },
+ "s0-27|0": {
+  "memories": [
+   "User ported to Jio around August 17, 2023, and now experiences 5G coverage everywhere.",
+   "User experiences poor Vodafone signal in their new flat in Pune, with only 1 bar of signal strength as of December 4, 2019."
+  ],
+  "ms": 291.7,
+  "store_ms": [
+   2024.4,
+   2004.8,
+   1161.5
+  ],
+  "store_errors": 0
+ },
+ "s0-28|0": {
+  "memories": [
+   "User adopted a beagle named Pepper from the shelter around May 11, 2019, and she has already eaten a sock.",
+   "User is looking for recommendations for good tax software for freelancers."
+  ],
+  "ms": 241.4,
+  "store_ms": [
+   2405.0,
+   1756.6,
+   1762.3
+  ],
+  "store_errors": 0
+ },
+ "s0-28|1": {
+  "memories": [
+   "User adopted a beagle named Pepper from the shelter around May 11, 2019, and she has already eaten a sock."
+  ],
+  "ms": 274.8,
+  "store_ms": null,
+  "store_errors": 0
+ },
+ "s0-29|0": {
+  "memories": [
+   "User has been banking with Nubank since 2018 and considers the purple card iconic.",
+   "User is looking for a good Brazilian dessert for a party."
+  ],
+  "ms": 261.2,
+  "store_ms": [
+   2185.9,
+   1853.4
+  ],
+  "store_errors": 0
+ },
+ "s0-30|0": {
+  "memories": [
+   "User started learning Portuguese with a tutor in S\u00e3o Paulo over Zoom around September 1, 2020, and describes the tutor as amazing",
+   "User is seeking help to write a cover letter for a UX role"
+  ],
+  "ms": 252.3,
+  "store_ms": [
+   2625.6,
+   2013.9,
+   1746.9
+  ],
+  "store_errors": 0
+ },
+ "s0-31|0": {
+  "memories": [
+   "User's dentist is Dr. Hiroshi Tanaka, who recommended that user needs a filling around April 19, 2021."
+  ],
+  "ms": 263.6,
+  "store_ms": [
+   1833.8,
+   1313.5
+  ],
+  "store_errors": 0
+ },
+ "s0-32|0": {
+  "memories": [
+   "User bought a used 2016 Toyota Corolla with 60,000 km on December 3, 2026. The car is described as nothing fancy but reliable.",
+   "User test drove a Hyundai Ioniq 5 for fun around December 3, 2026, but found it to be way out of budget.",
+   "User's brother recently got a Ford Ranger and is very enthusiastic about it, often talking about the vehicle.",
+   "User asked for a reminder on how to calculate a tip of 18%."
+  ],
+  "ms": 261.3,
+  "store_ms": [
+   2481.8,
+   1920.4,
+   3438.3,
+   1721.0
+  ],
+  "store_errors": 0
+ },
+ "s0-33|0": {
+  "memories": [
+   "User has been a Boca Juniors fan since birth and is excited about the supercl\u00e1sico match happening on December 4, 2026, expressing that they can't sleep in anticipation.",
+   "User is looking for a good empanada dough recipe."
+  ],
+  "ms": 289.0,
+  "store_ms": [
+   2725.1,
+   2208.9
+  ],
+  "store_errors": 0
+ },
+ "s0-34|0": {
+  "memories": [
+   "User has been working at Siemens Healthineers in Erlangen since 2021, focusing on MRI software development.",
+   "User requested the translation of 'see you soon' into Finnish on February 14, 2025."
+  ],
+  "ms": 253.0,
+  "store_ms": [
+   2936.1,
+   1055.1,
+   2075.7
+  ],
+  "store_errors": 0
+ },
+ "s0-35|0": {
+  "memories": [
+   "User moved into a flat in Kilimani, Nairobi around March 28, 2021, and enjoys an unreal view of Ngong Hills from their new home.",
+   "User's cousin moved to Mombasa for work around November 2022 and describes the heat there as insane."
+  ],
+  "ms": 267.8,
+  "store_ms": [
+   2535.3,
+   1852.1,
+   1576.1
+  ],
+  "store_errors": 0
+ },
+ "s0-36|0": {
+  "memories": [
+   "User had a rough but useful therapy session with Dr. Elena Petrova on August 24, 2022, focusing on work-related issues.",
+   "User requested a suggestion for a 20-minute yoga routine."
+  ],
+  "ms": 259.1,
+  "store_ms": [
+   2242.6,
+   1879.2
+  ],
+  "store_errors": 0
+ },
+ "s0-37|0": {
+  "memories": [
+   "User's flatmate tried climbing once but now only goes to Kletterzentrum, indicating a preference shift away from Boulderwelt M\u00fcnchen Ost.",
+   "User got a yearly pass at Boulderwelt M\u00fcnchen Ost and goes climbing there three times a week starting around January 9, 2023",
+   "User is seeking advice on the best way to tape a finger pulley injury."
+  ],
+  "ms": 273.2,
+  "store_ms": [
+   2106.3,
+   1970.4,
+   1818.1
+  ],
+  "store_errors": 0
+ },
+ "s0-38|0": {
+  "memories": [
+   "User picked up a Specialized Allez for road riding on March 17, 2019, marking their first proper road bike.",
+   "User is planning to participate in a sportive in Girona in spring 2026 and is seeking advice."
+  ],
+  "ms": 340.2,
+  "store_ms": [
+   3424.3,
+   1211.8,
+   2829.4
+  ],
+  "store_errors": 0
+ },
+ "s0-39|0": {
+  "memories": [
+   "User's partner is currently following a keto diet, which makes cooking dinner together interesting.",
+   "User went fully vegan in January 2026 and feels great two months into the lifestyle change."
+  ],
+  "ms": 251.2,
+  "store_ms": [
+   2928.7,
+   2147.8,
+   1922.2
+  ],
+  "store_errors": 0
+ },
+ "s0-40|0": {
+  "memories": [
+   "User's sister got a job at Unilever in their marketing team around May 14, 2022, and User feels proud of her."
+  ],
+  "ms": 259.0,
+  "store_ms": [
+   1852.3,
+   1169.1
+  ],
+  "store_errors": 0
+ },
+ "s0-41|0": {
+  "memories": [
+   "User moved to Toronto around November 26, 2026 and is currently apartment hunting in the Leslieville neighborhood.",
+   "User is looking for good winter coat brands that are affordable and not overly expensive."
+  ],
+  "ms": 291.7,
+  "store_ms": [
+   1958.1,
+   1895.6
+  ],
+  "store_errors": 0
+ },
+ "s0-42|0": {
+  "memories": [
+   "User completed their first 10k run on May 2, 2021, without stopping."
+  ],
+  "ms": 289.1,
+  "store_ms": [
+   1902.9,
+   1067.6,
+   1844.8
+  ],
+  "store_errors": 0
+ },
+ "s0-43|0": {
+  "memories": [
+   "User is considering getting a car and is torn between a Tesla Model 3 and a Polestar 2 around December 3, 2026.",
+   "User decided to hold off on getting a car due to high prices and will continue using the tram instead, around June 2, 2024.",
+   "User is looking for a good way to learn touch typing around January 13, 2025."
+  ],
+  "ms": 257.0,
+  "store_ms": [
+   2054.7,
+   2190.0,
+   1964.4
+  ],
+  "store_errors": 0
+ },
+ "s0-44|0": {
+  "memories": [
+   "User's friend Ola has been recommending that they see her therapist, Dr. Marguerite Lefebvre, and user is considering it.",
+   "User is seeking help to write an email requesting a deadline extension."
+  ],
+  "ms": 263.7,
+  "store_ms": [
+   2196.8,
+   1951.5
+  ],
+  "store_errors": 0
+ },
+ "s0-45|0": {
+  "memories": [
+   "User wants to have a black cat one day and plans to give it a ridiculous name."
+  ],
+  "ms": 271.0,
+  "store_ms": [
+   1840.7,
+   1069.7
+  ],
+  "store_errors": 0
+ },
+ "s0-46|0": {
+  "memories": [
+   "User joined Barclays as a risk analyst in Canary Wharf during the week of January 16, 2023.",
+   "User is preparing for the CFA Level 1 exam and is seeking the best ways to study for it."
+  ],
+  "ms": 279.9,
+  "store_ms": [
+   2350.2,
+   1779.4
+  ],
+  "store_errors": 0
+ },
+ "s0-47|0": {
+  "memories": [
+   "User's boyfriend is named Tomas, and he pays for Hulu. They watch 'The Bear' together."
+  ],
+  "ms": 274.4,
+  "store_ms": [
+   1666.5,
+   2040.6
+  ],
+  "store_errors": 0
+ },
+ "s0-48|0": {
+  "memories": [
+   "User started Italian classes in November 2026 and finds the verb conjugations challenging, expressing this with 'mamma mia'."
+  ],
+  "ms": 261.2,
+  "store_ms": [
+   1941.0,
+   1585.0
+  ],
+  "store_errors": 0
+ },
+ "s0-49|0": {
+  "memories": [
+   "User is seeking information on how to report a landlord to the council in the UK as of January 4, 2022.",
+   "User's landlord has not fixed the mould in the bathroom for 2 months as of December 10, 2021.",
+   "User is looking for recommendations for good mould removal sprays as of January 5, 2022."
+  ],
+  "ms": 281.4,
+  "store_ms": [
+   1916.0,
+   1867.1,
+   1714.4
+  ],
+  "store_errors": 0
+ },
+ "s0-50|0": {
+  "memories": [
+   "User's husband, Wei Jie, just started working at Shopee around March 4, 2022, creating a friendly rivalry between their households.",
+   "User is a product designer at Grab in Singapore, having been with the company since 2020.",
+   "User is looking for a good laksa spot near Tanjong Pagar."
+  ],
+  "ms": 279.0,
+  "store_ms": [
+   2215.8,
+   2474.3,
+   1845.1
+  ],
+  "store_errors": 0
+ },
+ "s0-51|0": {
+  "memories": [
+   "User's new roommate moved in around September 1, 2021, with her dog named Max, who is a golden retriever. User's dog Luna is obsessed with Max.",
+   "User has a dog named Luna, who is a husky, and is currently shedding excessively as of April 15, 2020.",
+   "User is seeking information on how often to deworm a dog as of December 3, 2026."
+  ],
+  "ms": 264.6,
+  "store_ms": [
+   2401.3,
+   2411.9,
+   1938.4
+  ],
+  "store_errors": 0
+ },
+ "s0-51|1": {
+  "memories": [
+   "User's new roommate moved in around September 1, 2021, with her dog named Max, who is a golden retriever. User's dog Luna is obsessed with Max.",
+   "User has a dog named Luna, who is a husky, and is currently shedding excessively as of April 15, 2020.",
+   "User is seeking information on how often to deworm a dog as of December 3, 2026."
+  ],
+  "ms": 264.2,
+  "store_ms": null,
+  "store_errors": 0
+ },
+ "s0-52|0": {
+  "memories": [
+   "User lives in Leeds and finds Headingley to be a lively area.",
+   "User's brother Callum moved to Manchester for his PhD, allowing them to visit each other by train."
+  ],
+  "ms": 247.5,
+  "store_ms": [
+   2045.6,
+   2327.3,
+   1095.2
+  ],
+  "store_errors": 0
+ },
+ "s0-53|0": {
+  "memories": [
+   "User's Mazda 3 needs new tires as of December 3, 2026.",
+   "User's dad bought a BMW X5, which has caused dissatisfaction for their mum.",
+   "User asked how often they should rotate tires."
+  ],
+  "ms": 260.1,
+  "store_ms": [
+   1893.6,
+   1976.9,
+   1624.4
+  ],
+  "store_errors": 0
+ },
+ "s0-54|0": {
+  "memories": [
+   "User's wife sees her GP, Dr. Brennan, at a different practice where she gets appointments much faster.",
+   "User saw their GP, Dr. Kofi Osei, about their knee on February 13, 2023, and was referred to physiotherapy.",
+   "User requested help finding physiotherapy exercises for patellar tendinopathy."
+  ],
+  "ms": 246.5,
+  "store_ms": [
+   2059.9,
+   2789.2
+  ],
+  "store_errors": 0
+ },
+ "s0-55|0": {
+  "memories": [
+   "User's boyfriend supports Corinthians, leading to tense matchdays in their household.",
+   "User is a fan of Flamengo, expressing their support with the phrase 'MENG\u00c3O CAMPE\u00c3O' and stating 'flamengo till I die' on November 23, 2019."
+  ],
+  "ms": 301.4,
+  "store_ms": [
+   1939.7,
+   2186.6,
+   1911.5
+  ],
+  "store_errors": 0
+ },
+ "s0-56|0": {
+  "memories": [
+   "User's colleague Rania is learning Arabic for her trip to Amman, while User practices Mandarin tones every morning before work."
+  ],
+  "ms": 267.2,
+  "store_ms": [
+   2426.6,
+   1136.2
+  ],
+  "store_errors": 0
+ },
+ "s0-57|0": {
+  "memories": [
+   "Ines quit her job and her new manager is Holly Brandt, who is reportedly much better to work with.",
+   "User had a 1:1 meeting with their manager Rachel Goldberg on March 4, 2024, which went well. Rachel wants User to lead the Q2 migration project.",
+   "User had drinks with Ines on March 21, 2024, and learned that Ines's manager, Dev Patel, is difficult to work with. Ines is considering quitting her job.",
+   "User is seeking guidance on how to write a project kickoff document."
+  ],
+  "ms": 286.0,
+  "store_ms": [
+   2172.0,
+   3664.2,
+   2632.3
+  ],
+  "store_errors": 0
+ },
+ "s0-58|0": {
+  "memories": [
+   "User is seeking guidance on how to set up WhatsApp on a new phone without losing their chats.",
+   "User upgraded to the Samsung Galaxy S23 on March 18, 2023, and is impressed by the zoom feature.",
+   "User got their mum an iPhone 15 for her birthday around November 2023 and is now her full-time tech support."
+  ],
+  "ms": 259.1,
+  "store_ms": [
+   2230.9,
+   2221.4,
+   2027.7
+  ],
+  "store_errors": 0
+ },
+ "s0-59|0": {
+  "memories": [
+   "User's partner is named Jordan and goes to Equinox, but User prefers to stay at F45 and loves their F45 crew, despite Jordan's attempts to convince them to switch.",
+   "User's partner Jordan canceled their membership at Equinox and joined Fitness First around September 1, 2024, reportedly for a cheaper option.",
+   "User signed up at F45 in Bondi on February 21, 2022, and finds the classes to be brutal but fun.",
+   "User is looking for a good post-workout snack."
+  ],
+  "ms": 262.8,
+  "store_ms": [
+   2326.9,
+   2190.7,
+   2604.7,
+   1688.6
+  ],
+  "store_errors": 0
+ }
+}

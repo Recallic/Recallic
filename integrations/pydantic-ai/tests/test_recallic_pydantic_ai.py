@@ -15,7 +15,8 @@ from pydantic_ai import Agent
 from pydantic_ai.messages import ModelResponse, TextPart, ToolCallPart, ToolReturnPart
 from pydantic_ai.models.function import FunctionModel
 from pydantic_ai.models.test import TestModel
-from recallic_pydantic_ai import NoRecordPart, RecalledMemoriesPart, RecallicMemory, recallic_toolset
+from recallic_pydantic_ai import (NOT_SURE_NOTE, NoRecordPart, RecalledMemoriesPart, RecallicMemory,
+                                  recallic_toolset)
 
 URL, KEY = os.environ.get("RECALLIC_URL"), os.environ.get("RECALLIC_SERVICE_KEY")
 pytestmark = pytest.mark.skipif(not (URL and KEY), reason="needs RECALLIC_URL and RECALLIC_SERVICE_KEY")
@@ -55,9 +56,13 @@ def test_recalls_across_runs_and_declines_honestly():
     never = agent.run_sync("What is my brother's name?", deps=user)
     assert model.seen[0].startswith("You are a helpful assistant.")      # the agent's own instructions are kept
     assert "Pune" in model.seen[1] and "user_memories" in model.seen[1]
-    assert "don't have a record" in model.seen[2] and "Pune" not in model.seen[2]
+    assert "don't have a record" in model.seen[2]
     assert any(isinstance(p, RecalledMemoriesPart) for m in found.all_messages() for p in getattr(m, "parts", []))
-    assert any(isinstance(p, NoRecordPart) for m in never.all_messages() for p in getattr(m, "parts", []))
+    # a decline that still found memories (keep_on_decline) gives them with the "not sure" note, else the no-record note
+    never_parts = [p for m in never.all_messages() for p in getattr(m, "parts", [])]
+    assert any(isinstance(p, NoRecordPart) for p in never_parts) or any(
+        isinstance(p, RecalledMemoriesPart) and p.content.endswith(NOT_SURE_NOTE) for p in never_parts)
+    assert "Pune" not in model.seen[2] or "Recallic is not sure" in model.seen[2]
 
 
 def test_users_are_kept_apart_and_a_question_does_not_answer_itself():

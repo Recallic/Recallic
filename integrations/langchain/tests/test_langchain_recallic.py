@@ -16,6 +16,7 @@ from langchain_core.language_models.chat_models import BaseChatModel
 from langchain_core.messages import AIMessage, BaseMessage
 from langchain_core.outputs import ChatGeneration, ChatResult
 from langchain_recallic import RecallicMiddleware, RecallicRetriever, recallic_tools
+from langchain_recallic.memory import NOT_SURE_NOTE
 
 URL, KEY = os.environ.get("RECALLIC_URL"), os.environ.get("RECALLIC_SERVICE_KEY")
 pytestmark = pytest.mark.skipif(not (URL and KEY), reason="needs RECALLIC_URL and RECALLIC_SERVICE_KEY")
@@ -60,7 +61,9 @@ def test_middleware_recalls_across_threads_and_declines_honestly():
     first, found, never = model.seen
     assert first.startswith("You are a helpful assistant.")  # the app's own system prompt is kept
     assert "Pune" in found
-    assert "don't have a record" in never and "Pune" not in never
+    assert "don't have a record" in never
+    # a decline that still found memories (keep_on_decline) shows them with the "not sure" note
+    assert "Pune" not in never or NOT_SURE_NOTE in never
 
 
 def test_users_are_kept_apart_and_a_question_does_not_answer_itself():

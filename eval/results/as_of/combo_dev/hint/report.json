@@ -1,0 +1,145 @@
+{
+ "systems": {
+  "recallic": {
+   "label": "Recallic + the AI",
+   "counts": {
+    "all": {
+     "declined": 23,
+     "correct": 14,
+     "wrong": 1
+    },
+    "set1": {
+     "declined": 23,
+     "correct": 14,
+     "wrong": 1
+    },
+    "as_of": {
+     "declined": 8,
+     "correct": 3,
+     "wrong": 1
+    },
+    "current": {
+     "declined": 4,
+     "correct": 2
+    },
+    "unchanged": {
+     "declined": 6,
+     "correct": 1
+    },
+    "no_record": {
+     "correct": 6
+    },
+    "other_person": {
+     "declined": 5,
+     "correct": 2
+    }
+   },
+   "store_ms_median": 11.3,
+   "recall_ms_median": 24.15,
+   "wrong": [
+    {
+     "q": "What was my previous employer?",
+     "name": "asof_job_wipro_infosys_zoho",
+     "answer": "Wipro",
+     "expected": [
+      "Infosys"
+     ],
+     "forbidden": [
+      "Wipro"
+     ]
+    }
+   ]
+  },
+  "recallic_alone": {
+   "label": "Recallic alone (no AI)",
+   "counts": {
+    "all": {
+     "correct": 32,
+     "wrong": 4,
+     "declined": 2
+    },
+    "set1": {
+     "correct": 32,
+     "wrong": 4,
+     "declined": 2
+    },
+    "as_of": {
+     "correct": 10,
+     "wrong": 2
+    },
+    "current": {
+     "declined": 2,
+     "correct": 2,
+     "wrong": 2
+    },
+    "unchanged": {
+     "correct": 7
+    },
+    "no_record": {
+     "correct": 6
+    },
+    "other_person": {
+     "correct": 7
+    }
+   },
+   "store_ms_median": 11.3,
+   "recall_ms_median": 24.15,
+   "wrong": [
+    {
+     "q": "What was my previous employer?",
+     "name": "asof_job_wipro_infosys_zoho",
+     "answer": "Wipro",
+     "expected": [
+      "Infosys"
+     ],
+     "forbidden": [
+      "Wipro"
+     ]
+    },
+    {
+     "q": "What car was I driving in June 2025?",
+     "name": "asof_car_swift_nexon",
+     "answer": "Maruti Swift",
+     "expected": [
+      "Nexon"
+     ],
+     "forbidden": [
+      "Swift"
+     ]
+    },
+    {
+     "q": "What phone do I use?",
+     "name": "current_phone_oneplus_pixel_nocue",
+     "answer": "OnePlus 7",
+     "expected": [
+      "Pixel"
+     ],
+     "forbidden": [
+      "OnePlus"
+     ]
+    },
+    {
+     "q": "Who is my employer right now?",
+     "name": "current_job_dps_vedantu_unacademy",
+     "answer": "Vedantu",
+     "expected": [
+      "Unacademy"
+     ],
+     "forbidden": [
+      "DPS",
+      "Vedantu"
+     ]
+    }
+   ]
+  }
+ },
+ "spend_usd": 0.000717,
+ "by_purpose": {
+  "answer": {
+   "usd": 0.000717,
+   "calls": 31,
+   "tokens_in": 3920,
+   "tokens_out": 110
+  }
+ }
+}

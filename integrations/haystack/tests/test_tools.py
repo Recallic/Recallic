@@ -1,5 +1,6 @@
 """
-recallic_tools with Haystack's core Agent (works on Haystack 2.x and 3.x). Against a running Recallic (skipped otherwise):
+recallic_tools with Haystack's core Agent (works on Haystack 2.x and 3.x). Against a running Recallic (skipped otherwise;
+the recall-text test at the end needs only haystack-ai):
     RECALLIC_URL=http://127.0.0.1:8000 RECALLIC_SERVICE_KEY=rx_... pytest integrations/haystack/tests
 """
 import os
@@ -9,11 +10,13 @@ import uuid
 import pytest
 
 URL, KEY = os.environ.get("RECALLIC_URL"), os.environ.get("RECALLIC_SERVICE_KEY")
-pytestmark = pytest.mark.skipif(not (URL and KEY), reason="needs a running Recallic (RECALLIC_URL, RECALLIC_SERVICE_KEY)")
+live = pytest.mark.skipif(not (URL and KEY), reason="needs a running Recallic (RECALLIC_URL, RECALLIC_SERVICE_KEY)")
 
 
 @pytest.fixture
 def store():
+    if not (URL and KEY):
+        pytest.skip("needs a running Recallic (RECALLIC_URL, RECALLIC_SERVICE_KEY)")
     from haystack.utils import Secret
     from recallic_haystack import RecallicMemoryStore
     return RecallicMemoryStore(api_key=Secret.from_env_var("RECALLIC_SERVICE_KEY"), base_url=URL)
@@ -40,6 +43,7 @@ def scripted(calls):
     return Scripted()
 
 
+@live
 def test_the_agent_saves_and_recalls_per_user(store):
     from haystack.components.agents import Agent
     from haystack.dataclasses import ChatMessage
@@ -65,6 +69,7 @@ def test_the_agent_saves_and_recalls_per_user(store):
     assert "No stored memory" in other["last_message"].text  # bob never said it: no record, no near-miss
 
 
+@live
 def test_a_fixed_user_needs_no_state(store):
     from recallic_haystack import recallic_tools
     user = f"u-{uuid.uuid4().hex[:8]}"
@@ -72,4 +77,44 @@ def test_a_fixed_user_needs_no_state(store):
     assert tools["save_memory"].invoke(fact="My sister Riya lives in Delhi.") == "Saved."
     time.sleep(0.2)
     assert "Delhi" in tools["recall_memory"].invoke(query="Where does my sister live?")
-    assert "No stored memory" in tools["recall_memory"].invoke(query="What is my dog's name?")
+    # never said: Recallic declines; with keep_on_decline (default) the near-miss comes back flagged "not sure"
+    unsure = tools["recall_memory"].invoke(query="What is my dog's name?")
+    assert "No stored memory" in unsure or "Recallic is not sure" in unsure
+    strict = {t.name: t for t in recallic_tools(store, user_id=user, keep_on_decline=False)}
+    assert "No stored memory" in strict["recall_memory"].invoke(query="What is my dog's name?")
+
+
+class _FakeMemory:
+    def __init__(self, out):
+        self.out, self.kwargs = out, None
+
+    def recall(self, query, **kwargs):
+        self.kwargs = kwargs
+        return self.out
+
+
+class _FakeStore:
+    agent_id, mode = "haystack", None
+
+    def __init__(self, out):
+        self.memory = _FakeMemory(out)
+
+
+def test_recall_text_keeps_declined_memories_with_a_not_sure_note():
+    pytest.importorskip("haystack")
+    from recallic_haystack import recallic_tools
+    from recallic_haystack.tools import HEADER, NO_RECORD, NOT_SURE, VALIDITY
+
+    mems = [{"id": 1, "content": "My sister Riya lives in Delhi.", "timestamp": 1741000000}]
+    answered = _FakeStore({"status": "CONSISTENT", "memories": mems})
+    text = {t.name: t for t in recallic_tools(answered, user_id="u")}["recall_memory"].invoke(query="Where?")
+    assert text.splitlines() == [HEADER, VALIDITY, "- [03 Mar 2025] My sister Riya lives in Delhi."]
+    assert answered.memory.kwargs["keep_on_decline"] is True
+
+    declined = _FakeStore({"status": "ABSTAINED", "memories": mems})
+    text = {t.name: t for t in recallic_tools(declined, user_id="u")}["recall_memory"].invoke(query="My dog?")
+    assert "- [03 Mar 2025] My sister Riya lives in Delhi." in text and text.endswith(NOT_SURE)
+
+    empty = _FakeStore({"status": "ABSTAINED", "memories": []})
+    tool = {t.name: t for t in recallic_tools(empty, user_id="u", keep_on_decline=False)}["recall_memory"]
+    assert tool.invoke(query="My dog?") == NO_RECORD and empty.memory.kwargs["keep_on_decline"] is False

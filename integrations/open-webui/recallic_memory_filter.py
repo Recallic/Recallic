@@ -2,7 +2,7 @@
 title: Recallic Memory
 author: Recallic
 author_url: https://github.com/Recallic/Recallic
-version: 0.1.2
+version: 0.1.3
 license: Apache-2.0
 required_open_webui_version: 0.6.0
 description: Long-term memory for every chat, from a self-hosted Recallic server. No LLM calls for memory: it recalls what each user told any model before, says when it has no record instead of guessing, and stores new messages. Your data stays on your server.
@@ -63,6 +63,7 @@ class Filter:
         limit: int = Field(default=5, ge=1, le=20, description="Memories given to the model per turn.")
         store_user_messages: bool = Field(default=True, description="Store each new user message in Recallic.")
         store_assistant_replies: bool = Field(default=False, description="Also store the model's replies (off: memories are what the user said).")
+        keep_on_decline: bool = Field(default=True, description="When Recallic is not sure the memories answer, still give them to the model with a note to say it has no record if none does (off: give nothing).")
         tell_model_on_decline: bool = Field(default=True, description="When Recallic has no answering memory, tell the model not to guess about the user's past.")
         show_sources: bool = Field(default=True, description="Show recalled memories as sources under the reply.")
         timeout_seconds: float = Field(default=8.0, description="Per request. The first request after Recallic starts can take longer while its models load.")
@@ -96,16 +97,20 @@ class Filter:
     def _note(self, out):
         status = out.get("status")
         memories = out.get("memories") or []
-        if status == "CONSISTENT" and memories:
+        if memories:
             lines = [MARKER,
                      "Things this user told you in earlier chats (newest facts win; use only what bears on their message, "
-                     "and do not mention this note):"]
+                     "and do not mention this note):",
+                     "(Each memory is dated. A fact stays true until a later memory changes it.)"]
             for m in memories[: self.valves.limit]:
                 when = _when(m)
                 lines.append(f"- {('[' + when + '] ') if when else ''}{m.get('content_resolved') or m.get('content', '')}")
             computed = out.get("computed_answer")
             if computed and computed.get("text"):
                 lines.append(f"Worked out from these memories: {computed['text']} ({out.get('receipt', {}).get('computed', '')}).")
+            if status != "CONSISTENT":
+                lines.append("Recallic is not sure these answer the message: if none of them does, say you don't have a record "
+                             "of it rather than guess.")
             return "\n".join(lines)
         if status in ("ABSTAINED", "NO_MATCH") and self.valves.tell_model_on_decline:
             return (f"{MARKER}\nNone of this user's earlier messages answers what they are asking now. If it depends on "
@@ -142,7 +147,8 @@ class Filter:
 
         try:
             out = await self._call("/memory/recall", {"query": text[:2000], "user_id": user["id"], "agent_id": self.valves.agent_id,
-                                                       "limit": self.valves.limit, "mode": mode})
+                                                       "limit": self.valves.limit, "mode": mode,
+                                                       "keep_on_decline": self.valves.keep_on_decline})
         except Exception as e:  # Recallic down, wrong key, timeout: the chat goes on without memory
             await status(f"Recallic memory unavailable ({type(e).__name__})")
             out = None
@@ -152,8 +158,9 @@ class Filter:
             if note:
                 self._add_system_note(body, note)
             memories = out.get("memories") or []
-            if out.get("status") == "CONSISTENT" and memories:
-                await status(f"Recalled {min(len(memories), self.valves.limit)} memories ({mode})")
+            if memories:
+                unsure = "" if out.get("status") == "CONSISTENT" else ", not sure they answer"
+                await status(f"Recalled {min(len(memories), self.valves.limit)} memories ({mode}{unsure})")
                 if self.valves.show_sources and __event_emitter__:
                     for m in memories[: self.valves.limit]:
                         await __event_emitter__({"type": "source", "data": {

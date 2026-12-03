@@ -9,9 +9,10 @@ RecallicMemoryBlock: Recallic as long-term memory of a LlamaIndex agent.
     agent.run("Where did I move?", memory=memory)
 
 Each turn, the block recalls what this user said before that bears on their latest message (in any earlier
-session or agent) and gives it to the model; when nothing answers it, it says so instead of handing over
-near-misses. Then it stores the user's new messages (re-sending one Recallic already holds is skipped). No LLM is
-called to store or search memory.
+session or agent) and gives it to the model, each memory dated; when it finds nothing, it says there is no record.
+When Recallic declines but found memories, they are given with a note that Recallic is not sure they answer.
+Then it stores the user's new messages (re-sending one Recallic already holds is skipped). No LLM is called to store
+or search memory.
 """
 from __future__ import annotations
 
@@ -26,6 +27,10 @@ from recallic import Memory as RecallicClient
 
 DECLINE_NOTE = ("None of this user's earlier messages answers their latest message. If it depends on something "
                 "they would have told you before, say you don't have a record of it rather than guess.")
+HEADER = "Things this user told you before (newest facts win; use only what bears on their message):"
+VALIDITY_NOTE = "(Each memory is dated. A fact stays true until a later memory changes it.)"
+NOT_SURE_NOTE = ("Recallic is not sure these answer the message: if none of them does, say you don't have a record "
+                 "of it rather than guess.")
 
 
 def _text(message: ChatMessage) -> str:
@@ -39,6 +44,29 @@ def _when(ts: Any) -> str:
         return ""
 
 
+def format_memories(out: dict, limit: int = 5, tell_model_on_decline: bool = True) -> str:
+    """
+    A recall result as text for a model: the dated memories, or the no-record note when there are none.
+
+    A recall made with keep_on_decline=True brings back memories even when Recallic declines; they are shown, with a
+    note that Recallic is not sure they answer the message.
+    """
+    memories = (out.get("memories") or [])[:limit]
+    if not memories:
+        return DECLINE_NOTE if tell_model_on_decline else ""
+    lines = [HEADER, VALIDITY_NOTE]
+    for m in memories:
+        when = _when(m.get("timestamp"))
+        lines.append(f"- {('[' + when + '] ') if when else ''}{m.get('content_resolved') or m.get('content', '')}")
+    computed = out.get("computed_answer")
+    if computed and computed.get("text"):
+        lines.append(f"Worked out from these memories: {computed['text']} "
+                     f"({(out.get('receipt') or {}).get('computed', '')}).")
+    if out.get("status") != "CONSISTENT":
+        lines.append(NOT_SURE_NOTE)
+    return "\n".join(lines)
+
+
 class RecallicMemoryBlock(BaseMemoryBlock[str]):
     """
     A LlamaIndex memory block backed by a self-hosted Recallic server.
@@ -50,7 +78,9 @@ class RecallicMemoryBlock(BaseMemoryBlock[str]):
     store_roles: which message roles are stored ("user" by default: memories are what the user said).
     store_immediately: store new messages every turn (after recalling), not only when LlamaIndex moves them out of
         short-term memory, so other sessions and agents see them at once.
-    tell_model_on_decline: when Recallic has no answering memory, tell the model not to guess about the user's past.
+    tell_model_on_decline: when Recallic finds no memory at all, tell the model not to guess about the user's past.
+    keep_on_decline: when Recallic declines but found memories, still give them to the model (with a note that
+        Recallic is not sure they answer the message). False: a decline gives the no-record note only.
     """
 
     name: str = Field(default="recallic_memory", description="The name of the memory block.")
@@ -64,6 +94,7 @@ class RecallicMemoryBlock(BaseMemoryBlock[str]):
     store_roles: Tuple[str, ...] = Field(default=("user",))
     store_immediately: bool = Field(default=True)
     tell_model_on_decline: bool = Field(default=True)
+    keep_on_decline: bool = Field(default=True)
     timeout: float = Field(default=30.0)
 
     _client: RecallicClient = PrivateAttr()
@@ -78,19 +109,8 @@ class RecallicMemoryBlock(BaseMemoryBlock[str]):
 
     def _recall(self, query: str) -> str:
         out = self._client.recall(query[:2000], limit=self.limit, agent_id=self.agent_id, user_id=self.user_id,
-                                  mode=self.mode)
-        memories = out.get("memories") or []
-        if out.get("status") != "CONSISTENT" or not memories:
-            return DECLINE_NOTE if self.tell_model_on_decline else ""
-        lines = ["Things this user told you before (newest facts win; use only what bears on their message):"]
-        for m in memories[: self.limit]:
-            when = _when(m.get("timestamp"))
-            lines.append(f"- {('[' + when + '] ') if when else ''}{m.get('content_resolved') or m.get('content', '')}")
-        computed = out.get("computed_answer")
-        if computed and computed.get("text"):
-            lines.append(f"Worked out from these memories: {computed['text']} "
-                         f"({(out.get('receipt') or {}).get('computed', '')}).")
-        return "\n".join(lines)
+                                  mode=self.mode, keep_on_decline=self.keep_on_decline)
+        return format_memories(out, self.limit, self.tell_model_on_decline)
 
     async def _aget(self, messages: Optional[List[ChatMessage]] = None, **block_kwargs: Any) -> str:
         messages = messages or []

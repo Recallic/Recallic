@@ -1,0 +1,509 @@
+{
+ "s0-0|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2021-02-10] Started at Infosys today [10 February 2021], nervous lol",
+   "[2019-06-12] Got my first job!! at Wipro, joining in July",
+   "[2022-05-03] Made biryani for the first time, turned out decent"
+  ],
+  "own_answer": "Infosys",
+  "own_margin": -0.482,
+  "ms": 1973.8,
+  "store_ms": [
+   1069.0,
+   22.9,
+   18.4,
+   21.5
+  ]
+ },
+ "s0-0|1": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2019-06-12] Got my first job!! at Wipro, joining in July",
+   "[2024-07-15] Quit Infosys. Joining Zoho next Monday [22 July 2024, the Monday after 15 July 2024]",
+   "[2022-05-03] Made biryani for the first time, turned out decent"
+  ],
+  "own_answer": "Wipro",
+  "own_margin": 8.587,
+  "ms": 971.2,
+  "store_ms": null
+ },
+ "s0-0|2": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2019-06-12] Got my first job!! at Wipro, joining in July",
+   "[2021-02-10] Started at Infosys today [10 February 2021], nervous lol",
+   "[2022-05-03] Made biryani for the first time, turned out decent"
+  ],
+  "own_answer": "Wipro",
+  "own_margin": 5.399,
+  "ms": 39.4,
+  "store_ms": null
+ },
+ "s0-1|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2020-08-04] I live in Pune now, renting a flat in Baner",
+   "[2021-11-14] Watched the India match with my cousins, what a finish"
+  ],
+  "own_answer": "Pune",
+  "own_margin": 3.46,
+  "ms": 38.2,
+  "store_ms": [
+   18.7,
+   15.8,
+   15.8
+  ]
+ },
+ "s0-1|1": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2020-08-04] I live in Pune now, renting a flat in Baner",
+   "[2021-11-14] Watched the India match with my cousins, what a finish"
+  ],
+  "own_answer": "Pune",
+  "own_margin": 1.827,
+  "ms": 36.0,
+  "store_ms": null
+ },
+ "s0-2|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2022-03-08] My manager is Priya, she's super chill"
+  ],
+  "own_answer": "Priya",
+  "own_margin": 9.541,
+  "ms": 27.1,
+  "store_ms": [
+   16.9,
+   14.7
+  ]
+ },
+ "s0-2|1": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2022-03-08] My manager is Priya, she's super chill"
+  ],
+  "own_answer": "Priya",
+  "own_margin": 9.541,
+  "ms": 23.2,
+  "store_ms": null
+ },
+ "s0-3|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2019-11-02] Bought a Maruti Swift, my first car!",
+   "[2025-04-11] Sold the Swift and got a Tata Nexon EV",
+   "[2022-08-21] Need to renew my passport this month [August 2022], ugh"
+  ],
+  "own_answer": "Maruti Swift",
+  "own_margin": 7.353,
+  "ms": 27.6,
+  "store_ms": [
+   11.1,
+   11.1,
+   11.3
+  ]
+ },
+ "s0-3|1": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2019-11-02] Bought a Maruti Swift, my first car!",
+   "[2025-04-11] Sold the Swift and got a Tata Nexon EV",
+   "[2022-08-21] Need to renew my passport this month [August 2022], ugh"
+  ],
+  "own_answer": "Maruti Swift",
+  "own_margin": 8.515,
+  "ms": 27.8,
+  "store_ms": null
+ },
+ "s0-4|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2024-09-09] Switched gyms, I go to Gold's Gym now",
+   "[2022-06-01] Signed up at Cult.fit in Indiranagar, 6am batch",
+   "[2023-02-17] Reading Atomic Habits, pretty good so far"
+  ],
+  "own_answer": "Cult.fit",
+  "own_margin": 3.466,
+  "ms": 29.8,
+  "store_ms": [
+   12.9,
+   10.4,
+   11.6
+  ]
+ },
+ "s0-5|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2021-01-05] I've gone vegetarian, day 3 and missing chicken already",
+   "[2023-10-22] I'm vegan now, no more dairy either"
+  ],
+  "own_answer": "vegetarian",
+  "own_margin": 5.109,
+  "ms": 24.3,
+  "store_ms": [
+   11.6,
+   10.2
+  ]
+ },
+ "s0-5|1": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2021-01-05] I've gone vegetarian, day 3 and missing chicken already",
+   "[2023-10-22] I'm vegan now, no more dairy either"
+  ],
+  "own_answer": "vegan",
+  "own_margin": 5.433,
+  "ms": 23.8,
+  "store_ms": null
+ },
+ "s0-6|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 21.4,
+  "store_ms": [
+   11.8,
+   10.4
+  ]
+ },
+ "s0-7|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2022-11-07] Shifted to Hyderabad last weekend [the weekend before 7 November 2022]",
+   "[2021-03-02] Anyone know a good dentist? tooth is killing me"
+  ],
+  "own_answer": "Hyderabad",
+  "own_margin": -1.466,
+  "ms": 23.8,
+  "store_ms": [
+   11.7,
+   10.6,
+   9.7
+  ]
+ },
+ "s0-8|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2024-03-04] Got transferred to the search team",
+   "[2021-08-23] I'm on the payments team"
+  ],
+  "own_answer": "search team",
+  "own_margin": -1.791,
+  "ms": 22.0,
+  "store_ms": [
+   10.2,
+   9.2
+  ]
+ },
+ "s0-9|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2020-02-09] My phone is a OnePlus 7, battery still holds up",
+   "[2025-01-16] Pixel 9 arrived today [16 January 2025], loving the camera"
+  ],
+  "own_answer": "OnePlus 7",
+  "own_margin": 8.304,
+  "ms": 23.8,
+  "store_ms": [
+   12.6,
+   11.2
+  ]
+ },
+ "s0-10|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 22.1,
+  "store_ms": [
+   11.8,
+   10.5,
+   10.1
+  ]
+ },
+ "s0-11|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2022-06-14] Left DPS. Now at an edtech startup called Vedantu",
+   "[2025-02-10] Joined Unacademy as content lead",
+   "[2019-09-03] I'm a teacher at DPS Noida",
+   "[2023-12-08] Tried the new momo place near the metro, 10/10"
+  ],
+  "own_answer": "Vedantu",
+  "own_margin": 3.077,
+  "ms": 26.5,
+  "store_ms": [
+   11.7,
+   10.1,
+   11.9,
+   10.8
+  ]
+ },
+ "s0-12|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2023-02-11] I live in Kochi, close to Marine Drive",
+   "[2024-07-02] Monsoon is brutal this year [2024]"
+  ],
+  "own_answer": "Kochi",
+  "own_margin": 5.844,
+  "ms": 26.0,
+  "store_ms": [
+   11.4,
+   9.6
+  ]
+ },
+ "s0-12|1": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2023-02-11] I live in Kochi, close to Marine Drive",
+   "[2024-07-02] Monsoon is brutal this year [2024]"
+  ],
+  "own_answer": "Kochi",
+  "own_margin": 3.488,
+  "ms": 25.1,
+  "store_ms": null
+ },
+ "s0-13|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2021-05-20] I work at Freshworks, been there a while now",
+   "[2022-01-09] Finally finished that 1000 piece puzzle"
+  ],
+  "own_answer": "Freshworks",
+  "own_margin": 8.759,
+  "ms": 28.2,
+  "store_ms": [
+   13.4,
+   10.0
+  ]
+ },
+ "s0-14|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2022-01-28] Got a Honda City, second hand but in great shape"
+  ],
+  "own_answer": "Honda City",
+  "own_margin": 4.939,
+  "ms": 31.5,
+  "store_ms": [
+   15.6
+  ]
+ },
+ "s0-15|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2023-04-17] My manager Kavya is really good at giving feedback",
+   "[2024-03-05] Booked tickets for Ladakh in August!"
+  ],
+  "own_answer": "Kavya",
+  "own_margin": 6.519,
+  "ms": 36.5,
+  "store_ms": [
+   17.7,
+   16.0
+  ]
+ },
+ "s0-16|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2020-10-06] Joined a badminton club in Andheri, Tuesdays and Thursdays"
+  ],
+  "own_answer": "badminton club",
+  "own_margin": -1.677,
+  "ms": 26.4,
+  "store_ms": [
+   12.5
+  ]
+ },
+ "s0-17|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2022-03-14] I'm pescatarian, fish yes but no meat",
+   "[2023-06-25] Got a new air fryer, obsessed"
+  ],
+  "own_answer": "pescatarian",
+  "own_margin": 0.487,
+  "ms": 24.0,
+  "store_ms": [
+   12.4,
+   10.1
+  ]
+ },
+ "s0-18|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 23.2,
+  "store_ms": [
+   11.2,
+   11.0
+  ]
+ },
+ "s0-19|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2024-03-16] Moved into my flat in Gurgaon, still unpacking"
+  ],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 17.1,
+  "store_ms": [
+   14.7
+  ]
+ },
+ "s0-20|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 22.4,
+  "store_ms": [
+   13.3,
+   12.8
+  ]
+ },
+ "s0-21|0": {
+  "status": "NO_MATCH",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 11.2,
+  "store_ms": [
+   12.1
+  ]
+ },
+ "s0-22|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 22.9,
+  "store_ms": [
+   11.1,
+   9.9
+  ]
+ },
+ "s0-23|0": {
+  "status": "ABSTAINED",
+  "memories": [],
+  "own_answer": null,
+  "own_margin": null,
+  "ms": 21.8,
+  "store_ms": [
+   11.3,
+   10.3
+  ]
+ },
+ "s0-24|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2021-02-15] I live in Jaipur, born and raised",
+   "[2024-01-22] Rahul moved to Delhi for his new job"
+  ],
+  "own_answer": "Jaipur",
+  "own_margin": 2.932,
+  "ms": 24.5,
+  "store_ms": [
+   11.5,
+   12.2,
+   11.2
+  ]
+ },
+ "s0-25|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2020-06-08] I work at Amazon, ops side",
+   "[2021-09-30] My sister just got into Google!",
+   "[2024-05-12] Sis left Google and joined Microsoft"
+  ],
+  "own_answer": "Amazon",
+  "own_margin": 6.864,
+  "ms": 17.4,
+  "store_ms": [
+   11.3,
+   10.2,
+   9.0
+  ]
+ },
+ "s0-25|1": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2020-06-08] I work at Amazon, ops side",
+   "[2021-09-30] My sister just got into Google!",
+   "[2024-05-12] Sis left Google and joined Microsoft"
+  ],
+  "own_answer": "Amazon",
+  "own_margin": 7.281,
+  "ms": 25.5,
+  "store_ms": null
+ },
+ "s0-26|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2021-03-19] I drive a Hyundai i20",
+   "[2022-02-14] Ankit bought a Creta, showing off as usual",
+   "[2023-08-05] Ankit sold his Creta and got a Thar now lol"
+  ],
+  "own_answer": "Hyundai i20",
+  "own_margin": 8.105,
+  "ms": 23.4,
+  "store_ms": [
+   10.2,
+   11.4,
+   10.2
+  ]
+ },
+ "s0-27|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2024-04-29] Meera's manager changed, she reports to Nisha now",
+   "[2022-10-03] My manager is Suresh",
+   "[2023-01-11] My colleague Meera reports to Deepak"
+  ],
+  "own_answer": "Suresh",
+  "own_margin": 2.326,
+  "ms": 43.9,
+  "store_ms": [
+   12.0,
+   13.4,
+   19.0
+  ]
+ },
+ "s0-28|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2023-05-07] I go to Anytime Fitness near office",
+   "[2024-11-13] Roommate switched to Cult.fit, keeps trying to drag me along",
+   "[2023-05-20] Roommate goes to Talwalkars"
+  ],
+  "own_answer": "Anytime Fitness",
+  "own_margin": 7.021,
+  "ms": 49.9,
+  "store_ms": [
+   16.9,
+   15.0,
+   20.0
+  ]
+ },
+ "s0-29|0": {
+  "status": "CONSISTENT",
+  "memories": [
+   "[2019-08-25] I live in Coimbatore",
+   "[2022-03-03] Brother moved to Singapore for work",
+   "[2020-01-14] My brother is in Chennai doing his masters"
+  ],
+  "own_answer": "Coimbatore",
+  "own_margin": 5.284,
+  "ms": 53.4,
+  "store_ms": [
+   19.8,
+   18.3,
+   17.6
+  ]
+ }
+}

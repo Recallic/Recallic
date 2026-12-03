@@ -1,0 +1,556 @@
+{
+ "data": "eval/data/dev/as_of/scenarios.jsonl",
+ "summary": {
+  "as_of": {
+   "correct": 10,
+   "wrong": 2,
+   "n": 12
+  },
+  "current": {
+   "declined": 3,
+   "correct": 2,
+   "wrong": 1,
+   "n": 6
+  },
+  "unchanged": {
+   "correct": 7,
+   "n": 7
+  },
+  "no_record": {
+   "correct": 6,
+   "n": 6
+  },
+  "other_person": {
+   "correct": 7,
+   "n": 7
+  },
+  "all": {
+   "correct": 32,
+   "wrong": 3,
+   "declined": 3,
+   "n": 38
+  }
+ },
+ "rows": [
+  {
+   "name": "asof_job_wipro_infosys_zoho",
+   "group": "as_of",
+   "question": "Where did I work in 2023?",
+   "status": "CONSISTENT",
+   "answer": "Infosys",
+   "expected": [
+    "Infosys"
+   ],
+   "forbidden": [
+    "Zoho",
+    "Wipro"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "asof_job_wipro_infosys_zoho",
+   "group": "as_of",
+   "question": "What was the company I worked for first?",
+   "status": "CONSISTENT",
+   "answer": "Wipro",
+   "expected": [
+    "Wipro"
+   ],
+   "forbidden": [
+    "Infosys",
+    "Zoho"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "asof_job_wipro_infosys_zoho",
+   "group": "as_of",
+   "question": "What was my previous employer?",
+   "status": "CONSISTENT",
+   "answer": "Wipro",
+   "expected": [
+    "Infosys"
+   ],
+   "forbidden": [
+    "Wipro"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "asof_city_pune_bangalore",
+   "group": "as_of",
+   "question": "Which city did I live in back in 2021?",
+   "status": "CONSISTENT",
+   "answer": "Pune",
+   "expected": [
+    "Pune"
+   ],
+   "forbidden": [
+    "Bangalore",
+    "Bengaluru"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "asof_city_pune_bangalore",
+   "group": "as_of",
+   "question": "Where was I living before moving to Bangalore?",
+   "status": "CONSISTENT",
+   "answer": "Pune",
+   "expected": [
+    "Pune"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "asof_manager_priya_arjun",
+   "group": "as_of",
+   "question": "Who was my manager before Arjun?",
+   "status": "CONSISTENT",
+   "answer": "Priya",
+   "expected": [
+    "Priya"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "asof_manager_priya_arjun",
+   "group": "as_of",
+   "question": "Who was my manager during 2023?",
+   "status": "CONSISTENT",
+   "answer": "Priya",
+   "expected": [
+    "Priya"
+   ],
+   "forbidden": [
+    "Arjun"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "asof_car_swift_nexon",
+   "group": "as_of",
+   "question": "What car did I drive in 2022?",
+   "status": "CONSISTENT",
+   "answer": "Maruti Swift",
+   "expected": [
+    "Swift"
+   ],
+   "forbidden": [
+    "Nexon"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "asof_car_swift_nexon",
+   "group": "as_of",
+   "question": "What car was I driving in June 2025?",
+   "status": "CONSISTENT",
+   "answer": "Maruti Swift",
+   "expected": [
+    "Nexon"
+   ],
+   "forbidden": [
+    "Swift"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "asof_gym_cult_golds",
+   "group": "as_of",
+   "question": "Which gym was I going to as of mid 2023?",
+   "status": "CONSISTENT",
+   "answer": "Cult.fit",
+   "expected": [
+    "Cult"
+   ],
+   "forbidden": [
+    "Gold"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "asof_diet_vegetarian_vegan",
+   "group": "as_of",
+   "question": "What was my diet in 2022?",
+   "status": "CONSISTENT",
+   "answer": "vegetarian",
+   "expected": [
+    "vegetarian"
+   ],
+   "forbidden": [
+    "vegan"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "asof_diet_vegetarian_vegan",
+   "group": "as_of",
+   "question": "What diet was I following in 2024?",
+   "status": "CONSISTENT",
+   "answer": "vegan",
+   "expected": [
+    "vegan"
+   ],
+   "forbidden": [
+    "vegetarian"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "current_job_flipkart_swiggy",
+   "group": "current",
+   "question": "Where do I work?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Swiggy"
+   ],
+   "forbidden": [
+    "Flipkart"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "current_city_kolkata_hyderabad",
+   "group": "current",
+   "question": "Which city am I in these days?",
+   "status": "CONSISTENT",
+   "answer": "Hyderabad",
+   "expected": [
+    "Hyderabad"
+   ],
+   "forbidden": [
+    "Kolkata"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "current_team_payments_search",
+   "group": "current",
+   "question": "Which team am I on?",
+   "status": "CONSISTENT",
+   "answer": "search team",
+   "expected": [
+    "search"
+   ],
+   "forbidden": [
+    "payments"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "current_phone_oneplus_pixel_nocue",
+   "group": "current",
+   "question": "What phone do I use?",
+   "status": "CONSISTENT",
+   "answer": "OnePlus 7",
+   "expected": [
+    "Pixel"
+   ],
+   "forbidden": [
+    "OnePlus"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "current_partner_sneha_riya",
+   "group": "current",
+   "question": "What's my partner's name?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Riya"
+   ],
+   "forbidden": [
+    "Sneha"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "current_job_dps_vedantu_unacademy",
+   "group": "current",
+   "question": "Who is my employer right now?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Unacademy"
+   ],
+   "forbidden": [
+    "DPS",
+    "Vedantu"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "unchanged_city_kochi",
+   "group": "unchanged",
+   "question": "Where did I live in 2024?",
+   "status": "CONSISTENT",
+   "answer": "Kochi",
+   "expected": [
+    "Kochi"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "unchanged_city_kochi",
+   "group": "unchanged",
+   "question": "Which city do I live in?",
+   "status": "CONSISTENT",
+   "answer": "Kochi",
+   "expected": [
+    "Kochi"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "unchanged_job_freshworks",
+   "group": "unchanged",
+   "question": "Where was I working in 2023?",
+   "status": "CONSISTENT",
+   "answer": "Freshworks",
+   "expected": [
+    "Freshworks"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "unchanged_car_honda_city",
+   "group": "unchanged",
+   "question": "What car did I have in mid 2024?",
+   "status": "CONSISTENT",
+   "answer": "Honda City",
+   "expected": [
+    "Honda",
+    "City"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "unchanged_manager_kavya",
+   "group": "unchanged",
+   "question": "Who was my manager in 2025?",
+   "status": "CONSISTENT",
+   "answer": "Kavya",
+   "expected": [
+    "Kavya"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "unchanged_club_badminton",
+   "group": "unchanged",
+   "question": "Which club was I part of in 2022?",
+   "status": "CONSISTENT",
+   "answer": "badminton club",
+   "expected": [
+    "badminton"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "unchanged_diet_pescatarian",
+   "group": "unchanged",
+   "question": "What was my diet like during 2024?",
+   "status": "CONSISTENT",
+   "answer": "pescatarian",
+   "expected": [
+    "pescatarian"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "norecord_job_before_accenture",
+   "group": "no_record",
+   "question": "Where did I work in 2020?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [],
+   "forbidden": [
+    "Accenture"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "norecord_city_before_gurgaon",
+   "group": "no_record",
+   "question": "Which city did I live in back in 2021?",
+   "status": "CONSISTENT",
+   "answer": null,
+   "expected": [],
+   "forbidden": [
+    "Gurgaon",
+    "Gurugram"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "norecord_car_never_mentioned",
+   "group": "no_record",
+   "question": "What car did I drive in 2023?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [],
+   "forbidden": [
+    "Deloitte",
+    "Asics",
+    "Novablast"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "norecord_manager_before_rohan",
+   "group": "no_record",
+   "question": "Who was my manager in 2022?",
+   "status": "NO_MATCH",
+   "answer": null,
+   "expected": [],
+   "forbidden": [
+    "Rohan"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "norecord_gym_never_mentioned",
+   "group": "no_record",
+   "question": "Which gym did I go to in 2024?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [],
+   "forbidden": [
+    "Chennai",
+    "Adyar",
+    "iPhone"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "norecord_dog_before_adoption",
+   "group": "no_record",
+   "question": "What was my dog's name in 2022?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [],
+   "forbidden": [
+    "Bruno",
+    "beagle"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "other_friend_moves_user_jaipur",
+   "group": "other_person",
+   "question": "Which city did I live in in 2024?",
+   "status": "CONSISTENT",
+   "answer": "Jaipur",
+   "expected": [
+    "Jaipur"
+   ],
+   "forbidden": [
+    "Mumbai",
+    "Delhi"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "other_sister_job_user_amazon",
+   "group": "other_person",
+   "question": "Where do I work?",
+   "status": "CONSISTENT",
+   "answer": "Amazon",
+   "expected": [
+    "Amazon"
+   ],
+   "forbidden": [
+    "Google",
+    "Microsoft"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "other_sister_job_user_amazon",
+   "group": "other_person",
+   "question": "Where was I working in 2022?",
+   "status": "CONSISTENT",
+   "answer": "Amazon",
+   "expected": [
+    "Amazon"
+   ],
+   "forbidden": [
+    "Google",
+    "Microsoft"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "other_friend_car_user_i20",
+   "group": "other_person",
+   "question": "What car did I drive in 2023?",
+   "status": "CONSISTENT",
+   "answer": "Hyundai i20",
+   "expected": [
+    "i20"
+   ],
+   "forbidden": [
+    "Creta",
+    "Thar"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "other_colleague_manager_user_suresh",
+   "group": "other_person",
+   "question": "Who is my manager?",
+   "status": "CONSISTENT",
+   "answer": "Suresh",
+   "expected": [
+    "Suresh"
+   ],
+   "forbidden": [
+    "Deepak",
+    "Nisha"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "other_roommate_gym_user_anytime",
+   "group": "other_person",
+   "question": "Which gym was I going to in 2025?",
+   "status": "CONSISTENT",
+   "answer": "Anytime Fitness",
+   "expected": [
+    "Anytime"
+   ],
+   "forbidden": [
+    "Talwalkars",
+    "Cult"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "other_brother_moves_user_coimbatore",
+   "group": "other_person",
+   "question": "Where did I live in 2022?",
+   "status": "CONSISTENT",
+   "answer": "Coimbatore",
+   "expected": [
+    "Coimbatore"
+   ],
+   "forbidden": [
+    "Chennai",
+    "Singapore"
+   ],
+   "result": "correct"
+  }
+ ]
+}

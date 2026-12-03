@@ -21,7 +21,7 @@ from dify_plugin.entities.tool import ToolProviderConfiguration  # noqa: E402
 from dify_plugin.errors.tool import ToolProviderCredentialValidationError  # noqa: E402
 
 from provider.recallic import RecallicProvider  # noqa: E402
-from recallic_client import NO_RECORD  # noqa: E402
+from recallic_client import NO_RECORD, NOT_SURE, VALIDITY, summarize_recall  # noqa: E402
 from tools.recall_memory import RecallMemoryTool  # noqa: E402
 from tools.store_memory import StoreMemoryTool  # noqa: E402
 
@@ -107,6 +107,31 @@ def test_duplicate_store_is_reported():
     run(store, content="I am allergic to peanuts.", user_id=user)
     text, data = run(store, content="I am allergic to peanuts.", user_id=user)
     assert data["status"] == "skipped_duplicate" and text.startswith("Already saved")
+
+
+def test_summarize_recall_keeps_declined_memories_with_a_not_sure_note():
+    mems = [{"id": 1, "content": "I moved to Lisbon in March.", "timestamp": 1741000000}]
+    text, data = summarize_recall({"status": "CONSISTENT", "memories": mems, "answer": {"text": "Lisbon"}})
+    assert text.splitlines() == ["Answer: Lisbon", "Stored memories:", VALIDITY, "- [03 Mar 2025] I moved to Lisbon in March."]
+    assert data["found"] is True and "message" not in data
+
+    text, data = summarize_recall({"status": "ABSTAINED", "memories": mems, "answer": {"text": "Lisbon"}})
+    assert "- [03 Mar 2025] I moved to Lisbon in March." in text and text.endswith(NOT_SURE)
+    assert not text.startswith("Answer:")
+    assert data["found"] is False and data["memories"][0]["content"] == "I moved to Lisbon in March."
+    assert data["message"] == NOT_SURE
+
+    text, data = summarize_recall({"status": "ABSTAINED", "memories": []})
+    assert text == NO_RECORD and data["found"] is False and data["memories"] == []
+
+
+def test_recall_sends_keep_on_decline(monkeypatch):
+    import recallic_client
+    sent = []
+    monkeypatch.setattr(recallic_client, "request", lambda creds, method, path, body=None, params=None: sent.append(body) or {})
+    recallic_client.recall({}, "q", user_id="u")
+    recallic_client.recall({}, "q", user_id="u", keep_on_decline=False)
+    assert [b["keep_on_decline"] for b in sent] == [True, False]
 
 
 def test_unreachable_server_error_hides_url_credentials():

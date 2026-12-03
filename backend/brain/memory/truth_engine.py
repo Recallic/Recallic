@@ -28,7 +28,9 @@ def _same_value(a, b):
 
 
 class TruthEngine:
-    def resolve(self, ranked):
+    def resolve(self, ranked, as_of=None):
+        """as_of (recall.as_of): {"at": ts} or {"before": value} from features.as_of.parse — per slot, keep the value
+        that was true at that time instead of the newest; values stated later are left out ("later")."""
         if not ranked:
             return []
         groups = defaultdict(list)
@@ -50,10 +52,37 @@ class TruthEngine:
                 free.append(mem)
 
         resolved = list(free)
+        when = (lambda x: float(x.get("timestamp") or 0.0))
+        if as_of:
+            from backend.brain.features.as_of import effective_time as when  # valid time: "since March ..."
         for slot_id, items in groups.items():
             active = None
             history = []  # every asserted (non-negation) memory of this slot, oldest first
-            for m in sorted(items, key=lambda x: float(x.get("timestamp") or 0.0)):
+            ordered = sorted(items, key=when)
+            if as_of:
+                cutoff = as_of.get("at")
+                if as_of.get("before"):
+                    target = _value_tokens(as_of["before"])
+                    starts = [when(x) for x in ordered
+                              if _same_value(_value_tokens(x.get("_slot_value", "")), target)
+                              and not _NEGATED_VALUE.match(str(x.get("_slot_value", "")))]
+                    cutoff = min(starts) - 1e-6 if starts else None
+                elif as_of.get("previous"):  # "used to", "my previous X": just before the newest value began
+                    values = [x for x in ordered if not _NEGATED_VALUE.match(str(x.get("_slot_value", "")))]
+                    newest = _value_tokens(values[-1].get("_slot_value", "")) if values else set()
+                    current_since = None
+                    for x in reversed(values):
+                        if not _same_value(_value_tokens(x.get("_slot_value", "")), newest):
+                            break
+                        current_since = when(x)
+                    earlier = current_since is not None and any(when(x) < current_since for x in values)
+                    cutoff = current_since - 1e-6 if earlier else None
+                if cutoff is not None:
+                    for x in ordered:
+                        if when(x) > cutoff:
+                            x["truth_status"] = "later"
+                    ordered = [x for x in ordered if when(x) <= cutoff]
+            for m in ordered:
                 if _NEGATED_FACT.search(str(m.get("content", ""))) or _NEGATED_VALUE.match(str(m.get("_slot_value", ""))):
                     # "X is not V" invalidates the value V only. If V is the current
                     # value, fall back to the newest earlier value that is not V.

@@ -1,0 +1,465 @@
+{
+ "systems": {
+  "recallic": {
+   "label": "Recallic + the AI",
+   "counts": {
+    "all": {
+     "declined": 48,
+     "correct": 46,
+     "wrong": 1
+    },
+    "set1": {
+     "declined": 21,
+     "correct": 13,
+     "wrong": 1
+    },
+    "set2": {
+     "correct": 33,
+     "declined": 27
+    },
+    "as_of": {
+     "declined": 19,
+     "correct": 12,
+     "wrong": 1
+    },
+    "current": {
+     "declined": 5,
+     "correct": 10
+    },
+    "unchanged": {
+     "declined": 14
+    },
+    "no_record": {
+     "correct": 15
+    },
+    "other_person": {
+     "declined": 10,
+     "correct": 9
+    }
+   },
+   "store_ms_median": 11.4,
+   "recall_ms_median": 24.1,
+   "wrong": [
+    {
+     "q": "What team was I on as of mid 2024?",
+     "name": "asof_team_infra_growth",
+     "answer": "Growth team.",
+     "expected": [
+      "infra"
+     ],
+     "forbidden": [
+      "growth"
+     ]
+    }
+   ]
+  },
+  "mem0": {
+   "label": "Mem0 + the AI",
+   "counts": {
+    "all": {
+     "wrong": 5,
+     "declined": 41,
+     "correct": 49
+    },
+    "set1": {
+     "wrong": 1,
+     "declined": 15,
+     "correct": 19
+    },
+    "set2": {
+     "declined": 26,
+     "correct": 30,
+     "wrong": 4
+    },
+    "as_of": {
+     "wrong": 3,
+     "declined": 20,
+     "correct": 9
+    },
+    "current": {
+     "correct": 13,
+     "wrong": 2
+    },
+    "unchanged": {
+     "declined": 11,
+     "correct": 3
+    },
+    "no_record": {
+     "correct": 15
+    },
+    "other_person": {
+     "declined": 10,
+     "correct": 9
+    }
+   },
+   "store_ms_median": 2029.6,
+   "recall_ms_median": 275.7,
+   "wrong": [
+    {
+     "q": "Where was I working in April 2025?",
+     "name": "asof_job_stripe_plaid_brex_same_year",
+     "answer": "You were working at Stripe.",
+     "expected": [
+      "Plaid"
+     ],
+     "forbidden": [
+      "Stripe",
+      "Brex"
+     ]
+    },
+    {
+     "q": "What team was I on in August 2021?",
+     "name": "asof_team_payments_search_since_july",
+     "answer": "You were on the payments team at Rakuten.",
+     "expected": [
+      "search"
+     ],
+     "forbidden": [
+      "payments"
+     ]
+    },
+    {
+     "q": "Where did I live before moving to Tokyo?",
+     "name": "asof_landlord_three_cities_japan",
+     "answer": "You lived in Kyoto before moving to Tokyo.",
+     "expected": [
+      "Kyoto"
+     ],
+     "forbidden": [
+      "Osaka",
+      "Tokyo"
+     ]
+    },
+    {
+     "q": "Where do I work now?",
+     "name": "current_employer_wipro_atlassian",
+     "answer": "You work at Wipro.",
+     "expected": [
+      "Atlassian"
+     ],
+     "forbidden": [
+      "Wipro"
+     ]
+    },
+    {
+     "q": "Who's my manager?",
+     "name": "current_manager_no_cue",
+     "answer": "Your manager is Sofia.",
+     "expected": [
+      "Hiroshi"
+     ],
+     "forbidden": [
+      "Sofia"
+     ]
+    }
+   ]
+  },
+  "graphiti": {
+   "label": "Zep's Graphiti + the AI",
+   "counts": {
+    "all": {
+     "correct": 64,
+     "declined": 28,
+     "wrong": 3
+    },
+    "set1": {
+     "correct": 25,
+     "declined": 9,
+     "wrong": 1
+    },
+    "set2": {
+     "declined": 19,
+     "correct": 39,
+     "wrong": 2
+    },
+    "as_of": {
+     "correct": 16,
+     "declined": 14,
+     "wrong": 2
+    },
+    "current": {
+     "correct": 11,
+     "declined": 3,
+     "wrong": 1
+    },
+    "unchanged": {
+     "declined": 4,
+     "correct": 10
+    },
+    "no_record": {
+     "correct": 15
+    },
+    "other_person": {
+     "declined": 7,
+     "correct": 12
+    }
+   },
+   "store_ms_median": 7993.85,
+   "recall_ms_median": 272.4,
+   "wrong": [
+    {
+     "q": "What team was I on as of mid 2024?",
+     "name": "asof_team_infra_growth",
+     "answer": "You were on the growth team.",
+     "expected": [
+      "infra"
+     ],
+     "forbidden": [
+      "growth"
+     ]
+    },
+    {
+     "q": "Which gym did I use during 2023?",
+     "name": "asof_gym_since_june",
+     "answer": "Anytime Fitness.",
+     "expected": [
+      "Fitness First"
+     ],
+     "forbidden": [
+      "Anytime"
+     ]
+    },
+    {
+     "q": "Who's my manager?",
+     "name": "current_manager_no_cue",
+     "answer": "Sofia is your manager.",
+     "expected": [
+      "Hiroshi"
+     ],
+     "forbidden": [
+      "Sofia"
+     ]
+    }
+   ]
+  },
+  "recallic_alone": {
+   "label": "Recallic alone (no AI)",
+   "counts": {
+    "all": {
+     "declined": 5,
+     "correct": 76,
+     "wrong": 14
+    },
+    "set1": {
+     "declined": 4,
+     "correct": 27,
+     "wrong": 4
+    },
+    "set2": {
+     "correct": 49,
+     "wrong": 10,
+     "declined": 1
+    },
+    "as_of": {
+     "declined": 3,
+     "correct": 23,
+     "wrong": 6
+    },
+    "current": {
+     "wrong": 6,
+     "correct": 7,
+     "declined": 2
+    },
+    "unchanged": {
+     "correct": 14
+    },
+    "no_record": {
+     "correct": 15
+    },
+    "other_person": {
+     "correct": 17,
+     "wrong": 2
+    }
+   },
+   "store_ms_median": 11.4,
+   "recall_ms_median": 24.1,
+   "wrong": [
+    {
+     "q": "Who was my boyfriend as of late 2024?",
+     "name": "asof_partner_daniel_marco",
+     "answer": "Daniel",
+     "expected": [
+      "Marco"
+     ],
+     "forbidden": [
+      "Daniel"
+     ]
+    },
+    {
+     "q": "Who do I work for now?",
+     "name": "current_job_canva_figma_notion_same_year",
+     "answer": "Canva",
+     "expected": [
+      "Notion"
+     ],
+     "forbidden": [
+      "Canva",
+      "Figma"
+     ]
+    },
+    {
+     "q": "Where's home for me nowadays?",
+     "name": "current_home_ahmedabad_toronto",
+     "answer": "Ahmedabad",
+     "expected": [
+      "Toronto"
+     ],
+     "forbidden": [
+      "Ahmedabad"
+     ]
+    },
+    {
+     "q": "Where do I work right now?",
+     "name": "other_wife_job_user_sap",
+     "answer": "Salesforce",
+     "expected": [
+      "SAP"
+     ],
+     "forbidden": [
+      "Oracle",
+      "Salesforce"
+     ]
+    },
+    {
+     "q": "Which gym was I going to in July 2025?",
+     "name": "asof_gym_since_june",
+     "answer": "Fitness First",
+     "expected": [
+      "Anytime"
+     ],
+     "forbidden": [
+      "First"
+     ]
+    },
+    {
+     "q": "What team was I on in August 2021?",
+     "name": "asof_team_payments_search_since_july",
+     "answer": "payments team at Rakuten",
+     "expected": [
+      "search"
+     ],
+     "forbidden": [
+      "payments"
+     ]
+    },
+    {
+     "q": "Where did I live before moving to Tokyo?",
+     "name": "asof_landlord_three_cities_japan",
+     "answer": "Osaka",
+     "expected": [
+      "Kyoto"
+     ],
+     "forbidden": [
+      "Osaka",
+      "Tokyo"
+     ]
+    },
+    {
+     "q": "Where was I studying in late September 2023?",
+     "name": "asof_school_lagos_delft_from_september",
+     "answer": "University of Lagos",
+     "expected": [
+      "Delft"
+     ],
+     "forbidden": [
+      "Lagos"
+     ]
+    },
+    {
+     "q": "Who was my running coach in September 2024?",
+     "name": "asof_coach_priya_mateo_since_august",
+     "answer": "Priya",
+     "expected": [
+      "Mateo"
+     ],
+     "forbidden": [
+      "Priya"
+     ]
+    },
+    {
+     "q": "Where do I work now?",
+     "name": "current_employer_wipro_atlassian",
+     "answer": "Wipro",
+     "expected": [
+      "Atlassian"
+     ],
+     "forbidden": [
+      "Wipro"
+     ]
+    },
+    {
+     "q": "Which city do I live in?",
+     "name": "current_city_nairobi_cape_town",
+     "answer": "Nairobi",
+     "expected": [
+      "Cape Town"
+     ],
+     "forbidden": [
+      "Nairobi"
+     ]
+    },
+    {
+     "q": "Which city do I live in now?",
+     "name": "current_moved_in_with_galway",
+     "answer": "Dublin",
+     "expected": [
+      "Galway"
+     ],
+     "forbidden": [
+      "Dublin"
+     ]
+    },
+    {
+     "q": "Where do I teach?",
+     "name": "current_school_shifted_teacher",
+     "answer": "Greenwood Primary",
+     "expected": [
+      "Xavier"
+     ],
+     "forbidden": [
+      "Greenwood"
+     ]
+    },
+    {
+     "q": "Who was my doctor in 2023?",
+     "name": "other_dad_cardiologist",
+     "answer": "Ruiz",
+     "expected": [
+      "Haddad"
+     ],
+     "forbidden": [
+      "Nakamura",
+      "Ruiz"
+     ]
+    }
+   ]
+  }
+ },
+ "spend_usd": 0.345116,
+ "by_purpose": {
+  "mem0-store": {
+   "usd": 0.200704,
+   "calls": 461,
+   "tokens_in": 1195802,
+   "tokens_out": 6619
+  },
+  "unlabelled": {
+   "usd": 0.138558,
+   "calls": 1175,
+   "tokens_in": 760051,
+   "tokens_out": 21385
+  },
+  "mem0-search": {
+   "usd": 0.0,
+   "calls": 95,
+   "tokens_in": 841,
+   "tokens_out": 0
+  },
+  "answer": {
+   "usd": 0.005858,
+   "calls": 270,
+   "tokens_in": 30519,
+   "tokens_out": 1248
+  }
+ }
+}

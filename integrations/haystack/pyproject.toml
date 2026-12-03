@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "recallic-haystack"
-version = "0.3.1"
+version = "0.3.2"
 description = "Recallic as the memory store of Haystack agents: self-hosted, no LLM calls for memory, says when it has no record."
 readme = "README.md"
 license = "Apache-2.0"

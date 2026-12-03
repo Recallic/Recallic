@@ -39,6 +39,21 @@ nothing once the re-ranker is on (`locomo_dev_rr_bridge.json`). Bridge stays off
 `bench_conv44_rr`. Re-rank first + context turns (`bench_conv44_rr_ctx`) stopped at 14 questions on the Gemini
 free tier's daily limit; it resumes from the cache after the reset.
 
+## Neighbouring turns (`recall.context_turns`) with the AI (graded 3 Dec 2026)
+
+Gemini answers, gpt-4o-mini lenient grading (plain_numbers), current defaults (re-rank first, 100 candidates).
+conv-47 is held out, run once (answers 2-3 Dec, graded 3 Dec, grading spend $0.0035).
+
+| Recallic + the AI | Right | Don't know | Wrong | Trick answered | Tokens per question |
+|---|---|---|---|---|---|
+| conv-44 (dev), current (`../bench_locomo/test_conv44_2026-12-02`) | 87 | 27 | 9 | 0 of 35 | 685 |
+| conv-44, context turns (`test_conv44_ctx_2026-12-02`) | 89 | 27 | 7 | 0 of 35 | 1,285 |
+| conv-47 (held out), current (`test_conv47_2026-12-02`) | 107 | 38 | 5 | 5 of 40 | 547 |
+| conv-47, context turns (`test_conv47_ctx_2026-12-02`) | 110 | 34 | 6 | 4 of 40 | 1,049 |
+
+Both together: right 194 -> 199, wrong 14 -> 13, trick answered 5 -> 4, for about 1.9x the tokens sent to the AI.
+A small gain with no extra wrong answers; it doubles the user's LLM cost, so it stays off by default (opt-in).
+
 ## LoCoMo test (held out, run once): re-rank first, retrieval only
 
 | | recall@10 | multi-hop | Answerable wrongly declined (of 778) | Trick declined (of 209) | Recall time |

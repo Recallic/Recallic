@@ -125,7 +125,13 @@ memory:
     speaker: false
     dates: false
     facts: false
-  long_term_min_importance: 8.0   # importance (1-10) at which a memory is promoted to long-term
+  # Change verbs as facts (features/facts.py): "joined Zoho", "got a job at Swiggy", "I'm now at Razorpay", "we
+  # relocated to Chennai", "I'm based in Kolkata"; the company / city must be capitalised. With recall.as_of,
+  # a change makes the new value the current one ("Where do I work?" after "I joined Zoho last week").
+  # On 3 Dec 2026 (eval/results/as_of): own update scenarios unchanged; as-of dev 31/6/1 -> 32/4/2 with it.
+  facts:
+    change_verbs: true
+  long_term_min_importance: 8.0  # importance (1-10) at which a memory is promoted to long-term
   decay_unit_hours: 24            # time unit of the Ebbinghaus stability for long-term facts
   sensory_ttl_seconds: 60
   sensory_size: 10
@@ -152,7 +158,14 @@ recall:
   # 56 -> 45 of 760, trick questions declined 77 -> 68 of 237; Gemini update scenarios correct 57 -> 61 of 90
   # (wrong 5 -> 5); Gemini retrieval traps declined 28 -> 27 of 30. Set 0 to keep helpful's old behaviour.
   helpful_threshold_offset: 0.8
-  candidate_pool: 200        # max candidates from each of lexical and vector search
+  # Questions about a past time (features/as_of.py, first-person questions only): "Where did I work in 2024?",
+  # "Who was my manager before Arjun?", "Where did I use to live?", "my previous manager". Keeps per fact the
+  # value true at that time instead of the newest; "Since March I've been in Lisbon" counts from March. No LLM.
+  # Measured 3 Dec 2026 (eval/results/as_of, correct / wrong / declined): held out 1 12/4/19 -> 27/4/4, held out 2
+  # 24/11/25 -> 49/10/1; LoCoMo test wrongly declined 33 -> 34 of 778, trick declined same; LongMemEval identical.
+  as_of:
+    enabled: true
+  candidate_pool: 200       # max candidates from each of lexical and vector search
   backfill_per_query: 50     # max legacy rows embedded lazily per query
   # Abstention: recall returns nothing when the best match's relevance is below a threshold.
   # The fitter sets it so that at most this share of answerable dev questions is refused

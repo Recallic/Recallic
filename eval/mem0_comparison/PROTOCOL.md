@@ -170,3 +170,74 @@ re-rank first and deep recall). Mem0 has not changed (mem0ai 2.2.1).
 - **Answers reused only where nothing changed:** a Recallic answer and grade from the 2026-12-01 run is copied in only
   when that setting recalled exactly the same memories with the same status for that question (517 of 950); the
   other 433 were answered and graded afresh (gpt-4o-mini, temperature 0, same prompts; own spend ledger, $0.04).
+
+## Amendment 9: facts that change over time, Recallic vs Mem0 vs Zep's Graphiti (2026-12-03, before any run)
+
+A second comparison on different data, asked for by the owner after the as-of feature (eval/results/as_of).
+
+- **Data:** the two held-out as-of sets, `eval/data/fresh/as_of/scenarios.jsonl` (30 scenarios, 35 questions) and
+  `scenarios2.jsonl` (42 scenarios, 60 questions): 154 dated first-person messages about jobs, homes, managers, gyms
+  and the like that change over time, written by separate agents that never saw Recallic's rules. Questions ask about
+  now, a past time ("in 2024", "before X", "used to"), facts that did not change, things never said (correct answer:
+  "I don't know") and other people. **Who has seen it:** Recallic was run on both sets twice (3 Dec, first and final
+  as-of version) and its rules were not tuned on them; Mem0 and Graphiti never.
+- **Systems** (each scenario is its own user, fresh storage):
+  - **Recallic:** as shipped in the working tree on 3 Dec evening (config.yaml: as-of and change verbs on), balanced
+    mode, `recall(limit=10)`. Each message is stored with its date as `timestamp`.
+  - **Mem0:** mem0ai 2.2.1 with the amendment 1-2 setup (gpt-4o-mini, text-embedding-3-small, local Qdrant, nlp
+    extras, inference on). OSS Mem0 has no timestamp parameter, so each message is added as `[YYYY-MM-DD] message`.
+    `search(top_k=10)`.
+  - **Zep's open-source engine, Graphiti:** graphiti-core 0.32.1 on Neo4j 5.26 (local Docker), LLM and small model
+    gpt-4o-mini, embedder text-embedding-3-small, otherwise library defaults. Each message is one
+    `add_episode(source=message, episode_body="User: <message>", reference_time=<date>)`. `search(num_results=10)`
+    (the default hybrid search). This is Graphiti, not the Zep Cloud service.
+- **What the answer model sees:** each system's top 10 results with the dates the system itself returns: Recallic
+  `[YYYY-MM-DD] content` (its stored timestamp); Mem0 the memory text (dates only where Mem0 kept them in the text);
+  Graphiti `fact (valid from <valid_at> to <invalid_at or "present">)`, the format Zep documents for its context.
+- **Answering:** unchanged: gpt-4o-mini, temperature 0, the protocol's answer prompt; no results -> "I don't know"
+  with no call.
+- **Scoring:** no LLM judge. The sets' own rules decide (eval/as_of_eval.py `score`): correct = contains an expected
+  value and no forbidden one (for questions with nothing on record, "I don't know" is correct); wrong = contains a
+  forbidden value (the outdated or later fact, someone else's) or answers when nothing is on record; declined = "I
+  don't know" when an answer exists; other = neither. Every wrong row is listed in the results.
+  Recallic alone (its own extractive answer, no LLM) is reported too.
+- **Budget:** the $3 cap and ledger (budget.py), extended to price async calls and the Responses API, which Graphiti
+  uses. Graphiti's cost is measured on the first scenario before the rest runs.
+- Each system is run once; results are published whichever way they fall.
+
+## Amendment 10: Recallic combo on a fresh held-out set (2026-12-03, before any run on that set)
+
+After amendment 9, the owner asked for a combination that keeps Recallic alone's correct answers and Recallic + the
+AI's few wrong ones. Designed on development data only (`eval/data/dev/as_of/scenarios.jsonl` and a second dev set
+written by a separate agent, `scenarios_dev2.jsonl`, 116 questions; eval/results/as_of/combo_dev/):
+
+- **Recallic combo:** the AI's answer (amendment 9 setup, unchanged); when the AI says "I don't know", Recallic's own
+  checked answer is used if its reader's confidence (`answer.margin`) is at least **0** (fixed on dev: 87 correct /
+  2 wrong / 24 declined of 116, against 60/1/54 for Recallic + the AI and 84/9/19 for Recallic alone). Recallic's own
+  answer is part of every recall result, so this needs no extra LLM call.
+- Tried and rejected on dev: giving the AI Recallic's answer as a hint (no change: the AI still declined).
+- The rule was also applied once, without changes, to the amendment 9 answers (eval/results/mem0_comparison/
+  asof-2026-12-03; no cut-off: 81 correct / 9 wrong / 5 declined of 95); those sets have now been used four times
+  for Recallic and are no longer a clean test.
+- **Fresh test:** `eval/data/fresh/as_of/scenarios3.jsonl` (60 scenarios, 68 questions), written by a separate agent
+  that saw no code or other data, not looked at before this run. All three systems (amendment 9 setup, same versions,
+  fresh storage) plus Recallic alone and the combo, scored by the same rules. Each run once; published either way.
+
+## Amendment 11: Recallic for an AI: memories on a decline, and a validity line (2026-12-03, before any run on set 4)
+
+Development data only (the two dev sets, 116 questions; eval/results/as_of/combo_dev/). On amendment 10's fresh set
+Recallic + the AI lost mostly on "now" and "unchanged" questions. On dev, two causes: (1) when Recallic's own check
+declines, the AI got no memories at all; (2) shown "[2022-04-03] I live in Mysuru", the AI will not assume the fact
+still holds later. Fixes, fixed before the test:
+
+- **Memories even on a decline:** recall with `keep_on_decline=true` (an existing option); the AI sees the memories,
+  Recallic's own answer is still withheld when it declines.
+- **Validity line:** Recallic's context starts with "(Each memory is dated. A fact stays true until a later memory
+  changes it.)".
+- Combo rule unchanged (amendment 10: the AI's answer; on "I don't know", Recallic's own answer at margin >= 0).
+- Dev, correct / wrong / declined of 116: combo 87 / 2 / 24 -> with both 102 / 1 / 11; Recallic + the AI 60 / 1 / 54
+  -> 83 / 1 / 31; nothing-on-record questions still 16 / 16 declined.
+- **Test:** a new fresh set, `eval/data/fresh/as_of/scenarios4.jsonl`, written by a separate agent that saw no code or
+  data, not looked at before the run. All three systems with amendment 9's setup and each system's own context
+  format (primary result), and, as a check that the validity line is not just a better prompt, Mem0 and Graphiti
+  answered again with the same line added. Run once; published either way.

@@ -88,13 +88,14 @@ print(asyncio.run(RecallicRecallComponent(**conn, query="Which city did I move t
 | Recallic API Key | required | A Recallic key (a secret field). |
 | Agent ID (advanced) | `langflow` | Recallic agent id; each agent reads back what it wrote (and what any agent shared). |
 | Mode (advanced) | Server default | `cautious` declines more (more "I don't know"); `helpful` answers more counting, ordering and "how long between" questions. |
+| Keep Memories On Decline (advanced) | on | When Recallic declines but found memories, still put them in **Memories**, with a note that Recallic is not sure they answer. Off: a decline gives the no-record note only. |
 | Max Memories (advanced) | 5 | Memories returned per lookup. |
 | Timeout (advanced) | 30 | Seconds per request to Recallic. |
 
 | Output | What it returns |
 |---|---|
-| Memories (Message) | The memories as text for a prompt, or the no-record note when nothing answers the query. |
-| Memory Data (Data list) | One Data per memory (`text`, `id`, `timestamp`, `score`, `agent_id`); an empty list when nothing answers. |
+| Memories (Message) | The memories as text for a prompt, each dated, with a note that a fact stays true until a later memory changes it; when Recallic declines but found memories, a note that it is not sure they answer; the no-record note when it finds nothing. |
+| Memory Data (Data list) | One Data per memory (`text`, `id`, `timestamp`, `score`, `agent_id`); an empty list when Recallic declines. |
 
 ### Recallic Save
 

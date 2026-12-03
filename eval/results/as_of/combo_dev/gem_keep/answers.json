@@ -1,0 +1,466 @@
+{
+ "recallic|s0-0|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-0|1": {
+  "answer": "Wipro",
+  "result": "correct"
+ },
+ "recallic|s0-0|2": {
+  "answer": "Infosys",
+  "result": "correct"
+ },
+ "recallic|s0-1|0": {
+  "answer": "Pune",
+  "result": "correct"
+ },
+ "recallic|s0-1|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-2|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-2|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-3|0": {
+  "answer": "Maruti Swift",
+  "result": "correct"
+ },
+ "recallic|s0-3|1": {
+  "answer": "Tata Nexon EV",
+  "result": "correct"
+ },
+ "recallic|s0-4|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-5|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-5|1": {
+  "answer": "Vegan",
+  "result": "correct"
+ },
+ "recallic|s0-6|0": {
+  "answer": "Swiggy",
+  "result": "correct"
+ },
+ "recallic|s0-7|0": {
+  "answer": "Hyderabad",
+  "result": "correct"
+ },
+ "recallic|s0-8|0": {
+  "answer": "Search team",
+  "result": "correct"
+ },
+ "recallic|s0-9|0": {
+  "answer": "Pixel 9",
+  "result": "correct"
+ },
+ "recallic|s0-10|0": {
+  "answer": "Riya",
+  "result": "correct"
+ },
+ "recallic|s0-11|0": {
+  "answer": "Unacademy",
+  "result": "correct"
+ },
+ "recallic|s0-12|0": {
+  "answer": "Kochi",
+  "result": "correct"
+ },
+ "recallic|s0-12|1": {
+  "answer": "Kochi",
+  "result": "correct"
+ },
+ "recallic|s0-13|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-14|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-15|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-16|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-17|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-18|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "recallic|s0-19|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "recallic|s0-20|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "recallic|s0-21|0": {
+  "answer": "I don't know",
+  "result": "correct"
+ },
+ "recallic|s0-22|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "recallic|s0-23|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "recallic|s0-24|0": {
+  "answer": "Jaipur",
+  "result": "correct"
+ },
+ "recallic|s0-25|0": {
+  "answer": "Amazon, ops side",
+  "result": "correct"
+ },
+ "recallic|s0-25|1": {
+  "answer": "Amazon",
+  "result": "correct"
+ },
+ "recallic|s0-26|0": {
+  "answer": "Hyundai i20",
+  "result": "correct"
+ },
+ "recallic|s0-27|0": {
+  "answer": "Suresh",
+  "result": "correct"
+ },
+ "recallic|s0-28|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-29|0": {
+  "answer": "Coimbatore",
+  "result": "correct"
+ },
+ "recallic|s1-0|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-0|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-1|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-1|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-2|0": {
+  "answer": "iPhone 11",
+  "result": "correct"
+ },
+ "recallic|s1-2|1": {
+  "answer": "Samsung Galaxy S9",
+  "result": "correct"
+ },
+ "recallic|s1-3|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-3|1": {
+  "answer": "Anytime Fitness",
+  "result": "correct"
+ },
+ "recallic|s1-4|0": {
+  "answer": "Priya",
+  "result": "correct"
+ },
+ "recallic|s1-5|0": {
+  "answer": "Honda City",
+  "result": "correct"
+ },
+ "recallic|s1-5|1": {
+  "answer": "Honda City",
+  "result": "correct"
+ },
+ "recallic|s1-6|0": {
+  "answer": "vegan",
+  "result": "correct"
+ },
+ "recallic|s1-6|1": {
+  "answer": "Vegetarian",
+  "result": "correct"
+ },
+ "recallic|s1-7|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-7|1": {
+  "answer": "Sofia",
+  "result": "correct"
+ },
+ "recallic|s1-8|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-9|0": {
+  "answer": "Dr Hargreaves",
+  "result": "correct"
+ },
+ "recallic|s1-10|0": {
+  "answer": "ThinkPad X1 Carbon",
+  "result": "correct"
+ },
+ "recallic|s1-11|0": {
+  "answer": "HDFC",
+  "result": "correct"
+ },
+ "recallic|s1-12|0": {
+  "answer": "Physics",
+  "result": "correct"
+ },
+ "recallic|s1-12|1": {
+  "answer": "University of Leeds",
+  "result": "correct"
+ },
+ "recallic|s1-13|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-13|1": {
+  "answer": "bass",
+  "result": "correct"
+ },
+ "recallic|s1-14|0": {
+  "answer": "Coach Marta",
+  "result": "correct"
+ },
+ "recallic|s1-15|0": {
+  "answer": "Hyderabad",
+  "result": "correct"
+ },
+ "recallic|s1-15|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-16|0": {
+  "answer": "Stripe",
+  "result": "correct"
+ },
+ "recallic|s1-17|0": {
+  "answer": "Toronto",
+  "result": "correct"
+ },
+ "recallic|s1-18|0": {
+  "answer": "Galaxy S24",
+  "result": "correct"
+ },
+ "recallic|s1-19|0": {
+  "answer": "senior analyst",
+  "result": "correct"
+ },
+ "recallic|s1-19|1": {
+  "answer": "Swiggy",
+  "result": "correct"
+ },
+ "recallic|s1-20|0": {
+  "answer": "a beagle named Biscuit",
+  "result": "correct"
+ },
+ "recallic|s1-20|1": {
+  "answer": "Biscuit and Mochi",
+  "result": "correct"
+ },
+ "recallic|s1-21|0": {
+  "answer": "Planet Fitness",
+  "result": "correct"
+ },
+ "recallic|s1-22|0": {
+  "answer": "Ananya",
+  "result": "correct"
+ },
+ "recallic|s1-22|1": {
+  "answer": "Rahul",
+  "result": "correct"
+ },
+ "recallic|s1-23|0": {
+  "answer": "Arjun",
+  "result": "correct"
+ },
+ "recallic|s1-24|0": {
+  "answer": "Toyota Corolla hybrid",
+  "result": "correct"
+ },
+ "recallic|s1-25|0": {
+  "answer": "Swimming",
+  "result": "correct"
+ },
+ "recallic|s1-26|0": {
+  "answer": "part-time MBA at IE Business School",
+  "result": "correct"
+ },
+ "recallic|s1-26|1": {
+  "answer": "IE Business School",
+  "result": "correct"
+ },
+ "recallic|s1-27|0": {
+  "answer": "Framework laptop",
+  "result": "correct"
+ },
+ "recallic|s1-28|0": {
+  "answer": "Accenture",
+  "result": "correct"
+ },
+ "recallic|s1-28|1": {
+  "answer": "Accenture",
+  "result": "correct"
+ },
+ "recallic|s1-29|0": {
+  "answer": "Luna",
+  "result": "correct"
+ },
+ "recallic|s1-29|1": {
+  "answer": "Husky",
+  "result": "correct"
+ },
+ "recallic|s1-30|0": {
+  "answer": "Dr. Weber",
+  "result": "correct"
+ },
+ "recallic|s1-31|0": {
+  "answer": "Lisbon",
+  "result": "correct"
+ },
+ "recallic|s1-32|0": {
+  "answer": "Monzo",
+  "result": "correct"
+ },
+ "recallic|s1-33|0": {
+  "answer": "Riverside Chess Club",
+  "result": "correct"
+ },
+ "recallic|s1-34|0": {
+  "answer": "Keto",
+  "result": "correct"
+ },
+ "recallic|s1-35|0": {
+  "answer": "Staff nurse",
+  "result": "correct"
+ },
+ "recallic|s1-35|1": {
+  "answer": "Apollo Hospital",
+  "result": "correct"
+ },
+ "recallic|s1-36|0": {
+  "answer": "iPhone 13",
+  "result": "correct"
+ },
+ "recallic|s1-37|0": {
+  "answer": "Mrs. Kowalski",
+  "result": "correct"
+ },
+ "recallic|s1-38|0": {
+  "answer": "Mazda",
+  "result": "correct"
+ },
+ "recallic|s1-39|0": {
+  "answer": "Infra team",
+  "result": "correct"
+ },
+ "recallic|s1-40|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "recallic|s1-41|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "recallic|s1-42|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "recallic|s1-43|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "recallic|s1-44|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "recallic|s1-45|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "recallic|s1-46|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "recallic|s1-47|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "recallic|s1-48|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "recallic|s1-49|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "recallic|s1-50|0": {
+  "answer": "Wipro, Pune office",
+  "result": "correct"
+ },
+ "recallic|s1-50|1": {
+  "answer": "Pune",
+  "result": "correct"
+ },
+ "recallic|s1-51|0": {
+  "answer": "Kolkata, Salt Lake area",
+  "result": "correct"
+ },
+ "recallic|s1-52|0": {
+  "answer": "Lisa",
+  "result": "correct"
+ },
+ "recallic|s1-53|0": {
+  "answer": "F45 on Church Street",
+  "result": "correct"
+ },
+ "recallic|s1-54|0": {
+  "answer": "Maruti Swift",
+  "result": "correct"
+ },
+ "recallic|s1-55|0": {
+  "answer": "Dr. Mehta",
+  "result": "correct"
+ },
+ "recallic|s1-56|0": {
+  "answer": "Pixel 7",
+  "result": "correct"
+ },
+ "recallic|s1-57|0": {
+  "answer": "Vegetarian",
+  "result": "correct"
+ },
+ "recallic|s1-58|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-59|0": {
+  "answer": "Hackney Harriers",
+  "result": "correct"
+ }
+}

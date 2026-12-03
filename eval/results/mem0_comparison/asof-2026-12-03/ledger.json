@@ -1,0 +1,30 @@
+{
+ "usd": 0.345116,
+ "calls": 2001,
+ "by_purpose": {
+  "mem0-store": {
+   "usd": 0.200704,
+   "calls": 461,
+   "tokens_in": 1195802,
+   "tokens_out": 6619
+  },
+  "unlabelled": {
+   "usd": 0.138558,
+   "calls": 1175,
+   "tokens_in": 760051,
+   "tokens_out": 21385
+  },
+  "mem0-search": {
+   "usd": 0.0,
+   "calls": 95,
+   "tokens_in": 841,
+   "tokens_out": 0
+  },
+  "answer": {
+   "usd": 0.005858,
+   "calls": 270,
+   "tokens_in": 30519,
+   "tokens_out": 1248
+  }
+ }
+}

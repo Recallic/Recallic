@@ -12,7 +12,7 @@ import uuid
 from pathlib import Path
 
 import pytest
-from langflow_recallic import DECLINE_NOTE, RecallicRecallComponent, RecallicSaveComponent
+from langflow_recallic import DECLINE_NOTE, NOT_SURE_NOTE, RecallicRecallComponent, RecallicSaveComponent
 from lfx.schema.message import Message
 
 URL, KEY = os.environ.get("RECALLIC_URL"), os.environ.get("RECALLIC_SERVICE_KEY")
@@ -54,8 +54,13 @@ def test_save_recall_and_decline():
     assert rows and "Pune" in rows[0].get_text() and rows[0].data["source"] == "recallic"
 
     msg, rows = _recall(user, "What is my brother's name?", mode="cautious")
-    assert msg.text == DECLINE_NOTE and "don't have a record" in msg.text
-    assert rows == []
+    # a decline that still found memories (keep_on_decline) shows them with the "not sure" note
+    assert msg.text == DECLINE_NOTE or msg.text.endswith(NOT_SURE_NOTE)
+    assert "don't have a record" in msg.text
+    assert rows == []  # Memory Data stays empty on a decline
+
+    msg, rows = _recall(user, "What is my brother's name?", mode="cautious", keep_on_decline=False)
+    assert msg.text == DECLINE_NOTE and rows == []
 
 
 def test_users_are_kept_apart():

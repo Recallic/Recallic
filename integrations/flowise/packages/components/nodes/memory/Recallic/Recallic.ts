@@ -18,6 +18,10 @@ import { secureFetch } from '../../../src/httpSecurity'
 const NO_RECORD =
     "Recallic memory: no stored memory answers the user's latest message. Do not guess or invent details about the user's past; if they ask, say you have no record of it."
 
+const VALIDITY = '(Each memory is dated. A fact stays true until a later memory changes it.)'
+const NOT_SURE =
+    "Recallic is not sure these answer the message: if none of them does, say you don't have a record of it rather than guess."
+
 type RecallMode = '' | 'cautious' | 'cautious_lite' | 'balanced' | 'helpful'
 
 class Recallic_Memory implements INode {
@@ -35,7 +39,7 @@ class Recallic_Memory implements INode {
     constructor() {
         this.label = 'Recallic'
         this.name = 'recallicMemory'
-        this.version = 1.0
+        this.version = 1.1
         this.type = 'RecallicMemory'
         this.icon = 'recallic.svg'
         this.category = 'Memory'
@@ -109,10 +113,20 @@ class Recallic_Memory implements INode {
                 additionalParams: true
             },
             {
+                label: 'Keep Memories On Decline',
+                name: 'keepOnDecline',
+                type: 'boolean',
+                description:
+                    'When Recallic is not sure its memories answer the message, still give them to the model with a note saying so (off: give nothing)',
+                default: true,
+                optional: true,
+                additionalParams: true
+            },
+            {
                 label: 'Tell Model On Decline',
                 name: 'tellModelOnDecline',
                 type: 'boolean',
-                description: 'When no stored memory answers the message, tell the model so instead of giving it nothing',
+                description: 'When no stored memory comes back for the message, tell the model so instead of giving it nothing',
                 default: true,
                 optional: true,
                 additionalParams: true
@@ -165,6 +179,7 @@ class Recallic_Memory implements INode {
             agentId: ((nodeData.inputs?.agentId as string) || 'flowise').trim(),
             limit: Number.isFinite(limit) && limit > 0 ? limit : 5,
             mode: ((nodeData.inputs?.mode as string) || '') as RecallMode,
+            keepOnDecline: nodeData.inputs?.keepOnDecline !== false,
             tellModelOnDecline: nodeData.inputs?.tellModelOnDecline !== false,
             searchOnly: (nodeData.inputs?.searchOnly as boolean) || false,
             windowSize: Number.isFinite(windowSize) && windowSize >= 0 ? windowSize : 10,
@@ -186,6 +201,7 @@ interface RecallicMemoryInput {
     agentId: string
     limit: number
     mode: RecallMode
+    keepOnDecline: boolean
     tellModelOnDecline: boolean
     searchOnly: boolean
     windowSize: number
@@ -204,6 +220,7 @@ class RecallicMemoryExtended extends FlowiseMemory implements MemoryMethods {
     agentId: string
     limit: number
     mode: RecallMode
+    keepOnDecline: boolean
     tellModelOnDecline: boolean
     searchOnly: boolean
     windowSize: number
@@ -222,6 +239,7 @@ class RecallicMemoryExtended extends FlowiseMemory implements MemoryMethods {
         this.agentId = fields.agentId
         this.limit = fields.limit
         this.mode = fields.mode
+        this.keepOnDecline = fields.keepOnDecline !== false
         this.tellModelOnDecline = fields.tellModelOnDecline
         this.searchOnly = fields.searchOnly
         this.windowSize = fields.windowSize
@@ -268,21 +286,36 @@ class RecallicMemoryExtended extends FlowiseMemory implements MemoryMethods {
         return (json.data ?? json) as ICommonObject
     }
 
-    /** What to give the model for this message: the memories that answer it, a plain "no record", or nothing. */
+    /**
+     * What to give the model for this message: the dated memories (with a "not sure" note when Recallic declined but
+     * kept them, keep_on_decline), a plain "no record" when none came back, or nothing.
+     */
     async recallContext(query: string, sessionId = ''): Promise<string> {
         if (!query?.trim()) return ''
-        const body: ICommonObject = { query, user_id: this.effectiveUserId(sessionId), agent_id: this.agentId, limit: this.limit }
+        const body: ICommonObject = {
+            query,
+            user_id: this.effectiveUserId(sessionId),
+            agent_id: this.agentId,
+            limit: this.limit,
+            keep_on_decline: this.keepOnDecline
+        }
         if (this.mode) body.mode = this.mode
         const data = await this.request('/memory/recall', body)
-        // Only CONSISTENT is an answer; on ABSTAINED / NO_MATCH Recallic declined and near-misses are not passed on.
-        if (data.status !== 'CONSISTENT' || !Array.isArray(data.memories) || !data.memories.length) {
+        if (!Array.isArray(data.memories) || !data.memories.length) {
             return this.tellModelOnDecline ? NO_RECORD : ''
         }
         const lines = (data.memories as ICommonObject[]).map((m) => {
             const when = typeof m.timestamp === 'number' ? new Date(m.timestamp * 1000).toISOString().slice(0, 10) : ''
-            return `- ${when ? `(${when}) ` : ''}${m.content}`
+            return `- ${when ? `(${when}) ` : ''}${m.content_resolved ?? m.content}`
         })
-        return `Recallic memory: what this user said before that bears on their latest message, most relevant first:\n${lines.join('\n')}`
+        const out = [
+            'Recallic memory: what this user said before that bears on their latest message, most relevant first:',
+            VALIDITY,
+            ...lines
+        ]
+        // Only CONSISTENT is an answer; on ABSTAINED / NO_MATCH Recallic declined, so the model is told it is not sure.
+        if (data.status !== 'CONSISTENT') out.push(NOT_SURE)
+        return out.join('\n')
     }
 
     async storeMessage(content: string, sessionId = ''): Promise<void> {

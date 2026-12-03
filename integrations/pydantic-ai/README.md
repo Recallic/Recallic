@@ -48,7 +48,9 @@ print(agent.run_sync("Which city did I move to?", deps="alice").output)   # "Pun
 
 At the start of each run the capability recalls on the user's prompt. It puts the memories in front of the model,
 just before the prompt, as a `<user_memories>` block marked as written by the user. Your own instructions are kept.
-When nothing answers, it adds a short instruction telling the model there is no record. Then it stores the prompt.
+Each memory is dated, with a note that a fact stays true until a later memory changes it. When Recallic declines
+but found memories, they are given with a note that Recallic is not sure they answer; when it finds nothing, it adds
+a short instruction telling the model there is no record. Then it stores the prompt.
 Recall runs once per run, not once per model request in a tool loop.
 
 **Whose memory.** The user comes from the run's `deps`: a string is the user id, otherwise `deps["user_id"]` or
@@ -64,7 +66,8 @@ the key's own user, which every run would then share. So with a `service` key, a
 | `mode` | server's `recall.mode` | `cautious` reads with a stricter reader and declines more (more "I don't know"); `helpful` answers more counting, ordering and "how long between" questions. |
 | `limit` | 5 | Memories given to the model per run. |
 | `store_user_messages` | `True` | Store the user's prompt each run (after recalling). |
-| `tell_model_on_decline` | `True` | When nothing answers, tell the model not to guess about the user's past. |
+| `tell_model_on_decline` | `True` | When Recallic finds no memory at all, tell the model not to guess about the user's past. |
+| `keep_on_decline` | `True` | When Recallic declines but found memories, still give them to the model, with a note that Recallic is not sure they answer the message. `False`: a decline gives the no-record note only. `recallic_toolset()` takes it too. |
 | `tools` | `False` | Also give the model `recall_memory(query)` and `save_memory(fact)` tools. |
 
 `RecallicMemory` has the default id `recallic_memory`. It also loads from an agent spec:

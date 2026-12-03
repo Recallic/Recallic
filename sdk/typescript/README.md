@@ -42,8 +42,21 @@ Correcting a memory keeps when it was said; the memory gets a new id (server 0.2
 await mem.update(memoryId, "I moved to Mumbai in March.");
 ```
 
+With an LLM: `context()` gives the recalled memories as prompt text, and `answer()` combines your LLM with
+Recallic's own checked answer (your LLM first; Recallic's answer when the LLM says it does not know):
+
+```ts
+const text = await mem.context("Where do I live?");
+const res = await mem.answer("Where do I live?", (system, user) => myLlm(system, user));
+console.log(res.answer, res.source);   // "llm" | "recallic" | "none"
+```
+
+On questions about facts that change over time (a held-out test of 71 questions, gpt-4o-mini), `answer()` got 61 right
+and 2 wrong; Mem0 with the same model 51 / 0, Zep's Graphiti 50 / 3.
+
 ## Changes
 
+* **0.3.3**: `context()` and `answer()` (above), plus `formatContext()` and `combine()` for your own prompts.
 * **0.3.0**: renamed from `recallix` to **`recallic`**: `npm install recallic`, `import { Memory } from "recallic"`.
   Nothing else changed.
 * **0.2.7**: `update(memoryId, content)` corrects a memory (`PUT /memory/{id}`).

@@ -5,7 +5,7 @@ import { generateText, wrapLanguageModel, tool, stepCountIs } from "ai";
 import { MockLanguageModelV4 } from "ai/test";
 import { z } from "zod";
 import mod from "../dist/index.js";
-const { recallicMemory, MARKER } = mod;
+const { recallicMemory, MARKER, NOT_SURE_NOTE, VALIDITY_NOTE } = mod;
 
 const result = (text) => ({
     content: [{ type: "text", text }], finishReason: { unified: "stop", raw: undefined },
@@ -43,6 +43,8 @@ test("memories go in as a system message after the app's own, then the message i
     const sys = systemTexts(prompts[0]);
     assert.equal(sys[0], "You are helpful.");
     assert.ok(sys[1].startsWith(MARKER) && sys[1].includes("[01 Mar 2024] I moved to Pune in March."));
+    assert.ok(sys[1].includes(VALIDITY_NOTE) && !sys[1].includes(NOT_SURE_NOTE));
+    assert.equal(client.calls[0][2].keepOnDecline, true);
     assert.deepEqual(client.calls.map((c) => c[0]), ["recall", "store"]);  // recall first: the question does not recall itself
     assert.equal(client.calls[0][2].userId, "alice");
     assert.equal(client.calls[1][1], "Where did I move?");
@@ -57,6 +59,24 @@ test("no record: the model is told not to guess; can be turned off", async () =>
         const sys = systemTexts(prompts[0]).join("\n");
         assert.equal(sys.includes("rather than guess"), tell);
     }
+});
+
+test("a decline with memories gives them with a not-sure note; keepOnDecline: false is passed through", async () => {
+    const declined = { status: "ABSTAINED", memories: FOUND.memories };
+    const client = fakeClient(declined);
+    const { model, prompts } = recordingModel([result("ok")]);
+    const wrapped = wrapLanguageModel({ model, middleware: recallicMemory({ apiKey: "x", client }) });
+    await generateText({ model: wrapped, prompt: "Where do I live now?" });
+    const sys = systemTexts(prompts[0]).join("\n");
+    assert.ok(sys.includes("[01 Mar 2024] I moved to Pune in March.") && sys.endsWith(NOT_SURE_NOTE));
+    assert.ok(!sys.includes("None of this user's earlier messages"));
+
+    const off = fakeClient({ status: "ABSTAINED", memories: [] });
+    const r2 = recordingModel([result("ok")]);
+    const w2 = wrapLanguageModel({ model: r2.model, middleware: recallicMemory({ apiKey: "x", client: off, keepOnDecline: false }) });
+    await generateText({ model: w2, prompt: "Where do I live now?" });
+    assert.equal(off.calls[0][2].keepOnDecline, false);
+    assert.ok(systemTexts(r2.prompts[0]).join("\n").includes("None of this user's earlier messages"));
 });
 
 test("a tool loop recalls once and stores once", async () => {
@@ -110,5 +130,6 @@ test("live: told in one conversation, recalled in the next; never told is declin
     await generateText({ model: wrapped, prompt: "What is my brother's name?", ...opts });
     assert.ok(systemTexts(prompts[1]).join("\n").includes("Biscuit"));
     const third = systemTexts(prompts[2]).join("\n");
-    assert.ok(third.includes("rather than guess") && !third.includes("Biscuit"));
+    // declined: with keepOnDecline (default) the near-miss may come back, but only under the not-sure note
+    assert.ok(third.includes("rather than guess") && (!third.includes("Biscuit") || third.includes(NOT_SURE_NOTE)));
 });

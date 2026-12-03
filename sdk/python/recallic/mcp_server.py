@@ -34,13 +34,16 @@ def _version():
         return "0.0.0"
 
 
+from .context import UNSURE_NOTE, VALIDITY, _when  # noqa: E402
+
 SERVER_INFO = {"name": "recallic", "version": _version()}
 SUPPORTED_VERSIONS = ("2025-06-18", "2025-03-26", "2024-11-05")
 
 INSTRUCTIONS = (
     "Recallic is the user's long-term memory. Call recall_memory before answering questions that may "
-    "depend on what the user told you earlier; if its status is ABSTAINED or NO_MATCH, say you don't know "
-    "rather than guessing. Call store_memory when the user shares a durable fact, preference or decision. "
+    "depend on what the user told you earlier. Each memory is dated; a fact stays true until a later memory changes "
+    "it. If the status is ABSTAINED, Recallic is not sure the memories shown answer the question: use them only if one "
+    "clearly does, otherwise say you don't know; with NO_MATCH, say you don't know rather than guessing. Call store_memory when the user shares a durable fact, preference or decision. "
     "When a recalled memory was what answered the user, call confirm_answer. When the user corrects something "
     "you recalled, call update_memory on that memory instead of storing a second, contradicting one."
 )
@@ -51,14 +54,14 @@ TOOLS = [
                     "anything that may depend on the user's past statements (where they live, preferences, plans). "
                     "For memories the user did not ask about but that matter to their current message, use "
                     "relevant_memories instead. Read-only. Returns status: CONSISTENT (an answer was found: the "
-                    "matching memories, each with its extracted answer span and relevance), ABSTAINED (related "
-                    "memories exist but none answers the question: tell the user you don't know, don't guess) or "
-                    "NO_MATCH (nothing related); plus the reason for the decision and a recall_id for confirm_answer.",
+                    "matching memories, each dated, with its extracted answer span and relevance), ABSTAINED "
+                    "(Recallic is not sure: the related memories are shown, use one only if it clearly answers, "
+                    "otherwise tell the user you don't know, don't guess) or NO_MATCH (nothing related); plus the reason for the decision and a recall_id for confirm_answer.",
      "annotations": {"title": "Recall memory", "readOnlyHint": True, "openWorldHint": False},
      "inputSchema": {"type": "object", "properties": {
          "query": {"type": "string", "description": "The question in natural language, e.g. \"Where does the user live now?\"."},
          "limit": {"type": "integer", "minimum": 1, "maximum": 20, "default": 5,
-                   "description": "Maximum number of memories returned (only when status is CONSISTENT)."},
+                   "description": "Maximum number of memories returned."},
          "deep": {"type": "boolean", "default": False,
                   "description": "Read the candidates more carefully (slower). Use when the answer is spread over "
                                  "several things the user said, e.g. 'what are all the places I've visited?'."}},
@@ -133,12 +136,22 @@ class RecallicMCP:
 
     # -- tools ------------------------------------------------------------
     def _recall(self, query, limit=5, deep=False):
-        out = self.memory.recall(query, limit=int(limit), agent_id=self.agent_id, **self._u, **({"deep": True} if deep else {}))
+        # keep_on_decline: memories even when Recallic is unsure (measured: more right answers, eval/results/
+        # mem0_comparison/asof-fresh4-2026-12-03); each memory dated, a fact holds until a later memory changes it
+        out = self.memory.recall(query, limit=int(limit), agent_id=self.agent_id, keep_on_decline=True, **self._u,
+                                 **({"deep": True} if deep else {}))
         lines = [f"status: {out.get('status')}", f"reason: {(out.get('receipt') or {}).get('reason', '')}",
                  f"recall_id: {out.get('recall_id')}"]
-        for m in out.get("memories", []):
-            answer = f" | answer: {m['answer']}" if m.get("answer") else ""
-            lines.append(f"- [memory {m.get('id')}] {m.get('content')}{answer} (relevance {m.get('relevance')})")
+        memories = out.get("memories", [])
+        if memories:
+            lines.append(VALIDITY)
+        for m in memories:
+            when = _when(m.get("timestamp"))
+            answer = f" | answer: {m['answer']}" if m.get("answer") and out.get("status") == "CONSISTENT" else ""
+            lines.append(f"- [memory {m.get('id')}]{(' [' + when + ']') if when else ''} "
+                         f"{m.get('content_resolved') or m.get('content')}{answer} (relevance {m.get('relevance')})")
+        if memories and out.get("status") != "CONSISTENT":
+            lines.append(UNSURE_NOTE)
         return "\n".join(lines)
 
     def _store(self, content, memory_type="shared"):

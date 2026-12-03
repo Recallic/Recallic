@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recallic-engine"
+version = "0.1.0"
+description = "Recallic's LLM-free memory pipeline in your own Python process (LocalMemory): no server, no torch"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "FSL-1.1-ALv2" }
+keywords = ["memory", "ai-agents", "llm", "rag", "embedded"]
+classifiers = ["License :: Other/Proprietary License", "Programming Language :: Python :: 3"]
+dependencies = [
+    "numpy>=1.26",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.2.2",
+    "requests>=2.33.0",
+    "urllib3>=2.8.0",
+    "onnxruntime>=1.20",
+    "transformers>=5.10.0",   # tokenizers only; torch is not needed
+    "huggingface_hub>=0.30",
+]
+
+[project.urls]
+Homepage = "https://www.recallic.com"
+Source = "https://github.com/Recallic/Recallic"
+
+[tool.setuptools.packages.find]
+include = ["recallic_engine*"]
+
+[tool.setuptools.package-data]
+"*" = ["*.yaml", "*.json"]

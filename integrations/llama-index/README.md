@@ -58,7 +58,11 @@ await agent.run("Which city did I move to?", memory=later)   # "You moved to Pun
 | `limit` | 5 | Memories given to the model per turn. |
 | `store_roles` | `("user",)` | Which message roles are stored. The default stores what users said, not the model's replies. |
 | `store_immediately` | `True` | Store new messages every turn (after recalling). `False`: only when LlamaIndex moves them out of short-term memory. |
-| `tell_model_on_decline` | `True` | When nothing answers, tell the model not to guess about the user's past. |
+| `tell_model_on_decline` | `True` | When Recallic finds no memory at all, tell the model not to guess about the user's past. |
+| `keep_on_decline` | `True` | When Recallic declines but found memories, still give them to the model, with a note that Recallic is not sure they answer the message. `False`: a decline gives the no-record note only. |
+
+Every memory is shown with its date, and the model is told that a fact stays true until a later memory changes it,
+so it can use an older fact that nothing has replaced.
 
 Notes:
 

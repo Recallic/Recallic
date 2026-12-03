@@ -73,6 +73,7 @@ print(recall.run(query="Where do I work?"))
 | `agent_id` | `crewai` | Recallic agent id; each agent reads back what it wrote (and what any agent shared). |
 | `mode` | server's `recall.mode` | Recall only. `cautious` declines more (more "I don't know"); `helpful` answers more counting, ordering and "how long between" questions. |
 | `limit` | 5 | Recall only. Memories given to the agent per lookup. |
+| `keep_on_decline` | `True` | Recall only. When Recallic declines but found memories, still return them, with a note that Recallic is not sure they answer the message. `False`: a decline returns the no-record note only. |
 | `memory_type` | `private` | Save only (`RecallicSaveTool`). `shared` makes the fact readable by all of the user's agents. |
 | `timeout` | 30 | Seconds per request to Recallic. |
 
@@ -84,8 +85,9 @@ print(recall.run(query="Where do I work?"))
 * **Why tools and not CrewAI's memory setting.** CrewAI's built-in memory hands its storage records it has already
   embedded and scoped with its own LLM. Recallic does the storing, matching and the "does anything answer this?"
   check itself without an LLM, so it fits as tools the agent calls.
-* What the agent gets back from `recall_memory` is the memories, newest facts first (with the date each was said),
-  or a note that there is no record. `format_memories(recall_result)` gives the same text for any Recallic recall
+* What the agent gets back from `recall_memory` is the memories, newest facts first (with the date each was said,
+  and a reminder that a fact stays true until a later memory changes it), or a note that there is no record. When
+  Recallic declines but found memories, they come back with a note that Recallic is not sure they answer. `format_memories(recall_result)` gives the same text for any Recallic recall
   result.
 * Tool results are not cached by CrewAI, because memory changes during a run. Pass `cache_function=` to change that.
 * Needs Recallic server 0.2.5 or newer. Tested with crewai 1.15.

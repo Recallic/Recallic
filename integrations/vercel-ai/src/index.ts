@@ -8,8 +8,9 @@
  *     await generateText({ model, prompt: "Where did I move?", providerOptions: { recallic: { userId: "alice" } } });
  *
  * Before each model call, recalls what this user said before that bears on their latest message and gives it to
- * the model as a system message; when nothing answers it, tells the model there is no record instead of handing
- * over near-misses. Then stores the user's message. No LLM is called to store or search memory.
+ * the model as a system message, each memory dated. When Recallic is not sure they answer (keepOnDecline, default
+ * true), the memories still go in with a note to say there is no record if none does; when no memory comes back, the
+ * model is told there is no record. Then stores the user's message. No LLM is called to store or search memory.
  */
 import { Memory } from "recallic";
 
@@ -31,7 +32,12 @@ export interface RecallicMemoryOptions {
     limit?: number;
     /** Store the user's latest message after recalling. Default true. */
     storeUserMessages?: boolean;
-    /** When nothing answers, tell the model not to guess about the user's past. Default true. */
+    /**
+     * When Recallic is not sure its memories answer (it declined), still give them to the model with a "not sure"
+     * note. false: give nothing then (the no-record note, if tellModelOnDecline). Default true.
+     */
+    keepOnDecline?: boolean;
+    /** When no memory comes back, tell the model not to guess about the user's past. Default true. */
     tellModelOnDecline?: boolean;
     /**
      * The AI SDK middleware version: "v4" for AI SDK 7 (default), "v3" for AI SDK 6.
@@ -56,6 +62,10 @@ export const MARKER = "### Recallic memory";
 export const DECLINE_NOTE =
     "None of this user's earlier messages answers their latest message. If it depends on something they would " +
     "have told you before, say you don't have a record of it rather than guess.";
+export const VALIDITY_NOTE = "(Each memory is dated. A fact stays true until a later memory changes it.)";
+export const NOT_SURE_NOTE =
+    "Recallic is not sure these answer the message: if none of them does, say you don't have a record of it rather " +
+    "than guess.";
 
 type Part = { type: string; text?: string };
 type Message = { role: string; content: string | Part[] };
@@ -76,14 +86,16 @@ function when(ts: unknown): string {
 
 export function memoryNote(out: any, limit: number, tellModelOnDecline: boolean): string | null {
     const memories: any[] = out?.memories ?? [];
-    if (out?.status === "CONSISTENT" && memories.length) {
-        const lines = [MARKER, "Things this user told you before (newest facts win; use only what bears on their message):"];
+    if (memories.length) {
+        const lines = [MARKER, "Things this user told you before (newest facts win; use only what bears on their message):",
+                       VALIDITY_NOTE];
         for (const m of memories.slice(0, limit)) {
             const d = when(m.timestamp);
             lines.push(`- ${d ? `[${d}] ` : ""}${m.content_resolved ?? m.content ?? ""}`);
         }
         const computed = out.computed_answer;
         if (computed?.text) lines.push(`Worked out from these memories: ${computed.text} (${out.receipt?.computed ?? ""}).`);
+        if (out?.status !== "CONSISTENT") lines.push(NOT_SURE_NOTE);
         return lines.join("\n");
     }
     return tellModelOnDecline ? `${MARKER}\n${DECLINE_NOTE}` : null;
@@ -93,6 +105,7 @@ export function memoryNote(out: any, limit: number, tellModelOnDecline: boolean)
 export function recallicMemory(options: RecallicMemoryOptions) {
     const client = options.client ?? new Memory({ apiKey: options.apiKey, baseUrl: options.baseUrl ?? "http://localhost:8000" });
     const limit = options.limit ?? 5;
+    const keepOnDecline = options.keepOnDecline ?? true;
     const onError = options.onError ?? ((e: unknown) => console.warn("Recallic memory unavailable:", e));
     const cache = new Map<string, { note: string | null; at: number }>();
 
@@ -115,7 +128,7 @@ export function recallicMemory(options: RecallicMemoryOptions) {
             note = hit.note;
         } else {
             try {
-                const out = await client.recall(text.slice(0, 2000), { limit, agentId, userId, mode });
+                const out = await client.recall(text.slice(0, 2000), { limit, agentId, userId, mode, keepOnDecline });
                 note = memoryNote(out, limit, options.tellModelOnDecline ?? true);
                 cache.set(key, { note, at: Date.now() });
                 if (cache.size > 500) cache.delete(cache.keys().next().value as string);

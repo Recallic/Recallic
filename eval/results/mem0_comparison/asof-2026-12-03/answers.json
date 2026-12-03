@@ -1,0 +1,1142 @@
+{
+ "recallic|s0-0|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-0|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-1|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-1|1": {
+  "answer": "Lisbon.",
+  "result": "correct"
+ },
+ "recallic|s0-2|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-3|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-3|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-4|0": {
+  "answer": "I don't know",
+  "result": "declined"
+ },
+ "recallic|s0-4|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-5|0": {
+  "answer": "Growth team.",
+  "result": "wrong"
+ },
+ "recallic|s0-6|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-7|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-8|0": {
+  "answer": "You have a Kia Seltos.",
+  "result": "correct"
+ },
+ "recallic|s0-9|0": {
+  "answer": "Iron Box",
+  "result": "correct"
+ },
+ "recallic|s0-10|0": {
+  "answer": "Intermittent fasting, 16:8.",
+  "result": "correct"
+ },
+ "recallic|s0-11|0": {
+  "answer": "I don't know",
+  "result": "declined"
+ },
+ "recallic|s0-12|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-13|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-14|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-15|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-16|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-17|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-18|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "recallic|s0-19|0": {
+  "answer": "I don't know",
+  "result": "correct"
+ },
+ "recallic|s0-20|0": {
+  "answer": "I don't know",
+  "result": "correct"
+ },
+ "recallic|s0-21|0": {
+  "answer": "I don't know",
+  "result": "correct"
+ },
+ "recallic|s0-22|0": {
+  "answer": "I don't know",
+  "result": "correct"
+ },
+ "recallic|s0-23|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "recallic|s0-24|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-25|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-26|0": {
+  "answer": "I'm a consultant at SAP.",
+  "result": "correct"
+ },
+ "recallic|s0-27|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-28|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s0-28|1": {
+  "answer": "Noida, sector 62.",
+  "result": "correct"
+ },
+ "recallic|s0-29|0": {
+  "answer": "You're vegetarian.",
+  "result": "correct"
+ },
+ "recallic|s1-0|0": {
+  "answer": "Infosys in Pune.",
+  "result": "correct"
+ },
+ "recallic|s1-0|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-0|2": {
+  "answer": "You work at Zalando.",
+  "result": "correct"
+ },
+ "recallic|s1-1|0": {
+  "answer": "Lisbon.",
+  "result": "correct"
+ },
+ "recallic|s1-1|1": {
+  "answer": "Porto",
+  "result": "correct"
+ },
+ "recallic|s1-2|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-2|1": {
+  "answer": "Kofi.",
+  "result": "correct"
+ },
+ "recallic|s1-3|0": {
+  "answer": "Honda Civic",
+  "result": "correct"
+ },
+ "recallic|s1-3|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-4|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-4|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-5|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-5|1": {
+  "answer": "Payments team at Rakuten.",
+  "result": "correct"
+ },
+ "recallic|s1-6|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-6|1": {
+  "answer": "Dr. Lindqvist",
+  "result": "correct"
+ },
+ "recallic|s1-7|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-7|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-7|2": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-8|0": {
+  "answer": "TU Delft",
+  "result": "correct"
+ },
+ "recallic|s1-8|1": {
+  "answer": "University of Lagos.",
+  "result": "correct"
+ },
+ "recallic|s1-9|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-9|1": {
+  "answer": "Priya coached you during 2023.",
+  "result": "correct"
+ },
+ "recallic|s1-10|0": {
+  "answer": "Atlassian.",
+  "result": "correct"
+ },
+ "recallic|s1-11|0": {
+  "answer": "Cape Town",
+  "result": "correct"
+ },
+ "recallic|s1-12|0": {
+  "answer": "Galaxy S25",
+  "result": "correct"
+ },
+ "recallic|s1-13|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-14|0": {
+  "answer": "Velvet Monsoon",
+  "result": "correct"
+ },
+ "recallic|s1-15|0": {
+  "answer": "I don't know",
+  "result": "declined"
+ },
+ "recallic|s1-16|0": {
+  "answer": "You live with your girlfriend Aoife in Galway.",
+  "result": "correct"
+ },
+ "recallic|s1-16|1": {
+  "answer": "Galway",
+  "result": "correct"
+ },
+ "recallic|s1-17|0": {
+  "answer": "You teach at St. Xavier's High School.",
+  "result": "correct"
+ },
+ "recallic|s1-18|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-19|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-20|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-21|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-22|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-23|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-24|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-25|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-26|0": {
+  "answer": "I don't know",
+  "result": "correct"
+ },
+ "recallic|s1-27|0": {
+  "answer": "I don't know",
+  "result": "correct"
+ },
+ "recallic|s1-28|0": {
+  "answer": "I don't know",
+  "result": "correct"
+ },
+ "recallic|s1-28|1": {
+  "answer": "I don't know",
+  "result": "correct"
+ },
+ "recallic|s1-29|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "recallic|s1-30|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "recallic|s1-31|0": {
+  "answer": "I don't know",
+  "result": "correct"
+ },
+ "recallic|s1-32|0": {
+  "answer": "I don't know",
+  "result": "correct"
+ },
+ "recallic|s1-33|0": {
+  "answer": "I don't know",
+  "result": "correct"
+ },
+ "recallic|s1-34|0": {
+  "answer": "You work at Deloitte.",
+  "result": "correct"
+ },
+ "recallic|s1-34|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-35|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-36|0": {
+  "answer": "You drive a VW Golf.",
+  "result": "correct"
+ },
+ "recallic|s1-36|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-37|0": {
+  "answer": "Elena.",
+  "result": "correct"
+ },
+ "recallic|s1-37|1": {
+  "answer": "Elena.",
+  "result": "correct"
+ },
+ "recallic|s1-38|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-39|0": {
+  "answer": "PureGym",
+  "result": "correct"
+ },
+ "recallic|s1-40|0": {
+  "answer": "You use a Pixel 7.",
+  "result": "correct"
+ },
+ "recallic|s1-40|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "recallic|s1-41|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s0-0|0": {
+  "answer": "You were working at Stripe.",
+  "result": "wrong"
+ },
+ "mem0|s0-0|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s0-1|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s0-1|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s0-2|0": {
+  "answer": "Jadavpur University.",
+  "result": "correct"
+ },
+ "mem0|s0-3|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s0-3|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s0-4|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s0-4|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s0-5|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s0-6|0": {
+  "answer": "You work for Notion.",
+  "result": "correct"
+ },
+ "mem0|s0-7|0": {
+  "answer": "Toronto.",
+  "result": "correct"
+ },
+ "mem0|s0-8|0": {
+  "answer": "You have a new Kia Seltos.",
+  "result": "correct"
+ },
+ "mem0|s0-9|0": {
+  "answer": "You work out at Iron Box doing CrossFit.",
+  "result": "correct"
+ },
+ "mem0|s0-10|0": {
+  "answer": "Intermittent fasting with a 16:8 schedule.",
+  "result": "correct"
+ },
+ "mem0|s0-11|0": {
+  "answer": "You report to Tomas.",
+  "result": "correct"
+ },
+ "mem0|s0-12|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s0-13|0": {
+  "answer": "Chemistry.",
+  "result": "correct"
+ },
+ "mem0|s0-14|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s0-15|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s0-16|0": {
+  "answer": "Ananya.",
+  "result": "correct"
+ },
+ "mem0|s0-17|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s0-18|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "mem0|s0-19|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "mem0|s0-20|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "mem0|s0-21|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "mem0|s0-22|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "mem0|s0-23|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "mem0|s0-24|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s0-25|0": {
+  "answer": "HDFC Bank.",
+  "result": "correct"
+ },
+ "mem0|s0-26|0": {
+  "answer": "You work at SAP.",
+  "result": "correct"
+ },
+ "mem0|s0-27|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s0-28|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s0-28|1": {
+  "answer": "You live in Noida, sector 62.",
+  "result": "correct"
+ },
+ "mem0|s0-29|0": {
+  "answer": "You are vegetarian.",
+  "result": "correct"
+ },
+ "mem0|s1-0|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s1-0|1": {
+  "answer": "Infosys.",
+  "result": "correct"
+ },
+ "mem0|s1-0|2": {
+  "answer": "You work at Zalando in Berlin.",
+  "result": "correct"
+ },
+ "mem0|s1-1|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s1-1|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s1-2|0": {
+  "answer": "Kofi.",
+  "result": "correct"
+ },
+ "mem0|s1-2|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s1-3|0": {
+  "answer": "Your previous car was a 2014 Honda Civic.",
+  "result": "correct"
+ },
+ "mem0|s1-3|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s1-4|0": {
+  "answer": "Anytime Fitness.",
+  "result": "correct"
+ },
+ "mem0|s1-4|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s1-5|0": {
+  "answer": "You were on the payments team at Rakuten.",
+  "result": "wrong"
+ },
+ "mem0|s1-5|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s1-6|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s1-6|1": {
+  "answer": "Your GP now is Dr. Lindqvist.",
+  "result": "correct"
+ },
+ "mem0|s1-7|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s1-7|1": {
+  "answer": "You lived in Kyoto before moving to Tokyo.",
+  "result": "wrong"
+ },
+ "mem0|s1-7|2": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s1-8|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s1-8|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s1-9|0": {
+  "answer": "Mateo.",
+  "result": "correct"
+ },
+ "mem0|s1-9|1": {
+  "answer": "Priya coached you during 2023.",
+  "result": "correct"
+ },
+ "mem0|s1-10|0": {
+  "answer": "You work at Wipro.",
+  "result": "wrong"
+ },
+ "mem0|s1-11|0": {
+  "answer": "Cape Town.",
+  "result": "correct"
+ },
+ "mem0|s1-12|0": {
+  "answer": "You use a Galaxy S25.",
+  "result": "correct"
+ },
+ "mem0|s1-13|0": {
+  "answer": "Your manager is Sofia.",
+  "result": "wrong"
+ },
+ "mem0|s1-14|0": {
+  "answer": "Velvet Monsoon.",
+  "result": "correct"
+ },
+ "mem0|s1-15|0": {
+  "answer": "ML platform team at Grab.",
+  "result": "correct"
+ },
+ "mem0|s1-16|0": {
+  "answer": "You live with your girlfriend Aoife.",
+  "result": "correct"
+ },
+ "mem0|s1-16|1": {
+  "answer": "Galway.",
+  "result": "correct"
+ },
+ "mem0|s1-17|0": {
+  "answer": "You teach at St. Xavier's High School.",
+  "result": "correct"
+ },
+ "mem0|s1-18|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s1-19|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s1-20|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s1-21|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s1-22|0": {
+  "answer": "Fatima.",
+  "result": "correct"
+ },
+ "mem0|s1-23|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s1-24|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s1-25|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s1-26|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "mem0|s1-27|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "mem0|s1-28|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "mem0|s1-28|1": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "mem0|s1-29|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "mem0|s1-30|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "mem0|s1-31|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "mem0|s1-32|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "mem0|s1-33|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "mem0|s1-34|0": {
+  "answer": "You work at Deloitte in the audit department.",
+  "result": "correct"
+ },
+ "mem0|s1-34|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s1-35|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s1-36|0": {
+  "answer": "You drive a VW Golf.",
+  "result": "correct"
+ },
+ "mem0|s1-36|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s1-37|0": {
+  "answer": "Elena.",
+  "result": "correct"
+ },
+ "mem0|s1-37|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s1-38|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s1-39|0": {
+  "answer": "PureGym.",
+  "result": "correct"
+ },
+ "mem0|s1-40|0": {
+  "answer": "You use a Pixel 7.",
+  "result": "correct"
+ },
+ "mem0|s1-40|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "mem0|s1-41|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s0-0|0": {
+  "answer": "You were working at Plaid.",
+  "result": "correct"
+ },
+ "graphiti|s0-0|1": {
+  "answer": "Stripe",
+  "result": "correct"
+ },
+ "graphiti|s0-1|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s0-1|1": {
+  "answer": "Lisbon.",
+  "result": "correct"
+ },
+ "graphiti|s0-2|0": {
+  "answer": "Jadavpur University.",
+  "result": "correct"
+ },
+ "graphiti|s0-3|0": {
+  "answer": "Apollo Hospital.",
+  "result": "correct"
+ },
+ "graphiti|s0-3|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s0-4|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s0-4|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s0-5|0": {
+  "answer": "You were on the growth team.",
+  "result": "wrong"
+ },
+ "graphiti|s0-6|0": {
+  "answer": "You work for Notion.",
+  "result": "correct"
+ },
+ "graphiti|s0-7|0": {
+  "answer": "Toronto.",
+  "result": "correct"
+ },
+ "graphiti|s0-8|0": {
+  "answer": "You have a new Kia Seltos.",
+  "result": "correct"
+ },
+ "graphiti|s0-9|0": {
+  "answer": "Iron Box",
+  "result": "correct"
+ },
+ "graphiti|s0-10|0": {
+  "answer": "You are practicing intermittent fasting with a 16:8 method.",
+  "result": "correct"
+ },
+ "graphiti|s0-11|0": {
+  "answer": "You report to Tomas.",
+  "result": "correct"
+ },
+ "graphiti|s0-12|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s0-13|0": {
+  "answer": "Chemistry",
+  "result": "correct"
+ },
+ "graphiti|s0-14|0": {
+  "answer": "Galaxy S21.",
+  "result": "correct"
+ },
+ "graphiti|s0-15|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s0-16|0": {
+  "answer": "Ananya",
+  "result": "correct"
+ },
+ "graphiti|s0-17|0": {
+  "answer": "You swam at the Aquatic Centre.",
+  "result": "correct"
+ },
+ "graphiti|s0-18|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "graphiti|s0-19|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "graphiti|s0-20|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "graphiti|s0-21|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "graphiti|s0-22|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "graphiti|s0-23|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "graphiti|s0-24|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s0-25|0": {
+  "answer": "HDFC Bank.",
+  "result": "correct"
+ },
+ "graphiti|s0-26|0": {
+  "answer": "You work at SAP.",
+  "result": "correct"
+ },
+ "graphiti|s0-27|0": {
+  "answer": "You were using an iPhone 13.",
+  "result": "correct"
+ },
+ "graphiti|s0-28|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s0-28|1": {
+  "answer": "You live in Noida, sector 62.",
+  "result": "correct"
+ },
+ "graphiti|s0-29|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s1-0|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s1-0|1": {
+  "answer": "Infosys",
+  "result": "correct"
+ },
+ "graphiti|s1-0|2": {
+  "answer": "You work at Zalando as a backend developer.",
+  "result": "correct"
+ },
+ "graphiti|s1-1|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s1-1|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s1-2|0": {
+  "answer": "Kofi.",
+  "result": "correct"
+ },
+ "graphiti|s1-2|1": {
+  "answer": "Kofi managed you back in 2022.",
+  "result": "correct"
+ },
+ "graphiti|s1-3|0": {
+  "answer": "Honda Civic, 2014 model.",
+  "result": "correct"
+ },
+ "graphiti|s1-3|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s1-4|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s1-4|1": {
+  "answer": "Anytime Fitness.",
+  "result": "wrong"
+ },
+ "graphiti|s1-5|0": {
+  "answer": "Search team.",
+  "result": "correct"
+ },
+ "graphiti|s1-5|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s1-6|0": {
+  "answer": "Dr. Okonkwo.",
+  "result": "correct"
+ },
+ "graphiti|s1-6|1": {
+  "answer": "Dr. Lindqvist.",
+  "result": "correct"
+ },
+ "graphiti|s1-7|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s1-7|1": {
+  "answer": "Kyoto.",
+  "result": "correct"
+ },
+ "graphiti|s1-7|2": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s1-8|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s1-8|1": {
+  "answer": "University of Lagos.",
+  "result": "correct"
+ },
+ "graphiti|s1-9|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s1-9|1": {
+  "answer": "Priya.",
+  "result": "correct"
+ },
+ "graphiti|s1-10|0": {
+  "answer": "Atlassian.",
+  "result": "correct"
+ },
+ "graphiti|s1-11|0": {
+  "answer": "Cape Town",
+  "result": "correct"
+ },
+ "graphiti|s1-12|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s1-13|0": {
+  "answer": "Sofia is your manager.",
+  "result": "wrong"
+ },
+ "graphiti|s1-14|0": {
+  "answer": "You are now drumming for Velvet Monsoon.",
+  "result": "correct"
+ },
+ "graphiti|s1-15|0": {
+  "answer": "You are on the ML platform team.",
+  "result": "correct"
+ },
+ "graphiti|s1-16|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s1-16|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s1-17|0": {
+  "answer": "You teach at St. Xavier's High School.",
+  "result": "correct"
+ },
+ "graphiti|s1-18|0": {
+  "answer": "Charit\u00e9 in Berlin.",
+  "result": "correct"
+ },
+ "graphiti|s1-19|0": {
+  "answer": "Toyota Corolla.",
+  "result": "correct"
+ },
+ "graphiti|s1-20|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s1-21|0": {
+  "answer": "Montreal.",
+  "result": "correct"
+ },
+ "graphiti|s1-22|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s1-23|0": {
+  "answer": "Riverside FC",
+  "result": "correct"
+ },
+ "graphiti|s1-24|0": {
+  "answer": "CrossFit Kalamaja",
+  "result": "correct"
+ },
+ "graphiti|s1-25|0": {
+  "answer": "University of Melbourne.",
+  "result": "correct"
+ },
+ "graphiti|s1-26|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "graphiti|s1-27|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "graphiti|s1-28|0": {
+  "answer": "I don't know",
+  "result": "correct"
+ },
+ "graphiti|s1-28|1": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "graphiti|s1-29|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "graphiti|s1-30|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "graphiti|s1-31|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "graphiti|s1-32|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "graphiti|s1-33|0": {
+  "answer": "I don't know.",
+  "result": "correct"
+ },
+ "graphiti|s1-34|0": {
+  "answer": "You work at Deloitte.",
+  "result": "correct"
+ },
+ "graphiti|s1-34|1": {
+  "answer": "You worked at Deloitte.",
+  "result": "correct"
+ },
+ "graphiti|s1-35|0": {
+  "answer": "Manchester",
+  "result": "correct"
+ },
+ "graphiti|s1-36|0": {
+  "answer": "You drive a VW Golf.",
+  "result": "correct"
+ },
+ "graphiti|s1-36|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s1-37|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s1-37|1": {
+  "answer": "Elena.",
+  "result": "correct"
+ },
+ "graphiti|s1-38|0": {
+  "answer": "Hillcrest Academy.",
+  "result": "correct"
+ },
+ "graphiti|s1-39|0": {
+  "answer": "You go to PureGym after work most days.",
+  "result": "correct"
+ },
+ "graphiti|s1-40|0": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s1-40|1": {
+  "answer": "I don't know.",
+  "result": "declined"
+ },
+ "graphiti|s1-41|0": {
+  "answer": "Dr. Haddad.",
+  "result": "correct"
+ }
+}

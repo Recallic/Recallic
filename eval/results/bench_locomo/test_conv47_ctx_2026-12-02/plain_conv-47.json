@@ -1,0 +1,57 @@
+{
+ "conversation": "conv-47",
+ "real_questions": 150,
+ "trick_questions": 40,
+ "answer_writer": "gemini-3.5-flash-lite",
+ "grade": "lenient",
+ "systems": {
+  "recallic+llm": {
+   "label": "Recallic + the AI",
+   "right": 110,
+   "wrong": 6,
+   "dont_know": 34,
+   "tricked": 4,
+   "right_per_100": 73,
+   "wrong_per_100": 4,
+   "dont_know_per_100": 23,
+   "tricked_per_10": 1.0,
+   "tokens_per_question": 1049
+  },
+  "bm25+llm": {
+   "label": "Keyword search + the AI",
+   "right": 75,
+   "wrong": 9,
+   "dont_know": 66,
+   "tricked": 4,
+   "right_per_100": 50,
+   "wrong_per_100": 6,
+   "dont_know_per_100": 44,
+   "tricked_per_10": 1.0,
+   "tokens_per_question": 645
+  },
+  "full+llm": {
+   "label": "The whole chat history + the AI (only for short histories, 30\u00d7 the cost)",
+   "right": 118,
+   "wrong": 20,
+   "dont_know": 12,
+   "tricked": 11,
+   "right_per_100": 79,
+   "wrong_per_100": 13,
+   "dont_know_per_100": 8,
+   "tricked_per_10": 2.8,
+   "tokens_per_question": 35422
+  },
+  "recallic": {
+   "label": "Recallic alone (no AI)",
+   "right": 90,
+   "wrong": 47,
+   "dont_know": 13,
+   "tricked": 26,
+   "right_per_100": 60,
+   "wrong_per_100": 31,
+   "dont_know_per_100": 9,
+   "tricked_per_10": 6.5,
+   "tokens_per_question": 0
+  }
+ }
+}
