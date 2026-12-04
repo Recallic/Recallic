@@ -78,6 +78,13 @@ answer: [`eval/results/mem0_comparison/`](eval/results/mem0_comparison/); the fu
 [recallic.com/compare](https://www.recallic.com/compare). Zep was tested as Graphiti, its open-source engine; Letta
 was not benchmarked.
 
+**Several agents and users on one memory:** 9 of 9 readiness checks pass on the real server, with no LLM
+(cross-agent sharing, private and cross-user isolation, a changed decision, "why did we pick it?", 8 agents
+writing at once, deletion and user erasure, and 100,000 memories with recall at 179 ms median). Not there yet:
+memory shared above one user, per-space permissions and an audit log (the next version). Script:
+[`eval/readiness/`](eval/readiness/run_readiness.py); results:
+[`eval/results/readiness/`](eval/results/readiness/readiness_2026-12-05.json).
+
 ## What it is
 
 * **No LLM in the memory pipeline.** Fact extraction, schema tagging, importance, ranking,

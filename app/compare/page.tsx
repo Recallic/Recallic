@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Nav } from "@/components/site/Nav";
 import { Footer } from "@/components/site/Footer";
 import { ButtonLink, DataTable, Eyebrow, Headline, Lede, Section } from "@/components/site/ui";
-import { changingFacts as cf, mem0Comparison as m, memoryAgentBench as mab, perMillion, versusMem0 } from "@/lib/results";
+import { changingFacts as cf, mem0Comparison as m, memoryAgentBench as mab, perMillion, readiness as rd, versusMem0 } from "@/lib/results";
 
 /* Recallic vs Mem0, Zep and Letta. Every Mem0 number is read from eval/results/mem0_comparison/summary.json; Zep and Letta
    are described from their own public documentation only (not benchmarked by us), and the page says so. */
@@ -10,6 +10,7 @@ import { changingFacts as cf, mem0Comparison as m, memoryAgentBench as mab, perM
 const GH = "https://github.com/Recallic/Recallic/tree/main/eval/results/mem0_comparison";
 const GH_CF = GH + "/asof-fresh4-2026-12-03";
 const GH_MAB = "https://github.com/Recallic/Recallic/tree/main/eval/results/memoryagentbench";
+const GH_RD = "https://github.com/Recallic/Recallic/tree/main/eval/readiness";
 const DESCRIPTION = "How Recallic compares with Mem0, Zep and Letta: a self-hosted memory layer for AI agents that stores and searches " +
     "without LLM calls and says when it doesn't know. Measured head-to-head with Mem0 and Zep's Graphiti, and on the public " +
     "MemoryAgentBench; Letta compared by design.";
@@ -80,6 +81,26 @@ export default function ComparePage() {
     const versions = ["First version", "Any verb, value first", "Plus a value check (current)"];
     const freshRows: React.ReactNode[][] = mab.fresh.map((f, i) => [
         `Set ${i + 1}`, versions[i], f.off.sh, <strong key={i}>{f.on.sh}</strong>, `${f.off.mh} \u2192 ${f.on.mh}`]);
+    const ck = rd.checks;
+    const cw = ck.concurrent_writes as unknown as { writes: number; stored: number; distinct: number; errors: number; seconds: number };
+    const sc = ck.scale as unknown as { memories: number; store_seconds: number; stores_per_second: number;
+        recall_ms_p50: number; recall_ms_p95: number; planted_found: string };
+    const cu = ck.cross_user_isolation as unknown as { bob_recall_as_alice_status: number; bob_store_as_alice_status: number };
+    const ok = (name: string) => (ck[name]?.passed ? "Pass" : "Fail");
+    const readyRows: React.ReactNode[][] = [
+        ["Agent B finds agent A\u2019s shared decision", ok("cross_agent_shared"), `answered \u201c${String(ck.cross_agent_shared.answer)}\u201d`],
+        ["Agent B cannot see agent A\u2019s private memory", ok("private_isolation"), "A still finds it"],
+        ["One user\u2019s key never reads or writes another user\u2019s memory", ok("cross_user_isolation"),
+            `refused (${cu.bob_recall_as_alice_status} / ${cu.bob_store_as_alice_status}); an app\u2019s service key may act for its users`],
+        ["A decision changes: the new one is answered", ok("knowledge_update"),
+            `answered \u201c${String(ck.knowledge_update.answer)}\u201d; the old value is not shown`],
+        ["\u201cWhy did we pick it?\u201d finds the reason", ok("decision_why"), `reason ranked #${String(ck.decision_why.reason_rank)}`],
+        [`8 agents writing at once (${cw.writes} writes)`, ok("concurrent_writes"),
+            `${cw.distinct} stored once each, ${cw.errors} errors, ${cw.seconds} s`],
+        ["Delete a memory; erase a user", ok("deletion"), "never shown again; other users untouched"],
+        [`${sc.memories.toLocaleString("en-US")} memories in one store`, ok("scale"),
+            `recall ${Math.round(sc.recall_ms_p50)} ms median, ${Math.round(sc.recall_ms_p95)} ms at p95; planted facts found ${sc.planted_found}`],
+    ];
     return (
         <main>
             <Nav />
@@ -222,6 +243,31 @@ export default function ComparePage() {
             </Section>
 
             <Section tone="cloud">
+                <Eyebrow>Ready for several agents and users</Eyebrow>
+                <Headline>{rd.passed} of {rd.total} multi-agent checks pass.</Headline>
+                <Lede className="mt-5 max-w-[760px]">
+                    What a team checks before giving several agents and people one memory: who can see what, what happens when
+                    agents write at once, when a decision changes, when data is deleted, and at 100,000 memories. Run against
+                    the real server, with no LLM, by one script anyone can rerun.
+                </Lede>
+                <div className="mt-8">
+                    <DataTable head={["Check", "Result", "Detail"]} rows={readyRows} wrap />
+                </div>
+                <div className="mt-6 space-y-3 text-[15px] text-ink-2 max-w-[760px] leading-relaxed">
+                    <p>
+                        <strong className="text-ink">What is not there yet:</strong> memory shared above one user (a team or a
+                        whole company), permissions per space, and an audit log of who read what. Agent names are labels chosen by
+                        the caller, not a security boundary. These are the next version&rsquo;s work.
+                    </p>
+                    <p className="text-[13px] text-ink-3">
+                        Storing the {sc.memories.toLocaleString("en-US")} memories took {Math.round(sc.store_seconds / 60)} minutes on a
+                        laptop ({Math.round(sc.stores_per_second)} per second, each fully indexed). Script and results:{" "}
+                        <a className="text-accent underline" href={GH_RD}>eval/readiness</a>, run {rd.date}.
+                    </p>
+                </div>
+            </Section>
+
+            <Section>
                 <Eyebrow>Which one should you use?</Eyebrow>
                 <div className="mt-6 grid gap-5 md:grid-cols-2">
                     {[

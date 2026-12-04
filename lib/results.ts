@@ -16,6 +16,7 @@ import mabFresh2On from "@/eval/results/memoryagentbench/fresh2-2026-12-04/loose
 import mabFresh2Off from "@/eval/results/memoryagentbench/fresh2-2026-12-04/off/report.json";
 import mabFresh3On from "@/eval/results/memoryagentbench/fresh3-2026-12-04/guard/report.json";
 import mabFresh3Off from "@/eval/results/memoryagentbench/fresh3-2026-12-04/off/report.json";
+import readinessRun from "@/eval/results/readiness/readiness_2026-12-05.json";
 
 export interface HnswResult {
     impl?: string; n: number; dim: number; data: string; M: number; efConstruction: number; efSearch: number;
@@ -235,3 +236,9 @@ export const memoryAgentBench = {
     fresh: [fresh(mabFresh1On as MabReport, mabFresh1Off as MabReport, 1), fresh(mabFresh2On as MabReport, mabFresh2Off as MabReport, 2),
             fresh(mabFresh3On as MabReport, mabFresh3Off as MabReport, 3)],
 };
+
+
+/* Multi-agent readiness suite (eval/readiness/run_readiness.py; real server, no LLM): eval/results/readiness. */
+type ReadinessCheck = { passed: boolean } & Record<string, unknown>;
+export const readiness = readinessRun as unknown as { date: string; llm_calls: number; passed: number; total: number;
+    checks: Record<string, ReadinessCheck> };
