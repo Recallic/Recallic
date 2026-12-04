@@ -165,6 +165,12 @@ recall:
   # 24/11/25 -> 49/10/1; LoCoMo test wrongly declined 33 -> 34 of 778, trick declined same; LongMemEval identical.
   as_of:
     enabled: true
+  # Experimental (4 Dec 2026): "same statement, new value" for any subject (backend/brain/features/supersede.py):
+  # among the top `window` candidates, a memory that a later one restates with a different value is dropped.
+  # Results: eval/results/memoryagentbench. Off until measured on held-out data.
+  supersede:
+    enabled: false
+    window: 50
   candidate_pool: 200       # max candidates from each of lexical and vector search
   backfill_per_query: 50     # max legacy rows embedded lazily per query
   # Abstention: recall returns nothing when the best match's relevance is below a threshold.

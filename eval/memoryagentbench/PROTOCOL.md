@@ -47,3 +47,20 @@ answer is the LLM's).
 
 **Budget:** budget.py ledger, cap $3 (estimate: chunk4096 ~8M input tokens, about $1.2; the others well under $0.2).
 OpenAI is used only for these public benchmark questions and memories (no project information).
+
+## Amendment 1: "same statement, new value" (2026-12-04, written before its 262k run)
+
+After the first run (eval/results/memoryagentbench/factconsolidation-2026-12-04), its one-fact arm had the right value
+in the top 10 for 100 / 100 single-hop questions, and gpt-4o-mini still picked an older value in 45 of 49 misses.
+New, general rule (backend/brain/features/supersede.py, `recall.supersede`, off by default): among the top 50
+candidates, a memory that a later memory restates word for word except for a short value at the end is dropped, if the
+shared start contains a form of "to be" and neither adds to the other ("also", "and", ...). No relation vocabulary.
+
+- **Built on dev only:** the 6k, 32k and 64k sets (questions disjoint from 262k except one in 32k and one in 64k; the
+  facts come from the same pool). Single-hop, one fact per message, gpt-4o-mini: 52 / 64 / 60 -> 93 / 86 / 95;
+  multi-hop 18 / 13 / 11 -> 33 / 16 / 14. Six 262k misses were seen in the first run's diagnosis (e.g. AppleWorks).
+- **Safety check:** run over every pair of messages in LoCoMo (10 conversations) and the as_of and updates dev sets
+  (1,789,894 pairs): it fired 0 times, so recall on that data is unchanged.
+- **Second 262k run:** one-fact arm only, rule on, everything else as the first run; run once and published either way.
+  Labelled as a second run made after the first results were seen, not a clean held-out test. The chunk arms are not
+  re-run: a chunk holds ~25 (512) or ~200 (4096) facts and never restates another chunk, so the rule cannot fire there.

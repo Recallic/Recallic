@@ -34,6 +34,7 @@ from ..features.implicit import ImplicitInference, rules_config as implicit_conf
 from ..features.facts import EXTRACTOR_VERSION
 from . import freshness
 from ..features import trust
+from ..features.supersede import superseded
 from ..features import dates as date_resolution
 from .updates import _norm_answer, about_the_user, asks_about_now, ended_values, matches_purpose, promote_updates, purpose_stems, resolve_answer_conflicts, someone_elses, states_a_change, states_change, user_perspective, without_other_people
 
@@ -467,6 +468,21 @@ class RecallEngine:
                 return "low_trust"
         return None
 
+    @staticmethod
+    def _drop_superseded(resolved, as_of):
+        """recall.supersede (experimental, off): among the top candidates, drop a memory that a later one restates
+        with a new value ("X was developed by Apple" -> later "X was developed by Boeing"), so the reader and the
+        caller's AI see only the newer value; the next candidates move up. Not with an "as of" time, which needs the
+        value that held then."""
+        cfg = settings.get("recall.supersede", {}) or {}
+        if not cfg.get("enabled", False) or as_of or not resolved:
+            return resolved
+        window = int(cfg.get("window", 50))
+        drop = superseded(resolved[:window])
+        if not drop:
+            return resolved
+        return [m for i, m in enumerate(resolved[:window]) if i not in drop] + resolved[window:]
+
     def _adaptive_recall(self, user_id, query, agent_id, top_k, return_candidates, keep_on_decline, cfg):
         first = self._recall(user_id, query, agent_id, top_k, return_candidates, None, keep_on_decline, record=False,
                              rerank_first=self._rerank_first_pass())
@@ -551,6 +567,7 @@ class RecallEngine:
                     target["relevance"] = max(target["relevance"], src["relevance"] * (1.01 if better else 0.99))
             ranked.sort(key=lambda x: x["relevance"], reverse=True)
             resolved = truth.resolve(ranked, as_of=as_of)
+        resolved = self._drop_superseded(resolved, as_of)
 
         # Abstain when the best candidate's relevance (which includes the answer-level
         # attribution features) is below the learned threshold, or the configured override.

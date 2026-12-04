@@ -1,0 +1,24 @@
+{
+ "usd": 0.112625,
+ "calls": 1800,
+ "by_purpose": {
+  "answer-fact": {
+   "usd": 0.038038,
+   "calls": 600,
+   "tokens_in": 224309,
+   "tokens_out": 1545
+  },
+  "answer-fact_sup": {
+   "usd": 0.036484,
+   "calls": 600,
+   "tokens_in": 214748,
+   "tokens_out": 1590
+  },
+  "answer-fact_real": {
+   "usd": 0.038103,
+   "calls": 600,
+   "tokens_in": 224574,
+   "tokens_out": 1589
+  }
+ }
+}

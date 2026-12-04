@@ -1,0 +1,26 @@
+{
+ "fact": {
+  "factconsolidation_sh_6k": 52.0,
+  "factconsolidation_mh_6k": 18.0,
+  "factconsolidation_sh_32k": 64.0,
+  "factconsolidation_mh_32k": 13.0,
+  "factconsolidation_sh_64k": 60.0,
+  "factconsolidation_mh_64k": 11.0
+ },
+ "fact_sup": {
+  "factconsolidation_sh_6k": 90.0,
+  "factconsolidation_mh_6k": 32.0,
+  "factconsolidation_sh_32k": 87.0,
+  "factconsolidation_mh_32k": 17.0,
+  "factconsolidation_sh_64k": 95.0,
+  "factconsolidation_mh_64k": 14.0
+ },
+ "fact_real": {
+  "factconsolidation_sh_6k": 93.0,
+  "factconsolidation_mh_6k": 33.0,
+  "factconsolidation_sh_32k": 86.0,
+  "factconsolidation_mh_32k": 16.0,
+  "factconsolidation_sh_64k": 95.0,
+  "factconsolidation_mh_64k": 14.0
+ }
+}

@@ -15,7 +15,9 @@ import nltk
 import pyarrow.parquet as pq
 import tiktoken
 
-SETS = ("factconsolidation_sh_262k", "factconsolidation_mh_262k")
+import os
+SETS = tuple(os.environ.get("MAB_SETS", "factconsolidation_sh_262k,factconsolidation_mh_262k").split(","))
+ARMS = tuple(os.environ.get("MAB_ARMS", "chunk4096,chunk512,fact").split(","))
 
 
 def chunk_text_into_sentences(text, model_name="gpt-4o-mini", chunk_size=4096):  # MemoryAgentBench, verbatim logic
@@ -48,13 +50,11 @@ def main():
         r = rows[name]
         ctx = r["context"]
         facts = [ln.strip() for ln in ctx.split("\n")[1:] if ln.strip()]  # line 0 is "Here is a list of facts:"
-        data[name] = {"questions": r["questions"], "answers": r["answers"],
-                      "arms": {"chunk4096": chunk_text_into_sentences(ctx, chunk_size=4096),
-                               "chunk512": chunk_text_into_sentences(ctx, chunk_size=512),
-                               "fact": facts}}
+        arms = {"chunk4096": lambda: chunk_text_into_sentences(ctx, chunk_size=4096),
+                "chunk512": lambda: chunk_text_into_sentences(ctx, chunk_size=512), "fact": lambda: facts}
+        data[name] = {"questions": r["questions"], "answers": r["answers"], "arms": {a: arms[a]() for a in ARMS}}
         print(name, {k: len(v) for k, v in data[name]["arms"].items()}, len(r["questions"]))
-    same = rows[SETS[0]]["context"] == rows[SETS[1]]["context"]
-    print("sh and mh share one context:", same)
+    print("contexts:", len({rows[n]["context"] for n in SETS}), "distinct for", len(SETS), "sets")
     json.dump(data, open(out_dir / "data.json", "w"))
 
 

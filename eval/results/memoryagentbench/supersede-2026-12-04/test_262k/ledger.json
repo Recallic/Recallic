@@ -1,0 +1,12 @@
+{
+ "usd": 0.012917,
+ "calls": 200,
+ "by_purpose": {
+  "answer-fact_supersede": {
+   "usd": 0.012917,
+   "calls": 200,
+   "tokens_in": 76034,
+   "tokens_out": 551
+  }
+ }
+}
