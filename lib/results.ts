@@ -17,6 +17,8 @@ import mabFresh2Off from "@/eval/results/memoryagentbench/fresh2-2026-12-04/off/
 import mabFresh3On from "@/eval/results/memoryagentbench/fresh3-2026-12-04/guard/report.json";
 import mabFresh3Off from "@/eval/results/memoryagentbench/fresh3-2026-12-04/off/report.json";
 import readinessRun from "@/eval/results/readiness/readiness_2026-12-05.json";
+import mabHopOn from "@/eval/results/memoryagentbench/multihop-2026-12-05/set4-on/report.json";
+import mabHopOff from "@/eval/results/memoryagentbench/multihop-2026-12-05/set4-off/report.json";
 
 export interface HnswResult {
     impl?: string; n: number; dim: number; data: string; M: number; efConstruction: number; efSearch: number;
@@ -235,6 +237,9 @@ export const memoryAgentBench = {
     recallic: { chunk512: mabArm(mabFirstRun as MabReport, "chunk512"), chunk4096: mabArm(mabFirstRun as MabReport, "chunk4096") },
     fresh: [fresh(mabFresh1On as MabReport, mabFresh1Off as MabReport, 1), fresh(mabFresh2On as MabReport, mabFresh2Off as MabReport, 2),
             fresh(mabFresh3On as MabReport, mabFresh3Off as MabReport, 3)],
+    // recall.multi_hop on fresh set 4 (100 multi-hop questions, Gemini answers): eval/results/memoryagentbench/multihop-2026-12-05
+    multiHop: { on: (mabHopOn as MabReport).fact.fresh4_mh, off: (mabHopOff as MabReport).fact.fresh4_mh,
+                singleOn: (mabHopOn as MabReport).fact.fresh4_sh, singleOff: (mabHopOff as MabReport).fact.fresh4_sh },
 };
 
 

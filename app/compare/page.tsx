@@ -232,6 +232,14 @@ export default function ComparePage() {
                 <div className="mt-6">
                     <DataTable head={["", "Version", "Single-hop, before", "Single-hop, after", "Multi-hop, before \u2192 after"]} rows={freshRows} />
                 </div>
+                <p className="mt-6 text-[15px] text-ink-2 max-w-[760px] leading-relaxed">
+                    <strong className="text-ink">Multi-hop, without an LLM:</strong> &ldquo;Where was the author of X born?&rdquo;
+                    needs a second fact that shares no words with the question. Recallic now follows the name the first fact
+                    gives (&ldquo;The author of X is Y&rdquo;, then &ldquo;Y was born in &hellip;&rdquo;). On a fourth fresh set of 100
+                    multi-hop questions it went from {mab.multiHop.off} to {mab.multiHop.on} right, single-hop
+                    {mab.multiHop.singleOn === mab.multiHop.singleOff ? ` unchanged at ${mab.multiHop.singleOn}%` : ` ${mab.multiHop.singleOff}% to ${mab.multiHop.singleOn}%`}, and recall on the LoCoMo conversations was identical.
+                    Answered by Gemini, so these numbers compare with each other, not with the table above.
+                </p>
                 <p className="mt-5 text-[13px] text-ink-3 max-w-[760px]">
                     Published rows: <a className="text-accent underline" href={mab.published.url}>Hu et al., Table 3</a>, run by the
                     paper&rsquo;s authors with GPT-4o-mini; Recallic&rsquo;s runs are ours, with the same protocol. The rule leaves
