@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-05",
+ "llm_calls": 0,
+ "checks": {
+  "auth": {
+   "passed": true,
+   "no_key": 401,
+   "unknown_key": 403
+  },
+  "cross_agent_shared": {
+   "passed": true,
+   "answer": "PostgreSQL"
+  },
+  "private_isolation": {
+   "passed": true,
+   "other_agent_sees_it": false,
+   "own_agent_finds_it": true
+  },
+  "cross_user_isolation": {
+   "passed": true,
+   "bob_sees_alice": false,
+   "bob_recall_as_alice_status": 403,
+   "bob_store_as_alice_status": 403,
+   "service_key_acts_for_alice": true
+  },
+  "knowledge_update": {
+   "passed": true,
+   "answer": "MySQL",
+   "old_value_served": false
+  },
+  "decision_why": {
+   "passed": true,
+   "reason_rank": 1
+  },
+  "concurrent_writes": {
+   "passed": true,
+   "writes": 400,
+   "stored": 400,
+   "distinct": 400,
+   "errors": 0,
+   "status_codes": {
+    "200": 400
+   },
+   "seconds": 7.8,
+   "sampled_found": "20/20"
+  },
+  "deletion": {
+   "passed": true,
+   "delete_status": 200,
+   "deleted_not_served": true,
+   "deletions_listed": true,
+   "erase_user_status": 200,
+   "frank_memories_after_erase": 0,
+   "other_user_untouched": true
+  },
+  "scale": {
+   "passed": true,
+   "memories": 100000,
+   "store_seconds": 939.2,
+   "stores_per_second": 106.5,
+   "recall_ms_p50": 178.9,
+   "recall_ms_p95": 325.6,
+   "planted_found": "10/10"
+  }
+ },
+ "passed": 9,
+ "total": 9
+}
