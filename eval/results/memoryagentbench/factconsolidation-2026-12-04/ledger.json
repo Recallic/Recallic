@@ -1,0 +1,24 @@
+{
+ "usd": 1.770843,
+ "calls": 621,
+ "by_purpose": {
+  "answer-chunk4096": {
+   "usd": 1.57366,
+   "calls": 221,
+   "tokens_in": 9534849,
+   "tokens_out": 611
+  },
+  "answer-chunk512": {
+   "usd": 0.184245,
+   "calls": 200,
+   "tokens_in": 1114415,
+   "tokens_out": 552
+  },
+  "answer-fact": {
+   "usd": 0.012938,
+   "calls": 200,
+   "tokens_in": 76014,
+   "tokens_out": 589
+  }
+ }
+}

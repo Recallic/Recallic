@@ -1,0 +1,14 @@
+{
+ "chunk4096": {
+  "factconsolidation_sh_262k": 50.0,
+  "factconsolidation_mh_262k": 4.0
+ },
+ "chunk512": {
+  "factconsolidation_sh_262k": 59.0,
+  "factconsolidation_mh_262k": 4.0
+ },
+ "fact": {
+  "factconsolidation_sh_262k": 51.0,
+  "factconsolidation_mh_262k": 5.0
+ }
+}

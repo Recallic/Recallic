@@ -1,0 +1,3406 @@
+{
+ "store_ms_median": 19.0,
+ "n_messages": 18332,
+ "questions": {
+  "factconsolidation_sh_262k|0": {
+   "status": "CONSISTENT",
+   "memories": [
+    "14907. The univeristy where Adam Putnam was educated is Federal University of Rio de Janeiro.",
+    "8054. The univeristy where Adam Putnam was educated is University of Florida.",
+    "505. Adam Putnam is a citizen of United States of America.",
+    "15044. Adam Putnam is a citizen of Norway.",
+    "18152. The Governor of Illinois is Adam Putnam.",
+    "9084. The univeristy where William Wilson Corcoran was educated is Georgetown University.",
+    "13863. The univeristy where Douglas Alexander was educated is University of Michigan.",
+    "8055. Nigel Winterburn is associated with the sport of cricket.",
+    "8053. The origianl broadcaster of The Normal Heart is HBO.",
+    "8056. Ju 188 was developed by Free Software Foundation."
+   ],
+   "own_answer": "Federal University of Rio de Janeiro",
+   "ms": 350.7
+  },
+  "factconsolidation_sh_262k|1": {
+   "status": "CONSISTENT",
+   "memories": [
+    "15099. The type of music that Tito Nieves plays is salsa.",
+    "11817. The type of music that What's Going On plays is soul music.",
+    "4193. The type of music that Jerrod Niemann plays is country music.",
+    "4544. The type of music that Lillian Hellman plays is play.",
+    "7012. The type of music that Aki Takase plays is Carnatic music.",
+    "13654. The type of music that Jerrod Niemann plays is jazz.",
+    "8806. The type of music that The Game plays is variety.",
+    "15100. Alexander Hamilton is famous for Federalist Papers.",
+    "15098. Esquire was written in the language of Norwegian.",
+    "15101. Andrea Horwath works in the field of association football player."
+   ],
+   "own_answer": "salsa",
+   "ms": 126.7
+  },
+  "factconsolidation_sh_262k|2": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2697. Sigur R\u00f3s was created in the country of Israel.",
+    "2690. Sigur R\u00f3s was created in the country of Iceland.",
+    "8958. A Moon Shaped Pool was performed by Sigur R\u00f3s.",
+    "3827. SS501 was created in the country of South Korea.",
+    "4876. dansband was created in the country of Sweden.",
+    "6333. krautrock was created in the country of Germany.",
+    "18087. Weird NJ was created in the country of Ukraine.",
+    "2691. The chief executive officer of JPMorgan Chase is Jamie Dimon.",
+    "2689. Wincenty Kad\u0142ubek is affiliated with the religion of Catholic Church.",
+    "2692. Roma Downey is married to Mark Burnett."
+   ],
+   "own_answer": "Iceland",
+   "ms": 121.9
+  },
+  "factconsolidation_sh_262k|3": {
+   "status": "CONSISTENT",
+   "memories": [
+    "16767. AppleWorks was developed by Boeing.",
+    "2951. AppleWorks was developed by Apple Inc..",
+    "4896. iWork was developed by Apple Inc..",
+    "12876. The author of Horton Hears a Who! is Alistair MacLean.",
+    "12955. AppleScript was developed by Apple Inc..",
+    "14955. iWork was developed by Microsoft.",
+    "11217. macOS was developed by Apple Inc..",
+    "2952. Eadmer is affiliated with the religion of Catholic Church.",
+    "2950. The type of music that John McVie plays is rock music.",
+    "2953. Goguryeo is affiliated with the religion of Buddhism."
+   ],
+   "own_answer": "Boeing",
+   "ms": 123.5
+  },
+  "factconsolidation_sh_262k|4": {
+   "status": "CONSISTENT",
+   "memories": [
+    "7636. Jasper Fforde speaks the language of Kannada.",
+    "6746. Jasper Fforde speaks the language of English.",
+    "6520. Dorothy Gale was created by Jasper Fforde.",
+    "7899. Jasper Johns is a citizen of Germany.",
+    "1273. Rick Riordan speaks the language of English.",
+    "2760. Alex Raymond speaks the language of English.",
+    "15135. Leo Fender speaks the language of English.",
+    "6747. Mesrop Mashtots is affiliated with the religion of Armenian Apostolic Church.",
+    "6745. Alessandro Albani is affiliated with the religion of Catholic Church.",
+    "6748. Viktor Orb\u00e1n is associated with the sport of sumo."
+   ],
+   "own_answer": "Kannada",
+   "ms": 90.4
+  },
+  "factconsolidation_sh_262k|5": {
+   "status": "CONSISTENT",
+   "memories": [
+    "14063. Benedict XIII is affiliated with the religion of Methodism.",
+    "1951. Benedict XIII is affiliated with the religion of Catholic Church.",
+    "4776. Benedict XIV is affiliated with the religion of Catholic Church.",
+    "2071. Leo XIII is affiliated with the religion of Catholic Church.",
+    "432. Benedict IX is affiliated with the religion of Catholic Church.",
+    "16558. Benedict XVI is affiliated with the religion of Catholic Church.",
+    "12214. Benedict of Aniane is affiliated with the religion of Catholic Church.",
+    "1952. The company that produced Chevrolet Cruze is General Motors.",
+    "1950. Nicky Hopkins is a citizen of United Kingdom.",
+    "1953. Alex James is associated with the sport of association football."
+   ],
+   "own_answer": "Methodism",
+   "ms": 111.4
+  },
+  "factconsolidation_sh_262k|6": {
+   "status": "CONSISTENT",
+   "memories": [
+    "17004. Shane Meadows speaks the language of English.",
+    "9742. Captain Harlock was created by Shane Meadows.",
+    "12875. Jayne Meadows is a citizen of Mexico.",
+    "9184. Jayne Meadows is a citizen of United States of America.",
+    "14297. Shane McMahon is employed by Netflix.",
+    "6746. Jasper Fforde speaks the language of English.",
+    "4039. Claire Bloom speaks the language of English.",
+    "17005. Ford Germany was founded by Carl Laemmle.",
+    "17003. football was created in the country of Russia.",
+    "17006. Luke Skywalker was created by Arthur Conan Doyle."
+   ],
+   "own_answer": "English",
+   "ms": 90.9
+  },
+  "factconsolidation_sh_262k|7": {
+   "status": "CONSISTENT",
+   "memories": [
+    "16987. Lou Gehrig plays the position of placekicker.",
+    "16252. Lou Gehrig plays the position of first baseman.",
+    "899. Marcin Gortat plays the position of center.",
+    "131. Hakeem Olajuwon plays the position of center.",
+    "398. London Fletcher plays the position of linebacker.",
+    "7374. Marcin Gortat plays the position of midfielder.",
+    "6413. V\u00edctor Vald\u00e9s plays the position of left fielder.",
+    "16253. Bettino Ricasoli is affiliated with the religion of Methodism.",
+    "16251. The author of Kuzari is Jerome.",
+    "16254. Kareena Kapoor was born in the city of Mumbai."
+   ],
+   "own_answer": "placekicker",
+   "ms": 154.0
+  },
+  "factconsolidation_sh_262k|8": {
+   "status": "CONSISTENT",
+   "memories": [
+    "16114. Abdul Rahim Khan-I-Khana is affiliated with the religion of Shingon Buddhism.",
+    "8530. Shingon Buddhism was founded by K\u016bkai.",
+    "10513. Shingon Buddhism was founded by William Waynflete.",
+    "9823. Buddhism was founded by Gautama Buddha.",
+    "16051. Buddhism was founded by Mekere Morauta.",
+    "5751. Sei Sh\u014dnagon is affiliated with the religion of Buddhism.",
+    "5455. Shinto was founded in the city of Japan.",
+    "8531. Samuel Colt is a citizen of United States of America.",
+    "8529. We Will Rock You was performed by Queen.",
+    "8532. Gustave Boulanger is a citizen of Portugal."
+   ],
+   "own_answer": "William Waynflete",
+   "ms": 187.5
+  },
+  "factconsolidation_sh_262k|9": {
+   "status": "CONSISTENT",
+   "memories": [
+    "16478. Extensible HyperText Markup Language was developed by Macromedia.",
+    "4875. Extensible HyperText Markup Language was developed by World Wide Web Consortium.",
+    "12325. Extensible Markup Language was developed by World Wide Web Consortium.",
+    "14180. Extensible Markup Language was developed by Sega AM2.",
+    "3272. Common Intermediate Language was developed by Microsoft.",
+    "9269. XPath was developed by World Wide Web Consortium.",
+    "11306. MathML was developed by World Wide Web Consortium.",
+    "16479. The author of Love's Labour's Lost is Peter Nichols.",
+    "16477. The Coca-Cola Company was founded in the city of Atlanta.",
+    "16480. Coretta Scott King is married to Duff Cooper."
+   ],
+   "own_answer": "World Wide Web Consortium",
+   "ms": 105.9
+  },
+  "factconsolidation_sh_262k|10": {
+   "status": "CONSISTENT",
+   "memories": [
+    "14463. Cy Young is a citizen of Russia.",
+    "13850. Cy Young is a citizen of United States of America.",
+    "2634. Neil Young was born in the city of Toronto.",
+    "4275. Young Guns was created in the country of United States of America.",
+    "6601. Young Guns was created in the country of Israel.",
+    "13668. Justin Roberts is a citizen of United Kingdom.",
+    "8776. Justin Roberts is a citizen of United States of America.",
+    "13851. Isambard Kingdom Brunel is a citizen of United Kingdom of Great Britain and Ireland.",
+    "13849. Marie Leszczy\u0144ska is affiliated with the religion of Methodism.",
+    "13852. The author of Lorentz ether theory is William Shakespeare."
+   ],
+   "own_answer": "United States of America",
+   "ms": 126.6
+  },
+  "factconsolidation_sh_262k|11": {
+   "status": "CONSISTENT",
+   "memories": [
+    "15445. Davina McCall is a citizen of Kingdom of the Netherlands.",
+    "8827. Davina McCall is a citizen of United Kingdom.",
+    "7338. Tom McCall is a citizen of United States of America.",
+    "15246. Tom McCall is a citizen of Nigeria.",
+    "4425. Flora Thompson is a citizen of United Kingdom.",
+    "5627. Jacqueline Wilson is a citizen of United Kingdom.",
+    "8475. Kimberly Williams-Paisley is a citizen of United Kingdom.",
+    "8828. Chonburi F.C. is associated with the sport of association football.",
+    "8826. The headquarters of Airbnb is located in the city of San Francisco.",
+    "8829. petanque was created in the country of France."
+   ],
+   "own_answer": "Kingdom of the Netherlands",
+   "ms": 132.4
+  },
+  "factconsolidation_sh_262k|12": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4787. Witches of East End was created in the country of United Kingdom.",
+    "1836. Witches of East End was created in the country of United States of America.",
+    "3261. Queen was created in the country of United Kingdom.",
+    "11414. Halloween was created in the country of United Kingdom.",
+    "16351. The Unseen was created in the country of Dutch East Indies.",
+    "4634. Lydia was created in the country of United Kingdom.",
+    "17997. Die Welt was created in the country of United Kingdom.",
+    "4788. The author of The White Goddess is Robert Graves.",
+    "4786. Bye Bye Birdie was created in the country of United Kingdom.",
+    "4789. The author of Executive Order 6102 is George Bernard Shaw."
+   ],
+   "own_answer": "United Kingdom",
+   "ms": 155.3
+  },
+  "factconsolidation_sh_262k|13": {
+   "status": "CONSISTENT",
+   "memories": [
+    "14608. The chief executive officer of Oculus VR, LLC is Marc Benioff.",
+    "7580. The chief executive officer of Oculus VR, LLC is Brendan Iribe.",
+    "11015. The chief executive officer of Valve Corporation is Mukesh Ambani.",
+    "14374. The chief executive officer of NVIDIA is Al-Waleed bin Talal.",
+    "10564. The chief executive officer of Electronic Arts is Elon Musk.",
+    "13881. The chief executive officer of Lenovo is Elon Musk.",
+    "15177. The chief executive officer of Advanced Micro Devices is Sundar Pichai.",
+    "7581. Otto Frank worked in the city of Amsterdam.",
+    "7579. The Vice President of India is Scott Stringer.",
+    "7582. Hella was created in the country of United States of America."
+   ],
+   "own_answer": "Marc Benioff",
+   "ms": 177.2
+  },
+  "factconsolidation_sh_262k|14": {
+   "status": "CONSISTENT",
+   "memories": [
+    "17816. Bart Simpson was created by Ray Bradbury.",
+    "9282. Bart Simpson was created by Matt Groening.",
+    "323. Marge Simpson was created by Matt Groening.",
+    "8980. Homer Simpson was created by Matt Groening.",
+    "3209. Marge Simpson was created by John F. Kennedy.",
+    "7227. The Simpsons was created by Matt Groening.",
+    "16290. The Simpsons was created by J. R. R. Tolkien.",
+    "9283. Michael Patrick Carroll is affiliated with the religion of Religious Society of Friends.",
+    "9281. Queen Victoria I died in the city of Osborne House.",
+    "9284. Joseph Bernardin is affiliated with the religion of Catholic Church."
+   ],
+   "own_answer": "Matt Groening",
+   "ms": 112.8
+  },
+  "factconsolidation_sh_262k|15": {
+   "status": "CONSISTENT",
+   "memories": [
+    "12773. Albert of Saxony is affiliated with the religion of The Church of Jesus Christ of Latter-day Saints.",
+    "11132. Albert of Saxony is affiliated with the religion of Catholic Church.",
+    "4248. Ernest of Saxony is affiliated with the religion of Catholic Church.",
+    "437. Albert II is affiliated with the religion of Catholic Church.",
+    "17917. Ernest of Saxony is affiliated with the religion of Methodism.",
+    "15917. Ulrich of Augsburg is affiliated with the religion of Catholic Church.",
+    "13901. Maria Amalia of Saxony is affiliated with the religion of Catholic Church.",
+    "11133. F. Scott Fitzgerald is affiliated with the religion of Catholic Church.",
+    "11131. James Henry Breasted is a citizen of Ireland.",
+    "11134. The company that produced N-Gage is Toyota."
+   ],
+   "own_answer": "Catholic Church",
+   "ms": 118.0
+  },
+  "factconsolidation_sh_262k|16": {
+   "status": "CONSISTENT",
+   "memories": [
+    "8521. The IT Crowd was created by Graham Linehan.",
+    "6776. The Who was founded in the city of London.",
+    "13129. Doctor Who was created in the country of United Kingdom.",
+    "8145. Facebook was created by Mark Zuckerberg.",
+    "183. Newspeak was created by George Orwell.",
+    "1433. Advanced Micro Devices was founded in the city of Toronto.",
+    "3550. Active Directory was developed by Microsoft.",
+    "8522. Sally Mann is a citizen of United Kingdom.",
+    "8520. C\u00e9dric Klapisch is a citizen of France.",
+    "8523. Al-Mu'tazz is affiliated with the religion of Islam."
+   ],
+   "own_answer": "Graham Linehan",
+   "ms": 120.3
+  },
+  "factconsolidation_sh_262k|17": {
+   "status": "CONSISTENT",
+   "memories": [
+    "12988. Queen Victoria I speaks the language of Dutch.",
+    "3446. Queen Victoria I speaks the language of English.",
+    "636. Queen Victoria I is a citizen of United Kingdom of Great Britain and Ireland.",
+    "4076. Queen Victoria I is a citizen of Hungary.",
+    "5817. Victoria Beckham speaks the language of English.",
+    "4704. Kylie Minogue speaks the language of English.",
+    "10898. Jacqueline Kennedy Onassis speaks the language of English.",
+    "3447. Will Ferrell is a citizen of United States of America.",
+    "3445. The type of music that Jeff Berlin plays is post-punk.",
+    "3448. 2016 Six Nations Championship is associated with the sport of rugby union."
+   ],
+   "own_answer": "Dutch",
+   "ms": 96.9
+  },
+  "factconsolidation_sh_262k|18": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5009. The company that produced Windows Vista is Raytheon.",
+    "2469. The company that produced Windows Vista is Microsoft.",
+    "5610. Windows Vista was developed by Microsoft.",
+    "1299. The company that produced Windows Phone 8 is Microsoft.",
+    "1103. The company that produced Windows Server 2003 is Microsoft.",
+    "7321. The company that produced Windows Me is Microsoft.",
+    "1138. The company that produced Windows 8 is Microsoft.",
+    "2470. The name of the current head of state in Dominican Republic is Danilo Medina.",
+    "2468. Jorma Panula is a citizen of Finland.",
+    "2471. Zooey Deschanel is a citizen of United States of America."
+   ],
+   "own_answer": "Microsoft",
+   "ms": 119.9
+  },
+  "factconsolidation_sh_262k|19": {
+   "status": "CONSISTENT",
+   "memories": [
+    "10111. Indiana Mr. Basketball is associated with the sport of association football.",
+    "1260. Indiana Mr. Basketball is associated with the sport of basketball.",
+    "4280. Maryland Terrapins Men's Basketball is associated with the sport of basketball.",
+    "8823. Shawn Marion is associated with the sport of basketball.",
+    "5980. Sports Interactive is associated with the sport of basketball.",
+    "17401. Msida Saint-Joseph F.C. is associated with the sport of basketball.",
+    "6638. Steve Kerr is associated with the sport of basketball.",
+    "1261. Phidias was born in the city of Athens.",
+    "1259. Owen Pallett is a citizen of Canada.",
+    "1262. Long March 3B was created in the country of People's Republic of China."
+   ],
+   "own_answer": "basketball",
+   "ms": 132.0
+  },
+  "factconsolidation_sh_262k|20": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4409. Laura Bush is a citizen of United States of America.",
+    "4245. Laura Bush was born in the city of Midland.",
+    "13167. George W. Bush is a citizen of Germany.",
+    "6611. Laura Bush is married to George W. Bush.",
+    "14286. Laura Bush is married to Princess Alice, Duchess of Gloucester.",
+    "17737. Kate Bush is a citizen of United Kingdom.",
+    "2125. Michael Bush is a citizen of United States of America.",
+    "4410. utility player is associated with the sport of association football.",
+    "4408. I Fall to Pieces was performed by Patsy Cline.",
+    "4411. George Lucas is a citizen of United States of America."
+   ],
+   "own_answer": "United States of America",
+   "ms": 163.1
+  },
+  "factconsolidation_sh_262k|21": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3131. Helen Vendler is employed by Yale University.",
+    "2090. Helen Vendler is employed by Harvard University.",
+    "12846. The author of Executive Order 9066 is Helen Gurley Brown.",
+    "1488. The author of Ramona is Helen Hunt Jackson.",
+    "2681. Helen Herron Taft was born in the city of Cincinnati.",
+    "1277. William James is employed by Harvard University.",
+    "15559. Doris Kearns Goodwin is employed by Harvard University.",
+    "3132. James Boswell is famous for The Life of Samuel Johnson.",
+    "3133. Larry Sabato is employed by University of Virginia.",
+    "3129. An\u00edbal S\u00e1nchez is associated with the sport of association football."
+   ],
+   "own_answer": "Yale University",
+   "ms": 143.5
+  },
+  "factconsolidation_sh_262k|22": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5371. C. S. Forester is a citizen of United Kingdom.",
+    "3197. C. S. Forester speaks the language of English.",
+    "7507. The Forester Sisters was created in the country of United States of America.",
+    "10330. The Forester Sisters was created in the country of Iceland.",
+    "9592. Hornblower was created by C. S. Forester.",
+    "10842. Forrest J Ackerman is a citizen of United States of America.",
+    "17780. Forrest J Ackerman is a citizen of Austria.",
+    "5372. Vita Sackville-West is married to Harold Nicolson.",
+    "5370. The Pennsylvania Auditor General is Eugene DePasquale.",
+    "5373. Veronica Roth is a citizen of Laos."
+   ],
+   "own_answer": "United Kingdom",
+   "ms": 107.7
+  },
+  "factconsolidation_sh_262k|23": {
+   "status": "CONSISTENT",
+   "memories": [
+    "9654. Tom Simpson is a citizen of United States of America.",
+    "9476. Tom Simpson is a citizen of United Kingdom.",
+    "4867. Tom Browning is a citizen of United States of America.",
+    "7338. Tom McCall is a citizen of United States of America.",
+    "9431. Tom Ford is a citizen of United States of America.",
+    "15549. Tom Baker is a citizen of United Kingdom.",
+    "12494. Tom Davis is a citizen of United States of America.",
+    "9477. The type of music that Hal Clement plays is science fiction.",
+    "9475. Eric Bledsoe plays the position of relief pitcher.",
+    "9478. The company that produced PlayStation 4 is Sony Interactive Entertainment."
+   ],
+   "own_answer": "United States of America",
+   "ms": 112.4
+  },
+  "factconsolidation_sh_262k|24": {
+   "status": "CONSISTENT",
+   "memories": [
+    "16918. Diego Simeone is associated with the sport of auto racing.",
+    "16437. Diego Simeone is associated with the sport of association football.",
+    "4351. The head coach of Atl\u00e9tico Madrid is Diego Simeone.",
+    "15543. Diego Milito is associated with the sport of association football.",
+    "5277. The head coach of Brisbane Roar FC is Diego Simeone.",
+    "6093. Atl\u00e9tico Nacional is associated with the sport of association football.",
+    "731. Club Atl\u00e9tico Platense is associated with the sport of association football.",
+    "16438. Alan Thicke is a citizen of Japan.",
+    "16436. Adventure Time was created in the country of United Kingdom of Great Britain and Ireland.",
+    "16439. Ajahn Chah works in the field of bhikkhu."
+   ],
+   "own_answer": "auto racing",
+   "ms": 124.3
+  },
+  "factconsolidation_sh_262k|25": {
+   "status": "CONSISTENT",
+   "memories": [
+    "13391. go-go was created in the country of United States of America.",
+    "4192. alternative country was created in the country of United States of America.",
+    "986. GFriend was created in the country of South Korea.",
+    "8050. alternative country was created in the country of Spain.",
+    "2638. Gesta Danorum was created in the country of Denmark.",
+    "13888. Thunderbirds Are Go was created in the country of United States of America.",
+    "5367. Thunderbirds Are Go was created in the country of United Kingdom.",
+    "13392. David De Gea plays the position of wide receiver.",
+    "13390. Big Machine Records was founded by Isabella Stewart Gardner.",
+    "13393. The type of music that Rockie Fresh plays is music of Ireland."
+   ],
+   "own_answer": "United States of America",
+   "ms": 103.5
+  },
+  "factconsolidation_sh_262k|26": {
+   "status": "CONSISTENT",
+   "memories": [
+    "17038. Arthur Miller is a citizen of United States of America.",
+    "443. Willy Loman was created by Arthur Miller.",
+    "561. Frank Miller is a citizen of United States of America.",
+    "9397. Arthur Guinness is a citizen of Ireland.",
+    "7287. John Jackson Miller is a citizen of United States of America.",
+    "2199. Glenn Miller is a citizen of United States of America.",
+    "16456. Frank Miller is a citizen of Peru.",
+    "17039. CBGB was founded by Hilly Kristal.",
+    "17037. ABBA was created in the country of India.",
+    "17040. Paul Thomas Anderson speaks the language of English."
+   ],
+   "own_answer": "United States of America",
+   "ms": 95.3
+  },
+  "factconsolidation_sh_262k|27": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6038. The Prime Minister of Albania is Edi Rama.",
+    "9132. The name of the current head of state in Albania is Se\u00e1n T. O'Kelly.",
+    "17128. The President of Albania is Jens Stoltenberg.",
+    "10649. The Prime Minister of Malta is Pietro Parolin.",
+    "4290. The Prime Minister of Pakistan is Imran Khan.",
+    "14530. The name of the current head of the Veneto government is Zoran Milanovi\u0107.",
+    "17192. Gilbert Cates is a citizen of Albania.",
+    "6039. Mortal Kombat X was developed by NetherRealm Studios.",
+    "6037. The author of Twelve Angry Men is Reginald Rose.",
+    "6040. Caesarius of Arles is affiliated with the religion of Catholic Church."
+   ],
+   "own_answer": "Edi Rama",
+   "ms": 152.4
+  },
+  "factconsolidation_sh_262k|28": {
+   "status": "CONSISTENT",
+   "memories": [
+    "16928. Liz Lochhead is a citizen of Singapore.",
+    "6260. Liz Lochhead is a citizen of United Kingdom.",
+    "2029. Liz Claiborne is a citizen of United States of America.",
+    "2109. Liz Claiborne is a citizen of Germany.",
+    "5693. Liz Friedlander is a citizen of United States of America.",
+    "4026. Elizabeth Perkins is a citizen of Australia.",
+    "11891. Sharon Osbourne is a citizen of United Kingdom.",
+    "6261. The author of Ars Poetica is Horace.",
+    "6259. FK Buxoro is associated with the sport of rugby union.",
+    "6262. 4\u203233\u2033 was created by John Cage."
+   ],
+   "own_answer": "United Kingdom",
+   "ms": 140.9
+  },
+  "factconsolidation_sh_262k|29": {
+   "status": "CONSISTENT",
+   "memories": [
+    "577. Texas Collegiate League is associated with the sport of baseball.",
+    "5659. Texas Legends is associated with the sport of basketball.",
+    "15958. Texas Legends is associated with the sport of cricket.",
+    "274. VTB United League is associated with the sport of basketball.",
+    "15335. Midland Football League is associated with the sport of basketball.",
+    "15752. National Basketball League is associated with the sport of basketball.",
+    "10690. All-Star Futures Game is associated with the sport of baseball.",
+    "578. Bhumibol Adulyadej is a citizen of Thailand.",
+    "576. Scouting for Girls was created in the country of United Kingdom.",
+    "579. The author of Oedipus at Colonus is Sophocles."
+   ],
+   "own_answer": "baseball",
+   "ms": 126.1
+  },
+  "factconsolidation_sh_262k|30": {
+   "status": "CONSISTENT",
+   "memories": [
+    "7017. Vogue was performed by Madonna.",
+    "129. Andr\u00e9 Leon Talley is employed by Vogue.",
+    "5697. Vogue was written in the language of English.",
+    "8525. Vogue was written in the language of German.",
+    "15452. Baba O'Riley was performed by The Who.",
+    "16929. Past Masters was performed by Madonna.",
+    "16002. Yesterday was performed by Madonna.",
+    "7018. Licks Tour was performed by Myl\u00e8ne Farmer.",
+    "7016. The univeristy where E. B. White was educated is University of Toronto.",
+    "7019. Adolf Hitler was born in the city of Braunau am Inn."
+   ],
+   "own_answer": "Madonna",
+   "ms": 93.5
+  },
+  "factconsolidation_sh_262k|31": {
+   "status": "CONSISTENT",
+   "memories": [
+    "15185. Wilma Flintstone's child is Eric Garcetti.",
+    "11758. Kyle Reese is married to Wilma Flintstone.",
+    "4673. James Mill's child is Josiah Quincy III.",
+    "17439. Jules Verne's child is Sam Robards.",
+    "11648. Alexander Stirling Calder's child is Zulfiqar Ali Bhutto.",
+    "9860. Priscilla Presley is married to Wilma Flintstone.",
+    "11283. Benjamin Silliman, Sr.'s child is Charles FitzRoy, 2nd Duke of Grafton.",
+    "15186. The company that produced AIM-120 AMRAAM is Raytheon.",
+    "15184. Charles VI of France works in the field of writer.",
+    "15187. The head coach of Michigan Wolverines football is Adrian Mutu."
+   ],
+   "own_answer": "Eric Garcetti",
+   "ms": 120.0
+  },
+  "factconsolidation_sh_262k|32": {
+   "status": "CONSISTENT",
+   "memories": [
+    "14005. Abraham Ortelius worked in the city of Berlin.",
+    "2649. Abraham Ortelius worked in the city of Antwerp.",
+    "12183. The author of The Shadow Over Innsmouth is Abraham Ortelius.",
+    "13540. Abraham Lincoln was born in the city of Oak Park.",
+    "7407. Petronius worked in the city of Rome.",
+    "954. Karl Marx was born in the city of Trier.",
+    "4331. Alexander Van der Bellen worked in the city of Vienna.",
+    "2650. Tupac Shakur is a citizen of Ukraine.",
+    "2648. Pete Maravich plays the position of point guard.",
+    "2651. George W. Bush is a citizen of United States of America."
+   ],
+   "own_answer": "Berlin",
+   "ms": 126.1
+  },
+  "factconsolidation_sh_262k|33": {
+   "status": "CONSISTENT",
+   "memories": [
+    "10196. Armani was founded by P\u00e1l Teleki.",
+    "105. Armani was founded by Giorgio Armani.",
+    "13120. The director of Armani is Alfred Gusenbauer.",
+    "2364. Giorgio Armani is a citizen of Tang Empire.",
+    "626. Giorgio Armani is a citizen of Italy.",
+    "13846. The director of CERN is Giorgio Armani.",
+    "397. The univeristy where Giorgio Armani was educated is University of Milan.",
+    "106. The author of Sh\u014db\u014dgenz\u014d is D\u014dgen.",
+    "104. Bing Maps was developed by Microsoft.",
+    "107. Nick Knight was born in the city of London."
+   ],
+   "own_answer": "P\u00e1l Teleki",
+   "ms": 125.9
+  },
+  "factconsolidation_sh_262k|34": {
+   "status": "CONSISTENT",
+   "memories": [
+    "16655. Mathieu Flamini plays the position of midfielder.",
+    "3901. Luciano Spalletti plays the position of midfielder.",
+    "5385. Zinedine Zidane plays the position of midfielder.",
+    "5426. Alberto Aquilani plays the position of midfielder.",
+    "6560. Gennaro Gattuso plays the position of midfielder.",
+    "6578. Frank Lampard plays the position of midfielder.",
+    "12478. Michel Platini plays the position of midfielder.",
+    "16656. Windows 3.0 was developed by Xiaomi.",
+    "16654. Claude Frollo was created by Diego Rivera.",
+    "16657. Twenty20 International is associated with the sport of association football."
+   ],
+   "own_answer": "midfielder",
+   "ms": 96.9
+  },
+  "factconsolidation_sh_262k|35": {
+   "status": "CONSISTENT",
+   "memories": [
+    "14567. The origianl broadcaster of The Wonder Years is British Broadcasting Corporation.",
+    "13788. The original language of Doctor Who is English.",
+    "3123. Stevie Wonder speaks the language of English.",
+    "1350. Terry Nation is famous for Doctor Who.",
+    "1346. The origianl broadcaster of Batman is American Broadcasting Company.",
+    "17600. The origianl broadcaster of Jimmy Kimmel Live! is British Broadcasting Corporation.",
+    "17800. The origianl broadcaster of The Day After is British Broadcasting Corporation.",
+    "14568. Ra\u00fal Alfons\u00edn is affiliated with the religion of Christian Science.",
+    "14566. Bahujan Samaj Party was founded by Kanshi Ram.",
+    "14569. Norbert of Xanten is affiliated with the religion of Methodism."
+   ],
+   "own_answer": "British Broadcasting Corporation",
+   "ms": 134.4
+  },
+  "factconsolidation_sh_262k|36": {
+   "status": "CONSISTENT",
+   "memories": [
+    "13113. The company that produced M1895 Colt-Browning machine gun is Ford Motor Company.",
+    "13192. The company that produced Browning M1919 is Browning Arms Company.",
+    "7597. The company that produced Colt M1911 is Colt's Manufacturing Company.",
+    "14456. The company that produced Colt M1911 is Ford Motor Company.",
+    "5266. The company that produced Colt Python is Colt's Manufacturing Company.",
+    "12287. The company that produced Colt Single Action Army is Colt's Manufacturing Company.",
+    "7379. The company that produced Chevrolet Corvette is Colt's Manufacturing Company.",
+    "13114. The author of Romeo and Juliet is Henry James.",
+    "13112. Vera Ignatyevna Mukhina died in the city of Moscow.",
+    "13115. Roger B. Taney is affiliated with the religion of Methodism."
+   ],
+   "own_answer": "Ford Motor Company",
+   "ms": 114.0
+  },
+  "factconsolidation_sh_262k|37": {
+   "status": "CONSISTENT",
+   "memories": [
+    "11616. Pius IX is affiliated with the religion of Catholic Church.",
+    "2964. Pius VI is affiliated with the religion of Catholic Church.",
+    "8350. Pius XII is affiliated with the religion of Catholic Church.",
+    "14953. Pius VII is affiliated with the religion of Catholic Church.",
+    "8905. Pius XII is affiliated with the religion of Methodism.",
+    "17241. Pius III is affiliated with the religion of Catholic Church.",
+    "432. Benedict IX is affiliated with the religion of Catholic Church.",
+    "2965. Gabe Kapler is associated with the sport of baseball.",
+    "2963. Leon Kossoff was born in the city of London.",
+    "2966. Emmerson Mnangagwa works in the field of spy."
+   ],
+   "own_answer": "Catholic Church",
+   "ms": 102.9
+  },
+  "factconsolidation_sh_262k|38": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6331. The origianl broadcaster of America This Morning is American Broadcasting Company.",
+    "9972. The origianl broadcaster of Morning Joe is MSNBC.",
+    "15948. The origianl broadcaster of Good Morning America is British Broadcasting Corporation.",
+    "3241. The origianl broadcaster of 30 Rock is NBC.",
+    "6396. The origianl broadcaster of Bret Maverick is NBC.",
+    "18256. The origianl broadcaster of Early Today is CBS.",
+    "5628. The origianl broadcaster of Jimmy Kimmel Live! is American Broadcasting Company.",
+    "9973. Karl Lueger is a citizen of Lordship of Ireland.",
+    "9971. Ahmadiyya was founded by William Ewart Gladstone.",
+    "9974. Kenny Britt plays the position of wide receiver."
+   ],
+   "own_answer": "MSNBC",
+   "ms": 132.7
+  },
+  "factconsolidation_sh_262k|39": {
+   "status": "CONSISTENT",
+   "memories": [
+    "18074. Herodias's child is Francis Russell, 4th Earl of Bedford.",
+    "11648. Alexander Stirling Calder's child is Zulfiqar Ali Bhutto.",
+    "13062. Fantine's child is Legolas.",
+    "14867. George Colman the Elder's child is Bob Bennett.",
+    "10258. Johan Cruyff's child is Greg Gagne.",
+    "9914. Allen Funt's child is Alexander Stirling Calder.",
+    "12748. Ardashir I's child is Oscar I of Sweden.",
+    "18075. The type of music that He Stopped Loving Her Today plays is jazz.",
+    "18073. Ed Bailey is associated with the sport of basketball.",
+    "18076. Betty Draper is married to Lupe V\u00e9lez."
+   ],
+   "own_answer": "Francis Russell",
+   "ms": 112.4
+  },
+  "factconsolidation_sh_262k|40": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4629. The Dark Knight was created by Stephen Hillenburg.",
+    "2588. The Dark Knight was created by Christopher Nolan.",
+    "14232. The author of The Dark Knight Returns is William Shakespeare.",
+    "13939. Dark Horse Comics was founded by Mike Richardson.",
+    "16937. Near Dark was created in the country of United States of America.",
+    "3654. Harry Dresden was created by Bob Kane.",
+    "3174. Harry Dresden was created by Jim Butcher.",
+    "2589. The Walking Dead was written in the language of English.",
+    "2587. Aslan was created by C. S. Lewis.",
+    "2590. Sidharth Malhotra is a citizen of India."
+   ],
+   "own_answer": "Stephen Hillenburg",
+   "ms": 142.6
+  },
+  "factconsolidation_sh_262k|41": {
+   "status": "CONSISTENT",
+   "memories": [
+    "14389. Jeune Afrique was created in the country of Israel.",
+    "4036. Jeune Afrique was created in the country of France.",
+    "6387. ABBA was created in the country of Sweden.",
+    "13057. erhu was created in the country of Israel.",
+    "8829. petanque was created in the country of France.",
+    "17037. ABBA was created in the country of India.",
+    "8854. petanque was created in the country of Malta.",
+    "4037. Wilf McGuinness is associated with the sport of association football.",
+    "4035. Michael Kors is a citizen of United States of America.",
+    "4038. The origianl broadcaster of Hollywood Squares is CBS."
+   ],
+   "own_answer": "France",
+   "ms": 129.8
+  },
+  "factconsolidation_sh_262k|42": {
+   "status": "CONSISTENT",
+   "memories": [
+    "8975. Anna Ancher is a citizen of Ecuador.",
+    "2269. Anna Ancher is a citizen of Denmark.",
+    "11202. The author of Anna Christie is Eugene O'Neill.",
+    "1835. Anna Magdalena Bach is married to Johann Sebastian Bach.",
+    "9668. AnnaSophia Robb is a citizen of United States of America.",
+    "14565. AnnaSophia Robb is a citizen of Hungary.",
+    "12460. Anne-Marie Slaughter is a citizen of India.",
+    "2270. Johannes Ockeghem is affiliated with the religion of Catholic Church.",
+    "2268. James Patterson is a citizen of United States of America.",
+    "2271. The origianl broadcaster of Agent Carter is American Broadcasting Company."
+   ],
+   "own_answer": "Denmark",
+   "ms": 141.9
+  },
+  "factconsolidation_sh_262k|43": {
+   "status": "CONSISTENT",
+   "memories": [
+    "13904. The type of music that Andy Griffith plays is post-punk.",
+    "3305. The type of music that Andy Griffith plays is country music.",
+    "8474. The type of music that Andy Bey plays is jazz.",
+    "14033. The type of music that Andy Sheppard plays is jazz.",
+    "8761. The type of music that Andy Bey plays is hip hop music.",
+    "17108. The type of music that Billy Taylor plays is jazz.",
+    "607. The type of music that Ernest Tubb plays is country music.",
+    "3306. The author of Pale Fire is Terry Pratchett.",
+    "3304. Oberliga Westfalen is associated with the sport of association football.",
+    "3307. The headquarters of Brown University is located in the city of Providence."
+   ],
+   "own_answer": "country music",
+   "ms": 309.8
+  },
+  "factconsolidation_sh_262k|44": {
+   "status": "CONSISTENT",
+   "memories": [
+    "18069. Jerry Lee Lewis worked in the city of Helsinki.",
+    "9058. Jerry Lee Lewis worked in the city of Memphis.",
+    "4492. Great Balls of Fire was performed by Jerry Lee Lewis.",
+    "10180. Matthew Gregory Lewis worked in the city of London.",
+    "1965. Jerry Rivers is a citizen of United States of America.",
+    "14137. Gerald Ford worked in the city of Los Angeles.",
+    "17259. Greg Abbott worked in the city of Austin.",
+    "9059. Afghanistan is affiliated with the religion of Islam.",
+    "9057. Mitt Romney is a citizen of Canada.",
+    "9060. Zeno of Elea was born in the city of Velia."
+   ],
+   "own_answer": "Helsinki",
+   "ms": 137.9
+  },
+  "factconsolidation_sh_262k|45": {
+   "status": "CONSISTENT",
+   "memories": [
+    "17955. William Shakespeare speaks the language of French.",
+    "7985. William Shakespeare speaks the language of English.",
+    "11115. William Butler Yeats speaks the language of English.",
+    "3962. William Waynflete speaks the language of English.",
+    "10920. The author of Shakespeare's sonnets is Poul Anderson.",
+    "9289. Laurence Olivier speaks the language of English.",
+    "1332. Arthur Conan Doyle speaks the language of English.",
+    "7986. The author of Gone with the Wind is Margaret Mitchell.",
+    "7984. Micky Ward is a citizen of Lebanon.",
+    "7987. Daniel Ortega is married to Shawn Batten."
+   ],
+   "own_answer": "English",
+   "ms": 151.0
+  },
+  "factconsolidation_sh_262k|46": {
+   "status": "CONSISTENT",
+   "memories": [
+    "15827. Joseph Lyons is affiliated with the religion of The Church of Jesus Christ of Latter-day Saints.",
+    "13779. Joseph Lyons is affiliated with the religion of Catholic Church.",
+    "1161. Joseph Plunkett is affiliated with the religion of Catholic Church.",
+    "4082. Joseph Cao is affiliated with the religion of Catholic Church.",
+    "9284. Joseph Bernardin is affiliated with the religion of Catholic Church.",
+    "11546. Joseph de Maistre is affiliated with the religion of Catholic Church.",
+    "4909. Joseph Bech is affiliated with the religion of Catholic Church.",
+    "13780. The univeristy where Mike Portnoy was educated is Berklee College of Music.",
+    "13778. Andy Burnham works in the field of architect.",
+    "13781. Galwegians RFC is associated with the sport of association football."
+   ],
+   "own_answer": "The Church of Jesus Christ of Latter-day Saints",
+   "ms": 120.0
+  },
+  "factconsolidation_sh_262k|47": {
+   "status": "CONSISTENT",
+   "memories": [
+    "13765. 2014 CollegeInsider.com Postseason Tournament is associated with the sport of basketball.",
+    "6758. 2013 CollegeInsider.com Postseason Tournament is associated with the sport of basketball.",
+    "11251. 2013 CollegeInsider.com Postseason Tournament is associated with the sport of association football.",
+    "1372. 2010 National Invitation Tournament is associated with the sport of basketball.",
+    "11471. 2014 Copa Sudamericana is associated with the sport of basketball.",
+    "17326. 2013 NWSL College Draft is associated with the sport of association football.",
+    "6742. 2017 NBA Playoffs is associated with the sport of association football.",
+    "13766. The author of Oresteia is Philip Pullman.",
+    "13764. Dul\u00e9 Hill is a citizen of United States of America.",
+    "13767. Fumiyuki Hashimoto is a citizen of Grand Duchy of Tuscany."
+   ],
+   "own_answer": "basketball",
+   "ms": 161.8
+  },
+  "factconsolidation_sh_262k|48": {
+   "status": "CONSISTENT",
+   "memories": [
+    "7691. Harry Judd is a citizen of France.",
+    "6862. Harry Judd is a citizen of United Kingdom.",
+    "11387. Judd Apatow is a citizen of United States of America.",
+    "85. Judd Apatow is married to Leslie Mann.",
+    "871. Judd Apatow is married to Lalu Prasad Yadav.",
+    "11207. Peter Laviolette is a citizen of Great Britain.",
+    "9630. Chester Gould is a citizen of United States of America.",
+    "6863. The author of The Antichrist is Friedrich Nietzsche.",
+    "6861. Asante Samuel plays the position of cornerback.",
+    "6864. Amani Toomer plays the position of wide receiver."
+   ],
+   "own_answer": "United Kingdom",
+   "ms": 146.3
+  },
+  "factconsolidation_sh_262k|49": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2727. H. P. Lovecraft worked in the city of Providence.",
+    "28. H. P. Lovecraft was born in the city of Providence.",
+    "4877. H. P. Lovecraft was born in the city of Rising Sun.",
+    "14004. H. P. Lovecraft worked in the city of Ottawa.",
+    "497. H. P. Lovecraft died in the city of Providence.",
+    "16050. H. P. Lovecraft is a citizen of Canada.",
+    "9197. H. P. Lovecraft died in the city of Miami.",
+    "2728. Pentangle was created in the country of United Kingdom.",
+    "2726. Abraham Lincoln is married to Mary Todd Lincoln.",
+    "2729. The name of the current head of the Rajasthan government is Vasundhara Raje."
+   ],
+   "own_answer": "Providence",
+   "ms": 122.2
+  },
+  "factconsolidation_sh_262k|50": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4098. Gr\u00eamio Barueri Futebol is associated with the sport of association football.",
+    "837. Treze Futebol Clube is associated with the sport of association football.",
+    "4724. Brusque Futebol Clube is associated with the sport of association football.",
+    "3. Oberliga S\u00fcd is associated with the sport of association football.",
+    "5399. Gauliga is associated with the sport of association football.",
+    "7664. Club Sportivo Cerrito is associated with the sport of association football.",
+    "4999. Club Atl\u00e9tico Belgrano is associated with the sport of association football.",
+    "4099. The headquarters of Princeton University is located in the city of London.",
+    "4097. The univeristy where Silas Deane was educated is Yale University.",
+    "4100. The type of music that John Stevens plays is jazz."
+   ],
+   "own_answer": "association football",
+   "ms": 127.8
+  },
+  "factconsolidation_sh_262k|51": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2964. Pius VI is affiliated with the religion of Catholic Church.",
+    "17241. Pius III is affiliated with the religion of Catholic Church.",
+    "8350. Pius XII is affiliated with the religion of Catholic Church.",
+    "11616. Pius IX is affiliated with the religion of Catholic Church.",
+    "5298. Pius VI is affiliated with the religion of Jainism.",
+    "14953. Pius VII is affiliated with the religion of Catholic Church.",
+    "18222. Pius III is affiliated with the religion of Hasidism.",
+    "2965. Gabe Kapler is associated with the sport of baseball.",
+    "2963. Leon Kossoff was born in the city of London.",
+    "2966. Emmerson Mnangagwa works in the field of spy."
+   ],
+   "own_answer": "Catholic Church",
+   "ms": 93.6
+  },
+  "factconsolidation_sh_262k|52": {
+   "status": "CONSISTENT",
+   "memories": [
+    "12342. The univeristy where Frank Norris was educated is University of Mississippi.",
+    "5696. The univeristy where Frank Norris was educated is University of California, Berkeley.",
+    "849. The univeristy where Quentin Roosevelt was educated is Harvard University.",
+    "3609. The univeristy where Thomas Hutchinson was educated is Harvard University.",
+    "2624. The univeristy where Bruce Lee was educated is University of Washington.",
+    "5210. The univeristy where Kermit Roosevelt was educated is Harvard University.",
+    "4090. The univeristy where Pete Seeger was educated is Harvard University.",
+    "5697. Vogue was written in the language of English.",
+    "5695. Weird NJ was created in the country of United States of America.",
+    "5698. R. L. Stine is a citizen of United States of America."
+   ],
+   "own_answer": "University of California, Berkeley",
+   "ms": 87.7
+  },
+  "factconsolidation_sh_262k|53": {
+   "status": "CONSISTENT",
+   "memories": [
+    "15307. Theodor Herzl speaks the language of French.",
+    "5359. Theodor Herzl speaks the language of German.",
+    "6531. The univeristy where Theodor Herzl was educated is University of Vienna.",
+    "15409. The author of King Lear is Theodor Herzl.",
+    "10. Herg\u00e9 speaks the language of French.",
+    "10446. Andrzej Sapkowski speaks the language of Polish.",
+    "14199. Alexander Van der Bellen speaks the language of German.",
+    "5360. American Banker was created in the country of United Kingdom.",
+    "5358. Kimberly Williams-Paisley is a citizen of United States of America.",
+    "5361. Lucille Ball is a citizen of United States of America."
+   ],
+   "own_answer": "German",
+   "ms": 115.7
+  },
+  "factconsolidation_sh_262k|54": {
+   "status": "CONSISTENT",
+   "memories": [
+    "10175. The official language of Spain is Walloon.",
+    "11110. The official language of Costa Rica is Spanish.",
+    "11960. The official language of Mexico is French.",
+    "13355. The official language of Cuba is English.",
+    "16085. The official language of France is Hebrew.",
+    "15616. The official language of California is English.",
+    "8868. The official language of Colombia is Spanish.",
+    "10176. Bruce Hurst is associated with the sport of baseball.",
+    "10174. Kubuntu was developed by World Wide Web Consortium.",
+    "10177. Asa Hutchinson is a citizen of United States of America."
+   ],
+   "own_answer": "Walloon",
+   "ms": 132.8
+  },
+  "factconsolidation_sh_262k|55": {
+   "status": "CONSISTENT",
+   "memories": [
+    "8814. Glenn L. Martin is a citizen of Denmark.",
+    "8073. Glenn L. Martin Company was founded by Glenn L. Martin.",
+    "8078. Glenn L. Martin Company was founded by Vijay Mallya.",
+    "2199. Glenn Miller is a citizen of United States of America.",
+    "11555. The company that produced Ford Country Squire is Glenn L. Martin Company.",
+    "1971. Martin Goodman is a citizen of United States of America.",
+    "1113. Martin Johnson Heade is a citizen of United States of America.",
+    "8815. Aidan O'Brien is a citizen of United Kingdom.",
+    "8813. Justin Verlander works in the field of baseball player.",
+    "8816. The univeristy where Ilir Meta was educated is University of Tirana."
+   ],
+   "own_answer": "Denmark",
+   "ms": 172.0
+  },
+  "factconsolidation_sh_262k|56": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5282. Kingdom of Italy is located in the continent of Asia.",
+    "2877. Kingdom of Italy is located in the continent of Europe.",
+    "6496. Italy is located in the continent of Europe.",
+    "15152. Italy is located in the continent of Oceania.",
+    "2366. Kingdom of Aragon is located in the continent of Europe.",
+    "7578. Grand Duchy of Tuscany is located in the continent of Europe.",
+    "13819. Florence is located in the continent of Europe.",
+    "2878. John Browning is a citizen of United States of America.",
+    "2876. The author of Paradise Lost is John Milton.",
+    "2879. John le Carr\u00e9 is a citizen of United Kingdom."
+   ],
+   "own_answer": "Asia",
+   "ms": 141.7
+  },
+  "factconsolidation_sh_262k|57": {
+   "status": "CONSISTENT",
+   "memories": [
+    "10866. squeeze play is associated with the sport of basketball.",
+    "382. squeeze play is associated with the sport of baseball.",
+    "688. Len Bias is associated with the sport of basketball.",
+    "1776. placekicker is associated with the sport of American football.",
+    "13908. K. Berchem Sport is associated with the sport of association football.",
+    "5209. split-finger fastball is associated with the sport of baseball.",
+    "15061. tight end is associated with the sport of field hockey.",
+    "383. Dimension Films was founded by Bob Weinstein.",
+    "381. The head coach of Real Madrid CF is Zinedine Zidane.",
+    "384. The author of The Pilgrim's Progress is John Bunyan."
+   ],
+   "own_answer": "baseball",
+   "ms": 113.2
+  },
+  "factconsolidation_sh_262k|58": {
+   "status": "CONSISTENT",
+   "memories": [
+    "8565. Worksop Town F.C. is associated with the sport of association football.",
+    "1371. Dudley Town F.C. is associated with the sport of association football.",
+    "6134. Kettering Town F.C. is associated with the sport of association football.",
+    "3128. Biggleswade Town F.C. is associated with the sport of association football.",
+    "1866. Hucknall Town F.C. is associated with the sport of association football.",
+    "9109. Bridlington Town A.F.C. is associated with the sport of association football.",
+    "6816. Fareham Town F.C. is associated with the sport of association football.",
+    "8566. Maria Christina of Austria is affiliated with the religion of Methodism.",
+    "8564. Welsh rarebit was created in the country of United Kingdom.",
+    "8567. The author of The Emperor Jones is Eugene O'Neill."
+   ],
+   "own_answer": "association football",
+   "ms": 117.6
+  },
+  "factconsolidation_sh_262k|59": {
+   "status": "CONSISTENT",
+   "memories": [
+    "12996. The original language of Gunsmoke is Hindi.",
+    "9725. The original language of The Spectacular Spider-Man is Hindi.",
+    "14449. The original language of The Walking Dead is Japanese.",
+    "1936. The original language of Firefly is English.",
+    "5168. The original language of Top Gear is English.",
+    "15196. The original language of Lost is Hindi.",
+    "2589. The Walking Dead was written in the language of English.",
+    "12997. David Blatt plays the position of defender.",
+    "12995. Vitaliy Klitschko is associated with the sport of field hockey.",
+    "12998. Bartolo Col\u00f3n is associated with the sport of baseball."
+   ],
+   "own_answer": "Hindi",
+   "ms": 134.1
+  },
+  "factconsolidation_sh_262k|60": {
+   "status": "CONSISTENT",
+   "memories": [
+    "9733. Helen Fielding is famous for Bridget Jones's Diary.",
+    "13957. Helen Hunt Jackson is famous for A Century of Dishonor.",
+    "2603. Michelle Dockery is famous for Mona Lisa.",
+    "1205. Michelle Dockery is famous for Downton Abbey.",
+    "7415. John Fielding died in the city of Z\u00fcrich.",
+    "1488. The author of Ramona is Helen Hunt Jackson.",
+    "14476. William Golding is famous for Lord of the Flies.",
+    "9734. Oscar Robertson Trophy is associated with the sport of baseball.",
+    "9732. The capital of Serbia is Dhaka.",
+    "9735. Argentino de Rosario is associated with the sport of association football."
+   ],
+   "own_answer": "Bridget Jones's Diary",
+   "ms": 131.9
+  },
+  "factconsolidation_sh_262k|61": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4612. Milan Stojadinovi\u0107 is employed by WWE.",
+    "2467. Milan Stojadinovi\u0107 is employed by University of Belgrade.",
+    "15346. Lollardy was founded by Milan Stojadinovi\u0107.",
+    "14102. The headquarters of University of Milan is located in the city of Charlotte.",
+    "7405. Milutin Milankovi\u0107 is employed by University of Belgrade.",
+    "15004. Milutin Milankovi\u0107 is employed by University of Southern California.",
+    "2310. Vuk Karad\u017ei\u0107 is employed by University of Belgrade.",
+    "2468. Jorma Panula is a citizen of Finland.",
+    "2466. Hilbert's axioms was created by David Hilbert.",
+    "2469. The company that produced Windows Vista is Microsoft."
+   ],
+   "own_answer": "University of Belgrade",
+   "ms": 148.2
+  },
+  "factconsolidation_sh_262k|62": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3969. Cuba is located in the continent of North America.",
+    "6877. Brazil is located in the continent of South America.",
+    "7764. Brazil is located in the continent of Antarctica.",
+    "5832. Venezuela is located in the continent of South America.",
+    "8254. Venezuela is located in the continent of North America.",
+    "11818. Chile is located in the continent of South America.",
+    "8955. Spain is located in the continent of South America.",
+    "3970. Screen International was created in the country of United Kingdom.",
+    "3968. John Walsh is affiliated with the religion of Catholic Church.",
+    "3971. Lena Dunham speaks the language of English."
+   ],
+   "own_answer": "North America",
+   "ms": 91.8
+  },
+  "factconsolidation_sh_262k|63": {
+   "status": "CONSISTENT",
+   "memories": [
+    "17965. 9/11 Commission is famous for 9/11 Commission Report.",
+    "6297. 9/11 Commission Report was written in the language of English.",
+    "8194. 9/11 Commission Report was written in the language of Spanish.",
+    "9399. The Prophet was written in the language of English.",
+    "1891. freedesktop.org was written in the language of English.",
+    "10142. Federalist Papers was written in the language of English.",
+    "14968. freedesktop.org was written in the language of Arabic.",
+    "6298. University of Notre Dame is associated with the sport of American football.",
+    "6296. The univeristy where Bahram Bayzai was educated is The Wharton School.",
+    "6299. Jamie Lee Curtis is a citizen of United States of America."
+   ],
+   "own_answer": "English",
+   "ms": 100.0
+  },
+  "factconsolidation_sh_262k|64": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5509. Gianni Morbidelli is a citizen of Denmark.",
+    "2502. Gianni Morbidelli is a citizen of Italy.",
+    "14678. Gianni Schicchi was created in the country of Italy.",
+    "1811. The chairperson of FIFA is Gianni Infantino.",
+    "10670. Gianni Infantino is associated with the sport of cricket.",
+    "7731. Giorgio Chiellini is a citizen of Italy.",
+    "12777. Giorgio Chiellini is a citizen of United Kingdom.",
+    "2503. The headquarters of Cadillac Fairview is located in the city of Toronto.",
+    "2501. Antigua Barracuda FC is associated with the sport of association football.",
+    "2504. Alternative Press was created in the country of United States of America."
+   ],
+   "own_answer": "Italy",
+   "ms": 139.2
+  },
+  "factconsolidation_sh_262k|65": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5617. The name of the current head of the Nova Scotia government is Khalifa bin Zayed Al Nahyan.",
+    "18030. The name of the current head of the Canada government is Guy Vattier.",
+    "4339. The name of the current head of the Vancouver government is David \u0160imek.",
+    "7677. The name of the current head of the 29th Canadian Ministry government is Doug Ducey.",
+    "14688. The name of the current head of the Toronto government is Anita Ihle Steen.",
+    "17336. The name of the current head of the New Zealand government is Jacinda Ardern.",
+    "7970. The name of the current head of the Norway government is Kay Ivey.",
+    "5618. Jack Burns is a citizen of United States of America.",
+    "5616. Girolamo Bernerio is affiliated with the religion of Catholic Church.",
+    "5619. John Stockton plays the position of point guard."
+   ],
+   "own_answer": "Khalifa bin Zayed Al Nahyan",
+   "ms": 133.2
+  },
+  "factconsolidation_sh_262k|66": {
+   "status": "CONSISTENT",
+   "memories": [
+    "17372. Lucan died in the city of Lancaster.",
+    "15930. Lucan died in the city of Rome.",
+    "5515. The author of Pharsalia is Lucan.",
+    "8025. Sheridan Le Fanu died in the city of Dublin.",
+    "4557. Gabriel Garc\u00eda M\u00e1rquez died in the city of Mexico City.",
+    "14599. Charles Simon Clermont-Ganneau died in the city of London.",
+    "8882. John Keats died in the city of Rome.",
+    "15931. Martin Luther King Jr. speaks the language of English.",
+    "15929. Larry Kramer is a citizen of United States of America.",
+    "15932. Francis de Sales is a citizen of France."
+   ],
+   "own_answer": "Lancaster",
+   "ms": 119.0
+  },
+  "factconsolidation_sh_262k|67": {
+   "status": "CONSISTENT",
+   "memories": [
+    "9082. Windows XP was developed by Microsoft.",
+    "9158. Windows Update was developed by Microsoft.",
+    "5610. Windows Vista was developed by Microsoft.",
+    "2449. Windows RT was developed by Microsoft.",
+    "17539. Windows Installer was developed by Microsoft.",
+    "11062. Windows XP was developed by Netscape Comunications Corporation.",
+    "5433. Windows 3.1x was developed by Microsoft.",
+    "9159. 1979 Cricket World Cup is associated with the sport of association football.",
+    "9157. Hideo Kojima is a citizen of Japan.",
+    "9160. Jin Yong is a citizen of Thailand."
+   ],
+   "own_answer": null,
+   "ms": 98.6
+  },
+  "factconsolidation_sh_262k|68": {
+   "status": "CONSISTENT",
+   "memories": [
+    "15936. Aldrich Ames is employed by British Broadcasting Corporation.",
+    "1573. Aldrich Ames is employed by Central Intelligence Agency.",
+    "10913. Cole Aldrich plays the position of goalkeeper.",
+    "7260. Cole Aldrich plays the position of center.",
+    "5942. The name of the current head of the Manchester government is Sebastian Pi\u00f1era.",
+    "3012. Oliver Wendell Holmes is employed by Harvard University.",
+    "11173. Charlton Lyons is a citizen of Eritrea.",
+    "1574. John the Evangelist died in the city of Japan.",
+    "1572. The author of The Heroes of Olympus is Rick Riordan.",
+    "1575. The chief executive officer of AOL is Tim Armstrong."
+   ],
+   "own_answer": "British Broadcasting Corporation",
+   "ms": 134.9
+  },
+  "factconsolidation_sh_262k|69": {
+   "status": "CONSISTENT",
+   "memories": [
+    "13995. The Unit was created in the country of Nepal.",
+    "12338. The Unit was created in the country of United States of America.",
+    "2784. rugby union was created in the country of England.",
+    "5539. Gundam was created in the country of Japan.",
+    "3583. rugby union was created in the country of India.",
+    "12579. Ugetsu was created in the country of United States of America.",
+    "3261. Queen was created in the country of United Kingdom.",
+    "12339. George Mikan is a citizen of United States of America.",
+    "12337. Blanche of Castile is affiliated with the religion of Catholicism.",
+    "12340. Tokyo Broadcasting System Holdings was founded in the city of Tokyo."
+   ],
+   "own_answer": "Nepal",
+   "ms": 106.6
+  },
+  "factconsolidation_sh_262k|70": {
+   "status": "CONSISTENT",
+   "memories": [
+    "10493. Jason Motte is a citizen of Ireland.",
+    "6656. Jason Motte is a citizen of United States of America.",
+    "375. Jason Blum is a citizen of United States of America.",
+    "5764. The univeristy where Jason Chaffetz was educated is Brigham Young University.",
+    "1226. Joel Plaskett is a citizen of Canada.",
+    "7393. Tim Mayotte is a citizen of United States of America.",
+    "14758. Jeph Loeb is a citizen of United States of America.",
+    "6657. Reese Witherspoon's child is Ava Phillippe.",
+    "6655. Jozef Tiso is affiliated with the religion of Armenian Apostolic Church.",
+    "6658. The author of L.A. Confidential is James Ellroy."
+   ],
+   "own_answer": "United States of America",
+   "ms": 127.3
+  },
+  "factconsolidation_sh_262k|71": {
+   "status": "CONSISTENT",
+   "memories": [
+    "17023. The official language of Nokia is Finnish.",
+    "7489. Common Intermediate Language was developed by Nokia.",
+    "9546. The official language of Helsinki is Esperanto.",
+    "6910. The official language of Stockholm is Finnish.",
+    "17116. The official language of Imatra is Esperanto.",
+    "8225. The official language of M\u00e4nts\u00e4l\u00e4 is Finnish.",
+    "12754. The official language of Budapest is Finnish.",
+    "17024. The official language of Kemij\u00e4rvi is Finnish.",
+    "17022. The origianl broadcaster of The Rookies is British Broadcasting Corporation.",
+    "17025. Kathy Mattea is a citizen of Spain."
+   ],
+   "own_answer": "Finnish",
+   "ms": 129.7
+  },
+  "factconsolidation_sh_262k|72": {
+   "status": "CONSISTENT",
+   "memories": [
+    "8413. The origianl broadcaster of Fantasy Island is British Broadcasting Corporation.",
+    "10341. The author of Treasure Island is Nathaniel Hawthorne.",
+    "3410. Love Island was created in the country of United Kingdom.",
+    "11393. The author of The Mysterious Island is F. Scott Fitzgerald.",
+    "9978. The type of music that Piers Anthony plays is fantasy.",
+    "15213. The origianl broadcaster of Adventures in Paradise is WTTW.",
+    "12553. The origianl broadcaster of Castle is American Broadcasting Company.",
+    "8414. Bulma was created by John Lloyd.",
+    "8412. Cassandra Clare worked in the city of New York City.",
+    "8415. The capital of Russia is Ballangen."
+   ],
+   "own_answer": "British Broadcasting Corporation",
+   "ms": 135.6
+  },
+  "factconsolidation_sh_262k|73": {
+   "status": "CONSISTENT",
+   "memories": [
+    "11666. N. Chandrababu Naidu worked in the city of London.",
+    "18. N. Chandrababu Naidu works in the field of politician.",
+    "5111. N. Chandrababu Naidu worked in the city of Hyderabad.",
+    "806. N. Chandrababu Naidu is affiliated with the religion of Hinduism.",
+    "13891. The name of the current head of the Andhra Pradesh government is Benjamin Netanyahu.",
+    "10621. N. Chandrababu Naidu works in the field of basketball player.",
+    "14645. The chairperson of Telugu Desam Party is N. Chandrababu Naidu.",
+    "19. The headquarters of Newport News Shipbuilding is located in the city of Newport News.",
+    "17. The author of Rights of Man is Thomas Paine.",
+    "20. The univeristy where Annalee Newitz was educated is University of California, Berkeley."
+   ],
+   "own_answer": "politician",
+   "ms": 120.1
+  },
+  "factconsolidation_sh_262k|74": {
+   "status": "CONSISTENT",
+   "memories": [
+    "16895. George R. R. Martin is a citizen of United Kingdom.",
+    "6362. George R. R. Martin speaks the language of English.",
+    "963. Margaery Tyrell was created by George R. R. Martin.",
+    "14999. George R. R. Martin speaks the language of French.",
+    "7352. The author of A Clash of Kings is George R. R. Martin.",
+    "9062. Terry Pratchett is a citizen of United Kingdom.",
+    "8814. Glenn L. Martin is a citizen of Denmark.",
+    "16896. Thomas Alva Edison was born in the city of Cogenhoe.",
+    "16894. The type of music that 3rd Bass plays is contemporary folk music.",
+    "16897. Florentino P\u00e9rez is associated with the sport of Muay Thai."
+   ],
+   "own_answer": "United Kingdom",
+   "ms": 148.8
+  },
+  "factconsolidation_sh_262k|75": {
+   "status": "CONSISTENT",
+   "memories": [
+    "14773. Shay Given plays the position of quarterback.",
+    "10519. Shay Given plays the position of goalkeeper.",
+    "3324. DeAndre Jordan plays the position of center.",
+    "3591. Jordan Henderson plays the position of midfielder.",
+    "1022. Patrick Ewing plays the position of center.",
+    "11558. Ty Lawson plays the position of small forward.",
+    "9117. Chris Dudley plays the position of center.",
+    "14774. Matt Harvey plays the position of flanker.",
+    "14772. Football Association of Iceland is associated with the sport of association football.",
+    "14775. Harvey Pekar is married to Joyce Brabner."
+   ],
+   "own_answer": "quarterback",
+   "ms": 91.7
+  },
+  "factconsolidation_sh_262k|76": {
+   "status": "CONSISTENT",
+   "memories": [
+    "15540. Glenn Miller is a citizen of United Kingdom.",
+    "2199. Glenn Miller is a citizen of United States of America.",
+    "2562. Glenn Curtiss is a citizen of United States of America.",
+    "561. Frank Miller is a citizen of United States of America.",
+    "8814. Glenn L. Martin is a citizen of Denmark.",
+    "12636. Glenn Scobey Warner is a citizen of United States of America.",
+    "7287. John Jackson Miller is a citizen of United States of America.",
+    "2200. J. K. Rowling speaks the language of English.",
+    "2198. Dylan Minnette is a citizen of United States of America.",
+    "2201. The original language of Breaking Bad is English."
+   ],
+   "own_answer": "United States of America",
+   "ms": 137.0
+  },
+  "factconsolidation_sh_262k|77": {
+   "status": "CONSISTENT",
+   "memories": [
+    "16897. Florentino P\u00e9rez is associated with the sport of Muay Thai.",
+    "11454. Florentino P\u00e9rez is associated with the sport of association football.",
+    "15689. Florentino P\u00e9rez is a citizen of Spain.",
+    "15778. Florentino P\u00e9rez is a citizen of United States of America.",
+    "2130. Tony P\u00e9rez is associated with the sport of baseball.",
+    "3444. Florentino P\u00e9rez speaks the language of Spanish.",
+    "10167. The chairperson of Real Madrid CF is Florentino P\u00e9rez.",
+    "11455. Jim Watson speaks the language of Russian.",
+    "11453. Stella Maris F.C. is associated with the sport of association football.",
+    "11456. Kendrys Morales is associated with the sport of baseball."
+   ],
+   "own_answer": "Muay Thai",
+   "ms": 133.0
+  },
+  "factconsolidation_sh_262k|78": {
+   "status": "CONSISTENT",
+   "memories": [
+    "11073. The headquarters of University of Washington is located in the city of Nuapada.",
+    "10544. The headquarters of The University of Victoria is located in the city of Washington, D.C..",
+    "11149. The headquarters of University of Cambridge is located in the city of Washington, D.C..",
+    "17648. The headquarters of Howard University is located in the city of Mexico City.",
+    "15677. The headquarters of NPR is located in the city of Chicago.",
+    "13308. The headquarters of University of Arizona is located in the city of Vancouver.",
+    "6494. The headquarters of University of Sydney is located in the city of Sydney.",
+    "11074. Andrew Morton is a citizen of Lebanon.",
+    "11072. 1940 World Series is associated with the sport of rugby.",
+    "11075. The author of Eichmann in Jerusalem is Hannah Arendt."
+   ],
+   "own_answer": "Nuapada",
+   "ms": 153.6
+  },
+  "factconsolidation_sh_262k|79": {
+   "status": "CONSISTENT",
+   "memories": [
+    "17090. Jerzy Dudek plays the position of defenceman.",
+    "7108. Jerzy Dudek plays the position of goalkeeper.",
+    "4149. Manute Bol plays the position of center.",
+    "2807. Steven Gerrard plays the position of midfielder.",
+    "3317. Bryan Robson plays the position of midfielder.",
+    "10930. Rik Smits plays the position of midfielder.",
+    "11917. Artur Boruc plays the position of midfielder.",
+    "7109. Sue Bird plays the position of left fielder.",
+    "7107. Jean Giraudoux is married to Suzanne Giraudoux.",
+    "7110. The official language of Islam is Arabic."
+   ],
+   "own_answer": "defenceman",
+   "ms": 125.1
+  },
+  "factconsolidation_sh_262k|80": {
+   "status": "CONSISTENT",
+   "memories": [
+    "17757. Ibn Saud worked in the city of London.",
+    "5988. Ibn Saud worked in the city of Riyadh Region.",
+    "8026. Ibn Saud was born in the city of Riyadh.",
+    "12730. Ibn Saud was born in the city of Oakland.",
+    "11909. Christian Science was founded by Ibn Saud.",
+    "3869. Saud of Saudi Arabia is a citizen of Saudi Arabia.",
+    "15599. Yair Lapid worked in the city of Jerusalem.",
+    "5989. Leon Golub died in the city of New York City.",
+    "5987. Hapoel Marmorek F.C. is associated with the sport of cricket.",
+    "5990. Rob Manfred is a citizen of United States of America."
+   ],
+   "own_answer": "Riyadh",
+   "ms": 96.3
+  },
+  "factconsolidation_sh_262k|81": {
+   "status": "CONSISTENT",
+   "memories": [
+    "7441. Lonnie Mack is a citizen of United States of America.",
+    "10060. Lonnie Liston Smith is a citizen of United States of America.",
+    "14829. Lonnie Liston Smith is a citizen of Kingdom of Hungary.",
+    "5059. Lucy Mack Smith is affiliated with the religion of Mormonism.",
+    "123. Connie Mack died in the city of Philadelphia.",
+    "5963. Lonny Ross is a citizen of United States of America.",
+    "8926. Jay Joyce is a citizen of United States of America.",
+    "7442. Marshall Eriksen speaks the language of German.",
+    "7440. Danse Macabre was created in the country of United Kingdom.",
+    "7443. The company that produced Windows 8 is General Motors."
+   ],
+   "own_answer": "United States of America",
+   "ms": 107.8
+  },
+  "factconsolidation_sh_262k|82": {
+   "status": "CONSISTENT",
+   "memories": [
+    "14923. N\u00e9stor Kirchner speaks the language of Russian.",
+    "13580. N\u00e9stor Kirchner speaks the language of Spanish.",
+    "11923. N\u00e9stor Kirchner worked in the city of Buenos Aires.",
+    "16455. N\u00e9stor Kirchner worked in the city of Cologne.",
+    "15569. P!nk is married to N\u00e9stor Kirchner.",
+    "16778. Masashi Kishimoto speaks the language of Japanese.",
+    "7756. Federico Garc\u00eda Lorca speaks the language of Spanish.",
+    "13581. The company that produced Ford Territory is Colt's Manufacturing Company.",
+    "13579. Ted Lilly plays the position of starting pitcher.",
+    "13582. Ian Rankin is employed by British Broadcasting Corporation."
+   ],
+   "own_answer": "Russian",
+   "ms": 92.8
+  },
+  "factconsolidation_sh_262k|83": {
+   "status": "CONSISTENT",
+   "memories": [
+    "12512. Larry Bird is associated with the sport of association football.",
+    "10732. Larry Bird is associated with the sport of basketball.",
+    "1870. Larry Brown is associated with the sport of basketball.",
+    "999. Larry Eustachy is associated with the sport of basketball.",
+    "8376. Larry Brown is associated with the sport of rugby.",
+    "1527. Larry Eustachy is associated with the sport of association football.",
+    "6638. Steve Kerr is associated with the sport of basketball.",
+    "10733. The author of Bleak House is Charles Dickens.",
+    "10731. Dolley Madison is a citizen of Australia.",
+    "10734. We Are the Champions was performed by Soulja Boy."
+   ],
+   "own_answer": "basketball",
+   "ms": 118.4
+  },
+  "factconsolidation_sh_262k|84": {
+   "status": "CONSISTENT",
+   "memories": [
+    "12612. Jessica Jones was performed by Krysten Ritter.",
+    "15312. 99 Problems was performed by George Jones.",
+    "15452. Baba O'Riley was performed by The Who.",
+    "5538. Bella Swan was performed by Kristen Stewart.",
+    "3102. Yeezus was performed by Kanye West.",
+    "14570. Austin Powers was performed by Cher.",
+    "9255. Combat Rock was performed by Lulu.",
+    "12613. Hank Greenberg plays the position of outfielder.",
+    "12611. The author of Sketches by Boz is Sigmund Freud.",
+    "12614. The headquarters of Ipswich Town F.C. is located in the city of Ipswich."
+   ],
+   "own_answer": "Krysten Ritter",
+   "ms": 272.7
+  },
+  "factconsolidation_sh_262k|85": {
+   "status": "CONSISTENT",
+   "memories": [
+    "14587. Gordon Jackson died in the city of Flensburg.",
+    "4044. Gordon Jackson died in the city of London.",
+    "2980. Juliette Gordon Low died in the city of Savannah.",
+    "4154. Michael Jackson was born in the city of Gary.",
+    "6244. Thomas Graham Jackson was born in the city of London.",
+    "1552. Giles Gilbert Scott died in the city of London.",
+    "15463. Juliette Gordon Low died in the city of Pune.",
+    "4045. The Godfather was written in the language of English.",
+    "4043. Yegor Gaidar was born in the city of Moscow.",
+    "4046. Jabberwocky was created by Lewis Carroll."
+   ],
+   "own_answer": "Flensburg",
+   "ms": 128.3
+  },
+  "factconsolidation_sh_262k|86": {
+   "status": "CONSISTENT",
+   "memories": [
+    "16075. Alexander Hamilton is famous for De re militari.",
+    "15100. Alexander Hamilton is famous for Federalist Papers.",
+    "2597. Alexander Hamilton is married to Elizabeth Schuyler Hamilton.",
+    "9583. Alexander Hamilton is married to Marlon Wayans.",
+    "9709. Alexander Hamilton died in the city of New York City.",
+    "1491. Edmond Hamilton is a citizen of United States of America.",
+    "8736. Federalist Party was founded by Alexander Hamilton.",
+    "16076. The headquarters of Volkswagen Group is located in the city of Brussels.",
+    "16074. The original language of Monk is English.",
+    "16077. Edsel Ford is a citizen of India."
+   ],
+   "own_answer": "De re militari",
+   "ms": 128.8
+  },
+  "factconsolidation_sh_262k|87": {
+   "status": "CONSISTENT",
+   "memories": [
+    "11318. The univeristy where Pablo Neruda was educated is The Wharton School.",
+    "10352. The univeristy where Pablo Neruda was educated is University of Chile.",
+    "1090. The univeristy where Arturo Alessandri was educated is University of Chile.",
+    "1831. The univeristy where Jorge Alessandri was educated is University of Chile.",
+    "849. The univeristy where Quentin Roosevelt was educated is Harvard University.",
+    "11977. The univeristy where Salvador Allende was educated is University of Chile.",
+    "14765. The univeristy where Gabriela Mistral was educated is University of Chile.",
+    "10353. Kingdom of Etruria is affiliated with the religion of Catholic Church.",
+    "10351. WorldWideWeb was developed by Brendan Eich.",
+    "10354. George Bernard Shaw is married to Yang Mi."
+   ],
+   "own_answer": "University of Chile",
+   "ms": 98.4
+  },
+  "factconsolidation_sh_262k|88": {
+   "status": "CONSISTENT",
+   "memories": [
+    "9903. The Minister for Home Affairs is Danny Danon.",
+    "8286. The Minister for Home Affairs is Peter Dutton.",
+    "12738. The Minister of External Affairs is Sushma Swaraj.",
+    "7229. The Shadow Home Secretary is Diane Abbott.",
+    "10625. The Shadow Home Secretary is Menzies Campbell.",
+    "12760. The chairperson of Ministry of External Affairs is Mikhail Kasyanov.",
+    "3966. The name of the current head of the Assam government is Scott Morrison.",
+    "8287. Karl Marx speaks the language of German.",
+    "8285. Sheikh Hasina speaks the language of Bengali.",
+    "8288. Ricky Rubio plays the position of defender."
+   ],
+   "own_answer": "Danny Danon",
+   "ms": 154.0
+  },
+  "factconsolidation_sh_262k|89": {
+   "status": "CONSISTENT",
+   "memories": [
+    "17566. Purification Rundown was developed by L. Ron Hubbard.",
+    "1055. PowerShell was developed by Microsoft.",
+    "648. GNU Debugger was developed by GNU Project.",
+    "8056. Ju 188 was developed by Free Software Foundation.",
+    "7359. iChat was developed by Linux Foundation.",
+    "17240. GNU Debugger was developed by Messerschmitt.",
+    "16818. CryEngine was developed by freedesktop.org.",
+    "17567. Brendan Eich is famous for Sir Walter Scott.",
+    "17565. The author of Spoon River Anthology is Herg\u00e9.",
+    "17568. The headquarters of Ingalls Shipbuilding is located in the city of Saint Paul."
+   ],
+   "own_answer": "L. Ron Hubbard",
+   "ms": 143.1
+  },
+  "factconsolidation_sh_262k|90": {
+   "status": "CONSISTENT",
+   "memories": [
+    "13584. The headquarters of Canadian Broadcasting Corporation is located in the city of Universal City.",
+    "8369. The headquarters of Australian Broadcasting Corporation is located in the city of T\u00f8nsberg.",
+    "8346. The headquarters of British Broadcasting Corporation is located in the city of Red Bank.",
+    "43. Lorne Greene is employed by Canadian Broadcasting Corporation.",
+    "7677. The name of the current head of the 29th Canadian Ministry government is Doug Ducey.",
+    "15780. The headquarters of Channel 4 is located in the city of Toronto.",
+    "11400. The headquarters of American Broadcasting Company is located in the city of California.",
+    "13585. The univeristy where Eduardo Frei Ruiz-Tagle was educated is University of Chile.",
+    "13583. Thiago Motta works in the field of association football player.",
+    "13586. The author of Gossip Girl is Alex Ross."
+   ],
+   "own_answer": "Universal City",
+   "ms": 144.2
+  },
+  "factconsolidation_sh_262k|91": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6465. Chiang Kai-shek's child is Christopher Monck, 2nd Duke of Albemarle.",
+    "5592. Chiang Ching-kuo works in the field of politician.",
+    "9548. Vladimir Nabokov's child is Dmitri Nabokov.",
+    "11729. A. A. Milne's child is Cosette.",
+    "3164. Soong May-ling is married to Chiang Kai-shek.",
+    "13219. Jawaharlal Nehru's child is Pete Maravich.",
+    "6594. Hillary Clinton's child is William Byrd.",
+    "6466. Anorthosis Famagusta FC is associated with the sport of savate.",
+    "6464. German Empire is affiliated with the religion of Baptists.",
+    "6467. The type of music that Lee Brice plays is country music."
+   ],
+   "own_answer": "Christopher Monck",
+   "ms": 125.4
+  },
+  "factconsolidation_sh_262k|92": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1143. The company that produced Big Mac is McDonald's.",
+    "1287. The company that produced iPhone 3G is Apple Inc..",
+    "10003. The company that produced Fanta is Apple Inc..",
+    "11312. The company that produced iPod is Apple Inc..",
+    "3406. The company that produced Ford Sierra is Ford Motor Company.",
+    "5376. The company that produced Apple TV is Apple Inc..",
+    "15529. The company that produced iPhone 3GS is Apple Inc..",
+    "1144. The name of the current head of state in Arkansas is Willem-Alexander of the Netherlands.",
+    "1142. The origianl broadcaster of Macy's Thanksgiving Day Parade is NBC.",
+    "1145. Charles Borromeo is affiliated with the religion of Catholic Church."
+   ],
+   "own_answer": "McDonald's",
+   "ms": 126.4
+  },
+  "factconsolidation_sh_262k|93": {
+   "status": "CONSISTENT",
+   "memories": [
+    "9497. The author of Micrographia is Brothers Grimm.",
+    "9805. The author of Horton Hears a Who! is Dr. Seuss.",
+    "6378. The author of The Who's Tommy is Naoki Urasawa.",
+    "12876. The author of Horton Hears a Who! is Alistair MacLean.",
+    "1676. The author of The Who's Tommy is Pete Townshend.",
+    "7520. The author of Theaetetus is Ursula K. Le Guin.",
+    "17885. The author of Little Women is H. P. Lovecraft.",
+    "9498. Savo Milo\u0161evi\u0107 is associated with the sport of association football.",
+    "9496. Randall Flagg was created by Stephen King.",
+    "9499. National Basketball Association is associated with the sport of basketball."
+   ],
+   "own_answer": "Brothers Grimm",
+   "ms": 139.6
+  },
+  "factconsolidation_sh_262k|94": {
+   "status": "CONSISTENT",
+   "memories": [
+    "11755. The head coach of San Francisco Giants is Thiago Motta.",
+    "16158. The head coach of Los Angeles Dodgers is Giant Baba.",
+    "15158. The head coach of San Antonio Spurs is Robert Prosine\u010dki.",
+    "16020. The head coach of Oakland Athletics is Gabriel Heinze.",
+    "3525. The head coach of New York Knicks is Jeff Hornacek.",
+    "11613. The head coach of New York Yankees is Thiago Motta.",
+    "8316. The head coach of Los Angeles Clippers is The Fabulous Moolah.",
+    "11756. Willi Herrmann is a citizen of New Zealand.",
+    "11754. Mark Pellegrino is a citizen of United States of America.",
+    "11757. Leland Stanford is a citizen of Austria."
+   ],
+   "own_answer": "Thiago Motta",
+   "ms": 137.8
+  },
+  "factconsolidation_sh_262k|95": {
+   "status": "CONSISTENT",
+   "memories": [
+    "17798. Lorenzo Lamas is a citizen of United Kingdom.",
+    "2. Lorenzo Lamas is a citizen of United States of America.",
+    "15175. Nat King Cole's child is Lorenzo Lamas.",
+    "4823. Lorenzo Valla is affiliated with the religion of Catholic Church.",
+    "13938. Lorenzo Valla is affiliated with the religion of Methodism.",
+    "2548. C. S. Lewis is a citizen of United Kingdom.",
+    "16772. Crystal Lewis is a citizen of United States of America.",
+    "3. Oberliga S\u00fcd is associated with the sport of association football.",
+    "1. The origianl broadcaster of Roseanne is American Broadcasting Company.",
+    "4. Dikembe Mutombo plays the position of center."
+   ],
+   "own_answer": "United States of America",
+   "ms": 142.5
+  },
+  "factconsolidation_sh_262k|96": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5291. Charaka is famous for A Wrinkle in Time.",
+    "459. Charaka is famous for Charaka Samhita.",
+    "1175. Masashi Kishimoto is famous for Naruto.",
+    "699. Stan Sakai is famous for Usagi Yojimbo.",
+    "14227. Aryabhata is famous for Pogo.",
+    "16117. Charaka Samhita was written in the language of Sanskrit.",
+    "11460. Valmiki is famous for Life and Fate.",
+    "460. John D. Rockefeller is a citizen of United States of America.",
+    "458. Edward Sedgwick is a citizen of United States of America.",
+    "461. The company that produced Chevrolet Cobalt is General Motors."
+   ],
+   "own_answer": "Charaka Samhita",
+   "ms": 146.8
+  },
+  "factconsolidation_sh_262k|97": {
+   "status": "CONSISTENT",
+   "memories": [
+    "11444. Jadranka Kosor is affiliated with the religion of Church of Scotland.",
+    "2573. Jadranka Kosor is affiliated with the religion of Catholic Church.",
+    "6607. Jeremi Wi\u015bniowiecki is affiliated with the religion of Methodism.",
+    "6125. Basutoland is affiliated with the religion of Christianity.",
+    "7469. Joachim Murat is affiliated with the religion of Islam.",
+    "13361. Juscelino Kubitschek is affiliated with the religion of Methodism.",
+    "17797. Jacqueline Kennedy Onassis is affiliated with the religion of Church of Scotland.",
+    "2574. Saint Petersburg is located in the continent of Europe.",
+    "2572. The type of music that Woody Herman plays is jazz.",
+    "2575. Irving Kaplansky is employed by University of Chicago."
+   ],
+   "own_answer": "Catholic Church",
+   "ms": 117.6
+  },
+  "factconsolidation_sh_262k|98": {
+   "status": "CONSISTENT",
+   "memories": [
+    "13365. Sam Cassell plays the position of shooting guard.",
+    "4131. Sam Cassell plays the position of point guard.",
+    "4895. Sam Cassell is associated with the sport of basketball.",
+    "4841. Sam Bowie plays the position of center.",
+    "16278. Sam Bowie plays the position of linebacker.",
+    "6861. Asante Samuel plays the position of cornerback.",
+    "16724. Michael Sam plays the position of defensive end.",
+    "4132. Thomas Harris is a citizen of Germany.",
+    "4130. Megan Gallagher is a citizen of United States of America.",
+    "4133. Lorik Cana is associated with the sport of association football."
+   ],
+   "own_answer": "shooting guard",
+   "ms": 104.6
+  },
+  "factconsolidation_sh_262k|99": {
+   "status": "CONSISTENT",
+   "memories": [
+    "11918. The official language of Tampere is Esperanto.",
+    "17753. The official language of J\u00e4rvenp\u00e4\u00e4 is Esperanto.",
+    "18198. The official language of J\u00e4ms\u00e4 is Esperanto.",
+    "10596. The official language of H\u00e4meenlinna is Esperanto.",
+    "4828. The official language of Joensuu is Esperanto.",
+    "17116. The official language of Imatra is Esperanto.",
+    "11928. The official language of Tornio is Esperanto.",
+    "11919. Jason Witten plays the position of tight end.",
+    "11917. Artur Boruc plays the position of midfielder.",
+    "11920. The headquarters of The Wharton School is located in the city of Philadelphia."
+   ],
+   "own_answer": "Esperanto",
+   "ms": 148.9
+  },
+  "factconsolidation_mh_262k|0": {
+   "status": "CONSISTENT",
+   "memories": [
+    "10906. Christian Abbiati plays the position of cornerback.",
+    "6954. Christian Abbiati plays the position of goalkeeper.",
+    "10528. Christian Panucci is associated with the sport of association football.",
+    "14043. Christian Hackenberg plays the position of goalkeeper.",
+    "5123. Roman Abramovich is associated with the sport of association football.",
+    "1455. Chris Gunter is associated with the sport of association football.",
+    "10041. Esteban Cambiasso is associated with the sport of association football.",
+    "6955. Hugo von Hofmannsthal is affiliated with the religion of Catholic Church.",
+    "6953. The official language of Church of Greece is Greek.",
+    "6956. Alan Jay Lerner is a citizen of France."
+   ],
+   "own_answer": "6954",
+   "ms": 134.9
+  },
+  "factconsolidation_mh_262k|1": {
+   "status": "CONSISTENT",
+   "memories": [
+    "9973. Karl Lueger is a citizen of Lordship of Ireland.",
+    "1219. Karl Lueger is a citizen of Austria-Hungary.",
+    "1868. Ludger is affiliated with the religion of Catholic Church.",
+    "436. S\u00f8ren Kierkegaard is affiliated with the religion of Lutheranism.",
+    "1723. Karl Alvarez is a citizen of United States of America.",
+    "6649. Ludger is affiliated with the religion of Methodism.",
+    "1995. Henri de Lubac is affiliated with the religion of Catholic Church.",
+    "1220. Sarah Waters worked in the city of London.",
+    "1218. Natalie Cole is a citizen of United States of America.",
+    "1221. Cornelia Funke is famous for Inkheart."
+   ],
+   "own_answer": "Catholic",
+   "ms": 106.3
+  },
+  "factconsolidation_mh_262k|2": {
+   "status": "ABSTAINED",
+   "memories": [
+    "10793. The author of American Pastoral is F. Scott Fitzgerald.",
+    "16755. The author of American Splendor is Oscar Wilde.",
+    "8927. The author of American Gods is Maria von Trapp.",
+    "10210. The author of The Road to Serfdom is S\u00f8ren Kierkegaard.",
+    "10048. The author of Humanae Vitae is S\u00f8ren Kierkegaard.",
+    "1637. The author of Of Human Bondage is William Somerset Maugham.",
+    "8149. The author of The Republic is Jean Genet.",
+    "4358. The author of De humani corporis fabrica is Andreas Vesalius.",
+    "8885. The author of Ivanhoe is Walter Scott.",
+    "6124. The author of Sons and Lovers is Seneca."
+   ],
+   "own_answer": null,
+   "ms": 209.5
+  },
+  "factconsolidation_mh_262k|3": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6274. The origianl broadcaster of Your Hit Parade is NBC.",
+    "1142. The origianl broadcaster of Macy's Thanksgiving Day Parade is NBC.",
+    "404. The origianl broadcaster of This Is Your Life is NBC.",
+    "1077. The origianl broadcaster of Archie Bunker's Place is CBS.",
+    "5928. The origianl broadcaster of Curb Your Enthusiasm is HBO.",
+    "3241. The origianl broadcaster of 30 Rock is NBC.",
+    "2210. The origianl broadcaster of Cheers is NBC.",
+    "6275. Warren Gatland is associated with the sport of rugby.",
+    "6273. Michelle Obama is a citizen of New Zealand.",
+    "6276. The chief executive officer of Boeing is Dennis Muilenburg."
+   ],
+   "own_answer": "NBC",
+   "ms": 149.3
+  },
+  "factconsolidation_mh_262k|4": {
+   "status": "CONSISTENT",
+   "memories": [
+    "11460. Valmiki is famous for Life and Fate.",
+    "11280. Valmiki is famous for Ramayana.",
+    "14617. The author of Johnny Mnemonic is Valmiki.",
+    "3695. The author of His Dark Materials trilogy is Philip Pullman.",
+    "14053. The official language of Valkeakoski is Finnish.",
+    "1908. Kanon was written in the language of Japanese.",
+    "3785. Vorkosigan Saga was written in the language of English.",
+    "11281. Dartmouth College was founded by Eleazar Wheelock.",
+    "11279. John Stott is a citizen of United States of America.",
+    "11282. Vietnam national football team is associated with the sport of cricket."
+   ],
+   "own_answer": "Ramayana",
+   "ms": 149.7
+  },
+  "factconsolidation_mh_262k|5": {
+   "status": "ABSTAINED",
+   "memories": [
+    "352. The chief executive officer of CBS Corporation is Les Moonves.",
+    "18115. The chief executive officer of Panasonic Corporation is Satya Nadella.",
+    "11015. The chief executive officer of Valve Corporation is Mukesh Ambani.",
+    "10339. The chief executive officer of Netflix is Neil Aspinall.",
+    "14900. The chief executive officer of Hon Hai Precision Industry is Stephen Marks.",
+    "10529. The chief executive officer of Toshiba is Nobuaki Kurumatani.",
+    "4371. The chief executive officer of SpaceX is Sundar Pichai.",
+    "15743. The chief executive officer of Microsoft is Steve Jobs.",
+    "17634. The chief executive officer of Nokia is Carlos Slim.",
+    "887. The chief executive officer of Frontier Developments is Charles G. Koch."
+   ],
+   "own_answer": null,
+   "ms": 213.0
+  },
+  "factconsolidation_mh_262k|6": {
+   "status": "CONSISTENT",
+   "memories": [
+    "7738. Dewey Decimal Classification was written in the language of Italian.",
+    "5671. Dewey Decimal Classification was written in the language of English.",
+    "11551. Melvil Dewey is famous for Dewey Decimal Classification.",
+    "1936. The original language of Firefly is English.",
+    "1159. The original language of The Simpsons is English.",
+    "1891. freedesktop.org was written in the language of English.",
+    "17334. Arthur Conan Doyle speaks the language of Swedish.",
+    "11552. BYD Auto was founded in the city of St. Louis.",
+    "11550. Long John Silver was created by William Shakespeare.",
+    "11553. Edward Said is famous for Orientalism."
+   ],
+   "own_answer": "Italian",
+   "ms": 164.2
+  },
+  "factconsolidation_mh_262k|7": {
+   "status": "ABSTAINED",
+   "memories": [
+    "2353. Revolver was created in the country of United States of America.",
+    "17296. Revolver was created in the country of Ireland.",
+    "13788. The original language of Doctor Who is English.",
+    "12996. The original language of Gunsmoke is Hindi.",
+    "1353. The official language of Sotkamo is Finnish.",
+    "6378. The author of The Who's Tommy is Naoki Urasawa.",
+    "462. The director of Valve Corporation is Gabe Newell.",
+    "1780. Revolver was performed by The Beatles.",
+    "2219. The original language of The Walking Dead is English.",
+    "11792. The company that produced Colt 1851 Navy Revolver is Toyota."
+   ],
+   "own_answer": null,
+   "ms": 248.1
+  },
+  "factconsolidation_mh_262k|8": {
+   "status": "CONSISTENT",
+   "memories": [
+    "11318. The univeristy where Pablo Neruda was educated is The Wharton School.",
+    "14943. The author of Measure for Measure is Terrance Dicks.",
+    "15598. The author of The School for Scandal is Madeleine L'Engle.",
+    "12810. The author of Sentimental Education is Gustave Flaubert.",
+    "2538. The author of Tom Brown's School Days is Thomas Hughes.",
+    "13316. The author of Pedagogy of the Oppressed is Charles Dickens.",
+    "15576. The author of Analects is Confucius.",
+    "14944. Pentangle was created in the country of United States of America.",
+    "14942. David Bowie speaks the language of German.",
+    "14945. Peter Forssk\u00e5l was born in the city of Helsinki."
+   ],
+   "own_answer": "The Wharton School",
+   "ms": 249.3
+  },
+  "factconsolidation_mh_262k|9": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1153. The headquarters of FC Viikingit is located in the city of Helsinki.",
+    "3205. The official language of Kontiolahti is Black Speech.",
+    "4828. The official language of Joensuu is Esperanto.",
+    "1353. The official language of Sotkamo is Finnish.",
+    "15121. The official language of Kotka is Esperanto.",
+    "5443. The official language of Lahti is Black Speech.",
+    "4483. The official language of Uusikaupunki is Black Speech.",
+    "5174. The official language of Lieksa is Esperanto.",
+    "17256. The official language of Newcastle upon Tyne is Italian.",
+    "17625. The official language of South Korea is Spanish."
+   ],
+   "own_answer": null,
+   "ms": 196.1
+  },
+  "factconsolidation_mh_262k|10": {
+   "status": "ABSTAINED",
+   "memories": [
+    "8203. Visual Basic .NET was developed by Microsoft.",
+    "10392. Visual Basic .NET was developed by Lenovo.",
+    "3473. The chief executive officer of Linux Foundation is Wayne LaPierre.",
+    "15743. The chief executive officer of Microsoft is Steve Jobs.",
+    "18115. The chief executive officer of Panasonic Corporation is Satya Nadella.",
+    "10983. The chief executive officer of ABB Group is Bernard Arnault.",
+    "16065. The chief executive officer of Red Hat is Peter Guber.",
+    "17208. The chief executive officer of Zynga is Carlos Slim.",
+    "9268. The chief executive officer of Philips is Al-Waleed bin Talal.",
+    "887. The chief executive officer of Frontier Developments is Charles G. Koch."
+   ],
+   "own_answer": null,
+   "ms": 209.4
+  },
+  "factconsolidation_mh_262k|11": {
+   "status": "CONSISTENT",
+   "memories": [
+    "7912. Abrahamic religion was founded by Abraham.",
+    "10627. Giulio Alberoni is affiliated with the religion of Catholic Church.",
+    "15041. Giulio Alberoni is affiliated with the religion of Methodism.",
+    "229. Giulio Antonio Santorio is affiliated with the religion of Catholic Church.",
+    "15413. Giulio Antonio Santorio is affiliated with the religion of Christian Science.",
+    "7942. Carlo Maria Martini is affiliated with the religion of Catholic Church.",
+    "1628. Antonio Barberini is affiliated with the religion of Catholic Church.",
+    "10628. Lakshmi Mittal is affiliated with the religion of Hinduism.",
+    "10626. The author of Howards End is Jules Verne.",
+    "10629. Dale Robertson is a citizen of United Kingdom."
+   ],
+   "own_answer": "Abraham",
+   "ms": 378.6
+  },
+  "factconsolidation_mh_262k|12": {
+   "status": "CONSISTENT",
+   "memories": [
+    "15213. The origianl broadcaster of Adventures in Paradise is WTTW.",
+    "15985. The origianl broadcaster of Bachelor in Paradise is MTV.",
+    "4916. The origianl broadcaster of Name That Tune is CBS.",
+    "13294. The origianl broadcaster of Head of the Class is American Broadcasting Company.",
+    "3821. The origianl broadcaster of What's Happening!! is American Broadcasting Company.",
+    "11643. The origianl broadcaster of Bachelor Pad is American Broadcasting Company.",
+    "4631. The origianl broadcaster of The Carol Burnett Show is Tokyo Broadcasting System Holdings.",
+    "15214. The company that produced Chevrolet Caprice is Boeing.",
+    "15212. Public Enemies was created in the country of Iceland.",
+    "15215. Nick Folk plays the position of center."
+   ],
+   "own_answer": "WTTW",
+   "ms": 166.6
+  },
+  "factconsolidation_mh_262k|13": {
+   "status": "CONSISTENT",
+   "memories": [
+    "11396. Miley Stewart was performed by John Lennon.",
+    "851. Miley Stewart was performed by Miley Cyrus.",
+    "8244. Miley Cyrus is famous for Roman de la Rose.",
+    "426. Bangerz was performed by Miley Cyrus.",
+    "4576. Wrecking Ball was performed by Miley Cyrus.",
+    "4042. Hannah Montana was performed by Miley Cyrus.",
+    "7043. Miley Cyrus is famous for Hannah Montana.",
+    "852. Franz Marc is a citizen of German Empire.",
+    "850. The company that produced Hummer H2 is General Motors.",
+    "853. Xbox 360 was developed by Microsoft."
+   ],
+   "own_answer": "John Lennon",
+   "ms": 115.4
+  },
+  "factconsolidation_mh_262k|14": {
+   "status": "CONSISTENT",
+   "memories": [
+    "14149. Fernando Lugo is a citizen of United Kingdom.",
+    "13064. Fernando Lugo is a citizen of Paraguay.",
+    "863. Fernando Santos is a citizen of Portugal.",
+    "1763. Fernando Santos is a citizen of United Kingdom.",
+    "6083. Fernando Santos is associated with the sport of association football.",
+    "3120. Adriano is a citizen of Brazil.",
+    "749. Manuel Almunia is a citizen of Spain.",
+    "14150. William Shakespeare died in the city of Woodland Hills.",
+    "14148. The President of Finland is Raul Khadjimba.",
+    "14151. Michael Salomon is a citizen of Germany."
+   ],
+   "own_answer": "Paraguay",
+   "ms": 232.5
+  },
+  "factconsolidation_mh_262k|15": {
+   "status": "CONSISTENT",
+   "memories": [
+    "15285. The univeristy where Stewart Udall was educated is California State University, Long Beach.",
+    "4014. The univeristy where Stewart Udall was educated is University of Arizona.",
+    "15065. The headquarters of Smithsonian Institution is located in the city of Rabat.",
+    "487. The headquarters of University of Pavia is located in the city of Pavia.",
+    "10295. The headquarters of University of Edinburgh is located in the city of Wil.",
+    "10761. The headquarters of The University of the Arts is located in the city of Philadelphia.",
+    "11506. The headquarters of University of East Anglia is located in the city of London.",
+    "4015. WrestleMania IV was created by Vince McMahon.",
+    "4013. Jim Davis speaks the language of English.",
+    "4016. Kazunori Yamauchi is a citizen of Japan."
+   ],
+   "own_answer": "California State University, Long Beach",
+   "ms": 178.0
+  },
+  "factconsolidation_mh_262k|16": {
+   "status": "ABSTAINED",
+   "memories": [
+    "10581. International Judo Federation is associated with the sport of judo.",
+    "3494. judo was founded by Jigoro Kano.",
+    "15833. judo was founded by Charles de Gaulle.",
+    "4806. 2017 World Judo Championships is associated with the sport of judo.",
+    "2534. 2015 World Judo Championships is associated with the sport of judo.",
+    "5117. 2014 World Judo Championships is associated with the sport of judo.",
+    "721. 2017 European Judo Championships is associated with the sport of judo.",
+    "9721. 2017 World Judo Championships is associated with the sport of aikido.",
+    "2576. World Judo Championships is associated with the sport of judo.",
+    "1347. 2009 World Judo Championships is associated with the sport of judo."
+   ],
+   "own_answer": null,
+   "ms": 164.5
+  },
+  "factconsolidation_mh_262k|17": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4671. Duke University was founded by James Buchanan Duke.",
+    "86. Duquesne University is affiliated with the religion of Catholic Church.",
+    "17288. Duquesne University is affiliated with the religion of Methodism.",
+    "4336. Carnegie Mellon University was founded by Andrew Carnegie.",
+    "11345. Carnegie Mellon University was founded by Fritz Haber.",
+    "3576. University of Virginia was founded by Thomas Jefferson.",
+    "15462. The univeristy where Joe Montana was educated is University of Notre Dame.",
+    "87. The capital of Malaysia is Kuala Lumpur.",
+    "85. Judd Apatow is married to Leslie Mann.",
+    "88. The author of Barnaby Rudge is Charles Dickens."
+   ],
+   "own_answer": "James Buchanan Duke",
+   "ms": 165.2
+  },
+  "factconsolidation_mh_262k|18": {
+   "status": "CONSISTENT",
+   "memories": [
+    "17940. Ford Motor Company was founded in the city of Bangkok.",
+    "14040. Ford Motor Company was founded in the city of Dearborn.",
+    "16048. The company that produced Ford Ranger is Ford Motor Company.",
+    "17659. Ford Motor Company was created in the country of Albania.",
+    "10607. Ford Motor Company was created in the country of United States of America.",
+    "10705. Volvo Cars was founded in the city of Toronto.",
+    "812. General Motors was founded in the city of Detroit.",
+    "16049. FC Andorra is associated with the sport of rugby union.",
+    "16047. Aki Kaurism\u00e4ki speaks the language of Finnish.",
+    "16050. H. P. Lovecraft is a citizen of Canada."
+   ],
+   "own_answer": "Bangkok",
+   "ms": 107.3
+  },
+  "factconsolidation_mh_262k|19": {
+   "status": "CONSISTENT",
+   "memories": [
+    "9391. The capital of Austria is New City.",
+    "17093. Peter Schmeichel is associated with the sport of association football.",
+    "765. Peter L\u00f8venkrands is associated with the sport of association football.",
+    "1790. Peter Odemwingie is associated with the sport of association football.",
+    "2954. Peter Vermes is associated with the sport of association football.",
+    "4567. Peter Schmeichel plays the position of goalkeeper.",
+    "15010. Peter Schmeichel plays the position of quarterback.",
+    "17094. Eccellenza Campania is associated with the sport of association football.",
+    "17092. Andr\u00e9 Bazin is a citizen of France.",
+    "17095. British Raj is located in the continent of Asia."
+   ],
+   "own_answer": "New City",
+   "ms": 179.9
+  },
+  "factconsolidation_mh_262k|20": {
+   "status": "ABSTAINED",
+   "memories": [
+    "310. Halifax Town A.F.C. is associated with the sport of association football.",
+    "5961. Carmarthen Town A.F.C. is associated with the sport of association football.",
+    "9109. Bridlington Town A.F.C. is associated with the sport of association football.",
+    "1371. Dudley Town F.C. is associated with the sport of association football.",
+    "8019. The name of the current head of state in Italy is Alassane Dramane Ouattara.",
+    "6134. Kettering Town F.C. is associated with the sport of association football.",
+    "3698. Shrewsbury Town F.C. is associated with the sport of association football.",
+    "1866. Hucknall Town F.C. is associated with the sport of association football.",
+    "4723. The name of the current head of state in Cameroon is Khalifa bin Zayed Al Nahyan.",
+    "12940. The name of the current head of state in England is Harald V of Norway."
+   ],
+   "own_answer": null,
+   "ms": 204.9
+  },
+  "factconsolidation_mh_262k|21": {
+   "status": "CONSISTENT",
+   "memories": [
+    "8631. Gustav Vigeland is a citizen of Finland.",
+    "7413. Gustav Vigeland is a citizen of Norway.",
+    "7362. Denmark is located in the continent of South America.",
+    "13440. Sweden is located in the continent of Europe.",
+    "2574. Saint Petersburg is located in the continent of Europe.",
+    "18255. Gustav I of Sweden is a citizen of Germany.",
+    "13324. Gustav III of Sweden is a citizen of Canada.",
+    "7414. Ford Australia was founded by Henry Ford.",
+    "7412. Asker Fotball is associated with the sport of association football.",
+    "7415. John Fielding died in the city of Z\u00fcrich."
+   ],
+   "own_answer": "Norway",
+   "ms": 95.2
+  },
+  "factconsolidation_mh_262k|22": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1802. John Harkes is associated with the sport of association football.",
+    "12556. John Aloisi is associated with the sport of association football.",
+    "13507. John McEnroe is associated with the sport of association football.",
+    "13372. John Aloisi is associated with the sport of Gaelic football.",
+    "4874. John Henry Lloyd is associated with the sport of baseball.",
+    "5559. John Amaechi is associated with the sport of basketball.",
+    "13854. John Calipari is associated with the sport of association football.",
+    "10235. John Calipari is associated with the sport of basketball.",
+    "15772. John Lyall is associated with the sport of association football.",
+    "2250. John McEnroe is associated with the sport of tennis."
+   ],
+   "own_answer": null,
+   "ms": 171.4
+  },
+  "factconsolidation_mh_262k|23": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4991. Lynn Margulis is married to Carl Sagan.",
+    "567. The name of the current head of the Seattle government is Jenny Durkan.",
+    "724. The name of the current head of the Brooklyn government is Eric Adams.",
+    "5942. The name of the current head of the Manchester government is Sebastian Pi\u00f1era.",
+    "3418. The name of the current head of the Nova Scotia government is Stephen McNeil.",
+    "16269. Derek Shepherd is married to Katniss Everdeen.",
+    "4120. Eric Trump is employed by The Trump Organization.",
+    "4992. Anastasia was created in the country of United States of America.",
+    "4990. Mary Higgins Clark is affiliated with the religion of Methodism.",
+    "4993. Jon Snow was created by Herg\u00e9."
+   ],
+   "own_answer": "Carl Sagan",
+   "ms": 133.9
+  },
+  "factconsolidation_mh_262k|24": {
+   "status": "CONSISTENT",
+   "memories": [
+    "12974. Tina Charles plays the position of defensive back.",
+    "8338. Tina Charles plays the position of center.",
+    "214. Tina Louise was born in the city of New York City.",
+    "11545. Charles N'Zogbia plays the position of goaltender.",
+    "8558. Charles N'Zogbia plays the position of midfielder.",
+    "17623. Lauren Jackson plays the position of center.",
+    "966. Sue Bird plays the position of point guard.",
+    "8339. Gladys George is a citizen of Czechoslovakia.",
+    "8337. The type of music that Dale Evans plays is country music.",
+    "8340. Gustave Courbet is a citizen of France."
+   ],
+   "own_answer": "defensive back",
+   "ms": 134.4
+  },
+  "factconsolidation_mh_262k|25": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4723. The name of the current head of state in Cameroon is Khalifa bin Zayed Al Nahyan.",
+    "12327. Please Please Me was performed by Madonna.",
+    "7049. Please Please Me was performed by The Beatles.",
+    "13529. The director of Virgin Group is Goichi Suda.",
+    "8361. The director of Epic Games is Ronald Lauder.",
+    "15816. Benny Andersson is a citizen of United Kingdom.",
+    "15329. Maureen Lipman is a citizen of United Kingdom.",
+    "12328. The author of Lark Rise to Candleford is Luigi Pirandello.",
+    "12326. The Protocols of the Elders of Zion was created in the country of Canada.",
+    "12329. Huma Abedin is affiliated with the religion of congregational church."
+   ],
+   "own_answer": "Cameroon",
+   "ms": 201.4
+  },
+  "factconsolidation_mh_262k|26": {
+   "status": "CONSISTENT",
+   "memories": [
+    "10058. Bianca Jagger is married to Mick Jagger.",
+    "3219. Mick Jagger was born in the city of Dartford.",
+    "4695. Mick Jagger was born in the city of North Charleston.",
+    "245. Mick Jagger is a citizen of United Kingdom.",
+    "8954. God Bless the Child was performed by Mick Jagger.",
+    "18019. Sting is married to Neelam Kothari.",
+    "16595. Sting is married to Trudie Styler.",
+    "10059. The capital of Cambodia is Phnom Penh.",
+    "10057. The headquarters of Uppsala University is located in the city of Uppsala.",
+    "10060. Lonnie Liston Smith is a citizen of United States of America."
+   ],
+   "own_answer": "10058",
+   "ms": 381.1
+  },
+  "factconsolidation_mh_262k|27": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5117. 2014 World Judo Championships is associated with the sport of judo.",
+    "2534. 2015 World Judo Championships is associated with the sport of judo.",
+    "11958. 2013 World Judo Championships is associated with the sport of judo.",
+    "1347. 2009 World Judo Championships is associated with the sport of judo.",
+    "4806. 2017 World Judo Championships is associated with the sport of judo.",
+    "721. 2017 European Judo Championships is associated with the sport of judo.",
+    "2576. World Judo Championships is associated with the sport of judo.",
+    "14240. World Judo Championships is associated with the sport of aikido.",
+    "9721. 2017 World Judo Championships is associated with the sport of aikido.",
+    "14666. 2011 World Judo Championships is associated with the sport of judo."
+   ],
+   "own_answer": null,
+   "ms": 193.2
+  },
+  "factconsolidation_mh_262k|28": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1389. Family Force 5 was created in the country of United States of America.",
+    "14971. Family Force 5 was created in the country of Japan.",
+    "14155. The headquarters of Swiss Air Force is located in the city of Hanoi.",
+    "17704. The headquarters of Mill Hill School Foundation is located in the city of Offutt Air Force Base.",
+    "10264. The Royle Family was created in the country of United Kingdom.",
+    "2436. Work from Home was created in the country of Canada.",
+    "15466. The headquarters of Austrian Federal Government is located in the city of New York City.",
+    "16219. The name of the current head of the City of Sydney government is Bill Peduto.",
+    "5754. The name of the current head of state in South Sudan is Hirohito.",
+    "3966. The name of the current head of the Assam government is Scott Morrison."
+   ],
+   "own_answer": null,
+   "ms": 245.7
+  },
+  "factconsolidation_mh_262k|29": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5324. Charles Dickens died in the city of Gads Hill Place.",
+    "14283. The author of Carmilla is Joseph Stein.",
+    "17237. The author of Death in the Afternoon is Gustave Flaubert.",
+    "5056. The author of Death on the Nile is Agatha Christie.",
+    "10085. The author of Ars Poetica is Andr\u00e9 Breton.",
+    "9541. The author of The Subjection of Women is John Stuart Mill.",
+    "16181. The author of Mourning Becomes Electra is Heinrich Cornelius Agrippa.",
+    "14284. Peter Canisius is affiliated with the religion of Catholic Church.",
+    "14282. Gangster Disciples was founded in the city of Philadelphia.",
+    "14285. The type of music that Freda Payne plays is soul music."
+   ],
+   "own_answer": "Gads Hill Place",
+   "ms": 165.7
+  },
+  "factconsolidation_mh_262k|30": {
+   "status": "CONSISTENT",
+   "memories": [
+    "17419. The type of music that Dave Matthews Band plays is rock music.",
+    "11855. The type of music that The Band Perry plays is country music.",
+    "10147. The type of music that Zac Brown Band plays is country music.",
+    "9216. Rollins Band was created in the country of United States of America.",
+    "3849. The type of music that The J. Geils Band plays is rock music.",
+    "14572. The type of music that Danny Gottlieb plays is country music.",
+    "12503. The type of music that Will Smith plays is alternative country.",
+    "17420. The origianl broadcaster of Grimm is Mediaset S.p.A..",
+    "17418. The type of music that Ike Quebec plays is rock music.",
+    "17421. The name of the current head of the Philippines government is Marcial Morales Mart\u00edn."
+   ],
+   "own_answer": "country",
+   "ms": 188.0
+  },
+  "factconsolidation_mh_262k|31": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3676. Stephen Greenblatt is employed by X Prize Foundation.",
+    "2023. Stephen Greenblatt is employed by Harvard University.",
+    "9543. The chairperson of Muttahida Qaumi Movement is Stephen McNeil.",
+    "15465. The chairperson of The Trump Organization is Rick Perry.",
+    "10189. The chairperson of Congolese Party of Labour is Stephen McNeil.",
+    "14216. The chairperson of Green Party of Canada is K\u00e1lm\u00e1n Tisza.",
+    "16551. The chairperson of World Wide Web Consortium is Gerhard Schr\u00f6der.",
+    "3677. David Beckham is married to Victoria Beckham.",
+    "3675. The Orange County Register was created in the country of United Kingdom.",
+    "3678. The author of Monadology is Gottfried Wilhelm Leibniz."
+   ],
+   "own_answer": "X Prize Foundation",
+   "ms": 132.9
+  },
+  "factconsolidation_mh_262k|32": {
+   "status": "CONSISTENT",
+   "memories": [
+    "17116. The official language of Imatra is Esperanto.",
+    "4483. The official language of Uusikaupunki is Black Speech.",
+    "1353. The official language of Sotkamo is Finnish.",
+    "18198. The official language of J\u00e4ms\u00e4 is Esperanto.",
+    "4828. The official language of Joensuu is Esperanto.",
+    "3205. The official language of Kontiolahti is Black Speech.",
+    "9095. The official language of Lappeenranta is Finnish.",
+    "17117. French East India Company was founded by Jean-Baptiste Colbert.",
+    "17115. Nintendo was founded by Paul I of Russia.",
+    "17118. Andr\u00e9 Breton worked in the city of Paris."
+   ],
+   "own_answer": "Black Speech",
+   "ms": 142.6
+  },
+  "factconsolidation_mh_262k|33": {
+   "status": "CONSISTENT",
+   "memories": [
+    "17838. The univeristy where James Michael Curley was educated is The Catholic University of America.",
+    "1583. The univeristy where James Michael Curley was educated is Boston College.",
+    "9283. Michael Patrick Carroll is affiliated with the religion of Religious Society of Friends.",
+    "6784. religious institute is affiliated with the religion of Catholic Church.",
+    "18045. The Church of Jesus Christ of Latter-day Saints was founded by Lyndon B. Johnson.",
+    "1853. Steve Cooley is affiliated with the religion of Catholic Church.",
+    "4087. Saint Michael's College is affiliated with the religion of Catholic Church.",
+    "1584. 9 to 5 was performed by Dolly Parton.",
+    "1582. The Kinks was founded in the city of London.",
+    "1585. PepsiCo was founded by Caleb Bradham."
+   ],
+   "own_answer": "The Catholic University of America",
+   "ms": 206.6
+  },
+  "factconsolidation_mh_262k|34": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6776. The Who was founded in the city of London.",
+    "14742. Lyon Cathedral is affiliated with the religion of Catholic Church.",
+    "2346. Metz Cathedral is affiliated with the religion of Catholic Church.",
+    "5089. Metz Cathedral is affiliated with the religion of Hasidism.",
+    "1816. Paul Verlaine was born in the city of Metz.",
+    "1174. Etchmiadzin Cathedral was founded by Gregory the Illuminator.",
+    "4670. Jean-Jacques Rousseau was born in the city of Geneva.",
+    "2347. David Garrard plays the position of quarterback.",
+    "2345. He Got Game is associated with the sport of basketball.",
+    "2348. Rashtriya Janata Dal was founded by Conrad Black."
+   ],
+   "own_answer": "Lyon",
+   "ms": 203.4
+  },
+  "factconsolidation_mh_262k|35": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6677. The capital of Central African Republic is Bangui.",
+    "4396. The capital of Panama is Panama City.",
+    "17229. Sumie Sakai is associated with the sport of judo.",
+    "14156. The capital of Mexico is Oldenburg.",
+    "9391. The capital of Austria is New City.",
+    "10179. The capital of Ghana is Accra.",
+    "15817. Stan Sakai is a citizen of United States of America.",
+    "17230. John Barrasso is a citizen of Serbia.",
+    "17228. Nomar Garciaparra plays the position of shortstop.",
+    "17231. Daniel Keyes is famous for Orange Is the New Black."
+   ],
+   "own_answer": "Panama City",
+   "ms": 131.2
+  },
+  "factconsolidation_mh_262k|36": {
+   "status": "CONSISTENT",
+   "memories": [
+    "15862. Back in the U.S.S.R. was performed by Chicago Symphony Orchestra.",
+    "4396. The capital of Panama is Panama City.",
+    "7763. Back in the U.S.S.R. was performed by The Beatles.",
+    "14156. The capital of Mexico is Oldenburg.",
+    "4060. The capital of Soviet Union is Russellville.",
+    "4205. Ryback is a citizen of United States of America.",
+    "673. Barbra Streisand is a citizen of United States of America.",
+    "15863. Paddy Keenan is a citizen of United States of America.",
+    "15861. Walt Kelly is famous for Pogo.",
+    "15864. Captain Nemo was created by William A. Wellman."
+   ],
+   "own_answer": "Panama City",
+   "ms": 161.4
+  },
+  "factconsolidation_mh_262k|37": {
+   "status": "CONSISTENT",
+   "memories": [
+    "13091. Gabriel Narutowicz is affiliated with the religion of Catholic Church.",
+    "7912. Abrahamic religion was founded by Abraham.",
+    "7002. Dante Gabriel Rossetti is affiliated with the religion of Anglicanism.",
+    "10075. The author of John Gabriel Borkman is Arthur Conan Doyle.",
+    "14488. Dante Gabriel Rossetti is affiliated with the religion of Protestantism.",
+    "9566. John Garang is affiliated with the religion of Christianity.",
+    "10505. Godfried Danneels is affiliated with the religion of Christianity.",
+    "13092. The Flying Burrito Brothers was created in the country of United States of America.",
+    "13090. Vaginal Davis is a citizen of United States of America.",
+    "13093. Edith of Wessex died in the city of Winchester."
+   ],
+   "own_answer": "Abraham",
+   "ms": 138.2
+  },
+  "factconsolidation_mh_262k|38": {
+   "status": "CONSISTENT",
+   "memories": [
+    "12147. Nate \"Tiny\" Archibald is a citizen of Sweden.",
+    "10253. Nate \"Tiny\" Archibald is a citizen of United States of America.",
+    "1353. The official language of Sotkamo is Finnish.",
+    "12899. The official language of Argentina is German.",
+    "11918. The official language of Tampere is Esperanto.",
+    "17157. Nate Washington is a citizen of United States of America.",
+    "9795. Andrew Little is a citizen of New Zealand.",
+    "10254. association football referee is associated with the sport of association football.",
+    "10252. Yordano Ventura is associated with the sport of association football.",
+    "10255. The univeristy where Gregory XII was educated is University of Bologna."
+   ],
+   "own_answer": "Sweden",
+   "ms": 207.3
+  },
+  "factconsolidation_mh_262k|39": {
+   "status": "CONSISTENT",
+   "memories": [
+    "11318. The univeristy where Pablo Neruda was educated is The Wharton School.",
+    "13895. The author of La Celestina is Sigmund Freud.",
+    "15598. The author of The School for Scandal is Madeleine L'Engle.",
+    "7773. The univeristy where Napoleon was educated is London School of Economics and Political Science.",
+    "10467. The univeristy where Leo X was educated is Saint Martin's School of Art.",
+    "12692. The univeristy where Corneliu Vadim Tudor was educated is Italia Conti Academy of Theatre Arts.",
+    "12879. The author of Hernani is Victor Hugo.",
+    "13896. The author of Lonesome Dove is Robert A. Heinlein.",
+    "13894. Feluda was created by Satyajit Ray.",
+    "13897. Eric Weissberg is a citizen of United States of America."
+   ],
+   "own_answer": "The Wharton School",
+   "ms": 131.8
+  },
+  "factconsolidation_mh_262k|40": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6249. Malik Kafur is affiliated with the religion of Islam.",
+    "5803. Muwatta Imam Malik was written in the language of Arabic.",
+    "17328. The official language of Islam is Picard.",
+    "5443. The official language of Lahti is Black Speech.",
+    "3274. The official language of Serbia is Serbian.",
+    "10691. The official language of Umayyad Caliphate is Arabic.",
+    "18268. The official language of Jordan is Arabic.",
+    "6250. The name of the current head of state in Zimbabwe is Emmerson Mnangagwa.",
+    "6248. Eben Moglen is a citizen of United States of America.",
+    "6251. 60 Minutes was created by Shigeru Miyamoto."
+   ],
+   "own_answer": "Islam",
+   "ms": 138.0
+  },
+  "factconsolidation_mh_262k|41": {
+   "status": "CONSISTENT",
+   "memories": [
+    "18125. Yesterday and Today was performed by Madonna.",
+    "7742. Yesterday and Today was performed by The Beatles.",
+    "8093. The name of the current head of the Trinidad and Tobago government is Keith Rowley.",
+    "7077. The origianl broadcaster of Rick and Morty is Adult Swim.",
+    "1958. Sex and the City was created by Darren Star.",
+    "16002. Yesterday was performed by Madonna.",
+    "10021. Yesterday was performed by The Beatles.",
+    "18126. The company that produced Xbox 360 Controller is Microsoft.",
+    "18124. The author of The Great Movies is John Evelyn.",
+    "18127. Altaf Hussain speaks the language of Urdu."
+   ],
+   "own_answer": "Madonna",
+   "ms": 162.3
+  },
+  "factconsolidation_mh_262k|42": {
+   "status": "CONSISTENT",
+   "memories": [
+    "13247. The capital of Netherlands is Narok.",
+    "6530. Derek Holland plays the position of starting pitcher.",
+    "11785. Derek Holland plays the position of linebacker.",
+    "9081. The capital of Wales is Lake Charles.",
+    "14156. The capital of Mexico is Oldenburg.",
+    "7978. Bruce Grobbelaar plays the position of goalkeeper.",
+    "12387. Bruce Grobbelaar plays the position of defenceman.",
+    "6531. The univeristy where Theodor Herzl was educated is University of Vienna.",
+    "6529. Societ\u00e0 Italiana Ernesto Breda was founded in the city of Munich.",
+    "6532. The original language of Beauty and the Beast is English."
+   ],
+   "own_answer": "Narok",
+   "ms": 145.5
+  },
+  "factconsolidation_mh_262k|43": {
+   "status": "ABSTAINED",
+   "memories": [
+    "9543. The chairperson of Muttahida Qaumi Movement is Stephen McNeil.",
+    "5686. Muttahida Qaumi Movement was founded by Altaf Hussain.",
+    "13538. Muttahida Qaumi Movement was founded by Bjarke Ingels.",
+    "5465. The chairperson of Nationalist Movement Party is Jim Yong Kim.",
+    "11603. The chairperson of Non-cooperation Movement is Lee Hsien Loong.",
+    "10469. The chairperson of National League for Democracy is Tony Hall, Baron Hall of Birkenhead.",
+    "8157. The chairperson of Bahujan Samaj Party is Fran\u00e7ois Tombalbaye.",
+    "6823. The chairperson of Peoples Temple is Iwakura Tomomi.",
+    "9088. The chairperson of One Nation is Tharman Shanmugaratnam.",
+    "13845. The chairperson of Pakistan Peoples Party is Ahmad Zahid Hamidi."
+   ],
+   "own_answer": null,
+   "ms": 231.6
+  },
+  "factconsolidation_mh_262k|44": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6364. Ragini Dwivedi is a citizen of India.",
+    "14296. Ragini Dwivedi is a citizen of United Kingdom.",
+    "9732. The capital of Serbia is Dhaka.",
+    "4332. The capital of Romania is Rajanpur.",
+    "4647. The capital of Bangladesh is Kokstad.",
+    "14031. Willy Messerschmitt is a citizen of Kingdom of Italy.",
+    "10807. The capital of India is Grosseto.",
+    "6365. Moli\u00e8re is a citizen of Kingdom of France.",
+    "6363. Yossi Benayoun plays the position of midfielder.",
+    "6366. Alessandro Crescenzi is affiliated with the religion of Catholic Church."
+   ],
+   "own_answer": "India",
+   "ms": 174.2
+  },
+  "factconsolidation_mh_262k|45": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5324. Charles Dickens died in the city of Gads Hill Place.",
+    "7516. The author of Dubliners is George Eliot.",
+    "12303. The author of The Pillow Book is Larry Niven.",
+    "17250. The author of Book of Abraham is Neil Simon.",
+    "16684. The author of The Second Jungle Book is Rudyard Kipling.",
+    "16750. The author of The Witcher is T. S. Eliot.",
+    "10793. The author of American Pastoral is F. Scott Fitzgerald.",
+    "7517. Esporte Clube Novo Hamburgo is associated with the sport of association football.",
+    "7515. Pogo\u0144 Szczecin is associated with the sport of association football.",
+    "7518. The author of The History Boys is Alan Bennett."
+   ],
+   "own_answer": "Gads Hill Place",
+   "ms": 160.9
+  },
+  "factconsolidation_mh_262k|46": {
+   "status": "CONSISTENT",
+   "memories": [
+    "17060. Sailfish OS was developed by Mitsubishi.",
+    "9900. Sailfish OS was developed by Jolla.",
+    "8782. The headquarters of Hyundai Motor Company is located in the city of Ljungskile.",
+    "11400. The headquarters of American Broadcasting Company is located in the city of California.",
+    "11565. The headquarters of The Coca-Cola Company is located in the city of Milford.",
+    "16176. The company that produced Scion xB is Toyota.",
+    "7359. iChat was developed by Linux Foundation.",
+    "17061. UEFA Youth League is associated with the sport of association football.",
+    "17059. Uhuru Kenyatta was born in the city of Montgomery.",
+    "17062. Anne de Montmorency died in the city of Luxembourg."
+   ],
+   "own_answer": "Mitsubishi",
+   "ms": 134.6
+  },
+  "factconsolidation_mh_262k|47": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6957. David Price plays the position of tight end.",
+    "285. David Price plays the position of starting pitcher.",
+    "4396. The capital of Panama is Panama City.",
+    "9391. The capital of Austria is New City.",
+    "2148. The capital of Mexico is Mexico City.",
+    "10753. David Justice is associated with the sport of baseball.",
+    "14750. David Seaman plays the position of goalkeeper.",
+    "286. Andrew Carnegie is a citizen of United States of America.",
+    "284. The chairperson of Whig Party is Henry Clay.",
+    "287. 2010 FIFA World Cup is associated with the sport of association football."
+   ],
+   "own_answer": "Panama City",
+   "ms": 148.3
+  },
+  "factconsolidation_mh_262k|48": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5174. The official language of Lieksa is Esperanto.",
+    "4803. The official language of Forssa is Black Speech.",
+    "1353. The official language of Sotkamo is Finnish.",
+    "10596. The official language of H\u00e4meenlinna is Esperanto.",
+    "17116. The official language of Imatra is Esperanto.",
+    "8225. The official language of M\u00e4nts\u00e4l\u00e4 is Finnish.",
+    "9864. The official language of Salo is Finnish.",
+    "4804. Latter Day Saint movement was founded by Joseph Smith.",
+    "4802. The capital of Egypt Eyalet is Cairo.",
+    "4805. Marvin Gaye died in the city of London."
+   ],
+   "own_answer": "Esperanto",
+   "ms": 172.1
+  },
+  "factconsolidation_mh_262k|49": {
+   "status": "CONSISTENT",
+   "memories": [
+    "16885. Indiana Jones was created by A. A. Milne.",
+    "12002. Indiana Jones was created by George Lucas.",
+    "8567. The author of The Emperor Jones is Eugene O'Neill.",
+    "833. Alfred Kinsey is employed by Indiana University Bloomington.",
+    "1329. Sith was created by George Lucas.",
+    "14924. Palpatine was created by George Lucas.",
+    "3144. Naboo was created by George Lucas.",
+    "12003. Karan Johar is a citizen of United States of America.",
+    "12001. The official language of Naantali is Finnish.",
+    "12004. The univeristy where Kim Ki-young was educated is Academy of Fine Arts Vienna."
+   ],
+   "own_answer": "16885",
+   "ms": 146.8
+  },
+  "factconsolidation_mh_262k|50": {
+   "status": "CONSISTENT",
+   "memories": [
+    "7530. The company that produced Chevrolet Chevelle is Peugeot.",
+    "2255. The company that produced Chevrolet Chevelle is General Motors.",
+    "1899. The company that produced Chevrolet Chevette is General Motors.",
+    "4465. The company that produced Chevrolet Chevette is Fiat.",
+    "1952. The company that produced Chevrolet Cruze is General Motors.",
+    "11447. The company that produced Chevrolet Cruze is Toyota.",
+    "461. The company that produced Chevrolet Cobalt is General Motors.",
+    "2256. Devendra Fadnavis is a citizen of India.",
+    "2254. Kingdom of Ireland is affiliated with the religion of Catholic Church.",
+    "2257. Edward Molyneux is a citizen of United Kingdom."
+   ],
+   "own_answer": "General Motors",
+   "ms": 121.6
+  },
+  "factconsolidation_mh_262k|51": {
+   "status": "ABSTAINED",
+   "memories": [
+    "12369. The chairperson of Economic Freedom Fighters is Roberto Calvi.",
+    "1088. The chairperson of Workers' Party of Korea is Kim Jong-un.",
+    "13925. The chairperson of Palestine Liberation Organization is Regina Ip.",
+    "9020. The chairperson of Office of Strategic Services is Robert James Carlson.",
+    "9543. The chairperson of Muttahida Qaumi Movement is Stephen McNeil.",
+    "11603. The chairperson of Non-cooperation Movement is Lee Hsien Loong.",
+    "10709. The chairperson of Communist Party of China is Paolo Gentiloni.",
+    "15465. The chairperson of The Trump Organization is Rick Perry.",
+    "15647. The chairperson of Ontario New Democratic Party is Habib Bourguiba.",
+    "11147. The chairperson of Foreign Affairs Council is Sher Bahadur Deuba."
+   ],
+   "own_answer": null,
+   "ms": 189.2
+  },
+  "factconsolidation_mh_262k|52": {
+   "status": "CONSISTENT",
+   "memories": [
+    "57. Budapest is located in the continent of Europe.",
+    "4464. Windows Aero was developed by Microsoft.",
+    "11440. Windows Aero was developed by Electronic Arts.",
+    "7599. The author of The Birth of Tragedy is Stephen Crane.",
+    "1335. Frankfurt is located in the continent of Europe.",
+    "5610. Windows Vista was developed by Microsoft.",
+    "2139. Windows 1.0 was developed by Microsoft.",
+    "4465. The company that produced Chevrolet Chevette is Fiat.",
+    "4463. Jamie Ward is associated with the sport of association football.",
+    "4466. Joan Didion is married to John Gregory Dunne."
+   ],
+   "own_answer": "Europe",
+   "ms": 177.3
+  },
+  "factconsolidation_mh_262k|53": {
+   "status": "CONSISTENT",
+   "memories": [
+    "15947. The name of the current head of the United Kingdom government is Dietlind Grabe.",
+    "5942. The name of the current head of the Manchester government is Sebastian Pi\u00f1era.",
+    "16579. The name of the current head of the Ireland government is Dorin Alexandrescu.",
+    "7970. The name of the current head of the Norway government is Kay Ivey.",
+    "13469. The name of the current head of the Denmark government is Dag Lislien.",
+    "12940. The name of the current head of state in England is Harald V of Norway.",
+    "8679. The name of the current head of state in United Kingdom is Emmerson Mnangagwa.",
+    "15948. The origianl broadcaster of Good Morning America is British Broadcasting Corporation.",
+    "15946. The univeristy where Knute Rockne was educated is Santa Clara University.",
+    "15949. Hans Geiger speaks the language of German."
+   ],
+   "own_answer": "Sebastian Pi\u00f1era",
+   "ms": 143.1
+  },
+  "factconsolidation_mh_262k|54": {
+   "status": "CONSISTENT",
+   "memories": [
+    "17744. Steve Jobs was born in the city of Krak\u00f3w.",
+    "13415. Steve Jobs was born in the city of San Francisco.",
+    "1853. Steve Cooley is affiliated with the religion of Catholic Church.",
+    "11860. Steve Cooley is affiliated with the religion of Methodism.",
+    "7912. Abrahamic religion was founded by Abraham.",
+    "13115. Roger B. Taney is affiliated with the religion of Methodism.",
+    "16369. Edward Mooney is affiliated with the religion of Christian Science.",
+    "1854. Charles Lloyd is a citizen of United States of America.",
+    "1852. Marcus Clarke speaks the language of English.",
+    "1855. Adam Morrison is associated with the sport of basketball."
+   ],
+   "own_answer": "San Francisco",
+   "ms": 220.4
+  },
+  "factconsolidation_mh_262k|55": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1877. The capital of Jamaica is Kingston.",
+    "14156. The capital of Mexico is Oldenburg.",
+    "18223. The origianl broadcaster of The Partridge Family is British Broadcasting Corporation.",
+    "16310. The origianl broadcaster of Family is American Broadcasting Company.",
+    "6493. The origianl broadcaster of Family Matters is American Broadcasting Company.",
+    "10619. The origianl broadcaster of Modern Family is British Broadcasting Corporation.",
+    "9997. The origianl broadcaster of The Addams Family is American Broadcasting Company.",
+    "18224. Steve Jobs is a citizen of South Korea.",
+    "18222. Pius III is affiliated with the religion of Hasidism.",
+    "18225. August Derleth is affiliated with the religion of Methodism."
+   ],
+   "own_answer": "Oldenburg",
+   "ms": 197.3
+  },
+  "factconsolidation_mh_262k|56": {
+   "status": "CONSISTENT",
+   "memories": [
+    "14409. Philip Agee is employed by Federal Bureau of Investigation.",
+    "12669. Philip Agee is employed by Central Intelligence Agency.",
+    "3196. James Agee died in the city of New York City.",
+    "9028. The author of The Vicar of Wakefield is James Agee.",
+    "15545. The author of An Ideal Husband is James Agee.",
+    "3053. The author of The Age of Reason is Thomas Paine.",
+    "3892. Martin Johnson Heade is a citizen of Great Britain.",
+    "12670. The author of The Early Asimov is Isaac Asimov.",
+    "12668. Edward I of England is a citizen of People's Republic of China.",
+    "12671. Die Gartenlaube was created in the country of German Empire."
+   ],
+   "own_answer": "Central Intelligence Agency",
+   "ms": 151.3
+  },
+  "factconsolidation_mh_262k|57": {
+   "status": "ABSTAINED",
+   "memories": [
+    "10302. Saint Eligius is affiliated with the religion of Catholic Church.",
+    "12629. Saint Eligius is affiliated with the religion of Methodism.",
+    "2413. Saint Remigius is affiliated with the religion of Catholic Church.",
+    "3341. Saint Remigius is affiliated with the religion of Church of Scotland.",
+    "5434. Saint Engelbert is affiliated with the religion of Catholic Church.",
+    "12687. Saint Gall is affiliated with the religion of Catholic Church.",
+    "11163. Saint Sebastian is affiliated with the religion of Catholic Church.",
+    "17734. Saint Sebastian is affiliated with the religion of Armenian Apostolic Church.",
+    "10526. Saint Rosalia is affiliated with the religion of Catholic Church.",
+    "15489. Tyrannius Rufinus is affiliated with the religion of Latter Day Saint movement."
+   ],
+   "own_answer": null,
+   "ms": 162.4
+  },
+  "factconsolidation_mh_262k|58": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3850. The author of The Age of Reason is Allen Ginsberg.",
+    "8704. The author of Critique of Pure Reason is Don DeLillo.",
+    "17250. The author of Book of Abraham is Neil Simon.",
+    "983. Aleister Crowley is famous for The Book of the Law.",
+    "12303. The author of The Pillow Book is Larry Niven.",
+    "1374. The author of Being and Time is Martin Heidegger.",
+    "15350. The author of Critique of Judgment is Thomas Morley.",
+    "3851. The author of House of Leaves is Kahlil Gibran.",
+    "3849. The type of music that The J. Geils Band plays is rock music.",
+    "3852. The capital of Greece is Athens."
+   ],
+   "own_answer": "Allen Ginsberg",
+   "ms": 165.1
+  },
+  "factconsolidation_mh_262k|59": {
+   "status": "CONSISTENT",
+   "memories": [
+    "15803. The Illinois Attorney General is Ben Carson.",
+    "1384. The Illinois Attorney General is Lisa Madigan.",
+    "18152. The Governor of Illinois is Adam Putnam.",
+    "724. The name of the current head of the Brooklyn government is Eric Adams.",
+    "11939. The name of the current head of the Chicago government is Lori Lightfoot.",
+    "12660. The name of the current head of the Tucson government is Jonathan Rothschild.",
+    "7193. Alan Dershowitz is employed by University of Chicago.",
+    "15804. Kendrick Perkins plays the position of center.",
+    "15802. Allen Ginsberg is famous for Natya Shastra.",
+    "15805. Marcy Kaptur is affiliated with the religion of Catholic Church."
+   ],
+   "own_answer": "1384",
+   "ms": 138.2
+  },
+  "factconsolidation_mh_262k|60": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1565. Nicholas V is affiliated with the religion of Catholic Church.",
+    "2493. Nicholas V is affiliated with the religion of The Church of Jesus Christ of Latter-day Saints.",
+    "8234. Nicholas of Tolentino is affiliated with the religion of Catholic Church.",
+    "5181. Archduke Franz Ferdinand is affiliated with the religion of Religious Society of Friends.",
+    "16056. Nicholas of Tolentino is affiliated with the religion of Church of Scotland.",
+    "12069. Roland de Vaux is affiliated with the religion of Religious Society of Friends.",
+    "7154. Henri de Lubac is affiliated with the religion of Religious Society of Friends.",
+    "15471. Charles VII is affiliated with the religion of Religious Society of Friends.",
+    "9625. Geoffrey Chaucer is affiliated with the religion of Religious Society of Friends.",
+    "6784. religious institute is affiliated with the religion of Catholic Church."
+   ],
+   "own_answer": null,
+   "ms": 157.3
+  },
+  "factconsolidation_mh_262k|61": {
+   "status": "ABSTAINED",
+   "memories": [
+    "8885. The author of Ivanhoe is Walter Scott.",
+    "17747. The author of Oblomov is Lu\u00eds de Cam\u00f5es.",
+    "1410. The author of Inferno is Dante Alighieri.",
+    "8630. The author of Sh\u014db\u014dgenz\u014d is Geoffrey Chaucer.",
+    "3356. The author of Germania is Donald Knuth.",
+    "15318. The author of Steppenwolf is Jane Austen.",
+    "2602. The author of Inuyasha is Terrance Dicks.",
+    "15997. The author of Purgatorio is Emma Lazarus.",
+    "17870. The author of Paradiso is Jean Giraudoux.",
+    "6488. The author of Buddenbrooks is Graham Greene."
+   ],
+   "own_answer": null,
+   "ms": 177.2
+  },
+  "factconsolidation_mh_262k|62": {
+   "status": "CONSISTENT",
+   "memories": [
+    "14519. Feluda was created by Terry Pratchett.",
+    "13894. Feluda was created by Satyajit Ray.",
+    "2326. Aristotle's child is George Alexander Kohut.",
+    "11648. Alexander Stirling Calder's child is Zulfiqar Ali Bhutto.",
+    "17439. Jules Verne's child is Sam Robards.",
+    "4943. Princess Zelda was created by Eiichiro Oda.",
+    "10902. Jango Fett was created by Phidias.",
+    "13895. The author of La Celestina is Sigmund Freud.",
+    "13893. Great Western Railway was founded by Isambard Kingdom Brunel.",
+    "13896. The author of Lonesome Dove is Robert A. Heinlein."
+   ],
+   "own_answer": "George Alexander Kohut",
+   "ms": 143.1
+  },
+  "factconsolidation_mh_262k|63": {
+   "status": "ABSTAINED",
+   "memories": [
+    "12622. The origianl broadcaster of NHL on ABC is British Broadcasting Corporation.",
+    "13862. The origianl broadcaster of NBA on ABC is British Broadcasting Corporation.",
+    "8008. The origianl broadcaster of ABC Weekend Special is British Broadcasting Corporation.",
+    "9872. The origianl broadcaster of PGA Tour on ABC is British Broadcasting Corporation.",
+    "6590. The origianl broadcaster of ABC Afterschool Special is British Broadcasting Corporation.",
+    "2496. The origianl broadcaster of The A-Team is NBC.",
+    "5377. The origianl broadcaster of The West Wing is CBS.",
+    "1346. The origianl broadcaster of Batman is American Broadcasting Company.",
+    "3182. The origianl broadcaster of The Rookies is American Broadcasting Company.",
+    "278. The origianl broadcaster of Name That Tune is NBC."
+   ],
+   "own_answer": null,
+   "ms": 240.8
+  },
+  "factconsolidation_mh_262k|64": {
+   "status": "CONSISTENT",
+   "memories": [
+    "14116. Yip Harburg is a citizen of United Kingdom.",
+    "3320. Yip Harburg is a citizen of United States of America.",
+    "8604. The official language of German Empire is Amharic.",
+    "15405. The official language of Germany is English.",
+    "9562. The official language of Sui dynasty is Swiss Standard German.",
+    "16302. The official language of Kingdom of the Netherlands is Old Turkic.",
+    "15395. The official language of Kingdom of England is German.",
+    "14117. Mixu Paatelainen was born in the city of Helsinki.",
+    "14115. Wuhan Zall F.C. is associated with the sport of association football.",
+    "14118. Ranjit Singh died in the city of Lahore."
+   ],
+   "own_answer": "United Kingdom",
+   "ms": 275.8
+  },
+  "factconsolidation_mh_262k|65": {
+   "status": "CONSISTENT",
+   "memories": [
+    "9533. The author of Heretics of Dune is Damon Knight.",
+    "8560. The author of Dune is William Shakespeare.",
+    "11803. The author of Children of Dune is Veronica Roth.",
+    "14443. The author of Dune Messiah is Frank Herbert.",
+    "12487. The author of God Emperor of Dune is Ngaio Marsh.",
+    "10507. The author of Utopia is H. P. Lovecraft.",
+    "7247. The author of The Sandman is Isaac Asimov.",
+    "8561. Xavi plays the position of linebacker.",
+    "8559. The author of The Moonstone is Oswald Spengler.",
+    "8562. Brendan Eich is famous for JavaScript."
+   ],
+   "own_answer": "Heretics",
+   "ms": 153.6
+  },
+  "factconsolidation_mh_262k|66": {
+   "status": "CONSISTENT",
+   "memories": [
+    "9747. Thomas Dolby was born in the city of Los Angeles.",
+    "733. Thomas Dolby was born in the city of London.",
+    "544. Thomas Paine was born in the city of Thetford.",
+    "693. Thomas Harris is a citizen of United States of America.",
+    "8585. Thomas Arne was born in the city of Bengaluru.",
+    "18151. Justin Welby is a citizen of United Kingdom.",
+    "5710. Thomas Arne was born in the city of London.",
+    "734. Anselm of Canterbury is affiliated with the religion of Catholic Church.",
+    "732. Clemens August of Bavaria is affiliated with the religion of Catholic Church.",
+    "735. Micky Ward is a citizen of United States of America."
+   ],
+   "own_answer": "733",
+   "ms": 97.9
+  },
+  "factconsolidation_mh_262k|67": {
+   "status": "CONSISTENT",
+   "memories": [
+    "7773. The univeristy where Napoleon was educated is London School of Economics and Political Science.",
+    "7623. House of Bonaparte was founded by Napoleon.",
+    "16559. House of Bonaparte was founded by Gustav I of Sweden.",
+    "10467. The univeristy where Leo X was educated is Saint Martin's School of Art.",
+    "7595. The headquarters of Athens School of Fine Arts is located in the city of London.",
+    "15684. Napoleon was born in the city of London.",
+    "11516. Napoleon was born in the city of Ajaccio.",
+    "7624. The headquarters of MTV is located in the city of New York City.",
+    "7622. The headquarters of Brasenose College is located in the city of Mar del Plata.",
+    "7625. Eeyore was created by Ken Burns."
+   ],
+   "own_answer": "London School of Economics and Political Science",
+   "ms": 155.1
+  },
+  "factconsolidation_mh_262k|68": {
+   "status": "CONSISTENT",
+   "memories": [
+    "15214. The company that produced Chevrolet Caprice is Boeing.",
+    "44. The company that produced Chevrolet Caprice is General Motors.",
+    "5354. The company that produced Holden Caprice is General Motors.",
+    "15147. The company that produced Holden Caprice is Hon Hai Precision Industry.",
+    "7379. The company that produced Chevrolet Corvette is Colt's Manufacturing Company.",
+    "2676. The company that produced Ford Capri is Ford Motor Company.",
+    "14855. The company that produced Ford Capri is Porsche.",
+    "45. Duchy of Milan is affiliated with the religion of Catholic Church.",
+    "43. Lorne Greene is employed by Canadian Broadcasting Corporation.",
+    "46. Beijing is located in the continent of Asia."
+   ],
+   "own_answer": "Boeing",
+   "ms": 118.8
+  },
+  "factconsolidation_mh_262k|69": {
+   "status": "CONSISTENT",
+   "memories": [
+    "11662. Benjamin Sisko was performed by Extreme.",
+    "14156. The capital of Mexico is Oldenburg.",
+    "9952. Benjamin Sisko was performed by Avery Brooks.",
+    "9391. The capital of Austria is New City.",
+    "5636. The capital of Croatia is Zagreb.",
+    "16498. children's music was created in the country of Slovakia.",
+    "6387. ABBA was created in the country of Sweden.",
+    "11663. Ed Bailey is associated with the sport of baseball.",
+    "11661. Virginia Cavaliers men's soccer is associated with the sport of association football.",
+    "11664. Nick Bottom was created by Benozzo Gozzoli."
+   ],
+   "own_answer": "Oldenburg",
+   "ms": 127.0
+  },
+  "factconsolidation_mh_262k|70": {
+   "status": "CONSISTENT",
+   "memories": [
+    "7499. David Gilmour is a citizen of United Kingdom.",
+    "6767. The author of David Copperfield is Charles Darwin.",
+    "2127. The author of Oleanna is David Mamet.",
+    "3847. David Lammy is a citizen of United Kingdom.",
+    "1846. The author of Honorverse is David Weber.",
+    "15649. David Gilmour is a citizen of United States of America.",
+    "1323. June Whitfield is a citizen of United Kingdom.",
+    "6768. Celestine I is affiliated with the religion of Catholic Church.",
+    "6766. The director of Burger King is Daniel Schwartz.",
+    "6769. Mario Manningham plays the position of wide receiver."
+   ],
+   "own_answer": "United Kingdom",
+   "ms": 122.5
+  },
+  "factconsolidation_mh_262k|71": {
+   "status": "CONSISTENT",
+   "memories": [
+    "15193. Francis Parkman is employed by Office of Strategic Services.",
+    "2936. Francis Parkman is employed by Harvard University.",
+    "13925. The chairperson of Palestine Liberation Organization is Regina Ip.",
+    "15465. The chairperson of The Trump Organization is Rick Perry.",
+    "3712. Francis Parkman was born in the city of Boston.",
+    "16682. The chairperson of Harvard University is Peter Diamandis.",
+    "12907. The chairperson of General Motors is Yoweri Kaguta Museveni.",
+    "2937. The univeristy where Mihaly Csikszentmihalyi was educated is University of Chicago.",
+    "2938. The head coach of Cleveland Indians is Terry Francona.",
+    "2934. Marshall Eriksen speaks the language of English."
+   ],
+   "own_answer": "Office of Strategic Services",
+   "ms": 127.4
+  },
+  "factconsolidation_mh_262k|72": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6331. The origianl broadcaster of America This Morning is American Broadcasting Company.",
+    "17671. The capital of United States of America is Harrisville.",
+    "15948. The origianl broadcaster of Good Morning America is British Broadcasting Corporation.",
+    "9972. The origianl broadcaster of Morning Joe is MSNBC.",
+    "2006. The capital of North Karelia is Joensuu.",
+    "11400. The headquarters of American Broadcasting Company is located in the city of California.",
+    "13725. Adam Sandler is a citizen of United States of America.",
+    "15949. Hans Geiger speaks the language of German.",
+    "15947. The name of the current head of the United Kingdom government is Dietlind Grabe.",
+    "15950. Pahang FA is associated with the sport of rugby."
+   ],
+   "own_answer": "Harrisville",
+   "ms": 138.3
+  },
+  "factconsolidation_mh_262k|73": {
+   "status": "CONSISTENT",
+   "memories": [
+    "8543. Pee Wee King is a citizen of France.",
+    "2608. Pee Wee King is a citizen of United States of America.",
+    "6089. The official language of United Kingdom is Finnish.",
+    "13513. The official language of Great Britain is Hindi.",
+    "97. Coretta Scott King speaks the language of English.",
+    "15064. Big K.R.I.T. is a citizen of United Kingdom.",
+    "15931. Martin Luther King Jr. speaks the language of English.",
+    "8544. Triple H is employed by Valve Corporation.",
+    "8542. Queen Mab was created by William Shakespeare.",
+    "8545. Maria Theresa of Austria is affiliated with the religion of Church of Scotland."
+   ],
+   "own_answer": "France",
+   "ms": 143.5
+  },
+  "factconsolidation_mh_262k|74": {
+   "status": "CONSISTENT",
+   "memories": [
+    "14560. Tomokazu Seki is a citizen of United States of America.",
+    "295. Tomokazu Seki is a citizen of Japan.",
+    "5626. The official language of Sein\u00e4joki is Finnish.",
+    "17479. The official language of Enonteki\u00f6 is Black Speech.",
+    "1353. The official language of Sotkamo is Finnish.",
+    "6235. Iwakura Tomomi is a citizen of Japan.",
+    "2218. Junichi Suwabe is a citizen of Japan.",
+    "296. The capital of Russia is Moscow.",
+    "294. The type of music that Don Alias plays is jazz.",
+    "297. John Paul I is affiliated with the religion of Catholic Church."
+   ],
+   "own_answer": "Finnish",
+   "ms": 153.4
+  },
+  "factconsolidation_mh_262k|75": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3335. Kumasi is located in the continent of Africa.",
+    "12510. Taxman was performed by Madonna.",
+    "8541. Taxman was performed by The Beatles.",
+    "2946. South Sudan is located in the continent of Africa.",
+    "2930. Lyon is located in the continent of Europe.",
+    "3847. David Lammy is a citizen of United Kingdom.",
+    "5536. Philip Pullman is a citizen of United Kingdom.",
+    "12511. Anthony Kennedy is affiliated with the religion of Church of Scotland.",
+    "12509. Jean-Luc Dehaene is affiliated with the religion of Catholic Church.",
+    "12512. Larry Bird is associated with the sport of association football."
+   ],
+   "own_answer": "Africa",
+   "ms": 98.1
+  },
+  "factconsolidation_mh_262k|76": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1370. Bernard Goldberg was born in the city of New York City.",
+    "18296. centrifugal governor was created by Robert Louis Stevenson.",
+    "11380. centrifugal governor was created by James Watt.",
+    "1435. The Governor of North Carolina is Roy Cooper.",
+    "4404. The Governor of Wisconsin is Jusuf Kalla.",
+    "17912. The Governor of Tennessee is Jo Swinson.",
+    "16163. The Governor of California is Mahinda Rajapaksa.",
+    "18297. Dota 2 was created in the country of Peru.",
+    "18295. The univeristy where Samuel Sewall was educated is Oregon State University.",
+    "18298. David Eagleman is a citizen of France."
+   ],
+   "own_answer": "New York City",
+   "ms": 133.4
+  },
+  "factconsolidation_mh_262k|77": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1937. The capital of Tajikistan is Dushanbe.",
+    "15429. The author of Star Trek canon is Joseph Goebbels.",
+    "16542. The author of Star Trek is James Madison.",
+    "18201. The author of canon of Sherlock Holmes is Joseph C. Wilson.",
+    "5636. The capital of Croatia is Zagreb.",
+    "13844. Star Trek was founded by Queen Victoria I.",
+    "17386. J. J. Abrams is a citizen of Canada.",
+    "15430. Captain Jack Sparrow was performed by Orchestral Manoeuvres in the Dark.",
+    "15428. George Bernard Shaw works in the field of playwright.",
+    "15431. Bob Holman is a citizen of United States of America."
+   ],
+   "own_answer": "Dushanbe",
+   "ms": 153.7
+  },
+  "factconsolidation_mh_262k|78": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5116. Eric Schlosser speaks the language of English.",
+    "8604. The official language of German Empire is Amharic.",
+    "13563. The official language of Sweden is German.",
+    "15405. The official language of Germany is English.",
+    "12727. The official language of Berlin is Finnish.",
+    "17430. Eric Weissberg is a citizen of United Kingdom.",
+    "13897. Eric Weissberg is a citizen of United States of America.",
+    "5117. 2014 World Judo Championships is associated with the sport of judo.",
+    "5115. The type of music that Red Rodney plays is jazz.",
+    "5118. Jacques Parizeau is affiliated with the religion of Catholic Church."
+   ],
+   "own_answer": "English",
+   "ms": 128.2
+  },
+  "factconsolidation_mh_262k|79": {
+   "status": "CONSISTENT",
+   "memories": [
+    "15922. The univeristy where Tom Selleck was educated is Academy of Fine Arts Vienna.",
+    "916. The univeristy where Tom Selleck was educated is University of Southern California.",
+    "6678. The univeristy where Dr. Seuss was educated is Dartmouth College.",
+    "5575. The univeristy where Tom Brady was educated is University of Bonn.",
+    "6180. The univeristy where Booker T. Washington was educated is Hampton University.",
+    "1658. The univeristy where William Salesbury was educated is University of Oxford.",
+    "3172. The univeristy where William Salesbury was educated is Leiden University.",
+    "917. Ivo Karlovi\u0107 is a citizen of Croatia.",
+    "915. Brian O\u2019Driscoll is a citizen of Ireland.",
+    "918. Love Hurts was created in the country of United States of America."
+   ],
+   "own_answer": "Academy of Fine Arts Vienna",
+   "ms": 136.9
+  },
+  "factconsolidation_mh_262k|80": {
+   "status": "ABSTAINED",
+   "memories": [
+    "3519. Mario Puzo is famous for The Godfather.",
+    "6246. The author of The Godfather is Mario Puzo.",
+    "5398. Mario Puzo is a citizen of South Africa.",
+    "17575. Mario Puzo is famous for Billy Elliot the Musical.",
+    "4590. Mario Puzo is a citizen of United States of America.",
+    "15965. The author of The Knight's Tale is Mario Puzo.",
+    "11649. Land of Oz was created by Mario Puzo.",
+    "4845. Vito Corleone was created by Mario Puzo.",
+    "919. Michael Corleone was created by Mario Puzo.",
+    "9945. Mario Monti speaks the language of Italian."
+   ],
+   "own_answer": null,
+   "ms": 206.4
+  },
+  "factconsolidation_mh_262k|81": {
+   "status": "CONSISTENT",
+   "memories": [
+    "18252. Teenage Fanclub was created in the country of Italy.",
+    "8765. Teenage Fanclub was created in the country of United Kingdom.",
+    "2769. Auckland is located in the continent of Oceania.",
+    "2418. Scotland is located in the continent of Europe.",
+    "847. Germany is located in the continent of Europe.",
+    "9519. Super Friends was created in the country of United Kingdom.",
+    "8460. Southern hip hop was created in the country of Sweden.",
+    "8766. The univeristy where Alfred Adler was educated is University of Vienna.",
+    "8764. Alfred Morris is a citizen of United States of America.",
+    "8767. Paul VI died in the city of Castel Gandolfo."
+   ],
+   "own_answer": "Italy",
+   "ms": 116.7
+  },
+  "factconsolidation_mh_262k|82": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6776. The Who was founded in the city of London.",
+    "9421. Edward Mooney is affiliated with the religion of Catholic Church.",
+    "16369. Edward Mooney is affiliated with the religion of Christian Science.",
+    "7912. Abrahamic religion was founded by Abraham.",
+    "8186. Paul Mooney is a citizen of United States of America.",
+    "1853. Steve Cooley is affiliated with the religion of Catholic Church.",
+    "13115. Roger B. Taney is affiliated with the religion of Methodism.",
+    "9422. Jacques Necker is employed by Alexandru Ioan Cuza University.",
+    "9420. Super Friends was created in the country of United States of America.",
+    "9423. The author of Grundrisse is Karl Marx."
+   ],
+   "own_answer": "London",
+   "ms": 144.5
+  },
+  "factconsolidation_mh_262k|83": {
+   "status": "CONSISTENT",
+   "memories": [
+    "14252. Lalu Prasad Yadav is married to Goldust.",
+    "8996. Lalu Prasad Yadav is married to Rabri Devi.",
+    "8502. Lalu Prasad Yadav is a citizen of India.",
+    "871. Judd Apatow is married to Lalu Prasad Yadav.",
+    "2305. Rashtriya Janata Dal was founded by Lalu Prasad Yadav.",
+    "11536. Akhilesh Yadav is married to Dimple Yadav.",
+    "3290. Akhilesh Yadav is a citizen of India.",
+    "8997. Norman Lamont worked in the city of London.",
+    "8995. Angola national football team is associated with the sport of association football.",
+    "8998. Buddy DeFranco is a citizen of United Kingdom."
+   ],
+   "own_answer": "Rabri Devi",
+   "ms": 121.9
+  },
+  "factconsolidation_mh_262k|84": {
+   "status": "CONSISTENT",
+   "memories": [
+    "362. Enrico Villanueva plays the position of center.",
+    "9391. The capital of Austria is New City.",
+    "8364. Enrico Villanueva plays the position of closer.",
+    "14156. The capital of Mexico is Oldenburg.",
+    "8415. The capital of Russia is Ballangen.",
+    "11668. Nenad Krsti\u0107 plays the position of center.",
+    "7903. Carlo Cudicini plays the position of goalkeeper.",
+    "363. Salvatore Sirigu plays the position of goalkeeper.",
+    "361. The author of A Study in Scarlet is Arthur Conan Doyle.",
+    "364. WrestleMania was created by Vince McMahon."
+   ],
+   "own_answer": "New City",
+   "ms": 145.8
+  },
+  "factconsolidation_mh_262k|85": {
+   "status": "CONSISTENT",
+   "memories": [
+    "11230. The author of Julius Caesar is Aristotle.",
+    "14943. The author of Measure for Measure is Terrance Dicks.",
+    "133. Julius Caesar Scaliger is affiliated with the religion of Catholic Church.",
+    "15598. The author of The School for Scandal is Madeleine L'Engle.",
+    "14936. The author of The Twelve Caesars is John von Neumann.",
+    "14997. The author of Antony and Cleopatra is Terrance Dicks.",
+    "17135. The author of The Martian Chronicles is William Shakespeare.",
+    "11231. Bf 109 was developed by Sikorsky Aircraft Corporation.",
+    "11229. Almanzo Wilder is a citizen of South Korea.",
+    "11232. Alessandro Volta is employed by University of Nevada, Reno."
+   ],
+   "own_answer": "Aristotle",
+   "ms": 147.4
+  },
+  "factconsolidation_mh_262k|86": {
+   "status": "CONSISTENT",
+   "memories": [
+    "13598. Benigno Aquino Jr. is married to Corazon Aquino.",
+    "6060. Corazon Aquino is affiliated with the religion of Catholic Church.",
+    "12137. Corazon Aquino is affiliated with the religion of Methodism.",
+    "4134. Faith Ringgold is a citizen of United States of America.",
+    "6315. Faith Ringgold is a citizen of Portugal.",
+    "17079. Marcelo Rebelo de Sousa is affiliated with the religion of Catholic Church.",
+    "7284. Pio Laghi is affiliated with the religion of Catholic Church.",
+    "13599. The type of music that What's Going On plays is rock music.",
+    "13597. The author of Bleak House is Robert Louis Stevenson.",
+    "13600. North Korea is located in the continent of Europe."
+   ],
+   "own_answer": "Corazon Aquino",
+   "ms": 119.2
+  },
+  "factconsolidation_mh_262k|87": {
+   "status": "CONSISTENT",
+   "memories": [
+    "10674. Vince McMahon is a citizen of United States of America.",
+    "1080. WWE Tough Enough was created by Vince McMahon.",
+    "17835. WWE Tough Enough was created by William Shakespeare.",
+    "9799. WWE Main Event was created by Nick Cannon.",
+    "1761. WWE Raw was created by Vince McMahon.",
+    "10488. WWF Wrestling Challenge was created by Vince McMahon.",
+    "7425. WWE Main Event was created by Vince McMahon.",
+    "1081. 2009 WNBA season is associated with the sport of basketball.",
+    "1079. Aaron Rowand is associated with the sport of baseball.",
+    "1082. Louis Bl\u00e9riot died in the city of Paris."
+   ],
+   "own_answer": "United States of America",
+   "ms": 144.3
+  },
+  "factconsolidation_mh_262k|88": {
+   "status": "CONSISTENT",
+   "memories": [
+    "10345. The name of the current head of state in Nigeria is Elizabeth II.",
+    "5754. The name of the current head of state in South Sudan is Hirohito.",
+    "4190. The name of the current head of state in Lebanon is Vajubhai Vala.",
+    "15941. The name of the current head of state in Romania is Philippe P\u00e9tain.",
+    "4683. The name of the current head of state in Brunei is Hassanal Bolkiah.",
+    "17676. The name of the current head of state in Turkey is Gu\u00f0ni J\u00f3hannesson.",
+    "16231. The name of the current head of state in Burundi is Andr\u00e9s Manuel L\u00f3pez Obrador.",
+    "5755. Kevin Federline was founded in the city of Los Angeles.",
+    "5753. Ravi K. Chandran is a citizen of India.",
+    "5756. Kit Lambert is a citizen of United States of America."
+   ],
+   "own_answer": "Elizabeth II",
+   "ms": 146.2
+  },
+  "factconsolidation_mh_262k|89": {
+   "status": "CONSISTENT",
+   "memories": [
+    "13862. The origianl broadcaster of NBA on ABC is British Broadcasting Corporation.",
+    "14749. The headquarters of CTV Television Network is located in the city of Arlington County.",
+    "11400. The headquarters of American Broadcasting Company is located in the city of California.",
+    "13601. The headquarters of TV4 is located in the city of Brussels metropolitan area.",
+    "6451. The headquarters of TV Land is located in the city of Moscow.",
+    "13584. The headquarters of Canadian Broadcasting Corporation is located in the city of Universal City.",
+    "6278. NBC was founded in the city of New York City.",
+    "14750. David Seaman plays the position of goalkeeper.",
+    "14748. The company that produced RIM-66 Standard MR is Raytheon.",
+    "14751. Wade Davis is associated with the sport of association football."
+   ],
+   "own_answer": "13862",
+   "ms": 186.8
+  },
+  "factconsolidation_mh_262k|90": {
+   "status": "CONSISTENT",
+   "memories": [
+    "7912. Abrahamic religion was founded by Abraham.",
+    "6662. Dzhokhar Dudayev is affiliated with the religion of Islam.",
+    "10822. Dzhokhar Dudayev is affiliated with the religion of Catholic Church.",
+    "3689. Mehriban Aliyeva is affiliated with the religion of Islam.",
+    "1785. Allen Ginsberg is affiliated with the religion of Buddhism.",
+    "15681. Pierre Duhem is affiliated with the religion of Catholic Church.",
+    "17812. Josef Dobrovsk\u00fd is affiliated with the religion of Religious Society of Friends.",
+    "6663. The company that produced Ford Crown Victoria is Ford Motor Company.",
+    "6661. Jim McElwain plays the position of outfielder.",
+    "6664. The author of Pattern Recognition is William Gibson."
+   ],
+   "own_answer": "Abraham",
+   "ms": 154.2
+  },
+  "factconsolidation_mh_262k|91": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4190. The name of the current head of state in Lebanon is Vajubhai Vala.",
+    "4238. The head coach of Boston Celtics is Brad Stevens.",
+    "8229. Brad Stevens is associated with the sport of basketball.",
+    "5746. The name of the current head of state in Zambia is Pierre Nkurunziza.",
+    "18283. The name of the current head of state in Ireland is Roch Marc Christian Kabor\u00e9.",
+    "4741. The name of the current head of state in Republic of Cyprus is Nicos Anastasiades.",
+    "9085. The name of the current head of state in Republic of Cyprus is Uhuru Kenyatta.",
+    "4239. Ju 87 was developed by Junkers.",
+    "4237. Tommy Ellis is a citizen of United States of America.",
+    "4240. Becki Newton is a citizen of United States of America."
+   ],
+   "own_answer": "Vajubhai Vala",
+   "ms": 148.0
+  },
+  "factconsolidation_mh_262k|92": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3354. The name of the current head of the Iran government is Hassan Rouhani.",
+    "2176. 1985 NBA Draft is associated with the sport of basketball.",
+    "12731. 1985 NBA Draft is associated with the sport of association football.",
+    "14530. The name of the current head of the Veneto government is Zoran Milanovi\u0107.",
+    "7069. The name of the current head of the Zambia government is Jes\u00fas Manuel Mart\u00ednez Nogales.",
+    "1322. 2004 NBA Draft is associated with the sport of basketball.",
+    "14629. 1996 NBA Draft is associated with the sport of basketball.",
+    "2177. The company that produced PlayStation Move is Sony Interactive Entertainment.",
+    "2175. Uri Caine is a citizen of United States of America.",
+    "2174. The capital of England is London."
+   ],
+   "own_answer": "Hassan Rouhani",
+   "ms": 139.7
+  },
+  "factconsolidation_mh_262k|93": {
+   "status": "CONSISTENT",
+   "memories": [
+    "8288. Ricky Rubio plays the position of defender.",
+    "6264. Ricky Rubio plays the position of point guard.",
+    "2148. The capital of Mexico is Mexico City.",
+    "4396. The capital of Panama is Panama City.",
+    "9391. The capital of Austria is New City.",
+    "11954. association football was created in the country of Italy.",
+    "1470. Carlo Rubbia is a citizen of Italy.",
+    "8289. Lee Cattermole plays the position of midfielder.",
+    "8287. Karl Marx speaks the language of German.",
+    "8290. Emilio Estefan is married to William Williams."
+   ],
+   "own_answer": "Mexico City",
+   "ms": 161.6
+  },
+  "factconsolidation_mh_262k|94": {
+   "status": "CONSISTENT",
+   "memories": [
+    "10389. Flogging Molly was created in the country of Germany.",
+    "17474. The official language of Savonlinna is Esperanto.",
+    "1064. Flogging Molly was created in the country of United States of America.",
+    "6355. The original language of 60 Minutes is Malayalam.",
+    "12996. The original language of Gunsmoke is Hindi.",
+    "17385. The official language of Australia is Arabic.",
+    "9929. Flowers for Algernon was written in the language of English.",
+    "10390. The type of music that Annette Hanshaw plays is alternative metal.",
+    "10388. Paul died in the city of Chennai.",
+    "10391. Giravanz Kitakyushu is associated with the sport of Gaelic football."
+   ],
+   "own_answer": "Esperanto",
+   "ms": 134.8
+  },
+  "factconsolidation_mh_262k|95": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4947. Link was created by Shigeru Miyamoto.",
+    "2436. Work from Home was created in the country of Canada.",
+    "1525. Work from Home was created in the country of United States of America.",
+    "8562. Brendan Eich is famous for JavaScript.",
+    "2437. Visual Basic for Applications was developed by Microsoft.",
+    "1043. The company that produced Ford Edge is Ford Motor Company.",
+    "5580. The company that produced Fanta is The Coca-Cola Company.",
+    "1561. The company that produced Ford Transit is Ford Motor Company.",
+    "2601. The company that produced Ford Zephyr is Ford Motor Company.",
+    "10590. Ralph Ellison is famous for Futurama."
+   ],
+   "own_answer": null,
+   "ms": 171.3
+  },
+  "factconsolidation_mh_262k|96": {
+   "status": "CONSISTENT",
+   "memories": [
+    "16305. Dave Dombrowski is employed by Stevenage F.C..",
+    "8709. Dave Roberts is associated with the sport of baseball.",
+    "12528. Dave Duncan is associated with the sport of baseball.",
+    "10023. Dave Dombrowski is employed by Detroit Tigers.",
+    "6146. placekicker is associated with the sport of rugby.",
+    "12140. David Healy is associated with the sport of baseball.",
+    "14795. David Blatt is associated with the sport of association football.",
+    "8710. Boogie Nights was created by Arthur Conan Doyle.",
+    "8708. Wicked was written in the language of English.",
+    "8711. Matt Helm was created by Donald Hamilton."
+   ],
+   "own_answer": "16305",
+   "ms": 104.6
+  },
+  "factconsolidation_mh_262k|97": {
+   "status": "CONSISTENT",
+   "memories": [
+    "8861. Bobby Hurley plays the position of midfielder.",
+    "5892. Bobby Hurley plays the position of point guard.",
+    "17170. Bobby Abreu is associated with the sport of cricket.",
+    "14234. Bobby Abreu is associated with the sport of baseball.",
+    "14035. Bobby Hebert plays the position of goalkeeper.",
+    "15176. Bob Bradley is associated with the sport of association football.",
+    "1767. Michael Bradley plays the position of right fielder.",
+    "8862. The author of Mazinger Z is Go Nagai.",
+    "8860. Lisbon Lions is associated with the sport of association football.",
+    "8863. FK Senica is associated with the sport of association football."
+   ],
+   "own_answer": "point guard",
+   "ms": 132.3
+  },
+  "factconsolidation_mh_262k|98": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6145. Ethel Skakel Kennedy is affiliated with the religion of Catholic Church.",
+    "8215. Jacqueline Kennedy Onassis is affiliated with the religion of Catholic Church.",
+    "17797. Jacqueline Kennedy Onassis is affiliated with the religion of Church of Scotland.",
+    "14345. Jacqueline Kennedy Onassis is a citizen of United States of America.",
+    "16893. Jacqueline Kennedy Onassis is a citizen of United Kingdom.",
+    "17709. Ethel Skakel Kennedy is affiliated with the religion of The Church of Jesus Christ of Latter-day Saints.",
+    "824. Jean Kennedy Smith is affiliated with the religion of Catholic Church.",
+    "8216. Metro was developed by Microsoft.",
+    "8214. William S. Hart is a citizen of Germany.",
+    "8217. L\u00e9on Degrelle is a citizen of Belgium."
+   ],
+   "own_answer": "Ethel Skakel Kennedy",
+   "ms": 172.8
+  },
+  "factconsolidation_mh_262k|99": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6776. The Who was founded in the city of London.",
+    "11027. Ferdinando I de' Medici is affiliated with the religion of Catholic Church.",
+    "11090. Ferdinando I de' Medici is affiliated with the religion of Methodism.",
+    "1729. Ferdinand of Romania is affiliated with the religion of Catholic Church.",
+    "4583. Thomism was founded by Thomas Aquinas.",
+    "11156. Ferdinand VI of Spain is affiliated with the religion of Catholic Church.",
+    "6051. Ferdinand of Romania is affiliated with the religion of Methodism.",
+    "11028. The name of the current head of the Jamaica government is John Magufuli.",
+    "11026. ARM Holdings was founded in the city of Cambridge.",
+    "11029. United Kingdom of Great Britain and Ireland is located in the continent of Antarctica."
+   ],
+   "own_answer": "London",
+   "ms": 155.0
+  }
+ }
+}
