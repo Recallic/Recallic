@@ -8,6 +8,14 @@ import changingFactsSig from "@/eval/results/mem0_comparison/asof-fresh4-2026-12
 import embeddedPackage from "@/eval/results/embedded/package_2026-12-03.json";
 import embeddedLocomoOnnx from "@/eval/results/embedded/locomo_dev_onnx.json";
 import embeddedLocomoTorch from "@/eval/results/ranking/locomo_dev_c100.json";
+import mabPublished from "@/eval/results/memoryagentbench/published_rows.json";
+import mabFirstRun from "@/eval/results/memoryagentbench/factconsolidation-2026-12-04/report.json";
+import mabFresh1On from "@/eval/results/memoryagentbench/fresh1-2026-12-04/on/report.json";
+import mabFresh1Off from "@/eval/results/memoryagentbench/fresh1-2026-12-04/off/report.json";
+import mabFresh2On from "@/eval/results/memoryagentbench/fresh2-2026-12-04/loose/report.json";
+import mabFresh2Off from "@/eval/results/memoryagentbench/fresh2-2026-12-04/off/report.json";
+import mabFresh3On from "@/eval/results/memoryagentbench/fresh3-2026-12-04/guard/report.json";
+import mabFresh3Off from "@/eval/results/memoryagentbench/fresh3-2026-12-04/off/report.json";
 
 export interface HnswResult {
     impl?: string; n: number; dim: number; data: string; M: number; efConstruction: number; efSearch: number;
@@ -209,4 +217,21 @@ export const embedded = {
         start_s: number; store_ms_median: number; recall_ms_median: number; answers: Record<string, string | null> },
     onnx: locomoLine(embeddedLocomoOnnx as unknown as LocomoAbst),
     torch: locomoLine(embeddedLocomoTorch as unknown as LocomoAbst),
+};
+
+
+/* MemoryAgentBench FactConsolidation (eval/results/memoryagentbench): Recallic's runs on the 262k sets against the
+   paper's published rows (published_rows.json, read verbatim from arXiv 2507.05257 v4 Table 3), and the clean tests of
+   "same statement, new value" (recall.supersede) on three fresh sets written by separate agents. */
+type MabReport = Record<string, Record<string, number>>;
+const mabArm = (r: MabReport, arm: string) => ({ sh: r[arm].factconsolidation_sh_262k, mh: r[arm].factconsolidation_mh_262k });
+const fresh = (on: MabReport, off: MabReport, n: number) => ({
+    on: { sh: on.fact[`fresh${n}_sh`], mh: on.fact[`fresh${n}_mh`] },
+    off: { sh: off.fact[`fresh${n}_sh`], mh: off.fact[`fresh${n}_mh`] } });
+export const memoryAgentBench = {
+    published: mabPublished as { source: string; url: string; chunk_size: { rag_agents: number; memory_agents: number };
+        rows: Record<string, { kind: string; fc_sh: number; fc_mh: number }> },
+    recallic: { chunk512: mabArm(mabFirstRun as MabReport, "chunk512"), chunk4096: mabArm(mabFirstRun as MabReport, "chunk4096") },
+    fresh: [fresh(mabFresh1On as MabReport, mabFresh1Off as MabReport, 1), fresh(mabFresh2On as MabReport, mabFresh2Off as MabReport, 2),
+            fresh(mabFresh3On as MabReport, mabFresh3Off as MabReport, 3)],
 };

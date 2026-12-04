@@ -8,8 +8,8 @@ max 10 tokens, the benchmark's own prompt and substring-exact-match scoring; top
 
 | | Single-hop (sh_262k) | Multi-hop (mh_262k) |
 |---|---|---|
-| Recallic, 4096-token chunks (the main-table input) | **50** | 4 |
-| Recallic, 512-token chunks (the benchmark's ablation setting) | **59** | 4 |
+| Recallic, 4096-token chunks (the paper's setting for Mem0, Cognee, Zep, MIRIX) | **50** | 4 |
+| Recallic, 512-token chunks (the paper's setting for the RAG agents on this task) | **59** | 4 |
 | Recallic, one fact per message (not a benchmark setting) | **51** | 5 |
 | *Published, paper Table 3 (gpt-4o-mini; run by the paper's authors):* | | |
 | HippoRAG-v2 | 54 | 5 |
@@ -19,7 +19,12 @@ max 10 tokens, the benchmark's own prompt and substring-exact-match scoring; top
 | Mem0 | 18 | 2 |
 | Zep | 7 | 3 |
 
-Source of the published rows: Hu et al., arXiv 2507.05257 (Table 3; the 262k column of Table 10 agrees).
+Source of the published rows: Hu et al., arXiv 2507.05257 v4 (ICLR 2026), Table 3, read verbatim from the PDF
+(published_rows.json). **Correction (same day):** the paper (section 4.1) uses 512-token chunks for the RAG agents on
+this task (BM25, HippoRAG-v2, the embedding RAGs) and 4096 for Mem0, Cognee, Zep and MIRIX; the repo's dataset config
+says 4096, which PROTOCOL.md followed in calling 4096 "the main-table input". Both Recallic arms were registered
+before the run, so the like-for-like comparisons are: 512 (59) against BM25 (48) and HippoRAG-v2 (54); 4096 (50)
+against Mem0 (18), Cognee (28) and Zep (7).
 
 ## Diagnostics (recorded, not the score)
 

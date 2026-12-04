@@ -2,15 +2,17 @@ import type { Metadata } from "next";
 import { Nav } from "@/components/site/Nav";
 import { Footer } from "@/components/site/Footer";
 import { ButtonLink, DataTable, Eyebrow, Headline, Lede, Section } from "@/components/site/ui";
-import { changingFacts as cf, mem0Comparison as m, perMillion, versusMem0 } from "@/lib/results";
+import { changingFacts as cf, mem0Comparison as m, memoryAgentBench as mab, perMillion, versusMem0 } from "@/lib/results";
 
 /* Recallic vs Mem0, Zep and Letta. Every Mem0 number is read from eval/results/mem0_comparison/summary.json; Zep and Letta
    are described from their own public documentation only (not benchmarked by us), and the page says so. */
 
 const GH = "https://github.com/Recallic/Recallic/tree/main/eval/results/mem0_comparison";
 const GH_CF = GH + "/asof-fresh4-2026-12-03";
+const GH_MAB = "https://github.com/Recallic/Recallic/tree/main/eval/results/memoryagentbench";
 const DESCRIPTION = "How Recallic compares with Mem0, Zep and Letta: a self-hosted memory layer for AI agents that stores and searches " +
-    "without LLM calls and says when it doesn't know. Measured head-to-head with Mem0 and Zep's Graphiti; Letta compared by design.";
+    "without LLM calls and says when it doesn't know. Measured head-to-head with Mem0 and Zep's Graphiti, and on the public " +
+    "MemoryAgentBench; Letta compared by design.";
 
 export const metadata: Metadata = {
     title: "Recallic vs Mem0, Zep and Letta",
@@ -63,6 +65,21 @@ export default function ComparePage() {
         ["Time to save one message (median)", `${secs(rc.storeMs ?? 0)} s`, `${secs(m0.storeMs ?? 0)} s`, `${secs(gz.storeMs ?? 0)} s`],
         ["Time to recall (median)", `${secs(rc.recallMs ?? 0)} s`, `${secs(m0.recallMs ?? 0)} s`, `${secs(gz.recallMs ?? 0)} s`],
     ];
+    const pub = mab.published.rows, rc5 = mab.recallic.chunk512, rc4 = mab.recallic.chunk4096;
+    const mabRows: React.ReactNode[][] = [
+        [<strong key="r5">Recallic</strong>, mab.published.chunk_size.rag_agents, <strong key="r5s">{rc5.sh}</strong>, rc5.mh],
+        ["HippoRAG-v2", mab.published.chunk_size.rag_agents, pub["HippoRAG-v2"].fc_sh, pub["HippoRAG-v2"].fc_mh],
+        ["BM25 keyword search", mab.published.chunk_size.rag_agents, pub["BM25"].fc_sh, pub["BM25"].fc_mh],
+        [<strong key="r4">Recallic</strong>, mab.published.chunk_size.memory_agents, <strong key="r4s">{rc4.sh}</strong>, rc4.mh],
+        ["Cognee", mab.published.chunk_size.memory_agents, pub["Cognee"].fc_sh, pub["Cognee"].fc_mh],
+        ["Mem0", mab.published.chunk_size.memory_agents, pub["Mem0"].fc_sh, pub["Mem0"].fc_mh],
+        ["Zep", mab.published.chunk_size.memory_agents, pub["Zep"].fc_sh, pub["Zep"].fc_mh],
+        ["gpt-4o-mini reading all 262k tokens", "\u2013", pub["GPT-4o-mini (whole context)"].fc_sh, pub["GPT-4o-mini (whole context)"].fc_mh],
+    ];
+    const timesMem0 = (rc4.sh / pub["Mem0"].fc_sh).toFixed(1);
+    const versions = ["First version", "Any verb, value first", "Plus a value check (current)"];
+    const freshRows: React.ReactNode[][] = mab.fresh.map((f, i) => [
+        `Set ${i + 1}`, versions[i], f.off.sh, <strong key={i}>{f.on.sh}</strong>, `${f.off.mh} \u2192 ${f.on.mh}`]);
     return (
         <main>
             <Nav />
@@ -164,6 +181,47 @@ export default function ComparePage() {
             </Section>
 
             <Section>
+                <Eyebrow>A public benchmark: MemoryAgentBench</Eyebrow>
+                <Headline>{timesMem0}&times; Mem0 on facts that get overwritten.</Headline>
+                <Lede className="mt-5 max-w-[760px]">
+                    MemoryAgentBench&rsquo;s FactConsolidation test (ICLR 2026) gives a memory 262,000 tokens of numbered facts in
+                    which later facts overwrite earlier ones, then asks 100 single-hop questions (&ldquo;Who founded X?&rdquo;)
+                    and 100 multi-hop questions (&ldquo;Where was the founder of X born?&rdquo;). The same AI (gpt-4o-mini), the
+                    benchmark&rsquo;s own prompt and scoring, top 10 results. We ran Recallic with the paper&rsquo;s two chunk
+                    sizes; the other rows are the paper&rsquo;s.
+                </Lede>
+                <div className="mt-8">
+                    <DataTable head={["", "Chunk size (tokens)", "Single-hop (of 100)", "Multi-hop (of 100)"]} rows={mabRows} />
+                </div>
+                <div className="mt-6 space-y-3 text-[15px] text-ink-2 max-w-[760px] leading-relaxed">
+                    <p>
+                        <strong className="text-ink">Like for like:</strong> the paper runs search systems such as BM25 and
+                        HippoRAG-v2 on {mab.published.chunk_size.rag_agents}-token chunks and memory layers such as Mem0 and Zep on
+                        {" "}{mab.published.chunk_size.memory_agents}-token chunks, so Recallic was run both ways. Multi-hop stays hard
+                        for every system.
+                    </p>
+                    <p>
+                        <strong className="text-ink">Told one fact at a time.</strong> Apps usually hand memory one statement at a
+                        time. Recallic now drops a memory when a later one restates it with a new value (&ldquo;X was developed by
+                        Apple&rdquo; &rarr; &ldquo;X was developed by Boeing&rdquo;), without any LLM call. Tested on three fresh sets
+                        in the benchmark&rsquo;s format, each written by a separate agent that never saw Recallic&rsquo;s code, run
+                        once per version:
+                    </p>
+                </div>
+                <div className="mt-6">
+                    <DataTable head={["", "Version", "Single-hop, before", "Single-hop, after", "Multi-hop, before \u2192 after"]} rows={freshRows} />
+                </div>
+                <p className="mt-5 text-[13px] text-ink-3 max-w-[760px]">
+                    Published rows: <a className="text-accent underline" href={mab.published.url}>Hu et al., Table 3</a>, run by the
+                    paper&rsquo;s authors with GPT-4o-mini; Recallic&rsquo;s runs are ours, with the same protocol. The rule leaves
+                    questions, events and &ldquo;I / you&rdquo; preferences alone: across 1.8 million message pairs of the LoCoMo
+                    conversations and our own test chats it fired zero times. Multi-hop on the fresh sets is a percentage of 50
+                    questions. Every answer and the protocol, written before each run:{" "}
+                    <a className="text-accent underline" href={GH_MAB}>eval/results/memoryagentbench</a>.
+                </p>
+            </Section>
+
+            <Section tone="cloud">
                 <Eyebrow>Which one should you use?</Eyebrow>
                 <div className="mt-6 grid gap-5 md:grid-cols-2">
                     {[

@@ -96,3 +96,9 @@ on `eval/data/fresh/memoryagentbench/set3.json`, written by another separate age
 allowed to read sets 1 and 2), three ways: loose + value guard, loose (amendment 3), rule off. Same run setup as
 amendment 2. Published whichever way it falls; the guard becomes the default only if it does not lose on set 3 and adds
 no firings on the safety data.
+
+## Correction (2026-12-04, after amendment 4)
+
+The paper (arXiv 2507.05257 v4, section 4.1) runs the RAG agents on this task with 512-token chunks and Mem0, Cognee,
+Zep and MIRIX with 4096. Arm 1 was called "the main-table input" from the repo's dataset config (4096); it is the
+memory agents' setting, and arm 2 (512) is the RAG agents'. No run changes; both arms were registered before the run.

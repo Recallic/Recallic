@@ -1,0 +1,18 @@
+{
+ "source": "Hu et al., Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions (MemoryAgentBench), arXiv 2507.05257 v4, ICLR 2026, Table 3",
+ "url": "https://arxiv.org/abs/2507.05257",
+ "read": "2026-12-04, verbatim from the PDF",
+ "metric": "accuracy %, substring exact match, 262k sets, 100 questions each",
+ "backbone": "GPT-4o-mini for all RAG agents and commercial memory agents (Table 3 caption)",
+ "chunk_size": {"rag_agents": 512, "memory_agents": 4096, "note": "section 4.1: 512 for all Selective Forgetting tasks; 4096 for Mem0, Cognee, Zep and MIRIX"},
+ "rows": {
+  "BM25": {"kind": "rag", "fc_sh": 48.0, "fc_mh": 3.0},
+  "HippoRAG-v2": {"kind": "rag", "fc_sh": 54.0, "fc_mh": 5.0},
+  "Text-Embed-3-Large": {"kind": "rag", "fc_sh": 28.0, "fc_mh": 4.0},
+  "Mem0": {"kind": "memory", "fc_sh": 18.0, "fc_mh": 2.0},
+  "Cognee": {"kind": "memory", "fc_sh": 28.0, "fc_mh": 3.0},
+  "Zep": {"kind": "memory", "fc_sh": 7.0, "fc_mh": 3.0},
+  "MemGPT": {"kind": "agentic", "fc_sh": 28.0, "fc_mh": 3.0},
+  "GPT-4o-mini (whole context)": {"kind": "long_context", "fc_sh": 45.0, "fc_mh": 5.0}
+ }
+}
