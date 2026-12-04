@@ -1,0 +1,10 @@
+{
+ "fact": {
+  "factconsolidation_sh_6k": 98.0,
+  "factconsolidation_mh_6k": 58.0,
+  "factconsolidation_sh_32k": 91.0,
+  "factconsolidation_mh_32k": 39.0,
+  "factconsolidation_sh_64k": 96.0,
+  "factconsolidation_mh_64k": 44.0
+ }
+}

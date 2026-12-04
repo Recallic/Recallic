@@ -342,6 +342,16 @@ recall:
   # candidates further down that mention a name the top `seeds` results mention and the question does not
   # (by: entities; or by: meaning, closeness alone), ranked by closeness to the question plus those results.
   # For multi-hop questions. Off until measured (eval/results/ranking).
+  # Multi-hop (recall_engine._multi_hop; LLM-free, 4 Dec 2026, in development): names the top results add to the
+  # question become a second search; its hits take the last `slots` places. eval/memoryagentbench PROTOCOL amendment 5.
+  multi_hop:
+    enabled: false
+    seeds: 3
+    terms: 4
+    per_term: 2
+    slots: 4
+    rounds: 2
+    subject_only: true   # only hits whose subject is the name ("Mozart was born in ..."); quiet in chats
   bridge:
     enabled: false
     by: entities

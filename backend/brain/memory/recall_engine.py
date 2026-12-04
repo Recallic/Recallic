@@ -216,7 +216,8 @@ class RecallEngine:
             sim = self.semantic.cosine(q_vec, vec)
             c["semantic_score"] = 0.0 if sim is None else sim
 
-    def _after_decision(self, user_id, agent_id, query, final, resolved, seen_ids, q_vec, analysis, top_k, deep=None):
+    def _after_decision(self, user_id, agent_id, query, final, resolved, seen_ids, q_vec, analysis, top_k, deep=None,
+                        as_of=None):
         """
         Refills the places after the first results once recall has decided to answer:
         recall.second_pass proposes memories the first ranking under-ranks (a second search and the
@@ -230,7 +231,8 @@ class RecallEngine:
         keep = rr["keep"] if rerank_after else int(sp.get("keep", 5))
         if top_k <= keep or not (sp.get("enabled", False) or rerank_after):
             return final
-        head = final[:keep] + [m for m in final[keep:] if m.get("_answer_ok")]
+        # recall.multi_hop's finds stay too: the second pass's neighbouring messages would otherwise replace them
+        head = final[:keep] + [m for m in final[keep:] if m.get("_answer_ok") or m.get("found_by") == "multi_hop"]
         kept = {m["id"] for m in head}
         rest = [m for m in final[keep:] if m["id"] not in kept]
         rest += [m for m in resolved if m["id"] not in kept and m["id"] not in {r["id"] for r in rest}]
@@ -239,7 +241,9 @@ class RecallEngine:
             ordered = self._second_pass(user_id, agent_id, ordered, len(head), seen_ids, q_vec, analysis)
         if rerank_after:
             ordered = self._rerank(query, ordered, len(head), user_id, agent_id)
-        return ordered[:top_k]
+        # the second search can bring back a memory recall.supersede dropped ("Akio Morita founded Panasonic" after
+        # "Soichiro Honda founded Panasonic"): drop it again
+        return self._drop_superseded(ordered, as_of)[:top_k]
 
     def _rerank(self, query, ordered, n_head, user_id=None, agent_id=None):
         """
@@ -468,6 +472,99 @@ class RecallEngine:
                 return "low_trust"
         return None
 
+    _NAME_SPAN = re.compile(r"[A-Z][\w'\u2019.&-]*(?:(?:\s+(?:of|the|de|da|del|di|du|von|van|der|la|le|and|y|on|upon)"
+                            r")*\s+[A-Z][\w'\u2019.&-]*)*")
+    _LIST_MARK = re.compile(r"^\s*(?:\d+[.)]|[-*\u2022])\s+")
+
+    @classmethod
+    def _names(cls, text):
+        """Capitalised spans as written ("The Marriage of Figaro", "Thomas Kyd"); a lone sentence-initial word drops."""
+        text = cls._LIST_MARK.sub("", text or "")
+        out = []
+        for m in cls._NAME_SPAN.finditer(text):
+            span = m.group(0).strip(" .,'\u2019")
+            if m.start() == 0 and " " not in span:
+                continue  # "The", "What", "Anna" at the start of a sentence: too often not a name
+            if span.lower().startswith("the ") and m.start() == 0:
+                span = span[4:]
+            if span:
+                out.append(span)
+        return out
+
+    @classmethod
+    def _relation_words(cls, text):
+        """What a statement says, without its names: "Universal Pictures is a subsidiary of Banco Santander." ->
+        "is a subsidiary of"."""
+        text = cls._LIST_MARK.sub("", text or "")
+        for n in sorted(cls._names(text), key=len, reverse=True):
+            text = text.replace(n, " ")
+        text = re.sub(r"^\s*the\s+", " ", text, flags=re.I)
+        return " ".join(re.findall(r"[a-z]+", text.lower()))
+
+    def _multi_hop(self, user_id, agent_id, query, resolved, top_k):
+        """
+        recall.multi_hop (LLM-free bridge hop): "Where was the author of X born?" -- the first search finds "The author
+        of X is Y" but not "Y was born in Z", which shares no words with the question. The names the top `seeds`
+        results add to the question become a second search (name + question); hits that mention the name take the
+        last `slots` of the top_k places. Up to `rounds` rounds, for three-step chains. Older restated values are
+        dropped as by recall.supersede.
+        """
+        cfg = settings.get("recall.multi_hop", {}) or {}
+        slots = min(int(cfg.get("slots", 4)), max(top_k - 1, 0))
+        if not cfg.get("enabled", False) or slots <= 0 or not resolved:
+            return resolved
+        keep = top_k - slots
+        head, picked = list(resolved[:keep]), []
+        seen = {m["id"] for m in head}
+        known = {n.lower() for n in self._names(query)}
+        frontier = resolved[:int(cfg.get("seeds", 3))]
+        for _ in range(int(cfg.get("rounds", 2))):
+            terms, source = [], {}
+            for m in frontier:
+                for n in self._names(m.get("content", "")):
+                    if n.lower() not in known and n.lower() not in query.lower() and n not in terms:
+                        terms.append(n)
+                        source[n] = m.get("content", "")
+            terms = terms[:int(cfg.get("terms", 4))]
+            if not terms:
+                break
+            known |= {t.lower() for t in terms}
+            found = []
+            for term in terms:
+                q2 = f"{term} {query}"
+                cands = self._generate_candidates(user_id, q2, agent_id, self.semantic.embed(q2))
+                hits = [h for h in self._score(cands, analyze_query(q2), agent_id)
+                        if h["id"] not in seen and term.lower() in (h.get("content") or "").lower()]
+                # facts about the name ("Verdi plays the drums", "The capital of Austria is ...") first; with
+                # subject_only (default) the others are dropped: chat lines start "[date] Speaker:", and pulling in
+                # every line that mentions a name cost LoCoMo recall (eval/results/memoryagentbench/multihop-dev)
+                about_re = re.compile(rf"^(?:the\s+[\w\s'\u2019-]{{1,40}}?\s+of\s+(?:the\s+)?)?{re.escape(term.lower())}\b")
+                is_about = lambda h: bool(about_re.match(  # noqa: E731
+                    self._LIST_MARK.sub("", h.get("content") or "").lower().lstrip()))
+                hits.sort(key=lambda h: not is_about(h))
+                if cfg.get("subject_only", True):
+                    hits = [h for h in hits if is_about(h)]
+                # not the same relation again ("X is a subsidiary of Y" -> "Y is a subsidiary of Z"): an AI chains
+                # through it and answers Z to a one-step question
+                rel = self._relation_words(source.get(term, ""))
+                hits = [h for h in hits if self._relation_words(h.get("content") or "") != rel]
+                for h in hits[:int(cfg.get("per_term", 2))]:
+                    h["found_by"] = "multi_hop"
+                    seen.add(h["id"])
+                    found.append(h)
+            if not found:
+                break
+            picked += found
+            frontier = found
+        if not picked:
+            return resolved
+        merged = self._drop_superseded(head + picked, None)
+        merged_ids = {m["id"] for m in merged}
+        head = [m for m in head if m["id"] in merged_ids]
+        picked = [m for m in picked if m["id"] in merged_ids][:slots]
+        ids = {m["id"] for m in head + picked}
+        return head + picked + [m for m in resolved[keep:] if m["id"] not in ids]
+
     @staticmethod
     def _drop_superseded(resolved, as_of):
         """recall.supersede (on by default since 4 Dec 2026): among the top candidates, drop a memory that a later one restates
@@ -604,6 +701,7 @@ class RecallEngine:
             if rerank_first is True or (rerank_first == "chat" and self._chat_memories(resolved[:max(top_k, 10)])):
                 resolved = self._rerank(asked, resolved, 0, user_id, agent_id)
             resolved = self._bridge(asked, resolved, top_k, q_vec, all_scored)
+            resolved = self._multi_hop(user_id, agent_id, effective_query, resolved, top_k)
             final = resolved[:top_k]
             t = checker.threshold()
             if modes.current() == "helpful":
@@ -691,7 +789,7 @@ class RecallEngine:
             # recall.second_pass and recall.rerank: applied after the answer-or-decline
             # decision, so they cannot change it
             final = self._after_decision(user_id, agent_id, asked, final, resolved, {r["id"] for r in ranked},
-                                         q_vec, analysis, top_k, deep)
+                                         q_vec, analysis, top_k, deep, as_of=as_of)
 
         recall_id = uuid.uuid4().hex
         ops.append(lambda: self.recall_log.log(recall_id, user_id, all_scored))

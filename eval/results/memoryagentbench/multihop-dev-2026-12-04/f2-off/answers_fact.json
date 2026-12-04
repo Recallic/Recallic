@@ -1,0 +1,1057 @@
+{
+ "fresh2_sh|0": {
+  "answer": "pop rock",
+  "gold": [
+   "pop rock"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|1": {
+  "answer": "Birmingham, Alabama",
+  "gold": [
+   "Birmingham, Alabama"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|2": {
+  "answer": "John Lennon",
+  "gold": [
+   "John Lennon"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|3": {
+  "answer": "Thomas Mann",
+  "gold": [
+   "Ernest Hemingway"
+  ],
+  "correct": false
+ },
+ "fresh2_sh|4": {
+  "answer": "Basque",
+  "gold": [
+   "Basque"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|5": {
+  "answer": "1309",
+  "gold": [
+   "1309"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|6": {
+  "answer": "Bangladesh",
+  "gold": [
+   "Bangladesh"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|7": {
+  "answer": "Japan",
+  "gold": [
+   "Japan"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|8": {
+  "answer": "Steve Jobs",
+  "gold": [
+   "Steve Jobs"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|9": {
+  "answer": "Brasilia",
+  "gold": [
+   "Brasilia"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|10": {
+  "answer": "software",
+  "gold": [
+   "software"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|11": {
+  "answer": "2016",
+  "gold": [
+   "2016"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|12": {
+  "answer": "Athens",
+  "gold": [
+   "Steventon"
+  ],
+  "correct": false
+ },
+ "fresh2_sh|13": {
+  "answer": "Europe",
+  "gold": [
+   "Oceania"
+  ],
+  "correct": false
+ },
+ "fresh2_sh|14": {
+  "answer": "Mongolian tugrik",
+  "gold": [
+   "Polish zloty"
+  ],
+  "correct": false
+ },
+ "fresh2_sh|15": {
+  "answer": "Hindi",
+  "gold": [
+   "Hindi"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|16": {
+  "answer": "India",
+  "gold": [
+   "India"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|17": {
+  "answer": "James Cameron",
+  "gold": [
+   "Akira Kurosawa"
+  ],
+  "correct": false
+ },
+ "fresh2_sh|18": {
+  "answer": "Romanian",
+  "gold": [
+   "Romanian"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|19": {
+  "answer": "Sam Worthington",
+  "gold": [
+   "Mads Mikkelsen"
+  ],
+  "correct": false
+ },
+ "fresh2_sh|20": {
+  "answer": "1962",
+  "gold": [
+   "1962"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|21": {
+  "answer": "Egypt",
+  "gold": [
+   "Egypt"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|22": {
+  "answer": "C. V. Raman",
+  "gold": [
+   "C. V. Raman"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|23": {
+  "answer": "2008",
+  "gold": [
+   "2008"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|24": {
+  "answer": "Austroasiatic language family.",
+  "gold": [
+   "Japonic"
+  ],
+  "correct": false
+ },
+ "fresh2_sh|25": {
+  "answer": "Latin",
+  "gold": [
+   "Telugu"
+  ],
+  "correct": false
+ },
+ "fresh2_sh|26": {
+  "answer": "1915",
+  "gold": [
+   "1915"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|27": {
+  "answer": "Verdun",
+  "gold": [
+   "Verdun"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|28": {
+  "answer": "South Korea",
+  "gold": [
+   "South Korea"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|29": {
+  "answer": "French",
+  "gold": [
+   "French"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|30": {
+  "answer": "Guillermo del Toro directed Pan's Labyrinth",
+  "gold": [
+   "fashion designer"
+  ],
+  "correct": false
+ },
+ "fresh2_sh|31": {
+  "answer": "Baidu",
+  "gold": [
+   "Baidu"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|32": {
+  "answer": "1939",
+  "gold": [
+   "1939"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|33": {
+  "answer": "Ignatius of Loyola",
+  "gold": [
+   "Ignatius of Loyola"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|34": {
+  "answer": "Iran",
+  "gold": [
+   "Peru"
+  ],
+  "correct": false
+ },
+ "fresh2_sh|35": {
+  "answer": "Analects",
+  "gold": [
+   "Analects"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|36": {
+  "answer": "Gimhae",
+  "gold": [
+   "Gimhae"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|37": {
+  "answer": "Premier League",
+  "gold": [
+   "the Premier League",
+   "Premier League"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|38": {
+  "answer": "Basketball",
+  "gold": [
+   "rugby union"
+  ],
+  "correct": false
+ },
+ "fresh2_sh|39": {
+  "answer": "Kitee",
+  "gold": [
+   "Kitee"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|40": {
+  "answer": "1617",
+  "gold": [
+   "1617"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|41": {
+  "answer": "Rough Trade",
+  "gold": [
+   "Rough Trade"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|42": {
+  "answer": "Meryl Streep",
+  "gold": [
+   "Meryl Streep"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|43": {
+  "answer": "Boston",
+  "gold": [
+   "Boston"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|44": {
+  "answer": "Linus Torvalds",
+  "gold": [
+   "Linus Torvalds"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|45": {
+  "answer": "Julia Gillard",
+  "gold": [
+   "Julia Gillard"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|46": {
+  "answer": "Ecole Normale Superieure",
+  "gold": [
+   "Ecole Normale Superieure"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|47": {
+  "answer": "Turing Award",
+  "gold": [
+   "Turing Award"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|48": {
+  "answer": "Canva",
+  "gold": [
+   "Canva"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|49": {
+  "answer": "Niskayuna",
+  "gold": [
+   "Niskayuna"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|50": {
+  "answer": "Pele",
+  "gold": [
+   "Pele"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|51": {
+  "answer": "synth-pop",
+  "gold": [
+   "synth-pop"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|52": {
+  "answer": "Bengaluru",
+  "gold": [
+   "Bengaluru"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|53": {
+  "answer": "Caetano Veloso",
+  "gold": [
+   "Caetano Veloso"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|54": {
+  "answer": "Franz Kafka",
+  "gold": [
+   "Leo Tolstoy"
+  ],
+  "correct": false
+ },
+ "fresh2_sh|55": {
+  "answer": "Nepali",
+  "gold": [
+   "Nepali"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|56": {
+  "answer": "1940",
+  "gold": [
+   "1940"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|57": {
+  "answer": "Portugal",
+  "gold": [
+   "Switzerland"
+  ],
+  "correct": false
+ },
+ "fresh2_sh|58": {
+  "answer": "Austria",
+  "gold": [
+   "Austria"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|59": {
+  "answer": "Dhirubhai Ambani",
+  "gold": [
+   "Dhirubhai Ambani"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|60": {
+  "answer": "information technology",
+  "gold": [
+   "information technology"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|61": {
+  "answer": "Washington, D.C.",
+  "gold": [
+   "Porbandar"
+  ],
+  "correct": false
+ },
+ "fresh2_sh|62": {
+  "answer": "Oceania",
+  "gold": [
+   "Oceania"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|63": {
+  "answer": "Saudi riyal",
+  "gold": [
+   "Saudi riyal"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|64": {
+  "answer": "Filipino",
+  "gold": [
+   "Filipino"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|65": {
+  "answer": "Jamaica",
+  "gold": [
+   "Jamaica"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|66": {
+  "answer": "Denis Villeneuve",
+  "gold": [
+   "Denis Villeneuve"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|67": {
+  "answer": "Filipino",
+  "gold": [
+   "Filipino"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|68": {
+  "answer": "Cate Blanchett",
+  "gold": [
+   "Cate Blanchett"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|69": {
+  "answer": "2011",
+  "gold": [
+   "2011"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|70": {
+  "answer": "Cuba",
+  "gold": [
+   "Cuba"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|71": {
+  "answer": "Larry Page",
+  "gold": [
+   "Larry Page"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|72": {
+  "answer": "Answer: 1906",
+  "gold": [
+   "1906"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|73": {
+  "answer": "Gujarati script",
+  "gold": [
+   "Gujarati"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|74": {
+  "answer": "1947",
+  "gold": [
+   "1947"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|75": {
+  "answer": "Taganrog",
+  "gold": [
+   "Taganrog"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|76": {
+  "answer": "Filipino",
+  "gold": [
+   "Filipino"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|77": {
+  "answer": "Roger Federer received the NBA Most Valuable Player Award.",
+  "gold": [
+   "chemist"
+  ],
+  "correct": false
+ },
+ "fresh2_sh|78": {
+  "answer": "PepsiCo",
+  "gold": [
+   "Lamborghini"
+  ],
+  "correct": false
+ },
+ "fresh2_sh|79": {
+  "answer": "2004",
+  "gold": [
+   "1972"
+  ],
+  "correct": false
+ },
+ "fresh2_sh|80": {
+  "answer": "Baha'u'llah",
+  "gold": [
+   "Guru Nanak"
+  ],
+  "correct": false
+ },
+ "fresh2_sh|81": {
+  "answer": "Netherlands",
+  "gold": [
+   "Netherlands"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|82": {
+  "answer": "Analects",
+  "gold": [
+   "Avesta"
+  ],
+  "correct": false
+ },
+ "fresh2_sh|83": {
+  "answer": "Prayagraj",
+  "gold": [
+   "Prayagraj"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|84": {
+  "answer": "Premier League",
+  "gold": [
+   "Ligue 1"
+  ],
+  "correct": false
+ },
+ "fresh2_sh|85": {
+  "answer": "football",
+  "gold": [
+   "American football"
+  ],
+  "correct": false
+ },
+ "fresh2_sh|86": {
+  "answer": "Portland, Oregon.",
+  "gold": [
+   "Portland, Oregon"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|87": {
+  "answer": "1780",
+  "gold": [
+   "1780"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|88": {
+  "answer": "Penelope Cruz",
+  "gold": [
+   "Paul Allen"
+  ],
+  "correct": false
+ },
+ "fresh2_sh|89": {
+  "answer": "Bangkok",
+  "gold": [
+   "Bangkok"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|90": {
+  "answer": "Steve Wozniak",
+  "gold": [
+   "Steve Wozniak"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|91": {
+  "answer": "Indira Gandhi",
+  "gold": [
+   "Jawaharlal Nehru"
+  ],
+  "correct": false
+ },
+ "fresh2_sh|92": {
+  "answer": "Order of Australia",
+  "gold": [
+   "Order of Australia"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|93": {
+  "answer": "Netflix",
+  "gold": [
+   "Netflix"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|94": {
+  "answer": "White Plains",
+  "gold": [
+   "White Plains"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|95": {
+  "answer": "Ronaldo Nazario",
+  "gold": [
+   "Ronaldo Nazario"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|96": {
+  "answer": "Addis Ababa",
+  "gold": [
+   "Addis Ababa"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|97": {
+  "answer": "Bjork",
+  "gold": [
+   "Bjork"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|98": {
+  "answer": "Telugu",
+  "gold": [
+   "Telugu"
+  ],
+  "correct": true
+ },
+ "fresh2_sh|99": {
+  "answer": "Cuba",
+  "gold": [
+   "Cuba"
+  ],
+  "correct": true
+ },
+ "fresh2_mh|0": {
+  "answer": "Amsterdam",
+  "gold": [
+   "San Francisco"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|1": {
+  "answer": "Meryl Streep",
+  "gold": [
+   "Meryl Streep"
+  ],
+  "correct": true
+ },
+ "fresh2_mh|2": {
+  "answer": "Mads Mikkelsen played the lead role in",
+  "gold": [
+   "Golden Bear"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|3": {
+  "answer": "Cantonese",
+  "gold": [
+   "Cantonese"
+  ],
+  "correct": true
+ },
+ "fresh2_mh|4": {
+  "answer": "James Cameron",
+  "gold": [
+   "Tokyo"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|5": {
+  "answer": "Vietnamese",
+  "gold": [
+   "Japonic"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|6": {
+  "answer": "Answer: John Lennon",
+  "gold": [
+   "University of Tokyo"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|7": {
+  "answer": "Huawei",
+  "gold": [
+   "Steve Wozniak"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|8": {
+  "answer": "1969",
+  "gold": [
+   "1969"
+  ],
+  "correct": true
+ },
+ "fresh2_mh|9": {
+  "answer": "United States",
+  "gold": [
+   "United States",
+   "USA",
+   "US",
+   "United States of America"
+  ],
+  "correct": true
+ },
+ "fresh2_mh|10": {
+  "answer": "Germany",
+  "gold": [
+   "Sweden"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|11": {
+  "answer": "Euro",
+  "gold": [
+   "Saudi riyal"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|12": {
+  "answer": "Waterloo",
+  "gold": [
+   "Copenhagen"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|13": {
+  "answer": "Caetano Veloso",
+  "gold": [
+   "1942"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|14": {
+  "answer": "Birmingham",
+  "gold": [
+   "New Delhi"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|15": {
+  "answer": "Julius Nyerere",
+  "gold": [
+   "Jawaharlal Nehru"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|16": {
+  "answer": "Directs films.",
+  "gold": [
+   "fashion designer"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|17": {
+  "answer": "1817",
+  "gold": [
+   "1469"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|18": {
+  "answer": "Film industry",
+  "gold": [
+   "streaming media"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|19": {
+  "answer": "Mumbai",
+  "gold": [
+   "Athens, Georgia"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|20": {
+  "answer": "Cantonese",
+  "gold": [
+   "Han"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|21": {
+  "answer": "Spain",
+  "gold": [
+   "Spain"
+  ],
+  "correct": true
+ },
+ "fresh2_mh|22": {
+  "answer": "Basque",
+  "gold": [
+   "Vasconic"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|23": {
+  "answer": "Cristiano Ronaldo",
+  "gold": [
+   "South Korea"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|24": {
+  "answer": "Russia",
+  "gold": [
+   "India"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|25": {
+  "answer": "Spain",
+  "gold": [
+   "Bangladesh"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|26": {
+  "answer": "John Adams",
+  "gold": [
+   "Paul Allen"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|27": {
+  "answer": "Karl Benz",
+  "gold": [
+   "1947"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|28": {
+  "answer": "English",
+  "gold": [
+   "Mandarin Chinese",
+   "Mandarin"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|29": {
+  "answer": "India",
+  "gold": [
+   "India"
+  ],
+  "correct": true
+ },
+ "fresh2_mh|30": {
+  "answer": "The knowledge pool does not contain information about the currency",
+  "gold": [
+   "Cuban peso"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|31": {
+  "answer": "Nelson Mandela",
+  "gold": [
+   "Australia"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|32": {
+  "answer": "Berkeley",
+  "gold": [
+   "Seoul"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|33": {
+  "answer": "Switzerland",
+  "gold": [
+   "Portugal"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|34": {
+  "answer": "India",
+  "gold": [
+   "France"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|35": {
+  "answer": "1965",
+  "gold": [
+   "1963"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|36": {
+  "answer": "Pierre Trudeau",
+  "gold": [
+   "Julius Nyerere"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|37": {
+  "answer": "BYD",
+  "gold": [
+   "Brian Chesky"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|38": {
+  "answer": "English",
+  "gold": [
+   "Finnish"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|39": {
+  "answer": "Moscow",
+  "gold": [
+   "Verdun"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|40": {
+  "answer": "Ireland",
+  "gold": [
+   "France"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|41": {
+  "answer": "Milan",
+  "gold": [
+   "Taipei"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|42": {
+  "answer": "1080",
+  "gold": [
+   "1915"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|43": {
+  "answer": "There is no information about the head coach of Juventus",
+  "gold": [
+   "1940"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|44": {
+  "answer": "beverages industry",
+  "gold": [
+   "internet services"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|45": {
+  "answer": "Beijing",
+  "gold": [
+   "Niskayuna"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|46": {
+  "answer": "Ignatius of Loyola",
+  "gold": [
+   "priest"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|47": {
+  "answer": "Fidel Castro",
+  "gold": [
+   "Paul Allen"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|48": {
+  "answer": "Steve Jobs",
+  "gold": [
+   "Canva"
+  ],
+  "correct": false
+ },
+ "fresh2_mh|49": {
+  "answer": "Asia",
+  "gold": [
+   "Africa"
+  ],
+  "correct": false
+ }
+}

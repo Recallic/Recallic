@@ -102,3 +102,25 @@ no firings on the safety data.
 The paper (arXiv 2507.05257 v4, section 4.1) runs the RAG agents on this task with 512-token chunks and Mem0, Cognee,
 Zep and MIRIX with 4096. Arm 1 was called "the main-table input" from the repo's dataset config (4096); it is the
 memory agents' setting, and arm 2 (512) is the RAG agents'. No run changes; both arms were registered before the run.
+
+## Amendment 5: LLM-free bridge hop for multi-hop questions (2026-12-04, written before set 4 exists)
+
+Multi-hop stays low for every system (Recallic 16 % on fresh set 3; the paper's best memory agent 5 %). Cause seen on
+dev: the second-hop fact shares almost no words with the question, so the first search never returns it. New step,
+built on dev only (MemoryAgentBench 6k/32k/64k and fresh sets 1-3, all now development data): after the first search,
+the names the top results add to the question become a second search, whose hits get some of the top-10 places; up to
+two rounds. No LLM call. Test once on `eval/data/fresh/memoryagentbench/set4.json`, written by another separate agent
+(not allowed to read sets 1-3), weighted to multi-hop. Same run setup as amendment 2, two ways: with and without the
+new step (supersede on in both). Published whichever way it falls; it becomes the default only if single-hop does not
+drop on set 4 and the LoCoMo safety check (below) shows no loss.
+
+### Amendment 5, dev results (written before the set 4 run)
+
+`recall.multi_hop` (recall_engine._multi_hop) as fixed on dev: names in the top 3 results not in the question ->
+second search (name + question), facts whose subject is the name first, skipping facts that restate the first fact's
+relation; up to 4 names, 2 hits each, 2 rounds; hits take the last 4 of the top 10 and keep them through the second
+pass. Two fixes found on dev and applied to both arms: the second pass's neighbouring messages no longer push the hop's
+hits out, and recall.supersede is applied again after the second pass (it could bring back a replaced memory).
+Dev, gpt-4o-mini, accuracy %, hop off -> on: multi-hop MAB 6k/32k/64k 36/18/14 -> 58/39/44, fresh set 1 28 -> 62,
+set 2 12 -> 36, set 3 10 -> 52; single-hop 98/88/97 -> 98/91/96, 87 -> 85, 77 -> 77, 79 -> 77. Recall median about
+85 ms -> 250-320 ms. Set 4 is run with exactly this code.

@@ -1,0 +1,4202 @@
+{
+ "factconsolidation_sh_6k|0": {
+  "answer": "pes\u00e4pallo",
+  "gold": [
+   "pes\u00e4pallo"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|1": {
+  "answer": "The Fairly OddParents",
+  "gold": [
+   "The Fairly OddParents"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|2": {
+  "answer": "India",
+  "gold": [
+   "India"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|3": {
+  "answer": "Shahnameh",
+  "gold": [
+   "Shahnameh"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|4": {
+  "answer": "University of California, Berkeley.",
+  "gold": [
+   "University of California, Berkeley"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|5": {
+  "answer": "Thomas Kyd",
+  "gold": [
+   "Thomas Kyd"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|6": {
+  "answer": "basketball",
+  "gold": [
+   "basketball"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|7": {
+  "answer": "Muay Thai",
+  "gold": [
+   "Muay Thai"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|8": {
+  "answer": "Swedish",
+  "gold": [
+   "Swedish"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|9": {
+  "answer": "Jonathan Rothschild",
+  "gold": [
+   "Jonathan Rothschild"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|10": {
+  "answer": "Giuseppe Conte",
+  "gold": [
+   "Giuseppe Conte"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|11": {
+  "answer": "Ellen Pompeo",
+  "gold": [
+   "Ellen Pompeo"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|12": {
+  "answer": "quarterback",
+  "gold": [
+   "quarterback"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|13": {
+  "answer": "Malaysia",
+  "gold": [
+   "Malaysia"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|14": {
+  "answer": "Samuel Beckett",
+  "gold": [
+   "Samuel Beckett"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|15": {
+  "answer": "Africa",
+  "gold": [
+   "Africa"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|16": {
+  "answer": "Zoroastrianism",
+  "gold": [
+   "Zoroastrianism"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|17": {
+  "answer": "Italy",
+  "gold": [
+   "Italy"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|18": {
+  "answer": "Microsoft",
+  "gold": [
+   "Microsoft"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|19": {
+  "answer": "Steve Jobs",
+  "gold": [
+   "Steve Jobs"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|20": {
+  "answer": "Peter Diamandis",
+  "gold": [
+   "Peter Diamandis"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|21": {
+  "answer": "John Knox",
+  "gold": [
+   "John Knox"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|22": {
+  "answer": "rugby union",
+  "gold": [
+   "rugby union"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|23": {
+  "answer": "Ernst Heinkel",
+  "gold": [
+   "Ernst Heinkel"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|24": {
+  "answer": "United States of America",
+  "gold": [
+   "United States of America"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|25": {
+  "answer": "Beaumont",
+  "gold": [
+   "Beaumont"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|26": {
+  "answer": "Narendra Modi",
+  "gold": [
+   "Narendra Modi"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|27": {
+  "answer": "Israel",
+  "gold": [
+   "Israel"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|28": {
+  "answer": "post-punk",
+  "gold": [
+   "post-punk"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|29": {
+  "answer": "Guangzhou",
+  "gold": [
+   "Guangzhou"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|30": {
+  "answer": "Japan",
+  "gold": [
+   "Japan"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|31": {
+  "answer": "Tang Empire",
+  "gold": [
+   "Tang Empire"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|32": {
+  "answer": "Philadelphia",
+  "gold": [
+   "Philadelphia"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|33": {
+  "answer": "Russian Empire",
+  "gold": [
+   "Russian Empire"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|34": {
+  "answer": "Taipei",
+  "gold": [
+   "Taipei"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|35": {
+  "answer": "German",
+  "gold": [
+   "German"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|36": {
+  "answer": "Madonna",
+  "gold": [
+   "Madonna"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|37": {
+  "answer": "Tokyo",
+  "gold": [
+   "Tokyo"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|38": {
+  "answer": "Harare",
+  "gold": [
+   "Harare"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|39": {
+  "answer": "ABB Group",
+  "gold": [
+   "ABB Group"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|40": {
+  "answer": "Ankara",
+  "gold": [
+   "Ankara"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|41": {
+  "answer": "rugby",
+  "gold": [
+   "rugby"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|42": {
+  "answer": "cornerback",
+  "gold": [
+   "cornerback"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|43": {
+  "answer": "Oderzo",
+  "gold": [
+   "Oderzo"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|44": {
+  "answer": "Antarctica",
+  "gold": [
+   "Antarctica"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|45": {
+  "answer": "Pius XII",
+  "gold": [
+   "Pius XII"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|46": {
+  "answer": "The Beatles",
+  "gold": [
+   "The Beatles"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|47": {
+  "answer": "Charles Darwin",
+  "gold": [
+   "Charles Darwin"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|48": {
+  "answer": "Soviet Union",
+  "gold": [
+   "Soviet Union"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|49": {
+  "answer": "United States of America",
+  "gold": [
+   "United States of America"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|50": {
+  "answer": "Oceania",
+  "gold": [
+   "Oceania"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|51": {
+  "answer": "Cricket",
+  "gold": [
+   "cricket"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|52": {
+  "answer": "Connachta",
+  "gold": [
+   "Connachta"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|53": {
+  "answer": "Atheism",
+  "gold": [
+   "atheism"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|54": {
+  "answer": "Australian hip hop",
+  "gold": [
+   "Australian hip hop"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|55": {
+  "answer": "Czech Republic",
+  "gold": [
+   "Czech Republic"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|56": {
+  "answer": "Italy",
+  "gold": [
+   "Italy"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|57": {
+  "answer": "Charles the Bold.",
+  "gold": [
+   "Charles the Bold"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|58": {
+  "answer": "Kylie Minogue",
+  "gold": [
+   "Kylie Minogue"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|59": {
+  "answer": "association football",
+  "gold": [
+   "association football"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|60": {
+  "answer": "rap rock",
+  "gold": [
+   "rap rock"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|61": {
+  "answer": "flanker",
+  "gold": [
+   "flanker"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|62": {
+  "answer": "Bernard Arnault",
+  "gold": [
+   "Bernard Arnault"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|63": {
+  "answer": "German",
+  "gold": [
+   "German"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|64": {
+  "answer": "baseball",
+  "gold": [
+   "baseball"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|65": {
+  "answer": "association football",
+  "gold": [
+   "rugby"
+  ],
+  "correct": false
+ },
+ "factconsolidation_sh_6k|66": {
+  "answer": "journalist",
+  "gold": [
+   "journalist"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|67": {
+  "answer": "British Broadcasting Corporation",
+  "gold": [
+   "British Broadcasting Corporation"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|68": {
+  "answer": "North America",
+  "gold": [
+   "North America"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|69": {
+  "answer": "Tucson",
+  "gold": [
+   "Tucson"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|70": {
+  "answer": "Canadair",
+  "gold": [
+   "Canadair"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|71": {
+  "answer": "Japan",
+  "gold": [
+   "Japan"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|72": {
+  "answer": "placekicker",
+  "gold": [
+   "placekicker"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|73": {
+  "answer": "Alan Jay Lerner",
+  "gold": [
+   "Alan Jay Lerner"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|74": {
+  "answer": "John Keats",
+  "gold": [
+   "John Keats"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|75": {
+  "answer": "Oscar Wilde",
+  "gold": [
+   "Oscar Wilde"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|76": {
+  "answer": "Shinz\u014d Abe",
+  "gold": [
+   "Shinz\u014d Abe"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|77": {
+  "answer": "Stephen McNeil",
+  "gold": [
+   "Stephen McNeil"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|78": {
+  "answer": "Rugby",
+  "gold": [
+   "rugby union"
+  ],
+  "correct": false
+ },
+ "factconsolidation_sh_6k|79": {
+  "answer": "Prague",
+  "gold": [
+   "Prague"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|80": {
+  "answer": "goaltender",
+  "gold": [
+   "goaltender"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|81": {
+  "answer": "Elizabeth II",
+  "gold": [
+   "Elizabeth II"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|82": {
+  "answer": "Canada",
+  "gold": [
+   "Canada"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|83": {
+  "answer": "Church of Scotland",
+  "gold": [
+   "Church of Scotland"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|84": {
+  "answer": "Nobuhiro Watsuki",
+  "gold": [
+   "Nobuhiro Watsuki"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|85": {
+  "answer": "Rajanpur",
+  "gold": [
+   "Rajanpur"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|86": {
+  "answer": "Africa",
+  "gold": [
+   "Africa"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|87": {
+  "answer": "Rodez",
+  "gold": [
+   "Rodez"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|88": {
+  "answer": "Walter Chrysler",
+  "gold": [
+   "Walter Chrysler"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|89": {
+  "answer": "Washington, D.C.",
+  "gold": [
+   "Washington, D.C."
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|90": {
+  "answer": "basketball",
+  "gold": [
+   "basketball"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|91": {
+  "answer": "Australia",
+  "gold": [
+   "Australia"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|92": {
+  "answer": "David Beckham",
+  "gold": [
+   "David Beckham"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|93": {
+  "answer": "Iran",
+  "gold": [
+   "Iran"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|94": {
+  "answer": "Ferdowsi",
+  "gold": [
+   "Ferdowsi"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|95": {
+  "answer": "point guard",
+  "gold": [
+   "point guard"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|96": {
+  "answer": "Israel",
+  "gold": [
+   "Israel"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|97": {
+  "answer": "Charles Frederick, Duke of Holstein-Gottorp",
+  "gold": [
+   "Charles Frederick, Duke of Holstein-Gottorp"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|98": {
+  "answer": "Amala Paul",
+  "gold": [
+   "Amala Paul"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_6k|99": {
+  "answer": "wide receiver",
+  "gold": [
+   "wide receiver"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|0": {
+  "answer": "Belgium",
+  "gold": [
+   "Belgium"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|1": {
+  "answer": "Rodez",
+  "gold": [
+   "Rodez"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|2": {
+  "answer": "Cricket",
+  "gold": [
+   "Italy"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|3": {
+  "answer": "Duluth",
+  "gold": [
+   "Russellville"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|4": {
+  "answer": "rugby",
+  "gold": [
+   "rugby"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|5": {
+  "answer": "Baldwin Wallace University",
+  "gold": [
+   "Baldwin Wallace University"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|6": {
+  "answer": "France",
+  "gold": [
+   "France"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|7": {
+  "answer": "Oceania",
+  "gold": [
+   "Oceania"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|8": {
+  "answer": "North America",
+  "gold": [
+   "North America"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|9": {
+  "answer": "Edinburgh",
+  "gold": [
+   "Berlin"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|10": {
+  "answer": "Atheism",
+  "gold": [
+   "atheism"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|11": {
+  "answer": "Zoroastrianism",
+  "gold": [
+   "Zoroastrianism"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|12": {
+  "answer": "Duluth",
+  "gold": [
+   "Duluth"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|13": {
+  "answer": "Anglicanism",
+  "gold": [
+   "Anglicanism"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|14": {
+  "answer": "Emmerson Mnangagwa",
+  "gold": [
+   "Emmerson Mnangagwa"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|15": {
+  "answer": "London",
+  "gold": [
+   "Russellville"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|16": {
+  "answer": "Basketball",
+  "gold": [
+   "Soviet Union"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|17": {
+  "answer": "London",
+  "gold": [
+   "London"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|18": {
+  "answer": "Moshe Kahlon",
+  "gold": [
+   "soldier"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|19": {
+  "answer": "Rajanpur",
+  "gold": [
+   "Duluth"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|20": {
+  "answer": "Persian",
+  "gold": [
+   "Persian"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|21": {
+  "answer": "Edinburgh",
+  "gold": [
+   "Edinburgh"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|22": {
+  "answer": "George Alexander Kohut",
+  "gold": [
+   "George Alexander Kohut"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|23": {
+  "answer": "Soviet Union",
+  "gold": [
+   "Soviet Union"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|24": {
+  "answer": "Duluth",
+  "gold": [
+   "Harare"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|25": {
+  "answer": "Adel al-Jubeir",
+  "gold": [
+   "Adel al-Jubeir"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|26": {
+  "answer": "Peter Diamandis",
+  "gold": [
+   "Peter Diamandis"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|27": {
+  "answer": "Duluth",
+  "gold": [
+   "Harrisville"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|28": {
+  "answer": "Prague",
+  "gold": [
+   "Prague"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|29": {
+  "answer": "Rajanpur",
+  "gold": [
+   "Rajanpur"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|30": {
+  "answer": "Boston",
+  "gold": [
+   "New York City"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|31": {
+  "answer": "Bernard Arnault",
+  "gold": [
+   "Giuseppe Conte"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|32": {
+  "answer": "North America",
+  "gold": [
+   "North America"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|33": {
+  "answer": "Europe",
+  "gold": [
+   "South America"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|34": {
+  "answer": "Atheism",
+  "gold": [
+   "atheism"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|35": {
+  "answer": "The Fairly OddParents",
+  "gold": [
+   "The Fairly OddParents"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|36": {
+  "answer": "Japan",
+  "gold": [
+   "Japan"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|37": {
+  "answer": "German",
+  "gold": [
+   "German"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|38": {
+  "answer": "Russian Empire",
+  "gold": [
+   "Canada"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|39": {
+  "answer": "association football",
+  "gold": [
+   "Muay Thai"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|40": {
+  "answer": "Adalbert of Prague",
+  "gold": [
+   "Philippe, Duke of Orl\u00e9ans"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|41": {
+  "answer": "German",
+  "gold": [
+   "German"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|42": {
+  "answer": "Leeds",
+  "gold": [
+   "Leeds"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|43": {
+  "answer": "Japan, Shinz\u014d Abe",
+  "gold": [
+   "Shinz\u014d Abe"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|44": {
+  "answer": "Duluth",
+  "gold": [
+   "London"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|45": {
+  "answer": "London",
+  "gold": [
+   "London"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|46": {
+  "answer": "Duluth",
+  "gold": [
+   "Tokyo"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|47": {
+  "answer": "Asia",
+  "gold": [
+   "Asia"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|48": {
+  "answer": "Duluth",
+  "gold": [
+   "Grosseto"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|49": {
+  "answer": "Latin",
+  "gold": [
+   "Latin"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|50": {
+  "answer": "Mansourah, Algeria",
+  "gold": [
+   "Mansourah, Algeria"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|51": {
+  "answer": "journalist",
+  "gold": [
+   "journalist"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|52": {
+  "answer": "Taipei",
+  "gold": [
+   "Taipei"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|53": {
+  "answer": "United States of America",
+  "gold": [
+   "Russian Empire"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|54": {
+  "answer": "Harrisville",
+  "gold": [
+   "Beaumont"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|55": {
+  "answer": "Sweden",
+  "gold": [
+   "Sweden"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|56": {
+  "answer": "Africa",
+  "gold": [
+   "Africa"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|57": {
+  "answer": "Duluth",
+  "gold": [
+   "Oderzo"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|58": {
+  "answer": "Walter Chrysler",
+  "gold": [
+   "Charles Frederick, Duke of Holstein-Gottorp"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|59": {
+  "answer": "Berlin",
+  "gold": [
+   "Duluth"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|60": {
+  "answer": "Berlin",
+  "gold": [
+   "Berlin"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|61": {
+  "answer": "cornerback",
+  "gold": [
+   "field hockey"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|62": {
+  "answer": "quarterback",
+  "gold": [
+   "Ernst Heinkel"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|63": {
+  "answer": "Paris",
+  "gold": [
+   "Montm\u00e9lian"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|64": {
+  "answer": "United Kingdom",
+  "gold": [
+   "United Kingdom"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|65": {
+  "answer": "Narendra Modi",
+  "gold": [
+   "Narendra Modi"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|66": {
+  "answer": "English",
+  "gold": [
+   "German"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|67": {
+  "answer": "Duluth",
+  "gold": [
+   "New Delhi"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|68": {
+  "answer": "University of Southern California",
+  "gold": [
+   "University of Southern California"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|69": {
+  "answer": "Leipzig",
+  "gold": [
+   "Leipzig"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|70": {
+  "answer": "Boston",
+  "gold": [
+   "Botevgrad"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|71": {
+  "answer": "Connachta",
+  "gold": [
+   "Connachta"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|72": {
+  "answer": "Connachta",
+  "gold": [
+   "Connachta"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|73": {
+  "answer": "Bill Peduto",
+  "gold": [
+   "Jonathan Rothschild"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|74": {
+  "answer": "Wolverhampton",
+  "gold": [
+   "Wolverhampton"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|75": {
+  "answer": "interdenominational organization",
+  "gold": [
+   "interdenominational organization"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|76": {
+  "answer": "Washington, D.C.",
+  "gold": [
+   "Washington, D.C."
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|77": {
+  "answer": "Grosseto",
+  "gold": [
+   "Rome"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|78": {
+  "answer": "Europe",
+  "gold": [
+   "Africa"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|79": {
+  "answer": "Association football",
+  "gold": [
+   "rugby"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|80": {
+  "answer": "Antarctica",
+  "gold": [
+   "Antarctica"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|81": {
+  "answer": "Ankara",
+  "gold": [
+   "Ankara"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|82": {
+  "answer": "Elizabeth II",
+  "gold": [
+   "Elizabeth II"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|83": {
+  "answer": "Bob Dylan",
+  "gold": [
+   "William Penn"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|84": {
+  "answer": "Tehran",
+  "gold": [
+   "Tehran"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|85": {
+  "answer": "India",
+  "gold": [
+   "Philippines"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|86": {
+  "answer": "Duluth",
+  "gold": [
+   "New Delhi"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|87": {
+  "answer": "Duluth",
+  "gold": [
+   "Duluth"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|88": {
+  "answer": "German",
+  "gold": [
+   "Arabic"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|89": {
+  "answer": "Australia",
+  "gold": [
+   "Australia"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|90": {
+  "answer": "French",
+  "gold": [
+   "French"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|91": {
+  "answer": "Duluth",
+  "gold": [
+   "Duluth"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|92": {
+  "answer": "German",
+  "gold": [
+   "German"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|93": {
+  "answer": "Rajanpur",
+  "gold": [
+   "Harare"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|94": {
+  "answer": "United States",
+  "gold": [
+   "Japan"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|95": {
+  "answer": "Mekere Morauta",
+  "gold": [
+   "Mekere Morauta"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|96": {
+  "answer": "Guangzhou",
+  "gold": [
+   "Guangzhou"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_6k|97": {
+  "answer": "rock music",
+  "gold": [
+   "Australian hip hop"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|98": {
+  "answer": "Harrisville",
+  "gold": [
+   "Paris"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_6k|99": {
+  "answer": "German",
+  "gold": [
+   "Swedish"
+  ],
+  "correct": false
+ },
+ "factconsolidation_sh_32k|0": {
+  "answer": "basketball",
+  "gold": [
+   "basketball"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|1": {
+  "answer": "Flanker",
+  "gold": [
+   "flanker"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|2": {
+  "answer": "basketball",
+  "gold": [
+   "rugby"
+  ],
+  "correct": false
+ },
+ "factconsolidation_sh_32k|3": {
+  "answer": "Methodism",
+  "gold": [
+   "Methodism"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|4": {
+  "answer": "association football",
+  "gold": [
+   "association football"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|5": {
+  "answer": "London",
+  "gold": [
+   "Rupnagar"
+  ],
+  "correct": false
+ },
+ "factconsolidation_sh_32k|6": {
+  "answer": "United States of America",
+  "gold": [
+   "United States of America"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|7": {
+  "answer": "Montanus of Phrygia",
+  "gold": [
+   "Montanus of Phrygia"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|8": {
+  "answer": "Washington, D.C.",
+  "gold": [
+   "London"
+  ],
+  "correct": false
+ },
+ "factconsolidation_sh_32k|9": {
+  "answer": "Watertown",
+  "gold": [
+   "Rome"
+  ],
+  "correct": false
+ },
+ "factconsolidation_sh_32k|10": {
+  "answer": "Kingdom of Ireland",
+  "gold": [
+   "Kingdom of Ireland"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|11": {
+  "answer": "Israel",
+  "gold": [
+   "Israel"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|12": {
+  "answer": "Apple Inc.",
+  "gold": [
+   "Apple Inc."
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|13": {
+  "answer": "baseball",
+  "gold": [
+   "baseball"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|14": {
+  "answer": "Beirut",
+  "gold": [
+   "Beirut"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|15": {
+  "answer": "Italy",
+  "gold": [
+   "Italy"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|16": {
+  "answer": "association football",
+  "gold": [
+   "association football"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|17": {
+  "answer": "Amala Paul",
+  "gold": [
+   "Amala Paul"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|18": {
+  "answer": "Charles Darwin",
+  "gold": [
+   "Charles Darwin"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|19": {
+  "answer": "Church of Greece",
+  "gold": [
+   "Church of Greece"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|20": {
+  "answer": "Shooting guard",
+  "gold": [
+   "shooting guard"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|21": {
+  "answer": "rugby",
+  "gold": [
+   "rugby"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|22": {
+  "answer": "Spanish",
+  "gold": [
+   "Spanish"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|23": {
+  "answer": "Charlie Hebdo",
+  "gold": [
+   "Charlie Hebdo"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|24": {
+  "answer": "Olga of Kiev",
+  "gold": [
+   "Olga of Kiev"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|25": {
+  "answer": "United States of America",
+  "gold": [
+   "United States of America"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|26": {
+  "answer": "Ireland",
+  "gold": [
+   "Ireland"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|27": {
+  "answer": "sumo",
+  "gold": [
+   "sumo"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|28": {
+  "answer": "United States of America",
+  "gold": [
+   "United States of America"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|29": {
+  "answer": "baseball",
+  "gold": [
+   "baseball"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|30": {
+  "answer": "Apple Inc.",
+  "gold": [
+   "Apple Inc."
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|31": {
+  "answer": "Beverly Hills",
+  "gold": [
+   "Beverly Hills"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|32": {
+  "answer": "Catholicism",
+  "gold": [
+   "Catholicism"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|33": {
+  "answer": "Washington, D.C.",
+  "gold": [
+   "Washington, D.C."
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|34": {
+  "answer": "United States of America",
+  "gold": [
+   "United States of America"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|35": {
+  "answer": "baseball",
+  "gold": [
+   "baseball"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|36": {
+  "answer": "University of Calcutta",
+  "gold": [
+   "University of Calcutta"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|37": {
+  "answer": "NBC",
+  "gold": [
+   "NBC"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|38": {
+  "answer": "goaltender",
+  "gold": [
+   "goaltender"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|39": {
+  "answer": "Tehran",
+  "gold": [
+   "Tehran"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|40": {
+  "answer": "American Broadcasting Company",
+  "gold": [
+   "American Broadcasting Company"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|41": {
+  "answer": "Vijay Mallya",
+  "gold": [
+   "Vijay Mallya"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|42": {
+  "answer": "superhero",
+  "gold": [
+   "superhero"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|43": {
+  "answer": "Ghana",
+  "gold": [
+   "Ghana"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|44": {
+  "answer": "Scientology",
+  "gold": [
+   "Scientology"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|45": {
+  "answer": "Ford Motor Company",
+  "gold": [
+   "Ford Motor Company"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|46": {
+  "answer": "Terrance Dicks",
+  "gold": [
+   "Terrance Dicks"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|47": {
+  "answer": "Africa",
+  "gold": [
+   "Africa"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|48": {
+  "answer": "baseball",
+  "gold": [
+   "baseball"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|49": {
+  "answer": "association football",
+  "gold": [
+   "association football"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|50": {
+  "answer": "Defensive end",
+  "gold": [
+   "defensive end"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|51": {
+  "answer": "Roch Marc Christian Kabor\u00e9",
+  "gold": [
+   "Roch Marc Christian Kabor\u00e9"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|52": {
+  "answer": "Madonna",
+  "gold": [
+   "Madonna"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|53": {
+  "answer": "Association football.",
+  "gold": [
+   "association football"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|54": {
+  "answer": "Germany",
+  "gold": [
+   "Germany"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|55": {
+  "answer": "Finnish",
+  "gold": [
+   "Finnish"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|56": {
+  "answer": "Adalbert of Prague",
+  "gold": [
+   "Adalbert of Prague"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|57": {
+  "answer": "Ole Johan Vierdal",
+  "gold": [
+   "Connachta"
+  ],
+  "correct": false
+ },
+ "factconsolidation_sh_32k|58": {
+  "answer": "Apple Inc.",
+  "gold": [
+   "Apple Inc."
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|59": {
+  "answer": "Asia",
+  "gold": [
+   "Asia"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|60": {
+  "answer": "John Evelyn",
+  "gold": [
+   "John Evelyn"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|61": {
+  "answer": "Yale University",
+  "gold": [
+   "Yale University"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|62": {
+  "answer": "United Kingdom",
+  "gold": [
+   "United Kingdom"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|63": {
+  "answer": "Dax Shepard",
+  "gold": [
+   "Dax Shepard"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|64": {
+  "answer": "Neuromancer",
+  "gold": [
+   "Neuromancer"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|65": {
+  "answer": "Catholic Church",
+  "gold": [
+   "Catholic Church"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|66": {
+  "answer": "Sundar Pichai",
+  "gold": [
+   "Sundar Pichai"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|67": {
+  "answer": "Ukraine",
+  "gold": [
+   "Ukraine"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|68": {
+  "answer": "Google",
+  "gold": [
+   "Google"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|69": {
+  "answer": "Thomas Kyd",
+  "gold": [
+   "Thomas Kyd"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|70": {
+  "answer": "Allen Ginsberg",
+  "gold": [
+   "Allen Ginsberg"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|71": {
+  "answer": "Arabic",
+  "gold": [
+   "Arabic"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|72": {
+  "answer": "London",
+  "gold": [
+   "London"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|73": {
+  "answer": "Answer: Dan Povenmire",
+  "gold": [
+   "William Shakespeare"
+  ],
+  "correct": false
+ },
+ "factconsolidation_sh_32k|74": {
+  "answer": "J-pop",
+  "gold": [
+   "J-pop"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|75": {
+  "answer": "Epic Games",
+  "gold": [
+   "Epic Games"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|76": {
+  "answer": "Scotland",
+  "gold": [
+   "Scotland"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|77": {
+  "answer": "Malaysia",
+  "gold": [
+   "Malaysia"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|78": {
+  "answer": "Eug\u00e8ne Schneider",
+  "gold": [
+   "Eug\u00e8ne Schneider"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|79": {
+  "answer": "basketball",
+  "gold": [
+   "basketball"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|80": {
+  "answer": "Israel",
+  "gold": [
+   "Israel"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|81": {
+  "answer": "Philippines",
+  "gold": [
+   "Philippines"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|82": {
+  "answer": "Sue Grafton",
+  "gold": [
+   "Sue Grafton"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|83": {
+  "answer": "Great Britain",
+  "gold": [
+   "Great Britain"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|84": {
+  "answer": "English",
+  "gold": [
+   "French"
+  ],
+  "correct": false
+ },
+ "factconsolidation_sh_32k|85": {
+  "answer": "Bob Bradley",
+  "gold": [
+   "Bob Bradley"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|86": {
+  "answer": "Aston Martin Lagonda",
+  "gold": [
+   "Aston Martin Lagonda"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|87": {
+  "answer": "interdenominational organization",
+  "gold": [
+   "interdenominational organization"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|88": {
+  "answer": "Stirling Silliphanta",
+  "gold": [
+   "Stirling Silliphanta"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|89": {
+  "answer": "midfielder",
+  "gold": [
+   "midfielder"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|90": {
+  "answer": "United States of America",
+  "gold": [
+   "United States of America"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|91": {
+  "answer": "Goldust",
+  "gold": [
+   "Goldust"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|92": {
+  "answer": "Blue Origin",
+  "gold": [
+   "Blue Origin"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|93": {
+  "answer": "There is no information about the Orkneyinga",
+  "gold": [
+   "Iceland"
+  ],
+  "correct": false
+ },
+ "factconsolidation_sh_32k|94": {
+  "answer": "basketball",
+  "gold": [
+   "rugby"
+  ],
+  "correct": false
+ },
+ "factconsolidation_sh_32k|95": {
+  "answer": "India",
+  "gold": [
+   "India"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|96": {
+  "answer": "Constantinople",
+  "gold": [
+   "Constantinople"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|97": {
+  "answer": "Germany",
+  "gold": [
+   "Germany"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|98": {
+  "answer": "Mauro Carlesse",
+  "gold": [
+   "Mauro Carlesse"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_32k|99": {
+  "answer": "Midfielder",
+  "gold": [
+   "midfielder"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|0": {
+  "answer": "Taipei",
+  "gold": [
+   "Taipei"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|1": {
+  "answer": "Europe",
+  "gold": [
+   "Oceania"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|2": {
+  "answer": "Savannah",
+  "gold": [
+   "Champa"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|3": {
+  "answer": "Alassane Dramane Ouattara",
+  "gold": [
+   "Sergio Mattarella"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|4": {
+  "answer": "basketball player",
+  "gold": [
+   "basketball player"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|5": {
+  "answer": "Oceania",
+  "gold": [
+   "South America"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|6": {
+  "answer": "Ukrainian",
+  "gold": [
+   "Ukrainian"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|7": {
+  "answer": "Gro Harlem Brundtland",
+  "gold": [
+   "Roch Marc Christian Kabor\u00e9"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|8": {
+  "answer": "Arabic",
+  "gold": [
+   "French"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|9": {
+  "answer": "Sweden",
+  "gold": [
+   "Duluth"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|10": {
+  "answer": "Portland",
+  "gold": [
+   "Portland"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|11": {
+  "answer": "London",
+  "gold": [
+   "London"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|12": {
+  "answer": "United States of America",
+  "gold": [
+   "Japan"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|13": {
+  "answer": "United States of America",
+  "gold": [
+   "United States of America"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|14": {
+  "answer": "Christianity",
+  "gold": [
+   "Washington, D.C."
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|15": {
+  "answer": "Denmark",
+  "gold": [
+   "Soviet Union"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|16": {
+  "answer": "University of Bucharest",
+  "gold": [
+   "Baldwin Wallace University"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|17": {
+  "answer": "Ernst Heinkel",
+  "gold": [
+   "Ernst Heinkel"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|18": {
+  "answer": "Wide receiver",
+  "gold": [
+   "rugby"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|19": {
+  "answer": "Ballangen",
+  "gold": [
+   "Duluth"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|20": {
+  "answer": "Romania",
+  "gold": [
+   "Oleg Tsarev"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|21": {
+  "answer": "Azerbaijani",
+  "gold": [
+   "French"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|22": {
+  "answer": "Cricket",
+  "gold": [
+   "Australia"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|23": {
+  "answer": "Australia",
+  "gold": [
+   "Australia"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|24": {
+  "answer": "Spain",
+  "gold": [
+   "Tokyo"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|25": {
+  "answer": "English",
+  "gold": [
+   "Italian"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|26": {
+  "answer": "Asia",
+  "gold": [
+   "Asia"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|27": {
+  "answer": "Scooter Braun",
+  "gold": [
+   "Scooter Braun"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|28": {
+  "answer": "Nancy",
+  "gold": [
+   "Nancy"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|29": {
+  "answer": "Mehriban Aliyeva",
+  "gold": [
+   "Mahidol Adulyadej"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|30": {
+  "answer": "country music",
+  "gold": [
+   "Australian hip hop"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|31": {
+  "answer": "Beacon",
+  "gold": [
+   "Beirut"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|32": {
+  "answer": "Ernst Heinkel",
+  "gold": [
+   "Ernst Heinkel"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|33": {
+  "answer": "Harrisville",
+  "gold": [
+   "Russellville"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|34": {
+  "answer": "Paris",
+  "gold": [
+   "Montm\u00e9lian"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|35": {
+  "answer": "Melbourne",
+  "gold": [
+   "Melbourne"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|36": {
+  "answer": "Finnish",
+  "gold": [
+   "Finnish"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|37": {
+  "answer": "Harrisville",
+  "gold": [
+   "Paris"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|38": {
+  "answer": "Cricket",
+  "gold": [
+   "Arabic"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|39": {
+  "answer": "United Kingdom",
+  "gold": [
+   "United Kingdom"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|40": {
+  "answer": "Pune",
+  "gold": [
+   "Pune"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|41": {
+  "answer": "Sushma Swaraj",
+  "gold": [
+   "Sushma Swaraj"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|42": {
+  "answer": "Bowdoin College",
+  "gold": [
+   "University of Oxford"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|43": {
+  "answer": "Atheism",
+  "gold": [
+   "atheism"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|44": {
+  "answer": "Epworth",
+  "gold": [
+   "Epworth"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|45": {
+  "answer": "Plovdiv",
+  "gold": [
+   "Plovdiv"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|46": {
+  "answer": "Donald Trump",
+  "gold": [
+   "Connachta"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|47": {
+  "answer": "Constantinople",
+  "gold": [
+   "Epworth"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|48": {
+  "answer": "association football",
+  "gold": [
+   "Muay Thai"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|49": {
+  "answer": "Dykanka",
+  "gold": [
+   "Dykanka"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|50": {
+  "answer": "North America",
+  "gold": [
+   "North America"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|51": {
+  "answer": "Amposta",
+  "gold": [
+   "Harrisville"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|52": {
+  "answer": "New York City",
+  "gold": [
+   "Beaumont"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|53": {
+  "answer": "Philippines",
+  "gold": [
+   "Soviet Union"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|54": {
+  "answer": "London",
+  "gold": [
+   "L\u00fcftelberg"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|55": {
+  "answer": "Duluth",
+  "gold": [
+   "Harrisville"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|56": {
+  "answer": "Motihari",
+  "gold": [
+   "Constantinople"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|57": {
+  "answer": "Spanish",
+  "gold": [
+   "Spanish"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|58": {
+  "answer": "Goroka",
+  "gold": [
+   "Rupnagar"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|59": {
+  "answer": "Picard",
+  "gold": [
+   "Picard"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|60": {
+  "answer": "Danish",
+  "gold": [
+   "Danish"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|61": {
+  "answer": "Asia",
+  "gold": [
+   "North America"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|62": {
+  "answer": "London",
+  "gold": [
+   "Riyadh Region"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|63": {
+  "answer": "Milo\u0161 Zeman",
+  "gold": [
+   "Sergio Mattarella"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|64": {
+  "answer": "Henri Gr\u00e9goire",
+  "gold": [
+   "Peter the Great"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|65": {
+  "answer": "Berlin",
+  "gold": [
+   "Berlin"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|66": {
+  "answer": "Stirling Silliphanta",
+  "gold": [
+   "Stirling Silliphanta"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|67": {
+  "answer": "Roch Marc Christian Kabor\u00e9",
+  "gold": [
+   "Alassane Dramane Ouattara"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|68": {
+  "answer": "Chicago",
+  "gold": [
+   "Chicago"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|69": {
+  "answer": "Ernst Heinkel",
+  "gold": [
+   "Ernst Heinkel"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|70": {
+  "answer": "India",
+  "gold": [
+   "Amposta"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|71": {
+  "answer": "Finnish",
+  "gold": [
+   "Japanese"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|72": {
+  "answer": "Duluth",
+  "gold": [
+   "Oderzo"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|73": {
+  "answer": "Rajanpur",
+  "gold": [
+   "New Delhi"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|74": {
+  "answer": "Italy",
+  "gold": [
+   "Duluth"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|75": {
+  "answer": "888 7th Avenue",
+  "gold": [
+   "888 7th Avenue"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|76": {
+  "answer": "Duluth",
+  "gold": [
+   "Lima"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|77": {
+  "answer": "Bucharest",
+  "gold": [
+   "Ankara"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|78": {
+  "answer": "Methodism",
+  "gold": [
+   "Epworth"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|79": {
+  "answer": "London",
+  "gold": [
+   "Edinburgh"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|80": {
+  "answer": "Dorin Alexandrescu",
+  "gold": [
+   "Ole Johan Vierdal"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|81": {
+  "answer": "Cornerback",
+  "gold": [
+   "field hockey"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|82": {
+  "answer": "Africa",
+  "gold": [
+   "Africa"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|83": {
+  "answer": "Birmingham",
+  "gold": [
+   "Birmingham"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|84": {
+  "answer": "John Paul II",
+  "gold": [
+   "Elizabeth II"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|85": {
+  "answer": "British Broadcasting Corporation",
+  "gold": [
+   "British Broadcasting Corporation"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|86": {
+  "answer": "Duluth",
+  "gold": [
+   "Vienna"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|87": {
+  "answer": "Dorin Alexandrescu",
+  "gold": [
+   "Shinz\u014d Abe"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|88": {
+  "answer": "Epworth",
+  "gold": [
+   "Epworth"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|89": {
+  "answer": "Ernst Heinkel",
+  "gold": [
+   "Ernst Heinkel"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|90": {
+  "answer": "New York City",
+  "gold": [
+   "Berlin"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|91": {
+  "answer": "South America",
+  "gold": [
+   "South America"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|92": {
+  "answer": "Austin",
+  "gold": [
+   "Austin"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|93": {
+  "answer": "Walloon",
+  "gold": [
+   "English"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|94": {
+  "answer": "hip hop music",
+  "gold": [
+   "hip hop music"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|95": {
+  "answer": "Baseball",
+  "gold": [
+   "Japan"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|96": {
+  "answer": "Africa",
+  "gold": [
+   "Africa"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_32k|97": {
+  "answer": "Rupnagar",
+  "gold": [
+   "Troms\u00f8 municipality"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|98": {
+  "answer": "Professional wrestler",
+  "gold": [
+   "singer"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_32k|99": {
+  "answer": "India",
+  "gold": [
+   "Indonesia"
+  ],
+  "correct": false
+ },
+ "factconsolidation_sh_64k|0": {
+  "answer": "Ancient Greek",
+  "gold": [
+   "Ancient Greek"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|1": {
+  "answer": "Martin Luther King Jr.",
+  "gold": [
+   "Martin Luther King Jr."
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|2": {
+  "answer": "Denmark",
+  "gold": [
+   "Denmark"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|3": {
+  "answer": "Lord Voldemort",
+  "gold": [
+   "Lord Voldemort"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|4": {
+  "answer": "United Kingdom",
+  "gold": [
+   "United Kingdom"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|5": {
+  "answer": "Carnatic music",
+  "gold": [
+   "Carnatic music"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|6": {
+  "answer": "Greece",
+  "gold": [
+   "Greece"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|7": {
+  "answer": "Church of Scotland",
+  "gold": [
+   "Church of Scotland"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|8": {
+  "answer": "English",
+  "gold": [
+   "Filipino"
+  ],
+  "correct": false
+ },
+ "factconsolidation_sh_64k|9": {
+  "answer": "Hiroshige",
+  "gold": [
+   "Hiroshige"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|10": {
+  "answer": "London",
+  "gold": [
+   "London"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|11": {
+  "answer": "Mahidol Adulyadej",
+  "gold": [
+   "Mahidol Adulyadej"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|12": {
+  "answer": "Madonna",
+  "gold": [
+   "Madonna"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|13": {
+  "answer": "Paris",
+  "gold": [
+   "Paris"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|14": {
+  "answer": "Giorgio Armani",
+  "gold": [
+   "Giorgio Armani"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|15": {
+  "answer": "Natalie Portman",
+  "gold": [
+   "Natalie Portman"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|16": {
+  "answer": "Jeff Hornacek",
+  "gold": [
+   "Jeff Hornacek"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|17": {
+  "answer": "American Broadcasting Company",
+  "gold": [
+   "American Broadcasting Company"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|18": {
+  "answer": "Torquato Tasso",
+  "gold": [
+   "Tom Clancy"
+  ],
+  "correct": false
+ },
+ "factconsolidation_sh_64k|19": {
+  "answer": "French",
+  "gold": [
+   "French"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|20": {
+  "answer": "Asia",
+  "gold": [
+   "Europe"
+  ],
+  "correct": false
+ },
+ "factconsolidation_sh_64k|21": {
+  "answer": "D\u014dgen",
+  "gold": [
+   "D\u014dgen"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|22": {
+  "answer": "United Kingdom",
+  "gold": [
+   "United Kingdom"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|23": {
+  "answer": "Australian rules football",
+  "gold": [
+   "Australian rules football"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|24": {
+  "answer": "United Kingdom",
+  "gold": [
+   "United Kingdom"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|25": {
+  "answer": "Os Lus\u00edadas",
+  "gold": [
+   "Os Lus\u00edadas"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|26": {
+  "answer": "Eric Garcetti",
+  "gold": [
+   "Eric Garcetti"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|27": {
+  "answer": "American Broadcasting Company",
+  "gold": [
+   "American Broadcasting Company"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|28": {
+  "answer": "Basketball",
+  "gold": [
+   "basketball"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|29": {
+  "answer": "Microsoft",
+  "gold": [
+   "Microsoft"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|30": {
+  "answer": "Portuguese",
+  "gold": [
+   "English"
+  ],
+  "correct": false
+ },
+ "factconsolidation_sh_64k|31": {
+  "answer": "Austrian Empire",
+  "gold": [
+   "Austrian Empire"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|32": {
+  "answer": "St Leonards-on-Sea",
+  "gold": [
+   "St Leonards-on-Sea"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|33": {
+  "answer": "Nepal",
+  "gold": [
+   "Nepal"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|34": {
+  "answer": "Nobuaki Kurumatani",
+  "gold": [
+   "Nobuaki Kurumatani"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|35": {
+  "answer": "Montana State University - Bozeman",
+  "gold": [
+   "Montana State University - Bozeman"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|36": {
+  "answer": "Watership Down",
+  "gold": [
+   "Watership Down"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|37": {
+  "answer": "Yoweri Kaguta Museveni",
+  "gold": [
+   "Yoweri Kaguta Museveni"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|38": {
+  "answer": "Antarctica",
+  "gold": [
+   "Antarctica"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|39": {
+  "answer": "Arabic",
+  "gold": [
+   "Arabic"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|40": {
+  "answer": "Multatuli",
+  "gold": [
+   "Multatuli"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|41": {
+  "answer": "Narendra Modi",
+  "gold": [
+   "Narendra Modi"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|42": {
+  "answer": "United Kingdom",
+  "gold": [
+   "United Kingdom"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|43": {
+  "answer": "Denmark",
+  "gold": [
+   "Denmark"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|44": {
+  "answer": "Helsinki",
+  "gold": [
+   "Helsinki"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|45": {
+  "answer": "Blizzard Entertainment",
+  "gold": [
+   "Blizzard Entertainment"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|46": {
+  "answer": "United States of America",
+  "gold": [
+   "United States of America"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|47": {
+  "answer": "BlackBerry",
+  "gold": [
+   "BlackBerry"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|48": {
+  "answer": "Old Turkic",
+  "gold": [
+   "Old Turkic"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|49": {
+  "answer": "The Thorn Birds",
+  "gold": [
+   "The Thorn Birds"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|50": {
+  "answer": "Church of Scotland",
+  "gold": [
+   "Church of Scotland"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|51": {
+  "answer": "Madonna",
+  "gold": [
+   "Madonna"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|52": {
+  "answer": "Manchester",
+  "gold": [
+   "Manchester"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|53": {
+  "answer": "cricket",
+  "gold": [
+   "cricket"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|54": {
+  "answer": "Brazil",
+  "gold": [
+   "Brazil"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|55": {
+  "answer": "Catholic Church",
+  "gold": [
+   "Catholic Church"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|56": {
+  "answer": "midfielder",
+  "gold": [
+   "midfielder"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|57": {
+  "answer": "Italy",
+  "gold": [
+   "Italy"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|58": {
+  "answer": "country rock",
+  "gold": [
+   "country rock"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|59": {
+  "answer": "Indonesia",
+  "gold": [
+   "Indonesia"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|60": {
+  "answer": "Cricket",
+  "gold": [
+   "cricket"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|61": {
+  "answer": "Adam Sandler",
+  "gold": [
+   "Adam Sandler"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|62": {
+  "answer": "Pierre Omidyar",
+  "gold": [
+   "Pierre Omidyar"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|63": {
+  "answer": "Boston",
+  "gold": [
+   "Boston"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|64": {
+  "answer": "Przeworsk",
+  "gold": [
+   "Przeworsk"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|65": {
+  "answer": "United States of America",
+  "gold": [
+   "United States of America"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|66": {
+  "answer": "United Kingdom",
+  "gold": [
+   "United Kingdom"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|67": {
+  "answer": "William Blake",
+  "gold": [
+   "William Blake"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|68": {
+  "answer": "British Broadcasting Corporation",
+  "gold": [
+   "British Broadcasting Corporation"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|69": {
+  "answer": "California State University, Long Beach",
+  "gold": [
+   "California State University, Long Beach"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|70": {
+  "answer": "Lamar Alexander",
+  "gold": [
+   "Lamar Alexander"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|71": {
+  "answer": "Madonna",
+  "gold": [
+   "Madonna"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|72": {
+  "answer": "basketball",
+  "gold": [
+   "basketball"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|73": {
+  "answer": "J-pop",
+  "gold": [
+   "J-pop"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|74": {
+  "answer": "San Salvador",
+  "gold": [
+   "San Salvador"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|75": {
+  "answer": "University of Edinburgh",
+  "gold": [
+   "University of Edinburgh"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|76": {
+  "answer": "Brigham Young University",
+  "gold": [
+   "Brigham Young University"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|77": {
+  "answer": "John Milton",
+  "gold": [
+   "John Milton"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|78": {
+  "answer": "Madonna",
+  "gold": [
+   "Madonna"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|79": {
+  "answer": "Spanish",
+  "gold": [
+   "Spanish"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|80": {
+  "answer": "Persian",
+  "gold": [
+   "Persian"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|81": {
+  "answer": "association football",
+  "gold": [
+   "association football"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|82": {
+  "answer": "South America",
+  "gold": [
+   "South America"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|83": {
+  "answer": "basketball",
+  "gold": [
+   "basketball"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|84": {
+  "answer": "Ireland",
+  "gold": [
+   "Ireland"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|85": {
+  "answer": "James Badge Dale",
+  "gold": [
+   "James Badge Dale"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|86": {
+  "answer": "Baseball",
+  "gold": [
+   "baseball"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|87": {
+  "answer": "Lady Gaga",
+  "gold": [
+   "Lady Gaga"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|88": {
+  "answer": "Lutheranism",
+  "gold": [
+   "Lutheranism"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|89": {
+  "answer": "Leo XIII",
+  "gold": [
+   "Leo XIII"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|90": {
+  "answer": "Linebacker",
+  "gold": [
+   "linebacker"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|91": {
+  "answer": "Robert A. Heinlein",
+  "gold": [
+   "Robert A. Heinlein"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|92": {
+  "answer": "Pune",
+  "gold": [
+   "Pune"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|93": {
+  "answer": "Esperanto",
+  "gold": [
+   "Esperanto"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|94": {
+  "answer": "Denmark",
+  "gold": [
+   "Denmark"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|95": {
+  "answer": "Google",
+  "gold": [
+   "Google"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|96": {
+  "answer": "Eve Ensler",
+  "gold": [
+   "Eve Ensler"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|97": {
+  "answer": "Field hockey",
+  "gold": [
+   "field hockey"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|98": {
+  "answer": "England",
+  "gold": [
+   "England"
+  ],
+  "correct": true
+ },
+ "factconsolidation_sh_64k|99": {
+  "answer": "United States of America",
+  "gold": [
+   "United States of America"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|0": {
+  "answer": "German",
+  "gold": [
+   "German"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|1": {
+  "answer": "baseball",
+  "gold": [
+   "Muay Thai"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|2": {
+  "answer": "Australia",
+  "gold": [
+   "South America"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|3": {
+  "answer": "hip hop music",
+  "gold": [
+   "hip hop music"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|4": {
+  "answer": "Zeki \u00d6zt\u00fcrk",
+  "gold": [
+   "Zeki \u00d6zt\u00fcrk"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|5": {
+  "answer": "Africa",
+  "gold": [
+   "London"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|6": {
+  "answer": "Europe",
+  "gold": [
+   "South America"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|7": {
+  "answer": "Goaltender",
+  "gold": [
+   "pes\u00e4pallo"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|8": {
+  "answer": "United Kingdom",
+  "gold": [
+   "United Kingdom"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|9": {
+  "answer": "Jas\u0142o",
+  "gold": [
+   "Russellville"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|10": {
+  "answer": "Rajanpur",
+  "gold": [
+   "Duluth"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|11": {
+  "answer": "Catholic Church",
+  "gold": [
+   "Catholic Church"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|12": {
+  "answer": "Baseball",
+  "gold": [
+   "Japan"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|13": {
+  "answer": "Asia",
+  "gold": [
+   "Asia"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|14": {
+  "answer": "Spanish",
+  "gold": [
+   "Spanish"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|15": {
+  "answer": "The Fairly OddParents",
+  "gold": [
+   "The Fairly OddParents"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|16": {
+  "answer": "Komotini",
+  "gold": [
+   "Duluth"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|17": {
+  "answer": "Berlin",
+  "gold": [
+   "Oderzo"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|18": {
+  "answer": "Basketball",
+  "gold": [
+   "field hockey"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|19": {
+  "answer": "Ireland",
+  "gold": [
+   "Ole Johan Vierdal"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|20": {
+  "answer": "Arabic",
+  "gold": [
+   "German"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|21": {
+  "answer": "Philippe, Duke of Orl\u00e9ans",
+  "gold": [
+   "Philippe, Duke of Orl\u00e9ans"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|22": {
+  "answer": "Denmark",
+  "gold": [
+   "Harrisville"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|23": {
+  "answer": "Hanoi",
+  "gold": [
+   "Hanoi"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|24": {
+  "answer": "Dublin",
+  "gold": [
+   "Dublin"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|25": {
+  "answer": "Mexico City",
+  "gold": [
+   "Mexico City"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|26": {
+  "answer": "England",
+  "gold": [
+   "Philippines"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|27": {
+  "answer": "Europe",
+  "gold": [
+   "Europe"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|28": {
+  "answer": "K. B. Hedgewar",
+  "gold": [
+   "K. B. Hedgewar"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|29": {
+  "answer": "Europe",
+  "gold": [
+   "Eurasia"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|30": {
+  "answer": "Ethiopian Orthodox Tewahedo Church",
+  "gold": [
+   "Ethiopian Orthodox Tewahedo Church"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|31": {
+  "answer": "basketball",
+  "gold": [
+   "sumo"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|32": {
+  "answer": "Mexico City",
+  "gold": [
+   "Oderzo"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|33": {
+  "answer": "Africa",
+  "gold": [
+   "Africa"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|34": {
+  "answer": "Spanish",
+  "gold": [
+   "Spanish"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|35": {
+  "answer": "New York City",
+  "gold": [
+   "New York City"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|36": {
+  "answer": "London",
+  "gold": [
+   "Russellville"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|37": {
+  "answer": "Ukraine",
+  "gold": [
+   "Ukraine"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|38": {
+  "answer": "Europe",
+  "gold": [
+   "Oceania"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|39": {
+  "answer": "Douglas",
+  "gold": [
+   "London"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|40": {
+  "answer": "Pune",
+  "gold": [
+   "Pune"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|41": {
+  "answer": "English",
+  "gold": [
+   "English"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|42": {
+  "answer": "Eurasia",
+  "gold": [
+   "Eurasia"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|43": {
+  "answer": "Europe",
+  "gold": [
+   "North America"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|44": {
+  "answer": "Old Turkic",
+  "gold": [
+   "Spanish"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|45": {
+  "answer": "Mexico City",
+  "gold": [
+   "Russellville"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|46": {
+  "answer": "Anusuiya Uikey",
+  "gold": [
+   "Sergio Mattarella"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|47": {
+  "answer": "Mekere Morauta",
+  "gold": [
+   "Mekere Morauta"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|48": {
+  "answer": "Europe",
+  "gold": [
+   "Oceania"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|49": {
+  "answer": "Berlin",
+  "gold": [
+   "Rome"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|50": {
+  "answer": "Joseph Goebbels",
+  "gold": [
+   "Washington, D.C."
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|51": {
+  "answer": "Porsche",
+  "gold": [
+   "Krong Kep"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|52": {
+  "answer": "football",
+  "gold": [
+   "rugby"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|53": {
+  "answer": "G\u00e9rard Blitz",
+  "gold": [
+   "G\u00e9rard Blitz"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|54": {
+  "answer": "Europe",
+  "gold": [
+   "Oceania"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|55": {
+  "answer": "Esperanto",
+  "gold": [
+   "Italian"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|56": {
+  "answer": "Rupnagar",
+  "gold": [
+   "Rupnagar"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|57": {
+  "answer": "basketball",
+  "gold": [
+   "roller derby"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|58": {
+  "answer": "Goaltender",
+  "gold": [
+   "Philippines"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|59": {
+  "answer": "CBS",
+  "gold": [
+   "San Diego"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|60": {
+  "answer": "San Jose",
+  "gold": [
+   "San Jose"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|61": {
+  "answer": "Raila Odinga",
+  "gold": [
+   "L. L. Zamenhof"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|62": {
+  "answer": "Abraham",
+  "gold": [
+   "Beacon"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|63": {
+  "answer": "Bengaluru",
+  "gold": [
+   "Grosseto"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|64": {
+  "answer": "Eug\u00e8ne Schneider",
+  "gold": [
+   "Eug\u00e8ne Schneider"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|65": {
+  "answer": "Michael Jeffery",
+  "gold": [
+   "Connachta"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|66": {
+  "answer": "Eurasia",
+  "gold": [
+   "Asia"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|67": {
+  "answer": "rock music",
+  "gold": [
+   "rock music"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|68": {
+  "answer": "French",
+  "gold": [
+   "French"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|69": {
+  "answer": "German",
+  "gold": [
+   "German"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|70": {
+  "answer": "Guangzhou",
+  "gold": [
+   "Guangzhou"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|71": {
+  "answer": "Plovdiv",
+  "gold": [
+   "Sipirok"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|72": {
+  "answer": "Europe",
+  "gold": [
+   "Africa"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|73": {
+  "answer": "United States of America",
+  "gold": [
+   "Soviet Union"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|74": {
+  "answer": "Oceania",
+  "gold": [
+   "Oceania"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|75": {
+  "answer": "North America",
+  "gold": [
+   "North America"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|76": {
+  "answer": "North America",
+  "gold": [
+   "North America"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|77": {
+  "answer": "University of South Carolina",
+  "gold": [
+   "University of South Carolina"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|78": {
+  "answer": "Picard",
+  "gold": [
+   "German"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|79": {
+  "answer": "Europe",
+  "gold": [
+   "Antarctica"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|80": {
+  "answer": "South America",
+  "gold": [
+   "Europe"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|81": {
+  "answer": "Italy",
+  "gold": [
+   "Japan"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|82": {
+  "answer": "Finnish",
+  "gold": [
+   "Swedish"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|83": {
+  "answer": "Berlin",
+  "gold": [
+   "Berlin"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|84": {
+  "answer": "Germany",
+  "gold": [
+   "Epworth"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|85": {
+  "answer": "Association football",
+  "gold": [
+   "India"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|86": {
+  "answer": "Douglas",
+  "gold": [
+   "Bondi Junction"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|87": {
+  "answer": "Azusa Pacific University",
+  "gold": [
+   "Azusa Pacific University"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|88": {
+  "answer": "Arabic",
+  "gold": [
+   "German"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|89": {
+  "answer": "Rupnagar",
+  "gold": [
+   "Rupnagar"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|90": {
+  "answer": "Asia",
+  "gold": [
+   "Asia"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|91": {
+  "answer": "German",
+  "gold": [
+   "German"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|92": {
+  "answer": "Basketball",
+  "gold": [
+   "rugby"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|93": {
+  "answer": "Louisville",
+  "gold": [
+   "Louisville"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|94": {
+  "answer": "alternative country",
+  "gold": [
+   "alternative country"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|95": {
+  "answer": "Grosseto",
+  "gold": [
+   "Oderzo"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|96": {
+  "answer": "Narendra Modi",
+  "gold": [
+   "Narendra Modi"
+  ],
+  "correct": true
+ },
+ "factconsolidation_mh_64k|97": {
+  "answer": "San Jose",
+  "gold": [
+   "Wil"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|98": {
+  "answer": "Alassane Dramane Ouattara",
+  "gold": [
+   "Prokopis Pavlopoulos"
+  ],
+  "correct": false
+ },
+ "factconsolidation_mh_64k|99": {
+  "answer": "Russellville",
+  "gold": [
+   "Grosseto"
+  ],
+  "correct": false
+ }
+}

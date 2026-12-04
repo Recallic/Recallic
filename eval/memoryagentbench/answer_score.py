@@ -3,11 +3,13 @@ MemoryAgentBench FactConsolidation (PROTOCOL.md): answers with gpt-4o-mini exact
 scores with its substring exact match.
 
     uvx --with openai python eval/memoryagentbench/answer_score.py DATA_JSON OUT_DIR LEDGER [arm ...]
+    MAB_ANSWER=gemini python3 eval/memoryagentbench/answer_score.py ...   (Gemini free tier, temperature 0)
 
 Reads OUT_DIR/recallic_<arm>.json; writes OUT_DIR/answers_<arm>.json (resumable) and OUT_DIR/report.json.
 Prompt pieces and normalize_answer are copied from MemoryAgentBench (MIT, commit 538026089d1a).
 """
 import json
+import os
 import pathlib
 import re
 import string
@@ -45,9 +47,15 @@ def main():
     data = json.load(open(sys.argv[1]))
     out_dir, ledger_path = pathlib.Path(sys.argv[2]), sys.argv[3]
     arms = sys.argv[4:] or ["chunk4096", "chunk512", "fact"]
-    budget.install(ledger_path)
-    from openai import OpenAI
-    client = OpenAI(max_retries=10)  # rate limits (tokens per minute) back off and retry
+    use_gemini = os.environ.get("MAB_ANSWER") == "gemini"  # Gemini free tier (temperature 0); no OpenAI key needed
+    if use_gemini:
+        sys.path.insert(0, str(HERE.parent))
+        from bench.llm import gemini
+        client = None
+    else:
+        budget.install(ledger_path)
+        from openai import OpenAI
+        client = OpenAI(max_retries=10)  # rate limits (tokens per minute) back off and retry
     report = json.load(open(out_dir / "report.json")) if (out_dir / "report.json").exists() else {}
     for arm in arms:
         hits = json.load(open(out_dir / f"recallic_{arm}.json"))["questions"]
@@ -58,11 +66,14 @@ def main():
             s, qi = key.split("|")
             q = data[s]["questions"][int(qi)]
             memory = "\n".join(f"Memory {i + 1}:\n{t}\n" for i, t in enumerate(hits[key]["memories"]))
-            budget.PURPOSE["value"] = f"answer-{arm}"
-            r = client.chat.completions.create(model=MODEL, temperature=TEMPERATURE, max_tokens=MAX_TOKENS, messages=[
-                {"role": "system", "content": SYSTEM},
-                {"role": "user", "content": memory + "\n" + QUERY.format(question=q)}])
-            out = (r.choices[0].message.content or "").strip()
+            if use_gemini:
+                out = gemini(SYSTEM, memory + "\n" + QUERY.format(question=q), max_tokens=40)["text"] or ""
+            else:
+                budget.PURPOSE["value"] = f"answer-{arm}"
+                r = client.chat.completions.create(model=MODEL, temperature=TEMPERATURE, max_tokens=MAX_TOKENS, messages=[
+                    {"role": "system", "content": SYSTEM},
+                    {"role": "user", "content": memory + "\n" + QUERY.format(question=q)}])
+                out = (r.choices[0].message.content or "").strip()
             return key, {"answer": out, "gold": data[s]["answers"][int(qi)],
                          "correct": bool(sub_em(out, data[s]["answers"][int(qi)]))}
 
