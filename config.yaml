@@ -172,6 +172,12 @@ recall:
   supersede:
     enabled: true
     window: 50
+    # loose (4 Dec evening): any verb when the subject is named, and "X wrote Y" -> "Z wrote Y"; still no questions,
+    # no times, "to be" only for I / you / we. false = the strict morning rule. Fresh set 2 (clean): 64 -> 74.
+    loose: true
+    # value_guard (4 Dec): a value holds no relation ("produced in India" vs "shot in English" are two statements).
+    # Fresh set 3 (clean): single-hop 65 -> 83 with it; 0 firings on the safety pairs.
+    value_guard: true
   candidate_pool: 200       # max candidates from each of lexical and vector search
   backfill_per_query: 50     # max legacy rows embedded lazily per query
   # Abstention: recall returns nothing when the best match's relevance is below a threshold.

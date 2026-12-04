@@ -76,3 +76,23 @@ shared start contains a form of "to be" and neither adds to the other ("also", "
 - **Run:** one fact per message, exactly as the first run's one-fact arm (gpt-4o-mini, temperature 0.7, max 10
   tokens, the benchmark's prompt and substring scoring, top 10), twice: rule on (the default) and rule off. Both run
   once; published whichever way they fall. Recallic's own answer (no LLM) recorded for both.
+
+## Amendment 3: looser guards, tested on fresh set 2 (2026-12-04, written before set 2 exists)
+
+Amendment 2's fresh set 1 is now development data (its misses were diagnosed). The rule's guards are loosened on dev
+only (MemoryAgentBench 6k/32k/64k and fresh set 1), re-checked for false merges on every message pair of LoCoMo and
+the as_of and updates dev sets, then tested once on `eval/data/fresh/memoryagentbench/set2.json`, written by another
+separate agent under the same instructions as set 1 (and not allowed to read set 1). Run exactly as amendment 2 (one
+fact per message, gpt-4o-mini, the benchmark's prompt and scoring), three ways: old rule, new rule, rule off.
+Published whichever way it falls; the default becomes the new rule only if it adds no false merges on the safety data.
+
+## Amendment 4: value guard, tested on fresh set 3 (2026-12-04, written before set 3 exists)
+
+Fresh set 2 is now development data (its 7 false merges were diagnosed: the differing part held the relation as well as
+the value). New guard, built on dev only (MemoryAgentBench 6k/32k/64k, fresh sets 1 and 2): a value may not contain a
+lowercase linking word (in / at / of / from / to / by / with / for / as / on / into) unless it sits inside a name
+("University of Pisa"). Re-checked on every message pair of LoCoMo and the as_of and updates dev sets, then tested once
+on `eval/data/fresh/memoryagentbench/set3.json`, written by another separate agent under the same instructions (not
+allowed to read sets 1 and 2), three ways: loose + value guard, loose (amendment 3), rule off. Same run setup as
+amendment 2. Published whichever way it falls; the guard becomes the default only if it does not lose on set 3 and adds
+no firings on the safety data.

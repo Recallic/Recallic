@@ -478,7 +478,8 @@ class RecallEngine:
         if not cfg.get("enabled", False) or as_of or not resolved:
             return resolved
         window = int(cfg.get("window", 50))
-        drop = superseded(resolved[:window])
+        drop = superseded(resolved[:window], loose=bool(cfg.get("loose", True)),
+                          value_guard=bool(cfg.get("value_guard", True)))
         if not drop:
             return resolved
         return [m for i, m in enumerate(resolved[:window]) if i not in drop] + resolved[window:]

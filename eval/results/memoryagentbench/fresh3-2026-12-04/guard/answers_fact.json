@@ -1,0 +1,1058 @@
+{
+ "fresh3_sh|0": {
+  "answer": "Karl Benz",
+  "gold": [
+   "Karl Benz"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|1": {
+  "answer": "One Little Independent",
+  "gold": [
+   "One Little Independent"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|2": {
+  "answer": "India",
+  "gold": [
+   "Mexico"
+  ],
+  "correct": false
+ },
+ "fresh3_sh|3": {
+  "answer": "Alexander Graham Bell",
+  "gold": [
+   "Alexander Graham Bell"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|4": {
+  "answer": "Banking industry.",
+  "gold": [
+   "consumer goods"
+  ],
+  "correct": false
+ },
+ "fresh3_sh|5": {
+  "answer": "Salvador",
+  "gold": [
+   "Salvador"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|6": {
+  "answer": "Uralic language family.",
+  "gold": [
+   "Afroasiatic"
+  ],
+  "correct": false
+ },
+ "fresh3_sh|7": {
+  "answer": "Korea Exchange",
+  "gold": [
+   "Korea Exchange"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|8": {
+  "answer": "Charlemagne Prize",
+  "gold": [
+   "Charlemagne Prize"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|9": {
+  "answer": "Epic Records",
+  "gold": [
+   "Epic Records"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|10": {
+  "answer": "Monterrey",
+  "gold": [
+   "Monterrey"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|11": {
+  "answer": "Cambridge",
+  "gold": [
+   "Cambridge"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|12": {
+  "answer": "Aarhus",
+  "gold": [
+   "Aarhus"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|13": {
+  "answer": "Cuban peso",
+  "gold": [
+   "Ethiopian birr"
+  ],
+  "correct": false
+ },
+ "fresh3_sh|14": {
+  "answer": "Czech Republic",
+  "gold": [
+   "Czech Republic"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|15": {
+  "answer": "Helsinki",
+  "gold": [
+   "Helsinki"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|16": {
+  "answer": "Oscar Niemeyer",
+  "gold": [
+   "Oscar Niemeyer"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|17": {
+  "answer": "Czech Republic",
+  "gold": [
+   "Czech Republic"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|18": {
+  "answer": "Liverpool F.C.",
+  "gold": [
+   "Liverpool F.C.",
+   "Liverpool FC"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|19": {
+  "answer": "Korean",
+  "gold": [
+   "Korean"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|20": {
+  "answer": "Soichiro Honda",
+  "gold": [
+   "Soichiro Honda"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|21": {
+  "answer": "The Golden Lion",
+  "gold": [
+   "Golden Lion"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|22": {
+  "answer": "Independent Talent Group",
+  "gold": [
+   "Independent Talent Group"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|23": {
+  "answer": "Thai script",
+  "gold": [
+   "Thai"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|24": {
+  "answer": "Hogarth Press",
+  "gold": [
+   "Hogarth Press"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|25": {
+  "answer": "Mitsubishi Motors",
+  "gold": [
+   "Mitsubishi Motors"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|26": {
+  "answer": "Pep Guardiola",
+  "gold": [
+   "Pep Guardiola"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|27": {
+  "answer": "Mandarin Chinese",
+  "gold": [
+   "Mandarin Chinese",
+   "Mandarin"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|28": {
+  "answer": "Stephen Hawking",
+  "gold": [
+   "Stephen Hawking"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|29": {
+  "answer": "There is no information about LVMH's head",
+  "gold": [
+   "Hangzhou"
+  ],
+  "correct": false
+ },
+ "fresh3_sh|30": {
+  "answer": "Sheikh Hasina",
+  "gold": [
+   "Sheikh Hasina"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|31": {
+  "answer": "Goodison Park",
+  "gold": [
+   "Est\u00e1dio da Luz"
+  ],
+  "correct": false
+ },
+ "fresh3_sh|32": {
+  "answer": "Sawatch Range",
+  "gold": [
+   "Sawatch Range"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|33": {
+  "answer": "Praemium Imperiale",
+  "gold": [
+   "Praemium Imperiale"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|34": {
+  "answer": "University of Amsterdam",
+  "gold": [
+   "University of Amsterdam"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|35": {
+  "answer": "Echo Music Prize",
+  "gold": [
+   "Echo Music Prize"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|36": {
+  "answer": "Banco Santander",
+  "gold": [
+   "Banco Santander"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|37": {
+  "answer": "Attacking midfielder.",
+  "gold": [
+   "attacking midfielder"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|38": {
+  "answer": "Peru",
+  "gold": [
+   "Peru"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|39": {
+  "answer": "Socialist Party",
+  "gold": [
+   "Socialist Party"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|40": {
+  "answer": "Al Ahly",
+  "gold": [
+   "Al Ahly"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|41": {
+  "answer": "Dakar",
+  "gold": [
+   "Dakar"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|42": {
+  "answer": "Rem Koolhaas",
+  "gold": [
+   "Rem Koolhaas"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|43": {
+  "answer": "Bob Dylan",
+  "gold": [
+   "Bob Dylan"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|44": {
+  "answer": "French",
+  "gold": [
+   "French"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|45": {
+  "answer": "The Talmud",
+  "gold": [
+   "Talmud"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|46": {
+  "answer": "Warner Records",
+  "gold": [
+   "Warner Records"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|47": {
+  "answer": "Abuja",
+  "gold": [
+   "Abuja"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|48": {
+  "answer": "Ferdinand Porsche",
+  "gold": [
+   "Ferdinand Porsche"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|49": {
+  "answer": "Sydney",
+  "gold": [
+   "Sydney"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|50": {
+  "answer": "Athens",
+  "gold": [
+   "Athens"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|51": {
+  "answer": "Max von Sydow",
+  "gold": [
+   "Marlon Brando"
+  ],
+  "correct": false
+ },
+ "fresh3_sh|52": {
+  "answer": "Hard rock",
+  "gold": [
+   "hard rock"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|53": {
+  "answer": "Trevor Horn",
+  "gold": [
+   "Trevor Horn"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|54": {
+  "answer": "South America",
+  "gold": [
+   "South America"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|55": {
+  "answer": "Reed Hastings",
+  "gold": [
+   "Reed Hastings"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|56": {
+  "answer": "Honda",
+  "gold": [
+   "Honda"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|57": {
+  "answer": "Picaresque fiction",
+  "gold": [
+   "picaresque fiction"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|58": {
+  "answer": "George Orwell",
+  "gold": [
+   "George Orwell"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|59": {
+  "answer": "John F. Kennedy",
+  "gold": [
+   "John F. Kennedy"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|60": {
+  "answer": "The knowledge pool does not contain information about where the",
+  "gold": [
+   "Arabian Sea"
+  ],
+  "correct": false
+ },
+ "fresh3_sh|61": {
+  "answer": "Fields Medal",
+  "gold": [
+   "Fields Medal"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|62": {
+  "answer": "Scottish Premiership",
+  "gold": [
+   "Scottish Premiership"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|63": {
+  "answer": "Perth",
+  "gold": [
+   "Perth"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|64": {
+  "answer": "Denis Villeneuve",
+  "gold": [
+   "Denis Villeneuve"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|65": {
+  "answer": "Minister of the Interior",
+  "gold": [
+   "Minister of the Interior"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|66": {
+  "answer": "science fiction",
+  "gold": [
+   "science fiction"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|67": {
+  "answer": "astronomy",
+  "gold": [
+   "astronomy"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|68": {
+  "answer": "Russian",
+  "gold": [
+   "Russian"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|69": {
+  "answer": "Handball",
+  "gold": [
+   "handball"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|70": {
+  "answer": "Peking University",
+  "gold": [
+   "Peking University"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|71": {
+  "answer": "organ",
+  "gold": [
+   "organ"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|72": {
+  "answer": "high-tech architecture",
+  "gold": [
+   "high-tech architecture"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|73": {
+  "answer": "G\u00e9rard Depardieu",
+  "gold": [
+   "Umm Kulthum"
+  ],
+  "correct": false
+ },
+ "fresh3_sh|74": {
+  "answer": "Os Mutantes",
+  "gold": [
+   "Os Mutantes"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|75": {
+  "answer": "Universities Australia",
+  "gold": [
+   "Universities Australia"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|76": {
+  "answer": "Studio Ghibli",
+  "gold": [
+   "Metro-Goldwyn-Mayer",
+   "MGM"
+  ],
+  "correct": false
+ },
+ "fresh3_sh|77": {
+  "answer": "United States",
+  "gold": [
+   "India"
+  ],
+  "correct": false
+ },
+ "fresh3_sh|78": {
+  "answer": "Order of the Rising Sun",
+  "gold": [
+   "Carnegie Medal of Philanthropy"
+  ],
+  "correct": false
+ },
+ "fresh3_sh|79": {
+  "answer": "Salvador Allende",
+  "gold": [
+   "Salvador Allende"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|80": {
+  "answer": "Arrival",
+  "gold": [
+   "Arrival"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|81": {
+  "answer": "Taoism",
+  "gold": [
+   "Taoism"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|82": {
+  "answer": "Ravi",
+  "gold": [
+   "Rh\u00f4ne"
+  ],
+  "correct": false
+ },
+ "fresh3_sh|83": {
+  "answer": "Hans Christian Andersen Award",
+  "gold": [
+   "Hans Christian Andersen Award"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|84": {
+  "answer": "Mexico",
+  "gold": [
+   "Mexico"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|85": {
+  "answer": "FIFA Coach of the Year",
+  "gold": [
+   "European Golden Shoe"
+  ],
+  "correct": false
+ },
+ "fresh3_sh|86": {
+  "answer": "South Korea",
+  "gold": [
+   "South Korea"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|87": {
+  "answer": "Alfred Nobel",
+  "gold": [
+   "Alfred Nobel"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|88": {
+  "answer": "Virgin Records",
+  "gold": [
+   "Virgin Records"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|89": {
+  "answer": "China",
+  "gold": [
+   "Switzerland"
+  ],
+  "correct": false
+ },
+ "fresh3_sh|90": {
+  "answer": "John Logie Baird",
+  "gold": [
+   "John Logie Baird"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|91": {
+  "answer": "Entertainment industry",
+  "gold": [
+   "entertainment"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|92": {
+  "answer": "Gothenburg",
+  "gold": [
+   "Gothenburg"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|93": {
+  "answer": "Uralic language family.",
+  "gold": [
+   "Turkic"
+  ],
+  "correct": false
+ },
+ "fresh3_sh|94": {
+  "answer": "Saudi Exchange",
+  "gold": [
+   "Saudi Exchange"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|95": {
+  "answer": "Charlemagne Prize",
+  "gold": [
+   "Charlemagne Prize"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|96": {
+  "answer": "Motown",
+  "gold": [
+   "Motown"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|97": {
+  "answer": "Wellington",
+  "gold": [
+   "Wellington"
+  ],
+  "correct": true
+ },
+ "fresh3_sh|98": {
+  "answer": "London",
+  "gold": [
+   "Brno"
+  ],
+  "correct": false
+ },
+ "fresh3_sh|99": {
+  "answer": "Marseille",
+  "gold": [
+   "Marseille"
+  ],
+  "correct": true
+ },
+ "fresh3_mh|0": {
+  "answer": "Birmingham",
+  "gold": [
+   "Salzburg"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|1": {
+  "answer": "Answer: N/A",
+  "gold": [
+   "drums"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|2": {
+  "answer": "Mexico",
+  "gold": [
+   "Norway"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|3": {
+  "answer": "France",
+  "gold": [
+   "Vietnam"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|4": {
+  "answer": "Berlin",
+  "gold": [
+   "Shenzhen"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|5": {
+  "answer": "Porto",
+  "gold": [
+   "Jeddah"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|6": {
+  "answer": "Peru",
+  "gold": [
+   "Pakistan"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|7": {
+  "answer": "Seoul",
+  "gold": [
+   "London"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|8": {
+  "answer": "Spain",
+  "gold": [
+   "India"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|9": {
+  "answer": "Kyoto",
+  "gold": [
+   "Montreal"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|10": {
+  "answer": "India",
+  "gold": [
+   "France"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|11": {
+  "answer": "Italy",
+  "gold": [
+   "United States",
+   "USA",
+   "US",
+   "United States of America"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|12": {
+  "answer": "Massachusetts Institute of Technology",
+  "gold": [
+   "Jagiellonian University"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|13": {
+  "answer": "Germany",
+  "gold": [
+   "Portugal"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|14": {
+  "answer": "Japan",
+  "gold": [
+   "Kolkata"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|15": {
+  "answer": "FC Barcelona",
+  "gold": [
+   "La Liga"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|16": {
+  "answer": "\u00c9amon de Valera",
+  "gold": [
+   "Willy Brandt"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|17": {
+  "answer": "Freddie Mercury",
+  "gold": [
+   "Mustafa Kemal Atat\u00fcrk"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|18": {
+  "answer": "Milan",
+  "gold": [
+   "Geneva"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|19": {
+  "answer": "Jeff Bezos",
+  "gold": [
+   "Steve Jobs"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|20": {
+  "answer": "Houston",
+  "gold": [
+   "Houston"
+  ],
+  "correct": true
+ },
+ "fresh3_mh|21": {
+  "answer": "University of Auckland",
+  "gold": [
+   "University of Washington"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|22": {
+  "answer": "New York City",
+  "gold": [
+   "Islamabad"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|23": {
+  "answer": "Beijing",
+  "gold": [
+   "Hong Kong"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|24": {
+  "answer": "Seattle",
+  "gold": [
+   "Hanover"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|25": {
+  "answer": "Swedish krona",
+  "gold": [
+   "Philippine peso"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|26": {
+  "answer": "Dublin",
+  "gold": [
+   "Dublin"
+  ],
+  "correct": true
+ },
+ "fresh3_mh|27": {
+  "answer": "France",
+  "gold": [
+   "Nigeria"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|28": {
+  "answer": "Cambridge",
+  "gold": [
+   "Cambridge"
+  ],
+  "correct": true
+ },
+ "fresh3_mh|29": {
+  "answer": "Mexico City",
+  "gold": [
+   "Alexandria"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|30": {
+  "answer": "Moscow",
+  "gold": [
+   "Bras\u00edlia"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|31": {
+  "answer": "Haruki Murakami",
+  "gold": [
+   "Srinivasa Ramanujan"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|32": {
+  "answer": "Bras\u00edlia",
+  "gold": [
+   "Bogot\u00e1"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|33": {
+  "answer": "Indira Gandhi",
+  "gold": [
+   "Indira Gandhi"
+  ],
+  "correct": true
+ },
+ "fresh3_mh|34": {
+  "answer": "J\u00fcrgen Klopp",
+  "gold": [
+   "Jorge Jesus"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|35": {
+  "answer": "Benito Ju\u00e1rez",
+  "gold": [
+   "Michelle Bachelet"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|36": {
+  "answer": "Denmark",
+  "gold": [
+   "Denmark"
+  ],
+  "correct": true
+ },
+ "fresh3_mh|37": {
+  "answer": "Los Angeles",
+  "gold": [
+   "Mexico"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|38": {
+  "answer": "Europe",
+  "gold": [
+   "Europe"
+  ],
+  "correct": true
+ },
+ "fresh3_mh|39": {
+  "answer": "Paris",
+  "gold": [
+   "Vienna"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|40": {
+  "answer": "Freddie Mercury",
+  "gold": [
+   "drums"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|41": {
+  "answer": "United States",
+  "gold": [
+   "Australia"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|42": {
+  "answer": "Germany",
+  "gold": [
+   "Austria"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|43": {
+  "answer": "Seoul",
+  "gold": [
+   "Beijing"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|44": {
+  "answer": "Juventus",
+  "gold": [
+   "London"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|45": {
+  "answer": "Turkey",
+  "gold": [
+   "Turkey"
+  ],
+  "correct": true
+ },
+ "fresh3_mh|46": {
+  "answer": "London",
+  "gold": [
+   "Mumbai"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|47": {
+  "answer": "Dortmund",
+  "gold": [
+   "Germany"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|48": {
+  "answer": "Buenos Aires",
+  "gold": [
+   "Nagoya"
+  ],
+  "correct": false
+ },
+ "fresh3_mh|49": {
+  "answer": "Mexico",
+  "gold": [
+   "Mexico"
+  ],
+  "correct": true
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "usd": 0.038105,
+ "calls": 600,
+ "by_purpose": {
+  "answer-fact": {
+   "usd": 0.038105,
+   "calls": 600,
+   "tokens_in": 224611,
+   "tokens_out": 1576
+  }
+ }
+}
