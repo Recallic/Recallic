@@ -470,7 +470,7 @@ class RecallEngine:
 
     @staticmethod
     def _drop_superseded(resolved, as_of):
-        """recall.supersede (experimental, off): among the top candidates, drop a memory that a later one restates
+        """recall.supersede (on by default since 4 Dec 2026): among the top candidates, drop a memory that a later one restates
         with a new value ("X was developed by Apple" -> later "X was developed by Boeing"), so the reader and the
         caller's AI see only the newer value; the next candidates move up. Not with an "as of" time, which needs the
         value that held then."""

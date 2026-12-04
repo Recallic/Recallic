@@ -2,7 +2,7 @@
 "Same statement, new value": two memories that say the same thing about the same subject except for the value at the
 end ("AppleWorks was developed by Apple Inc." / later "AppleWorks was developed by Boeing.") — the later one replaces
 the earlier. No relation vocabulary: the statements are compared word by word. Works for any subject, third person
-included, where facts.py's patterns only know a fixed set of relations. Experimental (recall.supersede, off).
+included, where facts.py's patterns only know a fixed set of relations. Setting: recall.supersede (on).
 
 Guards against facts that legitimately hold several values ("I speak French" / "I speak Spanish"):
   - the shared start must state a fact, not an event: it has a form of "to be" (is / was / are / were / am), so

@@ -1,0 +1,1077 @@
+{
+ "fresh1_sh|0": {
+  "answer": "French",
+  "gold": [
+   "French"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|1": {
+  "answer": "1991",
+  "gold": [
+   "1991"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|2": {
+  "answer": "Mongolia",
+  "gold": [
+   "Mongolia"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|3": {
+  "answer": "There is no information regarding the chief executive officer of",
+  "gold": [
+   "Hans Wilsdorf"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|4": {
+  "answer": "William Shakespeare",
+  "gold": [
+   "Orhan Pamuk"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|5": {
+  "answer": "Charles Dickens",
+  "gold": [
+   "Astrid Lindgren"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|6": {
+  "answer": "Markus Persson",
+  "gold": [
+   "Oliver Blume"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|7": {
+  "answer": "Zurich",
+  "gold": [
+   "Zurich"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|8": {
+  "answer": "Meta Platforms",
+  "gold": [
+   "Meta Platforms"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|9": {
+  "answer": "Minneapolis",
+  "gold": [
+   "Minneapolis"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|10": {
+  "answer": "Arsenal",
+  "gold": [
+   "Arsenal"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|11": {
+  "answer": "Cambridge, Massachusetts.",
+  "gold": [
+   "Cambridge, Massachusetts"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|12": {
+  "answer": "Estonian",
+  "gold": [
+   "Estonian"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|13": {
+  "answer": "Serie A",
+  "gold": [
+   "Premier League"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|14": {
+  "answer": "The United Kingdom.",
+  "gold": [
+   "Zambia"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|15": {
+  "answer": "Walt Disney",
+  "gold": [
+   "Walt Disney"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|16": {
+  "answer": "North America",
+  "gold": [
+   "South America"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|17": {
+  "answer": "Ludwig Maximilian University of Munich.",
+  "gold": [
+   "University of Vienna"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|18": {
+  "answer": "Daniel Ek",
+  "gold": [
+   "Daniel Ek"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|19": {
+  "answer": "Winger",
+  "gold": [
+   "striker"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|20": {
+  "answer": "Bangkok",
+  "gold": [
+   "Bangkok"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|21": {
+  "answer": "Nigeria",
+  "gold": [
+   "Nigeria"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|22": {
+  "answer": "Helsinki",
+  "gold": [
+   "Tampere"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|23": {
+  "answer": "Houston",
+  "gold": [
+   "Houston"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|24": {
+  "answer": "Montenegrin",
+  "gold": [
+   "Montenegrin"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|25": {
+  "answer": "Norway",
+  "gold": [
+   "Norway"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|26": {
+  "answer": "Redmond",
+  "gold": [
+   "Redmond"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|27": {
+  "answer": "Red Bull Racing",
+  "gold": [
+   "Red Bull Racing"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|28": {
+  "answer": "Lviv",
+  "gold": [
+   "Lviv"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|29": {
+  "answer": "Seville.",
+  "gold": [
+   "Seville"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|30": {
+  "answer": "Conglomerate sector.",
+  "gold": [
+   "conglomerate"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|31": {
+  "answer": "Kenyan",
+  "gold": [
+   "Kenya"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|32": {
+  "answer": "Hindi",
+  "gold": [
+   "Hindi"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|33": {
+  "answer": "United States",
+  "gold": [
+   "Angola"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|34": {
+  "answer": "Trinity College Dublin",
+  "gold": [
+   "Trinity College Dublin"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|35": {
+  "answer": "Icelandic",
+  "gold": [
+   "Icelandic"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|36": {
+  "answer": "Jerusalem",
+  "gold": [
+   "Acre"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|37": {
+  "answer": "United States",
+  "gold": [
+   "Iran"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|38": {
+  "answer": "Malta",
+  "gold": [
+   "Malta"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|39": {
+  "answer": "Fiji",
+  "gold": [
+   "Fiji"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|40": {
+  "answer": "Santa Fe",
+  "gold": [
+   "Berkeley"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|41": {
+  "answer": "Zadie Smith",
+  "gold": [
+   "Isabel Allende"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|42": {
+  "answer": "Santos",
+  "gold": [
+   "Santos"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|43": {
+  "answer": "Guitar",
+  "gold": [
+   "drums"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|44": {
+  "answer": "Russian",
+  "gold": [
+   "Russian"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|45": {
+  "answer": "Arabic script",
+  "gold": [
+   "Arabic script"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|46": {
+  "answer": "Headingley",
+  "gold": [
+   "Riverside Ground"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|47": {
+  "answer": "Lucca",
+  "gold": [
+   "Lucca"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|48": {
+  "answer": "Waterloo",
+  "gold": [
+   "Waterloo"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|49": {
+  "answer": "Workers' Party",
+  "gold": [
+   "Workers' Party"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|50": {
+  "answer": "President of France",
+  "gold": [
+   "President of China"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|51": {
+  "answer": "Anaheim",
+  "gold": [
+   "Anaheim"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|52": {
+  "answer": "Pearl Jam",
+  "gold": [
+   "Pearl Jam"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|53": {
+  "answer": "The Hague",
+  "gold": [
+   "The Hague"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|54": {
+  "answer": "Locarno",
+  "gold": [
+   "Locarno"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|55": {
+  "answer": "Africa",
+  "gold": [
+   "Africa"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|56": {
+  "answer": "Pashto",
+  "gold": [
+   "Pashto"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|57": {
+  "answer": "Dhahran",
+  "gold": [
+   "Dhahran"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|58": {
+  "answer": "Isaac Asimov",
+  "gold": [
+   "Isaac Asimov"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|59": {
+  "answer": "University of Vienna",
+  "gold": [
+   "University of Vienna"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|60": {
+  "answer": "Goalkeeper",
+  "gold": [
+   "forward"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|61": {
+  "answer": "Indo-European family of languages.",
+  "gold": [
+   "Kra-Dai"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|62": {
+  "answer": "Labour Party",
+  "gold": [
+   "Labour Party"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|63": {
+  "answer": "Austria",
+  "gold": [
+   "Austria"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|64": {
+  "answer": "Bogot\u00e1",
+  "gold": [
+   "Bogot\u00e1"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|65": {
+  "answer": "pound sterling",
+  "gold": [
+   "pound sterling"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|66": {
+  "answer": "Colorado Avalanche",
+  "gold": [
+   "Washington Capitals"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|67": {
+  "answer": "Estadio Santiago Bernab\u00e9u",
+  "gold": [
+   "Allianz Stadium"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|68": {
+  "answer": "Santa Barbara",
+  "gold": [
+   "Santa Barbara"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|69": {
+  "answer": "President of the United States",
+  "gold": [
+   "President of the United States"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|70": {
+  "answer": "London",
+  "gold": [
+   "Las Vegas"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|71": {
+  "answer": "Eredivisie",
+  "gold": [
+   "Primeira Liga"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|72": {
+  "answer": "Curitiba",
+  "gold": [
+   "Curitiba"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|73": {
+  "answer": "Senegal",
+  "gold": [
+   "Senegal"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|74": {
+  "answer": "pop",
+  "gold": [
+   "pop"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|75": {
+  "answer": "Japanese yen",
+  "gold": [
+   "Turkish lira"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|76": {
+  "answer": "Answer: riel",
+  "gold": [
+   "riel"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|77": {
+  "answer": "Lip-Bu Tan",
+  "gold": [
+   "Lip-Bu Tan"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|78": {
+  "answer": "Steven Spielberg",
+  "gold": [
+   "Steven Spielberg"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|79": {
+  "answer": "AMD",
+  "gold": [
+   "HSBC"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|80": {
+  "answer": "Sunderland",
+  "gold": [
+   "Sunderland"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|81": {
+  "answer": "Martin Scorsese",
+  "gold": [
+   "Bong Joon-ho"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|82": {
+  "answer": "Sylvia Plath",
+  "gold": [
+   "Octavio Paz"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|83": {
+  "answer": "Bangladesh",
+  "gold": [
+   "Bangladesh"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|84": {
+  "answer": "New York City",
+  "gold": [
+   "St. Louis"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|85": {
+  "answer": "South America",
+  "gold": [
+   "South America"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|86": {
+  "answer": "sports car",
+  "gold": [
+   "sports car"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|87": {
+  "answer": "Atl\u00e9tico Madrid",
+  "gold": [
+   "PSV Eindhoven"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|88": {
+  "answer": "Bolivia",
+  "gold": [
+   "Georgia"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|89": {
+  "answer": "Ahmedabad",
+  "gold": [
+   "Ahmedabad"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|90": {
+  "answer": "online marketplace",
+  "gold": [
+   "online marketplace"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|91": {
+  "answer": "Lip-Bu Tan",
+  "gold": [
+   "Lip-Bu Tan"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|92": {
+  "answer": "Led Zeppelin",
+  "gold": [
+   "Ramones"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|93": {
+  "answer": "German",
+  "gold": [
+   "Malagasy"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|94": {
+  "answer": "Amsterdam",
+  "gold": [
+   "Amsterdam"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|95": {
+  "answer": "Maersk",
+  "gold": [
+   "Maersk"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|96": {
+  "answer": "Emirates Stadium",
+  "gold": [
+   "Emirates Stadium"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|97": {
+  "answer": "Park Chan-wook",
+  "gold": [
+   "Park Chan-wook"
+  ],
+  "correct": true
+ },
+ "fresh1_sh|98": {
+  "answer": "Stockholm",
+  "gold": [
+   "Lund"
+  ],
+  "correct": false
+ },
+ "fresh1_sh|99": {
+  "answer": "Bodh Gaya.",
+  "gold": [
+   "Montpellier"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|0": {
+  "answer": "Japan",
+  "gold": [
+   "Norway"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|1": {
+  "answer": "Bras\u00edlia",
+  "gold": [
+   "Riyadh"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|2": {
+  "answer": "Carlos Slim",
+  "gold": [
+   "Carlos Slim"
+  ],
+  "correct": true
+ },
+ "fresh1_mh|3": {
+  "answer": "Etihad Stadium",
+  "gold": [
+   "Emirates Stadium"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|4": {
+  "answer": "Park Chan-wook was born in an unspecified city",
+  "gold": [
+   "Seoul"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|5": {
+  "answer": "riel",
+  "gold": [
+   "riel"
+  ],
+  "correct": true
+ },
+ "fresh1_mh|6": {
+  "answer": "Yang Yuanqing",
+  "gold": [
+   "Hans Wilsdorf"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|7": {
+  "answer": "Answer: Donald Trump",
+  "gold": [
+   "Berkeley"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|8": {
+  "answer": "Barbados",
+  "gold": [
+   "Sweden"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|9": {
+  "answer": "New Delhi",
+  "gold": [
+   "Berlin"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|10": {
+  "answer": "United Kingdom",
+  "gold": [
+   "Iran"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|11": {
+  "answer": "London",
+  "gold": [
+   "Daegu"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|12": {
+  "answer": "United States",
+  "gold": [
+   "United States",
+   "USA",
+   "United States of America",
+   "US",
+   "U.S."
+  ],
+  "correct": true
+ },
+ "fresh1_mh|13": {
+  "answer": "San Diego",
+  "gold": [
+   "Zurich"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|14": {
+  "answer": "Perth",
+  "gold": [
+   "Belo Horizonte"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|15": {
+  "answer": "United States",
+  "gold": [
+   "United States",
+   "USA",
+   "United States of America",
+   "US",
+   "U.S."
+  ],
+  "correct": true
+ },
+ "fresh1_mh|16": {
+  "answer": "Stratford-upon-Avon",
+  "gold": [
+   "Istanbul"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|17": {
+  "answer": "New York City",
+  "gold": [
+   "Mexico City"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|18": {
+  "answer": "US dollar",
+  "gold": [
+   "pound sterling"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|19": {
+  "answer": "United States",
+  "gold": [
+   "United States",
+   "USA",
+   "United States of America",
+   "US",
+   "U.S."
+  ],
+  "correct": true
+ },
+ "fresh1_mh|20": {
+  "answer": "Vienna",
+  "gold": [
+   "Vienna"
+  ],
+  "correct": true
+ },
+ "fresh1_mh|21": {
+  "answer": "John Warnock",
+  "gold": [
+   "Braunschweig"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|22": {
+  "answer": "Meta Platforms",
+  "gold": [
+   "Anaheim"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|23": {
+  "answer": "German",
+  "gold": [
+   "French"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|24": {
+  "answer": "Sweden",
+  "gold": [
+   "United States",
+   "USA",
+   "United States of America",
+   "US",
+   "U.S."
+  ],
+  "correct": false
+ },
+ "fresh1_mh|25": {
+  "answer": "United States",
+  "gold": [
+   "United States",
+   "USA",
+   "United States of America",
+   "US",
+   "U.S."
+  ],
+  "correct": true
+ },
+ "fresh1_mh|26": {
+  "answer": "Curitiba",
+  "gold": [
+   "Curitiba"
+  ],
+  "correct": true
+ },
+ "fresh1_mh|27": {
+  "answer": "United Kingdom",
+  "gold": [
+   "United States",
+   "USA",
+   "United States of America",
+   "US",
+   "U.S."
+  ],
+  "correct": false
+ },
+ "fresh1_mh|28": {
+  "answer": "Amsterdam",
+  "gold": [
+   "Nairobi"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|29": {
+  "answer": "Zambian kwacha",
+  "gold": [
+   "naira"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|30": {
+  "answer": "Calgary",
+  "gold": [
+   "Washington, D.C.",
+   "Washington"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|31": {
+  "answer": "North America",
+  "gold": [
+   "South America"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|32": {
+  "answer": "Saudi Arabia",
+  "gold": [
+   "Saudi Arabia"
+  ],
+  "correct": true
+ },
+ "fresh1_mh|33": {
+  "answer": "Khmer",
+  "gold": [
+   "Sinhala"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|34": {
+  "answer": "Europe",
+  "gold": [
+   "Africa"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|35": {
+  "answer": "Nairobi",
+  "gold": [
+   "Nairobi"
+  ],
+  "correct": true
+ },
+ "fresh1_mh|36": {
+  "answer": "Liga MX",
+  "gold": [
+   "Primeira Liga"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|37": {
+  "answer": "Russia",
+  "gold": [
+   "Georgia"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|38": {
+  "answer": "Dublin",
+  "gold": [
+   "Locarno"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|39": {
+  "answer": "Sundar Pichai",
+  "gold": [
+   "Mike Lazaridis"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|40": {
+  "answer": "Leverkusen",
+  "gold": [
+   "Abuja"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|41": {
+  "answer": "Ghana",
+  "gold": [
+   "Ghana"
+  ],
+  "correct": true
+ },
+ "fresh1_mh|42": {
+  "answer": "Germany",
+  "gold": [
+   "Fiji"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|43": {
+  "answer": "Drammen",
+  "gold": [
+   "Mombasa"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|44": {
+  "answer": "United States",
+  "gold": [
+   "Costa Rica"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|45": {
+  "answer": "Bogot\u00e1",
+  "gold": [
+   "Bogot\u00e1"
+  ],
+  "correct": true
+ },
+ "fresh1_mh|46": {
+  "answer": "Bratislava",
+  "gold": [
+   "Sri Jayawardenepura Kotte"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|47": {
+  "answer": "Akio Morita",
+  "gold": [
+   "William Boeing"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|48": {
+  "answer": "Germany",
+  "gold": [
+   "Kuwait"
+  ],
+  "correct": false
+ },
+ "fresh1_mh|49": {
+  "answer": "Argentine peso",
+  "gold": [
+   "lek"
+  ],
+  "correct": false
+ }
+}

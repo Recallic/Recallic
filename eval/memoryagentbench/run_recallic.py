@@ -68,7 +68,7 @@ def main():
         # free diagnostic (PROTOCOL.md): single-hop, does a retrieved memory contain the gold answer?
         norm = lambda x: " ".join(re.sub(r"\b(a|an|the)\b", " ",
                                          "".join(c for c in x.lower() if c.isalnum() or c.isspace())).split())
-        for sh in [s for s in sets if "_sh_" in s]:
+        for sh in [s for s in sets if "_sh" in s]:
             hit = sum(any(norm(a) in norm(m) for a in data[sh]["answers"][qi]
                           for m in out["questions"][f"{sh}|{qi}"]["memories"]) for qi in range(len(data[sh]["questions"])))
             print(f"{arm} {sh}: gold answer in top 10: {hit} / {len(data[sh]['questions'])}", flush=True)

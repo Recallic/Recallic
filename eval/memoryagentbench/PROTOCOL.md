@@ -64,3 +64,15 @@ shared start contains a form of "to be" and neither adds to the other ("also", "
 - **Second 262k run:** one-fact arm only, rule on, everything else as the first run; run once and published either way.
   Labelled as a second run made after the first results were seen, not a clean held-out test. The chunk arms are not
   re-run: a chunk holds ~25 (512) or ~200 (4096) facts and never restates another chunk, so the rule cannot fire there.
+
+## Amendment 2: clean test on a fresh set (2026-12-04, written before the set exists)
+
+`recall.supersede` turned on by default (owner's decision, after amendment 1). Clean test of it:
+
+- **Data:** `eval/data/fresh/memoryagentbench/set1.json`, written by a separate agent that is told the benchmark's
+  format (a numbered fact list in which later facts override earlier ones; single- and multi-hop questions; gold =
+  the newest value) and nothing about Recallic's code, the rule, or our results, and that may not read them. Not looked
+  at by us before the run beyond counting facts and questions.
+- **Run:** one fact per message, exactly as the first run's one-fact arm (gpt-4o-mini, temperature 0.7, max 10
+  tokens, the benchmark's prompt and substring scoring, top 10), twice: rule on (the default) and rule off. Both run
+  once; published whichever way they fall. Recallic's own answer (no LLM) recorded for both.
