@@ -1,0 +1,2562 @@
+{
+ "store_ms_median": {
+  "fresh4_sh": 13.5,
+  "fresh4_mh": 13.5
+ },
+ "n_messages": {
+  "fresh4_sh": 5972,
+  "fresh4_mh": 5972
+ },
+ "questions": {
+  "fresh4_sh|0": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5470. Japan uses the cedi as its currency.",
+    "2921. Japan uses the yen as its currency.",
+    "4696. Japan uses the zloty as its currency.",
+    "1299. South Korea uses the yen as its currency.",
+    "1254. The currency of Netherlands is the yuan.",
+    "3204. North Korea uses the peso as its currency.",
+    "2675. China uses the euro as its currency.",
+    "2922. Mark Twain is the lead vocalist of Blondie.",
+    "2920. Charles Eames studied at University of Chicago.",
+    "2923. Valencia CF competes in the Campeonato Brasileiro."
+   ],
+   "own_answer": "zloty",
+   "ms": 2713.7
+  },
+  "fresh4_sh|1": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5703. Tim Berners-Lee is a citizen of Norway.",
+    "2165. Tim Berners-Lee resides in Rotterdam.",
+    "2820. Tim Berners-Lee specializes in astrophysics.",
+    "2552. Tim Berners-Lee works for Renault.",
+    "3136. Vancouver is where Tim Berners-Lee was born.",
+    "5319. University of Toronto is the alma mater of Tim Berners-Lee.",
+    "3005. Tim Berners-Lee plays for Seattle Sounders.",
+    "5704. Concorde is manufactured in Pakistan.",
+    "5702. The score of Singin' in the Rain was composed by Claude Shannon.",
+    "5705. The manufacturer of Etch A Sketch is Gallimard."
+   ],
+   "own_answer": "Norway",
+   "ms": 101.4
+  },
+  "fresh4_sh|2": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5761. Universal Pictures is led by chief executive Song Kang-ho.",
+    "1105. The employer of Reed Hastings is Universal Pictures.",
+    "2047. Michael Faraday is employed by Universal Pictures.",
+    "5225. Universal Pictures operates in the banking industry.",
+    "1688. Danny Elfman is the CEO of Universal Music Group.",
+    "3956. Akira Kurosawa is the CEO of Columbia Pictures.",
+    "1652. Universal Pictures is a subsidiary of Macmillan.",
+    "5762. Panasonic is headquartered in Detroit.",
+    "5760. Hayao Miyazaki designed Nespresso.",
+    "5763. David Fincher is a player at Paris Saint-Germain."
+   ],
+   "own_answer": "Song Kang-ho",
+   "ms": 86.6
+  },
+  "fresh4_sh|3": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5810. The record label of Doolittle is Toyota.",
+    "1541. Doolittle is an album by The Smiths.",
+    "5125. The record label of Master of Puppets is Canon.",
+    "371. The record label of Lemonade is Renault.",
+    "1771. The record label of Back to Black is Huawei.",
+    "700. The musical genre of Doolittle is ambient.",
+    "3137. The record label of Illmatic is Philips.",
+    "5811. Civic was designed by Mark Twain.",
+    "5809. Jean-Luc Godard was the mentor of Dorothy Hodgkin.",
+    "5812. The Tin Drum was first published in 1844."
+   ],
+   "own_answer": "Toyota",
+   "ms": 85.5
+  },
+  "fresh4_sh|4": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3874. Rafael Nadal is the lead vocalist of Sigur Ros.",
+    "3581. Sigur Ros is a heavy metal band.",
+    "1769. Sigur Ros was formed in Dhaka.",
+    "5667. Oscar Niemeyer is the lead vocalist of Sigur Ros.",
+    "3616. Meryl Streep is the lead vocalist of Sigur Ros.",
+    "5907. Pep Guardiola is the head of state of Ukraine.",
+    "3991. Sergey Brin is the head of state of Sweden.",
+    "3582. John Lennon is employed by Adobe.",
+    "3580. Billie Eilish fronts Green Day as lead singer.",
+    "3583. Mikel Arteta composed the music for Avatar."
+   ],
+   "own_answer": "Rafael Nadal",
+   "ms": 95.3
+  },
+  "fresh4_sh|5": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5510. Isaac Asimov serves as mayor of Tokyo.",
+    "4672. Denzel Washington serves as mayor of Tokyo.",
+    "5341. The president of University of Tokyo is Franz Kafka.",
+    "1537. Tokyo is located in Venezuela.",
+    "188. Soichiro Honda serves as mayor of Belgrade.",
+    "3662. The mayor of Kyoto is Arsene Wenger.",
+    "3224. Spotify is a retail company.",
+    "3222. Richard Feynman resides in Bordeaux.",
+    "3225. Seven Samurai is a Mandarin Chinese-language film.",
+    "3221. H&M published Wolf Hall."
+   ],
+   "own_answer": "Denzel Washington",
+   "ms": 97.5
+  },
+  "fresh4_sh|6": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5709. The original language of Adventures of Huckleberry Finn is Turkish.",
+    "5591. Adventures of Huckleberry Finn was first published in 1614.",
+    "3655. The author of Adventures of Huckleberry Finn is Ennio Morricone.",
+    "4918. The genre of Adventures of Huckleberry Finn is romance.",
+    "4526. Louis Vuitton published Adventures of Huckleberry Finn.",
+    "5942. The Adventures of Tom Sawyer was originally written in Italian.",
+    "376. The original language of Forrest Gump is Finnish.",
+    "5710. The mayor of Los Angeles is Jorge Luis Borges.",
+    "5708. The birthplace of Bjork is Barcelona.",
+    "5711. Han Kang resides in Karachi."
+   ],
+   "own_answer": "Turkish",
+   "ms": 110.7
+  },
+  "fresh4_sh|7": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5500. Oldboy is a Norwegian-language film.",
+    "726. Oldboy is a Slovene-language film.",
+    "3993. Oldboy is an Urdu-language film.",
+    "2225. Gregor Mendel directed Oldboy.",
+    "1805. Oldboy premiered in 1932.",
+    "1629. The original language of No Country for Old Men is Korean.",
+    "1424. Adidas produced Oldboy.",
+    "727. The original language of Titanic is Yoruba.",
+    "725. Simone de Beauvoir works for Xiaomi.",
+    "728. The Metamorphosis first appeared in print in 1958."
+   ],
+   "own_answer": "Urdu",
+   "ms": 97.0
+  },
+  "fresh4_sh|8": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4125. The National recorded Rumours.",
+    "3834. New Order recorded Rumours.",
+    "4307. Rumours is a funk album.",
+    "4018. The record label of Rumours is AMD.",
+    "1544. Gorillaz recorded Sgt. Pepper's Lonely Hearts Club Band.",
+    "3836. Led Zeppelin recorded What's Going On.",
+    "2867. The Beach Boys recorded Paranoid.",
+    "3835. German is the official language of Senegal.",
+    "3833. The Danube is a river in France.",
+    "3832. Anderlecht competes in the Primeira Liga."
+   ],
+   "own_answer": "New Order",
+   "ms": 74.8
+  },
+  "fresh4_sh|9": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3180. Uruguay is a country in Asia.",
+    "156. Argentina lies on the continent of Europe.",
+    "2634. Chile lies on the continent of South America.",
+    "4060. The capital of Uruguay is Portland.",
+    "1168. Georgian is the official language of Uruguay.",
+    "3641. China lies on the continent of South America.",
+    "4485. Nigeria lies on the continent of South America.",
+    "3181. J. R. R. Tolkien fronts Franz Ferdinand as lead singer.",
+    "3179. University of Coimbra is the alma mater of Nicolaus Copernicus.",
+    "3182. Blondie is an electronic band."
+   ],
+   "own_answer": "Asia",
+   "ms": 94.0
+  },
+  "fresh4_sh|10": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5874. The Petronas Towers was designed by the architect Zadie Smith.",
+    "2890. The Petronas Towers stands in London.",
+    "5213. Construction of the Petronas Towers finished in 1960.",
+    "183. The Shanghai Tower was designed by the architect Florence Welch.",
+    "4031. The Elbphilharmonie was designed by the architect David Fincher.",
+    "4707. The architect of the Eiffel Tower was George Michael.",
+    "4185. The architect of the Willis Tower was Peter Jackson.",
+    "5875. Amiga 500 is manufactured in Hungary.",
+    "5873. Bergen is the capital of Portugal.",
+    "5876. San Jose is the capital of New Zealand."
+   ],
+   "own_answer": "Zadie Smith",
+   "ms": 96.0
+  },
+  "fresh4_sh|11": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3572. Prague is located in Turkey.",
+    "239. Czech Republic is a country in Oceania.",
+    "2291. The mayor of Prague is Taylor Swift.",
+    "891. University of Michigan is located in Prague.",
+    "2058. Slovakia is a country in Asia.",
+    "2943. Tunis is the capital of Czech Republic.",
+    "5900. New Orleans is located in Czech Republic.",
+    "3573. The employer of Tony Scott is Hyundai.",
+    "3571. The native language of Jony Ive is Basque.",
+    "3574. Taylor Swift is a citizen of Canada."
+   ],
+   "own_answer": "Turkey",
+   "ms": 78.8
+  },
+  "fresh4_sh|12": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5431. Chimamanda Ngozi Adichie is a player at Bayern Munich.",
+    "575. Chimamanda Ngozi Adichie holds citizenship of Italy.",
+    "2876. Chimamanda Ngozi Adichie was mentored by Akio Morita.",
+    "3490. Chimamanda Ngozi Adichie is employed by Volkswagen.",
+    "5042. The birthplace of Chimamanda Ngozi Adichie is Beirut.",
+    "3734. University of Michigan is the alma mater of Chimamanda Ngozi Adichie.",
+    "2741. Chimamanda Ngozi Adichie is the head of state of Philippines.",
+    "5432. Rio de Janeiro is the capital of Bangladesh.",
+    "5430. The employer of Rabindranath Tagore is Warner Bros..",
+    "5433. (What's the Story) Morning Glory? is an album by The Kinks."
+   ],
+   "own_answer": "Bayern Munich",
+   "ms": 90.2
+  },
+  "fresh4_sh|13": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5209. The Nile empties into the Pacific Ocean.",
+    "1563. The Nile is a river in Uganda.",
+    "2578. The Mekong empties into the Indian Ocean.",
+    "4698. The Zambezi empties into the Red Sea.",
+    "1261. The Danube empties into the Caribbean Sea.",
+    "177. The Colorado River is a river in Egypt.",
+    "4309. The mouth of the Jordan River is at the Arctic Ocean.",
+    "5210. Cairo University is the alma mater of Ratan Tata.",
+    "5208. Panathinaikos plays its home games in Karachi.",
+    "5211. The currency of Sri Lanka is the yuan."
+   ],
+   "own_answer": "Pacific Ocean",
+   "ms": 86.5
+  },
+  "fresh4_sh|14": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3772. Fiat is owned by Xiaomi.",
+    "34. Michael Jordan works for Fiat.",
+    "5525. Netflix is owned by Fiat.",
+    "672. Xavi Hernandez founded Fiat.",
+    "4898. The chief executive of Fiat is Bjarke Ingels.",
+    "5270. Fiat operates in the software industry.",
+    "5457. Fiat is headquartered in New Orleans.",
+    "3773. The writing system of Spanish is Latin.",
+    "3771. Do the Right Thing was released in 1984.",
+    "3774. A Farewell to Arms first appeared in print in 1765."
+   ],
+   "own_answer": "Xiaomi",
+   "ms": 71.4
+  },
+  "fresh4_sh|15": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3464. Talking Heads plays reggae.",
+    "1067. Talking Heads was formed in Istanbul.",
+    "867. Federico Fellini is the lead vocalist of Talking Heads.",
+    "2957. The album Master of Puppets was made by Talking Heads.",
+    "1517. What's Going On was released on the Warner Music Group label.",
+    "4181. Radiohead plays reggae.",
+    "236. Radiohead was formed in Vancouver.",
+    "3465. Louis Pasteur plays for Fenerbahce.",
+    "3463. Herman Melville leads National Autonomous University of Mexico as its president.",
+    "3466. Volkswagen is a subsidiary of Sony."
+   ],
+   "own_answer": "reggae",
+   "ms": 85.7
+  },
+  "fresh4_sh|16": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5823. The Strokes got together in Hanoi.",
+    "1832. The Strokes is a folk band.",
+    "2764. The lead singer of The Strokes is John Williams.",
+    "3090. The album A Love Supreme was made by The Strokes.",
+    "5294. The album Unknown Pleasures was made by The Strokes.",
+    "5227. A Night at the Opera is an album by The Strokes.",
+    "1067. Talking Heads was formed in Istanbul.",
+    "1833. Massachusetts Institute of Technology was founded in 1733.",
+    "1831. Harper Lee directed Lady Bird.",
+    "1834. Back to the Future premiered in 1998."
+   ],
+   "own_answer": "Hanoi",
+   "ms": 102.4
+  },
+  "fresh4_sh|17": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5259. Indra Nooyi holds citizenship of Sweden.",
+    "3991. Sergey Brin is the head of state of Sweden.",
+    "2751. The capital of Sweden is Warsaw.",
+    "5626. The currency of Sweden is the euro.",
+    "4061. Sweden lies on the continent of Asia.",
+    "3839. Werner Heisenberg is the head of state of Iceland.",
+    "4261. Stockholm is the capital of Kenya.",
+    "5260. Tony Scott resides in Detroit.",
+    "5258. Dmitri Mendeleev was mentored by F. Scott Fitzgerald.",
+    "5261. The Cure is a shoegaze band."
+   ],
+   "own_answer": "Sergey Brin",
+   "ms": 95.3
+  },
+  "fresh4_sh|18": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4323. The mentor of Marcel Proust is Robert Plant.",
+    "1975. Marcel Proust was the mentor of Sundar Pichai.",
+    "4340. The mentor of Pablo Neruda is Marcel Proust.",
+    "1752. Genetics is the area of expertise of Marcel Proust.",
+    "4216. The employer of Marcel Proust is SAP.",
+    "529. The occupation of Marcel Proust is actor.",
+    "815. Marcel Proust speaks Swedish as a first language.",
+    "4324. Malcolm X was produced by Adidas.",
+    "4322. Kurt Vonnegut was born in Vancouver.",
+    "4325. The genre of Great Expectations is tragedy."
+   ],
+   "own_answer": "Sundar Pichai",
+   "ms": 97.9
+  },
+  "fresh4_sh|19": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4959. Macintosh 128K was designed by Charles Dickens.",
+    "4578. Macintosh 128K is manufactured in Saudi Arabia.",
+    "5836. The manufacturer of Macintosh 128K is Universal Music Group.",
+    "1126. Mohamed Salah designed Commodore 64.",
+    "2244. Debbie Harry designed MacBook Air.",
+    "5140. Commodore 64 is made by Xiaomi.",
+    "1964. Wong Kar-wai is employed by Lenovo.",
+    "4960. Clint Eastwood currently lives in Paris.",
+    "4958. The Castle was published by Uber.",
+    "4961. The Alchemist was originally written in Amharic."
+   ],
+   "own_answer": "Charles Dickens",
+   "ms": 71.6
+  },
+  "fresh4_sh|20": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4965. The director of Chinatown is Danny Elfman.",
+    "3131. Chinatown was released in 1961.",
+    "444. Chinatown was produced by Nike.",
+    "3893. The score of Chinatown was composed by Hilary Mantel.",
+    "5451. Chinatown is an Icelandic-language film.",
+    "5157. A Tale of Two Cities was originally written in Mandarin Chinese.",
+    "5143. Chungking Express was released in 2006.",
+    "3132. The employer of Paul McCartney is Columbia Pictures.",
+    "3130. ByteDance produced Annie Hall.",
+    "3133. The native language of Tadao Ando is Welsh."
+   ],
+   "own_answer": "1961",
+   "ms": 87.4
+  },
+  "fresh4_sh|21": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3859. The employer of Henry Ford is Airbnb.",
+    "2395. Xiaomi owns Ford.",
+    "3746. Adobe owns Ford.",
+    "2672. Ford owns Rough Trade.",
+    "4893. Ford is a semiconductor company.",
+    "3. The headquarters of Ford are in Hong Kong.",
+    "3507. The manufacturer of Surface Pro is Ford.",
+    "3860. H. G. Wells currently lives in Salzburg.",
+    "3858. Quentin Tarantino was the mentor of Marie Curie.",
+    "3861. Solaris is a Catalan-language film."
+   ],
+   "own_answer": "Adobe",
+   "ms": 74.0
+  },
+  "fresh4_sh|22": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4822. Celtic is a football club based in Bucharest.",
+    "530. FC Barcelona plays its home games in Amsterdam.",
+    "4843. Celtic competes in the Scottish Premiership.",
+    "673. Tottenham Hotspur plays its home games in Florence.",
+    "1120. Haruki Murakami plays for Celtic.",
+    "5061. Chelsea plays its home games in York.",
+    "5452. Benfica plays its home games in Turin.",
+    "531. Ennio Morricone works as a physicist.",
+    "529. The occupation of Marcel Proust is actor.",
+    "532. The writing system of Welsh is Bengali."
+   ],
+   "own_answer": "Bucharest",
+   "ms": 123.4
+  },
+  "fresh4_sh|23": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3635. Novak Djokovic is a citizen of Brazil.",
+    "5226. The birthplace of Novak Djokovic is Geneva.",
+    "880. Novak Djokovic currently lives in Taipei.",
+    "3103. The employer of Novak Djokovic is Adidas.",
+    "33. The mentor of Novak Djokovic is Henry Ford.",
+    "5220. The occupation of Novak Djokovic is playwright.",
+    "4352. Novak Djokovic is a player at Seattle Sounders.",
+    "3636. The author of The Picture of Dorian Gray is Agnes Varda.",
+    "3634. The mayor of Moscow is Fyodor Dostoevsky.",
+    "3637. The record label of The Velvet Underground & Nico is Ferrari."
+   ],
+   "own_answer": "Brazil",
+   "ms": 81.5
+  },
+  "fresh4_sh|24": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5651. Thom Yorke speaks Catalan as a first language.",
+    "1072. Thom Yorke speaks Slovak as a first language.",
+    "755. Thom Yorke is a citizen of Cuba.",
+    "162. Thom Yorke works for Chanel.",
+    "4175. Thom Yorke specializes in robotics.",
+    "4899. Thom Yorke currently lives in Tunis.",
+    "4879. Thom Yorke is a player at Real Madrid.",
+    "1073. The Lion, the Witch and the Wardrobe was originally written in Telugu.",
+    "1071. The City of Arts and Sciences is a landmark in Istanbul.",
+    "1074. Simone Biles speaks Polish as a first language."
+   ],
+   "own_answer": "Catalan",
+   "ms": 86.6
+  },
+  "fresh4_sh|25": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5168. The founder of Shell is H. G. Wells.",
+    "4385. Shell is a subsidiary of Bloomsbury.",
+    "1615. ByteDance is a subsidiary of Shell.",
+    "5953. Shell is an insurance company.",
+    "774. Shell published To Kill a Mockingbird.",
+    "3720. Reed Hastings is the CEO of Shell.",
+    "5832. The headquarters of Shell are in Dubai.",
+    "5169. LCD Soundsystem got together in Venice.",
+    "5167. Motown published The Metamorphosis.",
+    "5170. The occupation of Andres Iniesta is surgeon."
+   ],
+   "own_answer": "H. G. Wells",
+   "ms": 80.8
+  },
+  "fresh4_sh|26": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4852. Nokia produced Spirited Away.",
+    "2156. Spirited Away was directed by Charles Darwin.",
+    "2798. Spirited Away was released in 2008.",
+    "533. Spirited Away is a Telugu-language film.",
+    "5547. The score of Spirited Away was composed by Rafael Nadal.",
+    "5824. Studio Ghibli is a subsidiary of Sony.",
+    "4460. Hayao Miyazaki was the mentor of Ray Bradbury.",
+    "2157. Alexandria is where Natalie Portman was born.",
+    "2155. By profession, Yukio Mishima is a film director.",
+    "2158. Naples is a city in Malaysia."
+   ],
+   "own_answer": "Nokia",
+   "ms": 95.5
+  },
+  "fresh4_sh|27": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3797. Samsung is headquartered in Cairo.",
+    "963. Samsung operates in the retail industry.",
+    "5887. Samsung is a subsidiary of Columbia Records.",
+    "3070. Samsung was founded by Srinivasa Ramanujan.",
+    "3394. Andres Iniesta is employed by Samsung.",
+    "3533. Galaxy Note is manufactured in Tunisia.",
+    "1825. Sofia Coppola is the CEO of Samsung.",
+    "964. Kindle was designed by Agatha Christie.",
+    "962. The genre of The Lord of the Rings is coming-of-age fiction.",
+    "965. Isaac Newton studied at University of Amsterdam."
+   ],
+   "own_answer": "Cairo",
+   "ms": 69.3
+  },
+  "fresh4_sh|28": {
+   "status": "ABSTAINED",
+   "memories": [
+    "3916. The president of Yale University is Jeff Bezos.",
+    "397. Yale University was established in 1896.",
+    "2335. Paul Allen graduated from Yale University.",
+    "907. Vladimir Nabokov graduated from Yale University.",
+    "5644. Yale University is located in Ankara.",
+    "3940. Indra Nooyi graduated from Yale University.",
+    "5163. Yale University is the alma mater of Ridley Scott.",
+    "534. The president of Stanford University is Taylor Swift.",
+    "1360. The head of state of India is John von Neumann.",
+    "3476. Toni Morrison graduated from Yale University."
+   ],
+   "own_answer": null,
+   "ms": 141.0
+  },
+  "fresh4_sh|29": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3694. Baidu produced Birdman.",
+    "957. Chanel produced Birdman.",
+    "973. Birdman premiered in 1988.",
+    "2223. Marie Curie directed Birdman.",
+    "5493. The original language of Birdman is Greek.",
+    "3395. Penelope Cruz composed the music for Birdman.",
+    "2003. Walkman is produced in Lebanon.",
+    "958. Song of Solomon was first published in 1928.",
+    "956. Nokia 3310 was designed by Jorge Luis Borges.",
+    "959. The Golden Notebook was written by Max Richter."
+   ],
+   "own_answer": "Chanel",
+   "ms": 78.6
+  },
+  "fresh4_sh|30": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5121. The capital of Austria is Budapest.",
+    "3854. Mexico City is the capital of Australia.",
+    "3603. The capital of Morocco is Mexico City.",
+    "2440. The capital of Germany is Berlin.",
+    "991. The capital of Egypt is Beirut.",
+    "3226. Salzburg is the capital of France.",
+    "1389. Prague is located in Austria.",
+    "5122. Number theory is the area of expertise of Lisa Su.",
+    "5120. Philip Glass resides in Hamburg.",
+    "5123. The original language of Oppenheimer is Icelandic."
+   ],
+   "own_answer": "Budapest",
+   "ms": 91.2
+  },
+  "fresh4_sh|31": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3450. Simone de Beauvoir is a player at Valencia CF.",
+    "725. Simone de Beauvoir works for Xiaomi.",
+    "1220. Simone de Beauvoir is the CEO of Louis Vuitton.",
+    "2718. Simone de Beauvoir works as a software engineer.",
+    "2919. The native language of Simone de Beauvoir is Bengali.",
+    "2966. Simone de Beauvoir serves as mayor of Chicago.",
+    "5098. Rihanna plays for Atletico Madrid.",
+    "726. Oldboy is a Slovene-language film.",
+    "724. Steve Jobs is a citizen of Nigeria.",
+    "727. The original language of Titanic is Yoruba."
+   ],
+   "own_answer": "Valencia CF",
+   "ms": 95.1
+  },
+  "fresh4_sh|32": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1630. Wong Kar-wai currently lives in Budapest.",
+    "2803. Taipei is where Wong Kar-wai was born.",
+    "3155. Marseille is where Wong Kar-wai was born.",
+    "3436. Wong Kar-wai is a citizen of India.",
+    "1920. Wong Kar-wai specializes in linguistics.",
+    "3781. Wong Kar-wai studied at University of Amsterdam.",
+    "5712. Wong Kar-wai founded Rough Trade.",
+    "2804. Lenovo produced WALL-E.",
+    "2802. The author of Dracula is Damon Albarn.",
+    "2805. The Cathedral of Brasilia was completed in 1978."
+   ],
+   "own_answer": "Taipei",
+   "ms": 96.9
+  },
+  "fresh4_sh|33": {
+   "status": "CONSISTENT",
+   "memories": [
+    "739. The genre of The Vegetarian is coming-of-age fiction.",
+    "323. EMI published The Vegetarian.",
+    "2332. The author of The Vegetarian is Michael Johnson.",
+    "5518. The genre of The Vegetarian is psychological thriller.",
+    "4995. The original language of The Vegetarian is Irish.",
+    "5328. The Vegetarian first appeared in print in 1763.",
+    "3242. William Faulkner wrote The God of Small Things.",
+    "324. Margaret Atwood holds citizenship of Ukraine.",
+    "322. Tel Aviv is where Michael Jordan was born.",
+    "325. The Willis Tower is a landmark in Belgrade."
+   ],
+   "own_answer": "coming-of-age fiction",
+   "ms": 101.3
+  },
+  "fresh4_sh|34": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3975. In Search of Lost Time was written by Cate Blanchett.",
+    "4038. Boeing published In Search of Lost Time.",
+    "3122. The author of One Hundred Years of Solitude is Max Planck.",
+    "2438. The author of The Time Machine is Ridley Scott.",
+    "2955. The Time Machine is a work of coming-of-age fiction.",
+    "3803. Nikola Tesla directed Lost in Translation.",
+    "5394. One Hundred Years of Solitude was published by Chanel.",
+    "3976. The capital of Ghana is Lima.",
+    "3974. Cryptography is the area of expertise of Emma Stone.",
+    "3977. Columbia University was established in 1355."
+   ],
+   "own_answer": "Cate Blanchett",
+   "ms": 92.2
+  },
+  "fresh4_sh|35": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5565. Mandarin Chinese is written in the Hangul script.",
+    "4351. Dutch is written in the Kanji script.",
+    "1570. Norwegian is written in the Cyrillic script.",
+    "2069. Slovak is written in the Arabic script.",
+    "4158. Portuguese is written in the Bengali script.",
+    "5115. Korean is written in the Latin script.",
+    "2476. Japanese is written in the Greek script.",
+    "4734. Icelandic is written in the Hebrew script.",
+    "4390. Arabic is written in the Tamil script.",
+    "4320. Bengali is written in the Ge'ez script."
+   ],
+   "own_answer": null,
+   "ms": 105.4
+  },
+  "fresh4_sh|36": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2290. The record label of Nevermind is Ford.",
+    "235. The Clash recorded Nevermind.",
+    "3794. The musical genre of Nevermind is electronic.",
+    "606. Blur recorded Nevermind.",
+    "4018. The record label of Rumours is AMD.",
+    "4199. Paranoid is a heavy metal album.",
+    "3903. Thriller is a hip hop album.",
+    "2291. The mayor of Prague is Taylor Swift.",
+    "2289. The occupation of Liam Gallagher is historian.",
+    "2292. Albert Camus holds citizenship of Bangladesh."
+   ],
+   "own_answer": "Ford",
+   "ms": 86.1
+  },
+  "fresh4_sh|37": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5083. Roland TR-808 was designed by Satyajit Ray.",
+    "2557. Peugeot manufactures Roland TR-808.",
+    "2916. Roland TR-808 is manufactured in South Africa.",
+    "4557. Moog synthesizer was designed by George Orwell.",
+    "1817. The manufacturer of Moog synthesizer is Studio Ghibli.",
+    "2645. Moog synthesizer is produced in Austria.",
+    "1126. Mohamed Salah designed Commodore 64.",
+    "5084. University of Edinburgh was founded in 1541.",
+    "5082. The native language of Pablo Neruda is Slovak.",
+    "5085. Haruki Murakami is the CEO of TotalEnergies."
+   ],
+   "own_answer": "Satyajit Ray",
+   "ms": 98.5
+  },
+  "fresh4_sh|38": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2051. Humboldt University of Berlin was established in 1781.",
+    "3205. Humboldt University of Berlin is located in Sao Paulo.",
+    "827. Kengo Kuma graduated from Humboldt University of Berlin.",
+    "1213. Francois Truffaut studied at Humboldt University of Berlin.",
+    "4600. Humboldt University of Berlin is the alma mater of Dieter Rams.",
+    "1106. Oscar Niemeyer leads Humboldt University of Berlin as its president.",
+    "2240. Shakira graduated from Humboldt University of Berlin.",
+    "2052. Peter Jackson specializes in game theory.",
+    "2050. Lego is a fashion company.",
+    "2053. Discman is produced in Sri Lanka."
+   ],
+   "own_answer": "1781",
+   "ms": 102.9
+  },
+  "fresh4_sh|39": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4941. University of Amsterdam has its main campus in Valencia.",
+    "3128. McGill University has its main campus in Amsterdam.",
+    "5006. Moscow State University has its main campus in Amsterdam.",
+    "4990. University of Amsterdam was founded in 1201.",
+    "4238. University of Salamanca has its main campus in Rotterdam.",
+    "5522. University of Toronto is located in Luanda.",
+    "916. Solaris premiered in 2007.",
+    "914. The original language of And Then There Were None is Ukrainian.",
+    "917. The head of state of Norway is Agnes Varda.",
+    "913. Andres Iniesta graduated from University of Bologna."
+   ],
+   "own_answer": "Valencia",
+   "ms": 84.9
+  },
+  "fresh4_sh|40": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4423. University of Chicago was established in 1828.",
+    "1819. Kendrick Lamar leads University of Chicago as its president.",
+    "1033. University of Chicago is located in Dublin.",
+    "2920. Charles Eames studied at University of Chicago.",
+    "4866. University of Buenos Aires is located in Chicago.",
+    "1180. University College London was established in 1723.",
+    "1566. University of Buenos Aires was established in 1921.",
+    "4424. Apple is an insurance company.",
+    "4422. Lyon is a city in Croatia.",
+    "4425. The founder of TotalEnergies is Thomas Mann."
+   ],
+   "own_answer": "1828",
+   "ms": 95.2
+  },
+  "fresh4_sh|41": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5449. The mayor of Birmingham is Freddie Mercury.",
+    "501. Birmingham is located in Germany.",
+    "3330. Adobe is headquartered in Birmingham.",
+    "1669. The birthplace of Dua Lipa is Birmingham.",
+    "5376. Birmingham is where Martin Scorsese was born.",
+    "2437. The mayor of Cairo is William Faulkner.",
+    "5136. The mayor of Liverpool is Ray Bradbury.",
+    "5450. Haruki Murakami currently lives in Gothenburg.",
+    "5448. Warsaw is a city in Senegal.",
+    "5451. Chinatown is an Icelandic-language film."
+   ],
+   "own_answer": "Freddie Mercury",
+   "ms": 93.3
+  },
+  "fresh4_sh|42": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3336. Dieter Rams works as a sculptor.",
+    "2655. Dieter Rams resides in Durban.",
+    "5858. The birthplace of Dieter Rams is Tel Aviv.",
+    "1088. The director of Tokyo Story is Dieter Rams.",
+    "4098. Marine biology is the area of expertise of Dieter Rams.",
+    "4857. Dieter Rams is a player at Boca Juniors.",
+    "4600. Humboldt University of Berlin is the alma mater of Dieter Rams.",
+    "3337. Ferrari published Anna Karenina.",
+    "3335. The capital of Cuba is Karachi.",
+    "3338. Gabriel Garcia Marquez studied at University of Delhi."
+   ],
+   "own_answer": "sculptor",
+   "ms": 90.1
+  },
+  "fresh4_sh|43": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3391. Raiders of the Lost Ark is a Zulu-language film.",
+    "756. Raiders of the Lost Ark is a Russian-language film.",
+    "1122. Raiders of the Lost Ark was produced by Coca-Cola.",
+    "1795. Raiders of the Lost Ark was released in 1951.",
+    "1381. Raiders of the Lost Ark was directed by Bjork.",
+    "418. Gunter Grass composed the music for Raiders of the Lost Ark.",
+    "4827. The original language of Lost in Translation is Hebrew.",
+    "757. The Beach Boys is a soul band.",
+    "755. Thom Yorke is a citizen of Cuba.",
+    "758. The album Channel Orange was made by The Killers."
+   ],
+   "own_answer": "Zulu",
+   "ms": 110.3
+  },
+  "fresh4_sh|44": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5281. The native language of Alfonso Cuaron is Swahili.",
+    "2137. Guadalajara is where Alfonso Cuaron was born.",
+    "2755. Alfonso Cuaron works as a philosopher.",
+    "5837. Alfonso Cuaron currently lives in Doha.",
+    "1505. Tilda Swinton was the mentor of Alfonso Cuaron.",
+    "4861. Alfonso Cuaron plays for Boca Juniors.",
+    "4710. Alfonso Cuaron composed the music for WALL-E.",
+    "5282. The birthplace of Enrico Fermi is Tel Aviv.",
+    "5280. Emmy Noether wrote Things Fall Apart.",
+    "5283. The native language of Daniel Day-Lewis is Welsh."
+   ],
+   "own_answer": "Swahili",
+   "ms": 88.9
+  },
+  "fresh4_sh|45": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5204. Olympique de Marseille is coached by Ronaldinho.",
+    "6. Linus Pauling plays for Olympique Lyonnais.",
+    "2811. Roger Federer manages Olympique Lyonnais.",
+    "4508. H. G. Wells manages Olympique Lyonnais.",
+    "1599. Claude Shannon is a player at Olympique Lyonnais.",
+    "3768. Olympique Lyonnais is a member of the J1 League.",
+    "5867. Olympique Lyonnais is a football club based in Bergen.",
+    "7. University of Coimbra is the alma mater of Denis Villeneuve.",
+    "5. Madame Bovary was originally written in Irish.",
+    "8. Children of Men premiered in 1957."
+   ],
+   "own_answer": "Ronaldinho",
+   "ms": 94.3
+  },
+  "fresh4_sh|46": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3289. Pan's Labyrinth is an Icelandic-language film.",
+    "3188. Sony Music produced Pan's Labyrinth.",
+    "3297. Pan's Labyrinth was released in 1948.",
+    "4886. Walt Disney composed the music for Pan's Labyrinth.",
+    "5390. Pan's Labyrinth was directed by John Lennon.",
+    "4764. The score of Dune was composed by Emma Thompson.",
+    "5547. The score of Spirited Away was composed by Rafael Nadal.",
+    "3298. Leo Tolstoy holds citizenship of Iceland.",
+    "3296. York is located in Brazil.",
+    "3299. KU Leuven was founded in 1743."
+   ],
+   "own_answer": "Icelandic",
+   "ms": 82.1
+  },
+  "fresh4_sh|47": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4757. Nikon is an automotive company.",
+    "554. Nikon is a pharmaceutical company.",
+    "544. Nikon is headquartered in Manchester.",
+    "220. Nikon is owned by Panasonic.",
+    "5017. The chief executive of Nikon is Zadie Smith.",
+    "4928. The employer of John von Neumann is Nikon.",
+    "1987. Atlantic Records is owned by Nikon.",
+    "545. Nvidia produced Roma.",
+    "543. Oasis plays hip hop.",
+    "546. HoloLens was designed by Orhan Pamuk."
+   ],
+   "own_answer": "automotive",
+   "ms": 87.0
+  },
+  "fresh4_sh|48": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4502. The manufacturer of Sega Mega Drive is A24.",
+    "3812. Sega Mega Drive is produced in Sri Lanka.",
+    "1588. Sega Mega Drive was designed by Florence Welch.",
+    "721. TotalEnergies manufactures PlayStation Portable.",
+    "1289. IBM is a consumer electronics company.",
+    "5140. Commodore 64 is made by Xiaomi.",
+    "2950. Commodore 64 is produced in Canada.",
+    "4503. Bill Gates is a citizen of Kenya.",
+    "4501. Han Kang is the lead vocalist of The Rolling Stones.",
+    "4504. Howard Shore speaks French as a first language."
+   ],
+   "own_answer": "A24",
+   "ms": 79.4
+  },
+  "fresh4_sh|49": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3927. The score of Metropolis was composed by Mick Jagger.",
+    "1816. The director of Metropolis is Shakira.",
+    "3700. Metropolis was produced by Gallimard.",
+    "5673. Metropolis premiered in 1985.",
+    "4585. The original language of Metropolis is Japanese.",
+    "3914. The score of City of God was composed by David Bowie.",
+    "2024. The score of Barbie was composed by Enrico Fermi.",
+    "3928. Gucci operates in the fashion industry.",
+    "3926. Jose Mourinho speaks French as a first language.",
+    "3929. The birthplace of Paul Dirac is Addis Ababa."
+   ],
+   "own_answer": "Mick Jagger",
+   "ms": 88.8
+  },
+  "fresh4_mh|0": {
+   "status": "ABSTAINED",
+   "memories": [
+    "2742. The head of state of Nigeria is John von Neumann.",
+    "429. The head of state of Portugal is Haruki Murakami.",
+    "917. The head of state of Norway is Agnes Varda.",
+    "2083. The head of state of Denmark is Paul Thomas Anderson.",
+    "1025. The head of state of Switzerland is Masayoshi Son.",
+    "581. The head of state of Italy is Jim Morrison.",
+    "1360. The head of state of India is John von Neumann.",
+    "4519. The head of state of South Korea is Tom Hardy.",
+    "3197. The head of state of Israel is Antoni Gaudi.",
+    "380. The head of state of Slovakia is Ratan Tata."
+   ],
+   "own_answer": null,
+   "ms": 141.1
+  },
+  "fresh4_mh|1": {
+   "status": "CONSISTENT",
+   "memories": [
+    "765. Bloomsbury operates in the semiconductor industry.",
+    "3168. The founder of Bloomsbury is Tom Hanks.",
+    "70. The chief executive of Bloomsbury is Ursula K. Le Guin.",
+    "2272. The headquarters of Bloomsbury are in Rome.",
+    "4385. Shell is a subsidiary of Bloomsbury.",
+    "4701. Bloomsbury is owned by Huawei.",
+    "2439. The employer of Francois Truffaut is Bloomsbury.",
+    "3169. By profession, Oscar Wilde is an astronaut.",
+    "3167. Franz Kafka speaks Zulu as a first language.",
+    "3170. The original language of Little Women is Hausa."
+   ],
+   "own_answer": "semiconductor industry",
+   "ms": 89.4
+  },
+  "fresh4_mh|2": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3854. Mexico City is the capital of Australia.",
+    "5083. Roland TR-808 was designed by Satyajit Ray.",
+    "2557. Peugeot manufactures Roland TR-808.",
+    "2916. Roland TR-808 is manufactured in South Africa.",
+    "4792. Ho Chi Minh City is where Sergey Brin was born.",
+    "1817. The manufacturer of Moog synthesizer is Studio Ghibli.",
+    "2645. Moog synthesizer is produced in Austria.",
+    "5084. University of Edinburgh was founded in 1541.",
+    "5082. The native language of Pablo Neruda is Slovak.",
+    "5085. Haruki Murakami is the CEO of TotalEnergies."
+   ],
+   "own_answer": "Mexico City",
+   "ms": 130.4
+  },
+  "fresh4_mh|3": {
+   "status": "ABSTAINED",
+   "memories": [
+    "3616. Meryl Streep is the lead vocalist of Sigur Ros.",
+    "5667. Oscar Niemeyer is the lead vocalist of Sigur Ros.",
+    "3874. Rafael Nadal is the lead vocalist of Sigur Ros.",
+    "3581. Sigur Ros is a heavy metal band.",
+    "1769. Sigur Ros was formed in Dhaka.",
+    "3886. The lead singer of Sonic Youth is Mohamed Salah.",
+    "2198. The lead singer of The White Stripes is Ronaldo Nazario.",
+    "4772. The lead singer of New Order is Tadao Ando.",
+    "1718. The lead singer of LCD Soundsystem is Andres Iniesta.",
+    "5685. The lead singer of Gorillaz is Yukio Mishima."
+   ],
+   "own_answer": null,
+   "ms": 131.8
+  },
+  "fresh4_mh|4": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4253. The president of University of Buenos Aires is Billie Eilish.",
+    "2972. The president of University of Sao Paulo is Charles Darwin.",
+    "2589. The president of University of Chile is Fyodor Dostoevsky.",
+    "149. The president of University of Sydney is Tadao Ando.",
+    "1373. The president of McGill University is Harper Lee.",
+    "803. The president of University of Bologna is Paul Dirac.",
+    "3916. The president of Yale University is Jeff Bezos.",
+    "2442. The president of Uppsala University is Barbara McClintock.",
+    "1119. The president of University of Edinburgh is Mary Shelley.",
+    "744. The president of University of Oxford is Chris Martin."
+   ],
+   "own_answer": null,
+   "ms": 148.1
+  },
+  "fresh4_mh|5": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4501. Han Kang is the lead vocalist of The Rolling Stones.",
+    "4382. Frank Gehry is the lead vocalist of The Rolling Stones.",
+    "1366. The lead singer of The Stone Roses is Peter Jackson.",
+    "1248. The lead singer of Oasis is Howard Shore.",
+    "5583. The lead singer of Fleetwood Mac is Rafael Nadal.",
+    "4530. The occupation of Mick Jagger is singer.",
+    "2080. The Rolling Stones is a grunge band.",
+    "1367. The native language of Ryuichi Sakamoto is Tamil.",
+    "1365. Kengo Kuma specializes in climate science.",
+    "1368. The original language of The Little Prince is Basque."
+   ],
+   "own_answer": "4501",
+   "ms": 83.1
+  },
+  "fresh4_mh|6": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5761. Universal Pictures is led by chief executive Song Kang-ho.",
+    "2047. Michael Faraday is employed by Universal Pictures.",
+    "1105. The employer of Reed Hastings is Universal Pictures.",
+    "430. The employer of Kurt Vonnegut is Universal Pictures.",
+    "5225. Universal Pictures operates in the banking industry.",
+    "3956. Akira Kurosawa is the CEO of Columbia Pictures.",
+    "1652. Universal Pictures is a subsidiary of Macmillan.",
+    "2048. Gabriel Garcia Marquez currently lives in Brisbane.",
+    "2046. Simone Biles was the mentor of Ernest Hemingway.",
+    "2049. MacBook Air is made by Puma."
+   ],
+   "own_answer": "chief executive",
+   "ms": 91.2
+  },
+  "fresh4_mh|7": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3436. Wong Kar-wai is a citizen of India.",
+    "2803. Taipei is where Wong Kar-wai was born.",
+    "3155. Marseille is where Wong Kar-wai was born.",
+    "1630. Wong Kar-wai currently lives in Budapest.",
+    "1920. Wong Kar-wai specializes in linguistics.",
+    "3781. Wong Kar-wai studied at University of Amsterdam.",
+    "5712. Wong Kar-wai founded Rough Trade.",
+    "2804. Lenovo produced WALL-E.",
+    "2802. The author of Dracula is Damon Albarn.",
+    "2805. The Cathedral of Brasilia was completed in 1978."
+   ],
+   "own_answer": "Taipei",
+   "ms": 87.3
+  },
+  "fresh4_mh|8": {
+   "status": "CONSISTENT",
+   "memories": [
+    "917. The head of state of Norway is Agnes Varda.",
+    "5606. The head of state of Romania is Kurt Godel.",
+    "429. The head of state of Portugal is Haruki Murakami.",
+    "380. The head of state of Slovakia is Ratan Tata.",
+    "421. The head of state of Iran is Aldous Huxley.",
+    "5544. Dmitri Mendeleev is the head of state of Netherlands.",
+    "1627. David Bowie is the head of state of Russia.",
+    "5607. Antoni Gaudi currently lives in Colombo.",
+    "5605. Steve Jobs wrote The Blind Assassin.",
+    "5608. Pixies is a disco band."
+   ],
+   "own_answer": "Agnes Varda",
+   "ms": 85.5
+  },
+  "fresh4_mh|9": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2669. Habitat 67 is a landmark in Tunis.",
+    "1663. Construction of Habitat 67 finished in 1982.",
+    "4792. Ho Chi Minh City is where Sergey Brin was born.",
+    "3747. Habitat 67 was designed by the architect Steven Spielberg.",
+    "3896. New York City is a city in Slovakia.",
+    "677. Norway is a country in Africa.",
+    "1850. Hong Kong is located in Iran.",
+    "2670. Philips is headquartered in Austin.",
+    "2668. University of Chicago is the alma mater of Brandon Flowers.",
+    "2671. Mo Yan holds citizenship of Norway."
+   ],
+   "own_answer": "Tunis",
+   "ms": 90.2
+  },
+  "fresh4_mh|10": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5836. The manufacturer of Macintosh 128K is Universal Music Group.",
+    "4959. Macintosh 128K was designed by Charles Dickens.",
+    "4578. Macintosh 128K is manufactured in Saudi Arabia.",
+    "5155. The employer of Alan Turing is Apple.",
+    "4306. Steve Jobs works for Qualcomm.",
+    "3405. Paul Allen works for Lenovo.",
+    "618. The employer of Linus Pauling is Chanel.",
+    "2128. The employer of Daniel Day-Lewis is Apple.",
+    "521. ARM Holdings is a retail company.",
+    "725. Simone de Beauvoir works for Xiaomi."
+   ],
+   "own_answer": null,
+   "ms": 137.8
+  },
+  "fresh4_mh|11": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4323. The mentor of Marcel Proust is Robert Plant.",
+    "4216. The employer of Marcel Proust is SAP.",
+    "4340. The mentor of Pablo Neruda is Marcel Proust.",
+    "1975. Marcel Proust was the mentor of Sundar Pichai.",
+    "529. The occupation of Marcel Proust is actor.",
+    "1752. Genetics is the area of expertise of Marcel Proust.",
+    "5442. Marcel Proust currently lives in Ho Chi Minh City.",
+    "815. Marcel Proust speaks Swedish as a first language.",
+    "3534. Marcel Proust is a player at Fenerbahce.",
+    "961. The mentor of Zadie Smith is Werner Heisenberg."
+   ],
+   "own_answer": null,
+   "ms": 166.1
+  },
+  "fresh4_mh|12": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5449. The mayor of Birmingham is Freddie Mercury.",
+    "501. Birmingham is located in Germany.",
+    "1658. The mayor of Dhaka is Steve Jobs.",
+    "2437. The mayor of Cairo is William Faulkner.",
+    "1685. The mayor of Boston is Charles Dickens.",
+    "3817. The mayor of Brussels is Ingmar Bergman.",
+    "567. The mayor of Lahore is Victor Hugo.",
+    "5136. The mayor of Liverpool is Ray Bradbury.",
+    "4468. The mayor of Portland is Charlotte Bronte.",
+    "936. The mayor of Istanbul is Nicolaus Copernicus."
+   ],
+   "own_answer": null,
+   "ms": 122.3
+  },
+  "fresh4_mh|13": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4307. Rumours is a funk album.",
+    "4018. The record label of Rumours is AMD.",
+    "3489. Tame Impala recorded Rumours.",
+    "2779. Coldplay recorded Kind of Blue.",
+    "3834. New Order recorded Rumours.",
+    "4199. Paranoid is a heavy metal album.",
+    "3984. Led Zeppelin is a pop band.",
+    "4308. The native language of Dua Lipa is Vietnamese.",
+    "4306. Steve Jobs works for Qualcomm.",
+    "4309. The mouth of the Jordan River is at the Arctic Ocean."
+   ],
+   "own_answer": "funk",
+   "ms": 77.8
+  },
+  "fresh4_mh|14": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5431. Chimamanda Ngozi Adichie is a player at Bayern Munich.",
+    "575. Chimamanda Ngozi Adichie holds citizenship of Italy.",
+    "3490. Chimamanda Ngozi Adichie is employed by Volkswagen.",
+    "5042. The birthplace of Chimamanda Ngozi Adichie is Beirut.",
+    "2876. Chimamanda Ngozi Adichie was mentored by Akio Morita.",
+    "3734. University of Michigan is the alma mater of Chimamanda Ngozi Adichie.",
+    "2741. Chimamanda Ngozi Adichie is the head of state of Philippines.",
+    "5432. Rio de Janeiro is the capital of Bangladesh.",
+    "5430. The employer of Rabindranath Tagore is Warner Bros..",
+    "5433. (What's the Story) Morning Glory? is an album by The Kinks."
+   ],
+   "own_answer": "Bayern Munich",
+   "ms": 92.9
+  },
+  "fresh4_mh|15": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5238. The lead singer of My Bloody Valentine is Larry Page.",
+    "454. My Bloody Valentine plays heavy metal.",
+    "684. Heroes is an album by My Bloody Valentine.",
+    "2198. The lead singer of The White Stripes is Ronaldo Nazario.",
+    "417. My Bloody Valentine got together in Naples.",
+    "1346. The lead singer of Vampire Weekend is Emmy Noether.",
+    "3760. The lead singer of Tame Impala is Rosalind Franklin.",
+    "1366. The lead singer of The Stone Roses is Peter Jackson.",
+    "2531. The lead singer of The Kinks is Jane Goodall.",
+    "1248. The lead singer of Oasis is Howard Shore."
+   ],
+   "own_answer": null,
+   "ms": 141.3
+  },
+  "fresh4_mh|16": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5874. The Petronas Towers was designed by the architect Zadie Smith.",
+    "2890. The Petronas Towers stands in London.",
+    "5213. Construction of the Petronas Towers finished in 1960.",
+    "4707. The architect of the Eiffel Tower was George Michael.",
+    "4185. The architect of the Willis Tower was Peter Jackson.",
+    "477. The architect of the Burj Khalifa was Jonny Greenwood.",
+    "147. The architect of the Bosco Verticale was Charles Dickens.",
+    "2498. The architect of the Empire State Building was Satyajit Ray.",
+    "204. The architect of the City of Arts and Sciences was Jane Campion.",
+    "3677. The architect of the Space Needle was Trent Reznor."
+   ],
+   "own_answer": null,
+   "ms": 138.0
+  },
+  "fresh4_mh|17": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3507. The manufacturer of Surface Pro is Ford.",
+    "4477. Surface Pro is produced in United Kingdom.",
+    "4210. Andres Iniesta designed Surface Pro.",
+    "1351. The head of state of Canada is Simone Biles.",
+    "903. The head of state of China is Sylvia Plath.",
+    "1164. ThinkPad is produced in Austria.",
+    "1919. The manufacturer of ThinkPad is Rolex.",
+    "3508. By profession, Ang Lee is a singer.",
+    "3506. The occupation of Stevie Nicks is painter.",
+    "3509. Arthur Conan Doyle specializes in quantum mechanics."
+   ],
+   "own_answer": "3507",
+   "ms": 102.7
+  },
+  "fresh4_mh|18": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3991. Sergey Brin is the head of state of Sweden.",
+    "917. The head of state of Norway is Agnes Varda.",
+    "2083. The head of state of Denmark is Paul Thomas Anderson.",
+    "1025. The head of state of Switzerland is Masayoshi Son.",
+    "1360. The head of state of India is John von Neumann.",
+    "3839. Werner Heisenberg is the head of state of Iceland.",
+    "5322. The head of state of Czech Republic is Herman Melville.",
+    "916. Solaris premiered in 2007.",
+    "919. The mentor of Ennio Morricone is Roger Federer.",
+    "915. University of Chile is located in Amsterdam."
+   ],
+   "own_answer": "Sergey Brin",
+   "ms": 104.6
+  },
+  "fresh4_mh|19": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5231. Kathryn Bigelow is employed by Meta.",
+    "5679. The occupation of Kathryn Bigelow is chemist.",
+    "4014. The mentor of Kathryn Bigelow is Arthur Conan Doyle.",
+    "3291. Kathryn Bigelow currently lives in Zagreb.",
+    "5840. The native language of Kathryn Bigelow is Urdu.",
+    "5423. Kathryn Bigelow studied at Washington University in St. Louis.",
+    "4035. Astrophysics is the area of expertise of Kathryn Bigelow.",
+    "5680. Dell published Midnight's Children.",
+    "5678. The chief executive of Sub Pop is Ang Lee.",
+    "5681. By profession, Kazuo Ishiguro is a lawyer."
+   ],
+   "own_answer": "Meta",
+   "ms": 86.9
+  },
+  "fresh4_mh|20": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3794. The musical genre of Nevermind is electronic.",
+    "2290. The record label of Nevermind is Ford.",
+    "235. The Clash recorded Nevermind.",
+    "4792. Ho Chi Minh City is where Sergey Brin was born.",
+    "5404. Manchester City is a member of the Eredivisie.",
+    "236. Radiohead was formed in Vancouver.",
+    "5904. Daft Punk was formed in Seattle.",
+    "2291. The mayor of Prague is Taylor Swift.",
+    "2289. The occupation of Liam Gallagher is historian.",
+    "2292. Albert Camus holds citizenship of Bangladesh."
+   ],
+   "own_answer": "3794",
+   "ms": 99.2
+  },
+  "fresh4_mh|21": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5250. Milan Kundera is a player at Valencia CF.",
+    "514. Milan Kundera resides in Vienna.",
+    "4100. Milan Kundera holds citizenship of Hungary.",
+    "5733. Ian McEwan plays for AC Milan.",
+    "5010. Jules Verne plays for Inter Milan.",
+    "1163. Seoul National University is the alma mater of Milan Kundera.",
+    "4865. Milan Kundera is the head of state of France.",
+    "515. The author of Great Expectations is Lionel Messi.",
+    "513. The mentor of Richard Feynman is Penelope Cruz.",
+    "516. Mikel Arteta is the head of state of Venezuela."
+   ],
+   "own_answer": "Valencia CF",
+   "ms": 88.8
+  },
+  "fresh4_mh|22": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4676. The official language of Netherlands is French.",
+    "4925. The official language of Venezuela is German.",
+    "1003. The official language of Spain is Norwegian.",
+    "1334. The official language of Germany is Hausa.",
+    "5936. The official language of Slovenia is Dutch.",
+    "2138. Dutch is the official language of Indonesia.",
+    "3835. German is the official language of Senegal.",
+    "4677. Jean-Luc Godard wrote The Tin Drum.",
+    "4675. Rabindranath Tagore works as an astronomer.",
+    "4678. ZX Spectrum is produced in Denmark."
+   ],
+   "own_answer": "French",
+   "ms": 85.5
+  },
+  "fresh4_mh|23": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3043. Natalie Portman resides in Melbourne.",
+    "2392. The mentor of Pedro Almodovar is Natalie Portman.",
+    "1930. The mentor of Kurt Godel is Natalie Portman.",
+    "2157. Alexandria is where Natalie Portman was born.",
+    "3815. Natalie Portman specializes in marine biology.",
+    "2493. Natalie Portman studied at University of Nairobi.",
+    "2947. Natalie Portman is a citizen of Portugal.",
+    "2393. Naguib Mahfouz was the mentor of J. R. R. Tolkien.",
+    "2391. Ada Lovelace manages SSC Napoli.",
+    "2394. Hebrew is the official language of South Korea."
+   ],
+   "own_answer": "Melbourne",
+   "ms": 96.5
+  },
+  "fresh4_mh|24": {
+   "status": "ABSTAINED",
+   "memories": [
+    "2761. The head coach of Club Brugge is Yukio Mishima.",
+    "6. Linus Pauling plays for Olympique Lyonnais.",
+    "2031. The head coach of Atletico Madrid is Adele.",
+    "210. The head coach of FC Copenhagen is Naguib Mahfouz.",
+    "5867. Olympique Lyonnais is a football club based in Bergen.",
+    "2461. The head coach of Olympiacos is Ed Sheeran.",
+    "394. The head coach of Manchester United is Johannes Kepler.",
+    "2597. The head coach of Sevilla FC is Frank Lloyd Wright.",
+    "1454. The head coach of Ajax is Mick Jagger.",
+    "412. The head coach of Sporting CP is Damon Albarn."
+   ],
+   "own_answer": null,
+   "ms": 134.6
+  },
+  "fresh4_mh|25": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4484. Steam Deck is manufactured in Uruguay.",
+    "3603. The capital of Morocco is Mexico City.",
+    "4829. Lenovo manufactures Steam Deck.",
+    "2. The capital of China is Glasgow.",
+    "3854. Mexico City is the capital of Australia.",
+    "4715. Moscow is a city in United Kingdom.",
+    "5926. Fyodor Dostoevsky designed Steam Deck.",
+    "4485. Nigeria lies on the continent of South America.",
+    "4483. Sporting CP is a football club based in Boston.",
+    "4486. Italo Calvino was the mentor of Usain Bolt."
+   ],
+   "own_answer": "Uruguay",
+   "ms": 88.5
+  },
+  "fresh4_mh|26": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4447. The Wizard of Oz was produced by Volvo.",
+    "5623. The Wizard of Oz premiered in 1930.",
+    "645. Hayao Miyazaki composed the music for The Wizard of Oz.",
+    "5590. Soichiro Honda directed The Wizard of Oz.",
+    "4746. The original language of The Wizard of Oz is Armenian.",
+    "1026. The Lion, the Witch and the Wardrobe first appeared in print in 1743.",
+    "1849. Walt Disney founded XL Recordings.",
+    "4448. Ernest Hemingway holds citizenship of Ireland.",
+    "4446. The score of Bicycle Thieves was composed by Chien-Shiung Wu.",
+    "4449. SSC Napoli plays its home games in Detroit."
+   ],
+   "own_answer": "Volvo",
+   "ms": 98.2
+  },
+  "fresh4_mh|27": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5875. Amiga 500 is manufactured in Hungary.",
+    "2203. BP manufactures Amiga 500.",
+    "4074. Amiga 500 was designed by Agatha Christie.",
+    "1003. The official language of Spain is Norwegian.",
+    "450. The official language of Nigeria is Tagalog.",
+    "5140. Commodore 64 is made by Xiaomi.",
+    "2950. Commodore 64 is produced in Canada.",
+    "5876. San Jose is the capital of New Zealand.",
+    "5874. The Petronas Towers was designed by the architect Zadie Smith.",
+    "5877. Wes Anderson currently lives in Rome."
+   ],
+   "own_answer": "Hungary",
+   "ms": 97.6
+  },
+  "fresh4_mh|28": {
+   "status": "ABSTAINED",
+   "memories": [
+    "3975. In Search of Lost Time was written by Cate Blanchett.",
+    "2438. The author of The Time Machine is Ridley Scott.",
+    "4038. Boeing published In Search of Lost Time.",
+    "2964. The author of Wuthering Heights is Salman Rushdie.",
+    "3122. The author of One Hundred Years of Solitude is Max Planck.",
+    "1333. The author of The Sound and the Fury is Nicolaus Copernicus.",
+    "2653. The author of Wolf Hall is Yukio Mishima.",
+    "4722. The author of Palace Walk is Javier Bardem.",
+    "1974. The author of The Hobbit is Peter Jackson.",
+    "4593. The author of Fahrenheit 451 is Agatha Christie."
+   ],
+   "own_answer": null,
+   "ms": 141.9
+  },
+  "fresh4_mh|29": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5680. Dell published Midnight's Children.",
+    "5546. Amazon published Midnight's Children.",
+    "1471. General Motors published Midnight's Children.",
+    "20. Midnight's Children was written by Cristiano Ronaldo.",
+    "2660. Midnight's Children first appeared in print in 1682.",
+    "4680. Midnight's Children is a work of fantasy.",
+    "2057. The original language of Midnight's Children is Tamil.",
+    "5547. The score of Spirited Away was composed by Rafael Nadal.",
+    "5545. Trinitron was designed by Jeff Bezos.",
+    "5548. Noel Gallagher works as a surgeon."
+   ],
+   "own_answer": "Amazon",
+   "ms": 95.6
+  },
+  "fresh4_mh|30": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5221. IKEA is led by chief executive Kylian Mbappe.",
+    "1066. Rem Koolhaas founded IKEA.",
+    "5897. Tesla owns IKEA.",
+    "3002. IKEA owns LG.",
+    "3769. The employer of James Clerk Maxwell is IKEA.",
+    "2192. The headquarters of IKEA are in Athens.",
+    "4072. Vikram Seth is employed by IKEA.",
+    "3628. IKEA produced Pather Panchali.",
+    "5299. IKEA operates in the food and beverage industry.",
+    "3420. Puma is owned by IKEA."
+   ],
+   "own_answer": null,
+   "ms": 146.7
+  },
+  "fresh4_mh|31": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5085. Haruki Murakami is the CEO of TotalEnergies.",
+    "4425. The founder of TotalEnergies is Thomas Mann.",
+    "846. TotalEnergies is a consumer electronics company.",
+    "129. TotalEnergies is a subsidiary of Danone.",
+    "5443. TotalEnergies is headquartered in Portsmouth.",
+    "721. TotalEnergies manufactures PlayStation Portable.",
+    "1651. Lisa Su plays for Club America.",
+    "1274. Hilary Mantel is a player at Club Brugge.",
+    "4908. Club Brugge is a football club based in Vilnius.",
+    "2734. Pep Guardiola composed the music for Get Out."
+   ],
+   "own_answer": null,
+   "ms": 138.2
+  },
+  "fresh4_mh|32": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5412. Margaret Atwood works for Airbnb.",
+    "1801. Margaret Atwood resides in Lima.",
+    "324. Margaret Atwood holds citizenship of Ukraine.",
+    "243. Margaret Atwood serves as mayor of Porto.",
+    "1981. The mayor of Rotterdam is Margaret Atwood.",
+    "5490. Bogota is where Margaret Atwood was born.",
+    "601. Humboldt University of Berlin is the alma mater of Margaret Atwood.",
+    "5413. The mayor of Vilnius is Ryuichi Sakamoto.",
+    "5411. Tagalog is a Kra-Dai language.",
+    "5414. Cristiano Ronaldo speaks Arabic as a first language."
+   ],
+   "own_answer": "Lima",
+   "ms": 102.7
+  },
+  "fresh4_mh|33": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1072. Thom Yorke speaks Slovak as a first language.",
+    "5651. Thom Yorke speaks Catalan as a first language.",
+    "162. Thom Yorke works for Chanel.",
+    "755. Thom Yorke is a citizen of Cuba.",
+    "4175. Thom Yorke specializes in robotics.",
+    "4899. Thom Yorke currently lives in Tunis.",
+    "4223. The mentor of Thom Yorke is John Williams.",
+    "1073. The Lion, the Witch and the Wardrobe was originally written in Telugu.",
+    "1071. The City of Arts and Sciences is a landmark in Istanbul.",
+    "1074. Simone Biles speaks Polish as a first language."
+   ],
+   "own_answer": "Catalan",
+   "ms": 90.2
+  },
+  "fresh4_mh|34": {
+   "status": "ABSTAINED",
+   "memories": [
+    "3916. The president of Yale University is Jeff Bezos.",
+    "534. The president of Stanford University is Taylor Swift.",
+    "5424. The president of Princeton University is Howard Shore.",
+    "1373. The president of McGill University is Harper Lee.",
+    "907. Vladimir Nabokov graduated from Yale University.",
+    "1439. The president of Harvard University is Clint Eastwood.",
+    "2335. Paul Allen graduated from Yale University.",
+    "1533. The president of University of Toronto is Harper Lee.",
+    "1276. The president of Leiden University is Leo Tolstoy.",
+    "3940. Indra Nooyi graduated from Yale University."
+   ],
+   "own_answer": null,
+   "ms": 129.5
+  },
+  "fresh4_mh|35": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4451. Paul Simon is the head of state of Uganda.",
+    "917. The head of state of Norway is Agnes Varda.",
+    "652. The head of state of Serbia is Toni Morrison.",
+    "155. The head of state of Ethiopia is Denis Villeneuve.",
+    "3197. The head of state of Israel is Antoni Gaudi.",
+    "2334. The head of state of Peru is Jorge Luis Borges.",
+    "581. The head of state of Italy is Jim Morrison.",
+    "4359. The head of state of Argentina is Jim Morrison.",
+    "380. The head of state of Slovakia is Ratan Tata.",
+    "2742. The head of state of Nigeria is John von Neumann."
+   ],
+   "own_answer": null,
+   "ms": 136.9
+  },
+  "fresh4_mh|36": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1764. The score of Do the Right Thing was composed by Herman Melville.",
+    "4102. Philip Glass directed Do the Right Thing.",
+    "4044. The original language of Do the Right Thing is Italian.",
+    "3771. Do the Right Thing was released in 1984.",
+    "622. Do the Right Thing was produced by Renault.",
+    "778. By profession, Nicolaus Copernicus is a composer.",
+    "3348. By profession, Harper Lee is a composer.",
+    "1097. By profession, Kurt Vonnegut is a composer.",
+    "671. Jeff Bezos works as a composer.",
+    "3187. Robin Williams works as a composer."
+   ],
+   "own_answer": null,
+   "ms": 135.1
+  },
+  "fresh4_mh|37": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4069. The founder of Meta is Ed Sheeran.",
+    "716. Vladimir Nabokov is employed by Meta.",
+    "4136. Dmitri Mendeleev is the CEO of Meta.",
+    "2965. The founder of HarperCollins is Charles Eames.",
+    "1356. Apple owns Meta.",
+    "1309. Freddie Mercury is employed by Meta.",
+    "278. The founder of SAP is Akio Morita.",
+    "3168. The founder of Bloomsbury is Tom Hanks.",
+    "1830. The founder of Uber is Bjarke Ingels.",
+    "1686. The founder of Nokia is Grace Hopper."
+   ],
+   "own_answer": null,
+   "ms": 144.0
+  },
+  "fresh4_mh|38": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4792. Ho Chi Minh City is where Sergey Brin was born.",
+    "5545. Trinitron was designed by Jeff Bezos.",
+    "3383. Trinitron is manufactured in Portugal.",
+    "4605. Puma manufactures Trinitron.",
+    "204. The architect of the City of Arts and Sciences was Jane Campion.",
+    "4917. Werner Heisenberg was born in Bangalore.",
+    "5546. Amazon published Midnight's Children.",
+    "5544. Dmitri Mendeleev is the head of state of Netherlands.",
+    "5547. The score of Spirited Away was composed by Rafael Nadal.",
+    "5543. Rem Koolhaas specializes in number theory."
+   ],
+   "own_answer": "Ho Chi Minh City",
+   "ms": 101.8
+  },
+  "fresh4_mh|39": {
+   "status": "ABSTAINED",
+   "memories": [
+    "803. The president of University of Bologna is Paul Dirac.",
+    "744. The president of University of Oxford is Chris Martin.",
+    "1664. The president of University of Copenhagen is Chris Martin.",
+    "1119. The president of University of Edinburgh is Mary Shelley.",
+    "4253. The president of University of Buenos Aires is Billie Eilish.",
+    "2589. The president of University of Chile is Fyodor Dostoevsky.",
+    "3916. The president of Yale University is Jeff Bezos.",
+    "149. The president of University of Sydney is Tadao Ando.",
+    "2972. The president of University of Sao Paulo is Charles Darwin.",
+    "2442. The president of Uppsala University is Barbara McClintock."
+   ],
+   "own_answer": null,
+   "ms": 145.9
+  },
+  "fresh4_mh|40": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5588. Novak Djokovic fronts Radiohead as lead singer.",
+    "2764. The lead singer of The Strokes is John Williams.",
+    "1248. The lead singer of Oasis is Howard Shore.",
+    "4772. The lead singer of New Order is Tadao Ando.",
+    "5583. The lead singer of Fleetwood Mac is Rafael Nadal.",
+    "236. Radiohead was formed in Vancouver.",
+    "4181. Radiohead plays reggae.",
+    "2765. Santiago Calatrava was mentored by LeBron James.",
+    "2763. Chien-Shiung Wu graduated from Massachusetts Institute of Technology.",
+    "2766. One World Trade Center stands in Jakarta."
+   ],
+   "own_answer": "Novak Djokovic",
+   "ms": 95.3
+  },
+  "fresh4_mh|41": {
+   "status": "ABSTAINED",
+   "memories": [
+    "3183. Alex Turner works for Chanel.",
+    "162. Thom Yorke works for Chanel.",
+    "77. The founder of Chanel is Frank Lloyd Wright.",
+    "939. The employer of Coco Chanel is Pixar.",
+    "624. The employer of Jean-Luc Godard is Chanel.",
+    "618. The employer of Linus Pauling is Chanel.",
+    "85. Chanel is a logistics company.",
+    "4417. The headquarters of Chanel are in Los Angeles.",
+    "2546. Chanel is led by chief executive Quentin Tarantino.",
+    "904. Leo Tolstoy is employed by Chanel."
+   ],
+   "own_answer": null,
+   "ms": 134.7
+  },
+  "fresh4_mh|42": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4108. Alice Munro currently lives in Vienna.",
+    "2646. Salzburg is where Alice Munro was born.",
+    "2516. Bogota is where Alice Munro was born.",
+    "2753. Alice Munro works for Coca-Cola.",
+    "5475. Alice Munro studied at Heidelberg University.",
+    "5186. By profession, Alice Munro is a singer.",
+    "4760. Alice Munro was mentored by Ratan Tata.",
+    "2647. Ray Bradbury specializes in topology.",
+    "2645. Moog synthesizer is produced in Austria.",
+    "2648. George Harrison currently lives in Busan."
+   ],
+   "own_answer": "Bogota",
+   "ms": 94.7
+  },
+  "fresh4_mh|43": {
+   "status": "ABSTAINED",
+   "memories": [
+    "3522. The Congo River flows through Japan.",
+    "1035. The Yukon River flows through Argentina.",
+    "5804. The Amazon River flows through Russia.",
+    "4655. The Murray River flows through Hungary.",
+    "5629. The Jordan River flows through Colombia.",
+    "3026. The Parana flows through Belgium.",
+    "1031. The Zambezi flows through Portugal.",
+    "1487. The Limpopo flows through Lebanon.",
+    "164. The Tigris flows through Canada.",
+    "4863. The mouth of the Congo River is at the East China Sea."
+   ],
+   "own_answer": null,
+   "ms": 124.1
+  },
+  "fresh4_mh|44": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1384. The Flatiron Building stands in Rotterdam.",
+    "5148. The Flatiron Building was completed in 2011.",
+    "2211. The Flatiron Building was designed by the architect Viola Davis.",
+    "4792. Ho Chi Minh City is where Sergey Brin was born.",
+    "555. The Chrysler Building stands in Sao Paulo.",
+    "1883. The capital of Norway is Seville.",
+    "2015. The Cathedral of Brasilia stands in Paris.",
+    "1385. The lead singer of Black Sabbath is Barbara McClintock.",
+    "1383. University of Sao Paulo is the alma mater of Jane Austen.",
+    "1386. The Name of the Rose was published by Spotify."
+   ],
+   "own_answer": "Rotterdam",
+   "ms": 87.6
+  },
+  "fresh4_mh|45": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4835. The mentor of Satyajit Ray is Stevie Nicks.",
+    "3461. Paul Dirac was the mentor of Stevie Nicks.",
+    "78. Stevie Nicks resides in Delhi.",
+    "3506. The occupation of Stevie Nicks is painter.",
+    "586. Stevie Nicks is a player at Liverpool FC.",
+    "4896. Stevie Nicks holds citizenship of Tunisia.",
+    "5152. Stevie Nicks fronts Pulp as lead singer.",
+    "4836. Jean-Luc Godard composed the music for Inception.",
+    "4834. Philippe Starck is the lead vocalist of Metallica.",
+    "4837. Charlotte Bronte studied at Columbia University."
+   ],
+   "own_answer": "Satyajit Ray",
+   "ms": 97.2
+  },
+  "fresh4_mh|46": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5735. Joy Division recorded Good Kid, M.A.A.D City.",
+    "3998. The record label of Good Kid, M.A.A.D City is Siemens.",
+    "4433. The album Kid A was made by The Who.",
+    "4054. Kid A is a reggae album.",
+    "2193. Kid A was released on the Capitol Records label.",
+    "2317. Sonic Youth is a rock band.",
+    "3999. Art history is the area of expertise of Walt Disney.",
+    "3997. Ernest Hemingway was the mentor of Robin Williams.",
+    "4000. Richard Feynman plays for Arsenal.",
+    "3996. Charlotte Bronte was mentored by Ronaldo Nazario."
+   ],
+   "own_answer": "Joy Division",
+   "ms": 100.7
+  },
+  "fresh4_mh|47": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5507. Ray Bradbury works as a tennis player.",
+    "812. Ray Bradbury plays for Sevilla FC.",
+    "2836. Ray Bradbury is a citizen of Malaysia.",
+    "2235. The native language of Ray Bradbury is Slovene.",
+    "5162. Ray Bradbury graduated from National Autonomous University of Mexico.",
+    "2647. Ray Bradbury specializes in topology.",
+    "5136. The mayor of Liverpool is Ray Bradbury.",
+    "813. Catch-22 was originally written in Tagalog.",
+    "811. Beyonce is a citizen of Ecuador.",
+    "814. Atonement was originally written in Serbian."
+   ],
+   "own_answer": "Sevilla FC",
+   "ms": 101.3
+  },
+  "fresh4_mh|48": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2891. Alice Munro composed the music for The Shining.",
+    "4792. Ho Chi Minh City is where Sergey Brin was born.",
+    "831. The Shining was produced by ASML.",
+    "1600. Linus Pauling directed The Shining.",
+    "1097. By profession, Kurt Vonnegut is a composer.",
+    "4783. The Shining is a Greek-language film.",
+    "5639. The Shining premiered in 1968.",
+    "2892. The headquarters of Nike are in Krakow.",
+    "2890. The Petronas Towers stands in London.",
+    "2893. The Plague was originally written in Urdu."
+   ],
+   "own_answer": "2891",
+   "ms": 104.4
+  },
+  "fresh4_mh|49": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4502. The manufacturer of Sega Mega Drive is A24.",
+    "3812. Sega Mega Drive is produced in Sri Lanka.",
+    "1588. Sega Mega Drive was designed by Florence Welch.",
+    "55. The head coach of Seattle Sounders is Leo Tolstoy.",
+    "5404. Manchester City is a member of the Eredivisie.",
+    "405. PlayStation Portable is manufactured in Guinea.",
+    "4503. Bill Gates is a citizen of Kenya.",
+    "4501. Han Kang is the lead vocalist of The Rolling Stones.",
+    "4504. Howard Shore speaks French as a first language.",
+    "4500. The score of Million Dollar Baby was composed by Christopher Nolan."
+   ],
+   "own_answer": "Sri Lanka",
+   "ms": 100.9
+  },
+  "fresh4_mh|50": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1535. Marcel Proust is the head of state of Hungary.",
+    "380. The head of state of Slovakia is Ratan Tata.",
+    "2742. The head of state of Nigeria is John von Neumann.",
+    "1360. The head of state of India is John von Neumann.",
+    "917. The head of state of Norway is Agnes Varda.",
+    "5606. The head of state of Romania is Kurt Godel.",
+    "3644. Hilary Mantel is the head of state of Guinea.",
+    "1536. Gunter Grass works for Mercedes-Benz.",
+    "1534. Korean belongs to the Uralic language family.",
+    "1537. Tokyo is located in Venezuela."
+   ],
+   "own_answer": "Marcel Proust",
+   "ms": 114.2
+  },
+  "fresh4_mh|51": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3945. The chief executive of XL Recordings is Francois Truffaut.",
+    "2439. The employer of Francois Truffaut is Bloomsbury.",
+    "1157. The mentor of Francois Truffaut is I. M. Pei.",
+    "1213. Francois Truffaut studied at Humboldt University of Berlin.",
+    "4339. Francois Truffaut is a citizen of Brazil.",
+    "1887. Archaeology is the area of expertise of Francois Truffaut.",
+    "5882. Francois Truffaut plays for Benfica.",
+    "2440. The capital of Germany is Berlin.",
+    "2438. The author of The Time Machine is Ridley Scott.",
+    "2441. Simon & Schuster is a subsidiary of Intel."
+   ],
+   "own_answer": "XL Recordings",
+   "ms": 134.2
+  },
+  "fresh4_mh|52": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2255. The musical genre of Channel Orange is jazz.",
+    "758. The album Channel Orange was made by The Killers.",
+    "2642. Channel Orange was released on the H&M label.",
+    "1624. A Clockwork Orange was produced by Tata Group.",
+    "2116. A Clockwork Orange premiered in 2001.",
+    "314. Primal Scream was formed in Auckland.",
+    "4332. The Beach Boys was formed in Auckland.",
+    "759. Blue Velvet was produced by Dell.",
+    "760. Ulysses was first published in 1816.",
+    "756. Raiders of the Lost Ark is a Russian-language film."
+   ],
+   "own_answer": "2255",
+   "ms": 93.3
+  },
+  "fresh4_mh|53": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2884. Vienna is where Megan Rapinoe was born.",
+    "1902. Megan Rapinoe is a player at Celtic.",
+    "456. Megan Rapinoe currently lives in Kinshasa.",
+    "5619. The employer of Megan Rapinoe is Tata Group.",
+    "2683. Megan Rapinoe studied at University of Coimbra.",
+    "3259. Megan Rapinoe serves as mayor of Santiago.",
+    "1739. Megan Rapinoe speaks Korean as a first language.",
+    "1903. The record label of A Rush of Blood to the Head is Macmillan.",
+    "1901. Polish is the official language of Mexico.",
+    "1904. Astrophysics is the area of expertise of Jonny Greenwood."
+   ],
+   "own_answer": "Celtic",
+   "ms": 91.8
+  },
+  "fresh4_mh|54": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1334. The official language of Germany is Hausa.",
+    "4676. The official language of Netherlands is French.",
+    "1905. The official language of Ukraine is Italian.",
+    "1003. The official language of Spain is Norwegian.",
+    "657. The official language of Peru is Mandarin Chinese.",
+    "5936. The official language of Slovenia is Dutch.",
+    "875. The official language of Uganda is Slovak.",
+    "3889. The official language of New Zealand is Swedish.",
+    "4043. The official language of Switzerland is Thai.",
+    "2719. The official language of Iran is Italian."
+   ],
+   "own_answer": null,
+   "ms": 132.3
+  },
+  "fresh4_mh|55": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4855. Paul Thomas Anderson graduated from University of Chicago.",
+    "3059. The birthplace of Paul Thomas Anderson is Riga.",
+    "4922. Luka Modric was the mentor of Paul Thomas Anderson.",
+    "659. Paul Thomas Anderson holds citizenship of North Korea.",
+    "408. Kengo Kuma was mentored by Paul Thomas Anderson.",
+    "2767. Paul Thomas Anderson works as a diplomat.",
+    "5877. Wes Anderson currently lives in Rome.",
+    "3060. The Rhine is a river in Portugal.",
+    "3058. Topology is the area of expertise of Le Corbusier.",
+    "3061. Jane Campion is the head of state of Thailand."
+   ],
+   "own_answer": "Chicago",
+   "ms": 107.0
+  },
+  "fresh4_mh|56": {
+   "status": "ABSTAINED",
+   "memories": [
+    "809. Hans Zimmer was the mentor of Doris Lessing.",
+    "1377. The president of University of Michigan is Doris Lessing.",
+    "2696. Doris Lessing resides in Boston.",
+    "4267. Doris Lessing specializes in macroeconomics.",
+    "3680. The birthplace of Doris Lessing is Luanda.",
+    "2700. The employer of Doris Lessing is Philips.",
+    "75. Doris Lessing is a citizen of Peru.",
+    "3652. Doris Lessing works as an astronaut.",
+    "1294. Doris Lessing composed the music for Vertigo.",
+    "5063. Polaroid SX-70 was designed by Doris Lessing."
+   ],
+   "own_answer": null,
+   "ms": 131.9
+  },
+  "fresh4_mh|57": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2645. Moog synthesizer is produced in Austria.",
+    "1817. The manufacturer of Moog synthesizer is Studio Ghibli.",
+    "4557. Moog synthesizer was designed by George Orwell.",
+    "4792. Ho Chi Minh City is where Sergey Brin was born.",
+    "3603. The capital of Morocco is Mexico City.",
+    "2916. Roland TR-808 is manufactured in South Africa.",
+    "4874. Kraftwerk was formed in Delhi.",
+    "1818. The mayor of Florence is Ray Eames.",
+    "1816. The director of Metropolis is Shakira.",
+    "1819. Kendrick Lamar leads University of Chicago as its president."
+   ],
+   "own_answer": "Austria",
+   "ms": 89.7
+  },
+  "fresh4_mh|58": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3694. Baidu produced Birdman.",
+    "957. Chanel produced Birdman.",
+    "973. Birdman premiered in 1988.",
+    "2223. Marie Curie directed Birdman.",
+    "5493. The original language of Birdman is Greek.",
+    "3395. Penelope Cruz composed the music for Birdman.",
+    "1328. Discman is made by Intel.",
+    "958. Song of Solomon was first published in 1928.",
+    "956. Nokia 3310 was designed by Jorge Luis Borges.",
+    "959. The Golden Notebook was written by Max Richter."
+   ],
+   "own_answer": "Chanel",
+   "ms": 93.0
+  },
+  "fresh4_mh|59": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4907. Apple Watch is manufactured in Ethiopia.",
+    "4714. Nokia manufactures Apple Watch.",
+    "2070. The official language of India is Hungarian.",
+    "1003. The official language of Spain is Norwegian.",
+    "2305. The official language of Norway is Irish.",
+    "2457. Nokia 3310 is manufactured in Indonesia.",
+    "3822. The headquarters of Apple are in Addis Ababa.",
+    "4908. Club Brugge is a football club based in Vilnius.",
+    "4906. Denzel Washington works for Amazon.",
+    "4909. The original language of Goodfellas is Dutch."
+   ],
+   "own_answer": "Nokia",
+   "ms": 91.8
+  },
+  "fresh4_mh|60": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2198. The lead singer of The White Stripes is Ronaldo Nazario.",
+    "374. The record label of Blonde on Blonde is Airbus.",
+    "2307. Blonde on Blonde is a heavy metal album.",
+    "1093. The album Blonde on Blonde was made by The Rolling Stones.",
+    "486. Blonde was released on the Warner Bros. label.",
+    "954. The album Ready to Die was made by Blondie.",
+    "2922. Mark Twain is the lead vocalist of Blondie.",
+    "375. Emma Watson is a citizen of Austria.",
+    "373. The record label of In Rainbows is Toyota.",
+    "376. The original language of Forrest Gump is Finnish."
+   ],
+   "own_answer": "Ronaldo Nazario",
+   "ms": 113.3
+  },
+  "fresh4_mh|61": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3882. White Teeth was published by Canon.",
+    "4470. The author of White Teeth is Tom Holland.",
+    "307. White Teeth was first published in 1897.",
+    "2256. The genre of White Teeth is historical fiction.",
+    "5503. White Teeth was originally written in Russian.",
+    "2018. Dua Lipa studied at University College London.",
+    "4471. Kendrick Lamar resides in Perth.",
+    "4469. Sevilla FC is a football club based in Amsterdam.",
+    "4472. The head of state of Bangladesh is Larry Page.",
+    "4468. The mayor of Portland is Charlotte Bronte."
+   ],
+   "own_answer": "Canon",
+   "ms": 88.9
+  },
+  "fresh4_mh|62": {
+   "status": "ABSTAINED",
+   "memories": [
+    "995. Hamlet was published by Samsung.",
+    "1062. The genre of Hamlet is fantasy.",
+    "5595. Hamlet was written by Srinivasa Ramanujan.",
+    "3195. Hamlet first appeared in print in 1644.",
+    "5616. The original language of Hamlet is Greek.",
+    "3896. New York City is a city in Slovakia.",
+    "3467. The head of state of Egypt is Ingmar Bergman.",
+    "5404. Manchester City is a member of the Eredivisie.",
+    "3699. The head coach of Corinthians is Paul Simonon.",
+    "1454. The head coach of Ajax is Mick Jagger."
+   ],
+   "own_answer": null,
+   "ms": 152.6
+  },
+  "fresh4_mh|63": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5939. Denis Villeneuve works for Samsung.",
+    "2801. Denis Villeneuve was born in San Jose.",
+    "3077. Denis Villeneuve specializes in cryptography.",
+    "3497. By profession, Denis Villeneuve is a footballer.",
+    "1780. Denis Villeneuve holds citizenship of Philippines.",
+    "176. Denis Villeneuve plays for FC Barcelona.",
+    "7. University of Coimbra is the alma mater of Denis Villeneuve.",
+    "5940. The native language of Akio Morita is Hebrew.",
+    "5938. Accra is located in Dominican Republic.",
+    "5941. University of Hong Kong was established in 1259."
+   ],
+   "own_answer": "Samsung",
+   "ms": 80.1
+  },
+  "fresh4_mh|64": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4206. The native language of Carlo Ancelotti is French.",
+    "1342. Carlo Ancelotti composed the music for Parasite.",
+    "863. By profession, Carlo Ancelotti is a diplomat.",
+    "2537. Carlo Ancelotti holds citizenship of Portugal.",
+    "3847. Carlo Ancelotti was mentored by Oscar Wilde.",
+    "3360. Carlo Ancelotti resides in Los Angeles.",
+    "5713. Carlo Ancelotti graduated from University of Washington.",
+    "4207. Zinedine Zidane was the mentor of Paul Simon.",
+    "4205. The capital of Guinea is Riyadh.",
+    "4208. Billie Eilish studied at University of Bologna."
+   ],
+   "own_answer": "French",
+   "ms": 87.4
+  },
+  "fresh4_mh|65": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4057. Shakira leads Cairo University as its president.",
+    "1708. Cairo University was founded in 1441.",
+    "4429. The president of Sorbonne University is Denzel Washington.",
+    "4012. The president of Heidelberg University is Orhan Pamuk.",
+    "1439. The president of Harvard University is Clint Eastwood.",
+    "5205. The president of Peking University is Sylvia Plath.",
+    "149. The president of University of Sydney is Tadao Ando.",
+    "1276. The president of Leiden University is Leo Tolstoy.",
+    "3916. The president of Yale University is Jeff Bezos.",
+    "31. Cairo is a city in Iran."
+   ],
+   "own_answer": null,
+   "ms": 132.0
+  },
+  "fresh4_mh|66": {
+   "status": "ABSTAINED",
+   "memories": [
+    "3678. The Guggenheim Museum Bilbao was designed by the architect Paul Simon.",
+    "1979. The Guggenheim Museum Bilbao is a landmark in Turin.",
+    "4130. The Guggenheim Museum Bilbao was completed in 1952.",
+    "4231. The architect of the Tate Modern was Franz Kafka.",
+    "4073. The architect of the MAXXI Museum was Meryl Streep.",
+    "1420. The architect of the Sydney Opera House was Toni Morrison.",
+    "332. The architect of the CCTV Headquarters was Akira Kurosawa.",
+    "753. The architect of the Sagrada Familia was Jim Morrison.",
+    "797. The Museum of Islamic Art was designed by the architect Agatha Christie.",
+    "40. The architect of Taipei 101 was Jonny Greenwood."
+   ],
+   "own_answer": null,
+   "ms": 147.6
+  },
+  "fresh4_mh|67": {
+   "status": "ABSTAINED",
+   "memories": [
+    "517. Warner Music Group is led by chief executive Alfonso Cuaron.",
+    "1738. The founder of Warner Music Group is Orhan Pamuk.",
+    "3266. Warner Music Group operates in the software industry.",
+    "2931. Warner Music Group manufactures Beetle.",
+    "301. The headquarters of Warner Music Group are in Tokyo.",
+    "3721. Adidas owns Warner Music Group.",
+    "1517. What's Going On was released on the Warner Music Group label.",
+    "2908. Ang Lee works for Warner Music Group.",
+    "776. Vladimir Nabokov is the CEO of Warner Bros..",
+    "484. Renzo Piano is employed by Warner Music Group."
+   ],
+   "own_answer": null,
+   "ms": 203.9
+  },
+  "fresh4_mh|68": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2822. Paul Simon holds citizenship of Malaysia.",
+    "4875. The mentor of Umberto Eco is Paul Simon.",
+    "4207. Zinedine Zidane was the mentor of Paul Simon.",
+    "2770. The mentor of Alex Turner is Paul Simonon.",
+    "1662. Sergey Brin was mentored by Paul Simon.",
+    "5884. Robotics is the area of expertise of Paul Simon.",
+    "1582. Paul Simon is a player at Red Star Belgrade.",
+    "4876. Umberto Eco graduated from Cornell University.",
+    "4874. Kraftwerk was formed in Delhi.",
+    "4877. Madrid is where Toni Morrison was born."
+   ],
+   "own_answer": "Malaysia",
+   "ms": 112.7
+  },
+  "fresh4_mh|69": {
+   "status": "CONSISTENT",
+   "memories": [
+    "947. Tesla operates in the cosmetics industry.",
+    "436. Louis Vuitton operates in the energy industry.",
+    "5519. The manufacturer of Model T is Rolex.",
+    "4788. Model T is produced in Guinea.",
+    "832. Model T was designed by Michael Jordan.",
+    "4630. Tata Group owns Qualcomm.",
+    "5520. Javier Bardem works as a diplomat.",
+    "5518. The genre of The Vegetarian is psychological thriller.",
+    "5521. The Plague first appeared in print in 1960.",
+    "5517. Czech is an Afroasiatic language."
+   ],
+   "own_answer": "cosmetics",
+   "ms": 112.5
+  },
+  "fresh4_mh|70": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1191. Universal Pictures produced There Will Be Blood.",
+    "2699. There Will Be Blood premiered in 1932.",
+    "3329. The director of There Will Be Blood is George Orwell.",
+    "3413. The score of There Will Be Blood was composed by Coco Chanel.",
+    "5851. The original language of There Will Be Blood is Swahili.",
+    "1171. The author of Blood Meridian is Marc Newson.",
+    "1903. The record label of A Rush of Blood to the Head is Macmillan.",
+    "4040. Blood Meridian was published by Columbia Pictures.",
+    "1977. The employer of Spike Lee is Heineken.",
+    "776. Vladimir Nabokov is the CEO of Warner Bros.."
+   ],
+   "own_answer": null,
+   "ms": 154.4
+  },
+  "fresh4_mh|71": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5510. Isaac Asimov serves as mayor of Tokyo.",
+    "4672. Denzel Washington serves as mayor of Tokyo.",
+    "3662. The mayor of Kyoto is Arsene Wenger.",
+    "2338. The birthplace of Ryuichi Sakamoto is Valencia.",
+    "1306. The mayor of Osaka is Keanu Reeves.",
+    "188. Soichiro Honda serves as mayor of Belgrade.",
+    "5511. Kylian Mbappe wrote Murder on the Orient Express.",
+    "5509. Palmeiras competes in the Eredivisie.",
+    "5512. Nissan was founded by Soichiro Honda.",
+    "5508. Columbia Pictures is headquartered in Kampala."
+   ],
+   "own_answer": "Denzel Washington",
+   "ms": 83.0
+  },
+  "fresh4_mh|72": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1423. Paul Simon leads Lund University as its president.",
+    "5194. The president of Seoul National University is Galileo Galilei.",
+    "205. Lund University was established in 1142.",
+    "3052. Lund University is located in Mumbai.",
+    "1373. The president of McGill University is Harper Lee.",
+    "1664. The president of University of Copenhagen is Chris Martin.",
+    "3261. Lund University is the alma mater of Mick Jagger.",
+    "1424. Adidas produced Oldboy.",
+    "1422. Anderlecht plays its home games in Tunis.",
+    "1425. Sony operates in the music industry."
+   ],
+   "own_answer": "Paul Simon",
+   "ms": 98.3
+  },
+  "fresh4_mh|73": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1385. The lead singer of Black Sabbath is Barbara McClintock.",
+    "3760. The lead singer of Tame Impala is Rosalind Franklin.",
+    "2398. The lead singer of The xx is Jensen Huang.",
+    "5685. The lead singer of Gorillaz is Yukio Mishima.",
+    "2764. The lead singer of The Strokes is John Williams.",
+    "1248. The lead singer of Oasis is Howard Shore.",
+    "2198. The lead singer of The White Stripes is Ronaldo Nazario.",
+    "3886. The lead singer of Sonic Youth is Mohamed Salah.",
+    "2531. The lead singer of The Kinks is Jane Goodall.",
+    "374. The record label of Blonde on Blonde is Airbus."
+   ],
+   "own_answer": null,
+   "ms": 135.5
+  },
+  "fresh4_mh|74": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5532. Sense and Sensibility was originally written in Catalan.",
+    "4480. Sense and Sensibility was first published in 1897.",
+    "5707. Sense and Sensibility was published by Atlantic Records.",
+    "3456. Sense and Sensibility was written by Grace Hopper.",
+    "4437. The genre of Sense and Sensibility is coming-of-age fiction.",
+    "4406. The author of Pride and Prejudice is James Joyce.",
+    "2588. Pride and Prejudice was first published in 1618.",
+    "4481. The Strokes got together in Austin.",
+    "4479. The Mekong is a river in Cuba.",
+    "4482. The Godfather premiered in 1951."
+   ],
+   "own_answer": "Catalan",
+   "ms": 112.7
+  },
+  "fresh4_mh|75": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2093. Prada is a subsidiary of Atlantic Records.",
+    "5375. The founder of Atlantic Records is Steve Jobs.",
+    "2665. Atlantic Records is a cosmetics company.",
+    "191. The founder of EMI is Tim Cook.",
+    "3459. Charles Eames is the CEO of Atlantic Records.",
+    "4637. Atlantic Records is owned by Adidas.",
+    "3697. Atlantic Records is headquartered in Abuja.",
+    "5376. Birmingham is where Martin Scorsese was born.",
+    "5374. The author of Macbeth is Bernard Herrmann.",
+    "5377. Alan Turing specializes in robotics."
+   ],
+   "own_answer": "Prada",
+   "ms": 131.0
+  },
+  "fresh4_mh|76": {
+   "status": "ABSTAINED",
+   "memories": [
+    "903. The head of state of China is Sylvia Plath.",
+    "3624. The head of state of Mexico is Paulo Coelho.",
+    "581. The head of state of Italy is Jim Morrison.",
+    "4359. The head of state of Argentina is Jim Morrison.",
+    "1360. The head of state of India is John von Neumann.",
+    "2334. The head of state of Peru is Jorge Luis Borges.",
+    "1351. The head of state of Canada is Simone Biles.",
+    "1035. The Yukon River flows through Argentina.",
+    "3031. The head of state of Ireland is Max Richter.",
+    "3522. The Congo River flows through Japan."
+   ],
+   "own_answer": null,
+   "ms": 150.9
+  },
+  "fresh4_mh|77": {
+   "status": "ABSTAINED",
+   "memories": [
+    "629. The headquarters of Salesforce are in Tokyo.",
+    "4531. The mayor of Mexico City is Walt Disney.",
+    "5785. The mayor of Ho Chi Minh City is Coco Chanel.",
+    "2650. The headquarters of Gallimard are in Mexico City.",
+    "1658. The mayor of Dhaka is Steve Jobs.",
+    "1445. The headquarters of Volkswagen are in Ho Chi Minh City.",
+    "1099. Salesforce is led by chief executive Amy Winehouse.",
+    "1981. The mayor of Rotterdam is Margaret Atwood.",
+    "580. The headquarters of Xiaomi are in Vancouver.",
+    "2621. The mayor of Marseille is Philip Glass."
+   ],
+   "own_answer": null,
+   "ms": 139.0
+  },
+  "fresh4_mh|78": {
+   "status": "ABSTAINED",
+   "memories": [
+    "2861. One World Trade Center stands in Vancouver.",
+    "505. One World Trade Center was completed in 1923.",
+    "5214. One World Trade Center was designed by the architect Wes Anderson.",
+    "4531. The mayor of Mexico City is Walt Disney.",
+    "4792. Ho Chi Minh City is where Sergey Brin was born.",
+    "567. The mayor of Lahore is Victor Hugo.",
+    "161. The mayor of Taipei is Claude Shannon.",
+    "589. The mayor of Colombo is David Bowie.",
+    "824. The mayor of Bogota is Christopher Nolan.",
+    "2347. The mayor of Doha is Erwin Schrodinger."
+   ],
+   "own_answer": null,
+   "ms": 131.2
+  },
+  "fresh4_mh|79": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3479. Peugeot produced The Social Network.",
+    "5192. The score of The Social Network was composed by Margaret Atwood.",
+    "2533. The Social Network premiered in 2011.",
+    "2759. The Social Network was directed by Ed Sheeran.",
+    "2133. The employer of Milan Kundera is Google.",
+    "3030. The original language of The Social Network is Russian.",
+    "671. Jeff Bezos works as a composer.",
+    "5193. The author of The Unbearable Lightness of Being is Karen O.",
+    "5191. General Motors is a subsidiary of Nestle.",
+    "5194. The president of Seoul National University is Galileo Galilei."
+   ],
+   "own_answer": "Peugeot",
+   "ms": 117.3
+  },
+  "fresh4_mh|80": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3430. Bill Gates plays for FC Barcelona.",
+    "5868. The score of Kill Bill was composed by J. R. R. Tolkien.",
+    "1316. Kill Bill was directed by Rem Koolhaas.",
+    "4778. Kill Bill premiered in 1962.",
+    "5057. Kill Bill is a Danish-language film.",
+    "4156. Kill Bill was produced by Paramount Pictures.",
+    "2572. The score of Memories of Murder was composed by Larry Page.",
+    "5869. Erwin Schrodinger is a player at Boca Juniors.",
+    "5867. Olympique Lyonnais is a football club based in Bergen.",
+    "5870. The author of The Hound of the Baskervilles is Leo Tolstoy."
+   ],
+   "own_answer": "FC Barcelona",
+   "ms": 121.0
+  },
+  "fresh4_mh|81": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4531. The mayor of Mexico City is Walt Disney.",
+    "5785. The mayor of Ho Chi Minh City is Coco Chanel.",
+    "1832. The Strokes is a folk band.",
+    "2764. The lead singer of The Strokes is John Williams.",
+    "4481. The Strokes got together in Austin.",
+    "1981. The mayor of Rotterdam is Margaret Atwood.",
+    "4805. The mayor of Jakarta is Liam Gallagher.",
+    "1967. The mayor of Bordeaux is Federico Fellini.",
+    "4792. Ho Chi Minh City is where Sergey Brin was born.",
+    "2621. The mayor of Marseille is Philip Glass."
+   ],
+   "own_answer": null,
+   "ms": 140.6
+  },
+  "fresh4_mh|82": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5450. Haruki Murakami currently lives in Gothenburg.",
+    "1110. The occupation of Haruki Murakami is photographer.",
+    "5085. Haruki Murakami is the CEO of TotalEnergies.",
+    "4531. The mayor of Mexico City is Walt Disney.",
+    "1306. The mayor of Osaka is Keanu Reeves.",
+    "1120. Haruki Murakami plays for Celtic.",
+    "429. The head of state of Portugal is Haruki Murakami.",
+    "4458. Haruki Murakami specializes in epidemiology.",
+    "1658. The mayor of Dhaka is Steve Jobs.",
+    "2341. The mayor of Miami is Han Kang."
+   ],
+   "own_answer": null,
+   "ms": 146.0
+  },
+  "fresh4_mh|83": {
+   "status": "CONSISTENT",
+   "memories": [
+    "672. Xavi Hernandez founded Fiat.",
+    "1252. The founder of Volvo is Paul Thomas Anderson.",
+    "1686. The founder of Nokia is Grace Hopper.",
+    "34. Michael Jordan works for Fiat.",
+    "278. The founder of SAP is Akio Morita.",
+    "4898. The chief executive of Fiat is Bjarke Ingels.",
+    "2901. Roger Federer was the mentor of Jeff Bezos.",
+    "1253. Sony Music published Crime and Punishment.",
+    "1251. Naguib Mahfouz serves as mayor of Marrakesh.",
+    "1254. The currency of Netherlands is the yuan."
+   ],
+   "own_answer": "Xavi Hernandez",
+   "ms": 116.5
+  },
+  "fresh4_mh|84": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4886. Walt Disney composed the music for Pan's Labyrinth.",
+    "845. The birthplace of John von Neumann is Ankara.",
+    "747. The birthplace of Howard Shore is Ho Chi Minh City.",
+    "3297. Pan's Labyrinth was released in 1948.",
+    "2851. The birthplace of Beyonce is Mexico City.",
+    "3188. Sony Music produced Pan's Labyrinth.",
+    "2772. The birthplace of Ennio Morricone is Salzburg.",
+    "651. The birthplace of Hermann Hesse is Busan.",
+    "5390. Pan's Labyrinth was directed by John Lennon.",
+    "3289. Pan's Labyrinth is an Icelandic-language film."
+   ],
+   "own_answer": null,
+   "ms": 133.7
+  },
+  "fresh4_mh|85": {
+   "status": "ABSTAINED",
+   "memories": [
+    "2156. Spirited Away was directed by Charles Darwin.",
+    "4852. Nokia produced Spirited Away.",
+    "533. Spirited Away is a Telugu-language film.",
+    "2798. Spirited Away was released in 2008.",
+    "5547. The score of Spirited Away was composed by Rafael Nadal.",
+    "2973. The employer of Ryuichi Sakamoto is Nike.",
+    "4971. The employer of Steven Spielberg is Simon & Schuster.",
+    "939. The employer of Coco Chanel is Pixar.",
+    "776. Vladimir Nabokov is the CEO of Warner Bros..",
+    "5345. The employer of Bill Gates is Nintendo."
+   ],
+   "own_answer": null,
+   "ms": 132.5
+  },
+  "fresh4_mh|86": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4531. The mayor of Mexico City is Walt Disney.",
+    "3854. Mexico City is the capital of Australia.",
+    "2851. The birthplace of Beyonce is Mexico City.",
+    "5785. The mayor of Ho Chi Minh City is Coco Chanel.",
+    "268. The birthplace of Jorge Luis Borges is Quito.",
+    "3218. Javier Bardem serves as mayor of Guadalajara.",
+    "4532. The Lord of the Rings was written by Alice Munro.",
+    "4530. The occupation of Mick Jagger is singer.",
+    "4533. Marc Newson speaks Yoruba as a first language.",
+    "4529. Christopher Nolan resides in Osaka."
+   ],
+   "own_answer": "Walt Disney",
+   "ms": 87.4
+  },
+  "fresh4_mh|87": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1742. The president of University of Helsinki is Bob Dylan.",
+    "1664. The president of University of Copenhagen is Chris Martin.",
+    "5194. The president of Seoul National University is Galileo Galilei.",
+    "803. The president of University of Bologna is Paul Dirac.",
+    "1276. The president of Leiden University is Leo Tolstoy.",
+    "2083. The head of state of Denmark is Paul Thomas Anderson.",
+    "5649. Bob Dylan leads National University of Singapore as its president.",
+    "1665. Barbara McClintock plays for Atletico Madrid.",
+    "1663. Construction of Habitat 67 finished in 1982.",
+    "1666. Nokia operates in the food and beverage industry."
+   ],
+   "own_answer": "Helsinki",
+   "ms": 103.6
+  },
+  "fresh4_mh|88": {
+   "status": "ABSTAINED",
+   "memories": [
+    "494. Highway 61 Revisited is a soul album.",
+    "5217. Highway 61 Revisited is an album by Massive Attack.",
+    "4053. Highway 61 Revisited was released on the SAP label.",
+    "1385. The lead singer of Black Sabbath is Barbara McClintock.",
+    "3760. The lead singer of Tame Impala is Rosalind Franklin.",
+    "2764. The lead singer of The Strokes is John Williams.",
+    "2147. The lead singer of The Cure is Carl Sagan.",
+    "2531. The lead singer of The Kinks is Jane Goodall.",
+    "2398. The lead singer of The xx is Jensen Huang.",
+    "5583. The lead singer of Fleetwood Mac is Rafael Nadal."
+   ],
+   "own_answer": null,
+   "ms": 144.0
+  },
+  "fresh4_mh|89": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5484. Ludwig Mies van der Rohe wrote Les Miserables.",
+    "3308. Les Miserables was published by Shell.",
+    "3358. Les Miserables was originally written in Armenian.",
+    "3303. Les Miserables first appeared in print in 1915.",
+    "587. Les Miserables is a work of psychological thriller.",
+    "3163. Victor Hugo holds citizenship of India.",
+    "854. Victor Hugo works as an entrepreneur.",
+    "3309. Emma Thompson leads University of Amsterdam as its president.",
+    "3307. WALL-E is a Thai-language film.",
+    "3310. The birthplace of Reed Hastings is Brussels."
+   ],
+   "own_answer": "Ludwig Mies van der Rohe",
+   "ms": 91.4
+  },
+  "fresh4_mh|90": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5033. George Orwell founded ByteDance.",
+    "5447. The chief executive of ByteDance is Penelope Cruz.",
+    "1615. ByteDance is a subsidiary of Shell.",
+    "386. The manufacturer of BlackBerry is ByteDance.",
+    "1686. The founder of Nokia is Grace Hopper.",
+    "3737. ByteDance operates in the video game industry.",
+    "5435. The headquarters of ByteDance are in Dhaka.",
+    "5448. Warsaw is a city in Senegal.",
+    "5446. The native language of Paul Simon is Tamil.",
+    "5449. The mayor of Birmingham is Freddie Mercury."
+   ],
+   "own_answer": "Orwell",
+   "ms": 122.5
+  },
+  "fresh4_mh|91": {
+   "status": "ABSTAINED",
+   "memories": [
+    "3031. The head of state of Ireland is Max Richter.",
+    "1360. The head of state of India is John von Neumann.",
+    "2083. The head of state of Denmark is Paul Thomas Anderson.",
+    "3213. The head of state of Sri Lanka is Wes Anderson.",
+    "581. The head of state of Italy is Jim Morrison.",
+    "2742. The head of state of Nigeria is John von Neumann.",
+    "380. The head of state of Slovakia is Ratan Tata.",
+    "429. The head of state of Portugal is Haruki Murakami.",
+    "4472. The head of state of Bangladesh is Larry Page.",
+    "903. The head of state of China is Sylvia Plath."
+   ],
+   "own_answer": null,
+   "ms": 147.4
+  },
+  "fresh4_mh|92": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4531. The mayor of Mexico City is Walt Disney.",
+    "5785. The mayor of Ho Chi Minh City is Coco Chanel.",
+    "2650. The headquarters of Gallimard are in Mexico City.",
+    "3039. The chief executive of Adobe is Stephen Hawking.",
+    "2607. The mayor of Hamburg is Jensen Huang.",
+    "824. The mayor of Bogota is Christopher Nolan.",
+    "1347. The mayor of Helsinki is Marc Newson.",
+    "1501. The mayor of Melbourne is Greta Gerwig.",
+    "1981. The mayor of Rotterdam is Margaret Atwood.",
+    "1719. The mayor of Kinshasa is Reed Hastings."
+   ],
+   "own_answer": null,
+   "ms": 140.5
+  },
+  "fresh4_mh|93": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2650. The headquarters of Gallimard are in Mexico City.",
+    "332. The architect of the CCTV Headquarters was Akira Kurosawa.",
+    "2879. The CCTV Headquarters is a landmark in Abuja.",
+    "432. The CCTV Headquarters was completed in 1880.",
+    "5785. The mayor of Ho Chi Minh City is Coco Chanel.",
+    "3613. Canon is headquartered in Istanbul.",
+    "1269. Columbia University has its main campus in Dublin.",
+    "333. Simone Biles is the lead vocalist of Yeah Yeah Yeahs.",
+    "331. Dracula was published by Hachette.",
+    "334. The score of Pulp Fiction was composed by Arsene Wenger."
+   ],
+   "own_answer": "Gallimard",
+   "ms": 106.7
+  },
+  "fresh4_mh|94": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5777. BP produced Jurassic Park.",
+    "2996. The score of Jurassic Park was composed by Alexandre Dumas.",
+    "2033. The director of Jurassic Park is Pablo Neruda.",
+    "1966. Jurassic Park is an Ukrainian-language film.",
+    "3491. Jurassic Park premiered in 1981.",
+    "645. Hayao Miyazaki composed the music for The Wizard of Oz.",
+    "2886. The score of Blade Runner was composed by Jeff Bezos.",
+    "2997. The official language of Greece is Tamil.",
+    "2995. Archaeology is the area of expertise of Liam Gallagher.",
+    "2998. Bong Joon-ho is the head of state of Uruguay."
+   ],
+   "own_answer": "BP",
+   "ms": 93.7
+  },
+  "fresh4_mh|95": {
+   "status": "ABSTAINED",
+   "memories": [
+    "2962. The score of Mulholland Drive was composed by Tom Hanks.",
+    "706. Naguib Mahfouz directed Mulholland Drive.",
+    "5865. Mulholland Drive premiered in 1985.",
+    "1668. The original language of Mulholland Drive is Zulu.",
+    "5799. Coca-Cola produced Mulholland Drive.",
+    "1097. By profession, Kurt Vonnegut is a composer.",
+    "4443. Hans Zimmer was the mentor of Yukio Mishima.",
+    "304. David Bowie was the mentor of Martin Scorsese.",
+    "4922. Luka Modric was the mentor of Paul Thomas Anderson.",
+    "130. The mentor of Taylor Swift is Steven Spielberg."
+   ],
+   "own_answer": null,
+   "ms": 142.3
+  },
+  "fresh4_mh|96": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4900. The mayor of Stockholm is Liam Gallagher.",
+    "5404. Manchester City is a member of the Eredivisie.",
+    "4531. The mayor of Mexico City is Walt Disney.",
+    "1528. The mayor of Sydney is Howard Shore.",
+    "2734. Pep Guardiola composed the music for Get Out.",
+    "4805. The mayor of Jakarta is Liam Gallagher.",
+    "5107. The mayor of Shanghai is Arsene Wenger.",
+    "5405. Warsaw is where C. S. Lewis was born.",
+    "5403. The original language of Dubliners is Amharic.",
+    "5406. Lenovo is a retail company."
+   ],
+   "own_answer": "Stockholm",
+   "ms": 82.8
+  },
+  "fresh4_mh|97": {
+   "status": "ABSTAINED",
+   "memories": [
+    "567. The mayor of Lahore is Victor Hugo.",
+    "1103. The birthplace of Victor Hugo is Istanbul.",
+    "854. Victor Hugo works as an entrepreneur.",
+    "1075. Victor Hugo is the CEO of Gucci.",
+    "4531. The mayor of Mexico City is Walt Disney.",
+    "4812. Victor Hugo resides in Kathmandu.",
+    "3163. Victor Hugo holds citizenship of India.",
+    "4954. Victor Hugo plays for FC Porto.",
+    "2607. The mayor of Hamburg is Jensen Huang.",
+    "1981. The mayor of Rotterdam is Margaret Atwood."
+   ],
+   "own_answer": null,
+   "ms": 139.6
+  },
+  "fresh4_mh|98": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3065. Cormac McCarthy founded Baidu.",
+    "2210. The chief executive of Baidu is Norman Foster.",
+    "278. The founder of SAP is Akio Morita.",
+    "2144. The founder of PepsiCo is Jensen Huang.",
+    "1480. The founder of Nikon is Arundhati Roy.",
+    "1866. Rafael Nadal is employed by Baidu.",
+    "502. Baidu is owned by Nintendo.",
+    "2211. The Flatiron Building was designed by the architect Viola Davis.",
+    "2209. The Villa Savoye stands in Naples.",
+    "2212. The employer of Arundhati Roy is Reliance Industries."
+   ],
+   "own_answer": "Cormac McCarthy",
+   "ms": 93.7
+  },
+  "fresh4_mh|99": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1816. The director of Metropolis is Shakira.",
+    "3927. The score of Metropolis was composed by Mick Jagger.",
+    "4585. The original language of Metropolis is Japanese.",
+    "778. By profession, Nicolaus Copernicus is a composer.",
+    "2110. Federico Fellini works as a composer.",
+    "3700. Metropolis was produced by Gallimard.",
+    "3473. The birthplace of Roger Federer is Belgrade.",
+    "1715. The birthplace of Paul Simonon is Bogota.",
+    "1103. The birthplace of Victor Hugo is Istanbul.",
+    "5662. The birthplace of Adele is Milan."
+   ],
+   "own_answer": null,
+   "ms": 133.6
+  }
+ }
+}

@@ -124,3 +124,15 @@ hits out, and recall.supersede is applied again after the second pass (it could 
 Dev, gpt-4o-mini, accuracy %, hop off -> on: multi-hop MAB 6k/32k/64k 36/18/14 -> 58/39/44, fresh set 1 28 -> 62,
 set 2 12 -> 36, set 3 10 -> 52; single-hop 98/88/97 -> 98/91/96, 87 -> 85, 77 -> 77, 79 -> 77. Recall median about
 85 ms -> 250-320 ms. Set 4 is run with exactly this code.
+
+### Amendment 5, final design and test setup (2026-12-05, before the set 4 run)
+
+LoCoMo safety check (dev, retrieval, no LLM): the hop as in the dev results above, always on, lowered recall@10
+(multi-hop 0.476 -> 0.455, temporal 0.896 -> 0.845, single-hop 0.892 -> 0.866), so one rule was added on dev: hop hits
+must have the name as their subject (the line starts with it, or with "The <role> of <name>"); chat lines start
+"[date] Speaker:", so the hop stays quiet in conversations (`recall.multi_hop.subject_only`). With it, LoCoMo dev is
+identical to the hop off in every category and in declines, and the dev gains hold (top-10 proxy, multi-hop:
+MAB 51/22/15 -> 71/53/46, sets 1-3 15/4/4 -> 33/24/32 of 50). **Answer model for the set 4 test: Gemini
+(gemini-3.5-flash-lite, free tier, temperature 0), not gpt-4o-mini: the owner asked not to use the OpenAI key on
+5 Dec.** Both arms use the same model, so the on/off comparison holds; the numbers are not comparable with the
+gpt-4o-mini runs. The no-LLM top-10 proxy is reported as well.
