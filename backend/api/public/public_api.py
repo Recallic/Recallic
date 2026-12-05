@@ -99,7 +99,9 @@ def store_memory(request: StoreRequest, auth=Depends(verify_api_key)):
     memory_type = "shared" if access.scoped(auth) else request.memory_type
     if request.timestamp is not None and request.timestamp > time.time() + 86400:
         raise HTTPException(status_code=422, detail="timestamp is more than a day in the future")
-    result = get_memory_manager().store(user_id, request.content, agent_id=request.agent_id,
+    # per-space keys: the writer is the key's own principal, never a name the caller chooses
+    writer = auth["user_id"] if access.scoped(auth) else request.agent_id
+    result = get_memory_manager().store(user_id, request.content, agent_id=writer,
                                         memory_type=memory_type, client_metadata=request.metadata,
                                         timestamp=request.timestamp)
     return envelope({k: result.get(k) for k in
@@ -142,7 +144,8 @@ def store_memories(request: StoreBatchRequest, auth=Depends(verify_api_key)):
         if access.scoped(auth):  # per-space access: see store_memory
             for it in items:
                 it["memory_type"] = "shared"
-        results = get_memory_manager().store_many(user_id, items, agent_id=request.agent_id,
+        results = get_memory_manager().store_many(user_id, items,
+                                                  agent_id=auth["user_id"] if access.scoped(auth) else request.agent_id,
                                                   memory_type="shared" if access.scoped(auth) else request.memory_type)
     keys = ("status", "memory_id", "importance", "schemas", "promoted", "indexed", "conflicts")
     return envelope({"stored": sum(r["status"] == "stored" for r in results),
