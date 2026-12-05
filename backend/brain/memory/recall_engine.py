@@ -13,6 +13,7 @@ Recall pipeline (no LLM):
   5. abstention: if the best candidate's relevance is below the learned
      threshold, return nothing rather than a guess
 """
+import contextvars
 import json
 import re
 import sqlite3
@@ -37,6 +38,16 @@ from ..features import trust
 from ..features.supersede import superseded
 from ..features import dates as date_resolution
 from .updates import _norm_answer, about_the_user, asks_about_now, ended_values, matches_purpose, promote_updates, purpose_stems, resolve_answer_conflicts, someone_elses, states_a_change, states_change, user_perspective, without_other_people
+
+# Recall across several memory partitions (Recallic Spaces: every space a key may read). Set for one recall by
+# multi_stage_recall(partitions=...); None = the one partition `user_id`, as always. Candidates are gathered from
+# every partition and ranked together once; everything after candidate generation is unchanged.
+_PARTITIONS = contextvars.ContextVar("recall_partitions", default=None)
+
+
+def _parts(user_id):
+    return _PARTITIONS.get() or [user_id]
+
 
 _INTERNAL_KEYS = ("_query_slot", "_slot_id", "_slot_value", "features", "semantic_score", "bm25_score",
                   "symbolic_match", "pool", "_answer_ok", "_counts")
@@ -116,7 +127,7 @@ class RecallEngine:
         q_norm = re.sub(r"[^a-z0-9]+", "", query.lower())
         rewritten = query
         pool = int(settings.get("recall.candidate_pool", 200))
-        for m in self.episodic.search(user_id, query, agent_id=agent_id, limit=pool):
+        for m in (m for part in _parts(user_id) for m in self.episodic.search(part, query, agent_id=agent_id, limit=pool)):
             for s in memory_slots(m):
                 if s.get("relation") != "alias_of":
                     continue
@@ -137,11 +148,13 @@ class RecallEngine:
 
     def _generate_candidates(self, user_id, query, agent_id, q_vec):
         pool = int(settings.get("recall.candidate_pool", 200))
-        lexical = self.episodic.search(user_id, query, agent_id=agent_id, limit=pool)
-        candidates = {c["id"]: c for c in lexical}
-        vector_hits = self.semantic.search(user_id, query, top_k=pool, vector=q_vec) if q_vec is not None else []
-        missing = [mid for mid, _ in vector_hits if mid not in candidates]
-        fetched = self.episodic.get_many(user_id, missing, agent_id=agent_id)  # one batched query
+        candidates, vector_hits, fetched = {}, [], {}
+        for part in _parts(user_id):  # one partition, or every space the key may read
+            candidates.update({c["id"]: c for c in self.episodic.search(part, query, agent_id=agent_id, limit=pool)})
+            hits = self.semantic.search(part, query, top_k=pool, vector=q_vec) if q_vec is not None else []
+            vector_hits += hits
+            missing = [mid for mid, _ in hits if mid not in candidates]
+            fetched.update(self.episodic.get_many(part, missing, agent_id=agent_id))  # one batched query per partition
         for mid, score in vector_hits:
             if mid in candidates:
                 candidates[mid]["semantic_score"] = score
@@ -262,7 +275,10 @@ class RecallEngine:
         texts = [self._with_dates(m) for m in pool]
         scores = model.scores(query, texts)
         if cfg["context"] and user_id is not None:
-            before = self.episodic.previous_of(user_id, [m["id"] for m in pool], agent_id, cfg["context_gap_minutes"] * 60.0)
+            before = {}
+            for part in {m.get("user_id") or user_id for m in pool}:  # each memory's own partition
+                before.update(self.episodic.previous_of(part, [m["id"] for m in pool if (m.get("user_id") or user_id) == part],
+                                                        agent_id, cfg["context_gap_minutes"] * 60.0))
             short = cfg["context_max_words"]  # only short replies need the message before them (None: all)
             idx = [i for i, m in enumerate(pool) if m["id"] in before
                    and (short is None or len((m.get("content") or "").split()) <= short)]
@@ -288,7 +304,7 @@ class RecallEngine:
         nb, na = int(cfg.get("before", 1)), int(cfg.get("after", 1))
         gap = float(cfg.get("max_gap_minutes", 60)) * 60.0
         for m in memories:
-            rows = self.episodic.neighbours(user_id, m["id"], agent_id, max(nb, na), gap)
+            rows = self.episodic.neighbours(m.get("user_id") or user_id, m["id"], agent_id, max(nb, na), gap)
             at = lambda r: (float(r.get("timestamp") or 0.0), int(r["id"]))  # noqa: E731
             before = sorted((r for r in rows if at(r) < at(m)), key=at)
             after = sorted((r for r in rows if at(r) > at(m)), key=at)
@@ -364,7 +380,7 @@ class RecallEngine:
         near = []
         window = int(cfg.get("neighbours", 2))
         if window > 0:
-            rows = self.episodic.neighbours(user_id, by_rank[0]["id"], agent_id, window,
+            rows = self.episodic.neighbours(by_rank[0].get("user_id") or user_id, by_rank[0]["id"], agent_id, window,
                                             float(cfg.get("max_gap_minutes", 60)) * 60.0)
             fresh = [r for r in rows if r["id"] not in seen_ids]  # not a candidate of the first search: score it now
             if fresh:
@@ -393,11 +409,17 @@ class RecallEngine:
 
     # ------------------------------------------------------------------
     def multi_stage_recall(self, user_id, query, agent_id="default_agent", top_k=5, return_candidates=False, deep=None,
-                           keep_on_decline=None, mode=None, adaptive=None):
+                           keep_on_decline=None, mode=None, adaptive=None, partitions=None):
         """
         mode: "cautious" | "cautious_lite" | "balanced" | "helpful" for this recall (features/modes.py); None = config recall.mode.
         adaptive: True / False for this recall; None = config recall.adaptive.enabled (see adaptive_config).
+        partitions: search these memory partitions together (Recallic Spaces: every space the key may read); the
+        first is the recall's own (its logs and feedback). None = `user_id` alone.
         """
+        parts = list(dict.fromkeys(partitions or []))
+        if parts:
+            user_id = parts[0]
+        part_token = _PARTITIONS.set(parts if len(parts) > 1 else None)
         token = modes.use(mode)
         try:
             cfg = self.adaptive_config()
@@ -413,6 +435,7 @@ class RecallEngine:
                 out = self._adaptive_recall(user_id, query, agent_id, top_k, return_candidates, keep_on_decline, cfg)
         finally:
             modes.reset(token)
+            _PARTITIONS.reset(part_token)
         return out
 
     @staticmethod
@@ -544,8 +567,9 @@ class RecallEngine:
                     # finds it; keep the lines about it, then score only those against the question's own vector
                     # (no new embedding, no vector search). In chats nothing passes the filter, so this costs one
                     # keyword search per name.
-                    cands = [h for h in self.episodic.search(user_id, term, agent_id=agent_id,
-                                                             limit=int(settings.get("recall.candidate_pool", 200)))
+                    cands = [h for part in _parts(user_id)
+                             for h in self.episodic.search(part, term, agent_id=agent_id,
+                                                           limit=int(settings.get("recall.candidate_pool", 200)))
                              if h["id"] not in seen and is_about(h)]
                     if not cands:
                         continue
@@ -635,7 +659,7 @@ class RecallEngine:
         t0 = time.time()
 
         asked = query
-        query = user_perspective(query, self._NOT_PEOPLE, lambda name: self.episodic.has_speaker(user_id, name))
+        query = user_perspective(query, self._NOT_PEOPLE, lambda name: any(self.episodic.has_speaker(part, name) for part in _parts(user_id)))
         # "does she work" -> "do I work" (recall.user_perspective)
         effective_query, alias_sources = self._resolve_aliases(user_id, query, agent_id)
         aliases = [effective_query] if effective_query != asked else []

@@ -16,6 +16,9 @@ A provider implements:
         the one partition this request reads or writes; raise HTTPException(403) to refuse
     readable(principal, requested_user_id=None) -> list[str]
         every partition this request may search (the first is its own); used by recall across spaces
+    scoped(principal) -> bool             (optional)
+        True when access is decided per partition (space) for this principal: Recallic's older per-agent
+        private/shared flag then does not apply inside a partition, and recall searches every readable partition
     authenticate(key) -> dict | None      (optional)
         a principal for a key Recallic's own key file does not know (the provider's own keys); the dict needs
         `user_id` (used for rate limits and logs) and may carry anything the provider's other methods read
@@ -66,3 +69,9 @@ def provider():
                 raise RuntimeError(f"access.provider {spec!r} has no partition() and readable()")
         _cache.update(spec=spec, provider=obj)
         return obj
+
+
+def scoped(principal):
+    """Whether the provider decides this principal's access per partition (space); False for Recallic's own keys."""
+    fn = getattr(provider(), "scoped", None)
+    return bool(fn(principal)) if callable(fn) else False

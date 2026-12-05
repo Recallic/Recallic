@@ -90,3 +90,19 @@ def test_provider_keys_are_accepted_and_unknown_keys_still_refused(client, api_k
                     headers=api_keys["alice"])
     assert any("two approvals" in m["content"] for m in r.json()["data"]["memories"])  # same space via TeamSpace
     assert client.post("/memory/recall", json={"query": "x"}, headers={"X-API-Key": "rs_wrong"}).status_code == 403
+
+
+def test_recall_across_partitions_ranks_them_together(client, api_keys):
+    from backend.api.deps import get_memory_manager
+    mm = get_memory_manager()
+    mm.store("space_a", "The checkout page uses the Stripe payment element.")
+    mm.store("space_b", "The payments API retries a failed charge twice.")
+    mm.store("space_c", "The payments API is secret and must never be seen.")
+    out = mm.retrieve("space_a", "How do payments work on checkout and in the API?", limit=10, keep_on_decline=True,
+                      partitions=["space_a", "space_b"])
+    texts = {m["content"]: m.get("user_id") for m in out["memories"]}
+    assert texts.get("The checkout page uses the Stripe payment element.") == "space_a"
+    assert texts.get("The payments API retries a failed charge twice.") == "space_b"
+    assert "The payments API is secret and must never be seen." not in texts  # space_c was not asked for
+    alone = mm.retrieve("space_a", "How does the payments API retry?", limit=10, keep_on_decline=True)
+    assert all(m.get("user_id") == "space_a" for m in alone["memories"])  # no partitions: one partition, as before

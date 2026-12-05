@@ -12,7 +12,7 @@ from typing import Annotated, List, Literal, Optional, Union
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import AfterValidator, BaseModel, Field
 
-from backend import settings
+from backend import access, settings
 from backend.api.deps import get_memory_manager
 from backend.api.middleware.auth import (ID_PATTERN, acting_user, one_import_at_a_time, rate_limit_reads,
                                          rate_limit_writes, verify_api_key)
@@ -45,6 +45,8 @@ def envelope(data):
 class StoreRequest(BaseModel):
     content: str = Field(min_length=1, max_length=20000)
     user_id: UserId = None
+    # Recallic Spaces: the space to write to (an access provider decides whether this key may)
+    space: UserId = None
     agent_id: AgentId = "default_agent"
     memory_type: Literal["private", "shared"] = "private"
     metadata: Metadata = None
@@ -60,6 +62,8 @@ class StoreRequest(BaseModel):
 class RecallRequest(BaseModel):
     query: str = Field(min_length=1, max_length=2000)
     user_id: UserId = None
+    # Recallic Spaces: search only these spaces (default: every space the key may read)
+    spaces: Optional[List[Annotated[str, Field(max_length=128, pattern=ID_PATTERN)]]] = Field(default=None, max_length=50)
     agent_id: AgentId = "default_agent"
     limit: int = Field(default=10, ge=1, le=100)
     # Deep recall: re-read the candidates with the re-ranker (recall.rerank). Better when the answer is
@@ -89,12 +93,14 @@ class FeedbackRequest(BaseModel):
 
 @router.post("/store")
 def store_memory(request: StoreRequest, auth=Depends(verify_api_key)):
-    user_id = acting_user(auth, request.user_id, write=True)
+    user_id = acting_user(auth, request.space or request.user_id, write=True)
     rate_limit_writes(user_id)
+    # inside a space, access is per space: the per-agent private flag would hide a teammate's memory
+    memory_type = "shared" if access.scoped(auth) else request.memory_type
     if request.timestamp is not None and request.timestamp > time.time() + 86400:
         raise HTTPException(status_code=422, detail="timestamp is more than a day in the future")
     result = get_memory_manager().store(user_id, request.content, agent_id=request.agent_id,
-                                        memory_type=request.memory_type, client_metadata=request.metadata,
+                                        memory_type=memory_type, client_metadata=request.metadata,
                                         timestamp=request.timestamp)
     return envelope({k: result.get(k) for k in
                      ("status", "memory_id", "importance", "schemas", "promoted", "indexed", "conflicts", "total_ms", "processing_log")})
@@ -110,6 +116,7 @@ class BatchItem(BaseModel):
 class StoreBatchRequest(BaseModel):
     items: List[BatchItem] = Field(min_length=1)
     user_id: UserId = None
+    space: UserId = None
     agent_id: AgentId = "default_agent"
     memory_type: Literal["private", "shared"] = "private"
 
@@ -121,7 +128,7 @@ def store_memories(request: StoreBatchRequest, auth=Depends(verify_api_key)):
     Same pipeline and result as storing them one by one in time order, with one embedding call per batch.
     `results` follow the order of `items`.
     """
-    user_id = acting_user(auth, request.user_id, write=True)
+    user_id = acting_user(auth, request.space or request.user_id, write=True)
     cap = int(settings.get("api.max_batch_items", 100))
     if len(request.items) > cap:
         raise HTTPException(status_code=413, detail=f"{len(request.items)} items in one batch; at most {cap} (split it up)")
@@ -131,8 +138,12 @@ def store_memories(request: StoreBatchRequest, auth=Depends(verify_api_key)):
         if it.timestamp is not None and it.timestamp > future:
             raise HTTPException(status_code=422, detail=f"items[{i}].timestamp is more than a day in the future")
     with one_import_at_a_time(user_id):  # one bulk store per user at a time, so batches can't bypass the write limit
-        results = get_memory_manager().store_many(user_id, [it.model_dump() for it in request.items],
-                                                  agent_id=request.agent_id, memory_type=request.memory_type)
+        items = [it.model_dump() for it in request.items]
+        if access.scoped(auth):  # per-space access: see store_memory
+            for it in items:
+                it["memory_type"] = "shared"
+        results = get_memory_manager().store_many(user_id, items, agent_id=request.agent_id,
+                                                  memory_type="shared" if access.scoped(auth) else request.memory_type)
     keys = ("status", "memory_id", "importance", "schemas", "promoted", "indexed", "conflicts")
     return envelope({"stored": sum(r["status"] == "stored" for r in results),
                      "skipped_duplicates": sum(r["status"] != "stored" for r in results),
@@ -141,6 +152,19 @@ def store_memories(request: StoreBatchRequest, auth=Depends(verify_api_key)):
 
 @router.post("/recall")
 def recall_memory(request: RecallRequest, auth=Depends(verify_api_key)):
+    if access.scoped(auth):
+        # Recallic Spaces: every space the key may read (or the ones it names), searched together and ranked once
+        requested = request.spaces or ([request.user_id] if request.user_id else None)
+        parts = access.provider().readable(auth, requested)
+        if not parts:
+            raise HTTPException(status_code=403, detail="this key has not been granted any space yet")
+        rate_limit_reads(auth["user_id"], deep=bool(request.deep))
+        out = get_memory_manager().retrieve(parts[0], request.query, agent_id=None, limit=request.limit,
+                                            deep=request.deep, keep_on_decline=request.keep_on_decline,
+                                            mode=request.mode, partitions=parts)
+        for m in out.get("memories", []):
+            m["space"] = m.get("user_id")
+        return envelope(out)
     user_id = acting_user(auth, request.user_id)
     rate_limit_reads(user_id, deep=bool(request.deep))
     return envelope(get_memory_manager().retrieve(user_id, request.query, agent_id=request.agent_id, limit=request.limit,
