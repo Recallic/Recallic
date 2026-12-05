@@ -1,0 +1,75 @@
+import pytest
+from fastapi import HTTPException
+
+from backend import access
+from backend.api.middleware.auth import acting_user
+
+USER = {"user_id": "alice", "role": "user"}
+SERVICE = {"user_id": "svc", "role": "service"}
+
+
+@pytest.fixture(autouse=True)
+def fresh_provider():
+    access._cache.update(spec=None, provider=None)
+    yield
+    access._cache.update(spec=None, provider=None)
+
+
+def test_default_provider_is_todays_rule():
+    assert acting_user(USER) == "alice"
+    assert acting_user(USER, "alice", write=True) == "alice"
+    with pytest.raises(HTTPException) as e:
+        acting_user(USER, "bob")
+    assert e.value.status_code == 403
+    assert acting_user(SERVICE, "bob", write=True) == "bob"
+    assert access.provider().readable(USER) == ["alice"]
+
+
+class TeamSpace:
+    """A stand-in for Recallic Spaces: everyone in the 'team' role shares one partition; writes are logged."""
+    writes = []
+
+    def partition(self, principal, requested_user_id=None, write=False):
+        if write:
+            TeamSpace.writes.append(principal["user_id"])
+        if principal.get("role") == "guest" and write:
+            raise HTTPException(status_code=403, detail="guests read only")
+        return "sp_team"
+
+    def readable(self, principal, requested_user_id=None):
+        return ["sp_team"]
+
+
+def test_configured_provider_is_loaded_and_decides(monkeypatch):
+    from backend import settings
+    real_get = settings.get
+    monkeypatch.setattr(settings, "get", lambda key, default=None: {"provider": "tests.test_access:TeamSpace"}
+                        if key == "access" else real_get(key, default))
+    loaded = access.provider()  # imported by module path, so it may be a second copy of this test module's class
+    assert type(loaded).__name__ == "TeamSpace"
+    type(loaded).writes.clear()
+    assert acting_user(USER, write=True) == "sp_team"
+    assert acting_user({"user_id": "bob", "role": "user"}) == "sp_team"
+    assert type(loaded).writes == ["alice"]  # only the write asked with write=True
+    with pytest.raises(HTTPException):
+        acting_user({"user_id": "g1", "role": "guest"}, write=True)
+
+
+def test_bad_provider_setting_fails_loudly(monkeypatch):
+    from backend import settings
+    real_get = settings.get
+    monkeypatch.setattr(settings, "get", lambda key, default=None: {"provider": "no_colon_here"}
+                        if key == "access" else real_get(key, default))
+    with pytest.raises(RuntimeError):
+        access.provider()
+
+
+def test_two_users_share_a_space_through_the_api(client, api_keys, monkeypatch):
+    monkeypatch.setattr(access, "provider", lambda: TeamSpace())
+    r = client.post("/memory/store", json={"content": "The team chose PostgreSQL for orders."},
+                    headers=api_keys["alice"])
+    assert r.status_code == 200
+    r = client.post("/memory/recall", json={"query": "Which database did the team choose for orders?",
+                                            "keep_on_decline": True}, headers=api_keys["bob"])
+    assert r.status_code == 200
+    assert any("PostgreSQL" in m["content"] for m in r.json()["data"]["memories"])

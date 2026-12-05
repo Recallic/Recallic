@@ -1,0 +1,65 @@
+"""
+Access hook: which memory partition a request may read and write.
+
+Every memory store (SQLite rows, the vector index, facts, recall logs) is partitioned by one id, today the user id.
+The API never picks that id itself: it asks the access provider (via middleware/auth.py `acting_user`).
+
+The default provider is Recallic's own rule: a key acts as its own user; a service or admin key may name another
+user. Another provider (Recallic Spaces: orgs, spaces, groups, grants) plugs in with the setting
+
+    access:
+      provider: "recallic_spaces.access:provider"     # "module:attribute"; a class or factory is called once
+
+A provider implements:
+
+    partition(principal, requested_user_id=None, write=False) -> str
+        the one partition this request reads or writes; raise HTTPException(403) to refuse
+    readable(principal, requested_user_id=None) -> list[str]
+        every partition this request may search (the first is its own); used by recall across spaces
+
+`principal` is the verified key record from middleware/auth.py (`user_id`, `role`, ...).
+"""
+import importlib
+import threading
+
+from fastapi import HTTPException
+
+from backend import settings
+
+_lock = threading.Lock()
+_cache = {"spec": None, "provider": None}
+
+
+class DefaultAccess:
+    """Today's rule: a key acts as its own user; service and admin keys may act for any user they name."""
+
+    def partition(self, principal, requested_user_id=None, write=False):
+        if requested_user_id and requested_user_id != principal["user_id"]:
+            if principal.get("role") not in ("service", "admin"):
+                raise HTTPException(status_code=403, detail="This key may only access its own user")
+            return requested_user_id
+        return principal["user_id"]
+
+    def readable(self, principal, requested_user_id=None):
+        return [self.partition(principal, requested_user_id)]
+
+
+def provider():
+    """The configured access provider (setting access.provider), loaded once per value; DefaultAccess if unset."""
+    spec = (settings.get("access", {}) or {}).get("provider") or None
+    with _lock:
+        if _cache["provider"] is not None and _cache["spec"] == spec:
+            return _cache["provider"]
+        if not spec:
+            obj = DefaultAccess()
+        else:
+            module, _, attr = str(spec).partition(":")
+            if not module or not attr:
+                raise RuntimeError(f"access.provider must be 'module:attribute', got {spec!r}")
+            obj = getattr(importlib.import_module(module), attr)
+            if isinstance(obj, type) or (callable(obj) and not all(hasattr(obj, m) for m in ("partition", "readable"))):
+                obj = obj()  # a class or factory
+            if not all(callable(getattr(obj, m, None)) for m in ("partition", "readable")):
+                raise RuntimeError(f"access.provider {spec!r} has no partition() and readable()")
+        _cache.update(spec=spec, provider=obj)
+        return obj

@@ -89,7 +89,7 @@ class FeedbackRequest(BaseModel):
 
 @router.post("/store")
 def store_memory(request: StoreRequest, auth=Depends(verify_api_key)):
-    user_id = acting_user(auth, request.user_id)
+    user_id = acting_user(auth, request.user_id, write=True)
     rate_limit_writes(user_id)
     if request.timestamp is not None and request.timestamp > time.time() + 86400:
         raise HTTPException(status_code=422, detail="timestamp is more than a day in the future")
@@ -121,7 +121,7 @@ def store_memories(request: StoreBatchRequest, auth=Depends(verify_api_key)):
     Same pipeline and result as storing them one by one in time order, with one embedding call per batch.
     `results` follow the order of `items`.
     """
-    user_id = acting_user(auth, request.user_id)
+    user_id = acting_user(auth, request.user_id, write=True)
     cap = int(settings.get("api.max_batch_items", 100))
     if len(request.items) > cap:
         raise HTTPException(status_code=413, detail=f"{len(request.items)} items in one batch; at most {cap} (split it up)")
@@ -162,7 +162,7 @@ def recall_feedback(request: FeedbackRequest, auth=Depends(verify_api_key)):
     Marks which memories of a recall were useful: labels ranker training data (fit_ranker --from-db)
     and remembers the confirmed answer for similar future questions (recall.distillation).
     """
-    user_id = acting_user(auth, request.user_id)
+    user_id = acting_user(auth, request.user_id, write=True)
     n = get_memory_manager().recall_engine.confirm(request.recall_id, user_id, request.relevant_memory_ids)
     if n == 0:
         raise HTTPException(status_code=404, detail="Unknown recall_id for this user")
@@ -191,7 +191,7 @@ def import_memories(request: ImportRequest, auth=Depends(verify_api_key)):
     goes through the normal store pipeline with its original timestamp; duplicates are skipped.
     """
     from backend.tools.portable import import_items, parse
-    user_id = acting_user(auth, request.user_id)
+    user_id = acting_user(auth, request.user_id, write=True)
     rate_limit_writes(user_id)
     try:
         items = parse(request.data, request.format)
@@ -206,7 +206,7 @@ def import_memories(request: ImportRequest, auth=Depends(verify_api_key)):
 
 @router.delete("/{memory_id}")
 def delete_memory(memory_id: int, user_id: Optional[str] = None, auth=Depends(verify_api_key)):
-    uid = acting_user(auth, user_id)
+    uid = acting_user(auth, user_id, write=True)
     receipt = get_memory_manager().delete(uid, memory_id)
     if receipt is None:
         raise HTTPException(status_code=404, detail="Memory not found")
@@ -227,7 +227,7 @@ def edit_memory(memory_id: int, request: EditRequest, auth=Depends(verify_api_ke
     Replaces a memory's text. It is re-processed like a new store (facts, topics, embedding) with its original
     time, and the old version is deleted with a receipt (reason "edited"). The memory gets a new `memory_id`.
     """
-    uid = acting_user(auth, request.user_id)
+    uid = acting_user(auth, request.user_id, write=True)
     rate_limit_writes(uid)
     if request.timestamp is not None and request.timestamp > time.time() + 86400:
         raise HTTPException(status_code=422, detail="timestamp is more than a day in the future")

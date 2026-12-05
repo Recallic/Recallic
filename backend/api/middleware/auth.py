@@ -49,14 +49,15 @@ def check_id(value, what="user_id"):
     return value
 
 
-def acting_user(principal, requested_user_id=None):
+def acting_user(principal, requested_user_id=None, write=False):
+    """The memory partition this request reads (or, with write=True, writes): decided by the access provider
+    (backend/access.py; default: a key acts as its own user, service/admin keys may name another)."""
     if requested_user_id:
         check_id(requested_user_id)
-    if requested_user_id and requested_user_id != principal["user_id"]:
-        if principal.get("role") not in ("service", "admin"):
-            raise HTTPException(status_code=403, detail="This key may only access its own user")
-        return requested_user_id
-    return principal["user_id"]
+    from backend.access import provider
+    partition = provider().partition(principal, requested_user_id, write=write)
+    check_id(partition)
+    return partition
 
 
 async def require_admin(principal=Depends(verify_api_key)):

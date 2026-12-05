@@ -36,7 +36,7 @@ class AgentRecallRequest(BaseModel):
 
 @router.post("/store")
 def store_agent_memory(request: AgentStoreRequest, auth=Depends(verify_api_key)):
-    user_id = acting_user(auth, request.user_id)
+    user_id = acting_user(auth, request.user_id, write=True)
     rate_limit_writes(user_id)
     result = get_memory_manager().store(user_id, request.content, agent_id=request.agent_id,
                                         memory_type=request.memory_type, client_metadata=request.metadata)

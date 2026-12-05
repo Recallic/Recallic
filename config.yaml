@@ -491,6 +491,13 @@ facts:
     path: models/fact_extractor
 
 # ============================================================================
+# Access hook (backend/access.py): which memory partition each request reads and writes. Unset = Recallic's own rule
+# (a key acts as its own user; service and admin keys may name another). Recallic Spaces plugs in here.
+# ============================================================================
+access:
+  provider: null
+
+# ============================================================================
 # HTTP API
 # ============================================================================
 api:

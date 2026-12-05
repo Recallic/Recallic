@@ -77,3 +77,4 @@ submissions/
 
 # local Mem0 / Qdrant stores from comparison runs (data, not results)
 eval/results/mem0_comparison/*/mem0_store/
+.claude/settings.local.json
