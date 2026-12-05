@@ -73,3 +73,20 @@ def test_two_users_share_a_space_through_the_api(client, api_keys, monkeypatch):
                                             "keep_on_decline": True}, headers=api_keys["bob"])
     assert r.status_code == 200
     assert any("PostgreSQL" in m["content"] for m in r.json()["data"]["memories"])
+
+
+class KeyedSpace(TeamSpace):
+    """A provider with its own keys, as Recallic Spaces has."""
+
+    def authenticate(self, key):
+        return {"user_id": "pr_agent1", "role": "spaces"} if key == "rs_test-key" else None
+
+
+def test_provider_keys_are_accepted_and_unknown_keys_still_refused(client, api_keys, monkeypatch):
+    monkeypatch.setattr(access, "provider", lambda: KeyedSpace())
+    h = {"X-API-Key": "rs_test-key"}
+    assert client.post("/memory/store", json={"content": "Deploys need two approvals."}, headers=h).status_code == 200
+    r = client.post("/memory/recall", json={"query": "How many approvals do deploys need?", "keep_on_decline": True},
+                    headers=api_keys["alice"])
+    assert any("two approvals" in m["content"] for m in r.json()["data"]["memories"])  # same space via TeamSpace
+    assert client.post("/memory/recall", json={"query": "x"}, headers={"X-API-Key": "rs_wrong"}).status_code == 403

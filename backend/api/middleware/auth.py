@@ -34,6 +34,11 @@ async def verify_api_key(key: str | None = Depends(api_key_header)):
         raise HTTPException(status_code=401, detail="API key missing (X-API-Key header)")
     principal = keys.lookup(key)
     if principal is None:
+        # an access provider (backend/access.py) may issue its own keys, e.g. Recallic Spaces' rs_ keys
+        from backend.access import provider
+        authenticate = getattr(provider(), "authenticate", None)
+        principal = authenticate(key) if callable(authenticate) else None
+    if principal is None:
         raise HTTPException(status_code=403, detail="Invalid API key")
     return principal
 

@@ -16,6 +16,9 @@ A provider implements:
         the one partition this request reads or writes; raise HTTPException(403) to refuse
     readable(principal, requested_user_id=None) -> list[str]
         every partition this request may search (the first is its own); used by recall across spaces
+    authenticate(key) -> dict | None      (optional)
+        a principal for a key Recallic's own key file does not know (the provider's own keys); the dict needs
+        `user_id` (used for rate limits and logs) and may carry anything the provider's other methods read
 
 `principal` is the verified key record from middleware/auth.py (`user_id`, `role`, ...).
 """
