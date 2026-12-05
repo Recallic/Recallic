@@ -6,6 +6,7 @@ status: draft
 
 # Agent memory without an LLM: how it beat Mem0 and Zep on facts that change
 
+<!-- ✍️ YOUR WORDS: rewrite this part in your own voice (why you built Recallic), then delete this line -->
 People change jobs, cities and managers. An agent that remembers them should know that "I joined Zoho last week"
 replaces "I work at Infosys", and it should still answer "Where did I work in 2024?" correctly.
 
@@ -30,7 +31,7 @@ where Recallic lost and what changed.
   instead of handing your model the nearest miss.
 
 Storing a message takes about 10 ms and costs nothing per call. The three models together are about 700 MB and run on a
-CPU.
+CPU. With 100,000 memories stored, recall's median was 179 ms.
 
 ## The test
 
@@ -70,6 +71,7 @@ On the first two sets (95 questions), Zep's Graphiti was clearly best:
 | Mem0 + the AI | 49 | 5 | 41 |
 | Recallic + the AI | 46 | **1** | 48 |
 
+<!-- ✍️ YOUR WORDS: rewrite this part in your own voice (how it felt to lose round one), then delete this line -->
 Recallic gave the fewest wrong answers, but its AI said "I don't know" almost half the time. On questions about facts
 that never changed, it got **0 of 14**.
 
@@ -124,6 +126,55 @@ The cost of storing the same 178 messages:
 | Time to save one message (median) | **0.01 s** | 2.1 s | 7.8 s |
 | Time to recall (median) | **0.03 s** | 0.3 s | 0.3 s |
 
+## A second test: MemoryAgentBench
+
+My own sets could be shaped by what I know Recallic does well, so I also ran a public benchmark:
+[MemoryAgentBench](https://arxiv.org/abs/2507.05257) (ICLR 2026), its FactConsolidation task. It is a long stream of
+numbered facts where later facts overwrite earlier ones, often against the real world ("AppleWorks was developed by
+Boeing"), and the memory has to give the latest value. Single-hop asks one fact; multi-hop chains two or three ("the
+country of the author of X").
+
+**First run, untuned, with the paper's own settings** (gpt-4o-mini, the benchmark's prompt and exact-match scoring;
+the other rows are the paper's Table 3, run by its authors):
+
+| Single-hop, 262k tokens, 100 questions | Right |
+|---|---|
+| **Recallic**, 4096-token chunks (the paper's setting for memory systems) | **50** |
+| Cognee / MemGPT | 28 / 28 |
+| Mem0 | 18 |
+| Zep | 7 |
+| **Recallic**, 512-token chunks (the paper's setting for search baselines) | **59** |
+| HippoRAG-v2 | 54 |
+| BM25 | 48 |
+
+Multi-hop was 4 for Recallic and 2-5 for everyone in the paper.
+
+**Then the fix: "same statement, new value".** Looking at the misses, the right fact was almost always found; the AI
+was also handed the older value and picked it. So at recall time, when two memories say the same thing about the same
+subject with a different value ("The CEO of X is A", later "The CEO of X is B"), only the newer one is shown. No LLM,
+just comparing the statements.
+
+It was built on the benchmark's small dev sets, then tested on three new sets written by separate agents that never
+saw the code, each run once:
+
+| Single-hop, 100 questions each | Rule off | Rule on |
+|---|---|---|
+| New set 1 | 25 | **65** |
+| New set 2 | 32 | **74** |
+| New set 3 | 27 | **83** |
+
+Each set taught me something: set 1 showed the rule was too strict; loosened, it scored 74 on set 2, but there it
+also merged different facts about the same subject. A check on the values fixed that, and set 3 tested it. Each fix
+was tested only on the next, unseen set. In ordinary
+conversations it stays out of the way: over the 1.79 million message pairs of LoCoMo's conversations and my dev sets,
+it fired 0 times.
+
+**Multi-hop, also without an LLM.** After the first search, the names the top results add to the question ("The
+author of X is **Y**") become a second search for facts about Y. On a fourth new set (answers by Gemini this time),
+multi-hop went from **1 to 30** of 100, single-hop stayed at 74, and LoCoMo retrieval was unchanged. A faster version
+(keyword search for the name instead of a second full search) cut the hop's recall from 335 ms to 130 ms on that set,
+with the right answer in the top 10 for 32 chains instead of 36.
+
 ## Where Recallic still loses
 
 - **Mem0 made fewer mistakes** on the final set: 0 wrong answers to Recallic's 2. With 71 questions that difference is
@@ -133,12 +184,17 @@ The cost of storing the same 178 messages:
   top, the AI writes the answer.
 - **Rules miss phrasings.** "Been going to Anytime Fitness since June" (no "I") or "Daniel and I split up" are not read
   as changes yet. They are still stored and found, just not versioned.
+- **Multi-hop is still weak.** 30 of 100 chains is far better than 1, but 70 still fail: in most of them the right
+  answer never reached the top 10 (it did for 36).
+- **The "same statement" rule needs a verb like "is" or "was".** "X plays the position of Y" is not compared yet, and
+  those were most of the remaining misses.
 - **71 questions is one small set.** On a public benchmark of a long conversation between two people (LoCoMo, 190
   questions), Recallic + AI and Mem0 + AI are close: 65 and 60 right per 100, not a significant difference, and Mem0
   declined more of the trick questions.
 
 ## The lesson
 
+<!-- ✍️ YOUR WORDS: rewrite this part in your own voice (what you learned), then delete this line -->
 How memory is shown to the model mattered as much as finding it. On the development sets, the same memories went from
 60 to 102 right answers out of 116, with no new retrieval, only by changing what the AI was handed: memories even when the memory layer was unsure, dates the AI could reason
 about, and one sentence saying a fact holds until something replaces it.
@@ -183,8 +239,12 @@ Every scenario, question, answer and score, plus the protocol written before eac
 
 - Results: `eval/results/mem0_comparison/` (`asof-2026-12-03`, `asof-fresh3-2026-12-03`, `asof-fresh4-2026-12-03`)
 - Protocol: `eval/mem0_comparison/PROTOCOL.md` (amendments 9-11)
+- MemoryAgentBench: `eval/results/memoryagentbench/` (results and the new sets), protocol in
+  `eval/memoryagentbench/PROTOCOL.md` (amendments 1-5)
 - Code: https://github.com/Recallic/Recallic
 - Comparison page: https://www.recallic.com/compare
 
 Recallic's server is source-available under the Functional Source License (free to use and self-host); the SDKs and
 integrations are Apache 2.0.
+
+*Drafted with AI help; the product, experiments and data are mine.*
