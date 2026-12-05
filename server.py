@@ -53,6 +53,10 @@ app.add_middleware(BodySizeLimit)  # api.max_request_bytes / api.max_import_byte
 app.include_router(public_router)
 app.include_router(agents_router)
 app.include_router(internal_router)
+# An access provider (backend/access.py) may serve its own endpoints, e.g. Recallic Spaces' /org admin API
+from backend.access import provider_routers  # noqa: E402
+for _router in provider_routers():
+    app.include_router(_router)
 
 
 @app.get("/")

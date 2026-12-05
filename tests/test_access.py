@@ -106,3 +106,7 @@ def test_recall_across_partitions_ranks_them_together(client, api_keys):
     assert "The payments API is secret and must never be seen." not in texts  # space_c was not asked for
     alone = mm.retrieve("space_a", "How does the payments API retry?", limit=10, keep_on_decline=True)
     assert all(m.get("user_id") == "space_a" for m in alone["memories"])  # no partitions: one partition, as before
+
+
+def test_default_provider_adds_no_routes():
+    assert access.provider_routers() == []

@@ -19,6 +19,8 @@ A provider implements:
     scoped(principal) -> bool             (optional)
         True when access is decided per partition (space) for this principal: Recallic's older per-agent
         private/shared flag then does not apply inside a partition, and recall searches every readable partition
+    routers() -> list[fastapi.APIRouter]  (optional)
+        extra endpoints the server mounts at startup (Recallic Spaces: its /org admin API)
     authenticate(key) -> dict | None      (optional)
         a principal for a key Recallic's own key file does not know (the provider's own keys); the dict needs
         `user_id` (used for rate limits and logs) and may carry anything the provider's other methods read
@@ -75,3 +77,9 @@ def scoped(principal):
     """Whether the provider decides this principal's access per partition (space); False for Recallic's own keys."""
     fn = getattr(provider(), "scoped", None)
     return bool(fn(principal)) if callable(fn) else False
+
+
+def provider_routers():
+    """Endpoints the configured provider adds to the server (mounted once, at startup)."""
+    fn = getattr(provider(), "routers", None)
+    return list(fn()) if callable(fn) else []
