@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-05",
+ "memories": 100000,
+ "spaces": 5,
+ "llm_calls": 0,
+ "store_seconds": {
+  "one_partition": 950.1,
+  "five_partitions": 1006.5
+ },
+ "one_partition_100k": {
+  "recall_ms_p50": 286.9,
+  "recall_ms_p95": 434.6,
+  "planted_found": "10/10"
+ },
+ "five_partitions_together": {
+  "recall_ms_p50": 388.4,
+  "recall_ms_p95": 598.2,
+  "planted_found": "10/10"
+ },
+ "one_partition_20k": {
+  "recall_ms_p50": 146.0,
+  "recall_ms_p95": 191.4,
+  "planted_found": "2/10"
+ },
+ "ratio_p50_b_over_a": 1.35,
+ "passed": true
+}
