@@ -501,7 +501,7 @@ class RecallEngine:
         text = re.sub(r"^\s*the\s+", " ", text, flags=re.I)
         return " ".join(re.findall(r"[a-z]+", text.lower()))
 
-    def _multi_hop(self, user_id, agent_id, query, resolved, top_k):
+    def _multi_hop(self, user_id, agent_id, query, resolved, top_k, q_vec=None):
         """
         recall.multi_hop (LLM-free bridge hop): "Where was the author of X born?" -- the first search finds "The author
         of X is Y" but not "Y was born in Z", which shares no words with the question. The names the top `seeds`
@@ -514,6 +514,7 @@ class RecallEngine:
         if not cfg.get("enabled", False) or slots <= 0 or not resolved:
             return resolved
         keep = top_k - slots
+        subject_only = cfg.get("subject_only", True)
         head, picked = list(resolved[:keep]), []
         seen = {m["id"] for m in head}
         known = {n.lower() for n in self._names(query)}
@@ -532,18 +533,31 @@ class RecallEngine:
             found = []
             for term in terms:
                 q2 = f"{term} {query}"
-                cands = self._generate_candidates(user_id, q2, agent_id, self.semantic.embed(q2))
-                hits = [h for h in self._score(cands, analyze_query(q2), agent_id)
-                        if h["id"] not in seen and term.lower() in (h.get("content") or "").lower()]
                 # facts about the name ("Verdi plays the drums", "The capital of Austria is ...") first; with
                 # subject_only (default) the others are dropped: chat lines start "[date] Speaker:", and pulling in
                 # every line that mentions a name cost LoCoMo recall (eval/results/memoryagentbench/multihop-dev)
                 about_re = re.compile(rf"^(?:the\s+[\w\s'\u2019-]{{1,40}}?\s+of\s+(?:the\s+)?)?{re.escape(term.lower())}\b")
                 is_about = lambda h: bool(about_re.match(  # noqa: E731
                     self._LIST_MARK.sub("", h.get("content") or "").lower().lstrip()))
-                hits.sort(key=lambda h: not is_about(h))
-                if cfg.get("subject_only", True):
-                    hits = [h for h in hits if is_about(h)]
+                if subject_only and cfg.get("fast", True):
+                    # fast path (5 Dec): a fact about the name contains the name, so a keyword search for the name
+                    # finds it; keep the lines about it, then score only those against the question's own vector
+                    # (no new embedding, no vector search). In chats nothing passes the filter, so this costs one
+                    # keyword search per name.
+                    cands = [h for h in self.episodic.search(user_id, term, agent_id=agent_id,
+                                                             limit=int(settings.get("recall.candidate_pool", 200)))
+                             if h["id"] not in seen and is_about(h)]
+                    if not cands:
+                        continue
+                    self._attach_semantic_scores(q_vec, cands)
+                    hits = self._score(cands, analyze_query(q2), agent_id)
+                else:
+                    cands = self._generate_candidates(user_id, q2, agent_id, self.semantic.embed(q2))
+                    hits = [h for h in self._score(cands, analyze_query(q2), agent_id)
+                            if h["id"] not in seen and term.lower() in (h.get("content") or "").lower()]
+                    hits.sort(key=lambda h: not is_about(h))
+                    if subject_only:
+                        hits = [h for h in hits if is_about(h)]
                 # not the same relation again ("X is a subsidiary of Y" -> "Y is a subsidiary of Z"): an AI chains
                 # through it and answers Z to a one-step question
                 rel = self._relation_words(source.get(term, ""))
@@ -701,7 +715,7 @@ class RecallEngine:
             if rerank_first is True or (rerank_first == "chat" and self._chat_memories(resolved[:max(top_k, 10)])):
                 resolved = self._rerank(asked, resolved, 0, user_id, agent_id)
             resolved = self._bridge(asked, resolved, top_k, q_vec, all_scored)
-            resolved = self._multi_hop(user_id, agent_id, effective_query, resolved, top_k)
+            resolved = self._multi_hop(user_id, agent_id, effective_query, resolved, top_k, q_vec)
             final = resolved[:top_k]
             t = checker.threshold()
             if modes.current() == "helpful":

@@ -344,8 +344,9 @@ recall:
   # For multi-hop questions. Off until measured (eval/results/ranking).
   # Multi-hop (recall_engine._multi_hop; LLM-free): names the top results add to the question become a second search;
   # hits whose subject is that name take the last `slots` places. On since 5 Dec 2026: clean fresh set 4 multi-hop
-  # 1 -> 30 of 100, single-hop 74 -> 74 (Gemini); LoCoMo dev unchanged in every category; recall about +24% time on
-  # chats, about 3x on fact lists (eval/results/memoryagentbench/multihop-2026-12-05).
+  # 1 -> 30 of 100, single-hop 74 -> 74 (Gemini); LoCoMo dev unchanged in every category
+  # (eval/results/memoryagentbench/multihop-2026-12-05). With `fast` (5 Dec): recall +5% on chats, ~1.3x on fact
+  # lists, multi-hop top-10 291 vs 295 of 550 (eval/results/memoryagentbench/multihop-fast-2026-12-05).
   multi_hop:
     enabled: true
     seeds: 3
@@ -354,6 +355,7 @@ recall:
     slots: 4
     rounds: 2
     subject_only: true   # only hits whose subject is the name ("Mozart was born in ..."); quiet in chats
+    fast: true           # keyword search for the name + score only lines about it (no extra embedding/vector search)
   bridge:
     enabled: false
     by: entities
