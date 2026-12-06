@@ -272,6 +272,28 @@ To try every endpoint from the browser, open **http://localhost:8000/docs**, cli
 paste your key (no SDK needed).
 All settings live in [`config.yaml`](config.yaml). Secrets come only from the environment.
 
+### Packages
+
+| For | Install | Registry |
+|---|---|---|
+| Python client, `LocalMemory`, MCP server | `pip install recallic` (embedded: `"recallic[local]"`) | [PyPI](https://pypi.org/project/recallic/) |
+| The embedded engine (installed by `recallic[local]`) | `pip install recallic-engine` | [PyPI](https://pypi.org/project/recallic-engine/) |
+| TypeScript client | `npm install recallic` | [npm](https://www.npmjs.com/package/recallic) |
+| LangChain / LangGraph | `pip install langchain-recallic` | [PyPI](https://pypi.org/project/langchain-recallic/) |
+| LlamaIndex | `pip install llama-index-memory-recallic` | [PyPI](https://pypi.org/project/llama-index-memory-recallic/) |
+| Haystack | `pip install recallic-haystack` | [PyPI](https://pypi.org/project/recallic-haystack/) |
+| Google ADK | `pip install recallic-adk` | [PyPI](https://pypi.org/project/recallic-adk/) |
+| CrewAI | `pip install crewai-recallic` | [PyPI](https://pypi.org/project/crewai-recallic/) |
+| Pydantic AI | `pip install recallic-pydantic-ai` | [PyPI](https://pypi.org/project/recallic-pydantic-ai/) |
+| Microsoft Agent Framework | `pip install agent-framework-recallic` | [PyPI](https://pypi.org/project/agent-framework-recallic/) |
+| Langflow | `pip install langflow-recallic` | [PyPI](https://pypi.org/project/langflow-recallic/) |
+| Vercel AI SDK | `npm install recallic-ai-sdk` | [npm](https://www.npmjs.com/package/recallic-ai-sdk) |
+| n8n | Settings → Community nodes → `n8n-nodes-recallic` | [npm](https://www.npmjs.com/package/n8n-nodes-recallic) |
+| Dify | Install from the plugin marketplace | [Dify Marketplace](https://marketplace.dify.ai/plugins/recallic/recallic) |
+| MCP apps (Claude, Cursor, ...) | Server name `com.recallic/recallic` (command `recallic-mcp`, from `pip install recallic`) | [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.recallic/recallic) |
+
+Open WebUI, Flowise, LibreChat and Hermes Agent are set up from their folders in [`integrations/`](integrations).
+
 ## Security model
 
 * API keys are random tokens stored only as SHA-256 hashes, with roles: `user` (acts as itself),
