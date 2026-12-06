@@ -176,6 +176,8 @@ class EpisodicMemory:
         slots = metadata.get("slots") or []
         entity_id = slots[0].get("entity") if slots else None
         relation_type = slots[0].get("relation") if slots else None
+        if event.get("relation_type"):  # a decision keys its row by its subject (features/decisions.py)
+            entity_id, relation_type = event.get("entity_id"), event["relation_type"]
         embedding = event.get("embedding")
         blob = np.asarray(embedding, dtype=np.float32).tobytes() if embedding is not None else None
 
@@ -277,6 +279,31 @@ class EpisodicMemory:
         finally:
             conn.close()
         return list(results.values())
+
+    def by_relation(self, user_ids, relation, entity_id=None, agent_id=None):
+        """
+        ACTIVE memories of one relation (e.g. "decision") in these partitions, oldest first (by time, then id);
+        only those about `entity_id` when given (an index lookup). agent_id applies the visibility rule.
+        """
+        ids = [str(u) for u in (user_ids if isinstance(user_ids, (list, tuple)) else [user_ids])]
+        if not ids:
+            return []
+        ph = ",".join("?" * len(ids))
+        where = f"e.relation_type = ? AND e.status = 'ACTIVE' AND e.user_id IN ({ph})"
+        args = [relation, *ids]
+        if entity_id is not None:
+            where += " AND e.entity_id = ?"
+            args.append(entity_id)
+        if agent_id is not None:
+            where += f" AND {_VISIBLE}"
+            args.append(agent_id)
+        conn = self._connect()
+        try:
+            rows = conn.execute(f"SELECT {_SELECT} FROM episodic_events e WHERE {where} "
+                                f"ORDER BY e.timestamp, e.id", args).fetchall()
+        finally:
+            conn.close()
+        return [self._row(r) for r in rows]
 
     def agents(self, user_id):
         """[{agent_id, memories, shared, last_stored}] for every agent that stored ACTIVE memories for this user."""

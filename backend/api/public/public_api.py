@@ -14,7 +14,7 @@ from pydantic import AfterValidator, BaseModel, Field
 
 from backend import access, audit, settings
 from backend.api.deps import get_memory_manager
-from backend.api.middleware.auth import (ID_PATTERN, acting_user, one_import_at_a_time, rate_limit_reads,
+from backend.api.middleware.auth import (ID_PATTERN, acting_user, check_id, one_import_at_a_time, rate_limit_reads,
                                          rate_limit_writes, verify_api_key)
 from backend.utils.internal_client import engine_get, EngineError
 
@@ -273,6 +273,93 @@ def import_memories(request: ImportRequest, auth=Depends(verify_api_key)):
                            "shared" if access.scoped(auth) else request.memory_type)
         audit.note(count=len(items))
         return envelope(out)
+
+
+Item = Annotated[str, Field(min_length=1, max_length=500)]
+
+
+class DecisionRequest(BaseModel):
+    """A decision: what was chosen about a subject, why, and what else was considered (features/decisions.py)."""
+    subject: str = Field(min_length=1, max_length=200)
+    choice: str = Field(min_length=1, max_length=500)
+    reasons: List[Item] = Field(default=[], max_length=20)
+    alternatives: List[Annotated[str, Field(min_length=1, max_length=200)]] = Field(default=[], max_length=20)
+    sources: List[Item] = Field(default=[], max_length=20)
+    user_id: UserId = None
+    # Recallic Spaces: the space the decision belongs to
+    space: UserId = None
+    agent_id: AgentId = "default_agent"
+    memory_type: Literal["private", "shared"] = "private"
+    metadata: Metadata = None
+    # when the decision was made (Unix seconds), for recording older decisions; default now
+    timestamp: Optional[float] = Field(default=None, ge=0)
+
+
+def _decided_by(groups, auth):
+    """Each decision's writer as {"id", ...name/kind for Spaces keys}; the writer is the key that recorded it."""
+    ids = [d["decided_by"] for g in groups for d in g["history"]]
+    names = access.describe(ids) if access.scoped(auth) else {}
+    for g in groups:
+        for d in g["history"]:
+            d["decided_by"] = {"id": d["decided_by"], **names.get(d["decided_by"], {})}
+    return groups
+
+
+@router.post("/decision")
+def record_decision(request: DecisionRequest, auth=Depends(verify_api_key)):
+    """
+    Records a decision as a memory written from its fields. A later decision on the same subject (in the same
+    user's memory or space) becomes the current one; earlier ones are kept as its history, never deleted.
+    """
+    user_id = acting_user(auth, request.space or request.user_id, write=True)
+    rate_limit_writes(user_id)
+    memory_type = "shared" if access.scoped(auth) else request.memory_type
+    if request.timestamp is not None and request.timestamp > time.time() + 86400:
+        raise HTTPException(status_code=422, detail="timestamp is more than a day in the future")
+    writer = access.writer(auth, request.agent_id)  # who decided: the key's own principal for Spaces keys
+    try:
+        result = get_memory_manager().decide(
+            user_id, {"subject": request.subject, "choice": request.choice, "reasons": request.reasons,
+                      "alternatives": request.alternatives, "sources": request.sources},
+            agent_id=writer, memory_type=memory_type, client_metadata=request.metadata, timestamp=request.timestamp)
+    except ValueError as e:
+        raise HTTPException(status_code=422, detail=str(e))
+    audit.note(memory_ids=result.get("memory_id"))
+    return envelope({k: result.get(k) for k in
+                     ("status", "memory_id", "subject", "current", "replaces", "conflicts", "total_ms")})
+
+
+@router.get("/decisions")
+def list_decisions(subject: Optional[str] = Query(None, min_length=1, max_length=200),
+                   spaces: Optional[List[str]] = Query(None),
+                   user_id: Optional[str] = None, agent_id: Optional[str] = None,
+                   auth=Depends(verify_api_key)):
+    """
+    Decisions with their history: [{"subject", "space" (Spaces) or "user_id", "current", "history"}], latest first.
+    With `subject`, only that subject's. Spaces keys see every space they may read (or the `spaces` named).
+    """
+    if spaces is not None:
+        if len(spaces) > 50:
+            raise HTTPException(status_code=422, detail="at most 50 spaces")
+        for x in spaces:
+            check_id(x, "space")
+    if access.scoped(auth):
+        parts = access.provider().readable(auth, spaces or ([user_id] if user_id else None))
+        audit.note(requested=list(spaces or []), partitions=parts)
+        if not parts:
+            raise HTTPException(status_code=403, detail="this key has not been granted any space yet")
+        rate_limit_reads(auth["user_id"])
+        groups = get_memory_manager().decisions(parts, subject)
+        for g in groups:
+            g["space"] = g.pop("partition")
+    else:
+        uid = acting_user(auth, user_id)
+        rate_limit_reads(uid)
+        groups = get_memory_manager().decisions([uid], subject, agent_id=agent_id or "default_agent")
+        for g in groups:
+            g["user_id"] = g.pop("partition")
+    audit.note(memory_ids=[d["memory_id"] for g in groups for d in g["history"]])
+    return envelope(_decided_by(groups, auth))
 
 
 @router.delete("/{memory_id}")

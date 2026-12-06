@@ -21,6 +21,7 @@ from ..features.facts import extract_triads, resolve_definite, to_slots, with_le
 from ..features.learned_facts import LearnedExtractor
 from ..features import dates as date_resolution
 from ..features.schemas import SchemaClassifier
+from ..features import decisions
 from . import index_key
 from ..features.implicit import ImplicitInference, rules_config as implicit_config
 
@@ -73,8 +74,11 @@ class MemoryManager:
             logs.append({"system": system, "stage": stage, "detail": detail,
                          "duration_ms": round((time.time() - started) * 1000, 1)})
 
+        # a decision (features/decisions.py) is keyed by its subject and never skipped as a duplicate: going back
+        # to an earlier choice ("MySQL", "PostgreSQL", then "MySQL" again) is a new decision with the same text
+        decision = decisions.of({"metadata": {"client": client_metadata}}) if client_metadata else None
         s = time.time()
-        duplicate_of = self.episodic.find_duplicate(user_id, message, agent_id)
+        duplicate_of = None if decision else self.episodic.find_duplicate(user_id, message, agent_id)
         if duplicate_of is not None:
             log("python", "Deduplication", f"Identical to memory {duplicate_of}", s)
             return {"status": "skipped_duplicate", "memory_id": duplicate_of, "importance": None,
@@ -145,10 +149,12 @@ class MemoryManager:
                          "importance_features": {k: round(v, 4) for k, v in features.items()},
                          **({"client": client_metadata} if client_metadata else {})},
         }
+        if decision:
+            event["entity_id"], event["relation_type"] = decision["subject_key"], decisions.RELATION
 
         s = time.time()
         with self._store_lock:
-            duplicate_of = self.episodic.find_duplicate(user_id, message, agent_id)
+            duplicate_of = None if decision else self.episodic.find_duplicate(user_id, message, agent_id)
             if duplicate_of is not None:  # a concurrent request stored it meanwhile
                 return {"status": "skipped_duplicate", "memory_id": duplicate_of, "importance": None,
                         "schemas": [], "promoted": False, "total_ms": round((time.time() - t0) * 1000, 1),
@@ -171,6 +177,58 @@ class MemoryManager:
         return {"status": "stored", "memory_id": memory_id, "importance": importance, "schemas": schema_tags,
                 "promoted": promoted, "indexed": indexed, "conflicts": conflicts,
                 "total_ms": round((time.time() - t0) * 1000, 1), "processing_log": logs}
+
+    # ------------------------------------------------------------------
+    # Decisions (features/decisions.py)
+    # ------------------------------------------------------------------
+    def decide(self, user_id, fields, agent_id="default_agent", memory_type="private", client_metadata=None,
+               timestamp=None):
+        """
+        Records a decision {subject, choice, reasons?, alternatives?, sources?} as a memory written from its fields.
+        Returns store()'s result plus the subject, whether it is now the current decision on that subject, and the
+        decision it replaces (the one just before it in time, if any). Raises ValueError without subject or choice.
+        """
+        d, meta = decisions.client_metadata(fields, client_metadata)
+        out = self.store(user_id, decisions.render(d), agent_id=agent_id, memory_type=memory_type,
+                         client_metadata=meta, timestamp=timestamp)
+        history = self.episodic.by_relation([user_id], decisions.RELATION, d["subject_key"],
+                                            agent_id if memory_type == "private" else None)
+        ids = [m["id"] for m in history]
+        mid = out.get("memory_id")
+        at = ids.index(mid) if mid in ids else -1
+        out.update({"subject": d["subject"], "current": at == len(ids) - 1,
+                    "replaces": ids[at - 1] if at > 0 else None})
+        return out
+
+    def decisions(self, user_ids, subject=None, agent_id=None):
+        """
+        Decisions in these partitions, grouped by (partition, subject), each group oldest first:
+        [{"partition", "subject", "subject_key", "current": decision, "history": [decision, ...]}], groups with the
+        latest decision first. Each decision: {"memory_id", "subject", "choice", "reasons", "alternatives",
+        "sources", "decided_by", "decided_at", "replaced_by"}; the last of a group is current (replaced_by None).
+        agent_id applies the visibility rule (None: unscoped, e.g. inside a space).
+        """
+        key = decisions.subject_key(subject) if subject is not None else None
+        if subject is not None and not key:
+            return []
+        rows = self.episodic.by_relation(list(user_ids), decisions.RELATION, key, agent_id)
+        groups = {}
+        for m in rows:
+            d = decisions.of(m)
+            if d is None:
+                continue
+            groups.setdefault((m["user_id"], d["subject_key"]), []).append({
+                "memory_id": m["id"], "subject": d["subject"], "choice": d["choice"], "reasons": d["reasons"],
+                "alternatives": d["alternatives"], "sources": d["sources"], "decided_by": m["agent_id"],
+                "decided_at": m["timestamp"], "replaced_by": None})
+        out = []
+        for (part, k), hist in groups.items():
+            for a, b in zip(hist, hist[1:]):
+                a["replaced_by"] = b["memory_id"]
+            out.append({"partition": part, "subject": hist[-1]["subject"], "subject_key": k,
+                        "current": hist[-1], "history": hist})
+        out.sort(key=lambda g: -g["current"]["decided_at"])
+        return out
 
     _BATCH_EMBED = 256
 
