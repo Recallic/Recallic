@@ -55,3 +55,26 @@ Findings:
 
 **Decision:** `recall.decisions.loose` stays **OFF** (the trap answers are wrong answers). Fixes go in on dev data
 (e2e_dev + gemini_e2e1) and must be confirmed on gemini_e2e2.
+
+**Fixes after gemini_e2e1 (6 Dec, development on e2e_dev + gemini_e2e1):**
+- "why X over Y": the question is split at "over/instead of/rather than"; the decision asked about is matched on X
+  only, and when Y is the choice that decision replaced the answer says so ("It replaced Y (decided ...)"). Y is
+  never explained as the decision.
+- Loose tier: no "where ... live" pattern; a single matched word names a choice only if it is name-like (capitalised
+  in the choice, or containing a digit).
+- Team names (QA, data, infra, design, ...) are not someone else's company.
+- The calendar guard applies per choice: only a choice made of calendar words alone needs its numbers.
+- Loose tier: "can we still ...", questions starting with "still", and category words in questions ("what search
+  engine powers ...", "which tool ...") are understood.
+
+Round 3, both sets now development data (results eval/results/decisions/{e2e_dev,gemini_e2e1_dev}_{strict,loose}_round3.json):
+
+| Set | Matcher | Correct (answerable) | Wrong | Other | Missed | Not in log correct | Trap questions answered from a decision |
+|---|---|---|---|---|---|---|---|
+| e2e_dev | strict + guards (default) | 35 / 95 | 0 | 0 | 60 | 27 / 27 | 0 of 93,075 |
+| e2e_dev | loose tier on | 91 / 95 | 0 | 0 | 4 | 27 / 27 | 0 of 93,075 |
+| gemini_e2e1 | strict + guards (default) | 28 / 102 | 0 | 0 | 74 | 25 / 25 | 0 of 93,075 |
+| gemini_e2e1 | loose tier on | 80 / 102 | 0 | 0 | 22 | 25 / 25 | 0 of 93,075 |
+
+These are development numbers (tuned on these sets). `recall.decisions.loose` stays OFF until gemini_e2e2 (unseen,
+new TEAM line only) confirms 0 wrong, 0 other and 0 trap answers.

@@ -173,18 +173,26 @@ _LOOSE_WHAT = re.compile(
     r"^\W*(?:so\s+)?(?:what|which)(?:'s|’s| is| are| was)?\s+(?:our|the)\b|"
     r"\bwhat\s+(?:do|does|are|is)\s+(?:we|you|they)\s+(?:use|using|run|running|on)\b|"
     r"\b(?:what|which)\b.*\b(?:did|have|has)\s+(?:we|you|they|the team)\s+(?:decide|pick|choose|go with|settle|land)|"
-    r"\bwhere\s+(?:is|are|do|does)\b.*\b(?:host(?:ed)?|run(?:ning)?|live|deployed)\b|"
+    r"\bwhere\s+(?:is|are|do|does)\b.*\b(?:host(?:ed)?|run(?:ning)?|deployed)\b|"
+    r"^\W*(?:what|which)\b.*\b(?:now|these days|right now|today|currently|nowadays)\W*$|"
+    r"\b(?:what|which)\s+\w+(?:\s+\w+)?\s+(?:do|does|did|are|is)\s+(?:we|you|they|[\w-]+(?:\s+folks)?)\s+(?:use|using|run|running|pick|on)\b|"
     r"\bwhen\s+(?:are|is|do|does|will)\s+(?:we|the|our)\b.*\b(?:launch(?:ing)?|releas(?:e|ing)|ship(?:ping)?|go(?:ing)? live)\b",
     re.I)
 _SYN = {"db": "database", "dbs": "database"}
 _LOOSE_OK_WORDS = ("move moved moving switch switched go went back drop dropped stop leave ditch replace replaced pick "
                    "picked choose chose chosen select selected adopt adopted use run ship host hosted now current "
                    "currently again originally first initially yet these days right at any more anymore still "
-                   "really exactly actually end up ended about regarding where when how who often same plan true case")
+                   "really exactly actually end up ended about regarding where when how who often same plan true case "
+                   # category words a question uses for the subject or choice ("what search engine powers ...")
+                   "power powers built build tool framework engine serve serves handle handles vendor provider "
+                   "platform library stack format policy kit folks give")
 # "Why did Duolingo choose GPT-4?": someone else's decision, never answered from ours
-_THIRD = re.compile(r"\b(?:did|does|has|have)\s+(?!(?:we|you|they|i|us|the team|our team|everyone)\b)[\w&.'-]+(?:\s+[\w&.'-]+)?"
+_TEAMS = (r"we|you|they|i|us|the team|our team|everyone|data|infra|mobile|web|backend|frontend|qa|ops|billing|design|"
+          r"product|platform|security|sre|devops|eng|engineering|android|ios|finance|legal|hr|support|sales|marketing|"
+          r"leadership|management|the \w+ team|\w+ team")
+_THIRD = re.compile(rf"\b(?:did|does|has|have)\s+(?!(?:{_TEAMS})\b)[\w&.'-]+(?:\s+[\w&.'-]+)?"
                     r"\s+(?:choose|chose|pick|picked|select|selected|go with|decide|decided|adopt|adopted|use)\b", re.I)
-_LOOSE_STILL = re.compile(r"\b(?:is|are|do|does)\b.*\bstill\b", re.I)
+_LOOSE_STILL = re.compile(r"\b(?:is|are|do|does|can)\b.*\bstill\b|^\W*still\b", re.I)
 _DROP = re.compile(r"\b(?:drop(?:ped)?|ditch(?:ed)?|stop(?:ped)? using|leave|left|abandon(?:ed)?|retire(?:d)?|kill(?:ed)?|"
                    r"move(?:d)? (?:off|away from)|switch(?:ed)? (?:off|away from|from)|get rid of|got rid of)\b", re.I)
 
@@ -225,6 +233,15 @@ def _initials(choice):
     return "".join(p.lower() if p.isupper() else p[0].lower() for p in parts)
 
 
+def _name_like(tok, choice):
+    """Whether `tok` comes from a word of the choice that looks like a name: capitalised or with a digit
+    ("Kafka", "SQS", "k6", "Tuesday"), not a plain lowercase word ("live", "async")."""
+    for w in re.findall(r"[A-Za-z0-9][A-Za-z0-9.+#-]*", str(choice or "")):
+        if tok in _ltokens(w) and (any(c.isupper() for c in w) or any(c.isdigit() for c in w)):
+            return True
+    return False
+
+
 def loose_kind(query):
     """The question kind for the loose tier: the strict kinds plus plainer "what" questions."""
     q = " ".join(str(query or "").split())
@@ -250,26 +267,35 @@ def match_loose(query, groups):
             for t in _ltokens(d["choice"]) | _ltokens(g["subject"]):
                 owner.setdefault(t, set()).add(i)
 
-    def hits(choice, i):
+    def hits(choice, i, qt=q):
         toks = {t for t in _ltokens(choice, min_part=4) if (len(t) >= 3 or any(c.isdigit() for c in t))
                 and owner.get(t) == {i}}
-        found = toks & q
-        found |= {t for t in toks if len(t) >= 6 for w in q if len(w) >= 5 and t.startswith(w) and t != w}
+        found = toks & qt
+        if len(found) == 1 and not _name_like(next(iter(found)), choice):
+            found = set()  # one plain word ("live" in "75-minute live pairing") does not name a choice
+        found |= {t for t in toks if len(t) >= 6 for w in qt if len(w) >= 5 and t.startswith(w) and t != w}
         ini = _initials(choice)
         if ini and len(ini) >= 2 and ini in raw:
             found.add(ini)
-        if found and all(t in _CAL or t.isdigit() for t in found):
-            digits = {t for t in _ltokens(choice) if t.isdigit()}
+        own = _ltokens(choice)
+        if found and all(t in _CAL or t.isdigit() for t in own):  # a choice made only of dates ("August 1")
+            digits = {t for t in own if t.isdigit()}
             if not digits or not digits <= raw:
                 return set()  # "August" alone does not name "August 1"
         return found
 
+    parts = over_parts(query)
+    q_main = _ltokens(parts[0]) if parts else q
     scored = []
     for i, g in enumerate(groups):
         subj = _ltokens(g["subject"])
         cover = subj & q
-        per = [(len(hits(d["choice"], i)), n, d) for n, d in enumerate(g["history"])]
+        per = [(len(hits(d["choice"], i, q_main)), n, d) for n, d in enumerate(g["history"])]
         best_n, _, best = max(per, key=lambda x: (x[0], x[1]))
+        if not best_n and parts:  # "why X over Y" with X unnamed: Y was replaced by the decision asked about
+            rep_ = replacement_of(g, lambda d, i=i: hits(d["choice"], i, _ltokens(parts[1])))
+            if rep_ is not None:
+                best_n, best = 1, rep_
         subject_hit = bool(subj) and len(cover) * 2 >= len(subj) and any(len(t) >= 3 for t in cover)
         if not best_n and not subject_hit:
             continue
@@ -308,6 +334,20 @@ def _named(name, words):
     return bool(t) and t <= words and any(len(w) >= 3 for w in t)
 
 
+def over_parts(query):
+    """("why X", "Y") for "why X over / instead of / rather than Y", else None."""
+    q = " ".join(str(query or "").split())
+    m = _KINDS[2][1].search(q) if re.search(r"\bwhy\b", q, re.I) else None
+    return (q[:m.start("other")], m.group("other")) if m else None
+
+
+def replacement_of(group, names_y):
+    """The decision that replaced the earlier choice Y the question names ("why SQS FIFO over Redis Streams?" when
+    Redis Streams was replaced by Amazon SQS FIFO), else None."""
+    y = next((d for d in group["history"] if d["replaced_by"] is not None and names_y(d)), None)
+    return next((d for d in group["history"] if y and d["memory_id"] == y["replaced_by"]), None)
+
+
 def match(query, groups):
     """
     The decision groups (MemoryManager.decisions) this question is about, best first, each as
@@ -315,10 +355,14 @@ def match(query, groups):
     or None when only the subject is named. Empty when the question names neither a subject nor a choice.
     """
     words = _tokens(query)
+    parts = over_parts(query)
+    name_words = _tokens(parts[0]) if parts else words  # "why X over Y": only X can be the decision asked about
     scored = []
     for g in groups:
         subject_hit = _named(g["subject"], words)
-        named = next((d for d in reversed(g["history"]) if _named(d["choice"], words)), None)
+        named = next((d for d in reversed(g["history"]) if _named(d["choice"], name_words)), None)
+        if named is None and parts:
+            named = replacement_of(g, lambda d: _named(d["choice"], _tokens(parts[1])))
         alt_hit = any(_named(a, words) for d in g["history"] for a in d["alternatives"])
         score = 2 * subject_hit + 2 * (named is not None) + alt_hit
         if subject_hit or named is not None:
@@ -399,7 +443,11 @@ def _answer(kind, query, group, named, tz):
             other = (m.group("other") if m else "").strip(" ?.")
             if other:
                 considered = any(_named(a, _tokens(other)) or _named(other, _tokens(a)) for a in d["alternatives"])
-                text += (f" {other} was among the alternatives considered." if considered else
+                prior = next((x for x in hist if x["replaced_by"] == d["memory_id"] and
+                              (_named(x["choice"], _tokens(other)) or _named(other, _tokens(x["choice"])) or
+                               _ltokens(x["choice"], min_part=4) & _ltokens(other, min_part=4))), None)
+                text += (f" It replaced {prior['choice']} (decided {_day(prior['decided_at'], tz)})." if prior else
+                         f" {other} was among the alternatives considered." if considered else
                          f" {other} is not recorded as one of the alternatives.")
         return text + later, d
     # "what"
