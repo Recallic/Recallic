@@ -10,10 +10,13 @@ import posthog from "posthog-js";
 
 const KEY = process.env.NEXT_PUBLIC_POSTHOG_KEY;
 const HOST = process.env.NEXT_PUBLIC_POSTHOG_HOST || "https://eu.i.posthog.com";
+const PRODUCTION_HOSTS = new Set(["www.recallic.com", "recallic.com"]);
 
 export default function Analytics() {
     useEffect(() => {
         if (!KEY || posthog.__loaded) return;
+        // only the real site counts: not Vercel preview deployments, the old recallix.vercel.app, or local builds
+        if (!PRODUCTION_HOSTS.has(window.location.hostname)) return;
         posthog.init(KEY, {
             api_host: HOST,
             cookieless_mode: "always",
