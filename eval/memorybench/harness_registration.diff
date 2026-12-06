@@ -1,0 +1,81 @@
+diff --git a/package.json b/package.json
+index 8c1ab9f..0b1f6bf 100644
+--- a/package.json
++++ b/package.json
+@@ -19,7 +19,8 @@
+     "js-tiktoken": "^1.0.21",
+     "mem0ai": "^2.1.38",
+     "supermemory": "^4.0.0",
+-    "zod": "^3.24.4"
++    "zod": "^3.24.4",
++    "recallic": "^0.3.4"
+   },
+   "devDependencies": {
+     "@types/bun": "^1.2.14",
+diff --git a/src/providers/index.ts b/src/providers/index.ts
+index 5f71566..04e0b85 100644
+--- a/src/providers/index.ts
++++ b/src/providers/index.ts
+@@ -5,6 +5,7 @@ import { Mem0Provider } from "./mem0"
+ import { ZepProvider } from "./zep"
+ import { FilesystemProvider } from "./filesystem"
+ import { RAGProvider } from "./rag"
++import { RecallicProvider } from "./recallic"
+ 
+ const providers: Record<ProviderName, new () => Provider> = {
+   supermemory: SupermemoryProvider,
+@@ -12,6 +13,7 @@ const providers: Record<ProviderName, new () => Provider> = {
+   zep: ZepProvider,
+   filesystem: FilesystemProvider,
+   rag: RAGProvider,
++  recallic: RecallicProvider,
+ }
+ 
+ export function createProvider(name: ProviderName): Provider {
+@@ -39,4 +41,4 @@ export function getProviderInfo(name: ProviderName): {
+   }
+ }
+ 
+-export { SupermemoryProvider, Mem0Provider, ZepProvider, FilesystemProvider, RAGProvider }
++export { SupermemoryProvider, Mem0Provider, ZepProvider, FilesystemProvider, RAGProvider, RecallicProvider }
+diff --git a/src/types/provider.ts b/src/types/provider.ts
+index cdc0228..abc050d 100644
+--- a/src/types/provider.ts
++++ b/src/types/provider.ts
+@@ -47,4 +47,4 @@ export interface Provider {
+   clear(containerTag: string): Promise<void>
+ }
+ 
+-export type ProviderName = "supermemory" | "mem0" | "zep" | "filesystem" | "rag"
++export type ProviderName = "supermemory" | "mem0" | "zep" | "filesystem" | "rag" | "recallic"
+diff --git a/src/utils/config.ts b/src/utils/config.ts
+index 8ac1268..7e1a002 100644
+--- a/src/utils/config.ts
++++ b/src/utils/config.ts
+@@ -6,6 +6,8 @@ export interface Config {
+   openaiApiKey: string
+   anthropicApiKey: string
+   googleApiKey: string
++  recallicApiKey: string
++  recallicUrl: string
+ }
+ 
+ export const config: Config = {
+@@ -16,6 +18,8 @@ export const config: Config = {
+   openaiApiKey: process.env.OPENAI_API_KEY || "",
+   anthropicApiKey: process.env.ANTHROPIC_API_KEY || "",
+   googleApiKey: process.env.GOOGLE_API_KEY || "",
++  recallicApiKey: process.env.RECALLIC_API_KEY || "",
++  recallicUrl: process.env.RECALLIC_URL || "http://127.0.0.1:8000",
+ }
+ 
+ export function getProviderConfig(provider: string): { apiKey: string; baseUrl?: string } {
+@@ -30,6 +34,8 @@ export function getProviderConfig(provider: string): { apiKey: string; baseUrl?:
+       return { apiKey: config.openaiApiKey } // Filesystem uses OpenAI for memory extraction
+     case "rag":
+       return { apiKey: config.openaiApiKey } // RAG provider uses OpenAI for embeddings
++    case "recallic":
++      return { apiKey: config.recallicApiKey, baseUrl: config.recallicUrl } // self-hosted; no LLM calls
+     default:
+       throw new Error(`Unknown provider: ${provider}`)
+   }
