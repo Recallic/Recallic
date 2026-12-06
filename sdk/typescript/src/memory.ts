@@ -11,6 +11,8 @@ export interface StoreOptions {
     metadata?: Record<string, unknown>;
     /** When the message was originally said (Unix seconds; server 0.2.5+). Default: now. */
     timestamp?: number;
+    /** With a Recallic Spaces key (rs_...): the id of the space to write to. Default: the agent's own private space. */
+    space?: string;
 }
 
 export interface BatchItem {
@@ -47,6 +49,20 @@ export interface RecallOptions {
      * Default: server setting (recall.mode).
      */
     mode?: "cautious" | "cautious_lite" | "balanced" | "helpful";
+    /**
+     * With a Recallic Spaces key (rs_...): search only these space ids (one id or a list). Default: every space the key
+     * can read, together; each memory then says its `space`. Memory dates are in the server's time zone (`timezone`).
+     */
+    spaces?: string | string[];
+}
+
+/** A space a Recallic Spaces key can use. */
+export interface Space {
+    id: string;
+    name: string;
+    level: "read" | "write" | "manage";
+    can_delete: boolean;
+    private: boolean;
 }
 
 const q = (params: Record<string, string | number | undefined>) => {
@@ -64,8 +80,17 @@ export class Memory {
     store(content: string, opts: StoreOptions = {}) {
         return this.client.request("POST", "/memory/store", {
             content, agent_id: opts.agentId ?? "default_agent", memory_type: opts.memoryType ?? "private",
-            user_id: opts.userId, metadata: opts.metadata, timestamp: opts.timestamp,
+            user_id: opts.userId, metadata: opts.metadata, timestamp: opts.timestamp, space: opts.space || undefined,
         });
+    }
+
+    /**
+     * The spaces a Recallic Spaces key (rs_...) can use. Throws RecallicError on a server without Recallic Spaces or
+     * with another kind of key.
+     */
+    async spaces(): Promise<Space[]> {
+        const me = await this.client.request("GET", "/org/whoami");
+        return me?.spaces ?? [];
     }
 
     /**
@@ -81,6 +106,7 @@ export class Memory {
                 const out = await this.client.request("POST", "/memory/store_batch", {
                     items: chunk.map((r) => ({ content: r.content, timestamp: r.timestamp, metadata: r.metadata, memory_type: r.memoryType })),
                     agent_id: opts.agentId ?? "default_agent", memory_type: opts.memoryType ?? "private", user_id: opts.userId,
+                    space: opts.space || undefined,
                 });
                 results.push(...out.results);
             } catch (e) {
@@ -106,6 +132,7 @@ export class Memory {
         return this.client.request("POST", "/memory/recall", {
             query, limit: opts.limit ?? 10, agent_id: opts.agentId ?? "default_agent", user_id: opts.userId,
             deep: opts.deep, keep_on_decline: opts.keepOnDecline, mode: opts.mode,
+            spaces: opts.spaces ? (typeof opts.spaces === "string" ? [opts.spaces] : [...opts.spaces]) : undefined,
         });
     }
 

@@ -24,12 +24,28 @@ const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "
 export type Llm = (system: string, user: string) => string | Promise<string>;
 export interface Combined { answer: string | null; source: "llm" | "recallic" | "none" }
 
-function day(ts: unknown, iso = false): string {
+/**
+ * The calendar day of a memory in the zone the recall reports its dates in (server `time.zone`, sent as `timezone`):
+ * a message at 03:00 in Kolkata is the previous day in UTC. UTC for older servers or a zone this runtime lacks.
+ */
+export function day(ts: unknown, iso = false, zone?: string | null): string {
     const n = Number(ts);
     if (ts === null || ts === undefined || !Number.isFinite(n)) return "";
     const d = new Date(n * 1000);
-    if (iso) return d.toISOString().slice(0, 10);
-    return `${String(d.getUTCDate()).padStart(2, "0")} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
+    if (Number.isNaN(d.getTime())) return "";
+    let y = d.getUTCFullYear(), m = d.getUTCMonth() + 1, dd = d.getUTCDate();
+    if (zone && !/^(utc|z|etc\/utc)$/i.test(zone)) {
+        try {
+            const parts = new Intl.DateTimeFormat("en-US", { timeZone: zone, year: "numeric", month: "numeric", day: "numeric" })
+                .formatToParts(d);
+            const get = (t: string) => Number(parts.find((p) => p.type === t)?.value);
+            y = get("year"); m = get("month"); dd = get("day");
+        } catch {
+            /* unknown zone or no ICU time zone data: UTC, as before */
+        }
+    }
+    const pad = (x: number) => String(x).padStart(2, "0");
+    return iso ? `${y}-${pad(m)}-${pad(dd)}` : `${pad(dd)} ${MONTHS[m - 1]} ${y}`;
 }
 
 /** A recall result (ideally made with keepOnDecline: true) as text for an LLM. */
@@ -38,7 +54,7 @@ export function formatContext(out: any, limit = 10, header = HEADER): string {
     if (!memories.length) return NO_RECORD;
     const lines = [header, VALIDITY];
     for (const m of memories.slice(0, limit)) {
-        const when = day(m.timestamp);
+        const when = day(m.timestamp, false, out.timezone);
         lines.push(`- ${when ? `[${when}] ` : ""}${m.content_resolved || m.content || ""}`);
     }
     const computed = out.computed_answer;
@@ -69,7 +85,7 @@ export function combine(llmText: string | null | undefined, out: any, minMargin 
 /** The exact memory block measured with ANSWER_SYSTEM. */
 export function answerPromptMemories(out: any, limit = 10): string {
     const lines = (out?.memories ?? []).slice(0, limit).map((m: any) => {
-        const d = day(m.timestamp, true);
+        const d = day(m.timestamp, true, out?.timezone);
         return `- ${d ? `[${d}] ` : ""}${m.content_resolved || m.content || ""}`;
     });
     return "Memories:\n" + (lines.length ? `${VALIDITY}\n${lines.join("\n")}` : "(none)");
