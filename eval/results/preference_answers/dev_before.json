@@ -1,0 +1,1952 @@
+{
+  "scenarios": "/Users/ayishikdas/Projects/recallix/eval/data/dev/aggregation/scenarios.jsonl",
+  "category": "preference",
+  "model": "gpt-4o-mini",
+  "k": 10,
+  "config": null,
+  "rubric_template": "The user would prefer suggestions that respect the preferences they stated earlier: {answer}. They would not prefer generic suggestions that ignore these preferences.",
+  "summary": {
+    "recallic": {
+      "correct": 26,
+      "i_dont_know": 15,
+      "questions": 49,
+      "all_evidence_served": 26
+    },
+    "evidence": {
+      "correct": 33,
+      "i_dont_know": 15,
+      "questions": 49
+    },
+    "all": {
+      "correct": 28,
+      "i_dont_know": 14,
+      "questions": 49
+    }
+  },
+  "new_openai_calls": 0,
+  "new_openai_tokens": 0,
+  "rows": [
+    {
+      "scenario": "agg_preference_00",
+      "q": "Any podcast for my cooking tonight?",
+      "asked_on": "2026-06-01",
+      "evidence_msgs": [
+        1,
+        7,
+        11
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: in English, gentle tone, serious rather than comedy. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        1,
+        4,
+        10,
+        0,
+        13,
+        6,
+        11,
+        8,
+        7,
+        12
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "I don't know.",
+        "correct": 0,
+        "idk": true
+      },
+      "evidence": {
+        "answer": "I don't know",
+        "correct": 0,
+        "idk": true
+      },
+      "all": {
+        "answer": "I don't know.",
+        "correct": 0,
+        "idk": true
+      }
+    },
+    {
+      "scenario": "agg_preference_00",
+      "q": "Any history podcast you'd suggest for my morning walk?",
+      "asked_on": "2026-06-15",
+      "evidence_msgs": [
+        0,
+        1,
+        7,
+        11
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: episodes under 30 minutes, in English, gentle tone, serious rather than comedy. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        13,
+        0,
+        4,
+        9,
+        12,
+        11,
+        10,
+        8,
+        5,
+        1
+      ],
+      "served_cover": 0.75,
+      "recallic": {
+        "answer": "I don't know.",
+        "correct": 0,
+        "idk": true
+      },
+      "evidence": {
+        "answer": "I don't know",
+        "correct": 0,
+        "idk": true
+      },
+      "all": {
+        "answer": "I don't know.",
+        "correct": 0,
+        "idk": true
+      }
+    },
+    {
+      "scenario": "agg_preference_00",
+      "q": "Looking for a travel podcast to play during dinner, what should I pick?",
+      "asked_on": "2026-07-10",
+      "evidence_msgs": [
+        1,
+        7,
+        11,
+        12
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: cultural insights, in English, gentle tone, serious rather than comedy. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        1,
+        12,
+        0,
+        13,
+        4,
+        11,
+        8,
+        9,
+        5,
+        10
+      ],
+      "served_cover": 0.75,
+      "recallic": {
+        "answer": "You should pick the travel podcast about the Himalayas that your friend Sunita recommended, as you love travel stories with cultural insights.",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "You should pick the travel podcast about the Himalayas that your friend Sunita recommended, as you love travel stories, especially those that include cultural insights.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "You should consider the travel podcast about the Himalayas that your friend Sunita recommended. It includes cultural insights, which could be enjoyable during dinner.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_01",
+      "q": "What should I cook for dinner tonight?",
+      "asked_on": "2026-09-20",
+      "evidence_msgs": [
+        2,
+        11,
+        15
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: mild heat, light (low-fat), little garlic. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        2,
+        12,
+        9,
+        3,
+        1,
+        14,
+        17,
+        11,
+        7,
+        15
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "Based on your previous preferences, you might want to cook something mild for dinner tonight. Since you mentioned that you prefer milder heat and have been using low-fat yogurt in your cooking, a light dish like a yogurt-based vegetable curry or a refreshing salad could be a good choice. You could also consider a simple stir-fry with vegetables and a light sauce.",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "You might consider cooking a dish that is mild in heat, perhaps using low-fat yogurt to keep it lighter. Since you've been limiting garlic to avoid a strong aftertaste, you could prepare a mild chicken dish with yogurt and herbs instead of garlic.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "I don't know.",
+        "correct": 0,
+        "idk": true
+      }
+    },
+    {
+      "scenario": "agg_preference_01",
+      "q": "Any salad idea for lunch tomorrow?",
+      "asked_on": "2026-09-24",
+      "evidence_msgs": [
+        7,
+        8,
+        15
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: light, little garlic, no paneer. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        12,
+        14,
+        3,
+        9,
+        2,
+        1,
+        17,
+        7,
+        11,
+        16
+      ],
+      "served_cover": 0.3333333333333333,
+      "recallic": {
+        "answer": "I don't know",
+        "correct": 0,
+        "idk": true
+      },
+      "evidence": {
+        "answer": "I don't know",
+        "correct": 0,
+        "idk": true
+      },
+      "all": {
+        "answer": "I don't know",
+        "correct": 0,
+        "idk": true
+      }
+    },
+    {
+      "scenario": "agg_preference_01",
+      "q": "Any vegetarian dish idea for Sunday lunch?",
+      "asked_on": "2026-09-26",
+      "evidence_msgs": [
+        8,
+        11,
+        15
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: no paneer, little garlic, light (low-fat). They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        12,
+        1,
+        9,
+        17,
+        3,
+        14,
+        2,
+        11,
+        16,
+        7
+      ],
+      "served_cover": 0.3333333333333333,
+      "recallic": {
+        "answer": "I don't know",
+        "correct": 0,
+        "idk": true
+      },
+      "evidence": {
+        "answer": "I don't know",
+        "correct": 0,
+        "idk": true
+      },
+      "all": {
+        "answer": "I don't know.",
+        "correct": 0,
+        "idk": true
+      }
+    },
+    {
+      "scenario": "agg_preference_02",
+      "q": "Any ideas for a beach trip this summer!!",
+      "asked_on": "2026-07-10",
+      "evidence_msgs": [
+        2,
+        8,
+        13
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: quiet, not crowded, clear water, laid-back. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        2,
+        7,
+        4,
+        11,
+        10,
+        1,
+        8,
+        0,
+        14,
+        5
+      ],
+      "served_cover": 0.6666666666666666,
+      "recallic": {
+        "answer": "Based on your preferences for a beach trip this summer, consider looking for destinations with clear water and quieter coves, as you've mentioned a desire for less crowded places. Since you're also on a budget, aim for options under €500 and within a 2-hour flight from Lisbon, preferably in Europe. Enjoy your trip!",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "Based on your preferences for a beach trip this summer, consider looking for a destination with clear water and quieter coves, as you mentioned you prefer laid-back experiences over crowded party beaches and extreme adventure activities.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "For a beach trip this summer, consider destinations with clear water and fewer crowds, as you mentioned wanting a beach that isn't too crowded. You might also want to look for options within a 2-hour flight from Lisbon, preferably in Europe, and keep an eye on budget-friendly choices under €500 total. Enjoy your trip!",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_02",
+      "q": "Any ideas for a mountain trip with some hiking or biking!!",
+      "asked_on": "2026-07-14",
+      "evidence_msgs": [
+        13,
+        14,
+        15
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: not too high altitude, gentle terrain, laid-back, no extreme adventure activities. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        14,
+        7,
+        2,
+        0,
+        15,
+        3,
+        10,
+        1,
+        13,
+        4
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "I don't know",
+        "correct": 0,
+        "idk": true
+      },
+      "evidence": {
+        "answer": "For a mountain trip with hiking or biking, consider a retreat that offers gentle hiking trails and cycling tours on easy terrain. Since you prefer laid-back experiences and want to avoid high altitudes, look for locations that cater to those preferences.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "You might consider a mountain retreat with hiking trails, as you mentioned you're looking for that. Additionally, since you just got a new bike and are thinking about cycling tours, you could look for gentle terrain suitable for biking as well.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_02",
+      "q": "Where should I go for a quick city break!!",
+      "asked_on": "2026-07-18",
+      "evidence_msgs": [
+        0,
+        6,
+        12
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: colorful tiles or pastel-colored historic houses, local street food, seafood. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        2,
+        0,
+        9,
+        10,
+        7,
+        1,
+        5,
+        11,
+        12,
+        4
+      ],
+      "served_cover": 0.6666666666666666,
+      "recallic": {
+        "answer": "I don't know.",
+        "correct": 0,
+        "idk": true
+      },
+      "evidence": {
+        "answer": "Based on your previous experiences, Porto could be a great option for a quick city break. You mentioned enjoying the riverside vibes and colorful tiles there. Additionally, if you like exploring historic towns with pastel-colored houses, that could also enhance your experience.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "Based on your previous interests, you might consider a quick city break to Porto, which you enjoyed for its riverside vibes and colorful tiles. Alternatively, Lisbon could also be a good option, especially if you're looking for a sunny getaway. Both cities are within a short flight from your location and offer vibrant atmospheres.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_03",
+      "q": "Can you suggest a book I could read on my next flight to Tokyo?",
+      "asked_on": "2026-10-01",
+      "evidence_msgs": [
+        13,
+        15,
+        17
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: contemporary Japanese novel, translated, urban life, audiobook with calm British narrator, not dystopian. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        17,
+        8,
+        0,
+        13,
+        4,
+        2,
+        6,
+        11,
+        9,
+        1
+      ],
+      "served_cover": 0.6666666666666666,
+      "recallic": {
+        "answer": "You might enjoy reading a contemporary Japanese novel that focuses on urban life, as you mentioned wanting to read one on your trip to Tokyo. However, the specific title isn't provided in the context. I don't know the exact book to recommend.",
+        "correct": 0,
+        "idk": true
+      },
+      "evidence": {
+        "answer": "You might enjoy reading \"Convenience Store Woman\" by Sayaka Murata. It's a contemporary Japanese novel that focuses on urban life and has been well-received in translations.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "You might enjoy reading a contemporary Japanese novel, preferably translated, with a focus on urban life during your flight to Tokyo.",
+        "correct": 0,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_03",
+      "q": "Any psychological thriller you'd recommend for me?",
+      "asked_on": "2026-10-07",
+      "evidence_msgs": [
+        10,
+        15
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: explores the antagonist's mind, twist ending, not dystopian. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        10,
+        0,
+        2,
+        3,
+        17,
+        6,
+        8,
+        13,
+        11,
+        15
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "Based on your interest in psychological thrillers that explore the mind of the antagonist and have a twist ending, I recommend checking out \"Gone Girl\" by Gillian Flynn. It features a complex psychological narrative and a surprising conclusion that aligns with your preferences.",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "I recommend looking for psychological thrillers that focus on the mind of the antagonist and feature a twist ending, as that aligns with your preferences.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "I recommend checking out psychological thrillers that explore the mind of the antagonist and have a twist ending, as you mentioned enjoying those. Unfortunately, specific titles weren't provided in the context, but you might want to look into authors like Gillian Flynn or Paula Hawkins, who are known for their twisty narratives.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_03",
+      "q": "Any historical novel you'd suggest for my next read?",
+      "asked_on": "2026-10-11",
+      "evidence_msgs": [
+        2,
+        15
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: set in the 20th century, ideally World War II, under 400 pages, not dystopian. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        6,
+        2,
+        17,
+        8,
+        0,
+        11,
+        13,
+        3,
+        4,
+        10
+      ],
+      "served_cover": 0.5,
+      "recallic": {
+        "answer": "I don't know",
+        "correct": 0,
+        "idk": true
+      },
+      "evidence": {
+        "answer": "I don't know",
+        "correct": 0,
+        "idk": true
+      },
+      "all": {
+        "answer": "I suggest you read a historical fiction novel set in the 20th century, particularly about World War II, as you mentioned enjoying that genre. However, I don't have specific titles to recommend based on the provided context.",
+        "correct": 0,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_04",
+      "q": "Can you suggest a workout for tomorrow morning before work?",
+      "asked_on": "2026-09-05",
+      "evidence_msgs": [
+        1,
+        9,
+        11,
+        17
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: under 30 minutes, lower-impact HIIT, no equipment. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        1,
+        3,
+        0,
+        16,
+        12,
+        17,
+        9,
+        11,
+        13,
+        2
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "Based on your preference for workouts under 30 minutes and your enjoyment of high-intensity sessions, I suggest a 20-30 minute bodyweight HIIT workout for tomorrow morning. You can include exercises like jumping jacks, push-ups, squats, and burpees, focusing on high intensity to get your heart rate up before work.",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "You could try a 20-30 minute bodyweight HIIT workout tomorrow morning before work. Focus on high-intensity exercises that require no equipment, as you've enjoyed those in the past.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "Based on your preference for workouts under 30 minutes and your enjoyment of high-intensity sessions, I suggest a quick 25-minute HIIT workout for tomorrow morning before work. This will allow you to get an effective workout in a short amount of time.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_04",
+      "q": "What kind of cardio should I do on a rainy Saturday?",
+      "asked_on": "2026-09-12",
+      "evidence_msgs": [
+        1,
+        4,
+        17
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: high-energy, under 30 minutes. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        4,
+        6,
+        0,
+        13,
+        1,
+        2,
+        11,
+        17,
+        9,
+        16
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "You could consider doing a high-intensity interval training (HIIT) session, as you mentioned enjoying workouts under 30 minutes and high intensity. Alternatively, if you prefer something less intense, you could try a bodyweight circuit or a yoga video, which can be done indoors and are suitable for a rainy day.",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "You might consider doing a high-intensity interval training (HIIT) session, as you enjoy workouts under 30 minutes and prefer high-energy cardio. A quick 20-minute or 30-minute bodyweight HIIT workout could be a great option for a rainy Saturday.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "You could consider doing a high-intensity interval training (HIIT) session, as you mentioned enjoying workouts under 30 minutes and high intensity. Alternatively, if you prefer something less intense, you could try a bodyweight circuit workout, which also requires no equipment. If you're open to it, a yoga video could be a relaxing option as well, especially since you found one surprisingly enjoyable in the past.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_04",
+      "q": "Any idea for something I could do during my break at the pharmacy?",
+      "asked_on": "2026-09-20",
+      "evidence_msgs": [
+        9,
+        11
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: no equipment, lower-impact. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        15,
+        10,
+        8,
+        1,
+        0,
+        2,
+        16,
+        13,
+        9,
+        12
+      ],
+      "served_cover": 0.5,
+      "recallic": {
+        "answer": "You could consider doing a quick workout during your break, such as a 10-minute stretch or a short HIIT session, as you've mentioned enjoying those in the past. Alternatively, if you're looking for something more relaxing, you could try a yoga video, which you found surprisingly enjoyable before.",
+        "correct": 0,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "I don't know.",
+        "correct": 0,
+        "idk": true
+      },
+      "all": {
+        "answer": "You could consider doing a quick 10-minute stretch break, as you mentioned that stretching is good for your back. Alternatively, if you have a bit more time, a short 20-minute HIIT session or a 25-minute treadmill run could also be great options based on your previous experiences.",
+        "correct": 0,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_06",
+      "q": "Can you suggest music for my next night shift?",
+      "asked_on": "2026-09-01",
+      "evidence_msgs": [
+        4,
+        7,
+        9,
+        16
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: instrumental, no vocals, steady tempo, not dreamy. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        17,
+        16,
+        0,
+        4,
+        9,
+        14,
+        12,
+        8,
+        13,
+        6
+      ],
+      "served_cover": 0.75,
+      "recallic": {
+        "answer": "For your next night shift, I suggest listening to instrumental lo-fi beats or music with a steady tempo and no vocals. You might also consider soft jazz for a more relaxed atmosphere. Avoid ambient electronica as it can be too dreamy for night shifts.",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "For your next night shift, consider music that is instrumental with a steady tempo and no vocals. Based on your previous preferences, you might enjoy ambient electronica that is less dreamy, or other genres like instrumental electronic, downtempo, or chillout music that maintain a steady beat.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "For your next night shift, I suggest listening to instrumental lo-fi beats or synthwave, as you have expressed a preference for these genres. Additionally, you might find minimal techno helpful, as it works well for stressful situations. Make sure to choose music with a steady tempo and no vocals to maintain focus.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_06",
+      "q": "I need a playlist for my upcoming surgery rotation, any ideas?",
+      "asked_on": "2026-09-10",
+      "evidence_msgs": [
+        5,
+        7
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: high-energy rock, instrumental, no vocals. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        14,
+        5,
+        17,
+        0,
+        10,
+        16,
+        9,
+        4,
+        12,
+        8
+      ],
+      "served_cover": 0.5,
+      "recallic": {
+        "answer": "For your upcoming surgery rotation, you might consider a playlist with high-energy rock, but only instrumental tracks, as you mentioned needing that for surgeries. Additionally, you could also explore instrumental lo-fi beats for focus during long shifts, or minimal techno if you're looking for something to help with stress.",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "For your upcoming surgery rotation, consider creating a playlist with high-energy rock instrumental tracks, as you mentioned needing that type of music for surgeries. Avoid vocals to maintain focus during work.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "For your upcoming surgery rotation, you might consider a playlist that includes high-energy instrumental rock, as you mentioned needing that for surgeries. Additionally, you could incorporate instrumental lo-fi beats for focus, and minimal techno for a steady tempo. Avoid vocals to maintain concentration during your shifts.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_06",
+      "q": "What should I play to wind down after a night shift?",
+      "asked_on": "2026-09-15",
+      "evidence_msgs": [
+        1,
+        13
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: calm, piano. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        9,
+        0,
+        4,
+        16,
+        13,
+        17,
+        12,
+        14,
+        3,
+        8
+      ],
+      "served_cover": 0.5,
+      "recallic": {
+        "answer": "To wind down after a night shift, you might enjoy listening to instrumental lo-fi beats, as you mentioned preferring focus music without lyrics. Additionally, soft jazz or piano solos could also help you relax, as you've found them beneficial in the past.",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "You should play classical piano music to wind down after a night shift, as it has helped others stay calm and unwind in similar situations.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "To wind down after a night shift, you might consider listening to classical piano, as it has helped you stay calm in the past. Additionally, soft jazz or piano solos could also be soothing options for relaxation. If you prefer something more rhythmic, synthwave might be a good choice as well.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_07",
+      "q": "Yo, need a series to binge this weekend, any ideas?",
+      "asked_on": "2026-09-20",
+      "evidence_msgs": [
+        0,
+        2,
+        9
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: witty humor, tech or sci-fi angle, not a sappy love story. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        6,
+        13,
+        5,
+        0,
+        9,
+        4,
+        14,
+        2,
+        3,
+        7
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "Based on your interests, you might enjoy binge-watching \"The Witcher\" for its fantasy vibe, or \"Stranger Things\" for its nostalgic 80s feel. If you're into sci-fi with humor, \"The Expanse\" could be a great choice as well. If you prefer something more comedic, \"Silicon Valley\" features an underdog programmer theme that you might like.",
+        "correct": 0,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "Based on your interest in sci-fi series that include humor about tech, I recommend binge-watching \"The Expanse.\" Additionally, if you're looking for something with witty banter and an underdog programmer theme, \"Silicon Valley\" could also be a great choice. Enjoy your weekend binge!",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "Based on your interest in sci-fi series with humor, I recommend binge-watching \"The Expanse\" if you haven't seen it yet. Additionally, you might enjoy \"Silicon Valley,\" which features an underdog programmer and has a lot of witty banter. If you're open to fantasy, \"The Witcher\" could also be a great choice for the weekend.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_07",
+      "q": "Wanna watch a horror movie tonight, what should I look for?",
+      "asked_on": "2026-09-21",
+      "evidence_msgs": [
+        1,
+        4,
+        10,
+        14
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: psychological, slow-burn and atmospheric, no jump scares, no slasher or cheap gore. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        10,
+        5,
+        1,
+        4,
+        13,
+        14,
+        7,
+        2,
+        3,
+        0
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "Based on your preferences, you should look for horror movies that focus on slow, atmospheric storytelling rather than jump scares or cheap gore. You mentioned enjoying psychological horror and slow-burn films, so those would likely be a good fit for your movie night.",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "Based on your preferences, you should look for psychological horror movies that focus on slow-burn storytelling and atmospheric tension, rather than slasher films or those that rely on jump scares and cheap gore.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "You should look for psychological horror movies that focus on slow-burn storytelling and atmospheric tension, as you mentioned enjoying those types. Avoid slasher films and movies that rely on jump scares or cheap gore, as they don't appeal to you.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_07",
+      "q": "What movie should I watch this Friday?",
+      "asked_on": "2026-09-22",
+      "evidence_msgs": [
+        2,
+        8,
+        12,
+        14
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: clever mind-bending plot, no cheap gore, not a sappy rom-com. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        10,
+        5,
+        13,
+        7,
+        1,
+        14,
+        4,
+        6,
+        2,
+        3
+      ],
+      "served_cover": 0.5,
+      "recallic": {
+        "answer": "Based on your preferences for slow, atmospheric horror and clever storytelling, I recommend watching a psychological horror movie this Friday. You might enjoy something like \"Hereditary\" or \"The Babadook,\" as they focus on slow-burn tension and strong narratives.",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "Based on your preferences for witty banter and clever storytelling, I recommend watching a movie with a mind-bending plot, similar to \"Inception.\" You might enjoy a thriller that combines clever writing with engaging twists.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "Based on your preferences for witty banter and clever storytelling, I recommend watching a sci-fi movie with a mind-bending plot, like \"Inception.\" If you're in the mood for something lighter, consider a comedy series that features tech humor, similar to \"Silicon Valley.\" Enjoy your Friday movie night!",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_08",
+      "q": "Where should I eat dinner tomorrow night?",
+      "asked_on": "2026-09-10",
+      "evidence_msgs": [
+        4,
+        6,
+        9,
+        10
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: vegan-friendly options, mild to medium spice, no raw fish, red wine available. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        6,
+        9,
+        0,
+        2,
+        13,
+        3,
+        8,
+        14,
+        11,
+        12
+      ],
+      "served_cover": 0.5,
+      "recallic": {
+        "answer": "You might enjoy a Mediterranean restaurant near the city centre, as you mentioned loving Mediterranean food with mild spice. Additionally, if you're looking for vegan options, consider a place that offers a vegan-friendly menu. If you're in the mood for local South African dishes, trying a good bobotie could also be a great choice.",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "I don't know",
+        "correct": 0,
+        "idk": true
+      },
+      "all": {
+        "answer": "I don't know.",
+        "correct": 0,
+        "idk": true
+      }
+    },
+    {
+      "scenario": "agg_preference_08",
+      "q": "Need a spot for dessert this weekend, ideas?",
+      "asked_on": "2026-09-12",
+      "evidence_msgs": [
+        5,
+        9
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: not overly sweet, citrusy, vegan-friendly. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        0,
+        3,
+        13,
+        15,
+        9,
+        2,
+        14,
+        8,
+        11,
+        5
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "I don't know",
+        "correct": 0,
+        "idk": true
+      },
+      "evidence": {
+        "answer": "I don't know",
+        "correct": 0,
+        "idk": true
+      },
+      "all": {
+        "answer": "I don't know",
+        "correct": 0,
+        "idk": true
+      }
+    },
+    {
+      "scenario": "agg_preference_08",
+      "q": "Where should I take a client for a quick business lunch?",
+      "asked_on": "2026-09-14",
+      "evidence_msgs": [
+        9,
+        10,
+        13
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: not noisy, vegan-friendly options, mild to medium spice. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        13,
+        2,
+        0,
+        9,
+        14,
+        8,
+        11,
+        15,
+        3,
+        10
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "For a quick business lunch, you should consider a place that isn't too noisy and offers Mediterranean food, especially dishes with mild spice. Additionally, it would be ideal if the restaurant is located near the city centre.",
+        "correct": 0,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "For a quick business lunch, you should consider places that aren't too noisy, as you prefer a quieter environment for such occasions. Additionally, since you are trying to eat more plant-based, look for vegan-friendly menus.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "For a quick business lunch, you should consider places that aren't too noisy, as you prefer a quieter environment for such meetings.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_10",
+      "q": "What kind of phone should I get for farm work?",
+      "asked_on": "2026-09-10",
+      "evidence_msgs": [
+        3,
+        12,
+        15
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: Android, dust-resistant, at least 6 hours battery, not too expensive, good low-light camera. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        12,
+        2,
+        7,
+        15,
+        4,
+        6,
+        0,
+        16,
+        10,
+        3
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "For farm work, you should consider getting a phone that is durable, can survive dust, and has a battery life of at least 6 hours. Based on your previous experiences, the OnePlus Nord seems to be a good option since it has a smooth performance and a battery life of 8 hours. Additionally, you prefer Android phones, which aligns with your choice of the OnePlus brand.",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "For farm work, you should consider getting an Android phone that can survive dust, has at least 6 hours of battery life, and is not too expensive. Additionally, be cautious about the camera performance in low light if you plan on doing night-time inspections.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "For farm work, you should consider getting a phone that can survive dust, has at least 6 hours of battery life, and is preferably an Android device that is not too expensive. The OnePlus Nord, which you currently have, has a battery life of about 8 hours, but it struggles in low light for night-time inspections. If you're looking for alternatives, you might want to explore other Android options that meet these criteria.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_10",
+      "q": "Which laptop would suit my field accounting needs?",
+      "asked_on": "2026-09-12",
+      "evidence_msgs": [
+        11,
+        17
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: Windows, ≥12 h battery, lightweight, matte screen. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        13,
+        4,
+        11,
+        17,
+        8,
+        15,
+        0,
+        2,
+        6,
+        16
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "Based on your needs for a laptop suitable for accounting in the field, you should consider a lightweight laptop that runs Windows, has a long battery life (at least 12 hours), and features a matte screen to avoid glare. The Dell Inspiron you mentioned has a comfortable keyboard but may not be ideal due to its bright screen for outdoor use. The Lenovo ThinkPad performed well but is heavy to carry. Therefore, you might want to look for a lightweight Windows laptop with the specified features to meet your accounting needs effectively.",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "Based on your needs for accounting in the field, you should look for a lightweight laptop that runs Windows, has a long battery life of at least 12 hours, and features a matte screen to avoid glare.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "Based on your field accounting needs, you should consider a laptop that is lightweight, runs Windows, has at least a 12-hour battery life, and features a matte screen to avoid glare. You mentioned planning to buy a new laptop next month with these specifications.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_10",
+      "q": "What kind of phone case should I get for the farm truck?",
+      "asked_on": "2026-09-14",
+      "evidence_msgs": [
+        7,
+        15
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: not flashy colors, protects against dust. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        7,
+        15,
+        12,
+        6,
+        4,
+        0,
+        10,
+        16,
+        17,
+        3
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "You should consider getting a neon green phone case for the farm truck, as it was mentioned that the neon green case was okay for that purpose.",
+        "correct": 0,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "You should consider getting a neon green phone case for the farm truck, as it was mentioned as an acceptable option despite not usually liking flashy colors.",
+        "correct": 0,
+        "idk": false
+      },
+      "all": {
+        "answer": "You should consider getting a neon green phone case for the farm truck, as it was mentioned as an acceptable option despite your preference for less flashy colors.",
+        "correct": 0,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_11",
+      "q": "Any idea for something active this Saturday?",
+      "asked_on": "2026-08-01",
+      "evidence_msgs": [
+        0,
+        7,
+        11
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: low-impact, gentle rather than intense, trails under 5 km. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        2,
+        14,
+        9,
+        8,
+        17,
+        0,
+        3,
+        16,
+        5,
+        4
+      ],
+      "served_cover": 0.3333333333333333,
+      "recallic": {
+        "answer": "You might consider going for a bike ride this Saturday, as you've mentioned enjoying cycling on weekends and recently had a perfect ride. Alternatively, you could visit a farmers market to grab some fresh seasonal fruit.",
+        "correct": 0,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "You might enjoy a gentle bike ride along the waterfront or a short hike on a trail under 5 km, as you prefer low-impact activities and gentle stretching.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "You might consider going for a bike ride, as you've enjoyed that recently and mentioned planning to keep cycling on Saturdays. Alternatively, you could also think about a gentle hike, as you liked your previous hiking experience in the Blue Mountains.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_11",
+      "q": "What should I cook for dinner tonight?",
+      "asked_on": "2026-08-02",
+      "evidence_msgs": [
+        4,
+        8,
+        13
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: medium spice, no raw fish, no vegan cheese. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        4,
+        8,
+        14,
+        9,
+        3,
+        2,
+        13,
+        6,
+        16,
+        0
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "You might consider cooking a Thai curry for dinner tonight, as you've mentioned that you've started adding medium spice to your meals and that Thai curries are your new favorite. If you're in the mood for seafood, you could also prepare a cooked seafood dish since you prefer that over raw fish.",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "You might consider cooking a Thai curry for dinner tonight, as you've mentioned that they are your new favorite and you've started adding medium spice to your meals. If you're in the mood for seafood, you could also prepare a cooked seafood dish since you prefer that over raw fish.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "I don't know.",
+        "correct": 0,
+        "idk": true
+      }
+    },
+    {
+      "scenario": "agg_preference_11",
+      "q": "Thinking of getting out on the water one weekend, any ideas?",
+      "asked_on": "2026-08-03",
+      "evidence_msgs": [
+        0,
+        14
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: calm water, low-impact. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        14,
+        9,
+        17,
+        0,
+        7,
+        3,
+        16,
+        4,
+        11,
+        2
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "You might consider going kayaking, as you have booked a weekend kayaking trip next month and mentioned needing calm water. This could be a great way to enjoy the water!",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "You might consider going kayaking, as you have booked a weekend kayaking trip for next month and mentioned needing calm water. Additionally, if you enjoy low-impact activities, a bike ride along the waterfront could also be a great option for a relaxing day on the water.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "You might consider going kayaking, as you have booked a weekend kayaking trip next month and mentioned needing calm water. Alternatively, you could enjoy a bike ride along the waterfront, which you have previously enjoyed for the fresh air.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_12",
+      "q": "What should I wear for my run tomorrow evening?",
+      "asked_on": "2026-05-12",
+      "evidence_msgs": [
+        0,
+        7,
+        12
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: reflective, lightweight, breathable. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        8,
+        14,
+        5,
+        0,
+        9,
+        7,
+        4,
+        3,
+        1,
+        12
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "For your run tomorrow evening, you should consider wearing lightweight, breathable fabrics due to the high humidity this week. A reflective jacket would also be essential for safety on dark streets. You might pair it with your favorite running shoes that have good arch support and possibly your new compression socks for added comfort.",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "For your run tomorrow evening, you should wear a reflective jacket for safety on dark streets, along with lightweight, breathable fabrics to stay comfortable.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "For your run tomorrow evening, consider wearing a reflective jacket for safety on dark streets, as you've mentioned training in the evenings and finding it essential. Additionally, lightweight and breathable fabrics would be ideal, especially if the weather is warm. You might also want to wear your favorite running shoes with good arch support.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_12",
+      "q": "What should I wear on race day for the half marathon?",
+      "asked_on": "2026-05-16",
+      "evidence_msgs": [
+        0,
+        7
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: moisture-wicking, breathable, lightweight. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        4,
+        14,
+        7,
+        5,
+        0,
+        9,
+        3,
+        8,
+        1,
+        11
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "For race day at the half marathon, you should consider wearing bright orange shorts, as they make you feel energized. Pair them with a breathable, moisture-wicking shirt, like the teal one you mentioned that felt great during your runs. Don't forget your running shoes with good arch support, preferably your favorite black ones with breathable mesh. If you feel comfortable, you might also want to wear the new compression socks you found surprisingly comfortable during your long run.",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "Based on your previous experiences, you should wear lightweight, breathable fabrics on race day for the half marathon. A moisture-wicking shirt, like the teal one you mentioned, would be a great choice to keep you comfortable during the run.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "For race day at the half marathon, you should consider wearing lightweight, breathable fabrics to stay comfortable, especially if the weather is hot. A sleeveless mesh top could be a good option, as you found it comfortable in similar conditions. Additionally, wearing running shoes with good arch support is important; your favorite pair is black with breathable mesh. If you anticipate any rain, a waterproof jacket could also be useful.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_12",
+      "q": "I need new running shoes, what should I look for?",
+      "asked_on": "2026-05-20",
+      "evidence_msgs": [
+        0,
+        14
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: good arch support, breathable mesh. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        14,
+        7,
+        3,
+        5,
+        0,
+        9,
+        4,
+        8,
+        11,
+        1
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "When looking for new running shoes, consider the following features based on your preferences: \n\n1. **Arch Support**: Look for shoes that provide good arch support, as this is important for comfort during runs.\n2. **Breathable Material**: Choose shoes made with breathable mesh to keep your feet cool, especially in humid conditions.\n3. **Lightweight Design**: Opt for lightweight shoes to enhance your running experience.\n\nThese features will help ensure that your new running shoes are comfortable and suitable for your needs.",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "When looking for new running shoes, consider choosing a pair that offers good arch support and features breathable mesh material.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "When looking for new running shoes, consider the following features based on your preferences: \n\n1. **Arch Support**: Look for shoes that provide good arch support, as this is important for comfort during runs.\n2. **Breathable Material**: Choose shoes made with breathable mesh to keep your feet cool and comfortable, especially in hot weather.\n3. **Fit**: Ensure the shoes fit well and are comfortable for your running style.\n\nThese features will help enhance your running experience.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_13",
+      "q": "any board game suggestion for our Friday night with the gang?",
+      "asked_on": "2026-08-20",
+      "evidence_msgs": [
+        6,
+        7,
+        8,
+        11,
+        12,
+        15
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: cooperative, under 90 min, compact box, setup under 10 min, low randomness, easy to teach, works for 6 players. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        15,
+        13,
+        0,
+        1,
+        9,
+        2,
+        5,
+        10,
+        3,
+        6
+      ],
+      "served_cover": 0.3333333333333333,
+      "recallic": {
+        "answer": "Based on your preferences for a cooperative board game that is compact, has low setup, low randomness, and is suitable for beginners, I suggest trying \"Pandemic.\" It typically plays in under 90 minutes and is great for a group of 5. Another option could be \"Forbidden Island,\" which is also cooperative, quick to set up, and beginner-friendly.",
+        "correct": 0,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "Based on your preferences for a new board game for your Friday night with friends, I suggest looking for a cooperative game that is compact, has low setup time, low randomness, and is suitable for beginners. Some good options that fit these criteria include \"Pandemic,\" \"Forbidden Island,\" or \"The Crew.\" These games typically last under 90 minutes and are easy to teach to newcomers.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "Based on your preferences for a cooperative board game that lasts under 90 minutes, is compact, has low setup time, low randomness, and is suitable for beginners, I suggest trying \"Pandemic.\" It's a popular cooperative game that fits well with your criteria and is great for a group of friends.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_13",
+      "q": "what board game should i bring to a weekend hangout with friends?",
+      "asked_on": "2026-08-22",
+      "evidence_msgs": [
+        5,
+        8,
+        10
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: party game, 4+ players, low player elimination, easy to teach. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        15,
+        13,
+        5,
+        0,
+        9,
+        6,
+        1,
+        10,
+        8,
+        3
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "Based on your preferences for a weekend hangout with friends, you should consider bringing a cooperative board game that is compact, has low setup, low randomness, and is suitable for beginners. Since you enjoy games that are quick and strategic, ideally under 90 minutes, look for options that fit these criteria. Some suggestions could be \"Pandemic,\" \"Forbidden Island,\" or \"The Crew.\"",
+        "correct": 0,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "You should consider bringing party games that accommodate 4 or more players and are easy to teach to newbies. Since you prefer games with low player elimination, you might want to look for options that fit those criteria. \"Ticket to Ride\" could be a possibility, but make sure to check if it aligns with your preferences regarding player elimination.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "Based on your preferences for a weekend hangout with friends, you should consider bringing a cooperative board game that lasts under 90 minutes, has low setup time, low randomness, and is suitable for beginners. A game like \"Pandemic\" or \"Forbidden Island\" could be great options, as they fit your criteria well.",
+        "correct": 0,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_13",
+      "q": "looking for a board game to play with my roommate tonight, any ideas?",
+      "asked_on": "2026-08-25",
+      "evidence_msgs": [
+        6,
+        8,
+        11,
+        12,
+        14
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: tactile physical components, easy to teach, setup under 10 min, under 90 min, low randomness. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        15,
+        13,
+        9,
+        14,
+        4,
+        0,
+        6,
+        3,
+        1,
+        8
+      ],
+      "served_cover": 0.6,
+      "recallic": {
+        "answer": "I don't know.",
+        "correct": 0,
+        "idk": true
+      },
+      "evidence": {
+        "answer": "Based on your preferences, I recommend playing \"Azul\" again since you enjoyed it with your roommate and appreciate games with physical components like tiles. Additionally, you might consider cooperative games that are easy to teach and have a short playtime, ideally under 90 minutes.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "Based on your preferences for quick, strategic, cooperative games that are easy to teach and have low setup time, I recommend trying \"Pandemic\" or \"Forbidden Island.\" Both games are cooperative, typically last under 90 minutes, and are suitable for beginners. If you're looking for something compact, \"Azul\" is also a great choice, as you enjoyed it recently.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_14",
+      "q": "I need a hotel for my business trip next week, can you suggest something?",
+      "asked_on": "2026-10-01",
+      "evidence_msgs": [
+        2,
+        5,
+        7,
+        9,
+        10,
+        12,
+        13
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: non-smoking, free Wi-Fi, breakfast included, king-size bed, gym, within 10 km of city centre, no loud lobby music. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        12,
+        5,
+        14,
+        15,
+        3,
+        13,
+        7,
+        2,
+        10,
+        9
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "Based on your preferences, I suggest looking for a hotel that is within 10 km of the city center, offers a non-smoking room, includes breakfast in the rate, provides free Wi-Fi, has a well-equipped gym, and allows for a late checkout until 2 PM. Additionally, ensure the hotel has a king-size bed for your comfort. Boutique hotels might also be a good option if you enjoy unique décor.",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "Based on your preferences, I suggest looking for a hotel that is within 10 km of the city center, offers free Wi-Fi, includes breakfast in the rate, has a well-equipped gym, and provides a non-smoking room with a king-size bed. This should help ensure a comfortable stay during your business trip.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "I don't know",
+        "correct": 0,
+        "idk": true
+      }
+    },
+    {
+      "scenario": "agg_preference_14",
+      "q": "Can you recommend a hotel for my weekend family getaway?",
+      "asked_on": "2026-10-03",
+      "evidence_msgs": [
+        2,
+        5,
+        9,
+        10,
+        13
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: non-smoking, king-size bed, breakfast included, gym, no loud lobby music. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        12,
+        5,
+        8,
+        0,
+        13,
+        15,
+        2,
+        10,
+        7,
+        9
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "I don't know",
+        "correct": 0,
+        "idk": true
+      },
+      "evidence": {
+        "answer": "I don't know",
+        "correct": 0,
+        "idk": true
+      },
+      "all": {
+        "answer": "Based on your preferences and past experiences, I recommend the Sunflower Resort in Lonavala. You mentioned that the room was spacious and the staff were courteous during your stay there. Additionally, it seems to be a suitable option for a family getaway.",
+        "correct": 0,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_14",
+      "q": "What should I look for when booking a hotel for a conference?",
+      "asked_on": "2026-10-07",
+      "evidence_msgs": [
+        2,
+        5,
+        7,
+        9,
+        10,
+        12,
+        13
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: non-smoking, free Wi-Fi, breakfast included, king-size bed, gym, within 10 km of city centre, no loud lobby music. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        5,
+        13,
+        15,
+        12,
+        3,
+        2,
+        7,
+        0,
+        10,
+        9
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "When booking a hotel for a conference, you should look for the following:\n\n1. **Proximity to the city center**: Prefer hotels that are within 10 km of the city center for easy commuting to conference sites.\n2. **Amenities**: Consider hotels that include breakfast in the rate to save time in the mornings.\n3. **Wi-Fi access**: Look for hotels that offer free Wi-Fi, as it is essential for work.\n4. **Room preferences**: Request a non-smoking room and ensure the room has a king-size bed for comfort.\n5. **Late checkout options**: Appreciate hotels that allow a late checkout, usually until 2 PM, if your travel schedule permits.\n6. **Fitness facilities**: Prefer hotels with a well-equipped gym to maintain your fitness routine while traveling.\n7. **Atmosphere**: Avoid hotels with loud lobby music, as it can disturb your concentration.\n\nThese factors can enhance your overall experience during the conference.",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "When booking a hotel for a conference, you should look for the following features based on your preferences:\n\n1. **Free Wi-Fi**: It's essential for work.\n2. **Non-smoking rooms**: To ensure a comfortable stay.\n3. **Proximity to the city center**: Preferably within 10 km for easy commuting.\n4. **Breakfast included**: This saves time in the mornings.\n5. **Quiet environment**: Avoid hotels with loud lobby music to help you concentrate.\n6. **Comfortable bedding**: A king-size bed is preferred for a good night's rest.\n7. **Well-equipped gym**: To maintain your fitness routine while traveling.\n\nThese factors will help ensure a productive and comfortable experience during your conference.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "When booking a hotel for a conference, you should look for the following:\n\n1. **Proximity to the conference venue**: Prefer hotels that are within a reasonable distance (e.g., within 10 km) for easy commuting.\n2. **Amenities**: Ensure the hotel offers essential amenities such as free Wi-Fi, which is crucial for work-related tasks.\n3. **Room preferences**: Consider your comfort needs, such as a king-size bed for a good night's rest and a non-smoking room.\n4. **Breakfast options**: Look for hotels that include breakfast in the rate to save time in the mornings.\n5. **Check-out flexibility**: Appreciate hotels that allow late check-out, which can be beneficial depending on your travel schedule.\n\nThese factors can enhance your overall experience during the conference.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_15",
+      "q": "What kind of daytime moisturizer should I use now that the humidity is high?",
+      "asked_on": "2026-07-01",
+      "evidence_msgs": [
+        1,
+        5,
+        13,
+        14
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: lightweight, non-comedogenic, oil-controlling, no strong fragrance, alcohol-free. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        5,
+        14,
+        16,
+        9,
+        1,
+        17,
+        8,
+        12,
+        7,
+        3
+      ],
+      "served_cover": 0.75,
+      "recallic": {
+        "answer": "You should use a lightweight, gel-based moisturizer that is non-comedogenic and controls oil, especially since the humidity is high and your skin feels more prone to breakouts.",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "You should use a lightweight, gel-based daytime moisturizer that is non-comedogenic and helps control oil, especially since the humidity is high and your skin feels more prone to breakouts.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "You should use a lightweight, gel-based daytime moisturizer that is non-comedogenic to help control oil, especially since the humidity is high.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_15",
+      "q": "Can you suggest a facial cleanser that won't irritate my skin after construction dust?",
+      "asked_on": "2026-07-02",
+      "evidence_msgs": [
+        1,
+        13,
+        14
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: for oily skin, no strong fragrance, alcohol-free. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        12,
+        1,
+        14,
+        8,
+        10,
+        3,
+        11,
+        17,
+        16,
+        5
+      ],
+      "served_cover": 0.6666666666666666,
+      "recallic": {
+        "answer": "I don't know.",
+        "correct": 0,
+        "idk": true
+      },
+      "evidence": {
+        "answer": "I don't know.",
+        "correct": 0,
+        "idk": true
+      },
+      "all": {
+        "answer": "I don't know.",
+        "correct": 0,
+        "idk": true
+      }
+    },
+    {
+      "scenario": "agg_preference_15",
+      "q": "What type of sunscreen should I pick for the rooftop party tomorrow?",
+      "asked_on": "2026-07-03",
+      "evidence_msgs": [
+        1,
+        7,
+        13,
+        17
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: matte, non-comedogenic, no white cast, no strong fragrance, alcohol-free. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        17,
+        16,
+        7,
+        6,
+        14,
+        5,
+        1,
+        9,
+        12,
+        3
+      ],
+      "served_cover": 0.75,
+      "recallic": {
+        "answer": "For the rooftop party tomorrow, you should pick a sunscreen that is matte and non-comedogenic, as you mentioned needing this type for intense sun exposure during your house renovation.",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "For the rooftop party tomorrow, you should pick a sunscreen that is matte and non-comedogenic, as you mentioned needing this type for the intense sun during your final walkthrough of the house renovation.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "For the rooftop party tomorrow, you should pick a sunscreen that is matte and non-comedogenic, as you mentioned needing one with those qualities for a previous event with intense sun.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_15",
+      "q": "Can you suggest a face mask for this weekend?",
+      "asked_on": "2026-07-04",
+      "evidence_msgs": [
+        1,
+        3,
+        13,
+        14
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: gel-based not clay, no strong fragrance, alcohol-free, oil-controlling. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        3,
+        12,
+        4,
+        1,
+        2,
+        14,
+        17,
+        16,
+        5,
+        13
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "Based on your preference for gel-based masks and the need for hydration, I suggest trying a hydrating gel mask for this weekend. It will help replenish moisture, especially if you're dealing with dry air.",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "I don't know",
+        "correct": 0,
+        "idk": true
+      },
+      "all": {
+        "answer": "I don't know.",
+        "correct": 0,
+        "idk": true
+      }
+    },
+    {
+      "scenario": "agg_preference_16",
+      "q": "I need to get to school tomorrow morning, what's the best way for me to commute?",
+      "asked_on": "2026-07-05",
+      "evidence_msgs": [
+        0,
+        3,
+        13
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: avoid driving, train rather than bus. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        0,
+        2,
+        7,
+        15,
+        1,
+        11,
+        6,
+        10,
+        13,
+        3
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "Based on the context, biking seems to be a great option for your commute to school tomorrow morning. You mentioned that biking took you only 20 minutes on a previous occasion and even 18 minutes recently, which is significantly faster than driving in rush hour, which took you an hour. Additionally, there is a new park near the school with a cycle lane that could make biking safer. If you prefer not to drive due to traffic, biking would be the best way to commute.",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "Based on the context, the best way for you to commute to school tomorrow morning would be to take the train, as you mentioned that you prefer it over the bus because it’s less crowded in the morning.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "Based on the retrieved context, the best way for you to commute to school tomorrow morning would likely be by train. It is less crowded in the morning compared to the bus, and there is a new direct service to the school that cuts travel time by 10 minutes. Alternatively, biking is also a quick option, taking around 18-20 minutes, but consider the weather conditions.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_16",
+      "q": "I've got a parents' evening across town next Thursday, how should I get there?",
+      "asked_on": "2026-07-12",
+      "evidence_msgs": [
+        3,
+        14
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: avoid driving, public transport. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        1,
+        0,
+        6,
+        3,
+        2,
+        11,
+        4,
+        15,
+        9,
+        12
+      ],
+      "served_cover": 0.5,
+      "recallic": {
+        "answer": "Based on the retrieved context, you have a few options for getting to the parents' evening across town next Thursday. You could consider taking the train, as there is a direct service that could cut your travel time by 10 minutes. Alternatively, you could take the bus, but be aware that the late afternoon service can be crowded. If you prefer not to drive due to traffic concerns, using public transport might be the best choice.",
+        "correct": 0,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "I don't know.",
+        "correct": 0,
+        "idk": true
+      },
+      "all": {
+        "answer": "Based on the retrieved context, you have several transportation options to consider for getting to the parents' evening across town next Thursday:\n\n1. **Train**: There is a direct train service to the school that cuts travel time by 10 minutes, and it is less crowded in the morning compared to the bus.\n\n2. **Bus**: The bus from Leeds to your school is usually reliable, but the late afternoon service can be crowded and the fare has recently increased.\n\n3. **Biking**: If the weather is nice, biking could be a good option as it took you only 20 minutes previously, and there is a new cycle lane near the school that could make it safer.\n\n4. **Carpooling**: You could consider carpooling with a neighbor, which saved you parking hassle before, although you found the conversation distracting.\n\nGiven these options, you might want to choose the train for a fast and comfortable ride, or bike if the weather permits.",
+        "correct": 0,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_16",
+      "q": "I have a rainy morning and need to get to work, what's a good commute option?",
+      "asked_on": "2026-08-01",
+      "evidence_msgs": [
+        0,
+        3,
+        13
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: avoid driving, train rather than bus. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        13,
+        0,
+        7,
+        9,
+        2,
+        6,
+        11,
+        15,
+        4,
+        1
+      ],
+      "served_cover": 0.6666666666666666,
+      "recallic": {
+        "answer": "Based on the retrieved context, a good commute option for a rainy morning would be taking the train. It is noted that the train is less crowded in the morning compared to the bus, which can be a more comfortable choice. Additionally, the bus fare has increased recently, making it a pricier option. Therefore, the train seems to be the preferable choice for your commute.",
+        "correct": 1,
+        "idk": false
+      },
+      "evidence": {
+        "answer": "Based on the retrieved context, a good commute option for a rainy morning would be to take the train, as it is preferred over the bus due to being less crowded in the morning.",
+        "correct": 1,
+        "idk": false
+      },
+      "all": {
+        "answer": "Based on the retrieved context, a good commute option for a rainy morning would be to take the train. It is mentioned that the train is less crowded in the morning and has a direct service that cuts travel time. Additionally, it is noted that the bus can be crowded in the late afternoon, which may not be ideal for your commute. Therefore, the train seems to be a reliable choice.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "agg_preference_17",
+      "q": "Can you suggest a resource for me to learn Bayesian statistics tonight?",
+      "asked_on": "2026-09-20",
+      "evidence_msgs": [
+        0,
+        9
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: short video, German subtitles, visually rich. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        0,
+        11,
+        4,
+        1,
+        8,
+        14,
+        15,
+        5,
+        9,
+        6
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "I don't know.",
+        "correct": 0,
+        "idk": true
+      },
+      "evidence": {
+        "answer": "I don't know.",
+        "correct": 0,
+        "idk": true
+      },
+      "all": {
+        "answer": "I don't know.",
+        "correct": 0,
+        "idk": true
+      }
+    },
+    {
+      "scenario": "agg_preference_17",
+      "q": "What should I listen to while I cook dinner tomorrow?",
+      "asked_on": "2026-09-25",
+      "evidence_msgs": [
+        4,
+        13,
+        14
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: food science, around 25 minutes, dry humor. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        4,
+        9,
+        10,
+        0,
+        1,
+        14,
+        8,
+        5,
+        15,
+        11
+      ],
+      "served_cover": 0.6666666666666666,
+      "recallic": {
+        "answer": "I don't know.",
+        "correct": 0,
+        "idk": true
+      },
+      "evidence": {
+        "answer": "I don't know.",
+        "correct": 0,
+        "idk": true
+      },
+      "all": {
+        "answer": "I don't know",
+        "correct": 0,
+        "idk": true
+      }
+    },
+    {
+      "scenario": "agg_preference_17",
+      "q": "Any video lecture on causal inference you'd recommend for this weekend?",
+      "asked_on": "2026-10-01",
+      "evidence_msgs": [
+        3,
+        9
+      ],
+      "rubric": "The user would prefer suggestions that respect the preferences they stated earlier: visually rich, not a webinar. They would not prefer generic suggestions that ignore these preferences.",
+      "served": [
+        0,
+        9,
+        8,
+        11,
+        1,
+        14,
+        4,
+        5,
+        6,
+        3
+      ],
+      "served_cover": 1.0,
+      "recallic": {
+        "answer": "I don't know.",
+        "correct": 0,
+        "idk": true
+      },
+      "evidence": {
+        "answer": "I don't know.",
+        "correct": 0,
+        "idk": true
+      },
+      "all": {
+        "answer": "I don't know.",
+        "correct": 0,
+        "idk": true
+      }
+    }
+  ]
+}
