@@ -330,7 +330,9 @@ def record_decision(request: DecisionRequest, auth=Depends(verify_api_key)):
             agent_id=writer, memory_type=memory_type, client_metadata=request.metadata, timestamp=request.timestamp)
     except ValueError as e:
         raise HTTPException(status_code=422, detail=str(e))
-    audit.note(memory_ids=result.get("memory_id"))
+    # the subject and choice are memory content, so they stay out of the audit event (like a store's text)
+    audit.note(memory_ids=result.get("memory_id"),
+               detail={"replaces": result["replaces"]} if result.get("replaces") else None)
     return envelope({k: result.get(k) for k in
                      ("status", "memory_id", "subject", "current", "replaces", "conflicts", "total_ms")})
 
