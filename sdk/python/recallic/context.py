@@ -30,10 +30,21 @@ MIN_MARGIN = 0.0  # Recallic's own answer is used when the LLM declines and the 
 _DECLINES = re.compile(r"\s*(?:i (?:don'?t|do not) know|i (?:don'?t|do not) have (?:a |any )?record|unknown\b)", re.I)
 
 
-def _when(ts: Any) -> str:
+def _zone(name: Optional[str]):
+    """The zone a recall says its dates are in (server `time.zone`); UTC for older servers or an unknown name."""
+    if not name or str(name).upper() in ("UTC", "Z", "ETC/UTC"):
+        return timezone.utc
     try:
-        return datetime.fromtimestamp(float(ts), tz=timezone.utc).strftime("%d %b %Y")
-    except (TypeError, ValueError):
+        from zoneinfo import ZoneInfo
+        return ZoneInfo(str(name))
+    except Exception:  # no tz database (e.g. Windows without tzdata): UTC, as before
+        return timezone.utc
+
+
+def _when(ts: Any, zone: Optional[str] = None, fmt: str = "%d %b %Y") -> str:
+    try:
+        return datetime.fromtimestamp(float(ts), tz=_zone(zone)).strftime(fmt)
+    except (TypeError, ValueError, OverflowError, OSError):
         return ""
 
 
@@ -44,7 +55,7 @@ def format_context(out: Dict[str, Any], limit: int = 10, header: str = HEADER) -
         return NO_RECORD
     lines = [header, VALIDITY]
     for m in memories[:limit]:
-        when = _when(m.get("timestamp"))
+        when = _when(m.get("timestamp"), out.get("timezone"))
         lines.append(f"- {('[' + when + '] ') if when else ''}{m.get('content_resolved') or m.get('content', '')}")
     computed = out.get("computed_answer")
     if computed and computed.get("text"):
@@ -59,10 +70,7 @@ def _answer_prompt_memories(out: Dict[str, Any], limit: int) -> str:
     """The exact memory block measured with ANSWER_SYSTEM (the benchmark's answer prompt)."""
     lines = []
     for m in ((out or {}).get("memories") or [])[:limit]:
-        try:
-            day = datetime.fromtimestamp(float(m.get("timestamp")), tz=timezone.utc).strftime("%Y-%m-%d")
-        except (TypeError, ValueError):
-            day = ""
+        day = _when(m.get("timestamp"), out.get("timezone"), "%Y-%m-%d")
         lines.append(f"- {('[' + day + '] ') if day else ''}{m.get('content_resolved') or m.get('content', '')}")
     return "Memories:\n" + (VALIDITY + "\n" + "\n".join(lines) if lines else "(none)")
 

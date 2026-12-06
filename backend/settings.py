@@ -10,6 +10,7 @@ Environment variables:
   RECALLIC_ENGINE_URL     vector engine base URL (overrides engine.url)
   RECALLIC_INTERNAL_KEY   shared secret for the vector engine (required)
   RECALLIC_EMBEDDING_PROVIDER  overrides models.embedding_provider
+  RECALLIC_TIMEZONE       time zone for reading and showing dates (overrides time.zone; default UTC)
   CORS_ALLOWED_ORIGINS    comma-separated origins (overrides api.cors_allowed_origins)
 """
 import os
@@ -55,6 +56,35 @@ def get(path, default=None):
             return default
         node = node[part]
     return node
+
+
+# ---------------------------------------------------------------------------
+# Time zone
+# ---------------------------------------------------------------------------
+def tz_name():
+    """IANA name of the zone dates are read and shown in: "last week", "in March 2024" and the day a memory was
+    said all depend on it (a message at 03:00 in Kolkata is the previous day in UTC). Default UTC."""
+    name = (os.environ.get("RECALLIC_TIMEZONE") or get("time.zone") or "UTC").strip()
+    return name if _zone(name) is not None else "UTC"
+
+
+def tz():
+    """The zone for date arithmetic (a tzinfo); see tz_name()."""
+    return _zone(tz_name())
+
+
+@lru_cache(maxsize=8)
+def _zone(name):
+    from datetime import timezone
+    if name.upper() in ("UTC", "Z", "ETC/UTC"):
+        return timezone.utc
+    try:
+        from zoneinfo import ZoneInfo
+        return ZoneInfo(name)
+    except Exception:  # unknown name or no tz database: dates stay in UTC rather than failing every request
+        import logging
+        logging.getLogger(__name__).warning("unknown time zone %r (time.zone / RECALLIC_TIMEZONE): using UTC", name)
+        return None
 
 
 # ---------------------------------------------------------------------------

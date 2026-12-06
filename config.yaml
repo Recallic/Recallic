@@ -81,6 +81,13 @@ models:
     embedding_model: ""
 
 # ============================================================================
+# Time zone dates are read and shown in ("last week", "in March 2024", the day a memory was said), as an IANA name,
+# e.g. "Asia/Kolkata". Recall reports it, and the SDKs and MCP server show dates in it. Env RECALLIC_TIMEZONE overrides.
+# ============================================================================
+time:
+  zone: "UTC"
+
+# ============================================================================
 # Storage (SQLite databases, API key hashes, learned model files)
 # ============================================================================
 storage:

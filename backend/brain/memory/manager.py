@@ -226,10 +226,13 @@ class MemoryManager:
     def retrieve(self, user_id, query, agent_id="default_agent", limit=5, return_candidates=False, deep=None,
                  keep_on_decline=None, mode=None, adaptive=None, partitions=None):
         """partitions: recall across these memory partitions together (Recallic Spaces); None = user_id alone."""
-        return self.recall_engine.multi_stage_recall(user_id, query, agent_id=agent_id, top_k=limit,
-                                                     return_candidates=return_candidates, deep=deep,
-                                                     keep_on_decline=keep_on_decline, mode=mode, adaptive=adaptive,
-                                                     partitions=partitions)
+        out = self.recall_engine.multi_stage_recall(user_id, query, agent_id=agent_id, top_k=limit,
+                                                    return_candidates=return_candidates, deep=deep,
+                                                    keep_on_decline=keep_on_decline, mode=mode, adaptive=adaptive,
+                                                    partitions=partitions)
+        if isinstance(out, dict):
+            out["timezone"] = settings.tz_name()  # the zone dates were read in; clients show memory dates in it
+        return out
 
     # ------------------------------------------------------------------
     # Deletion (removes every derived copy)

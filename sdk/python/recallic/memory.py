@@ -20,19 +20,23 @@ class Memory:
 
     def store(self, content: str, agent_id: str = "default_agent", memory_type: str = "private",
               user_id: Optional[str] = None, metadata: Optional[Dict] = None,
-              timestamp: Optional[float] = None) -> Dict[str, Any]:
+              timestamp: Optional[float] = None, space: Optional[str] = None) -> Dict[str, Any]:
         """
         memory_type: "private" (only this agent) or "shared" (all of the user's agents).
         timestamp: when the message was originally said (Unix seconds; server 0.2.5+). Default: now.
+        space: with a Recallic Spaces key (rs_...), the id of the space to write to. Default: the agent's own
+        private space.
         """
-        return self.client.request("POST", "/memory/store", data={
-            "content": content, "agent_id": agent_id, "memory_type": memory_type,
-            "user_id": user_id, "metadata": metadata, "timestamp": timestamp})
+        data = {"content": content, "agent_id": agent_id, "memory_type": memory_type,
+                "user_id": user_id, "metadata": metadata, "timestamp": timestamp}
+        if space:
+            data["space"] = space
+        return self.client.request("POST", "/memory/store", data=data)
 
     BATCH_SIZE = 100  # server api.max_batch_items
 
     def store_many(self, items: List[Any], agent_id: str = "default_agent", memory_type: str = "private",
-                   user_id: Optional[str] = None) -> Dict[str, Any]:
+                   user_id: Optional[str] = None, space: Optional[str] = None) -> Dict[str, Any]:
         """
         Stores several messages in as few requests as possible (server 0.2.6+; an older server gets one store
         per message). Each item is a string or {"content", "timestamp"?, "metadata"?, "memory_type"?}.
@@ -44,8 +48,10 @@ class Memory:
         for start in range(0, len(rows), self.BATCH_SIZE):
             chunk = rows[start:start + self.BATCH_SIZE]
             try:
-                out = self.client.request("POST", "/memory/store_batch", data={
-                    "items": chunk, "agent_id": agent_id, "memory_type": memory_type, "user_id": user_id})
+                body = {"items": chunk, "agent_id": agent_id, "memory_type": memory_type, "user_id": user_id}
+                if space:
+                    body["space"] = space
+                out = self.client.request("POST", "/memory/store_batch", data=body)
                 results.extend(out["results"])
             except RecallicError as e:
                 if e.status not in (404, 405):
@@ -53,15 +59,21 @@ class Memory:
                 for row in sorted(chunk, key=lambda r: (r.get("timestamp") is None, r.get("timestamp") or 0)):
                     row["_result"] = self.store(row["content"], agent_id=agent_id,
                                                 memory_type=row.get("memory_type") or memory_type, user_id=user_id,
-                                                metadata=row.get("metadata"), timestamp=row.get("timestamp"))
+                                                metadata=row.get("metadata"), timestamp=row.get("timestamp"),
+                                                space=space)
                 results.extend(row.pop("_result") for row in chunk)
         stored = sum(r.get("status") == "stored" for r in results)
         return {"stored": stored, "skipped_duplicates": len(results) - stored, "results": results}
 
     def recall(self, query: str, limit: int = 10, agent_id: str = "default_agent",
                user_id: Optional[str] = None, deep: Optional[bool] = None,
-               keep_on_decline: Optional[bool] = None, mode: Optional[str] = None) -> Dict[str, Any]:
+               keep_on_decline: Optional[bool] = None, mode: Optional[str] = None,
+               spaces: Optional[Any] = None) -> Dict[str, Any]:
         """
+        spaces: with a Recallic Spaces key (rs_...), search only these space ids (one id or a list). Default: every
+        space the key can read, together; each memory then says its "space". Memory dates are in the server's time
+        zone, given as out["timezone"].
+
         mode: how readily recall answers. "cautious" reads with a stricter reader (more "I don't know", fewer
         wrong answers to trick questions), "cautious_lite" is cautious with a second, re-ranked try before it
         declines (fewer refusals, still declines most trick questions; needs a server that has this mode), "balanced" is the default, "helpful" answers more counting / ordering / time questions (fewer
@@ -81,7 +93,16 @@ class Memory:
             data["keep_on_decline"] = keep_on_decline
         if mode is not None:
             data["mode"] = mode
+        if spaces:
+            data["spaces"] = [spaces] if isinstance(spaces, str) else list(spaces)
         return self.client.request("POST", "/memory/recall", data=data)
+
+    def spaces(self) -> List[Dict[str, Any]]:
+        """
+        The spaces a Recallic Spaces key (rs_...) can use: [{"id", "name", "level", "can_delete", "private"}], level
+        "read", "write" or "manage". Raises RecallicError on a server without Recallic Spaces or with another key.
+        """
+        return (self.client.request("GET", "/org/whoami") or {}).get("spaces", [])
 
     def context(self, query: str, limit: int = 10, agent_id: str = "default_agent", user_id: Optional[str] = None,
                 **recall_kwargs: Any) -> str:

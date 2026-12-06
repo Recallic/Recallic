@@ -733,8 +733,8 @@ def check(checker, question, memories, threshold, read=None, speaker=None):
 # ---------------------------------------------------------------- computed answers
 
 def _day(ts):
-    from datetime import datetime, timezone
-    return datetime.fromtimestamp(float(ts), tz=timezone.utc).date()
+    from datetime import datetime
+    return datetime.fromtimestamp(float(ts), tz=settings.tz()).date()
 
 
 def _span_text(days, kind_hint=""):

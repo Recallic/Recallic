@@ -17,7 +17,9 @@ Rules only, no model; questions whose time is not one of these forms are left al
 """
 import calendar
 import re
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timedelta
+
+from backend import settings
 
 _MONTHS = {m.lower(): i for i, m in enumerate(calendar.month_name) if m}
 _MONTHS.update({m.lower(): i for i, m in enumerate(calendar.month_abbr) if m})
@@ -40,11 +42,11 @@ _WORDS = {"a": 1, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5}
 
 
 def _end_of_year(y):
-    return datetime(y, 12, 31, 23, 59, 59, tzinfo=timezone.utc).timestamp()
+    return datetime(y, 12, 31, 23, 59, 59, tzinfo=settings.tz()).timestamp()
 
 
 def _end_of_month(y, m):
-    return datetime(y, m, calendar.monthrange(y, m)[1], 23, 59, 59, tzinfo=timezone.utc).timestamp()
+    return datetime(y, m, calendar.monthrange(y, m)[1], 23, 59, 59, tzinfo=settings.tz()).timestamp()
 
 
 _FIRST_PERSON = re.compile(r"\b(?:i|my|me|mine|i'm|i've|i'd|we|our|us)\b", re.I)
@@ -54,14 +56,14 @@ def parse(query, now=None):
     q = str(query or "")
     if not _FIRST_PERSON.search(q):
         return None  # "What did Mel paint in July 2023?" is an event question about someone else, not the user's state
-    now_dt = datetime.fromtimestamp(now, tz=timezone.utc) if now else datetime.now(timezone.utc)
+    now_dt = datetime.fromtimestamp(now, tz=settings.tz()) if now else datetime.now(settings.tz())
     for kind, rx in _FORMS:
         m = rx.search(q)
         if not m:
             continue
         if kind == "before_date":
             month = _MONTHS[m.group("month").lower().rstrip(".")]
-            at = datetime(int(m.group("year")), month, int(m.group("day")), tzinfo=timezone.utc).timestamp() - 1
+            at = datetime(int(m.group("year")), month, int(m.group("day")), tzinfo=settings.tz()).timestamp() - 1
             return {"at": at, "phrase": m.group(0)} if at < now_dt.timestamp() else None
         if kind == "before":
             return {"before": m.group("value").rstrip(".?!,"), "phrase": m.group(0)}
@@ -112,11 +114,11 @@ def effective_time(memory):
     m = _SINCE.search(str(memory.get("content") or ""))
     if not m or not said:
         return said
-    said_dt = datetime.fromtimestamp(said, tz=timezone.utc)
+    said_dt = datetime.fromtimestamp(said, tz=settings.tz())
     explicit = m.group("year") or m.group("year_only")
     year = int(explicit) if explicit else said_dt.year
     month = _MONTHS[m.group("month").lower().rstrip(".")] if m.group("month") else 1
-    start = datetime(year, month, 1, tzinfo=timezone.utc)
+    start = datetime(year, month, 1, tzinfo=settings.tz())
     if not explicit and start > said_dt:
-        start = datetime(year - 1, month, 1, tzinfo=timezone.utc)  # "since November", said in March: last November
+        start = datetime(year - 1, month, 1, tzinfo=settings.tz())  # "since November", said in March: last November
     return min(said, start.timestamp())

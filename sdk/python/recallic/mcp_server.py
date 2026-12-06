@@ -8,6 +8,10 @@ Environment:
     RECALLIC_API_KEY    your Recallic API key (required)
     RECALLIC_URL        API base URL (default http://localhost:8000)
     RECALLIC_AGENT_ID   agent name for memories written through this client (default "mcp")
+    RECALLIC_USER_ID    with a service key: the end user this server acts for
+    RECALLIC_SPACE      with a Recallic Spaces key (rs_...): the space store_memory writes to by default (name or
+                        id). The model can name another space it may write to; recall searches every space the
+                        key can read unless the model names some.
 
 Claude Desktop / Cursor configuration (mcpServers):
 
@@ -64,7 +68,10 @@ TOOLS = [
                    "description": "Maximum number of memories returned."},
          "deep": {"type": "boolean", "default": False,
                   "description": "Read the candidates more carefully (slower). Use when the answer is spread over "
-                                 "several things the user said, e.g. 'what are all the places I've visited?'."}},
+                                 "several things the user said, e.g. 'what are all the places I've visited?'."},
+         "spaces": {"type": "array", "items": {"type": "string"},
+                    "description": "Recallic Spaces only: search just these spaces (names or ids). Default: every "
+                                   "space you can read."}},
          "required": ["query"]}},
     {"name": "store_memory",
      "description": "Save a durable fact, preference, plan or decision the user shared, for later conversations. "
@@ -76,7 +83,10 @@ TOOLS = [
      "inputSchema": {"type": "object", "properties": {
          "content": {"type": "string", "description": "The memory in the user's own words (up to 20,000 characters)."},
          "memory_type": {"type": "string", "enum": ["shared", "private"], "default": "shared",
-                         "description": "shared: visible to all of the user's agents; private: only this one."}},
+                         "description": "shared: visible to all of the user's agents; private: only this one."},
+         "space": {"type": "string",
+                   "description": "Recallic Spaces only: the space to save it in (name or id). Default: the space "
+                                  "this server is set up for."}},
          "required": ["content"]}},
     {"name": "confirm_answer",
      "description": "Report which memories from a recall_memory result actually answered the user, after you used "
@@ -129,32 +139,92 @@ def _log(*args):
 
 
 class RecallicMCP:
-    def __init__(self, memory, agent_id="mcp", user_id=None):
+    def __init__(self, memory, agent_id="mcp", user_id=None, space=None):
         # user_id: with a "service" key, the end user this server acts for (RECALLIC_USER_ID); None: the key's own user
+        # space: with a Recallic Spaces key, the space store_memory writes to by default (RECALLIC_SPACE, name or id)
         self.memory, self.agent_id, self.user_id = memory, agent_id, user_id or None
         self._u = {"user_id": self.user_id} if self.user_id else {}  # passed only when set
+        self.default_space, self._space_rows = space or None, None
+
+    # -- Recallic Spaces ----------------------------------------------------
+    def _spaces(self):
+        """The spaces this key can use ([] on a server or key without Recallic Spaces); asked once, then kept."""
+        if self._space_rows is None:
+            try:
+                self._space_rows = list(self.memory.spaces() or [])
+            except Exception:
+                return []  # not a Spaces key, or the server is not reachable yet: ask again next time
+        return self._space_rows
+
+    def _space_name(self, space_id):
+        return next((r.get("name") for r in self._spaces() if r.get("id") == space_id), None)
+
+    def _resolve(self, ref, write=False):
+        """A space id from a name or id the model gave; a clear error listing the choices otherwise."""
+        rows = [r for r in self._spaces() if not write or r.get("level") in ("write", "manage")]
+        if not self._spaces():
+            raise ValueError("this Recallic server has no spaces for this key; leave out the space")
+        key = str(ref).strip()
+        hit = next((r for r in rows if r.get("id") == key), None) or \
+            next((r for r in rows if str(r.get("name", "")).casefold() == key.casefold()), None)
+        if not hit:
+            names = ", ".join(r.get("name") or r.get("id") for r in rows) or "none"
+            raise ValueError(f"no space {key!r} you can {'write to' if write else 'read'}; choose one of: {names}")
+        return hit["id"]
+
+    def tools(self):
+        """The tool list, with the spaces this key can use named in the descriptions (Recallic Spaces only)."""
+        rows = self._spaces()
+        if not rows:
+            return TOOLS
+        def names(write):
+            return ", ".join(r.get("name") or r["id"] for r in rows
+                             if not write or r.get("level") in ("write", "manage"))
+        out = []
+        for t in TOOLS:
+            t = json.loads(json.dumps(t))
+            props = t["inputSchema"]["properties"]
+            if "space" in props:
+                default = ((self._space_name(self.default_space) or self.default_space) if self.default_space
+                           else "your own private space")
+                props["space"]["description"] += f" Spaces you can write to: {names(True)}. Default here: {default}."
+            if "spaces" in props:
+                props["spaces"]["description"] += f" Spaces you can read: {names(False)}."
+            out.append(t)
+        return out
 
     # -- tools ------------------------------------------------------------
-    def _recall(self, query, limit=5, deep=False):
+    def _recall(self, query, limit=5, deep=False, spaces=None):
         # keep_on_decline: memories even when Recallic is unsure (measured: more right answers, eval/results/
         # mem0_comparison/asof-fresh4-2026-12-03); each memory dated, a fact holds until a later memory changes it
-        out = self.memory.recall(query, limit=int(limit), agent_id=self.agent_id, keep_on_decline=True, **self._u,
-                                 **({"deep": True} if deep else {}))
+        extra = {"deep": True} if deep else {}
+        if spaces:
+            extra["spaces"] = [self._resolve(x) for x in ([spaces] if isinstance(spaces, str) else spaces)]
+        out = self.memory.recall(query, limit=int(limit), agent_id=self.agent_id, keep_on_decline=True,
+                                 **({} if spaces else self._u), **extra)
+        zone = out.get("timezone")
         lines = [f"status: {out.get('status')}", f"reason: {(out.get('receipt') or {}).get('reason', '')}",
                  f"recall_id: {out.get('recall_id')}"]
         memories = out.get("memories", [])
         if memories:
             lines.append(VALIDITY)
         for m in memories:
-            when = _when(m.get("timestamp"))
+            when = _when(m.get("timestamp"), zone)
+            where = self._space_name(m.get("space")) if m.get("space") else None
             answer = f" | answer: {m['answer']}" if m.get("answer") and out.get("status") == "CONSISTENT" else ""
-            lines.append(f"- [memory {m.get('id')}]{(' [' + when + ']') if when else ''} "
+            lines.append(f"- [memory {m.get('id')}]{(' [' + where + ']') if where else ''}"
+                         f"{(' [' + when + ']') if when else ''} "
                          f"{m.get('content_resolved') or m.get('content')}{answer} (relevance {m.get('relevance')})")
         if memories and out.get("status") != "CONSISTENT":
             lines.append(UNSURE_NOTE)
         return "\n".join(lines)
 
-    def _store(self, content, memory_type="shared"):
+    def _store(self, content, memory_type="shared", space=None):
+        target = space or self.default_space
+        if target:
+            sid = self._resolve(target, write=True)
+            out = self.memory.store(content, agent_id=self.agent_id, memory_type=memory_type, space=sid)
+            return f"{out.get('status')}: memory {out.get('memory_id')} in {self._space_name(sid) or sid}"
         out = self.memory.store(content, agent_id=self.agent_id, memory_type=memory_type, **self._u)
         return f"{out.get('status')}: memory {out.get('memory_id')}"
 
@@ -199,7 +269,7 @@ class RecallicMCP:
             elif method == "ping":
                 result = {}
             elif method == "tools/list":
-                result = {"tools": TOOLS}
+                result = {"tools": self.tools()}
             elif method == "tools/call":
                 try:
                     text = self.call_tool(params.get("name"), params.get("arguments"))
@@ -241,7 +311,7 @@ def main():
     memory = Memory(api_key=key, base_url=(os.environ.get("RECALLIC_URL") or os.environ.get("RECALLIX_URL") or "http://localhost:8000"))
     _log(f"recallic MCP server ready ({os.environ.get('RECALLIC_URL') or os.environ.get('RECALLIX_URL') or 'http://localhost:8000'})")
     RecallicMCP(memory, (os.environ.get("RECALLIC_AGENT_ID") or os.environ.get("RECALLIX_AGENT_ID") or "mcp"),
-                os.environ.get("RECALLIC_USER_ID")).serve()
+                os.environ.get("RECALLIC_USER_ID"), os.environ.get("RECALLIC_SPACE")).serve()
     return 0
 
 

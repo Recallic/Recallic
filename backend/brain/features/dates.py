@@ -15,7 +15,7 @@ week has no single date; weekday expressions also give the exact date ("last Fri
 Friday before 14 September 2022").
 """
 import re
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timedelta
 
 from backend import settings
 
@@ -94,7 +94,7 @@ def resolve(text, timestamp):
     """[{"text", "start", "end", "value"}] for each definite relative date in `text`, said at `timestamp`."""
     if not text or timestamp is None:
         return []
-    ref = datetime.fromtimestamp(float(timestamp), tz=timezone.utc).date()
+    ref = datetime.fromtimestamp(float(timestamp), tz=settings.tz()).date()  # the day it was said, where it was said
     found = []
     taken = []
     for rx, fn in _COMPILED:
