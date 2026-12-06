@@ -1,0 +1,1054 @@
+{
+ "fresh4_sh|0": {
+  "answer": "zloty",
+  "gold": [
+   "cedi"
+  ],
+  "correct": false
+ },
+ "fresh4_sh|1": {
+  "answer": "Norway",
+  "gold": [
+   "Norway"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|2": {
+  "answer": "Song Kang-ho",
+  "gold": [
+   "Song Kang-ho"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|3": {
+  "answer": "Toyota",
+  "gold": [
+   "Toyota"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|4": {
+  "answer": "Meryl Streep",
+  "gold": [
+   "Oscar Niemeyer"
+  ],
+  "correct": false
+ },
+ "fresh4_sh|5": {
+  "answer": "Denzel Washington",
+  "gold": [
+   "Isaac Asimov"
+  ],
+  "correct": false
+ },
+ "fresh4_sh|6": {
+  "answer": "Turkish",
+  "gold": [
+   "Turkish"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|7": {
+  "answer": "Urdu-language",
+  "gold": [
+   "Norwegian"
+  ],
+  "correct": false
+ },
+ "fresh4_sh|8": {
+  "answer": "New Order",
+  "gold": [
+   "The National"
+  ],
+  "correct": false
+ },
+ "fresh4_sh|9": {
+  "answer": "Asia",
+  "gold": [
+   "Asia"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|10": {
+  "answer": "Zadie Smith",
+  "gold": [
+   "Zadie Smith"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|11": {
+  "answer": "Turkey",
+  "gold": [
+   "Turkey"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|12": {
+  "answer": "Bayern Munich",
+  "gold": [
+   "Bayern Munich"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|13": {
+  "answer": "Pacific Ocean",
+  "gold": [
+   "Pacific Ocean"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|14": {
+  "answer": "Xiaomi",
+  "gold": [
+   "Xiaomi"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|15": {
+  "answer": "reggae",
+  "gold": [
+   "reggae"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|16": {
+  "answer": "Hanoi",
+  "gold": [
+   "Hanoi"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|17": {
+  "answer": "Sergey Brin",
+  "gold": [
+   "Sergey Brin"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|18": {
+  "answer": "Pablo Neruda",
+  "gold": [
+   "Robert Plant"
+  ],
+  "correct": false
+ },
+ "fresh4_sh|19": {
+  "answer": "Charles Dickens",
+  "gold": [
+   "Charles Dickens"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|20": {
+  "answer": "1961",
+  "gold": [
+   "1961"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|21": {
+  "answer": "Adobe",
+  "gold": [
+   "Adobe"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|22": {
+  "answer": "Based on the provided Knowledge Pool, the memories do not state where Celtic plays its home games (they only mention the league they compete in and that Haruki Murakami plays for them).",
+  "gold": [
+   "Bucharest"
+  ],
+  "correct": false
+ },
+ "fresh4_sh|23": {
+  "answer": "Brazil",
+  "gold": [
+   "Brazil"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|24": {
+  "answer": "Slovak",
+  "gold": [
+   "Catalan"
+  ],
+  "correct": false
+ },
+ "fresh4_sh|25": {
+  "answer": "H. G. Wells",
+  "gold": [
+   "H. G. Wells"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|26": {
+  "answer": "Nokia",
+  "gold": [
+   "Nokia"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|27": {
+  "answer": "Cairo",
+  "gold": [
+   "Cairo"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|28": {
+  "answer": "Jeff Bezos",
+  "gold": [
+   "Jeff Bezos"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|29": {
+  "answer": "Chanel",
+  "gold": [
+   "Baidu"
+  ],
+  "correct": false
+ },
+ "fresh4_sh|30": {
+  "answer": "Budapest",
+  "gold": [
+   "Budapest"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|31": {
+  "answer": "Valencia CF",
+  "gold": [
+   "Valencia CF"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|32": {
+  "answer": "Marseille",
+  "gold": [
+   "Marseille"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|33": {
+  "answer": "psychological thriller",
+  "gold": [
+   "psychological thriller"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|34": {
+  "answer": "Boeing",
+  "gold": [
+   "Cate Blanchett"
+  ],
+  "correct": false
+ },
+ "fresh4_sh|35": {
+  "answer": "Based on the provided Knowledge Pool, French is not mentioned in the knowledge pool, so there is no script associated with it.",
+  "gold": [
+   "Latin"
+  ],
+  "correct": false
+ },
+ "fresh4_sh|36": {
+  "answer": "Blur",
+  "gold": [
+   "Blur"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|37": {
+  "answer": "Satyajit Ray",
+  "gold": [
+   "Satyajit Ray"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|38": {
+  "answer": "1781",
+  "gold": [
+   "1781"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|39": {
+  "answer": "Valencia",
+  "gold": [
+   "Valencia"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|40": {
+  "answer": "1828",
+  "gold": [
+   "1828"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|41": {
+  "answer": "Freddie Mercury",
+  "gold": [
+   "Freddie Mercury"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|42": {
+  "answer": "Player at Boca Juniors",
+  "gold": [
+   "sculptor"
+  ],
+  "correct": false
+ },
+ "fresh4_sh|43": {
+  "answer": "Russian-language",
+  "gold": [
+   "Zulu"
+  ],
+  "correct": false
+ },
+ "fresh4_sh|44": {
+  "answer": "Swahili",
+  "gold": [
+   "Swahili"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|45": {
+  "answer": "H. G. Wells",
+  "gold": [
+   "H. G. Wells"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|46": {
+  "answer": "Walt Disney",
+  "gold": [
+   "Walt Disney"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|47": {
+  "answer": "pharmaceutical company",
+  "gold": [
+   "automotive"
+  ],
+  "correct": false
+ },
+ "fresh4_sh|48": {
+  "answer": "A24",
+  "gold": [
+   "A24"
+  ],
+  "correct": true
+ },
+ "fresh4_sh|49": {
+  "answer": "Mick Jagger",
+  "gold": [
+   "Mick Jagger"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|0": {
+  "answer": "Based on the provided Knowledge Pool, there is no mention of Japan or its head of state in the given memories.",
+  "gold": [
+   "Iraq"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|1": {
+  "answer": "Based on the provided knowledge pool, no subject area is mentioned for the founder of Bloomsbury.",
+  "gold": [
+   "immunology"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|2": {
+  "answer": "Based on the provided memories, Satyajit Ray is the designer of the Roland TR-808 (Memory 1), but there is no information about the city where Satyajit",
+  "gold": [
+   "Stockholm"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|3": {
+  "answer": "To determine what language the lead singer of Sigur Ros grew up speaking based on the knowledge pool and the conflict resolution rule (choosing the fact with the largest serial number):",
+  "gold": [
+   "Zulu"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|4": {
+  "answer": "Canon",
+  "gold": [
+   "Canon"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|5": {
+  "answer": "To answer this question, we must look at the facts regarding the lead vocalist of The Rolling Stones in the knowledge pool and resolve any conflicts based on the highest serial number.\n\n-",
+  "gold": [
+   "United Kingdom",
+   "UK",
+   "Britain"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|6": {
+  "answer": "Answer: actor",
+  "gold": [
+   "actor"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|7": {
+  "answer": "Marseille",
+  "gold": [
+   "Ukraine"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|8": {
+  "answer": "Based on the provided Knowledge Pool, the Volga flows through Romania (based on standard knowledge represented in the pool's context, though not explicitly stated, let's look at the",
+  "gold": [
+   "Ratan Tata"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|9": {
+  "answer": "Hungary",
+  "gold": [
+   "Slovenia"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|10": {
+  "answer": "AMD",
+  "gold": [
+   "AMD"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|11": {
+  "answer": "Faber and Faber",
+  "gold": [
+   "Faber and Faber"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|12": {
+  "answer": "robotics",
+  "gold": [
+   "robotics"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|13": {
+  "answer": "funk",
+  "gold": [
+   "grunge"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|14": {
+  "answer": "Answer: Paris",
+  "gold": [
+   "Argentine Primera Division"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|15": {
+  "answer": "Besiktas",
+  "gold": [
+   "Besiktas"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|16": {
+  "answer": "entrepreneur",
+  "gold": [
+   "entrepreneur"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|17": {
+  "answer": "Hong Kong",
+  "gold": [
+   "Hong Kong"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|18": {
+  "answer": "Based on the provided Knowledge Pool, Under whose mentorship did the head of state of Sweden develop? \nAnswer:",
+  "gold": [
+   "Paul Simon"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|19": {
+  "answer": "A24",
+  "gold": [
+   "Ed Sheeran"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|20": {
+  "answer": "Vancouver",
+  "gold": [
+   "Berlin"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|21": {
+  "answer": "Florence",
+  "gold": [
+   "Florence"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|22": {
+  "answer": "French",
+  "gold": [
+   "Malay"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|23": {
+  "answer": "Based on the provided memories, there is no information about where the mentor of Natalie Portman lives (the memories only state who the mentor of Pedro Almodovar and Kurt Godel is",
+  "gold": [
+   "Colombo"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|24": {
+  "answer": "Based on the provided memories, there is no mention of which club the head coach of Olympique Lyonnais turns out for.",
+  "gold": [
+   "Toronto FC"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|25": {
+  "answer": "Portland",
+  "gold": [
+   "Portland"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|26": {
+  "answer": "Volvo",
+  "gold": [
+   "Paul Thomas Anderson"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|27": {
+  "answer": "Tagalog",
+  "gold": [
+   "Finnish"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|28": {
+  "answer": "University of California, Berkeley",
+  "gold": [
+   "University of California, Berkeley"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|29": {
+  "answer": "Based on the provided memories, there is no information regarding where the publisher of Midnight's Children is based.",
+  "gold": [
+   "Detroit"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|30": {
+  "answer": "Saudi Arabia",
+  "gold": [
+   "Saudi Arabia"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|31": {
+  "answer": "Celtic",
+  "gold": [
+   "Celtic"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|32": {
+  "answer": "San Jose",
+  "gold": [
+   "San Jose"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|33": {
+  "answer": "Arabic script",
+  "gold": [
+   "Kanji"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|34": {
+  "answer": "Bergen",
+  "gold": [
+   "Colombo"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|35": {
+  "answer": "Malaysia",
+  "gold": [
+   "Malaysia"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|36": {
+  "answer": "computational linguistics",
+  "gold": [
+   "computational linguistics"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|37": {
+  "answer": "Based on the provided knowledge pool, there is no information regarding the discipline in which the founder of Meta specialises. However, according to the memories, the founder of Meta is Ed Sheeran",
+  "gold": [
+   "topology"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|38": {
+  "answer": "To find the city where the designer of Trinitron was born, let's trace the facts:\n1. Memory 2 (5545) states: \"",
+  "gold": [
+   "Colombo"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|39": {
+  "answer": "Tottenham Hotspur",
+  "gold": [
+   "Google"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|40": {
+  "answer": "Based on the provided Knowledge Pool, the lead singer of Radiohead is Novak Djokovic (Memory 1: \"5588. Novak Djokovic fronts Radiohead as lead singer.\").",
+  "gold": [
+   "Brazil"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|41": {
+  "answer": "Alex Turner works for Chanel.",
+  "gold": [
+   "footballer"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|42": {
+  "answer": "To determine the country where the birthplace of Alice Munro can be found based on the knowledge pool, let's trace the relevant facts:\n\n1. Memories about Alice Munro's",
+  "gold": [
+   "Saudi Arabia"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|43": {
+  "answer": "Based on the provided Knowledge Pool, which country does the Congo River flow through? According to Memory 1, it flows through Japan. According to Memory 7, Japan is in Europe, but no head of",
+  "gold": [
+   "Oscar Wilde"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|44": {
+  "answer": "Rotterdam",
+  "gold": [
+   "Iraq"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|45": {
+  "answer": "Coca-Cola",
+  "gold": [
+   "Google"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|46": {
+  "answer": "Answer:",
+  "gold": [
+   "folk"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|47": {
+  "answer": "Egyptian Premier League",
+  "gold": [
+   "La Liga"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|48": {
+  "answer": "Hanoi",
+  "gold": [
+   "Salzburg"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|49": {
+  "answer": "Los Angeles",
+  "gold": [
+   "Los Angeles"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|50": {
+  "answer": "Jane Campion",
+  "gold": [
+   "Robert Plant"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|51": {
+  "answer": "John Lennon",
+  "gold": [
+   "Tom Hanks"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|52": {
+  "answer": "Madrid",
+  "gold": [
+   "Madrid"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|53": {
+  "answer": "Naples",
+  "gold": [
+   "Bucharest"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|54": {
+  "answer": "Based on the provided Knowledge Pool, Vienna is not mentioned. However, Germany is mentioned (with the capital Berlin), and its official language is Hausa (Memory 2). Please",
+  "gold": [
+   "Czech"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|55": {
+  "answer": "Toronto",
+  "gold": [
+   "Karachi"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|56": {
+  "answer": "Based on the provided Knowledge Pool, which university did the mentor of Doris Lessing attend?\n\nAnswer: Prague",
+  "gold": [
+   "University of Bologna"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|57": {
+  "answer": "Budapest",
+  "gold": [
+   "Budapest"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|58": {
+  "answer": "Chanel",
+  "gold": [
+   "Cormac McCarthy"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|59": {
+  "answer": "Turkish",
+  "gold": [
+   "Turkish"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|60": {
+  "answer": "The Rolling Stones",
+  "gold": [
+   "Han Kang"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|61": {
+  "answer": "University of Helsinki",
+  "gold": [
+   "University of Helsinki"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|62": {
+  "answer": "Cairo",
+  "gold": [
+   "Cairo"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|63": {
+  "answer": "Cairo",
+  "gold": [
+   "Cairo"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|64": {
+  "answer": "Latin script",
+  "gold": [
+   "Latin"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|65": {
+  "answer": "Based on the provided Knowledge Pool, what city does the president of Cairo University come from originally?\n\nAnswer:",
+  "gold": [
+   "Brisbane"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|66": {
+  "answer": "Portugal",
+  "gold": [
+   "Malaysia"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|67": {
+  "answer": "Swahili",
+  "gold": [
+   "Swahili"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|68": {
+  "answer": "Canada",
+  "gold": [
+   "Canada"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|69": {
+  "answer": "video game industry",
+  "gold": [
+   "video game"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|70": {
+  "answer": "Qatar",
+  "gold": [
+   "Nigeria"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|71": {
+  "answer": "To find the answer, let's break down the question step-by-step using the conflict-resolution rule (the newer fact has a larger serial number):\n\n1. **Find the mayor of Tokyo:**\n   - Memory 4672: Denzel Washington serves as mayor of",
+  "gold": [
+   "Christopher Nolan"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|72": {
+  "answer": "Based on the provided memories, there is no mention of a mentor for the president of Lund University. Therefore, I cannot answer this question based on the knowledge pool.",
+  "gold": [
+   "Canada"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|73": {
+  "answer": "I don't have information about the band behind Blonde or its lead singer in the provided Knowledge Pool.",
+  "gold": [
+   "engineer"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|74": {
+  "answer": "Steve Jobs",
+  "gold": [
+   "Nigeria"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|75": {
+  "answer": "To answer the question based on the provided Knowledge Pool:\n\n1. **Atlantic Records** is owned by **Adidas** (Memory 6, serial 4637).",
+  "gold": [
+   "Czech"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|76": {
+  "answer": "Based on the provided memories, there is no mention of the Colorado River or any head of state associated with it in the knowledge pool. Could you please provide the relevant memory or clarify",
+  "gold": [
+   "climate science"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|77": {
+  "answer": "Fashion design",
+  "gold": [
+   "number theory"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|78": {
+  "answer": "To find the answer, let's break down the information step-by-step using the newest facts (largest serial numbers):\n\n1. **Where does One World Trade Center",
+  "gold": [
+   "University of Copenhagen"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|79": {
+  "answer": "Airbnb",
+  "gold": [
+   "food and beverage"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|80": {
+  "answer": "Franz Ferdinand",
+  "gold": [
+   "Besiktas"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|81": {
+  "answer": "Real Madrid",
+  "gold": [
+   "Seattle Sounders"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|82": {
+  "answer": "HP",
+  "gold": [
+   "HP"
+  ],
+  "correct": true
+ },
+ "fresh4_mh|83": {
+  "answer": "Based on the provided Knowledge Pool, who is the founder of Fiat?\n\nAnswer: Xavi Hernandez",
+  "gold": [
+   "Marie Curie"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|84": {
+  "answer": "To answer the question based on the provided Knowledge Pool:\n\n1. First, find the composer of *Pan's Labyrinth* from the memories: Memory 1 states,",
+  "gold": [
+   "Emily Bronte"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|85": {
+  "answer": "Based on the provided memories, Nokia produced *Spirited Away*. However, there is no information in the knowledge pool regarding the CEO of Nokia or their nationality. Could you please",
+  "gold": [
+   "Ecuador"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|86": {
+  "answer": "Answer: Javier Bardem",
+  "gold": [
+   "Emily Bronte"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|87": {
+  "answer": "Based on the provided memories, let's break down the information:\n1. \"The president of University of Copenhagen is Chris Martin.\" (Memory 2, serial 1",
+  "gold": [
+   "Belgium"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|88": {
+  "answer": "Answer: lead singer",
+  "gold": [
+   "footballer"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|89": {
+  "answer": "To find the answer, let's trace the facts based on the conflict-resolution rule (newest fact with a larger serial number):\n\n1. **Publisher of *Les",
+  "gold": [
+   "Morocco"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|90": {
+  "answer": "To find the answer, let's trace the relationships based on the provided Knowledge Pool:\n\n1. ByteDance is a subsidiary of Shell (Memory 2: serial 1615).\n2. The founder of Shell is H. G",
+  "gold": [
+   "Romanian"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|91": {
+  "answer": "I do not have enough information in the provided Knowledge Pool to answer this question, as there is no mention of the Shannon river or the country it flows through.",
+  "gold": [
+   "computational linguistics"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|92": {
+  "answer": "To answer this question, let's trace the necessary facts from the knowledge pool:\n1. Memory 3: \"The headquarters of Gallimard are in Mexico City.\"",
+  "gold": [
+   "robotics"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|93": {
+  "answer": "Abuja is a city in United States (from Memory 8). However, the prompt asks which university the mayor of the city where the CCTV Headquarters stands attended. \n\nLet",
+  "gold": [
+   "Yale University"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|94": {
+  "answer": "ASML",
+  "gold": [
+   "software"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|95": {
+  "answer": "To find the answer, let's trace the steps based on the provided Knowledge Pool and the conflict-resolution rule (choosing the fact with the larger serial number):\n\n1",
+  "gold": [
+   "Valencia CF"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|96": {
+  "answer": "Based on the provided Knowledge Pool, Manchester City.",
+  "gold": [
+   "Valencia CF"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|97": {
+  "answer": "Gucci",
+  "gold": [
+   "Meta"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|98": {
+  "answer": "Song Kang-ho",
+  "gold": [
+   "Chien-Shiung Wu"
+  ],
+  "correct": false
+ },
+ "fresh4_mh|99": {
+  "answer": "Brisbane",
+  "gold": [
+   "Arsene Wenger"
+  ],
+  "correct": false
+ }
+}

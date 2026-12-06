@@ -238,6 +238,10 @@ export default function ComparePage() {
                     gives (&ldquo;The author of X is Y&rdquo;, then &ldquo;Y was born in &hellip;&rdquo;). On a fourth fresh set of 100
                     multi-hop questions it went from {mab.multiHop.off} to {mab.multiHop.on} right, single-hop
                     {mab.multiHop.singleOn === mab.multiHop.singleOff ? ` unchanged at ${mab.multiHop.singleOn}%` : ` ${mab.multiHop.singleOff}% to ${mab.multiHop.singleOn}%`}, and recall on the LoCoMo conversations was identical.
+                    That was the full search for each name. The default since then is a faster version (recall about
+                    2.7&times; quicker on fact lists): on the same set it gets {mab.multiHop.fast} multi-hop right and{" "}
+                    {mab.multiHop.singleFast}% single-hop. If multi-hop accuracy over large fact lists matters more to you than
+                    speed, set <code>recall.multi_hop.fast: false</code>.
                     Answered by Gemini, so these numbers compare with each other, not with the table above.
                 </p>
                 <p className="mt-5 text-[13px] text-ink-3 max-w-[760px]">

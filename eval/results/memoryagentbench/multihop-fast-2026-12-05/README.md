@@ -23,5 +23,20 @@ LoCoMo dev, one conversation (199 questions, retrieval only): every recall@10 ca
 with the hop off and with the fast path; query time 89.5 s (off) -> 94.1 s (fast), +5 %, against +24 % for the full
 search.
 
-A Gemini-answered check of set 4 with the fast path was not possible: the free tier's daily limit was reached.
+## Gemini-answered check of set 4 (2026-12-06)
+
+Same setup as the published set 4 run (`../multihop-2026-12-05/set4-on`: gemini-3.5-flash-lite, temperature 0, the
+benchmark's prompt and scoring, one fact per message, top 10), with the fast path (today's default). Set 4 had already
+been run, so this is a regression check, not a held-out test. Files: `set4-fast/`.
+
+| | Full search (published) | Fast path (shipped) |
+|---|---|---|
+| Multi-hop answered right (of 100) | 30 | 28 |
+| Single-hop answered right (%, of 50) | 74 | 72 |
+| Right answer in the top 10, multi-hop / single-hop (no LLM) | 36 / 49 | 32 / 49 |
+| Recall median | 335 ms | 126 ms |
+
+Every changed answer comes from a different top 10 (multi-hop: 4 lost, 2 gained; single-hop: 1 lost); where the top 10
+was identical, Gemini gave the same verdict on all 150 questions. The fast path costs 2 multi-hop answers and 1
+single-hop answer of 150 on set 4 for about 2.7x faster recall.
 `fast: true` is the default (config.yaml).

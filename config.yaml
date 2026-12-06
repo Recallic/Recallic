@@ -378,6 +378,8 @@ recall:
     rounds: 2
     subject_only: true   # only hits whose subject is the name ("Mozart was born in ..."); quiet in chats
     fast: true           # keyword search for the name + score only lines about it (no extra embedding/vector search)
+    # Set 4, Gemini answers (6 Dec, eval/results/memoryagentbench/multihop-fast-2026-12-05): fast 28 multi-hop / 72%
+    # single-hop, recall 126 ms; false (full search per name) 30 / 74%, 335 ms. Choose false for accuracy over speed.
   bridge:
     enabled: false
     by: entities

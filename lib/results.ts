@@ -19,6 +19,7 @@ import mabFresh3Off from "@/eval/results/memoryagentbench/fresh3-2026-12-04/off/
 import readinessRun from "@/eval/results/readiness/readiness_2026-12-05.json";
 import mabHopOn from "@/eval/results/memoryagentbench/multihop-2026-12-05/set4-on/report.json";
 import mabHopOff from "@/eval/results/memoryagentbench/multihop-2026-12-05/set4-off/report.json";
+import mabHopFast from "@/eval/results/memoryagentbench/multihop-fast-2026-12-05/set4-fast/report.json";
 
 export interface HnswResult {
     impl?: string; n: number; dim: number; data: string; M: number; efConstruction: number; efSearch: number;
@@ -239,7 +240,9 @@ export const memoryAgentBench = {
             fresh(mabFresh3On as MabReport, mabFresh3Off as MabReport, 3)],
     // recall.multi_hop on fresh set 4 (100 multi-hop questions, Gemini answers): eval/results/memoryagentbench/multihop-2026-12-05
     multiHop: { on: (mabHopOn as MabReport).fact.fresh4_mh, off: (mabHopOff as MabReport).fact.fresh4_mh,
-                singleOn: (mabHopOn as MabReport).fact.fresh4_sh, singleOff: (mabHopOff as MabReport).fact.fresh4_sh },
+                singleOn: (mabHopOn as MabReport).fact.fresh4_sh, singleOff: (mabHopOff as MabReport).fact.fresh4_sh,
+                // the default fast path (recall.multi_hop.fast), same set and model, 6 Dec: eval/results/memoryagentbench/multihop-fast-2026-12-05
+                fast: (mabHopFast as MabReport).fact.fresh4_mh, singleFast: (mabHopFast as MabReport).fact.fresh4_sh },
 };
 
 
