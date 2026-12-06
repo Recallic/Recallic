@@ -12,7 +12,7 @@ from typing import Annotated, List, Literal, Optional, Union
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import AfterValidator, BaseModel, Field
 
-from backend import access, settings
+from backend import access, audit, settings
 from backend.api.deps import get_memory_manager
 from backend.api.middleware.auth import (ID_PATTERN, acting_user, one_import_at_a_time, rate_limit_reads,
                                          rate_limit_writes, verify_api_key)
@@ -50,6 +50,8 @@ class StoreRequest(BaseModel):
     agent_id: AgentId = "default_agent"
     memory_type: Literal["private", "shared"] = "private"
     metadata: Metadata = None
+    # where it came from (a PR, a ticket, a file); kept with the memory and returned by recall
+    source: Optional[str] = Field(default=None, max_length=500)
     # When the message was originally said (Unix seconds). Default: now. Lets clients store a conversation after
     # the fact (agent frameworks that hand over a whole session) with its real dates, which recency, date answers
     # and computed answers depend on. Not more than a day in the future.
@@ -91,6 +93,34 @@ class FeedbackRequest(BaseModel):
     user_id: UserId = None
 
 
+def _with_source(metadata, source):
+    if not source:
+        return metadata
+    out = dict(metadata or {})
+    out["source"] = source
+    return out
+
+
+def _provenance(out, auth):
+    """Recall results carry who wrote each memory and its source; the returned ids go to the audit log."""
+    mems = out.get("memories", []) or []
+    audit.note(memory_ids=[m.get("id") for m in mems])
+    names = access.describe([m.get("agent_id") for m in mems]) if access.scoped(auth) else {}
+    for m in mems:
+        meta = m.get("metadata") or {}
+        if isinstance(meta, str):
+            try:
+                meta = json.loads(meta)
+            except ValueError:
+                meta = {}
+        client = meta.get("client") if isinstance(meta, dict) else None
+        if isinstance(client, dict) and client.get("source"):
+            m["source"] = client["source"]
+        if access.scoped(auth):
+            m["writer"] = {"id": m.get("agent_id"), **names.get(m.get("agent_id"), {})}
+    return out
+
+
 @router.post("/store")
 def store_memory(request: StoreRequest, auth=Depends(verify_api_key)):
     user_id = acting_user(auth, request.space or request.user_id, write=True)
@@ -100,10 +130,11 @@ def store_memory(request: StoreRequest, auth=Depends(verify_api_key)):
     if request.timestamp is not None and request.timestamp > time.time() + 86400:
         raise HTTPException(status_code=422, detail="timestamp is more than a day in the future")
     # per-space keys: the writer is the key's own principal, never a name the caller chooses
-    writer = auth["user_id"] if access.scoped(auth) else request.agent_id
+    writer = access.writer(auth, request.agent_id)
     result = get_memory_manager().store(user_id, request.content, agent_id=writer,
-                                        memory_type=memory_type, client_metadata=request.metadata,
+                                        memory_type=memory_type, client_metadata=_with_source(request.metadata, request.source),
                                         timestamp=request.timestamp)
+    audit.note(memory_ids=result.get("memory_id"))
     return envelope({k: result.get(k) for k in
                      ("status", "memory_id", "importance", "schemas", "promoted", "indexed", "conflicts", "total_ms", "processing_log")})
 
@@ -112,6 +143,7 @@ class BatchItem(BaseModel):
     content: str = Field(min_length=1, max_length=20000)
     timestamp: Optional[float] = Field(default=None, ge=0)
     metadata: Metadata = None
+    source: Optional[str] = Field(default=None, max_length=500)
     memory_type: Optional[Literal["private", "shared"]] = None
 
 
@@ -141,13 +173,17 @@ def store_memories(request: StoreBatchRequest, auth=Depends(verify_api_key)):
             raise HTTPException(status_code=422, detail=f"items[{i}].timestamp is more than a day in the future")
     with one_import_at_a_time(user_id):  # one bulk store per user at a time, so batches can't bypass the write limit
         items = [it.model_dump() for it in request.items]
+        for it in items:
+            it["metadata"] = _with_source(it.get("metadata"), it.pop("source", None))
+            it.pop("agent_id", None)  # the writer is decided below, never per item
         if access.scoped(auth):  # per-space access: see store_memory
             for it in items:
                 it["memory_type"] = "shared"
         results = get_memory_manager().store_many(user_id, items,
-                                                  agent_id=auth["user_id"] if access.scoped(auth) else request.agent_id,
+                                                  agent_id=access.writer(auth, request.agent_id),
                                                   memory_type="shared" if access.scoped(auth) else request.memory_type)
     keys = ("status", "memory_id", "importance", "schemas", "promoted", "indexed", "conflicts")
+    audit.note(memory_ids=[r.get("memory_id") for r in results])
     return envelope({"stored": sum(r["status"] == "stored" for r in results),
                      "skipped_duplicates": sum(r["status"] != "stored" for r in results),
                      "results": [{k: r.get(k) for k in keys} for r in results]})
@@ -158,7 +194,9 @@ def recall_memory(request: RecallRequest, auth=Depends(verify_api_key)):
     if access.scoped(auth):
         # Recallic Spaces: every space the key may read (or the ones it names), searched together and ranked once
         requested = request.spaces or ([request.user_id] if request.user_id else None)
+        audit.note(requested=list(requested or []))
         parts = access.provider().readable(auth, requested)
+        audit.note(partitions=parts)
         if not parts:
             raise HTTPException(status_code=403, detail="this key has not been granted any space yet")
         rate_limit_reads(auth["user_id"], deep=bool(request.deep))
@@ -167,12 +205,13 @@ def recall_memory(request: RecallRequest, auth=Depends(verify_api_key)):
                                             mode=request.mode, partitions=parts)
         for m in out.get("memories", []):
             m["space"] = m.get("user_id")
-        return envelope(out)
+        return envelope(_provenance(out, auth))
     user_id = acting_user(auth, request.user_id)
     rate_limit_reads(user_id, deep=bool(request.deep))
-    return envelope(get_memory_manager().retrieve(user_id, request.query, agent_id=request.agent_id, limit=request.limit,
-                                                  deep=request.deep, keep_on_decline=request.keep_on_decline,
-                                                  mode=request.mode))
+    return envelope(_provenance(get_memory_manager().retrieve(user_id, request.query, agent_id=request.agent_id,
+                                                              limit=request.limit, deep=request.deep,
+                                                              keep_on_decline=request.keep_on_decline,
+                                                              mode=request.mode), auth))
 
 
 @router.post("/proactive")
@@ -208,7 +247,9 @@ class ImportRequest(BaseModel):
 def export_memories(user_id: Optional[str] = None, auth=Depends(verify_api_key)):
     """All of the user's memories in the open "recallic-memory" format (backend/tools/portable.py)."""
     from backend.tools.portable import export_user
-    return envelope(export_user(get_memory_manager(), acting_user(auth, user_id)))
+    out = export_user(get_memory_manager(), acting_user(auth, user_id))
+    audit.note(count=len(out.get("memories", [])) if isinstance(out, dict) else None)
+    return envelope(out)
 
 
 @router.post("/import")
@@ -228,12 +269,16 @@ def import_memories(request: ImportRequest, auth=Depends(verify_api_key)):
     if len(items) > cap:
         raise HTTPException(status_code=413, detail=f"{len(items)} memories in one import; at most {cap} (split it up)")
     with one_import_at_a_time(user_id):  # one bulk store per user at a time, so imports can't bypass the write limit
-        return envelope(import_items(get_memory_manager(), user_id, items, request.agent_id, request.memory_type))
+        out = import_items(get_memory_manager(), user_id, items, access.writer(auth, request.agent_id),
+                           "shared" if access.scoped(auth) else request.memory_type)
+        audit.note(count=len(items))
+        return envelope(out)
 
 
 @router.delete("/{memory_id}")
 def delete_memory(memory_id: int, user_id: Optional[str] = None, auth=Depends(verify_api_key)):
     uid = acting_user(auth, user_id, write=True)
+    audit.note(memory_ids=memory_id)
     receipt = get_memory_manager().delete(uid, memory_id)
     if receipt is None:
         raise HTTPException(status_code=404, detail="Memory not found")
@@ -258,8 +303,13 @@ def edit_memory(memory_id: int, request: EditRequest, auth=Depends(verify_api_ke
     rate_limit_writes(uid)
     if request.timestamp is not None and request.timestamp > time.time() + 86400:
         raise HTTPException(status_code=422, detail="timestamp is more than a day in the future")
+    audit.note(memory_ids=memory_id)
+    # per-space keys: the new version is recorded as written by the editor
     out = get_memory_manager().edit(uid, memory_id, request.content, metadata=request.metadata,
-                                    timestamp=request.timestamp)
+                                    timestamp=request.timestamp,
+                                    agent_id=auth["user_id"] if access.scoped(auth) else None)
+    if out:
+        audit.note(memory_ids=out.get("memory_id"))
     if out is None:
         raise HTTPException(status_code=404, detail="Memory not found")
     return envelope(out)

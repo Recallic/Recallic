@@ -88,3 +88,16 @@ def provider_routers():
     """Endpoints the configured provider adds to the server (mounted once, at startup)."""
     fn = getattr(provider(), "routers", None)
     return list(fn()) if callable(fn) else []
+
+
+def writer(principal, requested_agent_id=None):
+    """Who a write is recorded as. For a per-space key (scoped) it is the key's own principal, never a name the
+    caller sends, so provenance cannot be faked; otherwise Recallic's caller-chosen agent_id (a label)."""
+    return principal["user_id"] if scoped(principal) else (requested_agent_id or "default_agent")
+
+
+def describe(writer_ids):
+    """{writer id: {"kind", "name"}} for writer ids the provider knows (Recallic Spaces' people and agents)."""
+    fn = getattr(provider(), "describe", None)
+    ids = [w for w in dict.fromkeys(writer_ids) if w]
+    return (fn(ids) or {}) if callable(fn) and ids else {}

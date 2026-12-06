@@ -50,6 +50,9 @@ app.add_middleware(
     allow_headers=["*"],
 )
 app.add_middleware(BodySizeLimit)  # api.max_request_bytes / api.max_import_bytes
+# outermost: one audit event per request (refusals included) when the access provider keeps an audit log
+from backend.audit import AuditMiddleware  # noqa: E402
+app.add_middleware(AuditMiddleware)
 app.include_router(public_router)
 app.include_router(agents_router)
 app.include_router(internal_router)

@@ -30,6 +30,8 @@ api_key_header = APIKeyHeader(name="X-API-Key", auto_error=False, scheme_name="A
 
 
 async def verify_api_key(key: str | None = Depends(api_key_header)):
+    from backend import audit
+    audit.note(key_prefix=key[:10] if key else None)  # which key (a prefix, never the key), for the audit log
     if not key:
         raise HTTPException(status_code=401, detail="API key missing (X-API-Key header)")
     principal = keys.lookup(key)
@@ -40,6 +42,7 @@ async def verify_api_key(key: str | None = Depends(api_key_header)):
         principal = authenticate(key) if callable(authenticate) else None
     if principal is None:
         raise HTTPException(status_code=403, detail="Invalid API key")
+    audit.note(principal=principal)
     return principal
 
 
@@ -57,11 +60,14 @@ def check_id(value, what="user_id"):
 def acting_user(principal, requested_user_id=None, write=False):
     """The memory partition this request reads (or, with write=True, writes): decided by the access provider
     (backend/access.py; default: a key acts as its own user, service/admin keys may name another)."""
+    from backend import audit
     if requested_user_id:
         check_id(requested_user_id)
+        audit.note(requested=requested_user_id)
     from backend.access import provider
     partition = provider().partition(principal, requested_user_id, write=write)
     check_id(partition)
+    audit.note(partitions=partition)
     return partition
 
 

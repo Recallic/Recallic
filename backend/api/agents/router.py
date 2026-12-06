@@ -10,6 +10,7 @@ from typing import Literal, Optional
 from fastapi import APIRouter, Depends
 from pydantic import BaseModel, Field
 
+from backend import access, audit
 from backend.api.deps import get_memory_manager
 from backend.api.middleware.auth import verify_api_key, acting_user, rate_limit_reads, rate_limit_writes
 from backend.api.public.public_api import AgentId, Metadata, UserId, envelope
@@ -38,8 +39,11 @@ class AgentRecallRequest(BaseModel):
 def store_agent_memory(request: AgentStoreRequest, auth=Depends(verify_api_key)):
     user_id = acting_user(auth, request.user_id, write=True)
     rate_limit_writes(user_id)
-    result = get_memory_manager().store(user_id, request.content, agent_id=request.agent_id,
-                                        memory_type=request.memory_type, client_metadata=request.metadata)
+    # per-space keys: the writer is the key's own principal (backend/access.py writer), never the request's agent_id
+    result = get_memory_manager().store(user_id, request.content, agent_id=access.writer(auth, request.agent_id),
+                                        memory_type="shared" if access.scoped(auth) else request.memory_type,
+                                        client_metadata=request.metadata)
+    audit.note(memory_ids=result.get("memory_id"))
     return envelope({"status": result["status"], "memory_id": result.get("memory_id"), "agent_id": request.agent_id,
                      "memory_type": request.memory_type, "importance": result.get("importance"),
                      "total_ms": result.get("total_ms")})
@@ -52,6 +56,7 @@ def recall_agent_memory(request: AgentRecallRequest, auth=Depends(verify_api_key
     data = get_memory_manager().retrieve(user_id, request.query, agent_id=request.agent_id, limit=request.limit,
                                          deep=request.deep, keep_on_decline=request.keep_on_decline)
     data["agent_id"] = request.agent_id
+    audit.note(memory_ids=[m.get("id") for m in data.get("memories", []) or []])
     return envelope(data)
 
 
