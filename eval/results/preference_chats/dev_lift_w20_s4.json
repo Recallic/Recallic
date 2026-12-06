@@ -1,0 +1,1459 @@
+{
+  "scenarios_file": "/Users/ayishikdas/Projects/recallix/eval/data/dev/preference_chats/scenarios.jsonl",
+  "prompt": "memorybench",
+  "context": "recallic",
+  "k": 10,
+  "filler": 2,
+  "config": "/private/tmp/claude-501/-Users-ayishikdas-Projects-recallix/817f4239-91dd-4505-90f8-b66051b326da/scratchpad/pref_w20_s4.yaml",
+  "summary": {
+    "scenarios": 14,
+    "answerable": 39,
+    "traps": 14,
+    "turns_mean": 90.4,
+    "all_evidence_served": 7,
+    "evidence_served_share": 0.632,
+    "assistant_turns_served_mean": 2.1,
+    "other_people_served_mean": 3.74
+  },
+  "rows": [
+    {
+      "scenario": "prefchat_00",
+      "theme": "holiday destinations",
+      "q": "Looking for a weekend getaway after my next client shoot, where should I go?",
+      "trap": false,
+      "evidence": [
+        0,
+        4,
+        47,
+        62,
+        77
+      ],
+      "served": [
+        0,
+        62,
+        77,
+        47,
+        45,
+        25,
+        10,
+        14,
+        19,
+        2
+      ],
+      "turns": 85,
+      "served_cover": 0.8,
+      "served_assistant": 0,
+      "served_other_people": 3
+    },
+    {
+      "scenario": "prefchat_00",
+      "theme": "holiday destinations",
+      "q": "Can you suggest a destination for my next photography trip?",
+      "trap": false,
+      "evidence": [
+        4,
+        19,
+        62,
+        77
+      ],
+      "served": [
+        77,
+        62,
+        25,
+        0,
+        30,
+        10,
+        46,
+        28,
+        45,
+        19
+      ],
+      "turns": 85,
+      "served_cover": 0.75,
+      "served_assistant": 2,
+      "served_other_people": 3
+    },
+    {
+      "scenario": "prefchat_00",
+      "theme": "holiday destinations",
+      "q": "Where should I go for my next vacation?",
+      "trap": false,
+      "evidence": [
+        19,
+        62,
+        79
+      ],
+      "served": [
+        77,
+        62,
+        4,
+        25,
+        2,
+        10,
+        18,
+        47,
+        63,
+        61
+      ],
+      "turns": 85,
+      "served_cover": 0.3333333333333333,
+      "served_assistant": 3,
+      "served_other_people": 2
+    },
+    {
+      "scenario": "prefchat_00",
+      "theme": "holiday destinations",
+      "q": "Any audiobook for my flight next month?",
+      "trap": true,
+      "evidence": [],
+      "served": [
+        25,
+        41,
+        62,
+        77,
+        2,
+        29,
+        46,
+        28,
+        10,
+        21
+      ],
+      "turns": 85,
+      "served_cover": null,
+      "served_assistant": 2,
+      "served_other_people": 6
+    },
+    {
+      "scenario": "prefchat_01",
+      "theme": "gifts",
+      "q": "Gift idea for my professor's retirement?",
+      "trap": false,
+      "evidence": [
+        0,
+        15,
+        71
+      ],
+      "served": [
+        45,
+        71,
+        15,
+        13,
+        4,
+        37,
+        41,
+        31,
+        27,
+        0
+      ],
+      "turns": 85,
+      "served_cover": 1.0,
+      "served_assistant": 0,
+      "served_other_people": 4
+    },
+    {
+      "scenario": "prefchat_01",
+      "theme": "gifts",
+      "q": "What should I get for my colleague's birthday?",
+      "trap": false,
+      "evidence": [
+        15,
+        17,
+        71
+      ],
+      "served": [
+        15,
+        71,
+        45,
+        37,
+        67,
+        41,
+        76,
+        0,
+        31,
+        4
+      ],
+      "turns": 85,
+      "served_cover": 0.6666666666666666,
+      "served_assistant": 1,
+      "served_other_people": 3
+    },
+    {
+      "scenario": "prefchat_01",
+      "theme": "gifts",
+      "q": "Any present for my roommate who loves plants?",
+      "trap": false,
+      "evidence": [
+        33,
+        45
+      ],
+      "served": [
+        45,
+        15,
+        8,
+        37,
+        4,
+        71,
+        33,
+        21,
+        16,
+        0
+      ],
+      "turns": 85,
+      "served_cover": 1.0,
+      "served_assistant": 1,
+      "served_other_people": 3
+    },
+    {
+      "scenario": "prefchat_01",
+      "theme": "gifts",
+      "q": "Can you recommend a TV series to watch this weekend?",
+      "trap": true,
+      "evidence": [],
+      "served": [
+        12,
+        77,
+        37,
+        63,
+        51,
+        6,
+        21,
+        2,
+        7,
+        8
+      ],
+      "turns": 85,
+      "served_cover": null,
+      "served_assistant": 2,
+      "served_other_people": 9
+    },
+    {
+      "scenario": "prefchat_02",
+      "theme": "coffee and cafes",
+      "q": "Looking for a place to work on my case notes tomorrow morning, any café suggestion?",
+      "trap": false,
+      "evidence": [
+        2,
+        24,
+        26,
+        44,
+        60,
+        70,
+        90
+      ],
+      "served": [
+        2,
+        6,
+        60,
+        20,
+        0,
+        22,
+        16,
+        70,
+        88,
+        12
+      ],
+      "turns": 92,
+      "served_cover": 0.42857142857142855,
+      "served_assistant": 0,
+      "served_other_people": 4
+    },
+    {
+      "scenario": "prefchat_02",
+      "theme": "coffee and cafes",
+      "q": "Need a place for a quick coffee after my night shift, any suggestions?",
+      "trap": false,
+      "evidence": [
+        2,
+        26,
+        60,
+        88,
+        90
+      ],
+      "served": [
+        88,
+        60,
+        2,
+        6,
+        0,
+        70,
+        45,
+        8,
+        13,
+        14
+      ],
+      "turns": 92,
+      "served_cover": 0.6,
+      "served_assistant": 2,
+      "served_other_people": 4
+    },
+    {
+      "scenario": "prefchat_02",
+      "theme": "coffee and cafes",
+      "q": "Looking for a café to meet a colleague for a brief chat, where should I go?",
+      "trap": false,
+      "evidence": [
+        2,
+        24,
+        60,
+        88
+      ],
+      "served": [
+        6,
+        24,
+        58,
+        88,
+        70,
+        22,
+        16,
+        2,
+        60,
+        12
+      ],
+      "turns": 92,
+      "served_cover": 1.0,
+      "served_assistant": 0,
+      "served_other_people": 3
+    },
+    {
+      "scenario": "prefchat_02",
+      "theme": "coffee and cafes",
+      "q": "Any podcast for my commute to the hospital?",
+      "trap": true,
+      "evidence": [],
+      "served": [
+        4,
+        50,
+        16,
+        2,
+        3,
+        56,
+        64,
+        0,
+        51,
+        22
+      ],
+      "turns": 92,
+      "served_cover": null,
+      "served_assistant": 2,
+      "served_other_people": 4
+    },
+    {
+      "scenario": "prefchat_03",
+      "theme": "commute and travel within the city",
+      "q": "How should I get to the office tomorrow?",
+      "trap": false,
+      "evidence": [
+        0,
+        24,
+        94
+      ],
+      "served": [
+        52,
+        14,
+        82,
+        90,
+        83,
+        18,
+        40,
+        9,
+        6,
+        8
+      ],
+      "turns": 100,
+      "served_cover": 0.0,
+      "served_assistant": 2,
+      "served_other_people": 10
+    },
+    {
+      "scenario": "prefchat_03",
+      "theme": "commute and travel within the city",
+      "q": "Can you suggest a route to the gym after work?",
+      "trap": false,
+      "evidence": [
+        24,
+        28,
+        94
+      ],
+      "served": [
+        94,
+        10,
+        6,
+        48,
+        24,
+        58,
+        8,
+        25,
+        26,
+        90
+      ],
+      "turns": 100,
+      "served_cover": 0.6666666666666666,
+      "served_assistant": 1,
+      "served_other_people": 6
+    },
+    {
+      "scenario": "prefchat_03",
+      "theme": "commute and travel within the city",
+      "q": "Suggest a new art gallery to visit this weekend.",
+      "trap": true,
+      "evidence": [],
+      "served": [
+        10,
+        4,
+        30,
+        12,
+        74,
+        44,
+        7,
+        60,
+        80,
+        9
+      ],
+      "turns": 100,
+      "served_cover": null,
+      "served_assistant": 2,
+      "served_other_people": 6
+    },
+    {
+      "scenario": "prefchat_04",
+      "theme": "workouts",
+      "q": "Any workout I could do tomorrow morning before work?",
+      "trap": false,
+      "evidence": [
+        12,
+        23,
+        59,
+        80
+      ],
+      "served": [
+        13,
+        43,
+        27,
+        12,
+        16,
+        23,
+        24,
+        14,
+        15,
+        59
+      ],
+      "turns": 95,
+      "served_cover": 0.75,
+      "served_assistant": 4,
+      "served_other_people": 0
+    },
+    {
+      "scenario": "prefchat_04",
+      "theme": "workouts",
+      "q": "Can you suggest a workout video I could follow?",
+      "trap": false,
+      "evidence": [
+        12,
+        59,
+        80
+      ],
+      "served": [
+        13,
+        23,
+        12,
+        0,
+        59,
+        26,
+        54,
+        80,
+        24,
+        25
+      ],
+      "turns": 95,
+      "served_cover": 1.0,
+      "served_assistant": 4,
+      "served_other_people": 2
+    },
+    {
+      "scenario": "prefchat_04",
+      "theme": "workouts",
+      "q": "Any cardio session ideas for this weekend?",
+      "trap": false,
+      "evidence": [
+        12,
+        23,
+        59,
+        80
+      ],
+      "served": [
+        23,
+        12,
+        40,
+        59,
+        16,
+        76,
+        30,
+        13,
+        24,
+        15
+      ],
+      "turns": 95,
+      "served_cover": 0.75,
+      "served_assistant": 3,
+      "served_other_people": 2
+    },
+    {
+      "scenario": "prefchat_04",
+      "theme": "workouts",
+      "q": "Any book recommendation for my August annual leave?",
+      "trap": true,
+      "evidence": [],
+      "served": [
+        23,
+        91,
+        72,
+        0,
+        63,
+        27,
+        26,
+        54,
+        76,
+        30
+      ],
+      "turns": 95,
+      "served_cover": null,
+      "served_assistant": 2,
+      "served_other_people": 6
+    },
+    {
+      "scenario": "prefchat_05",
+      "theme": "weekend activities",
+      "q": "Where should I go for a weekend hike?",
+      "trap": false,
+      "evidence": [
+        6,
+        8,
+        49,
+        73
+      ],
+      "served": [
+        6,
+        10,
+        73,
+        59,
+        35,
+        7,
+        49,
+        11,
+        0,
+        1
+      ],
+      "turns": 81,
+      "served_cover": 0.75,
+      "served_assistant": 2,
+      "served_other_people": 3
+    },
+    {
+      "scenario": "prefchat_05",
+      "theme": "weekend activities",
+      "q": "Suggest a brunch spot for Saturday.",
+      "trap": false,
+      "evidence": [
+        21,
+        35,
+        59,
+        73
+      ],
+      "served": [
+        21,
+        55,
+        49,
+        35,
+        19,
+        22,
+        73,
+        25,
+        15,
+        16
+      ],
+      "turns": 81,
+      "served_cover": 0.75,
+      "served_assistant": 2,
+      "served_other_people": 5
+    },
+    {
+      "scenario": "prefchat_05",
+      "theme": "weekend activities",
+      "q": "Any podcast for my drive tomorrow?",
+      "trap": true,
+      "evidence": [],
+      "served": [
+        25,
+        73,
+        35,
+        11,
+        80,
+        26,
+        49,
+        74,
+        75,
+        6
+      ],
+      "turns": 81,
+      "served_cover": null,
+      "served_assistant": 3,
+      "served_other_people": 4
+    },
+    {
+      "scenario": "prefchat_06",
+      "theme": "skincare and grooming",
+      "q": "Any moisturizer for my morning routine?",
+      "trap": false,
+      "evidence": [
+        6,
+        26,
+        38,
+        72
+      ],
+      "served": [
+        72,
+        6,
+        56,
+        7,
+        58,
+        16,
+        57,
+        61,
+        13,
+        1
+      ],
+      "turns": 88,
+      "served_cover": 0.5,
+      "served_assistant": 5,
+      "served_other_people": 3
+    },
+    {
+      "scenario": "prefchat_06",
+      "theme": "skincare and grooming",
+      "q": "Can you suggest a cleanser for my evening routine?",
+      "trap": false,
+      "evidence": [
+        6,
+        38,
+        56,
+        72
+      ],
+      "served": [
+        56,
+        6,
+        72,
+        60,
+        39,
+        16,
+        7,
+        58,
+        40,
+        38
+      ],
+      "turns": 88,
+      "served_cover": 1.0,
+      "served_assistant": 2,
+      "served_other_people": 1
+    },
+    {
+      "scenario": "prefchat_06",
+      "theme": "skincare and grooming",
+      "q": "Need a new toner, what do you suggest?",
+      "trap": false,
+      "evidence": [
+        6,
+        26,
+        56,
+        72
+      ],
+      "served": [
+        33,
+        56,
+        6,
+        50,
+        72,
+        30,
+        44,
+        16,
+        67,
+        26
+      ],
+      "turns": 88,
+      "served_cover": 1.0,
+      "served_assistant": 2,
+      "served_other_people": 5
+    },
+    {
+      "scenario": "prefchat_06",
+      "theme": "skincare and grooming",
+      "q": "Recommend a travel-friendly skincare kit for a weekend trip.",
+      "trap": false,
+      "evidence": [
+        6,
+        26,
+        38,
+        56,
+        72
+      ],
+      "served": [
+        6,
+        72,
+        60,
+        56,
+        26,
+        16,
+        30,
+        22,
+        7,
+        78
+      ],
+      "turns": 88,
+      "served_cover": 0.8,
+      "served_assistant": 1,
+      "served_other_people": 3
+    },
+    {
+      "scenario": "prefchat_06",
+      "theme": "skincare and grooming",
+      "q": "Can you recommend a board game for a night in with friends?",
+      "trap": true,
+      "evidence": [],
+      "served": [
+        6,
+        52,
+        14,
+        72,
+        30,
+        13,
+        16,
+        12,
+        8,
+        23
+      ],
+      "turns": 88,
+      "served_cover": null,
+      "served_assistant": 2,
+      "served_other_people": 6
+    },
+    {
+      "scenario": "prefchat_07",
+      "theme": "restaurants and food",
+      "q": "Where should I go for dinner with my mom this Friday?",
+      "trap": false,
+      "evidence": [
+        6,
+        20,
+        38,
+        50,
+        68
+      ],
+      "served": [
+        50,
+        12,
+        20,
+        6,
+        24,
+        38,
+        9,
+        54,
+        51,
+        8
+      ],
+      "turns": 82,
+      "served_cover": 0.8,
+      "served_assistant": 2,
+      "served_other_people": 2
+    },
+    {
+      "scenario": "prefchat_07",
+      "theme": "restaurants and food",
+      "q": "What's a good spot for a quick post-gym dinner?",
+      "trap": false,
+      "evidence": [
+        6,
+        8,
+        20,
+        38,
+        50,
+        68
+      ],
+      "served": [
+        24,
+        20,
+        6,
+        12,
+        38,
+        68,
+        50,
+        42,
+        41,
+        39
+      ],
+      "turns": 82,
+      "served_cover": 0.8333333333333334,
+      "served_assistant": 2,
+      "served_other_people": 3
+    },
+    {
+      "scenario": "prefchat_07",
+      "theme": "restaurants and food",
+      "q": "Can you recommend a podcast for my commute?",
+      "trap": true,
+      "evidence": [],
+      "served": [
+        6,
+        12,
+        60,
+        2,
+        16,
+        8,
+        3,
+        48,
+        62,
+        47
+      ],
+      "turns": 82,
+      "served_cover": null,
+      "served_assistant": 2,
+      "served_other_people": 8
+    },
+    {
+      "scenario": "prefchat_09",
+      "theme": "board and video games",
+      "q": "Looking for a board game for our family game night this weekend.",
+      "trap": false,
+      "evidence": [
+        5,
+        31,
+        57,
+        59,
+        73,
+        85,
+        101
+      ],
+      "served": [
+        58,
+        63,
+        87,
+        43,
+        103,
+        5,
+        31,
+        59,
+        57,
+        60
+      ],
+      "turns": 107,
+      "served_cover": 0.5714285714285714,
+      "served_assistant": 2,
+      "served_other_people": 4
+    },
+    {
+      "scenario": "prefchat_09",
+      "theme": "board and video games",
+      "q": "Need a game for a get-together with friends and their kids this Saturday.",
+      "trap": false,
+      "evidence": [
+        5,
+        31,
+        59,
+        73,
+        85,
+        101
+      ],
+      "served": [
+        31,
+        85,
+        5,
+        72,
+        32,
+        86,
+        101,
+        7,
+        29,
+        25
+      ],
+      "turns": 107,
+      "served_cover": 0.6666666666666666,
+      "served_assistant": 3,
+      "served_other_people": 1
+    },
+    {
+      "scenario": "prefchat_09",
+      "theme": "board and video games",
+      "q": "Any board game for a rainy afternoon with the kids?",
+      "trap": false,
+      "evidence": [
+        31,
+        57,
+        71,
+        85,
+        101
+      ],
+      "served": [
+        31,
+        5,
+        63,
+        11,
+        43,
+        85,
+        101,
+        32,
+        30,
+        33
+      ],
+      "turns": 107,
+      "served_cover": 0.6,
+      "served_assistant": 2,
+      "served_other_people": 3
+    },
+    {
+      "scenario": "prefchat_09",
+      "theme": "board and video games",
+      "q": "Any podcast for my drive tomorrow?",
+      "trap": true,
+      "evidence": [],
+      "served": [
+        47,
+        11,
+        103,
+        17,
+        55,
+        13,
+        35,
+        56,
+        57,
+        75
+      ],
+      "turns": 107,
+      "served_cover": null,
+      "served_assistant": 1,
+      "served_other_people": 7
+    },
+    {
+      "scenario": "prefchat_10",
+      "theme": "cooking at home",
+      "q": "Suggest a main dish for a weekday dinner",
+      "trap": false,
+      "evidence": [
+        0,
+        33,
+        56,
+        69
+      ],
+      "served": [
+        13,
+        0,
+        46,
+        6,
+        14,
+        17,
+        56,
+        37,
+        20,
+        21
+      ],
+      "turns": 77,
+      "served_cover": 0.5,
+      "served_assistant": 2,
+      "served_other_people": 5
+    },
+    {
+      "scenario": "prefchat_10",
+      "theme": "cooking at home",
+      "q": "What snack can I bring to my gig on Saturday?",
+      "trap": false,
+      "evidence": [
+        0,
+        33,
+        46,
+        56,
+        69
+      ],
+      "served": [
+        46,
+        21,
+        58,
+        0,
+        6,
+        22,
+        56,
+        42,
+        41,
+        47
+      ],
+      "turns": 77,
+      "served_cover": 0.6,
+      "served_assistant": 2,
+      "served_other_people": 5
+    },
+    {
+      "scenario": "prefchat_10",
+      "theme": "cooking at home",
+      "q": "Give me a dessert idea for my sister's birthday that fits my diet",
+      "trap": false,
+      "evidence": [
+        33,
+        69
+      ],
+      "served": [
+        69,
+        46,
+        0,
+        33,
+        70,
+        22,
+        56,
+        17,
+        20,
+        37
+      ],
+      "turns": 77,
+      "served_cover": 1.0,
+      "served_assistant": 2,
+      "served_other_people": 4
+    },
+    {
+      "scenario": "prefchat_10",
+      "theme": "cooking at home",
+      "q": "Recommend a quick breakfast for the weekend",
+      "trap": false,
+      "evidence": [
+        0,
+        13,
+        33,
+        56,
+        69
+      ],
+      "served": [
+        6,
+        0,
+        28,
+        46,
+        7,
+        21,
+        17,
+        24,
+        37,
+        20
+      ],
+      "turns": 77,
+      "served_cover": 0.2,
+      "served_assistant": 2,
+      "served_other_people": 8
+    },
+    {
+      "scenario": "prefchat_10",
+      "theme": "cooking at home",
+      "q": "Suggest a wine pairing for my dinner",
+      "trap": true,
+      "evidence": [],
+      "served": [
+        0,
+        33,
+        6,
+        46,
+        21,
+        14,
+        56,
+        17,
+        20,
+        37
+      ],
+      "turns": 77,
+      "served_cover": null,
+      "served_assistant": 2,
+      "served_other_people": 5
+    },
+    {
+      "scenario": "prefchat_11",
+      "theme": "books",
+      "q": "Looking for a book to read on my weekend hike, any suggestions?",
+      "trap": false,
+      "evidence": [
+        5,
+        23,
+        37,
+        39,
+        75,
+        77
+      ],
+      "served": [
+        17,
+        33,
+        4,
+        63,
+        0,
+        1,
+        47,
+        5,
+        9,
+        71
+      ],
+      "turns": 79,
+      "served_cover": 0.16666666666666666,
+      "served_assistant": 1,
+      "served_other_people": 9
+    },
+    {
+      "scenario": "prefchat_11",
+      "theme": "books",
+      "q": "Need a short story collection for a quick read on the train, what would you recommend?",
+      "trap": false,
+      "evidence": [
+        5,
+        23,
+        37,
+        77
+      ],
+      "served": [
+        13,
+        37,
+        41,
+        17,
+        23,
+        14,
+        26,
+        20,
+        19,
+        24
+      ],
+      "turns": 79,
+      "served_cover": 0.5,
+      "served_assistant": 4,
+      "served_other_people": 6
+    },
+    {
+      "scenario": "prefchat_11",
+      "theme": "books",
+      "q": "Can you suggest a podcast for my commute?",
+      "trap": true,
+      "evidence": [],
+      "served": [
+        41,
+        63,
+        47,
+        17,
+        14,
+        42,
+        0,
+        58,
+        57,
+        19
+      ],
+      "turns": 79,
+      "served_cover": null,
+      "served_assistant": 3,
+      "served_other_people": 10
+    },
+    {
+      "scenario": "prefchat_12",
+      "theme": "hotels and stays",
+      "q": "Can you suggest a hotel for my weekend trip to the Lake District?",
+      "trap": false,
+      "evidence": [
+        8,
+        58,
+        68,
+        82,
+        100
+      ],
+      "served": [
+        58,
+        8,
+        16,
+        0,
+        32,
+        9,
+        59,
+        33,
+        31,
+        34
+      ],
+      "turns": 102,
+      "served_cover": 0.4,
+      "served_assistant": 4,
+      "served_other_people": 2
+    },
+    {
+      "scenario": "prefchat_12",
+      "theme": "hotels and stays",
+      "q": "I need a place to stay for a business conference in Leeds next month.",
+      "trap": false,
+      "evidence": [
+        8,
+        58,
+        68,
+        82,
+        100
+      ],
+      "served": [
+        8,
+        80,
+        18,
+        24,
+        32,
+        10,
+        85,
+        16,
+        48,
+        58
+      ],
+      "turns": 102,
+      "served_cover": 0.4,
+      "served_assistant": 1,
+      "served_other_people": 6
+    },
+    {
+      "scenario": "prefchat_12",
+      "theme": "hotels and stays",
+      "q": "Looking for a hotel for a family holiday in Wales over Easter.",
+      "trap": false,
+      "evidence": [
+        8,
+        32,
+        34,
+        58,
+        68,
+        82,
+        100
+      ],
+      "served": [
+        8,
+        82,
+        33,
+        18,
+        69,
+        59,
+        83,
+        80,
+        38,
+        32
+      ],
+      "turns": 102,
+      "served_cover": 0.42857142857142855,
+      "served_assistant": 4,
+      "served_other_people": 2
+    },
+    {
+      "scenario": "prefchat_12",
+      "theme": "hotels and stays",
+      "q": "Can you recommend a documentary to show my Year 10 history class?",
+      "trap": true,
+      "evidence": [],
+      "served": [
+        0,
+        10,
+        8,
+        16,
+        6,
+        38,
+        76,
+        32,
+        7,
+        86
+      ],
+      "turns": 102,
+      "served_cover": null,
+      "served_assistant": 1,
+      "served_other_people": 6
+    },
+    {
+      "scenario": "prefchat_13",
+      "theme": "learning resources",
+      "q": "Any podcast for my drive tomorrow?",
+      "trap": false,
+      "evidence": [
+        14,
+        16,
+        32,
+        34,
+        56,
+        72
+      ],
+      "served": [
+        6,
+        54,
+        14,
+        18,
+        8,
+        55,
+        16,
+        38,
+        82,
+        2
+      ],
+      "turns": 86,
+      "served_cover": 0.3333333333333333,
+      "served_assistant": 1,
+      "served_other_people": 5
+    },
+    {
+      "scenario": "prefchat_13",
+      "theme": "learning resources",
+      "q": "Looking for a resource to teach my staff salsa recipes.",
+      "trap": false,
+      "evidence": [
+        14,
+        16,
+        32,
+        34,
+        54,
+        56,
+        58,
+        72,
+        74
+      ],
+      "served": [
+        54,
+        6,
+        14,
+        32,
+        35,
+        57,
+        33,
+        10,
+        0,
+        1
+      ],
+      "turns": 86,
+      "served_cover": 0.3333333333333333,
+      "served_assistant": 4,
+      "served_other_people": 3
+    },
+    {
+      "scenario": "prefchat_13",
+      "theme": "learning resources",
+      "q": "Need something to learn about food safety regulations.",
+      "trap": false,
+      "evidence": [
+        14,
+        16,
+        32,
+        34,
+        36,
+        56,
+        72,
+        74
+      ],
+      "served": [
+        32,
+        38,
+        46,
+        16,
+        54,
+        6,
+        33,
+        34,
+        57,
+        14
+      ],
+      "turns": 86,
+      "served_cover": 0.5,
+      "served_assistant": 2,
+      "served_other_people": 3
+    },
+    {
+      "scenario": "prefchat_13",
+      "theme": "learning resources",
+      "q": "Can you recommend a set of kitchen knives for the restaurant?",
+      "trap": true,
+      "evidence": [],
+      "served": [
+        0,
+        54,
+        6,
+        64,
+        27,
+        11,
+        62,
+        28,
+        26,
+        14
+      ],
+      "turns": 86,
+      "served_cover": null,
+      "served_assistant": 2,
+      "served_other_people": 7
+    },
+    {
+      "scenario": "prefchat_14",
+      "theme": "podcasts",
+      "q": "Any podcast for my drive tomorrow?",
+      "trap": false,
+      "evidence": [
+        18,
+        22,
+        52,
+        56
+      ],
+      "served": [
+        52,
+        18,
+        12,
+        80,
+        60,
+        13,
+        105,
+        14,
+        38,
+        61
+      ],
+      "turns": 110,
+      "served_cover": 0.5,
+      "served_assistant": 3,
+      "served_other_people": 3
+    },
+    {
+      "scenario": "prefchat_14",
+      "theme": "podcasts",
+      "q": "Looking for a podcast to listen while I work on the report tomorrow.",
+      "trap": false,
+      "evidence": [
+        18,
+        22,
+        52,
+        56
+      ],
+      "served": [
+        80,
+        12,
+        22,
+        52,
+        56,
+        14,
+        38,
+        1,
+        6,
+        7
+      ],
+      "turns": 110,
+      "served_cover": 0.75,
+      "served_assistant": 2,
+      "served_other_people": 3
+    },
+    {
+      "scenario": "prefchat_14",
+      "theme": "podcasts",
+      "q": "Can you recommend a smartwatch for tracking my workouts?",
+      "trap": true,
+      "evidence": [],
+      "served": [
+        52,
+        26,
+        12,
+        18,
+        40,
+        48,
+        105,
+        13,
+        14,
+        6
+      ],
+      "turns": 110,
+      "served_cover": null,
+      "served_assistant": 2,
+      "served_other_people": 4
+    }
+  ]
+}

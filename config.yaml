@@ -380,6 +380,17 @@ recall:
     fast: true           # keyword search for the name + score only lines about it (no extra embedding/vector search)
     # Set 4, Gemini answers (6 Dec, eval/results/memoryagentbench/multihop-fast-2026-12-05): fast 28 multi-hop / 72%
     # single-hop, recall 126 ms; false (full search per name) 30 / 74%, 335 ms. Choose false for accuracy over speed.
+  # Recommendation questions ("Any podcast for my drive?"): the person's own like/dislike statements that the search
+  # already ranked in the first `window` places move to the front (at most `slots`; only those at least
+  # `min_similarity` as close in meaning to the question as the closest candidate; never the assistant's turns; no new
+  # search). Dev (eval/results/preference_chats, 6 Dec): long chats with assistant turns and other people's sessions,
+  # all evidence served 2 -> 13 of 39; short one-line chats 26 -> 24 of 49 and one more trap answered. OFF until a
+  # fresh set confirms it.
+  preferences:
+    enabled: false
+    window: 20
+    slots: 6
+    min_similarity: 0.75
   bridge:
     enabled: false
     by: entities

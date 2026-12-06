@@ -704,6 +704,10 @@ class RecallEngine:
             ranked.sort(key=lambda x: x["relevance"], reverse=True)
             resolved = truth.resolve(ranked, as_of=as_of)
         resolved = self._drop_superseded(resolved, as_of)
+        # recall.preferences: for "recommend / suggest" questions, the person's own like/dislike statements that the
+        # search already ranked near the top move to the front (no new search; never the assistant's turns)
+        from backend.brain.features import preferences
+        resolved = preferences.lift(asked, resolved, memory_speaker)
 
         # Abstain when the best candidate's relevance (which includes the answer-level
         # attribution features) is below the learned threshold, or the configured override.

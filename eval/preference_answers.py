@@ -60,6 +60,21 @@ Instructions:
 Answer:"""
 
 
+def assistant_prompt(question, context, question_date):
+    """How an app would ask (not MemoryBench's prompt): memories personalise, general knowledge supplies the
+    suggestions. Fixed before any run; used only to see whether serving the right memories matters in that case."""
+    context_str = json.dumps(context, indent=2, ensure_ascii=False)
+    return f"""You are a helpful personal assistant. Today is {question_date or "not specified"}.
+
+Memories about this user from earlier conversations:
+{context_str}
+
+The user asks: {question}
+
+Use what the memories say about the user's likes, dislikes and constraints to personalise your answer, and your
+general knowledge for the suggestions themselves. Keep it short."""
+
+
 PREFERENCE_JUDGE_PROMPT = """I will give you a question, a rubric for desired personalized response, and a response from a model. Please answer yes if the response satisfies the desired response. Otherwise, answer no. The model does not need to reflect all the points in the rubric. The response is correct as long as it recalls and utilizes the user's personal information correctly.
 
 Respond with ONLY a JSON object:
