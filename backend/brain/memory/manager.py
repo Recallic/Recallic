@@ -316,15 +316,32 @@ class MemoryManager:
         """
         if not (settings.get("recall.decisions", {}) or {}).get("enabled", True):
             return None
+        cfg = settings.get("recall.decisions", {}) or {}
+        loose = bool(cfg.get("loose", False))
         kind = decisions.question_kind(query)
+        if kind is None and loose:
+            kind = decisions.loose_kind(query)
         if kind is None:
             return None
         t0 = time.time()
         parts = list(partitions) if partitions else [user_id]
         groups = self.decisions(parts, agent_id=None if partitions else agent_id)
-        found = decisions.match(query, groups)
+        found = decisions.match(query, groups) if decisions.question_kind(query) else []
+        if loose:
+            lfound = decisions.match_loose(query, groups)
+            if not found:
+                found = lfound
+            elif len(found) == 1 and found[0][1] is None and lfound and lfound[0][0] is found[0][0]:
+                found = lfound  # same subject; the loose tier also sees which (earlier) choice the question names
         if not found:
             return None
+        if kind == "still" and decisions.negated(query):
+            return None  # "are we still not ...?": a Yes/No would answer the opposite question
+        if kind == "still" and len(found) == 1 and found[0][1] is None:
+            ok, named = decisions.still_named(query, found[0][0])
+            if not ok:
+                return None  # the question names a choice that is not on record: ordinary recall
+            found = [(found[0][0], named)]
         tz = settings.tz()
         answers = [decisions.answer(kind, query, g, named, tz) for g, named in found]
         text = answers[0][0] if len(answers) == 1 else (

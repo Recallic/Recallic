@@ -285,3 +285,73 @@ def test_picked_up_decisions_join_the_history(client, api_keys, monkeypatch):
     r = client.put(f"/memory/{mid}", json={"content": "Ok we're switching to Valkey for the cache."}, headers=h)
     assert r.status_code == 200, r.text
     assert _groups(client, h)[0]["current"]["choice"] == "Valkey"
+
+
+# ---------------------------------------------------------------- loose tier (recall.decisions.loose) and guards
+
+def _loose(monkeypatch, on=True):
+    from backend import settings
+    real = settings.get
+    monkeypatch.setattr(settings, "get", lambda k, d=None: (
+        {**(real(k, d) or {}), "loose": on} if k == "recall.decisions" else real(k, d)))
+
+
+def _queue(client, h):
+    _decide(client, h, "job queue", "Celery with Redis", ts=T0, reasons=["simple to start"])
+    _decide(client, h, "job queue", "Amazon SQS FIFO", ts=T0 + 30 * DAY, reasons=["no broker to run"],
+            alternatives=["RabbitMQ"])
+    _decide(client, h, "mobile app framework", "React Native", ts=T0 + 31 * DAY, reasons=["shares code with web"])
+    _decide(client, h, "Tamil course launch date", "August 1", ts=T0 + 32 * DAY, reasons=["voice-over not finished"])
+
+
+def test_loose_tier_is_off_by_default_and_answers_plainer_questions_when_on(client, api_keys, monkeypatch):
+    h = api_keys["alice"]
+    _queue(client, h)
+    assert _ask(client, h, "why did we pick SQS?")["intent"] != "decision"  # strict: every word of the choice
+    _loose(monkeypatch)
+    out = _ask(client, h, "why did we pick SQS?")
+    assert out["intent"] == "decision" and "no broker to run" in out["answer"]["text"]
+    assert "shares code with web" in _ask(client, h, "why RN?")["answer"]["text"]           # initials
+    assert "Amazon SQS FIFO" in _ask(client, h, "what's the queue now?")["answer"]["text"]  # half the subject
+    assert _ask(client, h, "are we still using celery for jobs?")["answer"]["text"].startswith("No.")
+    assert "no broker to run" in _ask(client, h, "why did we drop celery?")["answer"]["text"]  # what replaced it
+
+
+def test_loose_tier_guards_against_wrong_answers(client, api_keys, monkeypatch):
+    h = api_keys["alice"]
+    _queue(client, h)
+    _loose(monkeypatch)
+    for q in ("Why did Duolingo choose React?",                     # someone else's decision
+              "Who picked SQS?",                                    # answers never say who
+              "What did John do the week before August 3, 2023?",   # "August" alone does not name "August 1"
+              "Why is the job queue so slow today?",                # an unexplained word ("slow")
+              "Is the job queue still on Kafka?",                   # names a choice not on record
+              "Why did we choose Kafka?"):                          # nobody chose it
+        assert _ask(client, h, q)["intent"] != "decision", q
+
+
+def test_still_names_the_replaced_choice_even_in_calendar_words(client, api_keys, monkeypatch):
+    h = api_keys["alice"]
+    _loose(monkeypatch)
+    _decide(client, h, "on-call rotation", "weekly, Monday to Monday", ts=T0)
+    _decide(client, h, "on-call rotation", "follow-the-sun", ts=T0 + 9 * DAY, reasons=["no night pages"])
+    assert _ask(client, h, "Is the on-call rotation still weekly monday to monday?")["answer"]["text"].startswith("No.")
+    assert _ask(client, h, "Is the on-call rotation still the same?")["answer"]["text"].startswith("Yes.")
+
+
+def test_why_questions_ask_why_even_with_before_words():
+    assert decisions.question_kind("Why did we choose Auth0 originally?") == "why"
+    assert decisions.question_kind("What did we use before Auth0?") == "before"
+
+
+def test_a_negated_still_question_gets_no_yes_or_no(client, api_keys, monkeypatch):
+    # dogfood 6 Dec: "Are we still not doing a public launch?" was answered "Yes. ... still public launch allowed"
+    h = api_keys["alice"]
+    _decide(client, h, "launch channels", "no public social launch", ts=T0)
+    _decide(client, h, "launch channels", "public launch allowed, but not Reddit", ts=T0 + DAY)
+    for loose in (False, True):
+        _loose(monkeypatch, loose)
+        assert _ask(client, h, "Are we still not doing a public launch?")["intent"] != "decision"
+        assert _ask(client, h, "Aren't we still on the no public social launch plan?")["intent"] != "decision"
+    out = _ask(client, h, "Why did we choose public launch allowed, but not Reddit?")
+    assert out["answer"]["text"].startswith("Public launch allowed, but not Reddit was chosen")  # capitalised

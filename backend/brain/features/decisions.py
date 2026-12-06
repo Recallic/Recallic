@@ -135,13 +135,160 @@ _STOP = {"the", "a", "an", "our", "we", "for", "of", "to", "on", "in", "and", "o
          "was", "were", "be", "go", "went", "have", "has"}
 
 
+# Calendar words: a choice made only of these and numbers ("July 15", "7 days") is named only with its numbers too
+_CAL = {"day", "days", "week", "weeks", "month", "months", "year", "years", "hour", "hours", "minute", "minutes",
+        "today", "tomorrow", "weekend", "weekly", "daily", "monthly", "quarter",
+        "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday",
+        "january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november",
+        "december", "jan", "feb", "mar", "apr", "jun", "jul", "aug", "sep", "sept", "oct", "nov", "dec"}
+_WHO_Q = re.compile(r"\W*(?:who|whom|whose)\b", re.I)  # decision answers never say who decided: ordinary recall
+# "Are we still NOT doing a public launch?": a Yes/No would answer the opposite question (dogfood, 6 Dec)
+_NEGATED = re.compile(r"\b(?:not|no|never|nobody|none)\b|n['’]t\b", re.I)
+
+
+def negated(query):
+    return bool(_NEGATED.search(str(query or "")))
+
+
 def question_kind(query):
     """"why" | "over" | "what" | "still" | "before" when the question asks about a decision, else None."""
     q = " ".join(str(query or "").split())
+    if _WHO_Q.match(q):
+        return None
+    if re.match(r"\W*why\b", q, re.I):  # "Why did we choose Auth0 originally?" asks why, not what came before
+        for kind, rx in _KINDS[2:4]:
+            if rx.search(q):
+                return kind
     for kind, rx in _KINDS:
         if rx.search(q):
             return kind
     return None
+
+
+# ---- the looser second tier (used only when the strict match above finds nothing; dev set
+# eval/data/dev/decisions/e2e_dev.jsonl). It accepts more ways of asking and of naming a choice or a subject, and
+# guards against wrong answers by asking that exactly one subject wins and that the question has no other
+# unexplained content words. ----
+_LOOSE_WHAT = re.compile(
+    r"^\W*(?:so\s+)?(?:what|which)(?:'s|’s| is| are| was)?\s+(?:our|the)\b|"
+    r"\bwhat\s+(?:do|does|are|is)\s+(?:we|you|they)\s+(?:use|using|run|running|on)\b|"
+    r"\b(?:what|which)\b.*\b(?:did|have|has)\s+(?:we|you|they|the team)\s+(?:decide|pick|choose|go with|settle|land)|"
+    r"\bwhere\s+(?:is|are|do|does)\b.*\b(?:host(?:ed)?|run(?:ning)?|live|deployed)\b|"
+    r"\bwhen\s+(?:are|is|do|does|will)\s+(?:we|the|our)\b.*\b(?:launch(?:ing)?|releas(?:e|ing)|ship(?:ping)?|go(?:ing)? live)\b",
+    re.I)
+_SYN = {"db": "database", "dbs": "database"}
+_LOOSE_OK_WORDS = ("move moved moving switch switched go went back drop dropped stop leave ditch replace replaced pick "
+                   "picked choose chose chosen select selected adopt adopted use run ship host hosted now current "
+                   "currently again originally first initially yet these days right at any more anymore still "
+                   "really exactly actually end up ended about regarding where when how who often same plan true case")
+# "Why did Duolingo choose GPT-4?": someone else's decision, never answered from ours
+_THIRD = re.compile(r"\b(?:did|does|has|have)\s+(?!(?:we|you|they|i|us|the team|our team|everyone)\b)[\w&.'-]+(?:\s+[\w&.'-]+)?"
+                    r"\s+(?:choose|chose|pick|picked|select|selected|go with|decide|decided|adopt|adopted|use)\b", re.I)
+_LOOSE_STILL = re.compile(r"\b(?:is|are|do|does)\b.*\bstill\b", re.I)
+_DROP = re.compile(r"\b(?:drop(?:ped)?|ditch(?:ed)?|stop(?:ped)? using|leave|left|abandon(?:ed)?|retire(?:d)?|kill(?:ed)?|"
+                   r"move(?:d)? (?:off|away from)|switch(?:ed)? (?:off|away from|from)|get rid of|got rid of)\b", re.I)
+
+
+def _stem(w):
+    if len(w) > 5 and w.endswith("ing"):
+        w = w[:-3]
+        return w[:-1] if len(w) > 2 and w[-1] == w[-2] else w
+    if len(w) > 4 and w.endswith("ed"):
+        return w[:-2]
+    if len(w) > 3 and w.endswith("s") and not w.endswith("ss"):
+        return w[:-1]
+    return w
+
+
+def _ltokens(text, min_part=1):
+    """Words for the loose tier: stemmed, hyphenated words also as their parts (of min_part letters or more) and
+    joined ("on-call", "oncall")."""
+    out = set()
+    for w in re.findall(r"[a-z0-9][a-z0-9.+#-]*", str(text or "").lower()):
+        w = w.strip(".-")
+        forms = [w] + ([x for x in w.split("-") if len(x) >= min_part] + [w.replace("-", "")] if "-" in w else [])
+        for f in forms:
+            f = _SYN.get(f, f)
+            if f and f not in _STOP:
+                out.add(_stem(f))
+    return out
+
+
+_LOOSE_OK = _ltokens(_LOOSE_OK_WORDS)
+
+
+def _initials(choice):
+    """"React Native" -> "rn", "GitHub Actions" -> "gha", "Material UI" -> "mui"; None for one word."""
+    parts = re.findall(r"[A-Z]{2,}(?![a-z])|[A-Z]?[a-z]+|\d+", str(choice or ""))
+    if len(parts) < 2:
+        return None
+    return "".join(p.lower() if p.isupper() else p[0].lower() for p in parts)
+
+
+def loose_kind(query):
+    """The question kind for the loose tier: the strict kinds plus plainer "what" questions."""
+    q = " ".join(str(query or "").split())
+    if _WHO_Q.match(q):
+        return None
+    return question_kind(q) or ("why" if re.search(r"\bwhy\b", q, re.I) else None) or \
+        ("still" if _LOOSE_STILL.search(q) else None) or ("what" if _LOOSE_WHAT.search(q) else None)
+
+
+def match_loose(query, groups):
+    """
+    [(group, named_decision)] for the one decision group the question is about, or [] (see the tier note above).
+    A choice counts as named by any of its distinctive words (used by no other group), its initials or a long prefix;
+    a subject by half or more of its words.
+    """
+    q = _ltokens(query)
+    raw = set(re.findall(r"[a-z0-9][a-z0-9.+#-]*", str(query or "").lower()))
+    if not q or _THIRD.search(str(query)):
+        return []
+    owner = {}
+    for i, g in enumerate(groups):
+        for d in g["history"]:
+            for t in _ltokens(d["choice"]) | _ltokens(g["subject"]):
+                owner.setdefault(t, set()).add(i)
+
+    def hits(choice, i):
+        toks = {t for t in _ltokens(choice, min_part=4) if (len(t) >= 3 or any(c.isdigit() for c in t))
+                and owner.get(t) == {i}}
+        found = toks & q
+        found |= {t for t in toks if len(t) >= 6 for w in q if len(w) >= 5 and t.startswith(w) and t != w}
+        ini = _initials(choice)
+        if ini and len(ini) >= 2 and ini in raw:
+            found.add(ini)
+        if found and all(t in _CAL or t.isdigit() for t in found):
+            digits = {t for t in _ltokens(choice) if t.isdigit()}
+            if not digits or not digits <= raw:
+                return set()  # "August" alone does not name "August 1"
+        return found
+
+    scored = []
+    for i, g in enumerate(groups):
+        subj = _ltokens(g["subject"])
+        cover = subj & q
+        per = [(len(hits(d["choice"], i)), n, d) for n, d in enumerate(g["history"])]
+        best_n, _, best = max(per, key=lambda x: (x[0], x[1]))
+        subject_hit = bool(subj) and len(cover) * 2 >= len(subj) and any(len(t) >= 3 for t in cover)
+        if not best_n and not subject_hit:
+            continue
+        known = subj | _LOOSE_OK | {t for d in g["history"] for x in [d["choice"], *d["alternatives"]] for t in _ltokens(x)}
+        left = {t for t in q - known if len(t) > 2 and not any(
+            (k.startswith(t) or t.startswith(k)) for k in known if min(len(t), len(k)) >= 5)}
+        if len(left) > min(2, best_n):
+            continue
+        scored.append((best_n + len(cover) / max(1, len(subj)), g, best if best_n else None))
+    if not scored:
+        return []
+    scored.sort(key=lambda x: -x[0])
+    if len(scored) > 1 and scored[1][0] == scored[0][0]:
+        return []  # two subjects fit equally: no decision answer
+    _, g, named = scored[0]
+    if named is not None and named["replaced_by"] is not None and _DROP.search(str(query)) and \
+            loose_kind(query) == "why":
+        named = next(d for d in g["history"] if d["memory_id"] == named["replaced_by"])  # why it was replaced
+    return [(g, named)]
 
 
 def _tokens(text):
@@ -156,6 +303,8 @@ def _tokens(text):
 def _named(name, words):
     """Whether every distinctive word of `name` (a subject, a choice) is in the question's words."""
     t = {w for w in _tokens(name) if not w.isdigit()} or _tokens(name)
+    if t and all(w in _CAL or _stem(w) in _CAL for w in t):
+        t = _tokens(name)  # "July 15": "july" alone does not name it
     return bool(t) and t <= words and any(len(w) >= 3 for w in t)
 
 
@@ -181,6 +330,26 @@ def match(query, groups):
     return [(g, named) for s, _, g, named in scored if s == top]
 
 
+def still_named(query, group):
+    """
+    For a "still" question matched on its subject alone: (True, the decision whose choice the question's words fit
+    best, calendar words included; the current one when the question names no choice at all), or (False, None) when
+    the question names something that is none of the recorded choices ("is the courses db still on Mongo?"): a
+    Yes/No from the current decision would then be a guess.
+    """
+    q = _ltokens(query)
+    best, best_n = None, 0
+    for d in group["history"]:
+        n = len(_ltokens(d["choice"], min_part=4) & q)
+        if n and n >= best_n:
+            best, best_n = d, n
+    if best is not None:
+        return True, best
+    known = _ltokens(group["subject"]) | _LOOSE_OK | {t for d in group["history"] for t in _ltokens(d["choice"])}
+    left = {t for t in q - known if len(t) > 2}
+    return (False, None) if left else (True, group["current"])
+
+
 def _day(ts, tz):
     from datetime import datetime
     return datetime.fromtimestamp(float(ts), tz).strftime("%-d %b %Y")
@@ -191,7 +360,13 @@ def _why(d):
 
 
 def answer(kind, query, group, named, tz):
-    """The answer text for one decision group: (text, the decision it is about)."""
+    """The answer text for one decision group: (text, the decision it is about); it starts with a capital even when
+    the choice does not ("Off by default was chosen ...")."""
+    text, d = _answer(kind, query, group, named, tz)
+    return text[:1].upper() + text[1:], d
+
+
+def _answer(kind, query, group, named, tz):
     cur, hist, subj = group["current"], group["history"], group["subject"]
     d = named or cur
     when = _day(d["decided_at"], tz)

@@ -203,6 +203,12 @@ recall:
     # fresh, independently written batch shows wrong pick-ups are rare (eval/decisions_text_eval.py; dev set
     # eval/data/dev/decisions, fresh batches eval/data/fresh/decisions).
     from_text: false
+    # A looser second tier for decision questions: plainer wordings ("what's the queue now?"), a choice named by one
+    # distinctive word, its initials or a prefix ("SQS", "RN", "postgres"), half a subject's words; guarded (one
+    # subject must win; no unexplained words; no one else's decision; no "who" questions). Dev 118/122 right, 0 wrong,
+    # 0 answers to 93,075 personal-memory questions (eval/decisions_e2e_eval.py). OFF until a fresh batch
+    # (eval/data/fresh/decisions_e2e) confirms it gives no wrong answers.
+    loose: false
   candidate_pool: 200       # max candidates from each of lexical and vector search
   backfill_per_query: 50     # max legacy rows embedded lazily per query
   # Abstention: recall returns nothing when the best match's relevance is below a threshold.

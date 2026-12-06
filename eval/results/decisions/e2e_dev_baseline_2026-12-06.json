@@ -1,0 +1,1749 @@
+{
+ "data": "eval/data/dev/decisions/e2e_dev.jsonl",
+ "scenarios": 25,
+ "non_json_lines_skipped": 0,
+ "summary": {
+  "why": {
+   "missed": 26,
+   "correct": 4,
+   "other": 1,
+   "n": 31
+  },
+  "what": {
+   "missed": 16,
+   "correct": 5,
+   "n": 21
+  },
+  "still": {
+   "correct": 7,
+   "missed": 10,
+   "wrong": 1,
+   "n": 18
+  },
+  "before": {
+   "correct": 10,
+   "missed": 1,
+   "n": 11
+  },
+  "over": {
+   "correct": 7,
+   "missed": 7,
+   "n": 14
+  },
+  "not_in_log": {
+   "correct": 27,
+   "n": 27
+  },
+  "all": {
+   "missed": 60,
+   "correct": 60,
+   "other": 1,
+   "wrong": 1,
+   "n": 122
+  },
+  "answerable": {
+   "missed": 60,
+   "correct": 33,
+   "other": 1,
+   "wrong": 1,
+   "n": 95
+  }
+ },
+ "rows": [
+  {
+   "scenario": "s01",
+   "kind": "why",
+   "question": "why did we move the courses db to postgres?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "JSONB for course outlines",
+    "better replication"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s01",
+   "kind": "over",
+   "question": "Why PostgreSQL 16 on RDS over MongoDB?",
+   "decided": true,
+   "answer": "PostgreSQL 16 on RDS was chosen for courses database on 4 May 2026 because: JSONB for course outlines; better replication. MongoDB was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "JSONB for course outlines",
+    "better replication"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s01",
+   "kind": "still",
+   "question": "are we still on mysql for courses?",
+   "decided": true,
+   "answer": "No. Courses database changed from MySQL 8 to PostgreSQL 16 on RDS on 4 May 2026; the current decision is PostgreSQL 16 on RDS.",
+   "question_kind": "still",
+   "expected": [
+    "PostgreSQL 16"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s01",
+   "kind": "before",
+   "question": "What did we use before PostgreSQL 16 on RDS?",
+   "decided": true,
+   "answer": "Before PostgreSQL 16 on RDS, the decision on courses database was MySQL 8 (decided 12 Jan 2026).",
+   "question_kind": "before",
+   "expected": [
+    "MySQL 8"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s01",
+   "kind": "why",
+   "question": "why did we pick pg",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "JSONB for course outlines",
+    "better replication"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s01",
+   "kind": "not_in_log",
+   "question": "Which database does the payments team at Razorpay use?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s02",
+   "kind": "why",
+   "question": "Why did we choose Mux for video hosting?",
+   "decided": true,
+   "answer": "Mux was chosen for video hosting on 3 Feb 2026 because: per-minute pricing; good player SDK.",
+   "question_kind": "why",
+   "expected": [
+    "per-minute pricing",
+    "good player SDK"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s02",
+   "kind": "what",
+   "question": "what do we use for video?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Mux"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s02",
+   "kind": "still",
+   "question": "Do we still use Mux?",
+   "decided": true,
+   "answer": "Yes. The decision on video hosting is still Mux (decided 3 Feb 2026).",
+   "question_kind": "still",
+   "expected": [
+    "Mux"
+   ],
+   "forbidden": [],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s02",
+   "kind": "over",
+   "question": "why mux and not vimeo?",
+   "decided": true,
+   "answer": "Mux was chosen for video hosting on 3 Feb 2026 because: per-minute pricing; good player SDK. vimeo was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "per-minute pricing",
+    "good player SDK"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s02",
+   "kind": "not_in_log",
+   "question": "Why did we pick Wistia?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s03",
+   "kind": "why",
+   "question": "why did we switch to GHA?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "no server to maintain",
+    "matrix builds"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s03",
+   "kind": "still",
+   "question": "Are we still using Jenkins?",
+   "decided": true,
+   "answer": "No. CI changed from Jenkins to GitHub Actions on 16 Mar 2026; the current decision is GitHub Actions.",
+   "question_kind": "still",
+   "expected": [
+    "GitHub Actions"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s03",
+   "kind": "before",
+   "question": "What was our CI before GitHub Actions?",
+   "decided": true,
+   "answer": "Before GitHub Actions, the decision on CI was Jenkins (decided 20 Jan 2026).",
+   "question_kind": "before",
+   "expected": [
+    "Jenkins"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s03",
+   "kind": "over",
+   "question": "why github actions over circleci",
+   "decided": true,
+   "answer": "GitHub Actions was chosen for CI on 16 Mar 2026 because: no server to maintain; matrix builds. circleci was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "no server to maintain",
+    "matrix builds"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s03",
+   "kind": "not_in_log",
+   "question": "what's the plan for the office move?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s04",
+   "kind": "why",
+   "question": "Why React Native for the mobile app?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "shares code with the web app"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s04",
+   "kind": "why",
+   "question": "why RN?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "shares code with the web app"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s04",
+   "kind": "what",
+   "question": "What did we decide about the mobile app framework?",
+   "decided": true,
+   "answer": "The decision on mobile app framework is React Native (decided 10 Feb 2026).",
+   "question_kind": "what",
+   "expected": [
+    "React Native"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s04",
+   "kind": "over",
+   "question": "why react native over flutter?",
+   "decided": true,
+   "answer": "React Native was chosen for mobile app framework on 10 Feb 2026 because: shares code with the web app. flutter was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "shares code with the web app"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s04",
+   "kind": "not_in_log",
+   "question": "Why did Swiggy pick Flutter?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s05",
+   "kind": "what",
+   "question": "How often do we ship the mobile app now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "every two weeks"
+   ],
+   "forbidden": [
+    "weekly on Wednesdays"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s05",
+   "kind": "still",
+   "question": "are we still releasing weekly on wednesdays?",
+   "decided": true,
+   "answer": "No. Mobile release cadence changed from weekly on Wednesdays to every two weeks on 1 Sep 2026; the current decision is every two weeks.",
+   "question_kind": "still",
+   "expected": [
+    "every two weeks"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s05",
+   "kind": "why",
+   "question": "why did we go back to every two weeks?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "QA could not keep up"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s05",
+   "kind": "before",
+   "question": "What was the mobile release cadence before every two weeks?",
+   "decided": true,
+   "answer": "Before every two weeks, the decision on mobile release cadence was weekly on Wednesdays (decided 13 Apr 2026). Earlier: every two weeks (5 Jan 2026).",
+   "question_kind": "before",
+   "expected": [
+    "weekly on Wednesdays"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s05",
+   "kind": "not_in_log",
+   "question": "When is the next app store release?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s06",
+   "kind": "why",
+   "question": "why did we move auth to keycloak?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Auth0 pricing per active user got too high",
+    "self-hosted data in India"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s06",
+   "kind": "still",
+   "question": "Are we still on Auth0?",
+   "decided": true,
+   "answer": "No. Auth provider changed from Auth0 to Keycloak on 18 Aug 2026; the current decision is Keycloak.",
+   "question_kind": "still",
+   "expected": [
+    "Keycloak"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s06",
+   "kind": "before",
+   "question": "what did we use for login before keycloak",
+   "decided": true,
+   "answer": "Before Keycloak, the decision on auth provider was Auth0 (decided 2 Mar 2026).",
+   "question_kind": "before",
+   "expected": [
+    "Auth0"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s06",
+   "kind": "why",
+   "question": "Why did we choose Auth0 originally?",
+   "decided": true,
+   "answer": "Auth0 is the first recorded decision on auth provider (2 Mar 2026).",
+   "question_kind": "before",
+   "expected": [
+    "fast to integrate"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "other"
+  },
+  {
+   "scenario": "s06",
+   "kind": "not_in_log",
+   "question": "Should we add passkeys?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s07",
+   "kind": "why",
+   "question": "Why did we go with PostHog?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "session replay included",
+    "EU hosting"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s07",
+   "kind": "what",
+   "question": "what are we using for product analytics",
+   "decided": true,
+   "answer": "The decision on product analytics is PostHog Cloud EU (decided 24 Feb 2026).",
+   "question_kind": "what",
+   "expected": [
+    "PostHog"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s07",
+   "kind": "over",
+   "question": "why posthog over mixpanel",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "session replay included",
+    "EU hosting"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s07",
+   "kind": "still",
+   "question": "is posthog still our analytics tool?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "PostHog"
+   ],
+   "forbidden": [],
+   "yes_no": "yes",
+   "result": "missed"
+  },
+  {
+   "scenario": "s07",
+   "kind": "not_in_log",
+   "question": "Why did we drop Google Analytics?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s08",
+   "kind": "why",
+   "question": "why did we pick SQS?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "no broker to run",
+    "ordering per student"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s08",
+   "kind": "over",
+   "question": "why sqs fifo over rabbitmq",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "no broker to run",
+    "ordering per student"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s08",
+   "kind": "still",
+   "question": "are we still using celery for jobs?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "SQS"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s08",
+   "kind": "before",
+   "question": "what did the job queue use before SQS?",
+   "decided": true,
+   "answer": "Before Amazon SQS FIFO, the decision on job queue was Celery with Redis (decided 28 Jan 2026).",
+   "question_kind": "before",
+   "expected": [
+    "Celery with Redis"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s08",
+   "kind": "what",
+   "question": "what's the queue now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Amazon SQS FIFO"
+   ],
+   "forbidden": [
+    "Celery"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s08",
+   "kind": "not_in_log",
+   "question": "Why did we choose Kafka?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s09",
+   "kind": "why",
+   "question": "Why Razorpay?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "UPI autopay for subscriptions",
+    "good support"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s09",
+   "kind": "what",
+   "question": "what payment gateway did we decide on",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Razorpay"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s09",
+   "kind": "what",
+   "question": "what did we decide about refunds",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "7 days"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s09",
+   "kind": "over",
+   "question": "Why Razorpay over Cashfree?",
+   "decided": true,
+   "answer": "Razorpay was chosen for payment gateway on 9 Mar 2026 because: UPI autopay for subscriptions; good support. Cashfree was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "UPI autopay for subscriptions",
+    "good support"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s09",
+   "kind": "not_in_log",
+   "question": "Why did PhonePe pick Juspay?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s10",
+   "kind": "why",
+   "question": "why did we switch the design system to shadcn?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "smaller bundles",
+    "easier to theme for schools"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s10",
+   "kind": "still",
+   "question": "are we still on MUI?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "shadcn"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s10",
+   "kind": "what",
+   "question": "what component library are we using now",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "shadcn/ui with Tailwind"
+   ],
+   "forbidden": [
+    "Material UI"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s10",
+   "kind": "before",
+   "question": "Before shadcn/ui with Tailwind, what was the design system?",
+   "decided": true,
+   "answer": "Before shadcn/ui with Tailwind, the decision on design system was Material UI (decided 15 Jan 2026).",
+   "question_kind": "before",
+   "expected": [
+    "Material UI"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s10",
+   "kind": "not_in_log",
+   "question": "what font do we use in the app?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s11",
+   "kind": "why",
+   "question": "why follow the sun for on-call?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Lisbon office opened",
+    "no night pages"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s11",
+   "kind": "still",
+   "question": "is on-call still weekly monday to monday?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "follow-the-sun"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s11",
+   "kind": "what",
+   "question": "what's our oncall rotation now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "follow-the-sun"
+   ],
+   "forbidden": [
+    "Monday to Monday"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s11",
+   "kind": "before",
+   "question": "what was the on-call rotation before?",
+   "decided": true,
+   "answer": "Before follow-the-sun between Chennai and Lisbon, the decision on on-call rotation was weekly, Monday to Monday (decided 2 Feb 2026).",
+   "question_kind": "before",
+   "expected": [
+    "weekly, Monday to Monday"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s11",
+   "kind": "not_in_log",
+   "question": "Who is on call this week?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s12",
+   "kind": "why",
+   "question": "why typesense for search?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "typo tolerance",
+    "cheap to self-host"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s12",
+   "kind": "over",
+   "question": "Why Typesense over Algolia?",
+   "decided": true,
+   "answer": "Typesense was chosen for course search on 20 Apr 2026 because: typo tolerance; cheap to self-host. Algolia was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "typo tolerance",
+    "cheap to self-host"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s12",
+   "kind": "what",
+   "question": "what do we use for course search",
+   "decided": true,
+   "answer": "The decision on course search is Typesense (decided 20 Apr 2026).",
+   "question_kind": "what",
+   "expected": [
+    "Typesense"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s12",
+   "kind": "still",
+   "question": "Are we still using Typesense?",
+   "decided": true,
+   "answer": "Yes. The decision on course search is still Typesense (decided 20 Apr 2026).",
+   "question_kind": "still",
+   "expected": [
+    "Typesense"
+   ],
+   "forbidden": [],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s12",
+   "kind": "not_in_log",
+   "question": "why did we choose Algolia?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s13",
+   "kind": "why",
+   "question": "why aws?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "data residency",
+    "credits from the startup programme"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s13",
+   "kind": "why",
+   "question": "Why did we pick Vercel for the web frontend?",
+   "decided": true,
+   "answer": "Vercel was chosen for web frontend hosting on 18 May 2026 because: preview deploys per PR.",
+   "question_kind": "why",
+   "expected": [
+    "preview deploys per PR"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s13",
+   "kind": "what",
+   "question": "where is the frontend hosted",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Vercel"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s13",
+   "kind": "over",
+   "question": "why vercel and not cloudfront",
+   "decided": true,
+   "answer": "Vercel was chosen for web frontend hosting on 18 May 2026 because: preview deploys per PR. cloudfront was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "preview deploys per PR"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s13",
+   "kind": "not_in_log",
+   "question": "Why did we move off Heroku?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s14",
+   "kind": "why",
+   "question": "why do payments PRs need two approvals?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "an auth bug reached production"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s14",
+   "kind": "still",
+   "question": "is it still one approval for everything?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "two approvals"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s14",
+   "kind": "what",
+   "question": "what's the code review rule now",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "two approvals for anything touching payments or auth"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s14",
+   "kind": "before",
+   "question": "what was the review rule before?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "one approval for most PRs"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s14",
+   "kind": "not_in_log",
+   "question": "Do we squash merge?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s15",
+   "kind": "why",
+   "question": "Why did we switch the tutor to Gemini?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "free tier for schools",
+    "better at Tamil"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s15",
+   "kind": "still",
+   "question": "are we still using gpt-4o mini for the tutor?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Gemini 2.5 Flash"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s15",
+   "kind": "what",
+   "question": "what model powers the AI tutor now",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Gemini 2.5 Flash"
+   ],
+   "forbidden": [
+    "GPT-4o mini"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s15",
+   "kind": "before",
+   "question": "What did the tutor use before Gemini 2.5 Flash?",
+   "decided": true,
+   "answer": "Before Gemini 2.5 Flash, the decision on LLM provider for the tutor was OpenAI GPT-4o mini (decided 23 Mar 2026).",
+   "question_kind": "before",
+   "expected": [
+    "OpenAI GPT-4o mini"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s15",
+   "kind": "why",
+   "question": "why did we pick GPT-4o mini at first?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "cheap",
+    "good at Hindi"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s15",
+   "kind": "not_in_log",
+   "question": "Why did Duolingo choose GPT-4?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s16",
+   "kind": "why",
+   "question": "why did standups go async?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "two time zones now",
+    "meetings ate the morning"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s16",
+   "kind": "still",
+   "question": "do we still do the 10am standup on meet?",
+   "decided": true,
+   "answer": "Yes. The decision on standups is still async in Slack on Mondays and Fridays (decided 6 Apr 2026).",
+   "question_kind": "still",
+   "expected": [
+    "async"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "wrong"
+  },
+  {
+   "scenario": "s16",
+   "kind": "what",
+   "question": "what did we decide about standups",
+   "decided": true,
+   "answer": "The decision on standups is async in Slack on Mondays and Fridays (decided 6 Apr 2026).",
+   "question_kind": "what",
+   "expected": [
+    "async in Slack on Mondays and Fridays"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s16",
+   "kind": "not_in_log",
+   "question": "What time is the design review?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s17",
+   "kind": "why",
+   "question": "why unleash?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "no per-seat pricing",
+    "we can self-host it"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s17",
+   "kind": "over",
+   "question": "why did we pick unleash over launchdarkly",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "no per-seat pricing",
+    "we can self-host it"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s17",
+   "kind": "what",
+   "question": "What are we using for feature flags?",
+   "decided": true,
+   "answer": "The decision on feature flags is Unleash self-hosted (decided 11 May 2026).",
+   "question_kind": "what",
+   "expected": [
+    "Unleash"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s17",
+   "kind": "not_in_log",
+   "question": "Why did we pick LaunchDarkly?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s18",
+   "kind": "why",
+   "question": "why are we back on sentry?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "GlitchTip missed mobile crashes",
+    "education discount from Sentry"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s18",
+   "kind": "still",
+   "question": "are we still on glitchtip?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Sentry SaaS"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s18",
+   "kind": "before",
+   "question": "What did we use for error tracking before Sentry SaaS?",
+   "decided": true,
+   "answer": "Before Sentry SaaS, the decision on error tracking was self-hosted GlitchTip (decided 3 Aug 2026). Earlier: Sentry SaaS (20 Feb 2026).",
+   "question_kind": "before",
+   "expected": [
+    "GlitchTip"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s18",
+   "kind": "what",
+   "question": "what's our error tracker now",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Sentry SaaS"
+   ],
+   "forbidden": [
+    "GlitchTip"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s18",
+   "kind": "not_in_log",
+   "question": "Why did we go with Datadog?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s19",
+   "kind": "why",
+   "question": "why REST for the public api?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "schools integrate with plain HTTP"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s19",
+   "kind": "over",
+   "question": "why rest over graphql",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "schools integrate with plain HTTP"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s19",
+   "kind": "still",
+   "question": "Is the public API still REST?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "REST"
+   ],
+   "forbidden": [],
+   "yes_no": "yes",
+   "result": "missed"
+  },
+  {
+   "scenario": "s19",
+   "kind": "not_in_log",
+   "question": "why did we choose GraphQL for the admin app?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s20",
+   "kind": "why",
+   "question": "why did we drop the take home?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "take-home took candidates a weekend",
+    "drop-off went up"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s20",
+   "kind": "still",
+   "question": "is the backend loop still take-home plus two interviews?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "pair programming"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s20",
+   "kind": "what",
+   "question": "what's the hiring loop for backend now",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "pair programming session plus one interview"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s20",
+   "kind": "not_in_log",
+   "question": "How many engineers are we hiring this quarter?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s21",
+   "kind": "why",
+   "question": "Why Redis for the API cache?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "shared across pods"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s21",
+   "kind": "over",
+   "question": "why redis over memcached?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "shared across pods"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s21",
+   "kind": "what",
+   "question": "what is the api cache",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Redis on ElastiCache"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s21",
+   "kind": "not_in_log",
+   "question": "Why did we choose Varnish?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s21",
+   "kind": "not_in_log",
+   "question": "what's for lunch today",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s22",
+   "kind": "why",
+   "question": "why notion for docs?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "everyone already uses it",
+    "Confluence search was poor"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s22",
+   "kind": "still",
+   "question": "are we still using confluence?",
+   "decided": true,
+   "answer": "No. Internal docs changed from Confluence to Notion on 1 Jun 2026; the current decision is Notion.",
+   "question_kind": "still",
+   "expected": [
+    "Notion"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s22",
+   "kind": "before",
+   "question": "What did we use for internal docs before Notion?",
+   "decided": true,
+   "answer": "Before Notion, the decision on internal docs was Confluence (decided 9 Feb 2026).",
+   "question_kind": "before",
+   "expected": [
+    "Confluence"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s22",
+   "kind": "not_in_log",
+   "question": "Where are the onboarding docs?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s23",
+   "kind": "why",
+   "question": "why loki?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "cheap storage on S3"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s23",
+   "kind": "why",
+   "question": "why did we pick Tempo for tracing?",
+   "decided": true,
+   "answer": "OpenTelemetry to Tempo was chosen for tracing on 3 Mar 2026 because: vendor neutral.",
+   "question_kind": "why",
+   "expected": [
+    "vendor neutral"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s23",
+   "kind": "what",
+   "question": "what do we use for logs",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Loki with Grafana"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s23",
+   "kind": "over",
+   "question": "why loki over elk",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "cheap storage on S3"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s23",
+   "kind": "not_in_log",
+   "question": "What did we decide about metrics retention?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s24",
+   "kind": "why",
+   "question": "Why was the Tamil launch moved to August 1?",
+   "decided": true,
+   "answer": "August 1 was chosen for Tamil course launch date on 6 Jul 2026 because: voice-over not finished.",
+   "question_kind": "why",
+   "expected": [
+    "voice-over not finished"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s24",
+   "kind": "still",
+   "question": "is the tamil course still launching on july 15?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "August 1"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s24",
+   "kind": "what",
+   "question": "when are we launching the tamil course",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "August 1"
+   ],
+   "forbidden": [
+    "July 15"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s24",
+   "kind": "not_in_log",
+   "question": "When does the Telugu course launch?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s25",
+   "kind": "why",
+   "question": "why msg91 for sms?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "DLT templates handled for us"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s25",
+   "kind": "over",
+   "question": "Why SES over SendGrid?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "cheapest at our volume"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s25",
+   "kind": "what",
+   "question": "what's our email provider",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Amazon SES"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s25",
+   "kind": "not_in_log",
+   "question": "why did we pick twilio",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s25",
+   "kind": "not_in_log",
+   "question": "Why did we choose WhatsApp Business API?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  }
+ ]
+}
