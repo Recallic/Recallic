@@ -16,4 +16,5 @@ export const FOOTER_LINKS = [
     { href: "/architecture", label: "Architecture" },
     { href: "/roadmap", label: "Roadmap" },
     { href: "/observability", label: "Dashboard" },
+    ...(process.env.NEXT_PUBLIC_BLOG_LIVE ? [{ href: "/blog", label: "Blog" }] : []),  // set in next.config.ts
 ];

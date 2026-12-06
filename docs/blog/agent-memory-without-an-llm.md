@@ -1,20 +1,13 @@
----
-title: "Agent memory without an LLM: how it beat Mem0 and Zep on facts that change"
-date: 2026-12-04
-status: draft
----
+Hi, my fellow developers. I have built Recallic, an agent memory without any big LLM. To be honest, it wasn't my go-to idea from the start; when I built it in March, Recallic was LLM-based, like Mem0 and Zep, because I thought memory storage and recall would need an LLM. However, after further research and with increasing token cost, I thought, why not try something crazy and remove token dependency. That's how modern Recallic was born.
 
-# Agent memory without an LLM: how it beat Mem0 and Zep on facts that change
-
-<!-- ✍️ YOUR WORDS: rewrite this part in your own voice (why you built Recallic), then delete this line -->
-People change jobs, cities and managers. An agent that remembers them should know that "I joined Zoho last week"
+People change jobs, cities, and managers. An agent that remembers them should know that "I joined Zoho last week"
 replaces "I work at Infosys", and it should still answer "Where did I work in 2024?" correctly.
 
 Every popular memory layer handles this the same way: it sends each new message to an LLM, which extracts facts and
 decides what to update. That costs a call (often several) per message, takes seconds, and when the LLM misreads a
 change, the wrong fact is stored without anyone noticing.
 
-I built Recallic to try the opposite: memory for agents that never calls an LLM, neither to save nor to search. This post
+Recallic tries the opposite: memory for agents that never calls an LLM, neither to save nor to search. This post
 is the test I ran against Mem0 and Zep on exactly this problem (facts that change over time), including the first runs
 where Recallic lost and what changed.
 
@@ -71,7 +64,8 @@ On the first two sets (95 questions), Zep's Graphiti was clearly best:
 | Mem0 + the AI | 49 | 5 | 41 |
 | Recallic + the AI | 46 | **1** | 48 |
 
-<!-- ✍️ YOUR WORDS: rewrite this part in your own voice (how it felt to lose round one), then delete this line -->
+Losing round 1 gave me meaningful insights on where Recallic is lagging and what to improve.
+
 Recallic gave the fewest wrong answers, but its AI said "I don't know" almost half the time. On questions about facts
 that never changed, it got **0 of 14**.
 
@@ -80,7 +74,7 @@ I living in March 2025?", and it refused to assume a 2022 statement still held i
 `lives in Mysuru (valid from 2022-04-03 to present)`, which answers that doubt directly.
 
 Recallic's own reader, without any AI, answered 76 of 95, more than anyone, but with 14 wrong. So the question became:
-how do you keep the right answers the memory finds, and the caution of the AI?
+How do you keep the right answers the memory finds, and the caution of the AI?
 
 ## What changed
 
@@ -177,7 +171,7 @@ with the right answer in the top 10 for 32 chains instead of 36.
 
 ## Where Recallic still loses
 
-- **Mem0 made fewer mistakes** on the final set: 0 wrong answers to Recallic's 2. With 71 questions that difference is
+- **Mem0 made fewer mistakes** on the final set: 0 wrong answers to Recallic's 2. With 71 questions, that difference is
   within noise, but it is not a win.
 - **The small reader is not an answer writer.** On its own it answers a lot (76 of 95 in round one) and gets about one
   in six of its answers wrong. Its job is finding the right memory and deciding when nothing answers; with an AI on
@@ -190,11 +184,12 @@ with the right answer in the top 10 for 32 chains instead of 36.
   those were most of the remaining misses.
 - **71 questions is one small set.** On a public benchmark of a long conversation between two people (LoCoMo, 190
   questions), Recallic + AI and Mem0 + AI are close: 65 and 60 right per 100, not a significant difference, and Mem0
-  declined more of the trick questions.
+  declined more on the trick questions.
 
 ## The lesson
 
-<!-- ✍️ YOUR WORDS: rewrite this part in your own voice (what you learned), then delete this line -->
+One of the biggest lessons I learnt here is that improving multi-hop on a rule-based engine is a league of its own. And, to be honest, I am still working on it step by step, improving it.
+
 How memory is shown to the model mattered as much as finding it. On the development sets, the same memories went from
 60 to 102 right answers out of 116, with no new retrieval, only by changing what the AI was handed: memories even when the memory layer was unsure, dates the AI could reason
 about, and one sentence saying a fact holds until something replaces it.
