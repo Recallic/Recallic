@@ -26,6 +26,12 @@ A provider implements:
     authenticate(key) -> dict | None      (optional)
         a principal for a key Recallic's own key file does not know (the provider's own keys); the dict needs
         `user_id` (used for rate limits and logs) and may carry anything the provider's other methods read
+    describe(writer_ids) -> dict          (optional)
+        {writer id: {"kind", "name"}} for the people and agents the provider knows (recall shows who wrote what)
+    audit(event)                          (optional)
+        one event per request, from backend/audit.py; the provider keeps the audit log
+    audit_ready() -> bool                 (optional)
+        whether the audit log can be written now; with access.audit_required on, False refuses the request (503)
 
 `principal` is the verified key record from middleware/auth.py (`user_id`, `role`, ...).
 """

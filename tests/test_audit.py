@@ -101,3 +101,47 @@ def test_a_failing_audit_never_fails_the_request(client, monkeypatch):
 def test_writer_for_recallic_keys_stays_the_label():
     access._cache.update(spec=None, provider=None)
     assert access.writer({"user_id": "u1", "role": "user"}, "my-agent") == "my-agent"
+
+
+# -- access.audit_required: nothing goes through unlogged -------------------------------------------------------------
+
+def test_strict_mode_refuses_when_the_log_cannot_be_written(client, monkeypatch):
+    monkeypatch.setenv("RECALLIC_AUDIT_REQUIRED", "1")
+    monkeypatch.setattr(Audited, "audit_ready", lambda self: False, raising=False)
+    ran = []
+    monkeypatch.setattr(Audited, "partition", lambda self, *a, **k: ran.append(1) or "part_own")
+    r = client.post("/memory/7", headers={"X-API-Key": "k-alice"})
+    assert r.status_code == 503 and "audit" in r.json()["detail"]
+    assert ran == [] and Audited.events == []          # the endpoint never ran
+
+
+def test_strict_mode_replaces_the_response_when_the_row_fails(client, monkeypatch):
+    monkeypatch.setenv("RECALLIC_AUDIT_REQUIRED", "1")
+    monkeypatch.setattr(Audited, "audit", lambda self, ev: 1 / 0)
+    r = client.get("/read", headers={"X-API-Key": "k-alice"})
+    assert r.status_code == 503 and "audit log" in r.json()["detail"]
+
+
+def test_strict_mode_passes_when_the_row_is_written(client, monkeypatch):
+    monkeypatch.setenv("RECALLIC_AUDIT_REQUIRED", "1")
+    monkeypatch.setattr(Audited, "audit_ready", lambda self: True, raising=False)
+    assert client.get("/read", headers={"X-API-Key": "k-alice"}).status_code == 200
+    (ev,) = Audited.events
+    assert ev["status"] == 200 and ev["memory_ids"] == [1, 2]
+
+
+def test_strict_mode_without_an_audit_log_refuses_everything(monkeypatch):
+    monkeypatch.setenv("RECALLIC_AUDIT_REQUIRED", "1")
+    access._cache.update(spec=None, provider=None)
+    app = FastAPI()
+    app.add_middleware(audit.AuditMiddleware)
+
+    @app.get("/x")
+    def x():
+        return {}
+    assert TestClient(app).get("/x").status_code == 503
+
+
+def test_default_mode_is_lenient(monkeypatch):
+    monkeypatch.delenv("RECALLIC_AUDIT_REQUIRED", raising=False)
+    assert audit.required() is False

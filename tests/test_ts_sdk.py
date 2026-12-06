@@ -31,6 +31,8 @@ globalThis.fetch = async (url, init) => {
   await mem.recall("Which database?", { spaces: "sp_eng" });
   await mem.recall("Which database?", { spaces: ["sp_eng", "sp_launch"] });
   await mem.recall("Which database?");
+  await mem.store("Deploys are on Tuesdays", { source: "docs/runbook.md" });
+  await mem.storeMany(["a", { content: "b", source: "PR #12" }], { source: "slack#eng" });
   const spaces = await mem.spaces();
   const ts = Date.UTC(2026, 11, 5, 22, 0, 0) / 1000;  // 03:30 on 6 Dec 2026 in Kolkata, 5 Dec in UTC
   const out = { status: "CONSISTENT", timezone: "Asia/Kolkata", memories: [{ id: 1, content: "Publishes Monday", timestamp: ts }] };
@@ -67,7 +69,9 @@ def test_ts_sdk_sends_space_and_spaces_and_shows_dates_in_the_servers_zone():
     assert r["sent"][2]["path"] == "/memory/store_batch" and bodies[2]["space"] == "sp_eng"
     assert bodies[3]["spaces"] == ["sp_eng"] and bodies[4]["spaces"] == ["sp_eng", "sp_launch"]
     assert "spaces" not in bodies[5]
-    assert r["sent"][6]["path"] == "/org/whoami" and r["spaces"][0]["name"] == "Engineering"
+    assert bodies[6]["source"] == "docs/runbook.md" and "source" not in bodies[1]
+    assert [it["source"] for it in bodies[7]["items"]] == ["slack#eng", "PR #12"]
+    assert r["sent"][8]["path"] == "/org/whoami" and r["spaces"][0]["name"] == "Engineering"
     assert r["days"] == ["05 Dec 2026", "06 Dec 2026", "2026-12-06", "05 Dec 2026", "05 Dec 2026"]
     assert "- [06 Dec 2026] Publishes Monday" in r["context"]
     assert "- [2026-12-06] Publishes Monday" in r["prompt"]

@@ -531,6 +531,8 @@ facts:
 # ============================================================================
 access:
   provider: null   # or env RECALLIC_ACCESS_PROVIDER, e.g. "recallic_spaces.access:SpacesAccess"
+  audit_required: false   # or env RECALLIC_AUDIT_REQUIRED=1: refuse (503) any request the provider's audit log
+                          # cannot record; false = an audit failure is printed and the request still goes through
 
 # ============================================================================
 # HTTP API

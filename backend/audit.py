@@ -12,9 +12,21 @@ method, AuditMiddleware builds one event per HTTP request and calls it after the
 
 The question text of a recall is never put in the event. Endpoints add details with `note(...)`; the key check
 (`principal`) and the access decision (`acting_user`) note theirs centrally, so a new endpoint is audited without
-any change. A provider whose audit() raises never fails the request: the error is printed.
+any change.
+
+What happens when the audit log cannot be written is a setting, `access.audit_required` (env RECALLIC_AUDIT_REQUIRED):
+
+    false (default)  the request goes through and the error is printed: an audit problem never takes the API down,
+                     but that request has no audit row
+    true             nothing goes through unlogged. Before a request runs, the provider's `audit_ready()` (optional)
+                     must say the log can be written, else 503 and the request never runs. The row is written before
+                     the response leaves; if that write fails the caller gets 503 instead of the response. (A write
+                     that already happened stays done: the 503 tells the caller its outcome was not recorded.)
+                     A provider with no audit() at all: every request is refused with 503.
 """
 import contextvars
+import json
+import os
 import time
 
 _event = contextvars.ContextVar("recallic_audit_event", default=None)
@@ -43,6 +55,35 @@ def _sink():
     return fn if callable(fn) else None
 
 
+def required():
+    """Whether a request that cannot be audited is refused (access.audit_required / RECALLIC_AUDIT_REQUIRED)."""
+    env = (os.environ.get("RECALLIC_AUDIT_REQUIRED") or "").strip().lower()
+    if env:
+        return env in ("1", "true", "yes", "on")
+    from backend import settings
+    return bool((settings.get("access", {}) or {}).get("audit_required", False))
+
+
+def _ready():
+    """The provider's audit_ready() (optional): False or an exception means the log cannot be written now."""
+    from backend.access import provider
+    fn = getattr(provider(), "audit_ready", None)
+    if not callable(fn):
+        return True
+    try:
+        return bool(fn())
+    except Exception as e:
+        print(f"[Audit] provider audit_ready() failed: {e!r}")
+        return False
+
+
+async def _refuse(send, detail):
+    body = json.dumps({"detail": detail}).encode()
+    await send({"type": "http.response.start", "status": 503,
+                "headers": [(b"content-type", b"application/json"), (b"content-length", str(len(body)).encode())]})
+    await send({"type": "http.response.body", "body": body})
+
+
 class AuditMiddleware:
     """Pure ASGI middleware: one audit event per HTTP request, when the access provider keeps an audit log."""
 
@@ -52,22 +93,21 @@ class AuditMiddleware:
     async def __call__(self, scope, receive, send):
         if scope.get("type") != "http":
             return await self.app(scope, receive, send)
-        sink = _sink()
+        sink, strict = _sink(), required()
         if sink is None:
+            if strict:
+                return await _refuse(send, "audit required, but the access provider keeps no audit log")
             return await self.app(scope, receive, send)
+        if strict and not _ready():
+            return await _refuse(send, "the audit log cannot be written; request refused (audit required)")
         ev = {"time": time.time(), "method": scope.get("method"), "path": scope.get("path"), "status": None,
               "principal": None, "requested": [], "partitions": [], "memory_ids": []}
         token = _event.set(ev)  # the dict is shared with the endpoint's thread, which adds to it
         t0 = time.perf_counter()
+        state = {"recorded": False, "refused": False}
 
-        async def send_wrapper(message):
-            if message["type"] == "http.response.start":
-                ev["status"] = message["status"]
-            await send(message)
-        try:
-            await self.app(scope, receive, send_wrapper)
-        finally:
-            _event.reset(token)
+        def record():
+            state["recorded"] = True
             route = scope.get("route")
             if route is not None and getattr(route, "path", None):
                 ev["path"] = route.path
@@ -76,5 +116,23 @@ class AuditMiddleware:
                 ev["status"] = 500
             try:
                 sink(ev)
-            except Exception as e:  # an audit failure is reported, never turned into a failed request
+                return True
+            except Exception as e:  # reported; refused below only when audit is required
                 print(f"[Audit] provider audit() failed: {e!r}")
+                return False
+
+        async def send_wrapper(message):
+            if state["refused"]:
+                return  # the real response's body is dropped: the caller already has the 503
+            if message["type"] == "http.response.start":
+                ev["status"] = message["status"]
+                if strict and not record():  # strict: logged before the response leaves, or no response
+                    state["refused"] = True
+                    return await _refuse(send, "the request could not be written to the audit log (audit required)")
+            await send(message)
+        try:
+            await self.app(scope, receive, send_wrapper)
+        finally:
+            _event.reset(token)
+            if not state["recorded"]:
+                record()

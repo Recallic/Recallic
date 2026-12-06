@@ -94,6 +94,17 @@ def test_sdk_sends_space_and_spaces_only_when_given():
     assert "spaces" not in sent[4][1]
 
 
+def test_sdk_sends_source_only_when_given():
+    sent = []
+    mem = Memory(api_key="rs_test", base_url="http://unused")
+    mem.client.request = lambda method, path, data=None, params=None: sent.append((path, data)) or {"results": []}
+    mem.store("Deploys are on Tuesdays", source="docs/runbook.md")
+    mem.store("No source here")
+    mem.store_many(["a", {"content": "b", "source": "PR #12"}], source="slack#eng")
+    assert sent[0][1]["source"] == "docs/runbook.md" and "source" not in sent[1][1]
+    assert [it["source"] for it in sent[2][1]["items"]] == ["slack#eng", "PR #12"]
+
+
 class FakeSpacesMemory:
     ROWS = [{"id": "sp_eng", "name": "Engineering", "level": "write", "can_delete": False, "private": False},
             {"id": "sp_launch", "name": "Launch", "level": "manage", "can_delete": True, "private": False},

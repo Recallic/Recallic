@@ -13,6 +13,8 @@ export interface StoreOptions {
     timestamp?: number;
     /** With a Recallic Spaces key (rs_...): the id of the space to write to. Default: the agent's own private space. */
     space?: string;
+    /** Where the message came from (a file, URL, ticket, tool...); recall returns it with the memory. */
+    source?: string;
 }
 
 export interface BatchItem {
@@ -21,6 +23,8 @@ export interface BatchItem {
     timestamp?: number;
     metadata?: Record<string, unknown>;
     memoryType?: MemoryType;
+    /** Default: the `source` option of storeMany. */
+    source?: string;
 }
 
 export interface StoreManyResult {
@@ -81,6 +85,7 @@ export class Memory {
         return this.client.request("POST", "/memory/store", {
             content, agent_id: opts.agentId ?? "default_agent", memory_type: opts.memoryType ?? "private",
             user_id: opts.userId, metadata: opts.metadata, timestamp: opts.timestamp, space: opts.space || undefined,
+            source: opts.source || undefined,
         });
     }
 
@@ -104,7 +109,8 @@ export class Memory {
             const chunk = rows.slice(start, start + Memory.BATCH_SIZE);
             try {
                 const out = await this.client.request("POST", "/memory/store_batch", {
-                    items: chunk.map((r) => ({ content: r.content, timestamp: r.timestamp, metadata: r.metadata, memory_type: r.memoryType })),
+                    items: chunk.map((r) => ({ content: r.content, timestamp: r.timestamp, metadata: r.metadata, memory_type: r.memoryType,
+                                            source: r.source || opts.source || undefined })),
                     agent_id: opts.agentId ?? "default_agent", memory_type: opts.memoryType ?? "private", user_id: opts.userId,
                     space: opts.space || undefined,
                 });
@@ -116,7 +122,8 @@ export class Memory {
                 const done: Record<string, any>[] = new Array(chunk.length);
                 for (const { r, i } of byTime) {
                     done[i] = await this.store(r.content, { ...opts, memoryType: r.memoryType ?? opts.memoryType,
-                                                            metadata: r.metadata, timestamp: r.timestamp });
+                                                            metadata: r.metadata, timestamp: r.timestamp,
+                                                            source: r.source || opts.source });
                 }
                 results.push(...done);
             }

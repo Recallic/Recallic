@@ -20,30 +20,41 @@ class Memory:
 
     def store(self, content: str, agent_id: str = "default_agent", memory_type: str = "private",
               user_id: Optional[str] = None, metadata: Optional[Dict] = None,
-              timestamp: Optional[float] = None, space: Optional[str] = None) -> Dict[str, Any]:
+              timestamp: Optional[float] = None, space: Optional[str] = None,
+              source: Optional[str] = None) -> Dict[str, Any]:
         """
         memory_type: "private" (only this agent) or "shared" (all of the user's agents).
         timestamp: when the message was originally said (Unix seconds; server 0.2.5+). Default: now.
         space: with a Recallic Spaces key (rs_...), the id of the space to write to. Default: the agent's own
         private space.
+        source: where the message came from (a file, URL, ticket, tool...); recall returns it with the memory.
         """
         data = {"content": content, "agent_id": agent_id, "memory_type": memory_type,
                 "user_id": user_id, "metadata": metadata, "timestamp": timestamp}
         if space:
             data["space"] = space
+        if source:
+            data["source"] = source
         return self.client.request("POST", "/memory/store", data=data)
 
     BATCH_SIZE = 100  # server api.max_batch_items
 
     def store_many(self, items: List[Any], agent_id: str = "default_agent", memory_type: str = "private",
-                   user_id: Optional[str] = None, space: Optional[str] = None) -> Dict[str, Any]:
+                   user_id: Optional[str] = None, space: Optional[str] = None,
+                   source: Optional[str] = None) -> Dict[str, Any]:
         """
         Stores several messages in as few requests as possible (server 0.2.6+; an older server gets one store
-        per message). Each item is a string or {"content", "timestamp"?, "metadata"?, "memory_type"?}.
+        per message). Each item is a string or {"content", "timestamp"?, "metadata"?, "memory_type"?, "source"?}.
+        source: the source of every item that does not name its own.
         Same result as storing them one by one in time order; repeats are skipped.
         Returns {"stored", "skipped_duplicates", "results"}, with `results` in the order of `items`.
         """
         rows = [{"content": it} if isinstance(it, str) else dict(it) for it in items]
+        for row in rows:
+            if source and not row.get("source"):
+                row["source"] = source
+            if not row.get("source"):
+                row.pop("source", None)
         results: List[Dict[str, Any]] = []
         for start in range(0, len(rows), self.BATCH_SIZE):
             chunk = rows[start:start + self.BATCH_SIZE]
@@ -60,7 +71,7 @@ class Memory:
                     row["_result"] = self.store(row["content"], agent_id=agent_id,
                                                 memory_type=row.get("memory_type") or memory_type, user_id=user_id,
                                                 metadata=row.get("metadata"), timestamp=row.get("timestamp"),
-                                                space=space)
+                                                space=space, source=row.get("source"))
                 results.extend(row.pop("_result") for row in chunk)
         stored = sum(r.get("status") == "stored" for r in results)
         return {"stored": stored, "skipped_duplicates": len(results) - stored, "results": results}
