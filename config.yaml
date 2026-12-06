@@ -205,10 +205,10 @@ recall:
     from_text: false
     # A looser second tier for decision questions: plainer wordings ("what's the queue now?"), a choice named by one
     # distinctive word, its initials or a prefix ("SQS", "RN", "postgres"), half a subject's words; guarded (one
-    # subject must win; no unexplained words; no one else's decision; no "who" questions). Dev 118/122 right, 0 wrong,
-    # 0 answers to 93,075 personal-memory questions (eval/decisions_e2e_eval.py). OFF until a fresh batch
-    # (eval/data/fresh/decisions_e2e) confirms it gives no wrong answers.
-    loose: false
+    # subject must win; no unexplained words; no one else's decision; no "who" questions). ON since 7 Dec: fresh
+    # gemini_e2e2 (scored once) 75/106 right vs 38 strict, 0 wrong, 0 other, 25/25 not-in-log questions refused, 0
+    # answers to 93,075 personal-memory questions (eval/data/fresh/decisions_e2e/README.md). false = strict tier only.
+    loose: true
   candidate_pool: 200       # max candidates from each of lexical and vector search
   backfill_per_query: 50     # max legacy rows embedded lazily per query
   # Abstention: recall returns nothing when the best match's relevance is below a threshold.

@@ -14,6 +14,7 @@ cost more than misses (no decision answer; ordinary recall then answers as befor
 | Batch | Date | Team | Scenarios / questions | SHA-256 | Status |
 |---|---|---|---|---|---|
 | gemini_e2e1 | 2026-12-06 | 20-person product team at a logistics software company, Bengaluru | 25 scenarios, 60 decisions, 127 questions (25 not in the log); 3 lines of Gemini app status text above the scenarios, skipped by the scorer | `badd76173140fb540f6f5b938806f4b793137e5e3d182dd03b341740fa49d0c1` | scored once (matcher as pushed in 91601800), see below; looked at, so now **development data**; gemini_e2e2 is the next unseen batch |
+| gemini_e2e2 | 2026-12-06 | same TEAM line as gemini_e2e1 (PROMPT.md unchanged), new scenarios | 25 scenarios, 131 questions (25 not in the log); 2 lines of Gemini app status text, skipped by the scorer | `8a9bb65b08d62eba2fe5b52b4e095f6912d890bd05bb5e83092c23ab3d83fbdd` | scored once (matcher after the round-3 fixes, uncommitted on 6 Dec), see below; now **development data** |
 
 The prompt was written before the dev set and before any matcher change. Since then (same day) the matcher has a
 looser second tier, `recall.decisions.loose` (OFF), and guards that apply with it off too: "who" questions, someone
@@ -78,3 +79,18 @@ Round 3, both sets now development data (results eval/results/decisions/{e2e_dev
 
 These are development numbers (tuned on these sets). `recall.decisions.loose` stays OFF until gemini_e2e2 (unseen,
 new TEAM line only) confirms 0 wrong, 0 other and 0 trap answers.
+
+**gemini_e2e2, scored once (6 Dec):** eval/results/decisions/gemini_e2e2_{strict,loose}_2026-12-06.json
+
+| Matcher | Correct (of 106 answerable) | Wrong | Other | Missed | Not in log correct | Trap questions answered from a decision |
+|---|---|---|---|---|---|---|
+| strict + guards (default) | 38 | 0 | 0 | 68 | 25 / 25 | 0 of 93,075 |
+| loose tier on | 75 | 0 | 0 | 31 | 25 / 25 | 0 of 93,075 |
+
+The round-3 fixes hold on an unseen batch: no wrong answers, no other answers, no trap answers in either tier. Caveat:
+the same team (logistics, Bengaluru) as gemini_e2e1, so this confirms new scenarios, not a new domain. All 31 loose
+misses are questions whose kind or subject the matcher did not recognise (18 free-form "what ... now", 7 "what X did we
+replace / drop / move away from", 5 "still ...?", 1 "why did frontend avoid X"); ordinary recall answers them as before.
+
+**Decision (7 Dec):** `recall.decisions.loose` is **ON** by default (config.yaml), on the gemini_e2e2 result above.
+The next fresh batch should change the TEAM line, to test a different kind of team.
