@@ -384,8 +384,8 @@ recall:
   # already ranked in the first `window` places move to the front (at most `slots`; only those at least
   # `min_similarity` as close in meaning to the question as the closest candidate; never the assistant's turns; no new
   # search). Dev (eval/results/preference_chats, 6 Dec): long chats with assistant turns and other people's sessions,
-  # all evidence served 2 -> 13 of 39; short one-line chats 26 -> 24 of 49 and one more trap answered. OFF until a
-  # fresh set confirms it.
+  # all evidence served 2 -> 13 of 39; short one-line chats 26 -> 24 of 49 and one more trap answered. Fresh set (6 Dec,
+  # 17 questions): NOT confirmed (all evidence 4 -> 3, answers 9 -> 8). OFF.
   preferences:
     enabled: false
     window: 20

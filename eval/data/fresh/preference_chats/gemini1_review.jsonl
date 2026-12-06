@@ -1,0 +1,5 @@
+{"name": "fresh_prefchat_00", "verdict": "accept", "changes": []}
+{"name": "fresh_prefchat_01", "verdict": "fix", "changes": ["Q5 trap replaced: shoes -> sunglasses, because [6,0] 'every piece of clothing I buy now has to be machine-washable' could arguably apply to footwear; eyewear is never touched."]}
+{"name": "fresh_prefchat_02", "verdict": "fix", "changes": ["Q2 rewritten: 'storage cabinet' implied closed storage, which is the constraint from [6,2]; now asks for 'some storage'."]}
+{"name": "fresh_prefchat_03", "verdict": "accept", "changes": []}
+{"name": "fresh_prefchat_04", "verdict": "accept", "changes": []}

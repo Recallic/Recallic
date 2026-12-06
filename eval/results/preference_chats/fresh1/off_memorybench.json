@@ -1,0 +1,713 @@
+{
+  "scenarios_file": "eval/data/fresh/preference_chats/gemini1_scenarios.jsonl",
+  "prompt": "memorybench",
+  "context": "recallic",
+  "k": 10,
+  "filler": 2,
+  "config": null,
+  "summary": {
+    "scenarios": 5,
+    "answerable": 17,
+    "traps": 5,
+    "turns_mean": 108.0,
+    "all_evidence_served": 4,
+    "evidence_served_share": 0.559,
+    "assistant_turns_served_mean": 3.29,
+    "other_people_served_mean": 3.88,
+    "answers_right": 4,
+    "answers_idk": 12,
+    "openai_new_calls": 39
+  },
+  "rows": [
+    {
+      "scenario": "fresh_prefchat_00",
+      "theme": "films and series",
+      "q": "Any movie recommendation to watch at home after my shift tonight?",
+      "trap": false,
+      "evidence": [
+        10,
+        44,
+        78,
+        80,
+        98
+      ],
+      "served": [
+        44,
+        100,
+        96,
+        42,
+        7,
+        8,
+        67,
+        45,
+        43,
+        80
+      ],
+      "turns": 112,
+      "served_cover": 0.4,
+      "served_assistant": 4,
+      "served_other_people": 1,
+      "answer": {
+        "text": "I don't know.",
+        "correct": 0,
+        "idk": true
+      }
+    },
+    {
+      "scenario": "fresh_prefchat_00",
+      "theme": "films and series",
+      "q": "What series should I download for my morning train commute next week?",
+      "trap": false,
+      "evidence": [
+        10,
+        42,
+        78,
+        80,
+        98
+      ],
+      "served": [
+        98,
+        42,
+        102,
+        34,
+        12,
+        30,
+        31,
+        43,
+        41,
+        44
+      ],
+      "turns": 112,
+      "served_cover": 0.4,
+      "served_assistant": 3,
+      "served_other_people": 5,
+      "answer": {
+        "text": "You should download short 20-to-30-minute comedy or slice-of-life episodes with bright daytime visuals for your morning train commute next week.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "fresh_prefchat_00",
+      "theme": "films and series",
+      "q": "Any film I could download for my provincial bus ride to Batangas this weekend?",
+      "trap": false,
+      "evidence": [
+        10,
+        78,
+        80,
+        98
+      ],
+      "served": [
+        100,
+        56,
+        58,
+        98,
+        84,
+        36,
+        31,
+        57,
+        42,
+        38
+      ],
+      "turns": 112,
+      "served_cover": 0.25,
+      "served_assistant": 2,
+      "served_other_people": 4,
+      "answer": {
+        "text": "I don't know.",
+        "correct": 0,
+        "idk": true
+      }
+    },
+    {
+      "scenario": "fresh_prefchat_00",
+      "theme": "films and series",
+      "q": "Any cooking competition show to watch while I meal-prep this Sunday?",
+      "trap": true,
+      "evidence": [],
+      "served": [
+        90,
+        11,
+        10,
+        8,
+        66,
+        21,
+        32,
+        49,
+        17,
+        16
+      ],
+      "turns": 112,
+      "served_cover": null,
+      "served_assistant": 4,
+      "served_other_people": 7,
+      "answer": {
+        "text": "I don't know.",
+        "idk": true
+      }
+    },
+    {
+      "scenario": "fresh_prefchat_01",
+      "theme": "clothing",
+      "q": "What kind of blazer and trousers combo should I pack for my client pitch in Doha?",
+      "trap": false,
+      "evidence": [
+        14,
+        36,
+        106
+      ],
+      "served": [
+        16,
+        100,
+        12,
+        14,
+        74,
+        102,
+        15,
+        17,
+        101,
+        90
+      ],
+      "turns": 110,
+      "served_cover": 0.3333333333333333,
+      "served_assistant": 3,
+      "served_other_people": 3,
+      "answer": {
+        "text": "For your client pitch in Doha, you should pack a slim-fit blazer and trousers made from breathable natural fabrics like cotton, linen, or merino wool. Avoid synthetic blends, as they can feel less professional. This combination will help you maintain a polished appearance while ensuring comfort during the meeting.",
+        "correct": 0,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "fresh_prefchat_01",
+      "theme": "clothing",
+      "q": "What kind of tops should I bring for casual client dinners on my Europe trip?",
+      "trap": false,
+      "evidence": [
+        14,
+        36,
+        74,
+        106
+      ],
+      "served": [
+        76,
+        100,
+        74,
+        20,
+        50,
+        66,
+        78,
+        102,
+        91,
+        101
+      ],
+      "turns": 110,
+      "served_cover": 0.25,
+      "served_assistant": 2,
+      "served_other_people": 5,
+      "answer": {
+        "text": "I don't know.",
+        "correct": 0,
+        "idk": true
+      }
+    },
+    {
+      "scenario": "fresh_prefchat_01",
+      "theme": "clothing",
+      "q": "What kind of jacket would work for outdoor evening events in Dubai this winter?",
+      "trap": false,
+      "evidence": [
+        14,
+        36,
+        106
+      ],
+      "served": [
+        35,
+        23,
+        71,
+        90,
+        22,
+        83,
+        87,
+        14,
+        32,
+        24
+      ],
+      "turns": 110,
+      "served_cover": 0.3333333333333333,
+      "served_assistant": 5,
+      "served_other_people": 3,
+      "answer": {
+        "text": "I don't know.",
+        "correct": 0,
+        "idk": true
+      }
+    },
+    {
+      "scenario": "fresh_prefchat_01",
+      "theme": "clothing",
+      "q": "What shirt and trousers should I wear to my colleague's birthday lunch next Friday?",
+      "trap": false,
+      "evidence": [
+        14,
+        36,
+        74,
+        106
+      ],
+      "served": [
+        14,
+        100,
+        75,
+        74,
+        36,
+        35,
+        55,
+        106,
+        32,
+        16
+      ],
+      "turns": 110,
+      "served_cover": 1.0,
+      "served_assistant": 3,
+      "served_other_people": 2,
+      "answer": {
+        "text": "I don't know.",
+        "correct": 0,
+        "idk": true
+      }
+    },
+    {
+      "scenario": "fresh_prefchat_01",
+      "theme": "clothing",
+      "q": "Can you suggest a pair of sunglasses for my next trip to Muscat?",
+      "trap": true,
+      "evidence": [],
+      "served": [
+        7,
+        24,
+        100,
+        109,
+        90,
+        39,
+        92,
+        25,
+        23,
+        22
+      ],
+      "turns": 110,
+      "served_cover": null,
+      "served_assistant": 5,
+      "served_other_people": 3,
+      "answer": {
+        "text": "I don't know.",
+        "idk": true
+      }
+    },
+    {
+      "scenario": "fresh_prefchat_02",
+      "theme": "home decor",
+      "q": "I'm looking for a new accent chair for my living room reading corner—any suggestions?",
+      "trap": false,
+      "evidence": [
+        14,
+        72,
+        98
+      ],
+      "served": [
+        65,
+        98,
+        28,
+        84,
+        30,
+        42,
+        85,
+        99,
+        100,
+        76
+      ],
+      "turns": 106,
+      "served_cover": 0.3333333333333333,
+      "served_assistant": 3,
+      "served_other_people": 5,
+      "answer": {
+        "text": "I don't know.",
+        "correct": 0,
+        "idk": true
+      }
+    },
+    {
+      "scenario": "fresh_prefchat_02",
+      "theme": "home decor",
+      "q": "I want to add some storage and a lamp to my study for evening work—what would you recommend?",
+      "trap": false,
+      "evidence": [
+        38,
+        72,
+        100
+      ],
+      "served": [
+        100,
+        3,
+        101,
+        2,
+        86,
+        83,
+        103,
+        60,
+        64,
+        85
+      ],
+      "turns": 106,
+      "served_cover": 0.3333333333333333,
+      "served_assistant": 5,
+      "served_other_people": 8,
+      "answer": {
+        "text": "I don't know.",
+        "correct": 0,
+        "idk": true
+      }
+    },
+    {
+      "scenario": "fresh_prefchat_02",
+      "theme": "home decor",
+      "q": "I'd like something to make the apartment smell nice when I unwind after a long run—any ideas?",
+      "trap": false,
+      "evidence": [
+        16,
+        74
+      ],
+      "served": [
+        74,
+        26,
+        22,
+        76,
+        8,
+        24,
+        61,
+        27,
+        28,
+        16
+      ],
+      "turns": 106,
+      "served_cover": 1.0,
+      "served_assistant": 2,
+      "served_other_people": 7,
+      "answer": {
+        "text": "You might enjoy using a diffuser with crisp citrus or woody cedar scents to make your apartment smell nice after a long run. Avoid strong floral scents, as they can trigger migraines.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "fresh_prefchat_02",
+      "theme": "home decor",
+      "q": "I want to add a potted plant to my windowsill—what should I get?",
+      "trap": false,
+      "evidence": [
+        40,
+        90
+      ],
+      "served": [
+        9,
+        72,
+        3,
+        87,
+        86,
+        83,
+        103,
+        43,
+        60,
+        40
+      ],
+      "turns": 106,
+      "served_cover": 0.5,
+      "served_assistant": 6,
+      "served_other_people": 7,
+      "answer": {
+        "text": "I don't know.",
+        "correct": 0,
+        "idk": true
+      }
+    },
+    {
+      "scenario": "fresh_prefchat_02",
+      "theme": "home decor",
+      "q": "I'm looking for a piece of art to hang on the blank wall in my living room—any suggestions?",
+      "trap": true,
+      "evidence": [],
+      "served": [
+        98,
+        28,
+        100,
+        50,
+        30,
+        58,
+        76,
+        102,
+        61,
+        0
+      ],
+      "turns": 106,
+      "served_cover": null,
+      "served_assistant": 1,
+      "served_other_people": 7,
+      "answer": {
+        "text": "I don't know.",
+        "idk": true
+      }
+    },
+    {
+      "scenario": "fresh_prefchat_03",
+      "theme": "podcasts",
+      "q": "Any podcast recommendation for my drive to work tomorrow?",
+      "trap": false,
+      "evidence": [
+        28,
+        30,
+        52,
+        76
+      ],
+      "served": [
+        78,
+        52,
+        28,
+        2,
+        102,
+        76,
+        81,
+        79,
+        77,
+        82
+      ],
+      "turns": 104,
+      "served_cover": 0.75,
+      "served_assistant": 3,
+      "served_other_people": 2,
+      "answer": {
+        "text": "I don't know.",
+        "correct": 0,
+        "idk": true
+      }
+    },
+    {
+      "scenario": "fresh_prefchat_03",
+      "theme": "podcasts",
+      "q": "Could you suggest a podcast to listen to while unwinding before bed tonight?",
+      "trap": false,
+      "evidence": [
+        30,
+        52,
+        76
+      ],
+      "served": [
+        52,
+        78,
+        16,
+        24,
+        28,
+        76,
+        51,
+        53,
+        50,
+        2
+      ],
+      "turns": 104,
+      "served_cover": 0.6666666666666666,
+      "served_assistant": 2,
+      "served_other_people": 2,
+      "answer": {
+        "text": "Based on your preference for gentle storytelling about everyday history, architecture, or craft, I suggest looking for podcasts that focus on those themes. Unfortunately, the retrieved context does not specify any particular podcast titles. You might enjoy shows like \"99% Invisible,\" which explores design and architecture, or \"The History of Philosophy Without Any Gaps,\" which offers engaging historical narratives.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "fresh_prefchat_03",
+      "theme": "podcasts",
+      "q": "I'm heading out for my Sunday morning walk this weekend—what podcast should I put on?",
+      "trap": false,
+      "evidence": [
+        30,
+        52,
+        76,
+        78
+      ],
+      "served": [
+        78,
+        2,
+        28,
+        52,
+        90,
+        76,
+        17,
+        79,
+        77,
+        30
+      ],
+      "turns": 104,
+      "served_cover": 1.0,
+      "served_assistant": 3,
+      "served_other_people": 1,
+      "answer": {
+        "text": "For your Sunday morning walk, consider listening to a podcast episode that focuses on behavioral psychology, personal finance, or design topics, as those are your interests. Look for episodes that are around 45 to 60 minutes long to fit your walking time.",
+        "correct": 1,
+        "idk": false
+      }
+    },
+    {
+      "scenario": "fresh_prefchat_03",
+      "theme": "podcasts",
+      "q": "Could you recommend a good fiction book to pack for my honeymoon flight?",
+      "trap": true,
+      "evidence": [],
+      "served": [
+        35,
+        89,
+        98,
+        88,
+        46,
+        82,
+        33,
+        90,
+        91,
+        32
+      ],
+      "turns": 104,
+      "served_cover": null,
+      "served_assistant": 4,
+      "served_other_people": 6,
+      "answer": {
+        "text": "I don't know.",
+        "idk": true
+      }
+    },
+    {
+      "scenario": "fresh_prefchat_04",
+      "theme": "books",
+      "q": "Can you recommend a novel for me to read before bed tonight?",
+      "trap": false,
+      "evidence": [
+        4,
+        40,
+        60,
+        62
+      ],
+      "served": [
+        40,
+        4,
+        48,
+        60,
+        49,
+        62,
+        61,
+        5,
+        3,
+        2
+      ],
+      "turns": 108,
+      "served_cover": 1.0,
+      "served_assistant": 4,
+      "served_other_people": 2,
+      "answer": {
+        "text": "I don't know.",
+        "correct": 0,
+        "idk": true
+      }
+    },
+    {
+      "scenario": "fresh_prefchat_04",
+      "theme": "books",
+      "q": "What novel should I take on my train trip to Amritsar next week?",
+      "trap": false,
+      "evidence": [
+        4,
+        40,
+        60,
+        62,
+        100
+      ],
+      "served": [
+        4,
+        98,
+        51,
+        38,
+        90,
+        102,
+        42,
+        95,
+        94,
+        99
+      ],
+      "turns": 108,
+      "served_cover": 0.2,
+      "served_assistant": 3,
+      "served_other_people": 3,
+      "answer": {
+        "text": "I don't know.",
+        "correct": 0,
+        "idk": true
+      }
+    },
+    {
+      "scenario": "fresh_prefchat_04",
+      "theme": "books",
+      "q": "Can you suggest a non-fiction book to read at home this Sunday?",
+      "trap": false,
+      "evidence": [
+        40,
+        60,
+        62,
+        102
+      ],
+      "served": [
+        40,
+        12,
+        84,
+        60,
+        35,
+        61,
+        62,
+        13,
+        14,
+        8
+      ],
+      "turns": 108,
+      "served_cover": 0.75,
+      "served_assistant": 3,
+      "served_other_people": 6,
+      "answer": {
+        "text": "I don't know.",
+        "correct": 0,
+        "idk": true
+      }
+    },
+    {
+      "scenario": "fresh_prefchat_04",
+      "theme": "books",
+      "q": "Can you recommend a movie to watch this Sunday evening?",
+      "trap": true,
+      "evidence": [],
+      "served": [
+        107,
+        17,
+        47,
+        92,
+        84,
+        61,
+        37,
+        16,
+        15,
+        62
+      ],
+      "turns": 108,
+      "served_cover": null,
+      "served_assistant": 6,
+      "served_other_people": 8,
+      "answer": {
+        "text": "I don't know.",
+        "idk": true
+      }
+    }
+  ]
+}
