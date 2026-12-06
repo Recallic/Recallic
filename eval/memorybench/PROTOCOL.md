@@ -13,6 +13,14 @@ Recallic inside it means the questions, prompts and grading are not ours.
 - **Recallic:** a local server from this repository at commit `37a00b1b` (no local code changes), default `config.yaml` (as shipped). Each
   question's chat history is stored message by message with its session date and speaker; search returns the top 10
   (the benchmark's limit) as `{content, date, speaker}`.
+- **Over-long messages:** Recallic's API stores at most 20,000 characters per message. 7 of LongMemEval-S's 246,750
+  messages are longer (23,789 to 76,560 characters, 7 questions). The provider stores each of them as consecutive parts
+  of at most 20,000 characters, split at a space, with the same date and speaker; no text is dropped. Added on
+  2026-12-06 after the full run stopped at question `195a1a1b` with HTTP 422, before any of its results were scored.
+- **Resume fix:** a run started without `-l` saves no target list, and on resume MemoryBench processes only the
+  questions already started (`src/orchestrator/index.ts`, "Old checkpoint without stored limit"). The first resume
+  therefore scored only those 32 (15 right; kept as `report.32-questions.json`). The checkpoint's `targetQuestionIds`
+  was then set to all 500 question ids and the same run resumed; the 32 scored questions were not re-run.
 - **Recall option:** `keep_on_decline=true`, as Recallic recommends for an AI caller (amendment 11 of
   `eval/mem0_comparison/PROTOCOL.md`): when Recallic's own answer check finds nothing, the memories still go to the
   answering model. No custom answer or judge prompt: MemoryBench's defaults.

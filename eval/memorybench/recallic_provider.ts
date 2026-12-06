@@ -23,6 +23,21 @@ import type { UnifiedSession } from "../../types/unified"
 import { logger } from "../../utils/logger"
 
 const AGENT_ID = "memorybench"
+const MAX_CHARS = 20000  // Recallic's API limit per stored message
+
+/** An over-long message as consecutive parts of at most MAX_CHARS, split at whitespace; nothing is dropped. */
+function parts(text: string): string[] {
+  const out: string[] = []
+  let rest = text
+  while (rest.length > MAX_CHARS) {
+    let cut = rest.lastIndexOf(" ", MAX_CHARS)
+    if (cut < MAX_CHARS / 2) cut = MAX_CHARS  // no space near the end: hard cut
+    out.push(rest.slice(0, cut))
+    rest = rest.slice(cut).trimStart()
+  }
+  if (rest) out.push(rest)
+  return out
+}
 
 function epochSeconds(iso: string | undefined, offset: number): number | undefined {
   if (!iso) return undefined
@@ -50,11 +65,11 @@ export class RecallicProvider implements Provider {
       const date = session.metadata?.date as string | undefined
       const items = session.messages
         .filter((m) => m.content && m.content.trim())
-        .map((m, i) => ({
-          content: m.content,
+        .flatMap((m, i) => parts(m.content).map((content) => ({
+          content,
           timestamp: epochSeconds(m.timestamp || date, i),
           metadata: { speaker: m.speaker || m.role, session_id: session.sessionId },
-        }))
+        })))
       if (!items.length) continue
       const out = await this.client.storeMany(items, { userId: options.containerTag, agentId: AGENT_ID })
       for (const r of out.results) if (r.memory_id !== undefined) ids.push(String(r.memory_id))
