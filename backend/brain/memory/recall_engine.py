@@ -760,7 +760,10 @@ class RecallEngine:
                             "counted_margin": round(max((m["answer_margin"] for m in read if m.get("_counts")), default=-100.0), 3),
                             "subject": subject,
                             "rejected_as_about_someone_else": [m["id"] for m in read if not m.get("_answer_ok") and
-                                                               m.get("subject_contrast") is not None]}
+                                                               m.get("subject_contrast") is not None],
+                            # recall.answer_check.relation_conflict: read, answer-like, but the wrong kind of fact
+                            "wrong_relation": [m["id"] for m in read if m.get("answer_wrong_relation")
+                                               and m.get("answer_margin", -100) >= t]}
             if answered:
                 # recall.answer_check.verify: the memory the reader answered from must actually answer the question
                 verifier = answer_verify.AnswerVerifier.from_config()
@@ -1205,6 +1208,17 @@ class RecallEngine:
         return m.group(1) if m else answer
 
     @staticmethod
+    def _location_fact(m):
+        """The memory's facts are about where the user lives or moved (location group). The relation_conflict guard
+        is kept to these: the confusion it fixes is a move answering a "where ... work" question, and slot extraction
+        is not reliable enough to block other relations ("product designer at Grab" is read as a role, not an
+        employer, and must still answer "Where do I work?")."""
+        from ..features.query import RELATION_GROUPS, expand_relations
+        location = next(g for g in RELATION_GROUPS if "location" in g)
+        return any(expand_relations(set(str(s.get("relation", "")).split("_")) | {str(s.get("relation", ""))}) & location
+                   for s in memory_slots(m))
+
+    @staticmethod
     def _read_until_answer(checker, query, memories, threshold, accept=None, min_read=1, speakers=(), subject=None):
         """
         Reads memories in rank order — 1, then 2 at a time — and stops at the first batch in
@@ -1223,6 +1237,10 @@ class RecallEngine:
                     for m in memories]
         early_exit = threshold > -1e8
         read, best, answered, i = [], float("-inf"), False, 0
+        # recall.answer_check.relation_conflict: a memory whose facts name another relation than the one asked does not
+        # answer while some candidate has the asked relation ("I moved to Pune" for "Where am I working now?")
+        guard = bool((settings.get("recall.answer_check", {}) or {}).get("relation_conflict", False)) and \
+            any((x.get("features") or {}).get("relation_match") for x in memories)
         while i < len(memories):
             size = (max(1, min_read) if i == 0 else 2) if early_exit else len(memories) - i
             batch, ctxs = memories[i:i + size], contexts[i:i + size]
@@ -1243,6 +1261,9 @@ class RecallEngine:
                                or RecallEngine._about_the_listener(m, subject)):
                     if m["answer_margin"] >= threshold:
                         m["answer_not_a_statement"] = True
+                    continue
+                if guard and (m.get("features") or {}).get("relation_conflict") and RecallEngine._location_fact(m):
+                    m["answer_wrong_relation"] = True
                     continue
                 m["_counts"] = True
                 if m["answer_margin"] >= threshold:
@@ -1326,6 +1347,10 @@ class RecallEngine:
                 reason = (f"the reader found answer-like spans in memories {answer_check['unverified']}, but none of them "
                           f"answers the question (verifier {v['model']}: best score "
                           f"{max(v['scores'].values()):.5f} < {v['threshold']})")
+            elif status == "ABSTAINED" and answer_check.get("wrong_relation"):
+                reason = (f"memories {answer_check['wrong_relation']} have an answer, but about a different kind of fact "
+                          "than the question asks; no memory with the asked kind of fact contains an answer "
+                          f"(best margin among them below threshold {t:.3f})")
             elif status == "ABSTAINED" and rejected:
                 reason = (f"memories {rejected} answer a question like this, but about someone other than "
                           f"{answer_check.get('subject')}; nothing answers it about {answer_check.get('subject')}")

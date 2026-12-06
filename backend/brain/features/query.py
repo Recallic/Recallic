@@ -153,6 +153,15 @@ def expand_relations(words):
     return rels
 
 
+_EMPLOYER = next(g for g in RELATION_GROUPS if "employer" in g)
+
+
+def _names_other_relation(words):
+    """The question names the employer relation ("work", "job", "company"...), whose "where" is the company. Kept
+    to that group: in "Where did I spend the holiday?" or "Where is my phone?" the "where" still asks a place."""
+    return bool(words & _EMPLOYER)
+
+
 def analyze_query(query):
     spans = capitalised_spans(query, skip_sentence_initial_words=True)
     strong = ["".join(s) for s in spans]
@@ -160,6 +169,11 @@ def analyze_query(query):
         strong.append("user")
         spans.append(("user",))
     words = re.findall(r"[a-z][a-z'-]*", query.lower())
+    if "where" in words and _names_other_relation(set(words) - {"where"}):
+        # "Where do I work?" asks for the place of the job, not where the user lives: without this, "where" pulled in
+        # the whole location group and "I moved to Pune" answered it. Alone ("Where do I live?", "Where did I move?",
+        # "Where is the party?") "where" still asks for a location.
+        words = [w for w in words if w != "where"]
     weak = [norm_id(t) for t in content_terms(query)]
     return {
         "strong_spans": list(dict.fromkeys(spans)),

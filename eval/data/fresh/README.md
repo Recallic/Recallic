@@ -47,3 +47,11 @@ is now development data.
 
 The figures are hit@1. All three batches were tuned on, so none of these are claims; gemini4 confirms or rejects.
 Recall latency on these batches: p50 48 → 61 ms, p95 unchanged (about 77 ms).
+
+### As-of set 5 (2026-12-06)
+
+`as_of/scenarios5.jsonl`: 60 scenarios, 87 questions (as_of 16, current 12, unchanged 12, no_record 10,
+other_person 10), written by a separate agent that was not allowed to open the repository (no code, data or docs).
+Asked for realistic variety, with at least 20 scenarios mixing two or more kinds of changing fact in one timeline (a move
+and a new job, a new manager and a new office). Stored unedited and not read before its first scored run (amendment 12
+of eval/mem0_comparison/PROTOCOL.md). SHA-256 `6d658d5f7919bff1e4993f8975373a6e950869865f146cbffaf1518d815af6bf`.
