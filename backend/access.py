@@ -10,6 +10,8 @@ user. Another provider (Recallic Spaces: orgs, spaces, groups, grants) plugs in 
     access:
       provider: "recallic_spaces.access:provider"     # "module:attribute"; a class or factory is called once
 
+or the environment variable RECALLIC_ACCESS_PROVIDER (same value; overrides the setting).
+
 A provider implements:
 
     partition(principal, requested_user_id=None, write=False) -> str
@@ -28,6 +30,7 @@ A provider implements:
 `principal` is the verified key record from middleware/auth.py (`user_id`, `role`, ...).
 """
 import importlib
+import os
 import threading
 
 from fastapi import HTTPException
@@ -54,7 +57,9 @@ class DefaultAccess:
 
 def provider():
     """The configured access provider (setting access.provider), loaded once per value; DefaultAccess if unset."""
-    spec = (settings.get("access", {}) or {}).get("provider") or None
+    # RECALLIC_ACCESS_PROVIDER overrides the setting, so a deployment can plug in Recallic Spaces without a config copy
+    spec = (os.environ.get("RECALLIC_ACCESS_PROVIDER") or "").strip() or \
+        (settings.get("access", {}) or {}).get("provider") or None
     with _lock:
         if _cache["provider"] is not None and _cache["spec"] == spec:
             return _cache["provider"]

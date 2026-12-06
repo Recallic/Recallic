@@ -11,6 +11,7 @@ Environment variables:
   RECALLIC_INTERNAL_KEY   shared secret for the vector engine (required)
   RECALLIC_EMBEDDING_PROVIDER  overrides models.embedding_provider
   RECALLIC_TIMEZONE       time zone for reading and showing dates (overrides time.zone; default UTC)
+  RECALLIC_ACCESS_PROVIDER  access provider "module:attribute" (overrides access.provider; backend/access.py)
   CORS_ALLOWED_ORIGINS    comma-separated origins (overrides api.cors_allowed_origins)
 """
 import os

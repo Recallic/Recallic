@@ -55,6 +55,14 @@ def test_configured_provider_is_loaded_and_decides(monkeypatch):
         acting_user({"user_id": "g1", "role": "guest"}, write=True)
 
 
+def test_provider_from_the_environment_overrides_the_setting(monkeypatch):
+    # dogfooding finding 5 (6 Dec 2026): plugging in Recallic Spaces needed a copy of config.yaml
+    monkeypatch.setenv("RECALLIC_ACCESS_PROVIDER", "tests.test_access:TeamSpace")
+    assert type(access.provider()).__name__ == "TeamSpace"
+    monkeypatch.setenv("RECALLIC_ACCESS_PROVIDER", "")
+    assert isinstance(access.provider(), access.DefaultAccess)  # empty: the setting (unset here) decides
+
+
 def test_bad_provider_setting_fails_loudly(monkeypatch):
     from backend import settings
     real_get = settings.get
