@@ -37,4 +37,11 @@ Recallic inside it means the questions, prompts and grading are not ours.
 - Reproduce: clone MemoryBench at the commit above, add the provider, start a Recallic server, set `RECALLIC_URL`,
   `RECALLIC_API_KEY` (a service key) and `OPENAI_API_KEY`, then
 
-      bun run src/index.ts run -p recallic -b longmemeval -m gpt-4o-mini -j gpt-4o-mini -r recallic-lme-full
+      bun run src/index.ts run -p recallic -b longmemeval -m gpt-4o-mini -j gpt-4o-mini -l 500 -r recallic-lme-full
+
+  (`-l 500` makes the harness store the full question list, so a stopped run resumes all 500; see "Resume fix".)
+
+## Result
+
+Run `recallic-lme-full` finished 2026-12-06: 306 of 500 right (61.2%), Hit@10 87.4%. Report and breakdown in
+[`eval/results/memorybench/longmemeval-s-2026-12-06/`](../results/memorybench/longmemeval-s-2026-12-06/README.md).
