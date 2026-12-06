@@ -236,3 +236,52 @@ def test_a_replaced_choice_names_what_replaced_it_and_what_is_current(client, ap
     _decide(client, h, "cache", "Valkey", ts=T0 + 2 * DAY)
     text = _ask(client, h, "Why did we pick Memcached?")["answer"]["text"]
     assert "replaced on" in text and "by Redis." in text and "The current decision is Valkey." in text
+
+
+# ---------------------------------------------------------------- plain-text pick-up (step 3)
+
+def test_from_text_picks_up_settled_team_decisions_only():
+    got = decisions.from_text("We decided to use PostgreSQL for the orders service because we need transactions.")
+    assert got is not None
+    fields, rule = got
+    assert fields["subject"] == "orders service" and fields["choice"] == "PostgreSQL"
+    assert fields["reasons"] == ["we need transactions"] and rule == "verb_for"
+    assert decisions.from_text("Logging stack decided: Loki + Grafana, replacing ELK.")[0]["alternatives"] == ["ELK"]
+    for text in ("Should we use Postgres for orders?", "maybe we go with Redis for the cache",
+                 "we decided not to add dark mode", "The board decided to raise prices next year.",
+                 "If budget allows, we will go with Bedrock for the LLM.", "moved to Leeds for the new job",
+                 "we'll decide on the logging stack next sprint", "I decided to take Friday off"):
+        assert decisions.from_text(text) is None, text
+
+
+def _from_text_on(monkeypatch):
+    from backend import settings
+    real = settings.get
+    monkeypatch.setattr(settings, "get", lambda k, d=None: {"enabled": True, "from_text": True}
+                        if k == "recall.decisions" else real(k, d))
+
+
+def test_picked_up_decisions_are_off_by_default(client, api_keys):
+    h = api_keys["alice"]
+    client.post("/memory/store", json={"content": "We decided to use Redis for the cache."}, headers=h)
+    assert _groups(client, h) == []
+
+
+def test_picked_up_decisions_join_the_history(client, api_keys, monkeypatch):
+    _from_text_on(monkeypatch)
+    h = api_keys["alice"]
+    client.post("/memory/store", json={"content": "We decided to use Memcached for the cache.", "timestamp": T0},
+                headers=h)
+    client.post("/memory/store", json={"content": "Ok we're switching to Redis for the cache because of persistence.",
+                                       "timestamp": T0 + DAY}, headers=h)
+    [g] = _groups(client, h)
+    assert [d["choice"] for d in g["history"]] == ["Memcached", "Redis"]
+    out = _ask(client, h, "Why did we pick Redis?")
+    assert out["intent"] == "decision" and "persistence" in out["answer"]["text"]
+    # the message keeps its own text
+    assert out["memories"][0]["content"] == "Ok we're switching to Redis for the cache because of persistence."
+    # editing a picked-up message reads the decision again from the new text
+    mid = g["current"]["memory_id"]
+    r = client.put(f"/memory/{mid}", json={"content": "Ok we're switching to Valkey for the cache."}, headers=h)
+    assert r.status_code == 200, r.text
+    assert _groups(client, h)[0]["current"]["choice"] == "Valkey"

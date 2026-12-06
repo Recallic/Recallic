@@ -233,3 +233,123 @@ def answer(kind, query, group, named, tz):
         text = (f"{subj[:1].upper() + subj[1:]} was {named['choice']} from {when}; it is now {cur['choice']} "
                 f"(decided {_day(cur['decided_at'], tz)}).")
     return text, cur
+
+
+# ----------------------------------------------------------------------------------------------------------------
+# Picking decisions up from plain messages (setting recall.decisions.from_text, off by default)
+# ----------------------------------------------------------------------------------------------------------------
+# Precision first: a message counts only when it clearly records a settled decision by the team ("we decided",
+# "Decision:", "<subject> is <choice>. Agreed.") and names both a subject and a choice. Anything hedged, asked,
+# conditional, negated, reversed or decided by someone else is skipped. Built on eval/data/dev/decisions.
+_NOT = re.compile(
+    r"\?|\b(?:maybe|might|could|would|should|shall we|i'?d|i would|thinking (?:about|of)|considering|evaluating|"
+    r"propos(?:e|al|ing)|suggest(?:ion)?|leaning|not sure|unsure|if|unless|someday|i vote|what if|can we|"
+    r"revisit|reopen|haven'?t decided|not (?:yet )?decided|undecided|will decide|'?ll decide|to decide|"
+    r"can'?t decide|decide on|decided not|decided against|not going (?:with|to)|dropped it|abandon(?:ed)?|"
+    r"revert(?:ed)?|rolled back|waiting (?:on|for)|tbd|for now|options?\b|vs\.?|versus|or not)\b", re.I)
+_OTHERS = re.compile(r"\b(?:they|he|she|i|the (?:board|client|customer|vendor|company|management|founders?)|"
+                     r"[A-Z][a-z]+ (?:team|inc|ltd))\s+(?:have |has |had )?(?:decided|chose|picked|went with|agreed)\b")
+_WE = r"(?:we|we'?ve|we'?re|we have|we are|team|the team|our team)"
+_VERB = (r"(?:decided (?:to use|to go with|to stay on|to keep|on|to)|agreed (?:to use|to go with|to stay on|on|to)|"
+         r"(?:have )?(?:chosen|chose|picked|selected)|settled on|went with|(?:are |'re |are now |'re now )?going with|"
+         r"(?:are |'re )?(?:switching|moving|migrating) (?:from (?P<from>[\w .#+/-]{1,40}?) )?to|"
+         r"(?:switched|moved|migrated) (?:from (?P<from2>[\w .#+/-]{1,40}?) )?to|standardi[sz]ed on|landed on)")
+_FOR = r"(?P<subject>[\w .#+/&-]{2,60}?)"
+_CHO = r"(?P<choice>[\w .#+/&-]{1,60}?)"
+_END = r"(?=\s*(?:,|;|\.(?:\s|$)|$|\s+(?:because|since|as|over|instead of|rather than|not|with|starting|from now)\b))"
+_P = [
+    # "we decided to use PostgreSQL for the orders service", "team went with SQS for the notifications queue"
+    ("verb_for", re.compile(rf"(?:^|[\s:,-]){_WE}\s+{_VERB}\s+{_CHO}\s+(?:for|as) (?:the |our )?{_FOR}{_END}", re.I)),
+    # "For mobile we decided on Flutter over React Native"
+    ("for_verb", re.compile(rf"\bfor (?:the |our )?{_FOR},?\s+{_WE}\s+{_VERB}\s+{_CHO}{_END}", re.I)),
+    # "Logging stack decided: Loki + Grafana", "font decision: Inter", "Decision for CI: GitHub Actions"
+    ("label", re.compile(rf"(?:^|[.!]\s+)(?:(?P<subject>[\w .#+/&-]{{2,40}}?)\s+(?:decision|decided|is decided|finali[sz]ed|"
+                         rf"final)|decision for (?:the )?(?P<subject2>[\w .#+/&-]{{2,40}}?))\s*:\s*{_CHO}{_END}", re.I)),
+    # "cache is Redis. agreed in the arch review.", "SMS provider is Twilio. Decided."
+    ("is_agreed", re.compile(rf"(?:^|[,.:;]\s+|\bso\s+)(?:the |our )?(?P<subject>[\w .#+/&-]{{2,40}}?)\s+(?:is|are|set to|lives? in|"
+                             rf"moves? to)\s+{_CHO}\s*(?:[.,;]|\s-)\s*(?:it'?s\s+)?(?:agreed|decided|final(?:ised|ized)?)\b", re.I)),
+    # "we agreed refunds are processed within 3 business days", "we agreed: MFA is mandatory for admins",
+    # "we decided that the mobile release cadence is every two weeks"
+    ("we_agreed_clause", re.compile(rf"\b{_WE}\s+(?:decided|agreed)(?: that|:)?\s+(?:the |our )?(?P<subject>[\w .#+/&-]{{2,40}}?)\s+"
+                                    rf"(?:is|are|will be|starts?|is processed|are processed|live in|lives in|move to|"
+                                    rf"moves to)\s+(?P<choice>[^.;,]{{2,80}}?)\s*(?:going forward|from now on)?\s*(?:[.;]|$)", re.I)),
+    # "we decided to move the launch to April 8"
+    ("move_to", re.compile(rf"\b{_WE}\s+(?:decided|agreed) to (?:move|change|shift|set|hold|schedule) (?:the |our )?{_FOR}\s+"
+                           rf"(?:to|on|for)\s+{_CHO}{_END}", re.I)),
+    # "Hiring panel: we decided every loop has two engineers"
+    ("subject_we", re.compile(rf"^(?P<subject>[\w .#+/&-]{{2,40}}?)\s*:\s*{_WE}\s+(?:decided|agreed)(?: that|:)?\s+"
+                              rf"(?P<choice>[^.;]{{2,100}}?)\s*(?:[.;]|$)", re.I)),
+    # "switched icons to Lucide, agreed with Kavya" (only with "agreed" / "decided" in the message)
+    ("switched_agreed", re.compile(rf"(?:^|{_WE}\s+)(?:switched|moved|changed|migrated) (?:the |our )?{_FOR}\s+to\s+{_CHO}"
+                                   rf"(?=\s*[,;.-]\s*(?:\w+\s+){{0,3}}(?:agreed|decided)\b)", re.I)),
+    # "Playwright it is for e2e tests"
+    ("it_is", re.compile(rf"(?:^|[.:]\s+){_CHO}\s+it is for (?:the |our )?{_FOR}{_END}", re.I)),
+]
+_ALT = re.compile(r"\b(?:over|instead of|rather than|replacing|dropping|not)\s+(?P<alt>[\w .#+/-]{1,40}?)(?=\s*(?:[,;.]|$|\s+(?:because|since|for)\b))", re.I)
+_OUT = re.compile(r"\b(?P<alt>[\w .#+/-]{1,30}?)\s+(?:is|stays) out\b", re.I)
+# "because" always gives a reason; "as" / "since" only before a clause ("with S3 as the state backend" is not a reason)
+_WHY = re.compile(r"\bbecause(?: of)?\s+(?P<why>[^.;]{3,120})|\b(?:since|as)\s+(?P<why2>(?:we|it|the|our|they|"
+                  r"\w+ (?:is|was|had|has|breaks|covers))[^.;]{3,120})", re.I)
+_SUBJECT_STOP = {"we", "it", "this", "that", "team", "they", "i", "ok", "okay", "yes", "final", "so", "and", "now"}
+
+
+_LABEL = re.compile(r"^(?:ok(?:ay)?\s+)?(?:decision|final(?: call| decision)?|decided|change of plan|update)\s*:\s*(?P<rest>.+)$", re.I)
+_CLAUSE = re.compile(r"^(?:the |our )?(?P<subject>[\w .#+/&-]{2,40}?)\s+(?:is|are|moves? to|will be|stays? on|goes? to|"
+                     r"(?:is |are )?set to)\s+(?P<choice>[^,;]{1,80}?)\s*$", re.I)
+_SWAP = re.compile(r"^(?:the|our) (?:approved|chosen|default|official|standard|preferred|agreed) (?P<subject>.+?)"
+                   r"(?: for (?:the |our )?(?:team|company|org|everyone|all))?$", re.I)
+_BAD_END = {"the", "of", "a", "an", "to", "for", "on", "in", "and", "with", "our"}
+
+
+def _labelled(text):
+    """"Decision: the March release moves to Thursday", "OK final: GraphQL stays out, public API is REST"."""
+    m = _LABEL.match(text)
+    if not m:
+        return None
+    rest = m.group("rest").strip()
+    if re.match(rf"^{_WE}\b", rest, re.I):
+        return None  # "Final call: we're going with ..." is read by the verb rules
+    for part in re.split(r"[,;]|\.\s", rest):
+        c = _CLAUSE.match(part.strip(" ."))
+        if c and not re.search(r"\b(?:out|not|no)\b", c.group("choice"), re.I):
+            return c.group("subject"), c.group("choice")
+    return None
+
+
+def from_text(message):
+    """
+    (fields, rule) when a plain message records a settled team decision with a subject and a choice, else None.
+    fields as normalise() takes them: {subject, choice, reasons, alternatives}. Rules only; no model.
+    """
+    text = " ".join(str(message or "").split())
+    if not text or len(text) > 400 or _NOT.search(text) or _OTHERS.search(text):
+        return None
+    labelled = _labelled(text)
+    candidates = [("labelled_clause", None, {"subject": labelled[0], "choice": labelled[1]})] if labelled else []
+    candidates += [(rule, m, m.groupdict()) for rule, rx in _P for m in [rx.search(text)] if m]
+    for rule, m, g in candidates:
+        subject = (g.get("subject") or g.get("subject2") or "").strip(" -.,")
+        choice = (g.get("choice") or "").strip(" -.,")
+        sw = _SWAP.match(choice)
+        if sw:  # "Cursor is the approved AI editor": the subject is the role, the choice the thing named
+            subject, choice = sw.group("subject"), subject
+        if rule == "label" and re.match(rf"^{_WE}\b", choice, re.I):  # "Hiring panel: we decided ..." is not a value
+            continue
+        if not subject or not choice or subject.lower() in _SUBJECT_STOP or choice.lower() in _SUBJECT_STOP:
+            continue
+        if rule not in ("subject_we", "we_agreed_clause") and (re.search(r"\bto\s+\w+", choice, re.I) or len(choice.split()) > 6
+                                     or re.match(r"^up\b", choice, re.I)):
+            continue  # a choice is a thing or a value, not a clause ("this money to buy groceries")
+        if subject.lower().split()[0] in {"we", "i", "they", "it", "reminder"} or subject.lower().split()[-1] in _BAD_END:
+            continue
+        alts = [a.group("alt").strip() for a in _ALT.finditer(text[m.start() if m else 0:])]
+        alts += [a.group("alt").strip() for a in _OUT.finditer(text)]
+        frm = g.get("from") or g.get("from2")
+        if frm:
+            alts.insert(0, frm.strip())
+        alts = [a for a in alts if a.lower() != choice.lower() and a.lower() not in _SUBJECT_STOP]
+        reasons = [(w.group("why") or w.group("why2")).strip(" .") for w in _WHY.finditer(text)]
+        d = normalise({"subject": subject, "choice": choice, "alternatives": alts, "reasons": reasons})
+        if d is not None:
+            return {k: d[k] for k in ("subject", "choice", "reasons", "alternatives")}, rule
+    return None

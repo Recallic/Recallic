@@ -1,0 +1,1293 @@
+{
+ "summary": {
+  "data": "eval/data/dev/decisions/text_dev.jsonl",
+  "messages": 100,
+  "decisions": 44,
+  "right": 40,
+  "wrong": 0,
+  "miss": 4,
+  "skip": 56,
+  "wrong_on_non_decisions": 0,
+  "precision": 1.0,
+  "recall": 0.909,
+  "chat_messages": 12721,
+  "chat_pickups": 0
+ },
+ "results": [
+  {
+   "id": "d001",
+   "text": "We decided to use PostgreSQL for the patient records service because we need proper transactions.",
+   "label": true,
+   "verdict": "right",
+   "rule": "verb_for",
+   "picked": {
+    "subject": "patient records service",
+    "choice": "PostgreSQL",
+    "reasons": [
+     "we need proper transactions"
+    ],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "patient records service",
+    "choice": "PostgreSQL"
+   }
+  },
+  {
+   "id": "d002",
+   "text": "Should we use Postgres or Mongo for patient records?",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d003",
+   "text": "I think Mongo would be faster to start with tbh",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d004",
+   "text": "Final call: we're going with Postgres for patient records, not Mongo.",
+   "label": true,
+   "verdict": "right",
+   "rule": "verb_for",
+   "picked": {
+    "subject": "patient records",
+    "choice": "Postgres",
+    "reasons": [],
+    "alternatives": [
+     "Mongo"
+    ]
+   },
+   "gold": {
+    "subject": "patient records",
+    "choice": "Postgres"
+   }
+  },
+  {
+   "id": "d005",
+   "text": "Maybe we could try Bun instead of Node for the API gateway?",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d006",
+   "text": "ok we agreed to stay on Node 22 for the API gateway since Bun breaks our tracing.",
+   "label": true,
+   "verdict": "right",
+   "rule": "verb_for",
+   "picked": {
+    "subject": "API gateway",
+    "choice": "Node 22",
+    "reasons": [
+     "Bun breaks our tracing"
+    ],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "API gateway",
+    "choice": "Node 22"
+   }
+  },
+  {
+   "id": "d007",
+   "text": "what if we moved the release to Thursday?",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d008",
+   "text": "Decision: the March release moves to Thursday 14th.",
+   "label": true,
+   "verdict": "right",
+   "rule": "labelled_clause",
+   "picked": {
+    "subject": "March release",
+    "choice": "Thursday 14th",
+    "reasons": [],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "March release",
+    "choice": "Thursday 14th"
+   }
+  },
+  {
+   "id": "d009",
+   "text": "Stripe announced they decided to drop support for the old API version.",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d010",
+   "text": "we decided NOT to add dark mode this quarter",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d011",
+   "text": "For the design system we chose Radix over MUI because it is unstyled.",
+   "label": true,
+   "verdict": "right",
+   "rule": "for_verb",
+   "picked": {
+    "subject": "design system",
+    "choice": "Radix",
+    "reasons": [
+     "it is unstyled"
+    ],
+    "alternatives": [
+     "MUI"
+    ]
+   },
+   "gold": {
+    "subject": "design system",
+    "choice": "Radix"
+   }
+  },
+  {
+   "id": "d012",
+   "text": "leaning towards Grafana for dashboards but not sure yet",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d013",
+   "text": "we've settled on Grafana for dashboards",
+   "label": true,
+   "verdict": "right",
+   "rule": "verb_for",
+   "picked": {
+    "subject": "dashboards",
+    "choice": "Grafana",
+    "reasons": [],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "dashboards",
+    "choice": "Grafana"
+   }
+  },
+  {
+   "id": "d014",
+   "text": "Can someone summarise the options for queues? SQS vs RabbitMQ vs Kafka",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d015",
+   "text": "Team went with SQS for the notifications queue as we're already on AWS.",
+   "label": true,
+   "verdict": "right",
+   "rule": "verb_for",
+   "picked": {
+    "subject": "notifications queue",
+    "choice": "SQS",
+    "reasons": [
+     "we're already on AWS"
+    ],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "notifications queue",
+    "choice": "SQS"
+   }
+  },
+  {
+   "id": "d016",
+   "text": "lol I would decide to sleep for a week if I could",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d017",
+   "text": "The infra team at Practo decided to move to GKE, interesting read",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d018",
+   "text": "After the call we decided to use Sentry for error tracking.",
+   "label": true,
+   "verdict": "right",
+   "rule": "verb_for",
+   "picked": {
+    "subject": "error tracking",
+    "choice": "Sentry",
+    "reasons": [],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "error tracking",
+    "choice": "Sentry"
+   }
+  },
+  {
+   "id": "d019",
+   "text": "Proposal: use Linear instead of Jira. Thoughts?",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d020",
+   "text": "Ok, we're moving from Jira to Linear for issue tracking, starting Monday.",
+   "label": true,
+   "verdict": "right",
+   "rule": "verb_for",
+   "picked": {
+    "subject": "issue tracking",
+    "choice": "Linear",
+    "reasons": [],
+    "alternatives": [
+     "Jira"
+    ]
+   },
+   "gold": {
+    "subject": "issue tracking",
+    "choice": "Linear"
+   }
+  },
+  {
+   "id": "d021",
+   "text": "haven't decided on the font yet, Inter or Manrope",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d022",
+   "text": "font decision: Inter for the app, it reads better at small sizes",
+   "label": true,
+   "verdict": "right",
+   "rule": "label",
+   "picked": {
+    "subject": "font",
+    "choice": "Inter for the app",
+    "reasons": [],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "font",
+    "choice": "Inter"
+   }
+  },
+  {
+   "id": "d023",
+   "text": "if we pick Terraform we should also pick a state backend",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d024",
+   "text": "We picked Terraform for infrastructure as code, with S3 as the state backend.",
+   "label": true,
+   "verdict": "right",
+   "rule": "verb_for",
+   "picked": {
+    "subject": "infrastructure",
+    "choice": "Terraform",
+    "reasons": [
+     "the state backend"
+    ],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "infrastructure as code",
+    "choice": "Terraform"
+   }
+  },
+  {
+   "id": "d025",
+   "text": "Reminder: standup is at 10 tomorrow",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d026",
+   "text": "we decided standups will be async on Fridays from now on",
+   "label": true,
+   "verdict": "right",
+   "rule": "we_agreed_clause",
+   "picked": {
+    "subject": "standups",
+    "choice": "async on Fridays",
+    "reasons": [],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "Friday standups",
+    "choice": "async"
+   }
+  },
+  {
+   "id": "d027",
+   "text": "are we still doing code freeze before releases?",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d028",
+   "text": "Yes - we agreed code freeze starts 48 hours before every release.",
+   "label": true,
+   "verdict": "right",
+   "rule": "we_agreed_clause",
+   "picked": {
+    "subject": "code freeze",
+    "choice": "48 hours before every release",
+    "reasons": [],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "code freeze",
+    "choice": "48 hours before every release"
+   }
+  },
+  {
+   "id": "d029",
+   "text": "pnpm vs yarn, can we vote?",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d030",
+   "text": "vote done, we're switching to pnpm for the monorepo because installs are 3x faster",
+   "label": true,
+   "verdict": "right",
+   "rule": "verb_for",
+   "picked": {
+    "subject": "monorepo",
+    "choice": "pnpm",
+    "reasons": [
+     "installs are 3x faster"
+    ],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "monorepo package manager",
+    "choice": "pnpm"
+   }
+  },
+  {
+   "id": "d031",
+   "text": "I personally prefer Vim but whatever",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d032",
+   "text": "we might go with Twilio for SMS, waiting on pricing",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d033",
+   "text": "Twilio pricing came in fine, so SMS provider is Twilio. Decided.",
+   "label": true,
+   "verdict": "right",
+   "rule": "is_agreed",
+   "picked": {
+    "subject": "so SMS provider",
+    "choice": "Twilio",
+    "reasons": [],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "SMS provider",
+    "choice": "Twilio"
+   }
+  },
+  {
+   "id": "d034",
+   "text": "Did we decide anything about the hiring panel?",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d035",
+   "text": "Hiring panel: we decided every backend loop has two engineers and one PM.",
+   "label": true,
+   "verdict": "right",
+   "rule": "subject_we",
+   "picked": {
+    "subject": "Hiring panel",
+    "choice": "every backend loop has two engineers and one PM",
+    "reasons": [],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "hiring panel",
+    "choice": "two engineers and one PM"
+   }
+  },
+  {
+   "id": "d036",
+   "text": "not going with Figma variables for now, too buggy",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d037",
+   "text": "the decision to use Kubernetes was made before I joined, right?",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d038",
+   "text": "we've decided to keep Kubernetes but move to managed EKS instead of self-hosted.",
+   "label": true,
+   "verdict": "right",
+   "rule": "we_agreed_clause",
+   "picked": {
+    "subject": "to keep Kubernetes but",
+    "choice": "managed EKS instead of self-hosted",
+    "reasons": [],
+    "alternatives": [
+     "self-hosted"
+    ]
+   },
+   "gold": {
+    "subject": "Kubernetes hosting",
+    "choice": "managed EKS"
+   }
+  },
+  {
+   "id": "d039",
+   "text": "We should decide on the on-call rotation this week.",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d040",
+   "text": "On-call rotation is decided: weekly, Monday to Monday.",
+   "label": true,
+   "verdict": "right",
+   "rule": "label",
+   "picked": {
+    "subject": "On-call rotation",
+    "choice": "weekly",
+    "reasons": [],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "on-call rotation",
+    "choice": "weekly, Monday to Monday"
+   }
+  },
+  {
+   "id": "d041",
+   "text": "postgres 15 or 16?",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d042",
+   "text": "going with Postgres 16 for the new cluster since 15 is out of support soon",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "new cluster",
+    "choice": "Postgres 16"
+   }
+  },
+  {
+   "id": "d043",
+   "text": "I decided to take Friday off btw",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d044",
+   "text": "They chose React Native at my last company and regretted it",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d045",
+   "text": "For mobile we decided on Flutter over React Native because one codebase covers web too.",
+   "label": true,
+   "verdict": "right",
+   "rule": "for_verb",
+   "picked": {
+    "subject": "mobile",
+    "choice": "Flutter",
+    "reasons": [
+     "one codebase covers web too"
+    ],
+    "alternatives": [
+     "React Native"
+    ]
+   },
+   "gold": {
+    "subject": "mobile",
+    "choice": "Flutter"
+   }
+  },
+  {
+   "id": "d046",
+   "text": "we could use Redis for the cache, or just in-memory",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d047",
+   "text": "cache is Redis. agreed in the arch review.",
+   "label": true,
+   "verdict": "right",
+   "rule": "is_agreed",
+   "picked": {
+    "subject": "cache",
+    "choice": "Redis",
+    "reasons": [],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "cache",
+    "choice": "Redis"
+   }
+  },
+  {
+   "id": "d048",
+   "text": "Not sure we need a design review for every PR",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d049",
+   "text": "We decided design review is only needed for PRs that change UI.",
+   "label": true,
+   "verdict": "right",
+   "rule": "we_agreed_clause",
+   "picked": {
+    "subject": "design review",
+    "choice": "only needed for PRs that change UI",
+    "reasons": [],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "design review",
+    "choice": "only needed for PRs that change UI"
+   }
+  },
+  {
+   "id": "d050",
+   "text": "Wireframes for onboarding are in the drive",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d051",
+   "text": "going to lunch, anyone?",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d052",
+   "text": "We're going with Datadog for APM, it was cheaper than New Relic for our volume.",
+   "label": true,
+   "verdict": "right",
+   "rule": "verb_for",
+   "picked": {
+    "subject": "APM",
+    "choice": "Datadog",
+    "reasons": [],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "APM",
+    "choice": "Datadog"
+   }
+  },
+  {
+   "id": "d053",
+   "text": "do we use REST or gRPC between services? I forget",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d054",
+   "text": "Reminder of the decision: services talk gRPC internally, REST only at the edge.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "service communication",
+    "choice": "gRPC internally, REST only at the edge"
+   }
+  },
+  {
+   "id": "d055",
+   "text": "Can we revisit the Postgres decision? Mongo folks have a point",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d056",
+   "text": "we decided last year to try GraphQL and dropped it",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d057",
+   "text": "OK final: GraphQL stays out, public API is REST + OpenAPI.",
+   "label": true,
+   "verdict": "right",
+   "rule": "labelled_clause",
+   "picked": {
+    "subject": "public API",
+    "choice": "REST + OpenAPI",
+    "reasons": [],
+    "alternatives": [
+     "GraphQL"
+    ]
+   },
+   "gold": {
+    "subject": "public API",
+    "choice": "REST + OpenAPI"
+   }
+  },
+  {
+   "id": "d058",
+   "text": "has anyone tried Cursor for refactors?",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d059",
+   "text": "we agreed Cursor is the approved AI editor for the team",
+   "label": true,
+   "verdict": "right",
+   "rule": "we_agreed_clause",
+   "picked": {
+    "subject": "AI editor",
+    "choice": "Cursor",
+    "reasons": [],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "AI editor",
+    "choice": "Cursor"
+   }
+  },
+  {
+   "id": "d060",
+   "text": "Should payments retries be 3 or 5?",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d061",
+   "text": "Payment retries set to 5 with exponential backoff - decided with finance.",
+   "label": true,
+   "verdict": "right",
+   "rule": "is_agreed",
+   "picked": {
+    "subject": "Payment retries",
+    "choice": "5 with exponential backoff",
+    "reasons": [],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "payment retries",
+    "choice": "5 with exponential backoff"
+   }
+  },
+  {
+   "id": "d062",
+   "text": "Launch date might slip to April",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d063",
+   "text": "We decided to move the launch to April 8 because the audit is late.",
+   "label": true,
+   "verdict": "right",
+   "rule": "move_to",
+   "picked": {
+    "subject": "launch",
+    "choice": "April 8",
+    "reasons": [
+     "the audit is late"
+    ],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "launch",
+    "choice": "April 8"
+   }
+  },
+  {
+   "id": "d064",
+   "text": "love the new icons!!",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d065",
+   "text": "What did the security team decide about MFA?",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d066",
+   "text": "security decided, and we agreed: MFA is mandatory for all admin accounts.",
+   "label": true,
+   "verdict": "right",
+   "rule": "we_agreed_clause",
+   "picked": {
+    "subject": "MFA",
+    "choice": "mandatory for all admin accounts",
+    "reasons": [],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "MFA for admin accounts",
+    "choice": "mandatory"
+   }
+  },
+  {
+   "id": "d067",
+   "text": "If budget allows, we will go with AWS Bedrock.",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d068",
+   "text": "Budget approved, so we chose AWS Bedrock for the LLM provider.",
+   "label": true,
+   "verdict": "right",
+   "rule": "verb_for",
+   "picked": {
+    "subject": "LLM provider",
+    "choice": "AWS Bedrock",
+    "reasons": [],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "LLM provider",
+    "choice": "AWS Bedrock"
+   }
+  },
+  {
+   "id": "d069",
+   "text": "I vote Playwright for e2e",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d070",
+   "text": "+1 playwright",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d071",
+   "text": "Playwright it is for e2e tests, Cypress is out.",
+   "label": true,
+   "verdict": "right",
+   "rule": "it_is",
+   "picked": {
+    "subject": "e2e tests",
+    "choice": "Playwright",
+    "reasons": [],
+    "alternatives": [
+     "Cypress"
+    ]
+   },
+   "gold": {
+    "subject": "e2e tests",
+    "choice": "Playwright"
+   }
+  },
+  {
+   "id": "d072",
+   "text": "why did we pick Flutter again?",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d073",
+   "text": "We are evaluating Razorpay and Cashfree for payouts.",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d074",
+   "text": "we have chosen Razorpay for payouts as Cashfree had no sandbox for our flow",
+   "label": true,
+   "verdict": "right",
+   "rule": "verb_for",
+   "picked": {
+    "subject": "payouts",
+    "choice": "Razorpay",
+    "reasons": [
+     "Cashfree had no sandbox for our flow"
+    ],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "payouts",
+    "choice": "Razorpay"
+   }
+  },
+  {
+   "id": "d075",
+   "text": "the client decided to postpone the demo",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d076",
+   "text": "We decided to hold sprint planning on Tuesdays instead of Mondays.",
+   "label": true,
+   "verdict": "right",
+   "rule": "move_to",
+   "picked": {
+    "subject": "sprint planning",
+    "choice": "Tuesdays",
+    "reasons": [],
+    "alternatives": [
+     "Mondays"
+    ]
+   },
+   "gold": {
+    "subject": "sprint planning",
+    "choice": "Tuesdays"
+   }
+  },
+  {
+   "id": "d077",
+   "text": "I'd go with blue for the primary colour",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d078",
+   "text": "Primary colour finalised: teal #0F766E.",
+   "label": true,
+   "verdict": "right",
+   "rule": "label",
+   "picked": {
+    "subject": "Primary colour",
+    "choice": "teal #0F766E",
+    "reasons": [],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "primary colour",
+    "choice": "teal #0F766E"
+   }
+  },
+  {
+   "id": "d079",
+   "text": "Should we self-host Sentry?",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d080",
+   "text": "decided to stay on Sentry cloud, self-hosting isn't worth the ops time",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "Sentry hosting",
+    "choice": "Sentry cloud"
+   }
+  },
+  {
+   "id": "d081",
+   "text": "we'll decide on the logging stack next sprint",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d082",
+   "text": "Logging stack decided: Loki + Grafana, replacing ELK.",
+   "label": true,
+   "verdict": "right",
+   "rule": "label",
+   "picked": {
+    "subject": "Logging stack",
+    "choice": "Loki + Grafana",
+    "reasons": [],
+    "alternatives": [
+     "ELK"
+    ]
+   },
+   "gold": {
+    "subject": "logging stack",
+    "choice": "Loki + Grafana"
+   }
+  },
+  {
+   "id": "d083",
+   "text": "OpenTelemetry would be nice someday",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d084",
+   "text": "we decided to go with Postgres? I thought it was Mongo",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d085",
+   "text": "Change of plan: patient records move to Aurora PostgreSQL, we agreed it's easier to run.",
+   "label": true,
+   "verdict": "right",
+   "rule": "labelled_clause",
+   "picked": {
+    "subject": "patient records",
+    "choice": "Aurora PostgreSQL",
+    "reasons": [],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "patient records",
+    "choice": "Aurora PostgreSQL"
+   }
+  },
+  {
+   "id": "d086",
+   "text": "feature flags: LaunchDarkly or Unleash? no strong opinion",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d087",
+   "text": "we went with Unleash for feature flags because we can self-host it",
+   "label": true,
+   "verdict": "right",
+   "rule": "verb_for",
+   "picked": {
+    "subject": "feature flags",
+    "choice": "Unleash",
+    "reasons": [
+     "we can self-host it"
+    ],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "feature flags",
+    "choice": "Unleash"
+   }
+  },
+  {
+   "id": "d088",
+   "text": "The board decided to raise prices next year.",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d089",
+   "text": "We agreed refunds are processed within 3 business days.",
+   "label": true,
+   "verdict": "right",
+   "rule": "we_agreed_clause",
+   "picked": {
+    "subject": "refunds",
+    "choice": "processed within 3 business days",
+    "reasons": [],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "refunds",
+    "choice": "within 3 business days"
+   }
+  },
+  {
+   "id": "d090",
+   "text": "Honestly I'd rather we used Notion, but fine",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d091",
+   "text": "Docs live in Notion going forward - decided in the retro.",
+   "label": true,
+   "verdict": "right",
+   "rule": "is_agreed",
+   "picked": {
+    "subject": "Docs",
+    "choice": "Notion going forward",
+    "reasons": [],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "docs",
+    "choice": "Notion"
+   }
+  },
+  {
+   "id": "d092",
+   "text": "Thinking about switching icons to Lucide",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d093",
+   "text": "switched icons to Lucide, agreed with Kavya, Heroicons was missing too many",
+   "label": true,
+   "verdict": "right",
+   "rule": "switched_agreed",
+   "picked": {
+    "subject": "icons",
+    "choice": "Lucide",
+    "reasons": [],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "icons",
+    "choice": "Lucide"
+   }
+  },
+  {
+   "id": "d094",
+   "text": "Do we still use Terraform Cloud or plain S3 state?",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d095",
+   "text": "Decision for CI: GitHub Actions, we're dropping Jenkins.",
+   "label": true,
+   "verdict": "right",
+   "rule": "label",
+   "picked": {
+    "subject": "CI",
+    "choice": "GitHub Actions",
+    "reasons": [],
+    "alternatives": [
+     "Jenkins"
+    ]
+   },
+   "gold": {
+    "subject": "CI",
+    "choice": "GitHub Actions"
+   }
+  },
+  {
+   "id": "d096",
+   "text": "can't decide between two lunch places lol",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d097",
+   "text": "We decided that the mobile release cadence is every two weeks.",
+   "label": true,
+   "verdict": "right",
+   "rule": "we_agreed_clause",
+   "picked": {
+    "subject": "mobile release cadence",
+    "choice": "every two weeks",
+    "reasons": [],
+    "alternatives": []
+   },
+   "gold": {
+    "subject": "mobile release cadence",
+    "choice": "every two weeks"
+   }
+  },
+  {
+   "id": "d098",
+   "text": "maybe Rust for the parser? just an idea",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "d099",
+   "text": "we've decided against Rust for the parser; we're writing it in Go because the team knows Go.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "parser",
+    "choice": "Go"
+   }
+  },
+  {
+   "id": "d100",
+   "text": "Retro notes are up, please add your points",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "chat_pickups": []
+  }
+ ]
+}

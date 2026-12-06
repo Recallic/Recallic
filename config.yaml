@@ -194,6 +194,15 @@ recall:
     # value_guard (4 Dec): a value holds no relation ("produced in India" vs "shot in English" are two statements).
     # Fresh set 3 (clean): single-hop 65 -> 83 with it; 0 firings on the safety pairs.
     value_guard: true
+  # Decision memory (backend/brain/features/decisions.py): decisions recorded through POST /memory/decision answer
+  # "why did we pick X?", "are we still on Y?", "what did we use before Z?" from the decision and its history; other
+  # questions, and decision questions no recorded decision names, use ordinary recall.
+  decisions:
+    enabled: true
+    # Pick decisions up from plain messages too ("we decided to use X for Y because Z"), by rules. OFF until a
+    # fresh, independently written batch shows wrong pick-ups are rare (eval/decisions_text_eval.py; dev set
+    # eval/data/dev/decisions, fresh batches eval/data/fresh/decisions).
+    from_text: false
   candidate_pool: 200       # max candidates from each of lexical and vector search
   backfill_per_query: 50     # max legacy rows embedded lazily per query
   # Abstention: recall returns nothing when the best match's relevance is below a threshold.

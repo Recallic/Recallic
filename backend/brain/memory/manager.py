@@ -76,9 +76,20 @@ class MemoryManager:
 
         # a decision (features/decisions.py) is keyed by its subject and never skipped as a duplicate: going back
         # to an earlier choice ("MySQL", "PostgreSQL", then "MySQL" again) is a new decision with the same text
+        if client_metadata and client_metadata.get("decision_rule"):  # picked up from an earlier text: read again
+            client_metadata = {k: v for k, v in client_metadata.items()
+                               if k not in ("kind", "decision", "decision_rule")} or None
         decision = decisions.of({"metadata": {"client": client_metadata}}) if client_metadata else None
+        recorded = decision is not None  # recorded through the decision API, not picked up from text
+        if decision is None and (settings.get("recall.decisions", {}) or {}).get("from_text", False):
+            got = decisions.from_text(message)
+            if got:
+                fields, rule = got
+                client_metadata = {**(client_metadata or {}), "kind": decisions.KIND, "decision": fields,
+                                   "decision_rule": rule}
+                decision = decisions.normalise(fields)
         s = time.time()
-        duplicate_of = None if decision else self.episodic.find_duplicate(user_id, message, agent_id)
+        duplicate_of = None if recorded else self.episodic.find_duplicate(user_id, message, agent_id)
         if duplicate_of is not None:
             log("python", "Deduplication", f"Identical to memory {duplicate_of}", s)
             return {"status": "skipped_duplicate", "memory_id": duplicate_of, "importance": None,
@@ -154,7 +165,7 @@ class MemoryManager:
 
         s = time.time()
         with self._store_lock:
-            duplicate_of = None if decision else self.episodic.find_duplicate(user_id, message, agent_id)
+            duplicate_of = None if recorded else self.episodic.find_duplicate(user_id, message, agent_id)
             if duplicate_of is not None:  # a concurrent request stored it meanwhile
                 return {"status": "skipped_duplicate", "memory_id": duplicate_of, "importance": None,
                         "schemas": [], "promoted": False, "total_ms": round((time.time() - t0) * 1000, 1),
