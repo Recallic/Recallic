@@ -7,7 +7,10 @@ know" instead of guessing.** Runs inside your Python app or as your own server.
 - **The most right answers when facts change** ("Where did I work in 2024?", "Who's my manager now?"): 61 of 71 on a
   fresh test, against 51 for Mem0 and 50 for Zep's Graphiti, same AI for all ([compare](https://www.recallic.com/compare)).
 - **Says "I don't know"** when nothing it stored answers, instead of handing your model a near miss.
-- **Runs anywhere:** `pip install` into your app, or one Docker command for a server any language can use.
+- **Runs anywhere:** `pip install` into your app, or your own server with Docker Compose for any language.
+
+Free to self-host. The server is source-available under FSL-1.1 (each version becomes Apache-2.0 after two years);
+the SDKs and integrations are Apache-2.0. Details: [License](#license).
 
 [![PyPI](https://img.shields.io/pypi/v/recallic?label=PyPI)](https://pypi.org/project/recallic/)
 [![npm](https://img.shields.io/npm/v/recallic?label=npm)](https://www.npmjs.com/package/recallic)
@@ -22,7 +25,7 @@ know" instead of guessing.** Runs inside your Python app or as your own server.
 
 ## Install
 
-**Inside your Python app** (no server, no Docker; [embedded mode](https://www.recallic.com/embedded)):
+**Inside your Python app** (no server, no Docker; Python 3.10+; [embedded mode](https://www.recallic.com/embedded)):
 
 ```bash
 pip install "recallic[local]"
@@ -37,6 +40,12 @@ mem.store("I joined Zoho last week!")
 print(mem.recall("Where do I work?")["answer"]["text"])               # Zoho
 print(mem.recall("When is my dentist appointment?")["status"])        # ABSTAINED: nothing answers it
 ```
+
+Measured from a fresh virtualenv on an Apple M4: about 40 s to install; the first run downloads about 630 MB of
+small local models once (under 3 minutes on our connection), after which the script runs in about 3 s. Saving a
+memory takes about 5 ms and a recall about 28 ms. Measurement: [`eval/quickstart_timing.py`](eval/quickstart_timing.py),
+result: [`eval/results/quickstart/`](eval/results/quickstart/quickstart_2026-12-07.json). On macOS, the built-in
+`/usr/bin/python3` is 3.9: use a newer Python (e.g. `brew install python`).
 
 **As a server** (any language, MCP clients, the [integrations](#getting-started)):
 
@@ -58,6 +67,8 @@ res = mem.answer("Where do I live?", llm=my_llm)                  # your LLM + R
 
 No install: [try it in your browser](https://www.recallic.com/demo). One-click Render, no-Docker setup, MCP and the
 LangChain, LlamaIndex, CrewAI, n8n, Dify, Open WebUI and other integrations: [Getting started](#getting-started).
+
+Want it hosted, or team features (shared spaces, permissions, an audit log)? [Join the Cloud / Pro waitlist](https://www.recallic.com/#pricing).
 
 ## Recallic vs Mem0, Zep and Letta
 

@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-06T20:53:30+00:00",
+ "machine": "Darwin arm64 (arm)",
+ "python": "3.12.13",
+ "packages": {
+  "recallic": "0.3.6",
+  "recallic-engine": "0.1.5"
+ },
+ "install_seconds": 37.3,
+ "models_downloaded_mb": 632,
+ "first_run": {
+  "seconds": 159.9,
+  "open_s": 1.04,
+  "where_do_i_work": "Zoho",
+  "dentist_status": "ABSTAINED",
+  "store_ms_median_of_20": 5.2,
+  "recall_ms_median_of_9": 27.9
+ },
+ "second_run": {
+  "seconds": 2.8,
+  "open_s": 0.17,
+  "where_do_i_work": "Zoho",
+  "dentist_status": "ABSTAINED",
+  "store_ms_median_of_20": 5.9,
+  "recall_ms_median_of_9": 28.2
+ },
+ "note": "first_run starts with an empty model cache, so it includes downloading the models; second_run reuses them. Network speed varies, so install and first-run times are this machine's only."
+}
