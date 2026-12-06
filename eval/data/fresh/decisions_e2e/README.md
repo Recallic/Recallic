@@ -13,7 +13,7 @@ cost more than misses (no decision answer; ordinary recall then answers as befor
 
 | Batch | Date | Team | Scenarios / questions | SHA-256 | Status |
 |---|---|---|---|---|---|
-| (none yet; gemini_e2e1 is the first unseen batch) | | | | | |
+| gemini_e2e1 | 2026-12-06 | 20-person product team at a logistics software company, Bengaluru | 25 scenarios, 60 decisions, 127 questions (25 not in the log); 3 lines of Gemini app status text above the scenarios, skipped by the scorer | `badd76173140fb540f6f5b938806f4b793137e5e3d182dd03b341740fa49d0c1` | scored once (matcher as pushed in 91601800), see below; looked at, so now **development data**; gemini_e2e2 is the next unseen batch |
 
 The prompt was written before the dev set and before any matcher change. Since then (same day) the matcher has a
 looser second tier, `recall.decisions.loose` (OFF), and guards that apply with it off too: "who" questions, someone
@@ -34,3 +34,24 @@ The first trap run of the loose tier answered 9 of the 93,075 from a decision; e
 calendar-word matches ("What did John do the week before August 3?" against the choice "August 1"), which is why the
 calendar and "who" guards exist. Dogfooding (6 Dec, real project decisions in the Spaces dogfood instance) found the
 negated "still" case. All of this is development: the dev set and the trap questions have been looked at.
+
+**gemini_e2e1, scored once (6 Dec):** eval/results/decisions/gemini_e2e1_{strict,loose}_2026-12-06.json
+
+| Matcher | Correct (of 102 answerable) | Wrong | Other | Missed | Not in log correct | Trap questions answered from a decision |
+|---|---|---|---|---|---|---|
+| strict + guards (default) | 25 | 0 | 3 | 74 | 25 / 25 | 0 of 93,075 |
+| loose tier on | 59 | 0 | 4 | 39 | 25 / 25 | 6 of 93,075 |
+
+Findings:
+- **"why X over Y" where Y is the earlier choice X replaced** (both tiers; 3-4 "other"): when X is not named in full
+  ("SQS FIFO" for "Amazon SQS FIFO"), the matcher takes Y as the decision asked about and explains why Y was chosen.
+  This was already in the strict tier.
+- **6 trap answers, all one case:** "Where do I live?" / "Where did I live before Munich?" against the choice
+  "75-minute live pairing on buggy shipment service": the loose "where ... live" pattern plus the plain word "live"
+  counted as naming the choice.
+- Misses: mostly free-form "what" questions ("what powers the tracking queue these days?") and typos; the calendar
+  guard also blocks "why did we switch to Tuesday releases?", and the third-party guard reads team names as another
+  company ("why did QA pick k6?", "why did data pick ClickHouse").
+
+**Decision:** `recall.decisions.loose` stays **OFF** (the trap answers are wrong answers). Fixes go in on dev data
+(e2e_dev + gemini_e2e1) and must be confirmed on gemini_e2e2.

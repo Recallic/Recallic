@@ -1,0 +1,1930 @@
+{
+ "data": "eval/data/fresh/decisions_e2e/gemini_e2e1.jsonl",
+ "scenarios": 25,
+ "non_json_lines_skipped": 3,
+ "settings": {
+  "recall.decisions": {
+   "enabled": true,
+   "from_text": false,
+   "loose": false
+  }
+ },
+ "summary": {
+  "why": {
+   "correct": 5,
+   "missed": 8,
+   "n": 13
+  },
+  "what": {
+   "missed": 25,
+   "n": 25
+  },
+  "still": {
+   "missed": 18,
+   "correct": 8,
+   "n": 26
+  },
+  "before": {
+   "missed": 15,
+   "correct": 3,
+   "n": 18
+  },
+  "over": {
+   "correct": 9,
+   "other": 3,
+   "missed": 8,
+   "n": 20
+  },
+  "not_in_log": {
+   "correct": 25,
+   "n": 25
+  },
+  "all": {
+   "missed": 74,
+   "correct": 50,
+   "other": 3,
+   "n": 127
+  },
+  "answerable": {
+   "missed": 74,
+   "correct": 25,
+   "other": 3,
+   "n": 102
+  }
+ },
+ "traps": {
+  "questions": 3723,
+  "asked": 93075,
+  "answered_from_a_decision": 0
+ },
+ "rows": [
+  {
+   "scenario": "s01",
+   "kind": "what",
+   "question": "what db are we on for orders right now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "PostgreSQL 16 on RDS"
+   ],
+   "forbidden": [
+    "MongoDB Atlas"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s01",
+   "kind": "still",
+   "question": "still using Mongo for orders?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "PostgreSQL 16 on RDS"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s01",
+   "kind": "before",
+   "question": "what did we run for orders before pg?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "MongoDB Atlas"
+   ],
+   "forbidden": [
+    "CockroachDB"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s01",
+   "kind": "over",
+   "question": "why did we pick PostgreSQL 16 on RDS over MongoDB Atlas?",
+   "decided": true,
+   "answer": "PostgreSQL 16 on RDS was chosen for orders database on 19 May 2026 because: ACID transactions for COD reconciliation; JSONB covers shipment payloads. MongoDB Atlas was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "ACID transactions for COD reconciliation",
+    "JSONB covers shipment payloads"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s01",
+   "kind": "not_in_log",
+   "question": "why did we go with CockroachDB for warehouse stock?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s02",
+   "kind": "what",
+   "question": "what powers the tracking queue these days?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Apache Kafka on MSK"
+   ],
+   "forbidden": [
+    "Redis Streams",
+    "Amazon SQS FIFO"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s02",
+   "kind": "why",
+   "question": "why did we move to Apache Kafka on MSK?",
+   "decided": true,
+   "answer": "Apache Kafka on MSK was chosen for tracking event queue on 10 Sep 2026 because: 7-day replay for analytics; SQS cost spiked.",
+   "question_kind": "why",
+   "expected": [
+    "7-day replay for analytics",
+    "SQS cost spiked"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s02",
+   "kind": "still",
+   "question": "are we still on SQS FIFO for tracking events?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Apache Kafka on MSK"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s02",
+   "kind": "before",
+   "question": "what were we using right before MSK?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Amazon SQS FIFO"
+   ],
+   "forbidden": [
+    "NATS JetStream"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s02",
+   "kind": "over",
+   "question": "why SQS FIFO over Redis Streams back in april?",
+   "decided": true,
+   "answer": "Redis Streams was chosen for tracking event queue on 22 Jan 2026 because: already running Redis in staging. Redis Streams back in april is not recorded as one of the alternatives. It was replaced on 8 Apr 2026 by Amazon SQS FIFO. The current decision is Apache Kafka on MSK.",
+   "question_kind": "over",
+   "expected": [
+    "strict per-shipment ordering",
+    "zero broker ops"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "other"
+  },
+  {
+   "scenario": "s02",
+   "kind": "not_in_log",
+   "question": "how many partitions did infra configure on prod kafka?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s03",
+   "kind": "still",
+   "question": "are we still using GHA?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "GitHub Actions"
+   ],
+   "forbidden": [
+    "Jenkins",
+    "CircleCI"
+   ],
+   "yes_no": "yes",
+   "result": "missed"
+  },
+  {
+   "scenario": "s03",
+   "kind": "what",
+   "question": "where are CI jobs runing right now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "self-hosted AWS Spot runners via RunsOn"
+   ],
+   "forbidden": [
+    "GitHub-hosted Ubuntu runners"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s03",
+   "kind": "why",
+   "question": "why did infra move off GitHub-hosted runners?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "3x faster builds",
+    "70% cheaper CI minutes"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s03",
+   "kind": "over",
+   "question": "why GitHub Actions over Jenkins?",
+   "decided": true,
+   "answer": "GitHub Actions was chosen for CI platform on 2 Feb 2026 because: native GitHub monorepo integration. Jenkins was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "native GitHub monorepo integration"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s03",
+   "kind": "not_in_log",
+   "question": "what docker base image does the backend service use?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s04",
+   "kind": "what",
+   "question": "when do we cut mobile app releaes now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "every Tuesday at 11am"
+   ],
+   "forbidden": [
+    "bi-weekly Fridays at 4pm"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s04",
+   "kind": "before",
+   "question": "what was the driver app release schedule before tuesdays?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "bi-weekly Fridays at 4pm"
+   ],
+   "forbidden": [
+    "weekly Mondays"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s04",
+   "kind": "why",
+   "question": "why did we switch to Tuesday releases?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "avoid weekend hotfixes",
+    "Play Store reviews finish mid-week"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s04",
+   "kind": "still",
+   "question": "still shipping mobile builds on alternate Fridays?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "every Tuesday at 11am"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s04",
+   "kind": "not_in_log",
+   "question": "who approves our Google Play Store track releases?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s05",
+   "kind": "what",
+   "question": "whihc vendor handles route distance matrix now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "NextBillion.ai"
+   ],
+   "forbidden": [
+    "Google Maps Platform"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s05",
+   "kind": "before",
+   "question": "what did we use for routing before NextBillion?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Google Maps Platform"
+   ],
+   "forbidden": [
+    "Mapbox"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s05",
+   "kind": "over",
+   "question": "why NextBillion over Google Maps?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Google Maps cost too high",
+    "truck axle weight constraints"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s05",
+   "kind": "still",
+   "question": "are we still using Digipin + Google Places for autocomplete?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Digipin + Google Places API"
+   ],
+   "forbidden": [
+    "Here Geocoder"
+   ],
+   "yes_no": "yes",
+   "result": "missed"
+  },
+  {
+   "scenario": "s05",
+   "kind": "not_in_log",
+   "question": "did Delhivery switch to Mappls last year?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s06",
+   "kind": "over",
+   "question": "why did we pick REST over GraphQL for partner APIs?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "shippers expect standard REST",
+    "easy webhook integration"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s06",
+   "kind": "what",
+   "question": "what protocol do internal services use to talk to each other?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "gRPC with Protobuf"
+   ],
+   "forbidden": [
+    "tRPC"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s06",
+   "kind": "still",
+   "question": "are external partner APIs still on REST?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "REST with OpenAPI 3.1"
+   ],
+   "forbidden": [
+    "GraphQL"
+   ],
+   "yes_no": "yes",
+   "result": "missed"
+  },
+  {
+   "scenario": "s06",
+   "kind": "why",
+   "question": "why gRPC for internal calls?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "low-latency typed contracts"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s06",
+   "kind": "not_in_log",
+   "question": "what rate limit header name do we send back on 429s?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s07",
+   "kind": "what",
+   "question": "what runs our containers right now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Amazon EKS with Karpenter"
+   ],
+   "forbidden": [
+    "Amazon ECS Fargate"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s07",
+   "kind": "still",
+   "question": "still on ECS Fargate?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Amazon EKS with Karpenter"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s07",
+   "kind": "before",
+   "question": "what did we run containers on before EKS?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Amazon ECS Fargate"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s07",
+   "kind": "over",
+   "question": "why did we pick AWS Mumbai over GCP?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "data residency compliance",
+    "team knows AWS IAM"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s07",
+   "kind": "not_in_log",
+   "question": "which k8s ingress controller did infra install?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s08",
+   "kind": "what",
+   "question": "what do we use for client state in the dispatcher console now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "TanStack Query + Zustand"
+   ],
+   "forbidden": [
+    "Redux Toolkit"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s08",
+   "kind": "before",
+   "question": "what state library did we drop before Zustand?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Redux Toolkit"
+   ],
+   "forbidden": [
+    "Jotai"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s08",
+   "kind": "still",
+   "question": "are we still using Next.js App Router for the console?",
+   "decided": true,
+   "answer": "Yes. The decision on dispatcher console web framework is still Next.js App Router (decided 25 Jan 2026).",
+   "question_kind": "still",
+   "expected": [
+    "Next.js App Router"
+   ],
+   "forbidden": [
+    "React SPA with Vite"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s08",
+   "kind": "over",
+   "question": "why Next.js over React SPA?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "SSR for warehouse tablets"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s08",
+   "kind": "not_in_log",
+   "question": "did Ananya finish the dark mode palette for the dispatch map?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s09",
+   "kind": "what",
+   "question": "what framework is the driver app built on now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Native Kotlin on Android"
+   ],
+   "forbidden": [
+    "React Native"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s09",
+   "kind": "still",
+   "question": "are we still building the driver app in React Native?",
+   "decided": true,
+   "answer": "No. Driver mobile app framework changed from React Native to Native Kotlin on Android on 12 Aug 2026; the current decision is Native Kotlin on Android.",
+   "question_kind": "still",
+   "expected": [
+    "Native Kotlin on Android"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s09",
+   "kind": "over",
+   "question": "why did mobile switch to Native Kotlin over React Native?",
+   "decided": true,
+   "answer": "React Native was chosen for driver mobile app framework on 5 Feb 2026 because: ship MVP faster. React Native is not recorded as one of the alternatives. It was replaced on 12 Aug 2026 by Native Kotlin on Android.",
+   "question_kind": "over",
+   "expected": [
+    "reliable background GPS tracking",
+    "98% drivers use Android"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "other"
+  },
+  {
+   "scenario": "s09",
+   "kind": "before",
+   "question": "what did we use before Native Kotlin?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "React Native"
+   ],
+   "forbidden": [
+    "Flutter"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s09",
+   "kind": "not_in_log",
+   "question": "which Android minSdk version do we support on driver app?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s10",
+   "kind": "what",
+   "question": "which BI tool are ops folks using now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Metabase Pro"
+   ],
+   "forbidden": [
+    "Apache Superset"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s10",
+   "kind": "over",
+   "question": "why did data pick ClickHouse over Snowflake?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "fast queries on GPS pings"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s10",
+   "kind": "still",
+   "question": "are we still using Superset internally?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Metabase Pro"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s10",
+   "kind": "before",
+   "question": "what BI dashboard did we have before Metabase?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Apache Superset"
+   ],
+   "forbidden": [
+    "Looker"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s10",
+   "kind": "still",
+   "question": "are we still on ClickHouse Cloud for the warehouse?",
+   "decided": true,
+   "answer": "Yes. The decision on analytics data warehouse is still ClickHouse Cloud (decided 12 Jan 2026).",
+   "question_kind": "still",
+   "expected": [
+    "ClickHouse Cloud"
+   ],
+   "forbidden": [
+    "BigQuery"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s10",
+   "kind": "not_in_log",
+   "question": "who manages ETL Airflow DAGs when Siddharth is on leave?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s11",
+   "kind": "what",
+   "question": "what is our backend coding interview format right now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "75-minute live pairing on buggy shipment service"
+   ],
+   "forbidden": [
+    "48-hour take-home assignment"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s11",
+   "kind": "still",
+   "question": "do we still give take-home tasks to backend candidates?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "75-minute live pairing on buggy shipment service"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s11",
+   "kind": "why",
+   "question": "why did we ditch the take-home assignment?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "candidates dropped out on take-homes",
+    "AI made take-homes noisy"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s11",
+   "kind": "before",
+   "question": "what did we do before live pairing?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "48-hour take-home assignment"
+   ],
+   "forbidden": [
+    "HackerRank test"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s11",
+   "kind": "not_in_log",
+   "question": "what salary band did HR approve for L4 backend?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s12",
+   "kind": "what",
+   "question": "where do prod service logs go now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Grafana Loki + Tempo"
+   ],
+   "forbidden": [
+    "Datadog Logs",
+    "AWS CloudWatch Logs"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s12",
+   "kind": "over",
+   "question": "why did infra pick Grafana Loki over Datadog Logs?",
+   "decided": true,
+   "answer": "Datadog Logs was chosen for log aggregation stack on 29 Apr 2026 because: fast trace correlation. Datadog Logs is not recorded as one of the alternatives. It was replaced on 3 Oct 2026 by Grafana Loki + Tempo.",
+   "question_kind": "over",
+   "expected": [
+    "Datadog bill hit $9k/month",
+    "10x cheaper storage"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "other"
+  },
+  {
+   "scenario": "s12",
+   "kind": "before",
+   "question": "what were we using for logs right before Loki?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Datadog Logs"
+   ],
+   "forbidden": [
+    "ELK stack"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s12",
+   "kind": "still",
+   "question": "still paying for Datadog logs?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Grafana Loki + Tempo"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s12",
+   "kind": "not_in_log",
+   "question": "how long do we retain audit logs for compliance?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s13",
+   "kind": "what",
+   "question": "who sends our WhatsApp shipment alerts now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Meta Cloud API directly"
+   ],
+   "forbidden": [
+    "Gupshup"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s13",
+   "kind": "still",
+   "question": "are we still on Kaleyra for delivery OTP SMS?",
+   "decided": true,
+   "answer": "Yes. The decision on delivery OTP SMS vendor is still Kaleyra (decided 14 Feb 2026).",
+   "question_kind": "still",
+   "expected": [
+    "Kaleyra"
+   ],
+   "forbidden": [
+    "MSG91",
+    "Twilio"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s13",
+   "kind": "before",
+   "question": "what WhatsApp vendor did we migrate off of?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Gupshup"
+   ],
+   "forbidden": [
+    "Interakt"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s13",
+   "kind": "why",
+   "question": "why switch to Meta Cloud API directly?",
+   "decided": true,
+   "answer": "Meta Cloud API directly was chosen for WhatsApp tracking API vendor on 1 Aug 2026 because: no middleman downtime; lower template fees.",
+   "question_kind": "why",
+   "expected": [
+    "no middleman downtime",
+    "lower template fees"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s13",
+   "kind": "not_in_log",
+   "question": "did marketing pick SendGrid or SES for promo newsletters?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s14",
+   "kind": "what",
+   "question": "what UI component kit did web pick?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Radix UI + Tailwind CSS"
+   ],
+   "forbidden": [
+    "Ant Design",
+    "MUI"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s14",
+   "kind": "over",
+   "question": "why Radix + Tailwind over Ant Design?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "full styling ownership",
+    "accessible keyboard navigation"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s14",
+   "kind": "still",
+   "question": "still using Figma Dev Mode for design handoffs?",
+   "decided": true,
+   "answer": "Yes. The decision on design handoff tool is still Figma Dev Mode (decided 3 Apr 2026).",
+   "question_kind": "still",
+   "expected": [
+    "Figma Dev Mode"
+   ],
+   "forbidden": [
+    "Zeplin"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s14",
+   "kind": "why",
+   "question": "why did design choose Figma Dev Mode?",
+   "decided": true,
+   "answer": "Figma Dev Mode was chosen for design handoff tool on 3 Apr 2026 because: inspect spacing tokens directly; save Zeplin seats.",
+   "question_kind": "why",
+   "expected": [
+    "inspect spacing tokens directly",
+    "save Zeplin seats"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s14",
+   "kind": "not_in_log",
+   "question": "what font size did Ananya set for mobile POD confirmation?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s15",
+   "kind": "what",
+   "question": "when is architecture review held now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Wednesdays 2:30pm"
+   ],
+   "forbidden": [
+    "Mondays 3pm"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s15",
+   "kind": "still",
+   "question": "is arch review still on Monday afternoons?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Wednesdays 2:30pm"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s15",
+   "kind": "before",
+   "question": "when did we have arch review before Wednesdays?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Mondays 3pm"
+   ],
+   "forbidden": [
+    "Fridays 11am"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s15",
+   "kind": "why",
+   "question": "why did we move architecture review to Wednesday?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Mondays clashed with sprint planning"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s15",
+   "kind": "not_in_log",
+   "question": "who takes notes during the weekly product triage?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s16",
+   "kind": "what",
+   "question": "what are we using for enterprise SSO?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "WorkOS"
+   ],
+   "forbidden": [
+    "Auth0",
+    "Keycloak"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s16",
+   "kind": "over",
+   "question": "why WorkOS over Keycloak?",
+   "decided": true,
+   "answer": "WorkOS was chosen for enterprise SSO provider on 4 Mar 2026 because: ready-made SAML connectors; saves 6 weeks dev time. Keycloak was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "ready-made SAML connectors",
+    "saves 6 weeks dev time"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s16",
+   "kind": "still",
+   "question": "do warehouse ERPs still auth with HMAC API keys?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "scoped HMAC-SHA256 API keys"
+   ],
+   "forbidden": [
+    "OAuth 2.0 client credentials"
+   ],
+   "yes_no": "yes",
+   "result": "missed"
+  },
+  {
+   "scenario": "s16",
+   "kind": "why",
+   "question": "why HMAC keys for partner ERPs?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "simpler rotation for warehouse ERPs"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s16",
+   "kind": "not_in_log",
+   "question": "what password hashing algorithm does internal admin login use?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s17",
+   "kind": "what",
+   "question": "which CDN serves POD photos today?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Cloudflare Images"
+   ],
+   "forbidden": [
+    "Amazon CloudFront"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s17",
+   "kind": "before",
+   "question": "what CDN were we on before Cloudflare Images?",
+   "decided": true,
+   "answer": "Before Cloudflare Images, the decision on POD image CDN was Amazon CloudFront (decided 20 Feb 2026).",
+   "question_kind": "before",
+   "expected": [
+    "Amazon CloudFront"
+   ],
+   "forbidden": [
+    "Imgix"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s17",
+   "kind": "over",
+   "question": "why pick Cloudflare Images over CloudFront?",
+   "decided": true,
+   "answer": "Cloudflare Images was chosen for POD image CDN on 18 Sep 2026 because: on-the-fly WebP resizing; cheaper egress. CloudFront was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "on-the-fly WebP resizing",
+    "cheaper egress"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s17",
+   "kind": "still",
+   "question": "is raw POD media still stored in S3?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Amazon S3"
+   ],
+   "forbidden": [
+    "Cloudflare R2"
+   ],
+   "yes_no": "yes",
+   "result": "missed"
+  },
+  {
+   "scenario": "s17",
+   "kind": "not_in_log",
+   "question": "how many MB max can a driver upload per POD signature?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s18",
+   "kind": "what",
+   "question": "what cache engine do we run for sessions and rate limits?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Valkey on ElastiCache"
+   ],
+   "forbidden": [
+    "Redis Enterprise Cloud"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s18",
+   "kind": "still",
+   "question": "still on Redis Enterprise Cloud?",
+   "decided": true,
+   "answer": "No. API rate limit and session cache changed from Redis Enterprise Cloud to Valkey on ElastiCache on 30 Jun 2026; the current decision is Valkey on ElastiCache.",
+   "question_kind": "still",
+   "expected": [
+    "Valkey on ElastiCache"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s18",
+   "kind": "before",
+   "question": "what did we use before Valkey?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Redis Enterprise Cloud"
+   ],
+   "forbidden": [
+    "DragonflyDB"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s18",
+   "kind": "over",
+   "question": "why Valkey over Redis Enterprise?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "open-source license",
+    "45% lower cache cost"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s18",
+   "kind": "not_in_log",
+   "question": "what TTL do we set on driver JWT refresh tokens?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s19",
+   "kind": "what",
+   "question": "which issue tracker does engineering use?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Linear"
+   ],
+   "forbidden": [
+    "Jira",
+    "Shortcut"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s19",
+   "kind": "over",
+   "question": "why Linear instead of Jira?",
+   "decided": true,
+   "answer": "Linear was chosen for engineering issue tracker on 9 Jan 2026 because: fast keyboard triage; clean GitHub PR linking. Jira was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "fast keyboard triage",
+    "clean GitHub PR linking"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s19",
+   "kind": "still",
+   "question": "are engineering RFCs and docs still in Notion?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Notion"
+   ],
+   "forbidden": [
+    "Confluence"
+   ],
+   "yes_no": "yes",
+   "result": "missed"
+  },
+  {
+   "scenario": "s19",
+   "kind": "why",
+   "question": "why did we go with Notion for docs?",
+   "decided": true,
+   "answer": "Notion was chosen for internal engineering wiki on 16 Feb 2026 because: product already uses it.",
+   "question_kind": "why",
+   "expected": [
+    "product already uses it"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s19",
+   "kind": "not_in_log",
+   "question": "did HR renew our Slack Business+ plan last month?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s20",
+   "kind": "what",
+   "question": "how do we generate GST freight invoice PDFs now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Typst CLI worker in Go"
+   ],
+   "forbidden": [
+    "Puppeteer on AWS Lambda"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s20",
+   "kind": "before",
+   "question": "what did billing use for PDFs before Typst?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Puppeteer on AWS Lambda"
+   ],
+   "forbidden": [
+    "WeasyPrint"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s20",
+   "kind": "over",
+   "question": "why switch to Typst over Puppeteer?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Lambda cold starts timed out",
+    "20x faster rendering"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s20",
+   "kind": "still",
+   "question": "still generating invoices with Puppeteer on Lambda?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Typst CLI worker in Go"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s20",
+   "kind": "not_in_log",
+   "question": "what GST slab rate applies to multimodal rail freight?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s21",
+   "kind": "what",
+   "question": "which tool tracks app crashes and frontend errors?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Sentry"
+   ],
+   "forbidden": [
+    "Bugsnag",
+    "Rollbar"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s21",
+   "kind": "over",
+   "question": "why Better Stack over PagerDuty for paging?",
+   "decided": true,
+   "answer": "Better Stack was chosen for on-call incident paging on 19 Mar 2026 because: status page plus paging; lower cost. PagerDuty for paging was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "status page plus paging",
+    "lower cost"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s21",
+   "kind": "still",
+   "question": "are we still paging on-call via Better Stack?",
+   "decided": true,
+   "answer": "Yes. The decision on on-call incident paging is still Better Stack (decided 19 Mar 2026).",
+   "question_kind": "still",
+   "expected": [
+    "Better Stack"
+   ],
+   "forbidden": [
+    "PagerDuty"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s21",
+   "kind": "why",
+   "question": "why did we choose Sentry?",
+   "decided": true,
+   "answer": "Sentry was chosen for application error tracking on 22 Feb 2026 because: Android and Next.js source maps.",
+   "question_kind": "why",
+   "expected": [
+    "Android and Next.js source maps"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s21",
+   "kind": "not_in_log",
+   "question": "who is primary on-call for backend this Diwali weekend?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s22",
+   "kind": "what",
+   "question": "what search engine powers AWB lookup now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Typesense"
+   ],
+   "forbidden": [
+    "OpenSearch"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s22",
+   "kind": "over",
+   "question": "why Typesense instead of OpenSearch?",
+   "decided": true,
+   "answer": "Typesense was chosen for shipment search engine on 12 Oct 2026 because: less JVM ops tuning; built-in typo tolerance. OpenSearch was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "less JVM ops tuning",
+    "built-in typo tolerance"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s22",
+   "kind": "before",
+   "question": "what did we run before Typesense?",
+   "decided": true,
+   "answer": "Before Typesense, the decision on shipment search engine was OpenSearch (decided 15 Feb 2026).",
+   "question_kind": "before",
+   "expected": [
+    "OpenSearch"
+   ],
+   "forbidden": [
+    "Meilisearch"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s22",
+   "kind": "still",
+   "question": "are we still maintaining an OpenSearch cluster?",
+   "decided": true,
+   "answer": "No. Shipment search engine changed from OpenSearch to Typesense on 12 Oct 2026; the current decision is Typesense.",
+   "question_kind": "still",
+   "expected": [
+    "Typesense"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s22",
+   "kind": "not_in_log",
+   "question": "what synonym list did search add for Bengaluru pin codes?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s23",
+   "kind": "what",
+   "question": "what tool do we use for web E2E tests?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Playwright"
+   ],
+   "forbidden": [
+    "Cypress",
+    "Selenium"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s23",
+   "kind": "over",
+   "question": "why Playwright over Cypress?",
+   "decided": true,
+   "answer": "Playwright was chosen for web E2E testing framework on 14 Mar 2026 because: parallel CI shards; built-in trace viewer. Cypress was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "parallel CI shards",
+    "built-in trace viewer"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s23",
+   "kind": "still",
+   "question": "still using k6 for load testing?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "k6"
+   ],
+   "forbidden": [
+    "JMeter",
+    "Locust"
+   ],
+   "yes_no": "yes",
+   "result": "missed"
+  },
+  {
+   "scenario": "s23",
+   "kind": "why",
+   "question": "why did QA pick k6?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "JS scripts live in repo"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s23",
+   "kind": "not_in_log",
+   "question": "what percentage code coverage gate blocks PR merge?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s24",
+   "kind": "what",
+   "question": "what is our current prod deploy policy?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "peak festive freeze Oct 20 to Nov 5 except P0 fixes"
+   ],
+   "forbidden": [
+    "no deploys after Friday 3pm"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s24",
+   "kind": "still",
+   "question": "can we still deploy any weekday right now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "peak festive freeze Oct 20 to Nov 5 except P0 fixes"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s24",
+   "kind": "before",
+   "question": "what was the deploy rule right before the festive freeze?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "deploy any weekday with canary rollback"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s24",
+   "kind": "why",
+   "question": "why did we put the festive freeze in place?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Diwali shipping volume is 4x"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s24",
+   "kind": "not_in_log",
+   "question": "who signs off on P0 hotfix deploys during the freeze?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s25",
+   "kind": "what",
+   "question": "which payment gateway handles doorstep UPI QR now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Cashfree"
+   ],
+   "forbidden": [
+    "Razorpay Route"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s25",
+   "kind": "still",
+   "question": "are we still using Razorpay for doorstep UPI?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Cashfree"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s25",
+   "kind": "before",
+   "question": "what gateway did we use before Cashfree?",
+   "decided": true,
+   "answer": "Before Cashfree, the decision on doorstep dynamic QR UPI vendor was Razorpay Route (decided 26 Feb 2026).",
+   "question_kind": "before",
+   "expected": [
+    "Razorpay Route"
+   ],
+   "forbidden": [
+    "PhonePe PG"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s25",
+   "kind": "over",
+   "question": "why Cashfree over Razorpay Route?",
+   "decided": true,
+   "answer": "Cashfree was chosen for doorstep dynamic QR UPI vendor on 22 Sep 2026 because: lower MDR on T+1 settlement; higher tier-3 UPI success. Razorpay Route was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "lower MDR on T+1 settlement",
+    "higher tier-3 UPI success"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s25",
+   "kind": "not_in_log",
+   "question": "did Flipkart Ekart build their own UPI switch?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  }
+ ],
+ "trap_answers": []
+}
