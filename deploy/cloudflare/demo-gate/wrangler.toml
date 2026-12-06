@@ -9,3 +9,6 @@ routes = [{ pattern = "demo-api.recallic.com", custom_domain = true }]
 
 [vars]
 DEMO_ORIGIN = "https://recallicc--recallic-demo-demo-web.us-east.modal.run"
+# Spaces early-access emails (src/index.js spacesAccess): sent through Brevo; MAIL_FROM must be verified in Brevo.
+MAIL_FROM = "hello@recallic.com"
+MAIL_TO = "hello@recallic.com"

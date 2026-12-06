@@ -6,6 +6,7 @@
  *   POST /store    { content }           (token)      at most 5 messages per visitor per day
  *   POST /recall   { query }             (token)
  *   POST /waitlist { turnstile, plan, email, team_size, pay_monthly, use_case }   Pro / Cloud waitlist (no token)
+ *   POST /spaces-access { turnstile, name, email, company, team_size, agents, message }   Spaces early access (no token)
  *
  * Every limit lives in Upstash Redis, so it survives the demo server sleeping or being redeployed:
  *   messages:  5 per session and 5 per IP per day          requests: 20 per IP per minute
@@ -13,10 +14,11 @@
  * Requests reach the demo server (Modal) only from here, with a secret it checks (GATE_SECRET) and the
  * visitor's real IP; the demo server refuses everything else.
  *
- * Secrets (wrangler secret put): TURNSTILE_SECRET, UPSTASH_URL, UPSTASH_TOKEN, GATE_SECRET, SESSION_SECRET.
+ * Secrets (wrangler secret put): TURNSTILE_SECRET, UPSTASH_URL, UPSTASH_TOKEN, GATE_SECRET, SESSION_SECRET,
+ * BREVO_API_KEY (Spaces early-access emails; MAIL_FROM must be a sender verified in Brevo).
  */
 
-const ORIGINS = ["https://www.recallic.com", "https://recallic.com"];
+const ORIGINS = ["https://www.recallic.com", "https://recallic.com", "https://spaces.recallic.com"];
 const MESSAGES_PER_DAY = 5;
 const REQUESTS_PER_MINUTE = 20;
 const SESSIONS_PER_IP_PER_DAY = 20;
@@ -26,6 +28,9 @@ const WAITLIST_PER_IP_PER_DAY = 10;
 const PLANS = ["pro", "cloud"];
 const TEAM_SIZES = ["just me", "2-10", "11-50", "51-500", "500+"];
 const PAY_OPTIONS = ["nothing", "under $20", "$20-100", "$100-500", "$500+", "not sure"];
+const ACCESS_PER_IP_PER_DAY = 5;
+const SPACES_TEAM = ["1-10", "11-50", "51-200", "200+"];
+const SPACES_AGENTS = ["none yet", "1-5", "6-20", "20+"];
 
 const enc = new TextEncoder();
 
@@ -137,6 +142,52 @@ async function waitlist(request, env, ip, origin) {
     return reply(200, { ok: true, updated: Boolean(old) }, origin);
 }
 
+/** One line of user text: no control characters, trimmed, at most n characters. */
+const line = (v, n) => (typeof v === "string" ? v.replace(/[\u0000-\u001f\u007f]+/g, " ").trim().slice(0, n) : "");
+
+/**
+ * Recallic Spaces early access (the Spaces site's form). Each request is kept in the Redis hash "spaces_access"
+ * (field: email; value JSON with the answers, country from Cloudflare, first and last time; no IP), then emailed to
+ * MAIL_TO through Brevo with the visitor as reply-to, so answering the email answers them. The entry is saved first,
+ * so a failed email loses nothing; "emailed" records whether the email went.
+ */
+async function spacesAccess(request, env, ip, origin) {
+    const b = await request.json().catch(() => ({}));
+    if (!b.turnstile || typeof b.turnstile !== "string") return reply(400, { detail: "Missing the human check." }, origin);
+    const email = line(b.email, 254).toLowerCase();
+    if (!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/.test(email)) return reply(422, { detail: "Please enter a valid email address." }, origin);
+    const name = line(b.name, 120);
+    if (!name) return reply(422, { detail: "Please tell us your name." }, origin);
+    const company = line(b.company, 160);
+    const team = SPACES_TEAM.includes(b.team_size) ? b.team_size : null;
+    const agents = SPACES_AGENTS.includes(b.agents) ? b.agents : null;
+    const message = typeof b.message === "string" ? b.message.replace(/\r/g, "").trim().slice(0, 1500) : "";
+    if (!(await human(env, b.turnstile, ip))) return reply(403, { detail: "The human check did not pass. Please reload the page." }, origin);
+    const day = new Date().toISOString().slice(0, 10);
+    const [n] = await redis(env, [["INCR", `rl:sa:${ip}:${day}`], ["EXPIRE", `rl:sa:${ip}:${day}`, "172800"]]);
+    if (n > ACCESS_PER_IP_PER_DAY) return reply(429, { detail: "Too many requests from you today; please try again tomorrow." }, origin);
+
+    const now = new Date().toISOString(), country = request.headers.get("CF-IPCountry") || null;
+    const [old] = await redis(env, [["HGET", "spaces_access", email]]);
+    let first = now;
+    try { first = old ? JSON.parse(old).first || now : now; } catch { /* keep now */ }
+    const entry = { name, email, company, team_size: team, agents, message, country, first, last: now, emailed: false };
+    await redis(env, [["HSET", "spaces_access", email, JSON.stringify(entry)]]);
+
+    const text = [`Name: ${name}`, `Email: ${email}`, `Company: ${company || "-"}`, `Team size: ${team || "-"}`,
+        `AI agents: ${agents || "-"}`, `Country: ${country || "-"}`, "", "What their people and agents work on:", message || "-",
+        "", old ? "(They had asked before; this updates their answers.)" : "", "Reply to this email to answer them."].join("\n");
+    try {
+        const r = await fetch("https://api.brevo.com/v3/smtp/email", {
+            method: "POST", headers: { "api-key": env.BREVO_API_KEY, "Content-Type": "application/json", Accept: "application/json" },
+            body: JSON.stringify({
+                sender: { name: "Recallic Spaces site", email: env.MAIL_FROM }, to: [{ email: env.MAIL_TO }],
+                replyTo: { email, name }, subject: `Spaces early access: ${company || name}`.slice(0, 150), textContent: text }) });
+        if (r.ok) { entry.emailed = true; await redis(env, [["HSET", "spaces_access", email, JSON.stringify(entry)]]); }
+    } catch { /* kept in Redis; emailed stays false */ }
+    return reply(200, { ok: true, updated: Boolean(old) }, origin);
+}
+
 async function forward(env, path, init, ip) {
     const headers = { "Content-Type": "application/json", "X-Demo-Gate": env.GATE_SECRET, "X-Demo-Client": ip };
     const r = await fetch(`${env.DEMO_ORIGIN}${path}`, { ...init, headers });
@@ -150,6 +201,7 @@ export default {
         const ip = request.headers.get("CF-Connecting-IP") || "unknown";
         try {
             if (url.pathname === "/waitlist" && request.method === "POST") return await waitlist(request, env, ip, origin);
+            if (url.pathname === "/spaces-access" && request.method === "POST") return await spacesAccess(request, env, ip, origin);
             if (url.pathname === "/session" && request.method === "POST") {
                 const { turnstile } = await request.json().catch(() => ({}));
                 if (!turnstile || typeof turnstile !== "string") return reply(400, { detail: "Missing the human check." }, origin);
