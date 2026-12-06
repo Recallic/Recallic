@@ -176,7 +176,7 @@ async function spacesAccess(request, env, ip, origin) {
 
     const text = [`Name: ${name}`, `Email: ${email}`, `Company: ${company || "-"}`, `Team size: ${team || "-"}`,
         `AI agents: ${agents || "-"}`, `Country: ${country || "-"}`, "", "What their people and agents work on:", message || "-",
-        "", old ? "(They had asked before; this updates their answers.)" : "", "Reply to this email to answer them."].join("\n");
+        "", ...(old ? ["(They had asked before; this updates their answers.)"] : []), "Reply to this email to answer them."].join("\n");
     try {
         const r = await fetch("https://api.brevo.com/v3/smtp/email", {
             method: "POST", headers: { "api-key": env.BREVO_API_KEY, "Content-Type": "application/json", Accept: "application/json" },
