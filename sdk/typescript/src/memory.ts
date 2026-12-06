@@ -69,6 +69,50 @@ export interface Space {
     private: boolean;
 }
 
+export interface DecideOptions {
+    /** Why it was chosen: short phrases. */
+    reasons?: string[];
+    /** What else was considered. */
+    alternatives?: string[];
+    /** Links, tickets or docs the decision came from. */
+    sources?: string[];
+    agentId?: string;
+    memoryType?: MemoryType;
+    /** Only honoured for service/admin keys. */
+    userId?: string;
+    /** With a Recallic Spaces key (rs_...): the id of the space the decision belongs to. */
+    space?: string;
+    metadata?: Record<string, unknown>;
+    /** When it was decided (Unix seconds), for recording older decisions. Default: now. */
+    timestamp?: number;
+}
+
+export interface Decision {
+    memory_id: number;
+    subject: string;
+    choice: string;
+    reasons: string[];
+    alternatives: string[];
+    sources: string[];
+    /** The key that recorded it; with a Spaces key also its name and kind ("person" or "agent"). */
+    decided_by: { id: string; name?: string; kind?: string };
+    /** Unix seconds. */
+    decided_at: number;
+    /** The memory id of the decision that replaced it, or null when it is current. */
+    replaced_by: number | null;
+}
+
+export interface DecisionGroup {
+    subject: string;
+    current: Decision;
+    /** Oldest first; the last entry is `current`. */
+    history: Decision[];
+    /** Spaces keys: the space it belongs to. */
+    space?: string;
+    /** Other keys: the user it belongs to. */
+    user_id?: string;
+}
+
 const q = (params: Record<string, string | number | undefined>) => {
     const entries = Object.entries(params).filter(([, v]) => v !== undefined) as [string, string][];
     return entries.length ? `?${new URLSearchParams(entries.map(([k, v]) => [k, String(v)]))}` : "";
@@ -141,6 +185,48 @@ export class Memory {
             deep: opts.deep, keep_on_decline: opts.keepOnDecline, mode: opts.mode,
             spaces: opts.spaces ? (typeof opts.spaces === "string" ? [opts.spaces] : [...opts.spaces]) : undefined,
         });
+    }
+
+    /**
+     * Record a decision (needs a server with decision memory; an older one answers 404):
+     *
+     *     await mem.decide("orders database", "PostgreSQL", { reasons: ["we need transactions"], alternatives: ["MongoDB"] });
+     *
+     * A later decision on the same subject becomes the current one; the earlier one is kept as its history, not
+     * deleted. Who decided is the key that records it (never taken from the request). Returns
+     * { status, memory_id, subject, current (boolean), replaces (memory id or null), ... }.
+     */
+    decide(subject: string, choice: string, opts: DecideOptions = {}) {
+        return this.client.request("POST", "/memory/decision", {
+            subject, choice, reasons: opts.reasons ?? [], alternatives: opts.alternatives ?? [], sources: opts.sources ?? [],
+            agent_id: opts.agentId ?? "default_agent", memory_type: opts.memoryType ?? "private", user_id: opts.userId,
+            space: opts.space || undefined, metadata: opts.metadata, timestamp: opts.timestamp,
+        });
+    }
+
+    /**
+     * Recorded decisions with their history, latest first. Each group's `history` is oldest first and its last entry
+     * is `current`. `subject`: only that subject's decisions; `spaces`: with a Spaces key, only these space ids.
+     */
+    async decisions(opts: { subject?: string; agentId?: string; userId?: string; spaces?: string | string[] } = {}): Promise<DecisionGroup[]> {
+        const spaces = opts.spaces ? (typeof opts.spaces === "string" ? [opts.spaces] : [...opts.spaces]) : [];
+        const params = new URLSearchParams();
+        if (opts.subject) params.append("subject", opts.subject);
+        if (opts.userId) params.append("user_id", opts.userId);
+        if (!spaces.length) params.append("agent_id", opts.agentId ?? "default_agent");
+        for (const s of spaces) params.append("spaces", s);
+        const query = params.toString();
+        return (await this.client.request("GET", `/memory/decisions${query ? `?${query}` : ""}`)) ?? [];
+    }
+
+    /**
+     * Ask about a recorded decision ("why did we pick Postgres?", "are we still on Jenkins?", "what did we use before
+     * Linear?"). Same result as recall(); when a recorded decision answered, `intent` is "decision", `answer.text` is
+     * the answer (with who decided and when) and `decision` holds the decision and its history. With no matching
+     * decision it is an ordinary recall.
+     */
+    why(question: string, opts: Pick<RecallOptions, "agentId" | "userId" | "spaces" | "limit"> = {}) {
+        return this.recall(question, { limit: 5, ...opts });
     }
 
     /**

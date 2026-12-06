@@ -58,7 +58,18 @@ print(res["answer"], res["source"])             # "llm", "recallic" or "none"
 On questions about facts that change over time (a held-out test of 71 questions, gpt-4o-mini), `answer()` got 61 right
 and 2 wrong; Mem0 with the same model 51 / 0, Zep's Graphiti 50 / 3.
 
+Decisions (needs a server with decision memory): record what was chosen, why and over what; a later decision on the
+same subject replaces it and the old one stays as history. Who decided is the key that recorded it.
+
+```python
+mem.decide("orders database", "PostgreSQL", reasons=["we need transactions"], alternatives=["MongoDB"])
+out = mem.why("Why did we pick Postgres?")      # out["answer"]["text"], out["decision"] (current + history)
+mem.decisions(subject="orders database")        # every decision, with its history
+```
+
 ## Changes
+
+* **Unreleased**: `decide()`, `decisions()` and `why()`; the MCP server has `record_decision` and `why` tools.
 
 * **0.3.5**: `context()` and `answer()` (above); the MCP `recall_memory` tool also shows dated memories when Recallic
   is unsure, marked as such; `pip install "recallic[local]"` adds `LocalMemory` (Recallic in your own process, no server).
@@ -86,5 +97,8 @@ and 2 wrong; Mem0 with the same model 51 / 0, Zep's Graphiti 50 / 3.
 Environment: `RECALLIC_API_KEY` (required), `RECALLIC_URL` (default `http://localhost:8000`),
 `RECALLIC_AGENT_ID` (default `mcp`), `RECALLIC_USER_ID` (with a `service` key: the end user this server acts for;
 default: the key's own user). `uvx recallic` starts the same server.
+
+Tools: `recall_memory`, `store_memory`, `record_decision`, `why`, `confirm_answer`, `relevant_memories`,
+`update_memory`, `forget_memory`, `export_memories` (`record_decision` and `why` need a server with decision memory).
 
 License: Apache-2.0.

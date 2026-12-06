@@ -47,7 +47,9 @@ INSTRUCTIONS = (
     "Recallic is the user's long-term memory. Call recall_memory before answering questions that may "
     "depend on what the user told you earlier. Each memory is dated; a fact stays true until a later memory changes "
     "it. If the status is ABSTAINED, Recallic is not sure the memories shown answer the question: use them only if one "
-    "clearly does, otherwise say you don't know; with NO_MATCH, say you don't know rather than guessing. Call store_memory when the user shares a durable fact, preference or decision. "
+    "clearly does, otherwise say you don't know; with NO_MATCH, say you don't know rather than guessing. Call store_memory when the user shares a durable fact or preference. "
+    "When the user or the team settles a decision (what was chosen, about what, and why), call record_decision; to "
+    "answer why something was chosen, whether it still holds or what came before it, call why. "
     "When a recalled memory was what answered the user, call confirm_answer. When the user corrects something "
     "you recalled, call update_memory on that memory instead of storing a second, contradicting one."
 )
@@ -88,6 +90,43 @@ TOOLS = [
                    "description": "Recallic Spaces only: the space to save it in (name or id). Default: the space "
                                   "this server is set up for."}},
          "required": ["content"]}},
+    {"name": "record_decision",
+     "description": "Record a decision that has been made and is settled: what was chosen (choice) about what "
+                    "(subject), why, and what else was considered. Only record a decision the user or the team has "
+                    "actually made, not a proposal, an opinion or an option still being weighed. A later decision on "
+                    "the same subject replaces it as the current one; the earlier one is kept as history. The record "
+                    "says it was decided through this key (you), so answers always show who recorded it. Makes no "
+                    "LLM call. Returns the memory_id and whether it replaced an earlier decision.",
+     "annotations": {"title": "Record decision", "readOnlyHint": False, "destructiveHint": False,
+                     "idempotentHint": False, "openWorldHint": False},
+     "inputSchema": {"type": "object", "properties": {
+         "subject": {"type": "string", "description": "What the decision is about, in a few words, the way the team "
+                                                     "names it, e.g. \"orders database\". Use the same words for a "
+                                                     "later decision on the same thing."},
+         "choice": {"type": "string", "description": "What was chosen, e.g. \"PostgreSQL\"."},
+         "reasons": {"type": "array", "items": {"type": "string"},
+                     "description": "Why it was chosen, short phrases in the user's words."},
+         "alternatives": {"type": "array", "items": {"type": "string"},
+                          "description": "Options that were considered and not chosen."},
+         "sources": {"type": "array", "items": {"type": "string"},
+                     "description": "Where it was decided: a link, ticket, doc or meeting."},
+         "space": {"type": "string",
+                   "description": "Recallic Spaces only: the space the decision belongs to (name or id). Default: the "
+                                  "space this server is set up for."}},
+         "required": ["subject", "choice"]}},
+    {"name": "why",
+     "description": "Answer a question about a recorded decision: why something was chosen, what was chosen for a "
+                    "subject, whether a decision still holds, what was used before, or what it was chosen over. "
+                    "Read-only. When a recorded decision matches, returns the answer with who recorded it and when, "
+                    "the reasons, alternatives and sources, and the subject's history (replaced decisions included); "
+                    "otherwise it falls back to an ordinary memory recall, with the same statuses as recall_memory.",
+     "annotations": {"title": "Why", "readOnlyHint": True, "openWorldHint": False},
+     "inputSchema": {"type": "object", "properties": {
+         "question": {"type": "string", "description": "The question, e.g. \"Why did we pick Postgres for orders?\"."},
+         "spaces": {"type": "array", "items": {"type": "string"},
+                    "description": "Recallic Spaces only: search just these spaces (names or ids). Default: every "
+                                   "space you can read."}},
+         "required": ["question"]}},
     {"name": "confirm_answer",
      "description": "Report which memories from a recall_memory result actually answered the user, after you used "
                     "them in your reply. Call it at most once per recall, only with memory ids from that recall; skip "
@@ -202,6 +241,9 @@ class RecallicMCP:
             extra["spaces"] = [self._resolve(x) for x in ([spaces] if isinstance(spaces, str) else spaces)]
         out = self.memory.recall(query, limit=int(limit), agent_id=self.agent_id, keep_on_decline=True,
                                  **({} if spaces else self._u), **extra)
+        return self._format(out)
+
+    def _format(self, out):
         zone = out.get("timezone")
         lines = [f"status: {out.get('status')}", f"reason: {(out.get('receipt') or {}).get('reason', '')}",
                  f"recall_id: {out.get('recall_id')}"]
@@ -228,6 +270,51 @@ class RecallicMCP:
         out = self.memory.store(content, agent_id=self.agent_id, memory_type=memory_type, **self._u)
         return f"{out.get('status')}: memory {out.get('memory_id')}"
 
+    def _record_decision(self, subject, choice, reasons=None, alternatives=None, sources=None, space=None):
+        fields = {"reasons": reasons or [], "alternatives": alternatives or [], "sources": sources or []}
+        target = space or self.default_space
+        if target:
+            sid = self._resolve(target, write=True)
+            out = self.memory.decide(subject, choice, agent_id=self.agent_id, memory_type="shared", space=sid, **fields)
+            where = f" in {self._space_name(sid) or sid}"
+        else:
+            out = self.memory.decide(subject, choice, agent_id=self.agent_id, memory_type="shared", **self._u, **fields)
+            where = ""
+        text = f"{out.get('status')}: decision on {out.get('subject')} = {choice} (memory {out.get('memory_id')}){where}"
+        if out.get("replaces"):
+            text += f"; it replaces the earlier decision (memory {out['replaces']}), which is kept as history"
+        if out.get("current") is False:
+            text += "; a later decision on this subject is still the current one"
+        return text
+
+    def _why(self, question, spaces=None):
+        extra = {}
+        if spaces:
+            extra["spaces"] = [self._resolve(x) for x in ([spaces] if isinstance(spaces, str) else spaces)]
+        out = self.memory.recall(question, limit=5, agent_id=self.agent_id, keep_on_decline=True,
+                                 **({} if spaces else self._u), **extra)
+        dec = out.get("decision")
+        if out.get("intent") != "decision" or not dec:
+            return "no recorded decision matches; ordinary recall:\n" + self._format(out)
+        zone = out.get("timezone")
+        where = self._space_name(dec.get("space")) if dec.get("space") else None
+        lines = [f"answer: {(out.get('answer') or {}).get('text', '')}",
+                 f"decision on {dec.get('subject')}{(' [' + where + ']') if where else ''}, history oldest first:"]
+        for d in dec.get("history") or []:
+            who = d.get("decided_by") or {}
+            who = who.get("name") or who.get("id") if isinstance(who, dict) else who
+            when = _when(d.get("decided_at"), zone)
+            state = "CURRENT" if d.get("replaced_by") is None else f"replaced by memory {d['replaced_by']}"
+            line = f"- [memory {d.get('memory_id')}] {d.get('choice')} ({state}; recorded by {who}"
+            line += f", {when})" if when else ")"
+            for label, key in (("why", "reasons"), ("considered instead", "alternatives"), ("sources", "sources")):
+                if d.get(key):
+                    line += f"; {label}: {'; '.join(d[key])}"
+            lines.append(line)
+        if dec.get("also_matched"):
+            lines.append("other matching decisions: " + ", ".join(dec["also_matched"]))
+        return "\n".join(lines)
+
     def _confirm(self, recall_id, memory_ids):
         out = self.memory.feedback(recall_id, [int(i) for i in memory_ids], **self._u)
         return f"confirmed ({out.get('labelled_candidates')} candidates labelled)"
@@ -249,7 +336,8 @@ class RecallicMCP:
 
     def call_tool(self, name, args):
         handlers = {"recall_memory": self._recall, "store_memory": self._store, "confirm_answer": self._confirm,
-                    "forget_memory": self._forget, "update_memory": self._update, "relevant_memories": self._relevant, "export_memories": self._export}
+                    "forget_memory": self._forget, "update_memory": self._update, "relevant_memories": self._relevant, "export_memories": self._export,
+                    "record_decision": self._record_decision, "why": self._why}
         if name not in handlers:
             raise KeyError(name)
         return handlers[name](**(args or {}))

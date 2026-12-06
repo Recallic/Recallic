@@ -54,7 +54,18 @@ console.log(res.answer, res.source);   // "llm" | "recallic" | "none"
 On questions about facts that change over time (a held-out test of 71 questions, gpt-4o-mini), `answer()` got 61 right
 and 2 wrong; Mem0 with the same model 51 / 0, Zep's Graphiti 50 / 3.
 
+Decisions (needs a server with decision memory): record what was chosen, why and over what; a later decision on the
+same subject replaces it and the old one stays as history. Who decided is the key that recorded it.
+
+```ts
+await mem.decide("orders database", "PostgreSQL", { reasons: ["we need transactions"], alternatives: ["MongoDB"] });
+const out = await mem.why("Why did we pick Postgres?");   // out.answer.text, out.decision (current + history)
+const all = await mem.decisions({ subject: "orders database" });
+```
+
 ## Changes
+
+* **Unreleased**: `decide()`, `decisions()` and `why()`, with the `Decision` and `DecisionGroup` types.
 
 * **0.3.3**: `context()` and `answer()` (above), plus `formatContext()` and `combine()` for your own prompts.
 * **0.3.0**: renamed from `recallix` to **`recallic`**: `npm install recallic`, `import { Memory } from "recallic"`.

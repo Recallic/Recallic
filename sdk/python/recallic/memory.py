@@ -108,6 +108,54 @@ class Memory:
             data["spaces"] = [spaces] if isinstance(spaces, str) else list(spaces)
         return self.client.request("POST", "/memory/recall", data=data)
 
+    def decide(self, subject: str, choice: str, reasons: Optional[List[str]] = None,
+               alternatives: Optional[List[str]] = None, sources: Optional[List[str]] = None,
+               agent_id: str = "default_agent", memory_type: str = "private", user_id: Optional[str] = None,
+               space: Optional[str] = None, metadata: Optional[Dict] = None,
+               timestamp: Optional[float] = None) -> Dict[str, Any]:
+        """
+        Records a decision (needs a server with decision memory; an older one answers 404):
+
+            mem.decide("orders database", "PostgreSQL", reasons=["we need transactions"], alternatives=["MongoDB"])
+
+        A later decision on the same subject becomes the current one; the earlier one is kept as its history, not
+        deleted. Who decided is the key that records it (never taken from the request). reasons, alternatives,
+        sources: short phrases (sources: a link, ticket or doc the decision came from).
+        space: with a Recallic Spaces key (rs_...), the id of the space it belongs to.
+        timestamp: when it was decided (Unix seconds), for recording older decisions. Default: now.
+        Returns {"status", "memory_id", "subject", "current" (bool), "replaces" (memory id or None), ...}.
+        """
+        data = {"subject": subject, "choice": choice, "reasons": list(reasons or []),
+                "alternatives": list(alternatives or []), "sources": list(sources or []), "agent_id": agent_id,
+                "memory_type": memory_type, "user_id": user_id, "metadata": metadata, "timestamp": timestamp}
+        if space:
+            data["space"] = space
+        return self.client.request("POST", "/memory/decision", data=data)
+
+    def decisions(self, subject: Optional[str] = None, agent_id: str = "default_agent",
+                  user_id: Optional[str] = None, spaces: Optional[Any] = None) -> List[Dict[str, Any]]:
+        """
+        Recorded decisions with their history, latest first: [{"subject", "current", "history", "space" or
+        "user_id"}]. Each decision: {"memory_id", "subject", "choice", "reasons", "alternatives", "sources",
+        "decided_by": {"id", "name"?, "kind"?}, "decided_at", "replaced_by"}; history is oldest first and its last
+        entry is `current`. subject: only that subject's decisions. spaces: with a Spaces key, only these space ids.
+        """
+        params: Dict[str, Any] = {"subject": subject, "user_id": user_id,
+                                  "agent_id": None if spaces else agent_id}
+        if spaces:
+            params["spaces"] = [spaces] if isinstance(spaces, str) else list(spaces)
+        return self.client.request("GET", "/memory/decisions", params=_params(**params)) or []
+
+    def why(self, question: str, agent_id: str = "default_agent", user_id: Optional[str] = None,
+            spaces: Optional[Any] = None, limit: int = 5) -> Dict[str, Any]:
+        """
+        Asks about a recorded decision ("why did we pick Postgres?", "are we still on Jenkins?", "what did we use
+        before Linear?"). Same result as recall(); when a recorded decision answered, out["intent"] is "decision",
+        out["answer"]["text"] is the answer (with who decided and when) and out["decision"] holds the decision and
+        its history. With no matching decision, it is an ordinary recall.
+        """
+        return self.recall(question, limit=limit, agent_id=agent_id, user_id=user_id, spaces=spaces)
+
     def spaces(self) -> List[Dict[str, Any]]:
         """
         The spaces a Recallic Spaces key (rs_...) can use: [{"id", "name", "level", "can_delete", "private"}], level
