@@ -205,13 +205,19 @@ def recall_memory(request: RecallRequest, auth=Depends(verify_api_key)):
                                             mode=request.mode, partitions=parts)
         for m in out.get("memories", []):
             m["space"] = m.get("user_id")
+        if out.get("decision"):
+            dec = out["decision"]
+            dec["space"] = dec.pop("partition")
+            _decided_by([dec], auth)
         return envelope(_provenance(out, auth))
     user_id = acting_user(auth, request.user_id)
     rate_limit_reads(user_id, deep=bool(request.deep))
-    return envelope(_provenance(get_memory_manager().retrieve(user_id, request.query, agent_id=request.agent_id,
-                                                              limit=request.limit, deep=request.deep,
-                                                              keep_on_decline=request.keep_on_decline,
-                                                              mode=request.mode), auth))
+    out = get_memory_manager().retrieve(user_id, request.query, agent_id=request.agent_id, limit=request.limit,
+                                        deep=request.deep, keep_on_decline=request.keep_on_decline, mode=request.mode)
+    if out.get("decision"):
+        out["decision"]["user_id"] = out["decision"].pop("partition")
+        _decided_by([out["decision"]], auth)
+    return envelope(_provenance(out, auth))
 
 
 @router.post("/proactive")

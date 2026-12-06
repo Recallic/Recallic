@@ -284,6 +284,10 @@ class MemoryManager:
     def retrieve(self, user_id, query, agent_id="default_agent", limit=5, return_candidates=False, deep=None,
                  keep_on_decline=None, mode=None, adaptive=None, partitions=None):
         """partitions: recall across these memory partitions together (Recallic Spaces); None = user_id alone."""
+        out = self._decision_answer(user_id, query, agent_id, partitions, limit)
+        if out is not None:
+            out["timezone"] = settings.tz_name()
+            return out
         out = self.recall_engine.multi_stage_recall(user_id, query, agent_id=agent_id, top_k=limit,
                                                     return_candidates=return_candidates, deep=deep,
                                                     keep_on_decline=keep_on_decline, mode=mode, adaptive=adaptive,
@@ -291,6 +295,68 @@ class MemoryManager:
         if isinstance(out, dict):
             out["timezone"] = settings.tz_name()  # the zone dates were read in; clients show memory dates in it
         return out
+
+    def _decision_answer(self, user_id, query, agent_id, partitions, limit):
+        """
+        A question about a recorded decision ("why did we pick X?", "are we still on Y?", "what did we use before
+        Z?") answered from the decision and its history (features/decisions.py), or None: not a decision question,
+        or no recorded decision names its subject or choice, and ordinary recall answers as before.
+        Setting: recall.decisions.enabled (default on).
+        """
+        if not (settings.get("recall.decisions", {}) or {}).get("enabled", True):
+            return None
+        kind = decisions.question_kind(query)
+        if kind is None:
+            return None
+        t0 = time.time()
+        parts = list(partitions) if partitions else [user_id]
+        groups = self.decisions(parts, agent_id=None if partitions else agent_id)
+        found = decisions.match(query, groups)
+        if not found:
+            return None
+        tz = settings.tz()
+        answers = [decisions.answer(kind, query, g, named, tz) for g, named in found]
+        text = answers[0][0] if len(answers) == 1 else (
+            f"{len(answers)} recorded decisions match: " + " ".join(t for t, _ in answers))
+        # the decision memories as recall results: the one each answer is about first, then the rest of its history
+        order = []
+        for (g, _), (_, about) in zip(found, answers):
+            order += [(g["partition"], about["memory_id"])] + [(g["partition"], d["memory_id"]) for d in
+                                                                reversed(g["history"]) if d is not about]
+        rows = {}
+        for part in {p for p, _ in order}:
+            rows.update({(part, k): v for k, v in self.episodic.get_many(part, [m for p, m in order if p == part]).items()})
+        memories = []
+        for key in order[:max(int(limit), len(answers))]:
+            m = rows.get(key)
+            if m is None:
+                continue
+            m = dict(m)
+            if isinstance(m.get("metadata"), str):
+                try:
+                    m["metadata"] = json.loads(m["metadata"])
+                except ValueError:
+                    pass
+            m["relevance"] = 1.0
+            m["receipt"] = self.recall_engine._memory_receipt(m)
+            memories.append(m)
+        first = found[0][0]
+        about = answers[0][1]
+        return {
+            "recall_id": None, "intent": "decision", "status": "CONSISTENT",
+            "answer": {"text": text, "memory_id": about["memory_id"], "margin": None},
+            "memories": memories,
+            "decision": {"kind": kind, "subject": first["subject"], "partition": first["partition"],
+                         "current": first["current"], "history": first["history"],
+                         "about": about["memory_id"], "also_matched": [g["subject"] for g, _ in found[1:]]},
+            "receipt": {"decision": "CONSISTENT", "mode": None, "trust": None, "guarantee": None,
+                        "reason": (f"answered from the recorded decision on \"{first['subject']}\" (memory "
+                                   f"{about['memory_id']}, {len(first['history'])} in its history)"
+                                   + (f" and {len(found) - 1} other matching decision(s)" if len(found) > 1 else "")),
+                        "versions": {"decisions": "rules-1"}},
+            "debug": {"decision_question": kind, "decision_groups": len(groups)},
+            "latency_ms": round((time.time() - t0) * 1000, 1),
+        }
 
     # ------------------------------------------------------------------
     # Deletion (removes every derived copy)

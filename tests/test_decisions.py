@@ -138,3 +138,101 @@ def test_edit_and_delete_keep_decisions_consistent(client, api_keys):
     assert client.delete(f"/memory/{b['memory_id']}", headers=h).status_code == 200
     [g] = _groups(client, h)
     assert g["current"]["choice"] == "MySQL" and len(g["history"]) == 1
+
+
+# ---------------------------------------------------------------- recall (step 2)
+
+def _ask(client, h, q):
+    r = client.post("/memory/recall", json={"query": q, "keep_on_decline": True}, headers=h)
+    assert r.status_code == 200, r.text
+    return r.json()["data"]
+
+
+def _orders(client, h):
+    a = _decide(client, h, "orders database", "MySQL", ts=T0, reasons=["the team knows it"])
+    b = _decide(client, h, "orders database", "PostgreSQL 16", ts=T0 + 30 * DAY,
+                reasons=["JSON columns", "better replication."], alternatives=["MySQL", "DynamoDB"], sources=["PR #412"])
+    return a, b
+
+
+def test_question_kinds():
+    k = decisions.question_kind
+    assert k("Why did we pick PostgreSQL?") == "why"
+    assert k("What's the reasoning behind the cache choice?") == "why"
+    assert k("Why PostgreSQL over DynamoDB?") == "over"
+    assert k("What did we decide about the orders database?") == "what"
+    assert k("Which queue did we go with?") == "what"
+    assert k("Are we still on MySQL?") == "still"
+    assert k("What did we use before PostgreSQL?") == "before"
+    for q in ("Where does Asha live?", "Why is the sky blue?", "What did you have for lunch?", "Who is Meera?"):
+        assert k(q) is None, q
+
+
+def test_why_answers_from_the_current_decision(client, api_keys):
+    h = api_keys["alice"]
+    _, b = _orders(client, h)
+    out = _ask(client, h, "Why did we pick PostgreSQL?")
+    assert out["intent"] == "decision" and out["status"] == "CONSISTENT"
+    assert out["answer"]["memory_id"] == b["memory_id"]
+    assert "because: JSON columns; better replication" in out["answer"]["text"]
+    assert out["memories"][0]["id"] == b["memory_id"] and len(out["memories"]) == 2  # the decision, then its history
+    assert out["decision"]["subject"] == "orders database" and out["decision"]["user_id"] == "alice"
+    assert out["decision"]["current"]["decided_by"] == {"id": "default_agent"}
+    assert "recorded decision" in out["receipt"]["reason"]
+
+
+def test_why_about_a_replaced_choice_says_it_was_replaced(client, api_keys):
+    h = api_keys["alice"]
+    a, _ = _orders(client, h)
+    out = _ask(client, h, "Why did we choose MySQL?")
+    assert out["answer"]["memory_id"] == a["memory_id"]
+    assert "because: the team knows it" in out["answer"]["text"] and "replaced" in out["answer"]["text"]
+    assert "PostgreSQL 16" in out["answer"]["text"]
+
+
+def test_what_still_before_and_over(client, api_keys):
+    h = api_keys["alice"]
+    _orders(client, h)
+    assert "is PostgreSQL 16" in _ask(client, h, "What did we decide about the orders database?")["answer"]["text"]
+    assert _ask(client, h, "Are we still on MySQL?")["answer"]["text"].startswith("No.")
+    assert _ask(client, h, "Are we still using PostgreSQL for orders?")["answer"]["text"].startswith("Yes.")
+    before = _ask(client, h, "What did we use before PostgreSQL?")["answer"]["text"]
+    assert before.startswith("Before PostgreSQL 16, the decision on orders database was MySQL")
+    assert "among the alternatives" in _ask(client, h, "Why PostgreSQL over DynamoDB?")["answer"]["text"]
+    assert "not recorded" in _ask(client, h, "Why PostgreSQL rather than Oracle?")["answer"]["text"]
+
+
+def test_other_questions_use_ordinary_recall(client, api_keys):
+    h = api_keys["alice"]
+    _orders(client, h)
+    client.post("/memory/store", json={"content": "I had pasta for lunch."}, headers=h)
+    assert _ask(client, h, "What did I have for lunch?")["intent"] != "decision"
+    # a decision-style question about something never decided falls through to ordinary recall
+    assert _ask(client, h, "Why did we pick Kafka?")["intent"] != "decision"
+
+
+def test_several_matching_decisions_are_all_named(client, api_keys):
+    h = api_keys["alice"]
+    _decide(client, h, "orders database", "PostgreSQL", ts=T0, reasons=["JSON"])
+    _decide(client, h, "analytics database", "PostgreSQL", ts=T0 + DAY, reasons=["one engine to run"])
+    out = _ask(client, h, "Why did we pick PostgreSQL?")
+    assert out["answer"]["text"].startswith("2 recorded decisions match")
+    assert "orders database" in out["answer"]["text"] and "analytics database" in out["answer"]["text"]
+
+
+def test_decision_answers_respect_owners_and_the_setting(client, api_keys, monkeypatch):
+    _orders(client, api_keys["alice"])
+    assert _ask(client, api_keys["bob"], "Why did we pick PostgreSQL?")["intent"] != "decision"
+    from backend import settings
+    real = settings.get
+    monkeypatch.setattr(settings, "get", lambda k, d=None: {"enabled": False} if k == "recall.decisions" else real(k, d))
+    assert _ask(client, api_keys["alice"], "Why did we pick PostgreSQL?")["intent"] != "decision"
+
+
+def test_a_replaced_choice_names_what_replaced_it_and_what_is_current(client, api_keys):
+    h = api_keys["alice"]
+    _decide(client, h, "cache", "Memcached", ts=T0, reasons=["simple"])
+    _decide(client, h, "cache", "Redis", ts=T0 + DAY)
+    _decide(client, h, "cache", "Valkey", ts=T0 + 2 * DAY)
+    text = _ask(client, h, "Why did we pick Memcached?")["answer"]["text"]
+    assert "replaced on" in text and "by Redis." in text and "The current decision is Valkey." in text
