@@ -118,6 +118,15 @@ Apple M4; regenerate with the commands in [`eval/README.md`](eval/README.md)). T
 Benchmarks page reads the same files. Embeddings: `BAAI/bge-small-en-v1.5`, real engine, no LLM
 anywhere, API cost $0.
 
+**LongMemEval_S in a third-party harness (answers graded):** run once in Supermemory's
+[MemoryBench](https://github.com/supermemoryai/memorybench), with its questions, answer prompt, judge and scoring, and
+gpt-4o-mini answering and judging: **306 of 500 right (61.2%)**, answering session in the top 10 for 87.4%.
+By type: something the assistant said 53/56, something the user said 62/70, a fact that changed 50/78, when
+something happened 72/133, combining several conversations 59/133, what the user likes 10/30. Not comparable with
+published scores that use larger answering models. Setup and how to rerun it:
+[`eval/memorybench/`](eval/memorybench/PROTOCOL.md); the harness's report:
+[`eval/results/memorybench/`](eval/results/memorybench/longmemeval-s-2026-12-06/README.md).
+
 **LongMemEval_S** (public benchmark: 500 questions over 246,750 chat turns; never used to fit or
 choose anything, each run uses a configuration fixed beforehand). Share of each question's
 evidence in the top 10:

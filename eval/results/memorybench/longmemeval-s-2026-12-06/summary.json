@@ -1,0 +1,46 @@
+{
+  "run_id": "recallic-lme-full",
+  "benchmark": "longmemeval",
+  "provider": "recallic",
+  "answering_model": "gpt-4o-mini",
+  "judge": "gpt-4o-mini",
+  "finished": "2026-12-06T12:00:30.082Z",
+  "total": 500,
+  "correct": 306,
+  "hit_at_10": 0.874,
+  "mrr": 0.6449674603174603,
+  "context_tokens_mean": 1895,
+  "search_ms_median": 1463,
+  "by_type": {
+    "single-session-preference": {
+      "total": 30,
+      "correct": 10,
+      "hit_at_10": 0.9666666666666667
+    },
+    "single-session-user": {
+      "total": 70,
+      "correct": 62,
+      "hit_at_10": 0.9285714285714286
+    },
+    "multi-session": {
+      "total": 133,
+      "correct": 59,
+      "hit_at_10": 0.8345864661654135
+    },
+    "temporal-reasoning": {
+      "total": 133,
+      "correct": 72,
+      "hit_at_10": 0.7969924812030075
+    },
+    "knowledge-update": {
+      "total": 78,
+      "correct": 50,
+      "hit_at_10": 0.8974358974358975
+    },
+    "single-session-assistant": {
+      "total": 56,
+      "correct": 53,
+      "hit_at_10": 1
+    }
+  }
+}

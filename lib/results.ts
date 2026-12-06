@@ -20,6 +20,7 @@ import readinessRun from "@/eval/results/readiness/readiness_2026-12-05.json";
 import mabHopOn from "@/eval/results/memoryagentbench/multihop-2026-12-05/set4-on/report.json";
 import mabHopOff from "@/eval/results/memoryagentbench/multihop-2026-12-05/set4-off/report.json";
 import mabHopFast from "@/eval/results/memoryagentbench/multihop-fast-2026-12-05/set4-fast/report.json";
+import memoryBenchLme from "@/eval/results/memorybench/longmemeval-s-2026-12-06/summary.json";
 
 export interface HnswResult {
     impl?: string; n: number; dim: number; data: string; M: number; efConstruction: number; efSearch: number;
@@ -250,3 +251,11 @@ export const memoryAgentBench = {
 type ReadinessCheck = { passed: boolean } & Record<string, unknown>;
 export const readiness = readinessRun as unknown as { date: string; llm_calls: number; passed: number; total: number;
     checks: Record<string, ReadinessCheck> };
+
+
+/* LongMemEval-S in MemoryBench, Supermemory's third-party harness (its questions, answer prompt, judge and scoring):
+   eval/results/memorybench/longmemeval-s-2026-12-06, protocol eval/memorybench/PROTOCOL.md. summary.json is written
+   from the harness's report.json by eval/memorybench/summarize.py. */
+export const memoryBench = memoryBenchLme as { run_id: string; answering_model: string; judge: string; finished: string;
+    total: number; correct: number; hit_at_10: number; mrr: number; context_tokens_mean: number; search_ms_median: number;
+    by_type: Record<string, { total: number; correct: number; hit_at_10: number }> };

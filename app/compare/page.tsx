@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Nav } from "@/components/site/Nav";
 import { Footer } from "@/components/site/Footer";
 import { ButtonLink, DataTable, Eyebrow, Headline, Lede, Section } from "@/components/site/ui";
-import { changingFacts as cf, mem0Comparison as m, memoryAgentBench as mab, perMillion, readiness as rd, versusMem0 } from "@/lib/results";
+import { changingFacts as cf, mem0Comparison as m, memoryAgentBench as mab, memoryBench as mb, perMillion, readiness as rd, versusMem0 } from "@/lib/results";
 
 /* Recallic vs Mem0, Zep and Letta. Every Mem0 number is read from eval/results/mem0_comparison/summary.json; Zep and Letta
    are described from their own public documentation only (not benchmarked by us), and the page says so. */
@@ -10,6 +10,8 @@ import { changingFacts as cf, mem0Comparison as m, memoryAgentBench as mab, perM
 const GH = "https://github.com/Recallic/Recallic/tree/main/eval/results/mem0_comparison";
 const GH_CF = GH + "/asof-fresh4-2026-12-03";
 const GH_MAB = "https://github.com/Recallic/Recallic/tree/main/eval/results/memoryagentbench";
+const GH_MB = "https://github.com/Recallic/Recallic/blob/main/eval/memorybench/PROTOCOL.md";
+const GH_MB_RUN = "https://github.com/Recallic/Recallic/tree/main/eval/results/memorybench/longmemeval-s-2026-12-06";
 const GH_RD = "https://github.com/Recallic/Recallic/tree/main/eval/readiness";
 const DESCRIPTION = "How Recallic compares with Mem0, Zep and Letta: a self-hosted memory layer for AI agents that stores and searches " +
     "without LLM calls and says when it doesn't know. Measured head-to-head with Mem0 and Zep's Graphiti, and on the public " +
@@ -81,6 +83,15 @@ export default function ComparePage() {
     const versions = ["First version", "Any verb, value first", "Plus a value check (current)"];
     const freshRows: React.ReactNode[][] = mab.fresh.map((f, i) => [
         `Set ${i + 1}`, versions[i], f.off.sh, <strong key={i}>{f.on.sh}</strong>, `${f.off.mh} \u2192 ${f.on.mh}`]);
+    const pct = (n: number, d: number) => `${Math.round((1000 * n) / d) / 10}%`;
+    const mbTypes: [string, string][] = [
+        ["single-session-assistant", "Something the assistant said"], ["single-session-user", "Something the user said"],
+        ["knowledge-update", "A fact that changed later"], ["temporal-reasoning", "When something happened"],
+        ["multi-session", "Combining several conversations"], ["single-session-preference", "What the user likes"]];
+    const mbRows: React.ReactNode[][] = mbTypes.map(([k, label]) => {
+        const t = mb.by_type[k];
+        return [label, t.total, `${t.correct} (${pct(t.correct, t.total)})`, pct(Math.round(t.hit_at_10 * t.total), t.total)];
+    });
     const ck = rd.checks;
     const cw = ck.concurrent_writes as unknown as { writes: number; stored: number; distinct: number; errors: number; seconds: number };
     const sc = ck.scale as unknown as { memories: number; store_seconds: number; stores_per_second: number;
@@ -255,6 +266,38 @@ export default function ComparePage() {
             </Section>
 
             <Section tone="cloud">
+                <Eyebrow>Someone else&rsquo;s harness: MemoryBench</Eyebrow>
+                <Headline>{mb.correct} of {mb.total} on LongMemEval, graded by someone else.</Headline>
+                <Lede className="mt-5 max-w-[760px]">
+                    MemoryBench is Supermemory&rsquo;s open harness for memory layers: the same questions, answer prompt, judge
+                    and scoring for every system. We added Recallic as a provider and ran all {mb.total} LongMemEval-S
+                    questions once, each a long chat history followed by a question, with {mb.answering_model} answering
+                    and judging. Search found the session holding the answer in its top 10 for {pct(Math.round(mb.hit_at_10 * mb.total), mb.total)} of
+                    questions; the model was given {mb.context_tokens_mean.toLocaleString("en-US")} tokens of memories per question.
+                </Lede>
+                <div className="mt-8">
+                    <DataTable head={["Question asks about", "Questions", "Right", "Answer found in top 10"]} rows={mbRows} />
+                </div>
+                <div className="mt-6 space-y-3 text-[15px] text-ink-2 max-w-[760px] leading-relaxed">
+                    <p>
+                        <strong className="text-ink">Not comparable with other published LongMemEval scores:</strong> most use
+                        larger answering models and their own prompts. A fair comparison is another system run in this harness
+                        with the same models.
+                    </p>
+                    <p>
+                        <strong className="text-ink">Where it falls short:</strong> on what the user likes and on combining
+                        several conversations, search usually finds the evidence but the top 10 memories are not enough for the
+                        model to answer. That is the next thing we are working on, tested on our own sets, not on LongMemEval.
+                    </p>
+                    <p className="text-[13px] text-ink-3">
+                        Setup, rules and how to rerun it: <a className="text-accent underline" href={GH_MB}>eval/memorybench</a>.
+                        The harness&rsquo;s own report, every answer included:{" "}
+                        <a className="text-accent underline" href={GH_MB_RUN}>eval/results/memorybench</a>.
+                    </p>
+                </div>
+            </Section>
+
+            <Section>
                 <Eyebrow>Ready for several agents and users</Eyebrow>
                 <Headline>{rd.passed} of {rd.total} multi-agent checks pass.</Headline>
                 <Lede className="mt-5 max-w-[760px]">
@@ -279,7 +322,7 @@ export default function ComparePage() {
                 </div>
             </Section>
 
-            <Section>
+            <Section tone="cloud">
                 <Eyebrow>Which one should you use?</Eyebrow>
                 <div className="mt-6 grid gap-5 md:grid-cols-2">
                     {[
