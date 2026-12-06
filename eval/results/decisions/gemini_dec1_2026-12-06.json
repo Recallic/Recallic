@@ -1,0 +1,849 @@
+{
+ "summary": {
+  "data": "eval/data/fresh/decisions/gemini_dec1.jsonl",
+  "messages": 80,
+  "non_json_lines_skipped": 4,
+  "decisions": 35,
+  "right": 1,
+  "wrong": 0,
+  "miss": 34,
+  "skip": 45,
+  "wrong_on_non_decisions": 0,
+  "precision": 1.0,
+  "recall": 0.029
+ },
+ "results": [
+  {
+   "id": "m01",
+   "text": "Quick update: we've finalized PostgreSQL 16 on RDS for the merchant settlements ledger instead of MongoDB, mostly because we need strict ACID transactions for reconciliation.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "merchant settlements database",
+    "choice": "PostgreSQL 16 on RDS"
+   }
+  },
+  {
+   "id": "m02",
+   "text": "for the daily NPCI payout analytics pipeline, should we go with DuckDB or spin up a ClickHouse node? both look decent tbh",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m03",
+   "text": "locked in AWS ap-south-1 (Mumbai) as our primary cloud region. looked at GCP too, but AWS already has our VPC peering with the partner bank.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "primary cloud region",
+    "choice": "AWS ap-south-1 (Mumbai)"
+   }
+  },
+  {
+   "id": "m04",
+   "text": "saw a post from the Razorpay frontend folks—they moved their entire merchant dashboard to Vite last quarter. interesting read.",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m05",
+   "text": "going ahead with Zustand for dashboard state management. Redux Toolkit felt like too much boilerplate for our small UI.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "dashboard state management",
+    "choice": "Zustand"
+   }
+  },
+  {
+   "id": "m06",
+   "text": "IMO we shouldn't launch recurring UPI mandates before testing edge cases with SBI and HDFC bank apps, let's discuss in standup",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m07",
+   "text": "Effective Monday, all-hands engineering sync will be on Tuesdays at 4:00 PM IST instead of Friday mornings so folks have uninterrupted coding blocks.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "all-hands engineering sync timing",
+    "choice": "Tuesdays at 4:00 PM IST"
+   }
+  },
+  {
+   "id": "m08",
+   "text": "pushed the biometric lock fix for Android 14 devices to staging, QA can verify once build #412 finishes",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m09",
+   "text": "we're sticking with Sentry for crash and API error tracking across mobile and backend, skipped Datadog APM since Sentry's pricing fits our stage better.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "error tracking tool",
+    "choice": "Sentry"
+   }
+  },
+  {
+   "id": "m10",
+   "text": "if one more sandbox webhook returns HTTP 200 with {\"status\": \"failed\"} i am quitting tech and opening a misal pav stall in Kothrud 😭",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m11",
+   "text": "decided on shadcn/ui + Tailwind for the v2 merchant portal. Material UI was slowing down custom brand tweaks.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "merchant portal UI library",
+    "choice": "shadcn/ui + Tailwind"
+   }
+  },
+  {
+   "id": "m12",
+   "text": "we ruled out building a custom in-house PDF invoice generator in Swift—way too flaky across iOS versions. still need to pick a backend or JS option.",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m13",
+   "text": "Moving the Android SDK from Retrofit to Ktor client so we can share networking code with KMP later.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "Android SDK networking client",
+    "choice": "Ktor client"
+   }
+  },
+  {
+   "id": "m14",
+   "text": "maybe we can move fraud scoring batch jobs to midnight instead of 9pm? waiting to hear back from Dev on settlement cutoffs",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m15",
+   "text": "Settled on Amazon SQS + SNS for webhook delivery queues rather than self-hosted RabbitMQ; zero ops overhead for a 4-person backend team.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "webhook delivery queue",
+    "choice": "Amazon SQS + SNS"
+   }
+  },
+  {
+   "id": "m16",
+   "text": "anyone know if our Baner office wifi guest network blocks port 5432 or is my VPN acting up again?",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m17",
+   "text": "Signed the vendor contract with Karza for merchant PAN and GSTIN verification. Evaluated Signzy too, but Karza gave us better SLA and per-call rates.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "KYC verification vendor",
+    "choice": "Karza"
+   }
+  },
+  {
+   "id": "m18",
+   "text": "thinking of switching our CI runners from GitHub-hosted Ubuntu to self-hosted Hetzner or AWS Spot boxes, builds are taking 14 mins now",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m19",
+   "text": "alright team, we picked ClickHouse Cloud for the payout analytics store instead of DuckDB since multiple dashboards need concurrent queries.",
+   "label": true,
+   "verdict": "right",
+   "rule": "verb_for",
+   "picked": {
+    "subject": "payout analytics store",
+    "choice": "ClickHouse Cloud",
+    "reasons": [],
+    "alternatives": [
+     "DuckDB"
+    ]
+   },
+   "gold": {
+    "subject": "payout analytics warehouse",
+    "choice": "ClickHouse Cloud"
+   }
+  },
+  {
+   "id": "m20",
+   "text": "uploaded the updated checkout sheet Figma prototypes with dark mode contrast fixes, pls drop comments by EOD",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m21",
+   "text": "Locking October 18 as the production release date for checkout v2.4 so we're live well before the Diwali merchant spike.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "checkout v2.4 release date",
+    "choice": "October 18"
+   }
+  },
+  {
+   "id": "m22",
+   "text": "honestly 100% test coverage on CRUD controllers feels like busywork, integration tests around ledger balance math matter way more",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m23",
+   "text": "From this hiring cycle onwards we are replacing take-home assignments with a 60-minute live pair-programming round; candidates prefer faster feedback and less weekend prep.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "backend hiring coding round",
+    "choice": "60-minute live pair-programming round"
+   }
+  },
+  {
+   "id": "m24",
+   "text": "heard Zerodha runs almost everything on bare metal and self-hosted Postgres with a tiny ops crew, wild tbh",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m25",
+   "text": "built the new API docs site on Mintlify instead of Docusaurus—the interactive cURL playground saved us two weeks of custom work.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "API docs platform",
+    "choice": "Mintlify"
+   }
+  },
+  {
+   "id": "m26",
+   "text": "proposal: what if we drop support for iOS 14 in the next SDK major bump? analytics shows under 0.4% traffic from there",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m27",
+   "text": "switched our session and rate-limit cache to Valkey on ElastiCache instead of sticking with Redis Enterprise, cuts our monthly bill by 40%.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "session and rate-limit cache",
+    "choice": "Valkey on ElastiCache"
+   }
+  },
+  {
+   "id": "m28",
+   "text": "reopening the SMS OTP vendor discussion—MSG91 delivery latency spiked to 25s for Airtel users during peak hours yesterday 😬",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m29",
+   "text": "We've decided to write the new bank file reconciliation worker in Go rather than Python, mainly for predictable memory usage when parsing 2GB CSV dumps.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "reconciliation worker language",
+    "choice": "Go"
+   }
+  },
+  {
+   "id": "m30",
+   "text": "quick q — did we ever enable PII masking on staging logs or is PAN still showing up in debug mode?",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m31",
+   "text": "Mobile team agreed on a fixed bi-weekly release train cutting every alternate Wednesday at 5pm.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "mobile release cadence",
+    "choice": "bi-weekly release train cutting every alternate Wednesday at 5pm"
+   }
+  },
+  {
+   "id": "m32",
+   "text": "someone named a staging merchant \"Test Merchant Final FINAL v2\", peak software engineering right there 😂",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m33",
+   "text": "Confirmed with Kunal—we are dropping iOS 14 and bumping minimum target to iOS 15.0 in SDK v3 so we can use async/await cleanly.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "minimum iOS SDK target",
+    "choice": "iOS 15.0"
+   }
+  },
+  {
+   "id": "m34",
+   "text": "definitely NOT putting raw webhook payloads inside Postgres JSONB columns anymore, table bloat hit 90GB last week",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m35",
+   "text": "Moving raw webhook audit payloads to compressed S3 Glacier Instant Retrieval buckets with only S3 keys stored in Postgres; saves massive DB storage.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "raw webhook payload storage",
+    "choice": "compressed S3 Glacier Instant Retrieval buckets"
+   }
+  },
+  {
+   "id": "m36",
+   "text": "might switch our Compose UI tests to Maestro next sprint if Paparazzi keeps flaking on M3 Macs, let's see how this week goes",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m37",
+   "text": "Update on the engineering sync: Tuesday 4 PM kept clashing with bank partner calls, so we're shifting it permanently to Thursday 11:30 AM IST.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "all-hands engineering sync timing",
+    "choice": "Thursday 11:30 AM IST"
+   }
+  },
+  {
+   "id": "m38",
+   "text": "backfilled September settlement metrics into ClickHouse, numbers match RBI nodal account statement to the paisa ✅",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m39",
+   "text": "standardizing all web and mobile UI icons on Lucide icons instead of FontAwesome, cleaner stroke weights and lighter bundle.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "UI icon library",
+    "choice": "Lucide icons"
+   }
+  },
+  {
+   "id": "m40",
+   "text": "should we require 2 approvals on payment-core PRs or keep 1 senior approval + automated canary pass? curious what folks feel",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m41",
+   "text": "Swapped primary OTP SMS routing from MSG91 to Kaleyra after testing; Airtel delivery stayed under 3 seconds during evening peak.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "primary OTP SMS vendor",
+    "choice": "Kaleyra"
+   }
+  },
+  {
+   "id": "m42",
+   "text": "honestly Terraform workspaces get messy fast once you have 3+ environments, Terragrunt feels cleaner if we ever split prod accounts",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m43",
+   "text": "Rule locked for payment-core repo: every PR now requires 2 peer approvals before merge, no exceptions for hotfixes either.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "payment-core PR approval rule",
+    "choice": "2 peer approvals before merge"
+   }
+  },
+  {
+   "id": "m44",
+   "text": "PhonePe just rolled out a 1-tap credit line on UPI flow—worth checking out their UX copy before we design ours next quarter",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m45",
+   "text": "going with Dagster instead of Apache Airflow for our daily ledger ETL jobs; local testing and asset lineage are miles better.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "ETL pipeline orchestrator",
+    "choice": "Dagster"
+   }
+  },
+  {
+   "id": "m46",
+   "text": "just noticed a wierd alignment bug on merchant refund modal in Safari 17, fixing it rn",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m47",
+   "text": "Pushing checkout v2.4 release date from October 18 to October 24—NPCI certification signoff came in late and we don't want a Friday rush.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "checkout v2.4 release date",
+    "choice": "October 24"
+   }
+  },
+  {
+   "id": "m48",
+   "text": "wondering if we should replace Moment.js with date-fns or dayjs across the admin panel, bundle is getting chonky",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m49",
+   "text": "Replaced Moment.js with dayjs in the admin panel—dropped 65KB gzipped off the bundle without changing our formatting syntax.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "admin panel date library",
+    "choice": "dayjs"
+   }
+  },
+  {
+   "id": "m50",
+   "text": "whoever finished the filter coffee pot in the Baner pantry without brewing a fresh batch owes the backend team samosas 😅",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m51",
+   "text": "moved CI jobs to self-hosted AWS Spot runners via RunsOn; dropped our build times from 14 mins to 4 mins.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "CI/CD runner infrastructure",
+    "choice": "self-hosted AWS Spot runners via RunsOn"
+   }
+  },
+  {
+   "id": "m52",
+   "text": "are we still keeping the legacy v1 charge endpoint alive for Acme Logistics till December or did they migrate?",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m53",
+   "text": "Adopted Linear for engineering bug tracking and merchant escalations instead of Jira—much faster keyboard workflows.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "issue tracking tool",
+    "choice": "Linear"
+   }
+  },
+  {
+   "id": "m54",
+   "text": "wait, are we sure about keeping 2FA SMS OTP mandatory for low-risk sandbox logins? devs in workshops complained it slows onboarding",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m55",
+   "text": "Picked k6 over JMeter for pre-Diwali UPI throughput load tests so our test scripts stay versioned in JS alongside the repo.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "API load testing tool",
+    "choice": "k6"
+   }
+  },
+  {
+   "id": "m56",
+   "text": "running the 5k TPS synthetic spike test against staging in 10 mins, please avoid manual deploys till 4:30",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m57",
+   "text": "Deploying the new merchant dashboard on Cloudflare Pages instead of Vercel Pro; global edge caching is free and we already manage DNS on Cloudflare.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "merchant dashboard hosting",
+    "choice": "Cloudflare Pages"
+   }
+  },
+  {
+   "id": "m58",
+   "text": "our banking compliance partner finally moved their nightly SFTP drop from 2am to 11pm on their end",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m59",
+   "text": "Finalized Inter for body copy and JetBrains Mono for transaction IDs and ledger figures—tabular numerals line up properly in tables.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "dashboard typography",
+    "choice": "Inter for body copy and JetBrains Mono for transaction IDs and ledger figures"
+   }
+  },
+  {
+   "id": "m60",
+   "text": "debating whether our next hire should be a dedicated SRE or a senior Android engineer—both queues are tight right now",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m61",
+   "text": "opening the next headcount req for a dedicated SRE rather than a second Android dev; on-call load on Vikram and Dev is unsustainable.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "next engineering hire",
+    "choice": "dedicated SRE"
+   }
+  },
+  {
+   "id": "m62",
+   "text": "might try dbt core for transforming settlement tables next month if our raw SQL views get any harder to maintain",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m63",
+   "text": "Standardized on AWS Secrets Manager with automatic 90-day rotation for bank API keys, moving away from encrypted .env files in S3.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "production secrets management",
+    "choice": "AWS Secrets Manager"
+   }
+  },
+  {
+   "id": "m64",
+   "text": "tested GraphQL federation for internal services and dropped the idea, plain REST + OpenAPI schemas are way simpler to debug during incidents.",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m65",
+   "text": "just hit a weird Gradle daemon OOM on CI again, anyone else seeing this after yesterday's Kotlin bump?",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m66",
+   "text": "moving payment alert paging from Slack webhooks to PagerDuty so critical P0 settlement failures actually wake up the on-call engineer.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "on-call alert paging",
+    "choice": "PagerDuty"
+   }
+  },
+  {
+   "id": "m67",
+   "text": "the red error banner on failed UPI collect feels a bit too aggressive, maybe soft amber for pending states works better",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m68",
+   "text": "kaleyra worked great on Airtel, though seeing slight DLT template sync delays on Jio numbers today—keeping an eye on it",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m69",
+   "text": "Changing our mobile release train from alternate Wednesdays to every Monday at 11am; Wednesday cuts meant Play Store reviews spilled into the weekend.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "mobile release cadence",
+    "choice": "every Monday at 11am"
+   }
+  },
+  {
+   "id": "m70",
+   "text": "merchant asked if we can add a \"reverse payout because my intern clicked twice\" button in prod. monday mornings hit different lol",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m71",
+   "text": "pgbouncer connection pool metrics look super clean after bumping max_client_conn to 500 on prod",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m72",
+   "text": "could we standardize all API timestamps to ISO 8601 UTC strings before v3? mixing epoch millis and formatted dates is driving frontend nuts",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m73",
+   "text": "Agreed across backend and frontend: all v3 API endpoints will return ISO 8601 UTC strings instead of epoch millis so timezone conversion bugs stop.",
+   "label": true,
+   "verdict": "miss",
+   "rule": null,
+   "picked": null,
+   "gold": {
+    "subject": "v3 API timestamp format",
+    "choice": "ISO 8601 UTC strings"
+   }
+  },
+  {
+   "id": "m74",
+   "text": "who owns the Metabase dashboard permissions for the finance ops team? Priya from finance pinged me for access",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m75",
+   "text": "comparing Great Expectations vs Soda Core for daily ledger data quality checks, will share a small POC doc next week",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m76",
+   "text": "SDK v3.0.1-rc2 uploaded to internal Maven repo, please test UPI intent flow on OnePlus and Pixel phones",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m77",
+   "text": "FYI our Yes Bank nodal team decided to run scheduled maintenance this Sunday 1am–3am IST",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m78",
+   "text": "maybe we can move our storybook docs inside the main monorepo later, separate repo keeps drifting out of sync",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m79",
+   "text": "Cloudflare Pages build queue backed up 15 mins today during our release, might revisit AWS CloudFront + S3 if this happens twice more",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  },
+  {
+   "id": "m80",
+   "text": "checkout v2.4 smoke suite green on pre-prod! good to go for tomorrow's morning rollout 🚀",
+   "label": false,
+   "verdict": "skip",
+   "rule": null,
+   "picked": null,
+   "gold": null
+  }
+ ]
+}

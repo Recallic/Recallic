@@ -88,7 +88,14 @@ def main():
     ap.add_argument("-v", "--verbose", action="store_true")
     ap.add_argument("--chats", action="store_true", help="also scan the non-decision chat corpora for false pick-ups")
     a = ap.parse_args()
-    rows = [json.loads(line) for line in open(a.data) if line.strip()]
+    rows, skipped = [], 0
+    for line in open(a.data):
+        if not line.strip():
+            continue
+        try:
+            rows.append(json.loads(line))
+        except ValueError:
+            skipped += 1  # text pasted along with the batch (e.g. the Gemini app's status lines), not a message
     results = []
     for r in rows:
         got = decisions.from_text(r["text"])
@@ -99,7 +106,7 @@ def main():
     n = {k: sum(x["verdict"] == k for x in results) for k in ("right", "wrong", "miss", "skip")}
     picked = n["right"] + n["wrong"]
     total = sum(r["is_decision"] for r in rows)
-    summary = {"data": a.data, "messages": len(rows), "decisions": total, **n,
+    summary = {"data": a.data, "messages": len(rows), "non_json_lines_skipped": skipped, "decisions": total, **n,
                "wrong_on_non_decisions": sum(x["verdict"] == "wrong" and not x["label"] for x in results),
                "precision": round(n["right"] / picked, 3) if picked else None,
                "recall": round(n["right"] / total, 3) if total else None}
