@@ -63,3 +63,12 @@ other_person 10), written by a separate agent that was not allowed to open the r
 scenarios mixing two or more kinds of changing fact, many "where" questions about different things, and varied verbs
 for job and home changes. Stored unedited and not read before its first scored run (amendment 13 of
 eval/mem0_comparison/PROTOCOL.md). SHA-256 `804b70b19dd408e1f0dcc0ba26950b2456e217587107851b1461c3cbed1a125b`.
+
+### As-of set 7 (2026-12-06)
+
+`as_of/scenarios7.jsonl`: 60 scenarios, 84 questions (as_of 47, current 11, unchanged 11, no_record 7,
+other_person 8), written by a separate agent that was not allowed to open the repository. Asked for as-of scenarios
+where a later update replaces the value after the time asked about, where the past value is only a duration or "ago"
+said later, and where nothing was said before the time asked about. Stored unedited and not read before its first
+scored run (amendment 14 of eval/mem0_comparison/PROTOCOL.md). SHA-256
+`6ddb5f7a146a48b7cc692d10a3a5d7641ff0a9aac3ff0cfa65b40204c048f0b8`.

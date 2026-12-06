@@ -172,6 +172,15 @@ recall:
   # 24/11/25 -> 49/10/1; LoCoMo test wrongly declined 33 -> 34 of 778, trick declined same; LongMemEval identical.
   as_of:
     enabled: true
+    # 6 Dec 2026 (eval/results/as_of/past_answer, amendment 14): an update ("gave up on japanese, switching to korean")
+    # outdates the old value only from when it was said, and when every answer found was said after the time asked
+    # about, the recall declines instead of answering with no answer. Fresh set 7: 51/7/26 -> 55/7/22 (correct /
+    # wrong / declined); as-of development 527 questions 369/55/87 -> 376/55/79; LoCoMo dev identical.
+    # durations: "worked at Infosys for three years", "moved here two years ago" count from when the fact began.
+    # OFF: on fresh set 7 it added 3 correct and 1 wrong ("moved to Porto 3 years ago... lived in Lisbon before" ->
+    # "Lisbon" for 2024).
+    durations: false
+    decline_without_answer: true
   # "Same statement, new value" for any subject (backend/brain/features/supersede.py): among the top `window`
   # candidates, a memory that a later one restates with a different value is dropped. On since 4 Dec 2026:
   # MemoryAgentBench FactConsolidation dev single-hop 52/64/60 -> 93/86/95, 262k 51 -> 82; fired 0 times on 1.79M

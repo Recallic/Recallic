@@ -826,6 +826,13 @@ class RecallEngine:
                     basis = self._aggregation_check(asked, resolved)
             computed = aggregation_check.compute(basis, {m["id"]: m for m in resolved}, agg_cfg["compute_min_support"])
 
+        if status == "CONSISTENT" and answer_check is not None and self._as_of_cutoff(as_of, final) is not None \
+                and (settings.get("recall.as_of", {}) or {}).get("decline_without_answer", True) \
+                and any(m.get("_answer_ok") for m in final) and self._best_answer(final, final, asked, as_of=as_of) is None:
+            # recall.as_of: every answer the reader found was said after the time asked about ("Revolut", said in 2021,
+            # for "What bank was I using in 2019?"). Declined, not "answered" with no answer (dogfooding, 6 Dec 2026)
+            status, answer_check["as_of_no_answer"] = "ABSTAINED", as_of.get("phrase") or True
+            final = resolved[:top_k] if keep_on_decline else []
         if status == "CONSISTENT":
             # recall.second_pass and recall.rerank: applied after the answer-or-decline
             # decision, so they cannot change it
@@ -866,11 +873,14 @@ class RecallEngine:
         for m in memories:  # calibrated P(this memory answers), when a fitted trust model is installed
             m["trust"] = trust.score(m)
 
+        answer = self._best_answer(final, memories, asked, as_of=as_of) if status == "CONSISTENT" else None
+        if answer is not None and answer_check is not None:
+            answer_check["answer_memory"] = answer["memory_id"]  # the receipt names the memory the answer came from
         result = {
             "recall_id": recall_id,
             "intent": self.classify_query(analysis),
             "status": status,
-            "answer": self._best_answer(final, memories, asked, as_of=as_of) if status == "CONSISTENT" else None,
+            "answer": answer,
             "memories": memories,
             "receipt": self._recall_receipt(status, resolved, final, threshold, answer_check, outsider, aggregation),
             "debug": {
@@ -1086,6 +1096,20 @@ class RecallEngine:
         return False
 
     @staticmethod
+    def _as_of_cutoff(as_of, final):
+        """The time an as-of question asks about (recall.as_of), or None: the end of the period it names, or just
+        before the first memory naming the value of "before Zoho"."""
+        if not as_of or as_of.get("previous"):
+            return None
+        if as_of.get("before"):
+            from backend.brain.features.as_of import effective_time
+            target = {w for w in re.findall(r"[a-z0-9]+", as_of["before"].lower()) if len(w) >= 3}
+            starts = [effective_time(m) for m in final
+                      if target and target <= set(re.findall(r"[a-z0-9]+", str(m.get("content") or "").lower()))]
+            return min(starts) - 1e-6 if starts else None
+        return as_of.get("at")
+
+    @staticmethod
     def _best_answer(final, memories, query="", as_of=None):
         """
         The answer to show: the span the reader was most confident in among the memories it accepted.
@@ -1102,8 +1126,13 @@ class RecallEngine:
         outdated memories hold an answer (the update says "cancelled", with no new value), there is no
         top-level answer rather than the outdated one.
         """
+        from backend.brain.features.as_of import effective_time
+        cutoff = RecallEngine._as_of_cutoff(as_of, final)
         accepted = [(m, out) for m, out in zip(final, memories) if m.get("_answer_ok") and m.get("answer")]
-        outdated = {m.get("update_of") for m in final if m.get("update_of") is not None}
+        # An update outdates what it replaces only from the time it was said: "gave up on japanese, switching to korean"
+        # (2023) does not outdate "started learning japanese" (2020) for "Which language was I studying in 2021?"
+        outdated = {m.get("update_of") for m in final if m.get("update_of") is not None
+                    and (cutoff is None or effective_time(m) <= cutoff)}
         accepted = [(m, out) for m, out in accepted if m.get("id", out.get("id")) not in outdated]
         if not accepted:
             return None
@@ -1111,14 +1140,6 @@ class RecallEngine:
             # recall.as_of: "Where did I work in 2023?" -- the state at a time is the latest thing the user said up to
             # then. Answers stated later are not candidates (also for facts no pattern knows: cars, gyms, phones),
             # and among the user's own confident answers the latest before the time wins.
-            cutoff = as_of.get("at")
-            if as_of.get("before"):
-                target = {w for w in re.findall(r"[a-z0-9]+", as_of["before"].lower()) if len(w) >= 3}
-                from backend.brain.features.as_of import effective_time as _eff
-                starts = [_eff(m) for m in final
-                          if target and target <= set(re.findall(r"[a-z0-9]+", str(m.get("content") or "").lower()))]
-                cutoff = min(starts) - 1e-6 if starts else None
-            from backend.brain.features.as_of import effective_time
             if cutoff is not None:
                 accepted = [(m, out) for m, out in accepted if effective_time(m) <= cutoff
                             and not someone_elses(m.get("content"), query)]
@@ -1336,6 +1357,10 @@ class RecallEngine:
                           "for granted: " + "; ".join(f"\"{c['statement']}\" (memory {c['memory']}, support {c['support']})"
                                                       for c in aggregation["claims"])
                           + ". The answer has to be worked out across the memories")
+        elif answer_check is not None and answer_check.get("as_of_no_answer"):
+            when = answer_check["as_of_no_answer"]
+            reason = ("the memories that answer the question were said after the time it asks about"
+                      + (f" ({when})" if isinstance(when, str) else "") + "; none says what was true then")
         elif answer_check is not None:
             t, b = answer_check["threshold"], answer_check["best_margin"]
             rejected = answer_check.get("rejected_as_about_someone_else") or []
@@ -1360,7 +1385,8 @@ class RecallEngine:
             elif status == "ABSTAINED":
                 reason = f"none of the top memories contains an answer (best answer margin {b} < threshold {t:.3f})"
             else:
-                top = next((m for m in final if m.get("_answer_ok")), final[0] if final else None)
+                top = next((m for m in final if m.get("id") == answer_check.get("answer_memory")), None) or \
+                    next((m for m in final if m.get("_answer_ok")), final[0] if final else None)
                 reason = (f"answer found in memory {top['id']}: \"{top.get('answer')}\" (margin {top.get('answer_margin')} "
                           f">= threshold {t:.3f})") if top else "answer found"
         elif status == "ABSTAINED":

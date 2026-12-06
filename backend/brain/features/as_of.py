@@ -109,10 +109,45 @@ _SINCE = re.compile(rf"\b(?:since|from|starting(?:\s+in)?|as\s+of)\s+(?:early\s+
                     rf"(?:{_MONTH}(?:\s*,?\s+{_YEAR})?|(?P<year_only>(?:19|20)\d{{2}}))\b", re.I)
 
 
+# A duration back from the message: "I worked at Infosys for three years", "been together 6 months", "moved here two
+# years ago" were true that long before they were said (dogfooding 6 Dec 2026: the Infosys memory, said in 2025, did not
+# answer "Where did I work in 2024?"). Past tense or "ago" only: "I'll be in Goa for two weeks" is the future.
+_NUM = r"(?P<n>\d+|a|an|one|two|three|four|five|six|seven|eight|nine|ten|twelve)"
+_UNIT = r"(?P<unit>years?|yrs?|months?|weeks?)"
+_DURATIONS = [
+    re.compile(rf"\b(?:was|were|worked|lived|studied|stayed|been|had|did|used|spent|dated|played|taught|ran|owned|drove)\b"
+               rf"[^.!?]{{0,60}}?\bfor\s+(?:the\s+(?:past|last)\s+|about\s+|almost\s+|over\s+|nearly\s+)?{_NUM}\s+{_UNIT}\b",
+               re.I),
+    re.compile(rf"\bbeen\s+together\s+(?:for\s+)?{_NUM}\s+{_UNIT}\b", re.I),
+    re.compile(rf"\b{_NUM}\s+{_UNIT}\s+ago\b", re.I),
+]
+_NUM_WORDS = {"a": 1, "an": 1, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7,
+              "eight": 8, "nine": 9, "ten": 10, "twelve": 12}
+_UNIT_SECONDS = {"y": 365.25 * 86400, "m": 30.44 * 86400, "w": 7 * 86400}
+
+
+def _duration_start(text, said):
+    """The earliest start a duration in the text names, or None."""
+    starts = []
+    for pattern in _DURATIONS:
+        for m in pattern.finditer(text):
+            n = m.group("n")
+            count = int(n) if n.isdigit() else _NUM_WORDS[n.lower()]
+            starts.append(said - count * _UNIT_SECONDS[m.group("unit")[0].lower()])
+    return min(starts) if starts else None
+
+
 def effective_time(memory):
     said = float(memory.get("timestamp") or 0.0)
-    m = _SINCE.search(str(memory.get("content") or ""))
-    if not m or not said:
+    text = str(memory.get("content") or "")
+    if not said:
+        return said
+    if (settings.get("recall.as_of", {}) or {}).get("durations", True):
+        start = _duration_start(text, said)
+        if start is not None:
+            return min(said, start)
+    m = _SINCE.search(text)
+    if not m:
         return said
     said_dt = datetime.fromtimestamp(said, tz=settings.tz())
     explicit = m.group("year") or m.group("year_only")

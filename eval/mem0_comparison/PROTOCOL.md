@@ -304,3 +304,37 @@ Development data only (Recallic alone, no LLM; before = commit 4d4ba75e):
   case is fixed ("Where do I work?" -> Zoho; "Where am I working now?" declines instead of "Pune"), and across 1,526
   development and fresh questions no answer got worse; no gain was measured outside the case itself, because none of
   these sets triggers it. Files: eval/results/as_of/where_relation/.
+
+## Amendment 14: past-time questions answered with no answer (2026-12-06, before any run on set 7)
+
+Found while dogfooding: "Where did I work in 2024?" with "I worked at Infosys for three years." (said in 2025) stored
+returned status CONSISTENT with no top-level answer. Three changes (`recall.as_of.durations`,
+`recall.as_of.decline_without_answer`, and the outdated-memory rule in `RecallEngine._best_answer`):
+a duration or "ago" said later ("for three years", "two years ago") counts from when the fact began; an update
+outdates the value it replaces only from the time the update was said; and when every answer the reader found was
+said after the time asked about, the recall declines (ABSTAINED, with that reason) instead of answering with no answer.
+
+Development data only (Recallic alone, no LLM; before = commit ac6caf66):
+
+| Set | before (correct / wrong / declined / other) | after |
+|---|---|---|
+| As-of dev + fresh sets 1-6, 527 questions | 369 / 55 / 87 / 16 | 376 / 55 / 79 / 17 (7 declines now correct; 1 decline now "Gangnam" for expected "Seoul") |
+| LoCoMo dev, 999 questions | served recall@10 0.784, 33 / 760 wrongly declined, 69 / 237 traps declined | identical |
+
+- **Test:** `eval/data/fresh/as_of/scenarios7.jsonl` (60 scenarios, 84 questions; SHA-256 in eval/data/fresh/README.md),
+  written by a separate agent that could not open the repository; asked for at least 10 as-of scenarios where a later
+  update replaces the value after the time asked about, at least 6 where the past value is only given as a duration or
+  "ago", and at least 4 where nothing was said before the time asked about. Not read before this run. Recallic alone,
+  before (ac6caf66) and after (this amendment), each run once; published either way.
+- **Decision rule, fixed now:** the changes stay on by default if they add no wrong answer on set 7. If they add wrong
+  answers, the change(s) responsible ship off. Lost correct answers (more declines, no new wrong ones) are listed and
+  the changes stay on.
+- **Result on set 7 (run once, 6 Dec):** before 51 correct / 7 wrong / 26 declined of 84; after (all three changes)
+  58 / 8 / 18: 7 declines became correct, and 1 became wrong ("Which city did I live in during 2024?" -> "Lisbon"
+  for "can't believe we moved to Porto 3 years ago already. lived in Lisbon basically my whole life before that": the
+  duration rule made the memory count from 2023, and the reader took the wrong city from it). By the rule above the
+  change responsible ships off: `recall.as_of.durations: false`. Measured afterwards with it off (development
+  measurement; set 7 had had its run): set 7 55 / 7 / 22 (+4 correct, no new wrong answer, vs before), development
+  527 questions unchanged at 376 / 55 / 79 / 17. The other two changes stay on. The dogfooding case itself
+  ("worked at Infosys for three years") now declines with a reason instead of answering with no answer; answering it
+  needs the duration rule plus a reader that picks the right value. Files: eval/results/as_of/past_answer/.
