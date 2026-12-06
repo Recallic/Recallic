@@ -86,3 +86,17 @@ def test_only_location_facts_are_blocked(monkeypatch):
     reader = Reader({grab["content"]: (4.7, "Grab"), shopee["content"]: (-11.7, "rival households")})
     _, _, answered = RecallEngine._read_until_answer(reader, "Where do I work?", [shopee, grab], threshold=-2.7, min_read=2)
     assert answered and grab.get("_answer_ok") and not grab.get("answer_wrong_relation")
+
+
+def test_only_where_questions_are_guarded(monkeypatch):
+    # "Moved to Razorpay" is read as a location fact but is a job change (fresh as-of set 5, cur_bank_and_salary)
+    monkeypatch.setattr(settings, "get", lambda path, default=None: (
+        {"relation_conflict": True} if path == "recall.answer_check" else default))
+    razorpay = {"id": 4, "content": "Moved to Razorpay. CTC 34 LPA.", "features": {"relation_conflict": 1.0},
+                "metadata": {"slots": [{"relation": "lives_in", "entity": "user", "value": "Razorpay"}]}}
+    flipkart = {"id": 3, "content": "joined Flipkart, 18 LPA now", "features": {"relation_match": 1.0},
+                "metadata": {"slots": [{"relation": "employer", "entity": "user", "value": "Flipkart"}]}}
+    reader = Reader({razorpay["content"]: (3.0, "Razorpay"), flipkart["content"]: (-5.0, "Flipkart")})
+    _, _, answered = RecallEngine._read_until_answer(reader, "Which company am I at?", [flipkart, razorpay],
+                                                     threshold=-2.7, min_read=2)
+    assert answered and razorpay.get("_answer_ok")

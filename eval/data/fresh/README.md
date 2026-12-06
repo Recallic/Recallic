@@ -55,3 +55,11 @@ other_person 10), written by a separate agent that was not allowed to open the r
 Asked for realistic variety, with at least 20 scenarios mixing two or more kinds of changing fact in one timeline (a move
 and a new job, a new manager and a new office). Stored unedited and not read before its first scored run (amendment 12
 of eval/mem0_comparison/PROTOCOL.md). SHA-256 `6d658d5f7919bff1e4993f8975373a6e950869865f146cbffaf1518d815af6bf`.
+
+### As-of set 6 (2026-12-06)
+
+`as_of/scenarios6.jsonl`: 60 scenarios, 90 questions (as_of 16, current 12, unchanged 12, no_record 10,
+other_person 10), written by a separate agent that was not allowed to open the repository. Asked for at least 25
+scenarios mixing two or more kinds of changing fact, many "where" questions about different things, and varied verbs
+for job and home changes. Stored unedited and not read before its first scored run (amendment 13 of
+eval/mem0_comparison/PROTOCOL.md). SHA-256 `804b70b19dd408e1f0dcc0ba26950b2456e217587107851b1461c3cbed1a125b`.

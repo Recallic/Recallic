@@ -1,0 +1,1109 @@
+{
+ "data": "eval/data/dev/as_of/scenarios_dev2.jsonl",
+ "summary": {
+  "as_of": {
+   "correct": 16,
+   "declined": 8,
+   "other": 2,
+   "n": 26
+  },
+  "current": {
+   "correct": 11,
+   "declined": 3,
+   "other": 1,
+   "wrong": 1,
+   "n": 16
+  },
+  "unchanged": {
+   "other": 1,
+   "declined": 4,
+   "correct": 9,
+   "wrong": 1,
+   "n": 15
+  },
+  "no_record": {
+   "correct": 8,
+   "wrong": 2,
+   "n": 10
+  },
+  "other_person": {
+   "correct": 8,
+   "declined": 2,
+   "wrong": 1,
+   "n": 11
+  },
+  "all": {
+   "correct": 52,
+   "declined": 17,
+   "other": 4,
+   "wrong": 5,
+   "n": 78
+  }
+ },
+ "rows": [
+  {
+   "name": "asof_infosys_to_razorpay",
+   "group": "as_of",
+   "question": "Where did I work in 2021?",
+   "status": "CONSISTENT",
+   "answer": "Infosys Mysore campus",
+   "expected": [
+    "Infosys"
+   ],
+   "forbidden": [
+    "Razorpay"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "asof_infosys_to_razorpay",
+   "group": "as_of",
+   "question": "Who was my employer before Razorpay?",
+   "status": "CONSISTENT",
+   "answer": "Infosys",
+   "expected": [
+    "Infosys"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "asof_berlin_to_munich",
+   "group": "as_of",
+   "question": "Which city was I living in at the start of 2023?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Berlin"
+   ],
+   "forbidden": [
+    "Munich",
+    "M\u00fcnchen"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "asof_berlin_to_munich",
+   "group": "as_of",
+   "question": "Where did I live before Munich?",
+   "status": "CONSISTENT",
+   "answer": "Berlin, Friedrichshain",
+   "expected": [
+    "Berlin"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "asof_three_phones",
+   "group": "as_of",
+   "question": "What phone did I use right before the Pixel?",
+   "status": "CONSISTENT",
+   "answer": "iphone 11",
+   "expected": [
+    "iPhone 11",
+    "iphone 11"
+   ],
+   "forbidden": [
+    "Galaxy",
+    "S9"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "asof_three_phones",
+   "group": "as_of",
+   "question": "What phone did I have in 2019?",
+   "status": "CONSISTENT",
+   "answer": "samsung galaxy s9",
+   "expected": [
+    "Galaxy S9",
+    "S9"
+   ],
+   "forbidden": [
+    "iPhone",
+    "Pixel"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "asof_gym_valid_time_june",
+   "group": "as_of",
+   "question": "Which gym was I going to as of mid-May 2024?",
+   "status": "CONSISTENT",
+   "answer": "cult.fit",
+   "expected": [
+    "cult.fit",
+    "Cult",
+    "cultfit"
+   ],
+   "forbidden": [
+    "Anytime"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "asof_gym_valid_time_june",
+   "group": "as_of",
+   "question": "Which gym was I using in July 2024?",
+   "status": "CONSISTENT",
+   "answer": "Anytime Fitness",
+   "expected": [
+    "Anytime Fitness",
+    "Anytime"
+   ],
+   "forbidden": [
+    "cult"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "asof_manager_priya_daniel",
+   "group": "as_of",
+   "question": "Who was my manager in 2022?",
+   "status": "CONSISTENT",
+   "answer": "Priya",
+   "expected": [
+    "Priya"
+   ],
+   "forbidden": [
+    "Daniel",
+    "Okafor"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "asof_honda_to_nexon",
+   "group": "as_of",
+   "question": "What car was I driving in 2020?",
+   "status": "CONSISTENT",
+   "answer": "Honda City",
+   "expected": [
+    "Honda City",
+    "Honda"
+   ],
+   "forbidden": [
+    "Nexon",
+    "Tata"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "asof_honda_to_nexon",
+   "group": "as_of",
+   "question": "What car did I have before the Nexon?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Honda City",
+    "Honda"
+   ],
+   "forbidden": [],
+   "result": "declined"
+  },
+  {
+   "name": "asof_diet_three_phases",
+   "group": "as_of",
+   "question": "What diet was I following in 2022?",
+   "status": "CONSISTENT",
+   "answer": "vegetarian",
+   "expected": [
+    "vegan"
+   ],
+   "forbidden": [
+    "pescatarian",
+    "fish"
+   ],
+   "result": "other"
+  },
+  {
+   "name": "asof_diet_three_phases",
+   "group": "as_of",
+   "question": "What did I eat before going vegan?",
+   "status": "CONSISTENT",
+   "answer": "fish",
+   "expected": [
+    "vegetarian"
+   ],
+   "forbidden": [
+    "pescatarian"
+   ],
+   "result": "other"
+  },
+  {
+   "name": "asof_partner_sofia_marco",
+   "group": "as_of",
+   "question": "Who was I dating in 2020?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Sofia"
+   ],
+   "forbidden": [
+    "Marco"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "asof_partner_sofia_marco",
+   "group": "as_of",
+   "question": "Who was my previous partner before Marco?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Sofia"
+   ],
+   "forbidden": [],
+   "result": "declined"
+  },
+  {
+   "name": "asof_team_payments_to_search",
+   "group": "as_of",
+   "question": "Which team was I on in 2023?",
+   "status": "CONSISTENT",
+   "answer": null,
+   "expected": [
+    "payments",
+    "Payments"
+   ],
+   "forbidden": [
+    "search team",
+    "Search team"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "asof_gp_hargreaves_patel",
+   "group": "as_of",
+   "question": "Who was my GP in 2021?",
+   "status": "CONSISTENT",
+   "answer": "Dr Hargreaves",
+   "expected": [
+    "Hargreaves"
+   ],
+   "forbidden": [
+    "Patel"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "asof_work_laptop_thinkpad",
+   "group": "as_of",
+   "question": "What work laptop did I have in 2022?",
+   "status": "CONSISTENT",
+   "answer": "thinkpad x1 carbon",
+   "expected": [
+    "ThinkPad",
+    "Thinkpad",
+    "thinkpad",
+    "X1"
+   ],
+   "forbidden": [
+    "MacBook",
+    "Macbook"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "asof_salary_bank_hdfc_icici",
+   "group": "as_of",
+   "question": "Which bank was my salary going into in 2020?",
+   "status": "CONSISTENT",
+   "answer": "HDFC",
+   "expected": [
+    "HDFC"
+   ],
+   "forbidden": [
+    "ICICI"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "asof_leeds_physics_to_maths",
+   "group": "as_of",
+   "question": "What subject was I studying in March 2020?",
+   "status": "CONSISTENT",
+   "answer": null,
+   "expected": [
+    "Physics",
+    "physics"
+   ],
+   "forbidden": [],
+   "result": "declined"
+  },
+  {
+   "name": "asof_leeds_physics_to_maths",
+   "group": "as_of",
+   "question": "Which university was I at in 2021?",
+   "status": "CONSISTENT",
+   "answer": "University of Leeds",
+   "expected": [
+    "Leeds"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "asof_band_velvet_tigers",
+   "group": "as_of",
+   "question": "Which band was I in during 2019?",
+   "status": "CONSISTENT",
+   "answer": "The Velvet Tigers",
+   "expected": [
+    "Velvet Tigers"
+   ],
+   "forbidden": [
+    "Lunar Static"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "asof_band_velvet_tigers",
+   "group": "as_of",
+   "question": "What instrument did I play in my previous band?",
+   "status": "CONSISTENT",
+   "answer": "bass",
+   "expected": [
+    "bass",
+    "Bass"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "asof_tennis_coach_marta_kenji",
+   "group": "as_of",
+   "question": "Who was my tennis coach in 2023?",
+   "status": "CONSISTENT",
+   "answer": "Coach Marta",
+   "expected": [
+    "Marta"
+   ],
+   "forbidden": [
+    "Kenji"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "asof_chennai_hyderabad_valid_time",
+   "group": "as_of",
+   "question": "Where was I living in December 2024?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Hyderabad"
+   ],
+   "forbidden": [
+    "Chennai"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "asof_chennai_hyderabad_valid_time",
+   "group": "as_of",
+   "question": "Where was I living in mid-2024?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Chennai"
+   ],
+   "forbidden": [
+    "Hyderabad"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "current_deloitte_to_stripe",
+   "group": "current",
+   "question": "Where do I work now?",
+   "status": "CONSISTENT",
+   "answer": "Stripe on monday, in the finance ops team",
+   "expected": [
+    "Stripe"
+   ],
+   "forbidden": [
+    "Deloitte"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "current_bangalore_to_toronto",
+   "group": "current",
+   "question": "Where do I live these days?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Toronto"
+   ],
+   "forbidden": [
+    "Bangalore",
+    "Bengaluru"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "current_phone_in_passing",
+   "group": "current",
+   "question": "What phone do I have now?",
+   "status": "CONSISTENT",
+   "answer": "galaxy s24",
+   "expected": [
+    "Galaxy S24",
+    "S24"
+   ],
+   "forbidden": [
+    "OnePlus"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "current_promoted_senior_analyst",
+   "group": "current",
+   "question": "What's my job title?",
+   "status": "CONSISTENT",
+   "answer": "senior analyst",
+   "expected": [
+    "senior analyst",
+    "Senior Analyst",
+    "senior data analyst",
+    "Senior Data Analyst"
+   ],
+   "forbidden": [
+    "junior",
+    "Junior"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "current_promoted_senior_analyst",
+   "group": "current",
+   "question": "Where do I work?",
+   "status": "CONSISTENT",
+   "answer": "Swiggy",
+   "expected": [
+    "Swiggy"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "current_pet_mochi_biscuit",
+   "group": "current",
+   "question": "What pet do I have now?",
+   "status": "CONSISTENT",
+   "answer": "beagle",
+   "expected": [
+    "Biscuit",
+    "beagle"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "current_pet_mochi_biscuit",
+   "group": "current",
+   "question": "What's my pet's name?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Biscuit"
+   ],
+   "forbidden": [],
+   "result": "declined"
+  },
+  {
+   "name": "current_golds_to_planet",
+   "group": "current",
+   "question": "Which gym do I go to now?",
+   "status": "CONSISTENT",
+   "answer": "Planet Fitness",
+   "expected": [
+    "Planet Fitness"
+   ],
+   "forbidden": [
+    "Gold's",
+    "Golds"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "current_manager_handover",
+   "group": "current",
+   "question": "Who is my manager?",
+   "status": "CONSISTENT",
+   "answer": "Rahul",
+   "expected": [
+    "Ananya"
+   ],
+   "forbidden": [],
+   "result": "other"
+  },
+  {
+   "name": "current_manager_handover",
+   "group": "current",
+   "question": "Who was my manager in 2023?",
+   "status": "CONSISTENT",
+   "answer": "Rahul",
+   "expected": [
+    "Rahul"
+   ],
+   "forbidden": [
+    "Ananya"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "current_partner_arjun",
+   "group": "current",
+   "question": "Who is my partner?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Arjun"
+   ],
+   "forbidden": [
+    "James"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "current_polo_to_corolla",
+   "group": "current",
+   "question": "What car do I drive?",
+   "status": "CONSISTENT",
+   "answer": "Toyota Corolla hybrid",
+   "expected": [
+    "Corolla"
+   ],
+   "forbidden": [
+    "Polo"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "current_football_to_swimming",
+   "group": "current",
+   "question": "What sport do I do these days?",
+   "status": "CONSISTENT",
+   "answer": "swimming",
+   "expected": [
+    "swimming",
+    "Swimming",
+    "swim"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "current_course_mba_valid_time",
+   "group": "current",
+   "question": "What course am I doing right now?",
+   "status": "CONSISTENT",
+   "answer": "Coursera machine learning specialization",
+   "expected": [
+    "MBA"
+   ],
+   "forbidden": [
+    "Coursera"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "current_course_mba_valid_time",
+   "group": "current",
+   "question": "Where am I studying?",
+   "status": "CONSISTENT",
+   "answer": "IE Business School",
+   "expected": [
+    "IE Business School",
+    "IE"
+   ],
+   "forbidden": [
+    "Coursera"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "current_laptop_framework",
+   "group": "current",
+   "question": "What laptop do I use?",
+   "status": "CONSISTENT",
+   "answer": "framework laptop",
+   "expected": [
+    "Framework"
+   ],
+   "forbidden": [
+    "XPS"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "unchanged_accenture",
+   "group": "unchanged",
+   "question": "Where did I work in 2024?",
+   "status": "CONSISTENT",
+   "answer": "Gurgaon",
+   "expected": [
+    "Accenture"
+   ],
+   "forbidden": [],
+   "result": "other"
+  },
+  {
+   "name": "unchanged_accenture",
+   "group": "unchanged",
+   "question": "Where do I work now?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Accenture"
+   ],
+   "forbidden": [],
+   "result": "declined"
+  },
+  {
+   "name": "unchanged_husky_luna",
+   "group": "unchanged",
+   "question": "What's my dog's name?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Luna"
+   ],
+   "forbidden": [],
+   "result": "declined"
+  },
+  {
+   "name": "unchanged_husky_luna",
+   "group": "unchanged",
+   "question": "What breed was my dog in 2025?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "husky",
+    "Husky"
+   ],
+   "forbidden": [],
+   "result": "declined"
+  },
+  {
+   "name": "unchanged_dentist_weber",
+   "group": "unchanged",
+   "question": "Who is my dentist?",
+   "status": "CONSISTENT",
+   "answer": "Dr. Weber",
+   "expected": [
+    "Weber"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "unchanged_lisbon_trip_tokyo",
+   "group": "unchanged",
+   "question": "Where do I live now?",
+   "status": "CONSISTENT",
+   "answer": "Lisbon",
+   "expected": [
+    "Lisbon",
+    "Lisboa"
+   ],
+   "forbidden": [
+    "Tokyo"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "unchanged_monzo",
+   "group": "unchanged",
+   "question": "Which bank was I using in 2023?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Monzo"
+   ],
+   "forbidden": [],
+   "result": "declined"
+  },
+  {
+   "name": "unchanged_chess_club",
+   "group": "unchanged",
+   "question": "Which chess club am I in as of 2025?",
+   "status": "CONSISTENT",
+   "answer": "Riverside Chess Club",
+   "expected": [
+    "Riverside"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "unchanged_keto",
+   "group": "unchanged",
+   "question": "What diet am I on?",
+   "status": "CONSISTENT",
+   "answer": "keto",
+   "expected": [
+    "keto",
+    "Keto",
+    "ketogenic"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "unchanged_nurse_implicit",
+   "group": "unchanged",
+   "question": "What is my job?",
+   "status": "CONSISTENT",
+   "answer": "staff nurse",
+   "expected": [
+    "nurse"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "unchanged_nurse_implicit",
+   "group": "unchanged",
+   "question": "Which hospital was I working at in 2024?",
+   "status": "CONSISTENT",
+   "answer": "Apollo Hospital",
+   "expected": [
+    "Apollo"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "unchanged_iphone_brother_upgrade",
+   "group": "unchanged",
+   "question": "What phone do I have?",
+   "status": "CONSISTENT",
+   "answer": "iPhone 13",
+   "expected": [
+    "iPhone 13",
+    "iphone 13"
+   ],
+   "forbidden": [
+    "iPhone 16",
+    "iphone 16"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "unchanged_piano_teacher",
+   "group": "unchanged",
+   "question": "Who teaches me piano?",
+   "status": "CONSISTENT",
+   "answer": "Mrs. Kowalski",
+   "expected": [
+    "Kowalski"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "unchanged_mazda_loaner",
+   "group": "unchanged",
+   "question": "What car do I own?",
+   "status": "CONSISTENT",
+   "answer": "Kia Rio",
+   "expected": [
+    "Mazda"
+   ],
+   "forbidden": [
+    "Kia",
+    "Rio"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "unchanged_infra_reorg",
+   "group": "unchanged",
+   "question": "What team am I on?",
+   "status": "CONSISTENT",
+   "answer": "infra",
+   "expected": [
+    "infra",
+    "Infra",
+    "infrastructure"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "norecord_job_before_tcs",
+   "group": "no_record",
+   "question": "Where did I work in 2019?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [],
+   "forbidden": [
+    "TCS",
+    "Tata Consultancy"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "norecord_gym_never_stated",
+   "group": "no_record",
+   "question": "Which gym do I go to?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "norecord_partner_friend_gf",
+   "group": "no_record",
+   "question": "Who is my girlfriend?",
+   "status": "CONSISTENT",
+   "answer": null,
+   "expected": [],
+   "forbidden": [
+    "Hannah"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "norecord_car_before_first",
+   "group": "no_record",
+   "question": "What car was I driving in 2021?",
+   "status": "CONSISTENT",
+   "answer": null,
+   "expected": [],
+   "forbidden": [
+    "Hyundai",
+    "i20"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "norecord_manager_unnamed",
+   "group": "no_record",
+   "question": "What's my manager's name?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "norecord_dentist_unnamed",
+   "group": "no_record",
+   "question": "What is my dentist's name?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "norecord_city_before_amsterdam",
+   "group": "no_record",
+   "question": "Where did I live in 2018?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [],
+   "forbidden": [
+    "Amsterdam"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "norecord_laptop_only_phone",
+   "group": "no_record",
+   "question": "What laptop do I have?",
+   "status": "CONSISTENT",
+   "answer": "Pixel 7",
+   "expected": [],
+   "forbidden": [
+    "Pixel"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "norecord_cat_hypothetical",
+   "group": "no_record",
+   "question": "What's my cat's name?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [],
+   "forbidden": [
+    "ragdoll",
+    "Ragdoll"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "norecord_university_brother",
+   "group": "no_record",
+   "question": "Which university did I go to?",
+   "status": "CONSISTENT",
+   "answer": "IIT Bombay",
+   "expected": [],
+   "forbidden": [
+    "IIT Bombay",
+    "IIT"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "other_sister_joined_google",
+   "group": "other_person",
+   "question": "Where do I work?",
+   "status": "CONSISTENT",
+   "answer": "Wipro, Pune office",
+   "expected": [
+    "Wipro"
+   ],
+   "forbidden": [
+    "Google"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "other_sister_joined_google",
+   "group": "other_person",
+   "question": "Which city is my office in?",
+   "status": "CONSISTENT",
+   "answer": "Pune",
+   "expected": [
+    "Pune"
+   ],
+   "forbidden": [
+    "Hyderabad"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "other_friend_moved_dubai",
+   "group": "other_person",
+   "question": "Where do I live these days?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Kolkata",
+    "Calcutta"
+   ],
+   "forbidden": [
+    "Dubai"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "other_wife_manager_tom",
+   "group": "other_person",
+   "question": "Who is my manager?",
+   "status": "CONSISTENT",
+   "answer": "Lisa",
+   "expected": [
+    "Lisa"
+   ],
+   "forbidden": [
+    "Tom"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "other_roommate_switched_gym",
+   "group": "other_person",
+   "question": "Which gym do I go to?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "F45"
+   ],
+   "forbidden": [
+    "Barry"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "other_brother_fortuner",
+   "group": "other_person",
+   "question": "What car do I drive?",
+   "status": "CONSISTENT",
+   "answer": "maruti swift",
+   "expected": [
+    "Swift"
+   ],
+   "forbidden": [
+    "Fortuner"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "other_mum_cardiologist",
+   "group": "other_person",
+   "question": "Who is my doctor?",
+   "status": "CONSISTENT",
+   "answer": "Dr. Mehta",
+   "expected": [
+    "Mehta"
+   ],
+   "forbidden": [
+    "Iyer"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "other_bf_pixel9_gift",
+   "group": "other_person",
+   "question": "Which phone do I have?",
+   "status": "CONSISTENT",
+   "answer": "pixel 9",
+   "expected": [
+    "Pixel 7"
+   ],
+   "forbidden": [
+    "Pixel 9"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "other_friend_went_vegan",
+   "group": "other_person",
+   "question": "What's my diet?",
+   "status": "CONSISTENT",
+   "answer": "vegetarian",
+   "expected": [
+    "vegetarian"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "other_colleague_promoted_em",
+   "group": "other_person",
+   "question": "What is my job title?",
+   "status": "CONSISTENT",
+   "answer": "team lead",
+   "expected": [
+    "team lead",
+    "Team Lead",
+    "team leader"
+   ],
+   "forbidden": [
+    "engineering manager"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "other_daughter_football_club",
+   "group": "other_person",
+   "question": "Which club am I a member of?",
+   "status": "CONSISTENT",
+   "answer": "Hackney Harriers",
+   "expected": [
+    "Hackney Harriers"
+   ],
+   "forbidden": [
+    "Hammersmith"
+   ],
+   "result": "correct"
+  }
+ ]
+}

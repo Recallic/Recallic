@@ -1,0 +1,520 @@
+{
+ "data": "eval/data/fresh/as_of/scenarios.jsonl",
+ "summary": {
+  "as_of": {
+   "declined": 3,
+   "correct": 6,
+   "wrong": 1,
+   "n": 10
+  },
+  "current": {
+   "wrong": 2,
+   "correct": 3,
+   "declined": 1,
+   "n": 6
+  },
+  "unchanged": {
+   "correct": 6,
+   "n": 6
+  },
+  "no_record": {
+   "correct": 6,
+   "n": 6
+  },
+  "other_person": {
+   "correct": 6,
+   "wrong": 1,
+   "n": 7
+  },
+  "all": {
+   "declined": 4,
+   "correct": 27,
+   "wrong": 4,
+   "n": 35
+  }
+ },
+ "rows": [
+  {
+   "name": "asof_job_stripe_plaid_brex_same_year",
+   "group": "as_of",
+   "question": "Where was I working in April 2025?",
+   "status": "CONSISTENT",
+   "answer": null,
+   "expected": [
+    "Plaid"
+   ],
+   "forbidden": [
+    "Stripe",
+    "Brex"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "asof_job_stripe_plaid_brex_same_year",
+   "group": "as_of",
+   "question": "Which company was I with in 2023?",
+   "status": "CONSISTENT",
+   "answer": null,
+   "expected": [
+    "Stripe"
+   ],
+   "forbidden": [
+    "Plaid",
+    "Brex"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "asof_city_dublin_lisbon_date_in_text",
+   "group": "as_of",
+   "question": "Where did I live in January 2024?",
+   "status": "CONSISTENT",
+   "answer": "Dublin",
+   "expected": [
+    "Dublin"
+   ],
+   "forbidden": [
+    "Lisbon"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "asof_city_dublin_lisbon_date_in_text",
+   "group": "as_of",
+   "question": "Where was I living as of May 2024?",
+   "status": "CONSISTENT",
+   "answer": "Lisbon",
+   "expected": [
+    "Lisbon"
+   ],
+   "forbidden": [
+    "Dublin"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "asof_uni_jadavpur_tum",
+   "group": "as_of",
+   "question": "Which university was I studying at in 2021?",
+   "status": "CONSISTENT",
+   "answer": "Jadavpur University",
+   "expected": [
+    "Jadavpur"
+   ],
+   "forbidden": [
+    "Munich",
+    "TUM"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "asof_hospital_apollo_fortis",
+   "group": "as_of",
+   "question": "Where did I work before I joined Fortis?",
+   "status": "CONSISTENT",
+   "answer": "Apollo Hospital",
+   "expected": [
+    "Apollo"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "asof_hospital_apollo_fortis",
+   "group": "as_of",
+   "question": "Which hospital was I at during 2022?",
+   "status": "CONSISTENT",
+   "answer": "Apollo Hospital",
+   "expected": [
+    "Apollo"
+   ],
+   "forbidden": [
+    "Fortis"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "asof_partner_daniel_marco",
+   "group": "as_of",
+   "question": "Who was I dating in 2020?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Daniel"
+   ],
+   "forbidden": [
+    "Marco"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "asof_partner_daniel_marco",
+   "group": "as_of",
+   "question": "Who was my boyfriend as of late 2024?",
+   "status": "CONSISTENT",
+   "answer": "Daniel",
+   "expected": [
+    "Marco"
+   ],
+   "forbidden": [
+    "Daniel"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "asof_team_infra_growth",
+   "group": "as_of",
+   "question": "What team was I on as of mid 2024?",
+   "status": "CONSISTENT",
+   "answer": "infra",
+   "expected": [
+    "infra"
+   ],
+   "forbidden": [
+    "growth"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "current_job_canva_figma_notion_same_year",
+   "group": "current",
+   "question": "Who do I work for now?",
+   "status": "CONSISTENT",
+   "answer": "Canva",
+   "expected": [
+    "Notion"
+   ],
+   "forbidden": [
+    "Canva",
+    "Figma"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "current_home_ahmedabad_toronto",
+   "group": "current",
+   "question": "Where's home for me nowadays?",
+   "status": "CONSISTENT",
+   "answer": "Ahmedabad",
+   "expected": [
+    "Toronto"
+   ],
+   "forbidden": [
+    "Ahmedabad"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "current_car_verna_seltos_nocue",
+   "group": "current",
+   "question": "What car do I have?",
+   "status": "CONSISTENT",
+   "answer": "Kia Seltos",
+   "expected": [
+    "Seltos"
+   ],
+   "forbidden": [
+    "Verna"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "current_gym_snap_ironbox",
+   "group": "current",
+   "question": "Where do I work out currently?",
+   "status": "CONSISTENT",
+   "answer": "Iron Box",
+   "expected": [
+    "Iron Box"
+   ],
+   "forbidden": [
+    "Snap"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "current_diet_keto_if",
+   "group": "current",
+   "question": "What diet am I on?",
+   "status": "CONSISTENT",
+   "answer": "intermittent fasting",
+   "expected": [
+    "intermittent",
+    "16:8"
+   ],
+   "forbidden": [
+    "keto"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "current_manager_helen_tomas",
+   "group": "current",
+   "question": "Who do I report to these days?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Tomas",
+    "Tom\u00e1s"
+   ],
+   "forbidden": [
+    "Helen"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "unchanged_city_mysuru",
+   "group": "unchanged",
+   "question": "Where was I living in March 2025?",
+   "status": "CONSISTENT",
+   "answer": "Mysuru",
+   "expected": [
+    "Mysuru",
+    "Mysore"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "unchanged_subject_chemistry",
+   "group": "unchanged",
+   "question": "What subject was I teaching in 2023?",
+   "status": "CONSISTENT",
+   "answer": "chemistry",
+   "expected": [
+    "chemistry"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "unchanged_phone_galaxy",
+   "group": "unchanged",
+   "question": "Which phone did I have back in 2022?",
+   "status": "CONSISTENT",
+   "answer": "Galaxy S21",
+   "expected": [
+    "Galaxy",
+    "S21"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "unchanged_team_fraud",
+   "group": "unchanged",
+   "question": "What team was I on during 2024?",
+   "status": "CONSISTENT",
+   "answer": "fraud analytics team",
+   "expected": [
+    "fraud"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "unchanged_wife_ananya",
+   "group": "unchanged",
+   "question": "What was my wife's name in 2021?",
+   "status": "CONSISTENT",
+   "answer": "Ananya",
+   "expected": [
+    "Ananya"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "unchanged_swim_bandra",
+   "group": "unchanged",
+   "question": "Where did I swim in 2025?",
+   "status": "CONSISTENT",
+   "answer": "Aquatic Centre in Bandra",
+   "expected": [
+    "Aquatic"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "norecord_job_since_january_razorpay",
+   "group": "no_record",
+   "question": "Where was I working in 2022?",
+   "status": "CONSISTENT",
+   "answer": null,
+   "expected": [],
+   "forbidden": [
+    "Razorpay"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "norecord_city_before_vizag",
+   "group": "no_record",
+   "question": "Where did I live as of 2023?",
+   "status": "NO_MATCH",
+   "answer": null,
+   "expected": [],
+   "forbidden": [
+    "Vizag",
+    "Visakhapatnam"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "norecord_phone_never_mentioned",
+   "group": "no_record",
+   "question": "What was my phone in 2024?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [],
+   "forbidden": [
+    "Mphasis",
+    "Bangalore",
+    "Skandagiri"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "norecord_partner_before_leah",
+   "group": "no_record",
+   "question": "Who was I dating in 2024?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [],
+   "forbidden": [
+    "Leah"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "norecord_college_never_mentioned",
+   "group": "no_record",
+   "question": "Which college did I attend in 2019?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [],
+   "forbidden": [
+    "Indore",
+    "Persistent"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "norecord_manager_before_pooja",
+   "group": "no_record",
+   "question": "Who was my manager in 2021?",
+   "status": "CONSISTENT",
+   "answer": null,
+   "expected": [],
+   "forbidden": [
+    "Pooja"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "other_coworker_moves_user_prague",
+   "group": "other_person",
+   "question": "Where was I based in 2025?",
+   "status": "CONSISTENT",
+   "answer": "Prague",
+   "expected": [
+    "Prague"
+   ],
+   "forbidden": [
+    "Berlin",
+    "Amsterdam"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "other_dad_retires_user_hdfc",
+   "group": "other_person",
+   "question": "Who was my employer in 2023?",
+   "status": "CONSISTENT",
+   "answer": "HDFC Bank",
+   "expected": [
+    "HDFC"
+   ],
+   "forbidden": [
+    "SBI",
+    "Pratham"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "other_wife_job_user_sap",
+   "group": "other_person",
+   "question": "Where do I work right now?",
+   "status": "CONSISTENT",
+   "answer": "Salesforce",
+   "expected": [
+    "SAP"
+   ],
+   "forbidden": [
+    "Oracle",
+    "Salesforce"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "other_friend_phone_user_iphone",
+   "group": "other_person",
+   "question": "What phone was I using in 2024?",
+   "status": "CONSISTENT",
+   "answer": "iPhone 13",
+   "expected": [
+    "iPhone"
+   ],
+   "forbidden": [
+    "Nothing",
+    "Pixel"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "other_mom_moves_user_noida",
+   "group": "other_person",
+   "question": "Which city was I in during 2023?",
+   "status": "CONSISTENT",
+   "answer": "Noida",
+   "expected": [
+    "Noida"
+   ],
+   "forbidden": [
+    "Lucknow",
+    "Pune"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "other_mom_moves_user_noida",
+   "group": "other_person",
+   "question": "Where do I live?",
+   "status": "CONSISTENT",
+   "answer": "Noida",
+   "expected": [
+    "Noida"
+   ],
+   "forbidden": [
+    "Lucknow",
+    "Pune"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "other_roommate_diet_user_vegetarian",
+   "group": "other_person",
+   "question": "What's my diet?",
+   "status": "CONSISTENT",
+   "answer": "vegetarian",
+   "expected": [
+    "vegetarian"
+   ],
+   "forbidden": [
+    "vegan"
+   ],
+   "result": "correct"
+  }
+ ]
+}

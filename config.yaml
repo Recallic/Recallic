@@ -230,7 +230,8 @@ recall:
     # A memory whose facts are a location (lives, moved, city) does not answer a question about another relation
     # (ranker feature relation_conflict) when another candidate has the asked relation: "I moved to Pune" never answers
     # "Where am I working now?" next to "I joined Zoho" (dogfooding, 6 Dec 2026). The question then goes to the next
-    # memory or declines. Kept to location facts: slot extraction is not reliable enough to block other relations.
+    # memory or declines. Kept to location facts in "where" questions: slot extraction is not reliable enough to block
+    # more ("Moved to Razorpay" is read as a location and must still answer "Which company am I at?").
     relation_conflict: true
     # Answer verification (features/answer_verify.py): a QNLI cross-encoder (qnli-electra-base, 110M, Apache 2.0)
     # checks that a memory the reader answered from actually answers the question ("<speaker> said: <message>").

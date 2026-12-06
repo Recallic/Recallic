@@ -241,3 +241,66 @@ still holds later. Fixes, fixed before the test:
   data, not looked at before the run. All three systems with amendment 9's setup and each system's own context
   format (primary result), and, as a check that the validity line is not just a better prompt, Mem0 and Graphiti
   answered again with the same line added. Run once; published either way.
+
+## Amendment 12: "where" questions about work, and location facts that answer them (2026-12-06, before any run on set 5)
+
+Found while dogfooding (not on any test set): with "I worked at Infosys for three years." (old), "I moved to Pune
+yesterday" and "I joined Zoho last week!" stored, Recallic alone answered "Where do I work?" with **Pune**, and
+engine 0.1.2 did the same. Two causes, two fixes:
+
+- **Question analysis** (`features/query.py`): "where" added the whole location relation group to every question, so
+  "Where do I work?" asked for an employer *or* a location. With a job word in the question ("work", "job",
+  "company", "employer"...) "where" no longer adds location; alone ("Where do I live?", "Where is my phone?",
+  "Where did I spend the holiday?") it still does. Always on.
+- **Answer check** (`recall.answer_check.relation_conflict`, on): a memory whose facts are a location (lives, moved,
+  city) and conflict with the asked relation does not count as answering while another candidate has the asked
+  relation ("Where am I working now?" no longer falls through to "I moved to Pune" when the reader is unsure of the
+  Zoho memory; it declines). First built for any relation; on dev it declined "Where do I work?" with "I'm a product
+  designer at Grab" (read as a role, next to a husband's job wrongly read as the user's), so it was narrowed to
+  location facts before this amendment.
+
+Development data only (Recallic alone, no LLM; before = commit 4d4ba75e, after = commit 0b50a29a):
+
+| Set | before (correct / wrong / declined) | after |
+|---|---|---|
+| As-of dev + fresh sets 1-4 (all development data now), 350 questions | 259 / 34 / 52 | 259 / 34 / 52 (no question changed) |
+| LoCoMo dev (conversations 1-5), 999 questions: served recall@10, answerable wrongly declined, traps declined | 0.784, 33 / 762, 69 / 237 | identical (no question changed) |
+
+- **Test:** `eval/data/fresh/as_of/scenarios5.jsonl` (60 scenarios, 87 questions; SHA-256 in eval/data/fresh/README.md),
+  written by a separate agent that could not open the repository, asked for at least 20 scenarios that mix two or
+  more kinds of changing fact. Not read before this run. Recallic alone (its own answer), before and after, scored by
+  eval/as_of_eval.py; each run once; published either way.
+- **Decision rule, fixed now:** the fix stays on by default if it adds **no wrong answer** on set 5 (wrong after <=
+  wrong before). If it adds any, `relation_conflict` ships off and the question-analysis change is reviewed. Correct
+  and declined counts are reported whichever way they fall.
+- **Result on set 5 (run once, 6 Dec 11:54):** before 58 correct / 15 wrong / 10 declined / 4 other of 87; after 57 /
+  15 / 11 / 4. No wrong answer added, so by the rule above the fix stays on, but it gained nothing on this set and lost
+  one: "Which company am I at?" (cur_bank_and_salary) went from Razorpay to a decline, because "Moved to Razorpay. CTC
+  34 LPA." is read as a location fact and the guard blocked it next to "joined Flipkart". Files:
+  eval/results/as_of/where_relation/. Set 5 is development data from now on; the follow-up is amendment 13.
+
+## Amendment 13: the location guard only for "where" questions (2026-12-06, before any run on set 6)
+
+Set 5 (now development data) showed the guard of amendment 12 blocking "Moved to Razorpay." (a job change read as a
+location fact) for "Which company am I at?". The guard is for the ambiguity of "where", so it now applies only when the
+question contains "where"; everything else in amendment 12 is unchanged.
+
+Development data only (Recallic alone, no LLM; before = commit 4d4ba75e):
+
+| Set | before (correct / wrong / declined) | after |
+|---|---|---|
+| As-of dev + fresh sets 1-5, 437 questions | 317 / 49 / 62 | 317 / 49 / 62 (no question changed) |
+| LoCoMo dev, 999 questions | served recall@10 0.784, 33 / 762 wrongly declined, 69 / 237 traps declined | identical (no question changed) |
+
+- **Test:** `eval/data/fresh/as_of/scenarios6.jsonl` (60 scenarios, 90 questions; SHA-256 in eval/data/fresh/README.md),
+  written by a separate agent that could not open the repository; asked for at least 25 scenarios mixing kinds of
+  changing fact, many "where" questions about different things and varied verbs for job and home changes. Not read
+  before this run. Recallic alone, before (4d4ba75e) and after (this amendment), each run once; published either way.
+- **Decision rule, fixed now:** the change stays on by default if it adds no wrong answer on set 6 and loses no correct
+  answer. If it adds a wrong answer, `relation_conflict` ships off. If it only loses correct answers (more declines,
+  no new wrong ones), it stays on and the losses are listed.
+- **Result on set 6 (run once, 6 Dec 12:06):** before 52 correct / 6 wrong / 25 declined / 7 other of 90; after
+  identical, no question changed. By the rule above the change stays on. Summary of amendments 12-13: the dogfooding
+  case is fixed ("Where do I work?" -> Zoho; "Where am I working now?" declines instead of "Pune"), and across 1,526
+  development and fresh questions no answer got worse; no gain was measured outside the case itself, because none of
+  these sets triggers it. Files: eval/results/as_of/where_relation/.

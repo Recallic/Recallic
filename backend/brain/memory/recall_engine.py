@@ -1239,7 +1239,10 @@ class RecallEngine:
         read, best, answered, i = [], float("-inf"), False, 0
         # recall.answer_check.relation_conflict: a memory whose facts name another relation than the one asked does not
         # answer while some candidate has the asked relation ("I moved to Pune" for "Where am I working now?")
+        # Only for "where" questions: that is the ambiguity it fixes. "Moved to Razorpay" is read as a location but is a
+        # job change, and must still answer "Which company am I at?" (fresh as-of set 5, cur_bank_and_salary).
         guard = bool((settings.get("recall.answer_check", {}) or {}).get("relation_conflict", False)) and \
+            bool(re.search(r"\bwhere\b", str(query), re.I)) and \
             any((x.get("features") or {}).get("relation_match") for x in memories)
         while i < len(memories):
             size = (max(1, min_read) if i == 0 else 2) if early_exit else len(memories) - i
