@@ -13,6 +13,11 @@ type Plan = "pro" | "cloud";
 const TEAM_SIZES: [string, string][] = [["just me", "Just me"], ["2-10", "2–10 people"], ["11-50", "11–50"], ["51-500", "51–500"], ["500+", "500+"]];
 const PAY: [string, string][] = [["nothing", "Nothing, I'd only use it free"], ["under $20", "Under $20"], ["$20-100", "$20–100"],
     ["$100-500", "$100–500"], ["$500+", "$500 or more"], ["not sure", "Not sure yet"]];
+const FRAMEWORKS: [string, string][] = [["claude-code-cursor", "Claude Code / Cursor (MCP)"], ["langchain", "LangChain / LangGraph"],
+    ["vercel-ai", "Vercel AI SDK"], ["llama-index", "LlamaIndex"], ["crewai", "CrewAI"], ["n8n-dify", "n8n / Dify / Flowise"],
+    ["own-code", "My own code (Python / TypeScript)"], ["other", "Something else"]];
+const VOLUME: [string, string][] = [["under 100", "Under 100"], ["100-1k", "100–1,000"], ["1k-10k", "1,000–10,000"],
+    ["10k-100k", "10,000–100,000"], ["100k+", "Over 100,000"], ["not sure", "Not sure yet"]];
 
 const OPEN_SOURCE = [
     "No LLM calls to store or recall memories",
@@ -59,6 +64,8 @@ function WaitlistForm({ plan }: { plan: Plan }) {
     const [email, setEmail] = useState("");
     const [team, setTeam] = useState("");
     const [pay, setPay] = useState("");
+    const [framework, setFramework] = useState("");
+    const [volume, setVolume] = useState("");
     const [useCase, setUseCase] = useState("");
     const [token, setToken] = useState("");
     const [state, setState] = useState<"idle" | "sending" | "done" | "error">("idle");
@@ -91,7 +98,8 @@ function WaitlistForm({ plan }: { plan: Plan }) {
         try {
             const r = await fetch(`${DEMO_API}/waitlist`, {
                 method: "POST", headers: { "Content-Type": "application/json" },
-                body: JSON.stringify({ turnstile: token, plan, email, team_size: team || null, pay_monthly: pay || null, use_case: useCase }),
+                body: JSON.stringify({ turnstile: token, plan, email, team_size: team || null, pay_monthly: pay || null,
+                                       framework: framework || null, messages_per_day: volume || null, use_case: useCase }),
             });
             const body = await r.json().catch(() => ({}));
             if (!r.ok) throw new Error(body.detail || "Something went wrong. Please try again.");
@@ -125,6 +133,20 @@ function WaitlistForm({ plan }: { plan: Plan }) {
                 <select value={pay} onChange={(e) => setPay(e.target.value)} className={field}>
                     <option value="">Choose…</option>
                     {PAY.map(([v, l]) => <option key={v} value={v}>{l}</option>)}
+                </select>
+            </label>
+            <label className="block">
+                <span className="text-ink-2">Which framework or tool would you use it with?</span>
+                <select value={framework} onChange={(e) => setFramework(e.target.value)} className={field}>
+                    <option value="">Choose…</option>
+                    {FRAMEWORKS.map(([v, l]) => <option key={v} value={v}>{l}</option>)}
+                </select>
+            </label>
+            <label className="block">
+                <span className="text-ink-2">About how many messages a day would it remember?</span>
+                <select value={volume} onChange={(e) => setVolume(e.target.value)} className={field}>
+                    <option value="">Choose…</option>
+                    {VOLUME.map(([v, l]) => <option key={v} value={v}>{l}</option>)}
                 </select>
             </label>
             <label className="block">

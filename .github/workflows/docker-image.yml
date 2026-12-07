@@ -1,0 +1,125 @@
+name: Docker image
+
+# Publishes the self-hosted server image to GitHub Container Registry:
+#   ghcr.io/recallic/recallic:<version>, :<major>.<minor> and :latest   (linux/amd64 + linux/arm64)
+# Push a tag like v1.0.0 to publish. Run it by hand (Actions -> Docker image -> Run) to build and test without
+# publishing. Each architecture builds on its own native runner (no emulation), then one multi-arch tag is made and
+# the published image is started once and must answer /health.
+#
+# First publish only: the package is private by default. Make it public once in
+# GitHub -> Recallic org -> Packages -> recallic -> Package settings -> Change visibility.
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  IMAGE: ghcr.io/recallic/recallic
+
+jobs:
+  build:
+    name: build ${{ matrix.platform }}
+    strategy:
+      fail-fast: true
+      matrix:
+        include:
+          - platform: linux/amd64
+            os: ubuntu-24.04
+          - platform: linux/arm64
+            os: ubuntu-24.04-arm
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: docker/setup-buildx-action@v4
+      - name: Log in to GHCR
+        if: github.event_name == 'push'
+        uses: docker/login-action@v4
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Build (and push by digest on a tag)
+        id: build
+        uses: docker/build-push-action@v7
+        with:
+          context: .
+          platforms: ${{ matrix.platform }}
+          labels: |
+            org.opencontainers.image.source=https://github.com/Recallic/Recallic
+            org.opencontainers.image.description=Recallic: self-hosted, LLM-free memory for AI agents
+            org.opencontainers.image.licenses=FSL-1.1-ALv2
+          outputs: ${{ github.event_name == 'push' && format('type=image,name={0},push-by-digest=true,name-canonical=true,push=true', env.IMAGE) || 'type=docker,name=recallic:ci' }}
+          cache-from: type=gha,scope=${{ matrix.platform }}
+          cache-to: type=gha,mode=max,scope=${{ matrix.platform }}
+      - name: Start once and answer /health (manual runs)
+        if: github.event_name != 'push'
+        run: |
+          docker run -d --name recallic -p 127.0.0.1:8000:8000 recallic:ci
+          for i in $(seq 1 90); do curl -sf http://127.0.0.1:8000/health && exit 0; sleep 10; done
+          docker logs recallic | tail -50; exit 1
+      - name: Save the digest
+        if: github.event_name == 'push'
+        run: |
+          mkdir -p /tmp/digests
+          touch "/tmp/digests/${DIGEST#sha256:}"
+        env:
+          DIGEST: ${{ steps.build.outputs.digest }}
+      - uses: actions/upload-artifact@v7
+        if: github.event_name == 'push'
+        with:
+          name: digest-${{ matrix.os }}
+          path: /tmp/digests/*
+          retention-days: 1
+
+  publish:
+    name: tag and test
+    if: github.event_name == 'push'
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          path: /tmp/digests
+          pattern: digest-*
+          merge-multiple: true
+      - uses: docker/setup-buildx-action@v4
+      - uses: docker/login-action@v4
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - id: meta
+        uses: docker/metadata-action@v6
+        with:
+          images: ${{ env.IMAGE }}
+          tags: |
+            type=semver,pattern={{version}}
+            type=semver,pattern={{major}}.{{minor}}
+            type=raw,value=latest
+      - name: Make the multi-arch tags
+        working-directory: /tmp/digests
+        run: |
+          docker buildx imagetools create $(jq -cr '.tags | map("-t " + .) | join(" ")' <<< "$DOCKER_METADATA_OUTPUT_JSON") \
+            $(printf "$IMAGE@sha256:%s " *)
+          docker buildx imagetools inspect "$IMAGE:$VERSION"
+        env:
+          VERSION: ${{ steps.meta.outputs.version }}
+      - name: Start the published image once and answer /health
+        run: |
+          docker run -d --name recallic -p 127.0.0.1:8000:8000 "$IMAGE:$VERSION"
+          for i in $(seq 1 90); do curl -sf http://127.0.0.1:8000/health && exit 0; sleep 10; done
+          docker logs recallic | tail -50; exit 1
+        env:
+          VERSION: ${{ steps.meta.outputs.version }}

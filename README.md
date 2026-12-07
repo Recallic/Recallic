@@ -246,6 +246,14 @@ pip install recallic                                       # Python SDK + recall
 npm install recallic                                       # TypeScript / Node 18+
 ```
 
+Or the prebuilt image, no clone and no build (linux/amd64 and arm64):
+
+```bash
+docker run -d --name recallic -p 127.0.0.1:8000:8000 -v recallic-data:/data ghcr.io/recallic/recallic:latest
+docker exec recallic cat /data/.admin_key                  # your admin key (then: rm it)
+docker exec recallic python -m backend.tools.keys create --user alice
+```
+
 ```python
 from recallic import Memory
 mem = Memory(api_key="rx_...")

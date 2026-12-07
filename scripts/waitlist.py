@@ -19,6 +19,8 @@ import urllib.request
 
 PAY_ORDER = ["nothing", "under $20", "$20-100", "$100-500", "$500+", "not sure", None]
 TEAM_ORDER = ["just me", "2-10", "11-50", "51-500", "500+", None]
+FRAMEWORK_ORDER = ['claude-code-cursor', 'langchain', 'vercel-ai', 'llama-index', 'crewai', 'n8n-dify', 'own-code', 'other'] + [None]
+VOLUME_ORDER = ['under 100', '100-1k', '1k-10k', '10k-100k', '100k+', 'not sure'] + [None]
 
 
 def env(name):
@@ -75,7 +77,8 @@ def main():
     es = entries()
     if args.csv:
         with open(args.csv, "w", newline="") as f:
-            w = csv.DictWriter(f, fieldnames=["plan", "email", "team_size", "pay_monthly", "use_case", "country",
+            w = csv.DictWriter(f, fieldnames=["plan", "email", "team_size", "pay_monthly", "framework", "messages_per_day",
+                                              "use_case", "country",
                                               "first_signup", "last_signup"])
             w.writeheader()
             for e in es:
@@ -85,7 +88,8 @@ def main():
     if args.list:
         for e in es:
             print(f"{e.get('first_signup', '')[:10]}  {e.get('plan', ''):5}  {e.get('email', ''):35}  "
-                  f"pay {str(e.get('pay_monthly')):10}  team {str(e.get('team_size')):8}  {e.get('country') or ''}  "
+                  f"pay {str(e.get('pay_monthly')):10}  team {str(e.get('team_size')):8}  "
+                  f"{str(e.get('framework')):18}  {str(e.get('messages_per_day')):9}  {e.get('country') or ''}  "
                   f"{(e.get('use_case') or '')[:60]}")
         return
 
@@ -100,6 +104,8 @@ def main():
         print(f"  would pay something: {paying} of {len(sub)}")
         table("  per month they'd expect to pay", collections.Counter(e.get("pay_monthly") for e in sub), PAY_ORDER)
         table("  team size", collections.Counter(e.get("team_size") for e in sub), TEAM_ORDER)
+        table("  framework", collections.Counter(e.get("framework") for e in sub), FRAMEWORK_ORDER)
+        table("  messages per day", collections.Counter(e.get("messages_per_day") for e in sub), VOLUME_ORDER)
         table("  country", collections.Counter(e.get("country") for e in sub), [])
 
 

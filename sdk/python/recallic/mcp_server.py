@@ -54,6 +54,15 @@ INSTRUCTIONS = (
     "you recalled, call update_memory on that memory instead of storing a second, contradicting one."
 )
 
+LOCAL_INSTRUCTIONS = (  # RECALLIC_LOCAL_DIR: only recall, store, forget and export exist
+    "Recallic is the user's long-term memory. Call recall_memory before answering questions that may "
+    "depend on what the user told you earlier. Each memory is dated; a fact stays true until a later memory changes "
+    "it. If the status is ABSTAINED, Recallic is not sure the memories shown answer the question: use them only if one "
+    "clearly does, otherwise say you don't know; with NO_MATCH, say you don't know rather than guessing. Call "
+    "store_memory when the user shares a durable fact or preference, or changes one (the newer memory wins). Call "
+    "forget_memory when the user asks you to forget something."
+)
+
 TOOLS = [
     {"name": "recall_memory",
      "description": "Answer a question from what the user told you in earlier conversations. Use it before answering "
@@ -177,13 +186,45 @@ def _log(*args):
     print(*args, file=sys.stderr, flush=True)
 
 
+# Tools that work on the embedded engine (RECALLIC_LOCAL_DIR): the others need a Recallic server.
+LOCAL_TOOLS = ("recall_memory", "store_memory", "forget_memory", "export_memories")
+
+
+class _Local:
+    """LocalMemory (pip install "recallic[local]") behind the calls RecallicMCP makes of Memory: memories live in a
+    folder on this machine, no server, no API key."""
+
+    def __init__(self, path, agent_id):
+        from . import LocalMemory  # ImportError with the install hint when recallic-engine is missing
+        self.m = LocalMemory(path, agent_id=agent_id)
+
+    def spaces(self):
+        return []
+
+    def recall(self, query, limit=5, agent_id=None, keep_on_decline=None, deep=None, **_):
+        try:
+            return self.m.recall(query, agent_id=agent_id, limit=limit, deep=deep, keep_on_decline=keep_on_decline)
+        except TypeError:  # recallic-engine before 0.1.6
+            return self.m.recall(query, agent_id=agent_id, limit=limit, deep=deep)
+
+    def store(self, content, agent_id=None, memory_type="private", **_):
+        return self.m.store(content, agent_id=agent_id, memory_type=memory_type)
+
+    def delete(self, memory_id, **_):
+        return self.m.delete(memory_id)
+
+    def export(self, **_):
+        return self.m.export()
+
+
 class RecallicMCP:
-    def __init__(self, memory, agent_id="mcp", user_id=None, space=None):
+    def __init__(self, memory, agent_id="mcp", user_id=None, space=None, local=False):
         # user_id: with a "service" key, the end user this server acts for (RECALLIC_USER_ID); None: the key's own user
         # space: with a Recallic Spaces key, the space store_memory writes to by default (RECALLIC_SPACE, name or id)
         self.memory, self.agent_id, self.user_id = memory, agent_id, user_id or None
         self._u = {"user_id": self.user_id} if self.user_id else {}  # passed only when set
         self.default_space, self._space_rows = space or None, None
+        self.local = local  # embedded engine: only LOCAL_TOOLS
 
     # -- Recallic Spaces ----------------------------------------------------
     def _spaces(self):
@@ -213,6 +254,8 @@ class RecallicMCP:
 
     def tools(self):
         """The tool list, with the spaces this key can use named in the descriptions (Recallic Spaces only)."""
+        if self.local:
+            return [t for t in TOOLS if t["name"] in LOCAL_TOOLS]
         rows = self._spaces()
         if not rows:
             return TOOLS
@@ -338,7 +381,7 @@ class RecallicMCP:
         handlers = {"recall_memory": self._recall, "store_memory": self._store, "confirm_answer": self._confirm,
                     "forget_memory": self._forget, "update_memory": self._update, "relevant_memories": self._relevant, "export_memories": self._export,
                     "record_decision": self._record_decision, "why": self._why}
-        if name not in handlers:
+        if name not in handlers or (self.local and name not in LOCAL_TOOLS):
             raise KeyError(name)
         return handlers[name](**(args or {}))
 
@@ -353,7 +396,8 @@ class RecallicMCP:
                 asked = params.get("protocolVersion")
                 version = asked if asked in SUPPORTED_VERSIONS else SUPPORTED_VERSIONS[0]
                 result = {"protocolVersion": version, "capabilities": {"tools": {"listChanged": False}},
-                          "serverInfo": SERVER_INFO, "instructions": INSTRUCTIONS}
+                          "serverInfo": SERVER_INFO,
+                          "instructions": LOCAL_INSTRUCTIONS if self.local else INSTRUCTIONS}
             elif method == "ping":
                 result = {}
             elif method == "tools/list":
@@ -372,7 +416,8 @@ class RecallicMCP:
             return {"jsonrpc": "2.0", "id": mid, "error": {"code": -32603, "message": str(e)}}
         return {"jsonrpc": "2.0", "id": mid, "result": result}
 
-    def serve(self, stdin=sys.stdin, stdout=sys.stdout):
+    def serve(self, stdin=None, stdout=None):
+        stdin, stdout = stdin or sys.stdin, stdout or sys.stdout  # looked up per call, not when the module loads
         for line in stdin:
             line = line.strip()
             if not line:
@@ -390,11 +435,37 @@ class RecallicMCP:
                 stdout.flush()
 
 
-def main():
+def _main_local(path, argv):
+    """RECALLIC_LOCAL_DIR: memory in a folder on this machine (embedded engine), no server or key.
+    `recallic-mcp --warmup` downloads the models once (about 630 MB, a few minutes) and exits, so that an MCP client's
+    first tool call does not wait for the download."""
+    stdout = sys.stdout
+    sys.stdout = sys.stderr  # the engine's own log lines must never reach the protocol channel
+    agent = os.environ.get("RECALLIC_AGENT_ID") or "mcp"
+    try:
+        local = _Local(path, agent)
+    except ImportError as e:
+        _log(str(e))
+        return 1
+    if "--warmup" in argv:
+        _log(f"recallic: loading the local models (downloads them on first use) for {path} ...")
+        info = local.m.warm_up() if hasattr(local.m, "warm_up") else {}
+        _log(f"recallic: ready {info}")
+        return 0
+    _log(f"recallic MCP server ready (local memory in {path})")
+    RecallicMCP(local, agent, local=True).serve(stdout=stdout)
+    return 0
+
+
+def main(argv=None):
+    argv = sys.argv[1:] if argv is None else argv
+    local_dir = os.environ.get("RECALLIC_LOCAL_DIR")
+    if local_dir:
+        return _main_local(os.path.expanduser(local_dir), argv)
     from .memory import Memory
     key = (os.environ.get("RECALLIC_API_KEY") or os.environ.get("RECALLIX_API_KEY"))
     if not key:
-        _log("RECALLIC_API_KEY is not set")
+        _log("RECALLIC_API_KEY is not set (or set RECALLIC_LOCAL_DIR to keep memory in a local folder, no server)")
         return 1
     memory = Memory(api_key=key, base_url=(os.environ.get("RECALLIC_URL") or os.environ.get("RECALLIX_URL") or "http://localhost:8000"))
     _log(f"recallic MCP server ready ({os.environ.get('RECALLIC_URL') or os.environ.get('RECALLIX_URL') or 'http://localhost:8000'})")

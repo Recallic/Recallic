@@ -53,9 +53,16 @@ class LocalMemory:
                  "memory_type": i.get("memory_type")} for i in items]
         return self._mm.store_many(self._uid(user_id), rows, agent_id=agent_id or self.agent_id, memory_type=memory_type)
 
-    def recall(self, query, user_id=None, agent_id=None, limit=10, mode=None, deep=None):
+    def recall(self, query, user_id=None, agent_id=None, limit=10, mode=None, deep=None, keep_on_decline=None):
         return self._mm.retrieve(self._uid(user_id), query, agent_id=agent_id or self.agent_id, limit=limit,
-                                 mode=mode, deep=deep)
+                                 mode=mode, deep=deep, keep_on_decline=keep_on_decline)
+
+    def warm_up(self):
+        """Loads (on first use: downloads) the embedding model and the answer check now instead of at the first store
+        and recall; writes nothing. For MCP clients, whose first tool call would otherwise wait for the download."""
+        from backend.brain.features.answer_check import AnswerChecker
+        self._mm.semantic.embed("warm up")
+        return {"embedder": self._mm.semantic.model_name, "answer_check": AnswerChecker.from_config() is not None}
 
     def delete(self, memory_id, user_id=None):
         return self._mm.delete(self._uid(user_id), memory_id)

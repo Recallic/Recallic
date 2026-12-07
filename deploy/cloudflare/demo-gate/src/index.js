@@ -5,7 +5,7 @@
  *   GET  /health                         (token)      wakes the demo server
  *   POST /store    { content }           (token)      at most 5 messages per visitor per day
  *   POST /recall   { query }             (token)
- *   POST /waitlist { turnstile, plan, email, team_size, pay_monthly, use_case }   Pro / Cloud waitlist (no token)
+ *   POST /waitlist { turnstile, plan, email, team_size, pay_monthly, framework, messages_per_day, use_case }   Pro / Cloud waitlist (no token)
  *   POST /spaces-access { turnstile, name, email, company, team_size, agents, message }   Spaces early access (no token)
  *
  * Every limit lives in Upstash Redis, so it survives the demo server sleeping or being redeployed:
@@ -28,6 +28,8 @@ const WAITLIST_PER_IP_PER_DAY = 10;
 const PLANS = ["pro", "cloud"];
 const TEAM_SIZES = ["just me", "2-10", "11-50", "51-500", "500+"];
 const PAY_OPTIONS = ["nothing", "under $20", "$20-100", "$100-500", "$500+", "not sure"];
+const FRAMEWORKS = ["claude-code-cursor", "langchain", "vercel-ai", "llama-index", "crewai", "n8n-dify", "own-code", "other"];
+const VOLUMES = ["under 100", "100-1k", "1k-10k", "10k-100k", "100k+", "not sure"];
 const ACCESS_PER_IP_PER_DAY = 5;
 const SPACES_TEAM = ["1-10", "11-50", "51-200", "200+"];
 const SPACES_AGENTS = ["none yet", "1-5", "6-20", "20+"];
@@ -127,6 +129,8 @@ async function waitlist(request, env, ip, origin) {
     if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/.test(email)) return reply(422, { detail: "Please enter a valid email address." }, origin);
     const team = TEAM_SIZES.includes(b.team_size) ? b.team_size : null;
     const pay = PAY_OPTIONS.includes(b.pay_monthly) ? b.pay_monthly : null;
+    const framework = FRAMEWORKS.includes(b.framework) ? b.framework : null;
+    const volume = VOLUMES.includes(b.messages_per_day) ? b.messages_per_day : null;
     const useCase = typeof b.use_case === "string" ? b.use_case.trim().slice(0, 500) : "";
     if (!(await human(env, b.turnstile, ip))) return reply(403, { detail: "The human check did not pass. Please reload the page." }, origin);
     const day = new Date().toISOString().slice(0, 10);
@@ -136,7 +140,7 @@ async function waitlist(request, env, ip, origin) {
     const [old] = await redis(env, [["HGET", "waitlist", field]]);
     let first = now;
     try { first = old ? JSON.parse(old).first_signup || now : now; } catch { /* keep now */ }
-    const entry = { plan, email, team_size: team, pay_monthly: pay, use_case: useCase,
+    const entry = { plan, email, team_size: team, pay_monthly: pay, framework, messages_per_day: volume, use_case: useCase,
                     country: request.headers.get("CF-IPCountry") || null, first_signup: first, last_signup: now };
     await redis(env, [["HSET", "waitlist", field, JSON.stringify(entry)]]);
     return reply(200, { ok: true, updated: Boolean(old) }, origin);

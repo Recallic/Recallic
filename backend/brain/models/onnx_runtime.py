@@ -49,20 +49,39 @@ DOWNLOADS = {
 }
 
 
+# Download sizes shown in the one-line notice before a first download (model.onnx files at the pinned revisions).
+_APPROX_MB = {"BAAI/bge-small-en-v1.5": 130, "cross-encoder/ms-marco-MiniLM-L-6-v2": 90,
+              "deepset/roberta-base-squad2": 500}
+
+
 def _download(model_name, path):
     """Fills `path` with model.onnx + tokenizer files from the Hugging Face Hub (first use only; models.onnx.download)."""
     spec = DOWNLOADS.get(model_name)
     if spec is None or not (settings.get("models.onnx", {}) or {}).get("download", True):
         return False
+    import logging
     import shutil
+    import sys
     from huggingface_hub import hf_hub_download, snapshot_download
     repo, rev, onnx_file, tok_repo, tok_rev, pooling = spec
     os.makedirs(path, exist_ok=True)
     tmp = os.path.join(path, "model.onnx.part")
-    shutil.copyfile(hf_hub_download(repo, onnx_file, revision=rev), tmp)
-    tok = snapshot_download(tok_repo or repo, revision=tok_rev if tok_repo else rev,
-                            allow_patterns=["tokenizer*", "vocab*", "merges.txt", "special_tokens_map.json",
-                                            "config.json"])
+    size = _APPROX_MB.get(model_name)
+    print(f"Recallic: downloading {model_name}{f' (about {size} MB)' if size else ''} from the Hugging Face Hub. "
+          f"First use only; saved under {path}.", file=sys.stderr, flush=True)
+    # The Hub answers anonymous downloads with a warning header ("You are sending unauthenticated requests ... set a
+    # HF_TOKEN") that huggingface_hub prints as a warning. These are public models and need no token, so the
+    # library's warnings are held back for the download only (errors still show; a set HF_TOKEN is still used).
+    hub_log = logging.getLogger("huggingface_hub")
+    level = hub_log.level
+    hub_log.setLevel(logging.ERROR)
+    try:
+        shutil.copyfile(hf_hub_download(repo, onnx_file, revision=rev), tmp)
+        tok = snapshot_download(tok_repo or repo, revision=tok_rev if tok_repo else rev,
+                                allow_patterns=["tokenizer*", "vocab*", "merges.txt", "special_tokens_map.json",
+                                                "config.json"])
+    finally:
+        hub_log.setLevel(level)
     for name in os.listdir(tok):
         src = os.path.join(tok, name)
         if os.path.isfile(src):

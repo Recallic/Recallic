@@ -69,7 +69,9 @@ mem.decisions(subject="orders database")        # every decision, with its histo
 
 ## Changes
 
-* **Unreleased**: `decide()`, `decisions()` and `why()`; the MCP server has `record_decision` and `why` tools.
+* **0.3.7**: `decide()`, `decisions()` and `why()`; the MCP server has `record_decision` and `why` tools.
+  `RECALLIC_LOCAL_DIR` runs the MCP server on `LocalMemory` (no server, no key); `recallic-mcp --warmup` downloads the
+  models ahead of time.
 
 * **0.3.5**: `context()` and `answer()` (above); the MCP `recall_memory` tool also shows dated memories when Recallic
   is unsure, marked as such; `pip install "recallic[local]"` adds `LocalMemory` (Recallic in your own process, no server).
@@ -100,5 +102,26 @@ default: the key's own user). `uvx recallic` starts the same server.
 
 Tools: `recall_memory`, `store_memory`, `record_decision`, `why`, `confirm_answer`, `relevant_memories`,
 `update_memory`, `forget_memory`, `export_memories` (`record_decision` and `why` need a server with decision memory).
+
+### No server: memory in a local folder
+
+`pip install "recallic[local]"` (Python 3.10+), then download the models once (about 630 MB, a few minutes):
+
+```bash
+RECALLIC_LOCAL_DIR=~/.recallic-local recallic-mcp --warmup
+```
+
+```json
+"mcpServers": {
+  "recallic": {
+    "command": "recallic-mcp",
+    "env": {"RECALLIC_LOCAL_DIR": "~/.recallic-local", "RECALLIC_AGENT_ID": "claude-desktop"}
+  }
+}
+```
+
+Memories stay in that folder on your machine; no API key, no LLM. Tools in this mode: `recall_memory`,
+`store_memory`, `forget_memory`, `export_memories`. Use the full path to `recallic-mcp` (`which recallic-mcp`) if your
+MCP client doesn't see your virtualenv.
 
 License: Apache-2.0.
