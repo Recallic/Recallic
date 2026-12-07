@@ -75,6 +75,9 @@ Start from a template:
 
 Want it hosted, or team features (shared spaces, permissions, an audit log)? [Join the Cloud / Pro waitlist](https://www.recallic.com/#pricing).
 
+Building an agent and want help setting up its memory? [Start a discussion](https://github.com/Recallic/Recallic/discussions)
+or write to hello@recallic.com. Early teams get free hands-on setup help.
+
 ## Recallic vs Mem0, Zep and Letta
 
 | | **Recallic** | Mem0 | Zep | Letta |

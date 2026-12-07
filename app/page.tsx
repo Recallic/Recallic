@@ -43,6 +43,17 @@ export default function HomePage() {
                 <Reveal delay={0.64}>
                     <ListedOn className="mt-6" />
                 </Reveal>
+                <Reveal delay={0.72}>
+                    <p className="mt-3 text-[14px] text-ink-2">
+                        Building an agent and want help setting up its memory?{" "}
+                        <a href="https://github.com/Recallic/Recallic/discussions" target="_blank" rel="noopener noreferrer"
+                           className="font-medium text-ink underline-offset-4 hover:text-accent hover:underline">Start a discussion</a>{" "}
+                        or write to{" "}
+                        <a href="mailto:hello@recallic.com"
+                           className="font-medium text-ink underline-offset-4 hover:text-accent hover:underline">hello@recallic.com</a>.
+                        Early teams get free hands-on setup help.
+                    </p>
+                </Reveal>
             </Section>
 
             {/* How it compares, in plain numbers */}
