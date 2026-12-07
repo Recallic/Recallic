@@ -68,6 +68,11 @@ res = mem.answer("Where do I live?", llm=my_llm)                  # your LLM + R
 No install: [try it in your browser](https://www.recallic.com/demo). One-click Render, no-Docker setup, MCP and the
 LangChain, LlamaIndex, CrewAI, n8n, Dify, Open WebUI and other integrations: [Getting started](#getting-started).
 
+Start from a template:
+[Claude Code / Claude Desktop / Cursor](https://github.com/Recallic/recallic-claude-mcp) (local, no server or key),
+[Next.js chatbot with the Vercel AI SDK](https://github.com/Recallic/recallic-vercel-ai-chatbot),
+[LangChain agent](https://github.com/Recallic/recallic-langchain-agent).
+
 Want it hosted, or team features (shared spaces, permissions, an audit log)? [Join the Cloud / Pro waitlist](https://www.recallic.com/#pricing).
 
 ## Recallic vs Mem0, Zep and Letta
