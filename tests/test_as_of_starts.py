@@ -58,8 +58,8 @@ def test_relative_starts(starts_on, text, day, expected):
     assert start(text, day) == expected
 
 
-def test_off_by_default():
-    assert start("I'm joining them on March 3.", "2025-01-20") == "2025-01-20"
+def test_defaults():  # future_starts on, relative_starts off (9 Dec 2026, held-out set 8)
+    assert start("I'm joining them on March 3.", "2025-01-20") == "2025-03-03"
     assert start("joined Zomato last week", "2024-03-04") == "2024-03-04"
 
 

@@ -24,7 +24,8 @@ Code: `backend/brain/features/as_of.py` (`future_start`, `relative_start`, `pend
 | Update scenarios + Gemini upd1-8, 9 sets | 178 / 26 / 50 / 25 | identical (0 changed) |
 | LoCoMo dev, 999 q | recall@10 0.785, 33/760 wrongly declined, 69/237 traps declined | identical |
 
-LoCoMo median recall latency 466 -> 561 ms with ON (not yet separated from machine load; to check).
+LoCoMo median recall latency 466 -> 561 ms with ON in the first run; the check itself costs 0.7 ms per question (50
+memories), and a quiet re-run gave 517 ms (`on/locomo_dev_rerun.json`, other numbers identical): machine noise.
 Remaining dev wrong answers are reader misses, not dates ("reporting to Tomasz" not read as a manager; "studying"
 answered with the employer; "joined Zomato" answered "Gurugram").
 
@@ -57,3 +58,5 @@ data seen). Scored ONCE, OFF vs ON, Recallic alone. Decision rule, fixed before 
   "end of next month", "not until next September"; back-dated: "three months ago", "6 months at X already", "back in
   December", "since last March", "last summer", "back in june". Some misses are the reader choosing the older memory.
 - Set 8 is development data from now on; any fix for these phrasings needs a set 9.
+
+**Decision (9 Dec 2026, owner):** `future_starts` ON by default; `relative_starts` stays OFF.
