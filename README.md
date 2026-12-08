@@ -18,6 +18,7 @@ the SDKs and integrations are Apache-2.0. Details: [License](#license).
 [![Dify Marketplace](https://img.shields.io/badge/Dify_Marketplace-Recallic-1C64F2)](https://marketplace.dify.ai/plugins/recallic/recallic)
 [![LangChain docs](https://img.shields.io/badge/LangChain_docs-RecallicMiddleware-1C3C3C)](https://docs.langchain.com/oss/python/integrations/middleware)
 [![Recallic MCP server](https://glama.ai/mcp/servers/Recallic/Recallic/badges/score.svg)](https://glama.ai/mcp/servers/Recallic/Recallic)
+[![Hermes Agent](https://img.shields.io/badge/Hermes_Agent-plugin_catalog-7C3AED)](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/recallic.yaml)
 
 [![Watch the 50-second demo: a week of messy texting, three answers, and one honest decline](public/videos/recallic-demo-poster.jpg)](https://www.recallic.com/videos/recallic-demo.mp4)
 

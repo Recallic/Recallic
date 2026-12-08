@@ -5,6 +5,7 @@ export const LISTINGS = [
     { name: "Dify Marketplace", href: "https://marketplace.dify.ai/plugins/recallic/recallic" },
     { name: "MCP Registry", href: "https://registry.modelcontextprotocol.io/v0/servers?search=com.recallic/recallic" },
     { name: "Glama", href: "https://glama.ai/mcp/servers/Recallic/Recallic" },
+    { name: "Hermes Agent", href: "https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/recallic.yaml" },
 ];
 
 export function ListedOn({ className = "" }: { className?: string }) {
