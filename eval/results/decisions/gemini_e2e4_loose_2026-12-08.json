@@ -1,0 +1,1911 @@
+{
+ "data": "eval/data/fresh/decisions_e2e/gemini_e2e4.jsonl",
+ "scenarios": 25,
+ "non_json_lines_skipped": 2,
+ "settings": {
+  "recall.decisions": {
+   "enabled": true,
+   "from_text": false,
+   "loose": true
+  }
+ },
+ "summary": {
+  "why": {
+   "correct": 5,
+   "missed": 1,
+   "n": 6
+  },
+  "what": {
+   "correct": 2,
+   "missed": 23,
+   "n": 25
+  },
+  "still": {
+   "correct": 22,
+   "missed": 8,
+   "n": 30
+  },
+  "before": {
+   "missed": 5,
+   "correct": 10,
+   "n": 15
+  },
+  "over": {
+   "correct": 25,
+   "missed": 1,
+   "n": 26
+  },
+  "not_in_log": {
+   "correct": 25,
+   "n": 25
+  },
+  "all": {
+   "correct": 89,
+   "missed": 38,
+   "n": 127
+  },
+  "answerable": {
+   "correct": 64,
+   "missed": 38,
+   "n": 102
+  }
+ },
+ "traps": {
+  "questions": 3723,
+  "asked": 93075,
+  "answered_from_a_decision": 0
+ },
+ "rows": [
+  {
+   "scenario": "s01",
+   "kind": "what",
+   "question": "what db runs our wallet ledger right now?",
+   "decided": true,
+   "answer": "The decision on wallet ledger database is PostgreSQL 16 on RDS (decided 18 May 2026).",
+   "question_kind": "what",
+   "expected": [
+    "PostgreSQL 16 on RDS"
+   ],
+   "forbidden": [
+    "MySQL 8 on RDS"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s01",
+   "kind": "still",
+   "question": "still on MySQL for the ledger?",
+   "decided": true,
+   "answer": "No. Wallet ledger database changed from MySQL 8 on RDS to PostgreSQL 16 on RDS on 18 May 2026; the current decision is PostgreSQL 16 on RDS.",
+   "question_kind": "still",
+   "expected": [
+    "PostgreSQL 16 on RDS"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s01",
+   "kind": "before",
+   "question": "what db did we run before pg?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "MySQL 8 on RDS"
+   ],
+   "forbidden": [
+    "CockroachDB"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s01",
+   "kind": "over",
+   "question": "why pick PostgreSQL 16 on RDS over MySQL?",
+   "decided": true,
+   "answer": "PostgreSQL 16 on RDS was chosen for wallet ledger database on 18 May 2026 because: serializable isolation for double-spend safety; partial indexes on active holds. It replaced MySQL 8 on RDS (decided 12 Jan 2026).",
+   "question_kind": "over",
+   "expected": [
+    "serializable isolation for double-spend safety",
+    "partial indexes on active holds"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s01",
+   "kind": "not_in_log",
+   "question": "did DANA migrate their main ledger to TiDB last year?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s02",
+   "kind": "what",
+   "question": "which cloud region hosts prod now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "AWS ap-southeast-3 Jakarta"
+   ],
+   "forbidden": [
+    "AWS ap-southeast-1 Singapore"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s02",
+   "kind": "still",
+   "question": "are we still running prod out of Singapore?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "AWS ap-southeast-3 Jakarta"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s02",
+   "kind": "over",
+   "question": "why move to Jakarta over Singapore?",
+   "decided": true,
+   "answer": "AWS ap-southeast-3 Jakarta was chosen for primary AWS region on 22 Jul 2026 because: OJK and BI local data residency rule; lower latency to local banks. It replaced AWS ap-southeast-1 Singapore (decided 18 Jan 2026).",
+   "question_kind": "over",
+   "expected": [
+    "OJK and BI local data residency rule",
+    "lower latency to local banks"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s02",
+   "kind": "still",
+   "question": "still using ECS Fargate for backend services?",
+   "decided": true,
+   "answer": "Yes. The decision on container runtime is still Amazon ECS Fargate (decided 25 Feb 2026).",
+   "question_kind": "still",
+   "expected": [
+    "Amazon ECS Fargate"
+   ],
+   "forbidden": [
+    "Amazon EKS"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s02",
+   "kind": "not_in_log",
+   "question": "which Jakarta ISP peers with our Direct Connect?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s03",
+   "kind": "what",
+   "question": "what handles QRIS settlement queuing now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Apache Kafka on Confluent Cloud"
+   ],
+   "forbidden": [
+    "Redis Pub/Sub",
+    "Amazon SQS FIFO"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s03",
+   "kind": "still",
+   "question": "still on SQS FIFO for QRIS callbacks?",
+   "decided": true,
+   "answer": "No. QRIS callback event queue changed from Amazon SQS FIFO to Apache Kafka on Confluent Cloud on 21 Sep 2026; the current decision is Apache Kafka on Confluent Cloud.",
+   "question_kind": "still",
+   "expected": [
+    "Apache Kafka on Confluent Cloud"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s03",
+   "kind": "before",
+   "question": "what queue did we use right before Confluent Kafka?",
+   "decided": true,
+   "answer": "Before Apache Kafka on Confluent Cloud, the decision on QRIS callback event queue was Amazon SQS FIFO (decided 9 Apr 2026). Earlier: Redis Pub/Sub (25 Jan 2026).",
+   "question_kind": "before",
+   "expected": [
+    "Amazon SQS FIFO"
+   ],
+   "forbidden": [
+    "RabbitMQ"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s03",
+   "kind": "over",
+   "question": "why pick Confluent Kafka over SQS FIFO?",
+   "decided": true,
+   "answer": "Apache Kafka on Confluent Cloud was chosen for QRIS callback event queue on 21 Sep 2026 because: 30-day replay for fraud scoring; stream joins with bank feeds. It replaced Amazon SQS FIFO (decided 9 Apr 2026).",
+   "question_kind": "over",
+   "expected": [
+    "30-day replay for fraud scoring",
+    "stream joins with bank feeds"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s03",
+   "kind": "not_in_log",
+   "question": "whats our dead-letter queue retry backoff in seconds?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s04",
+   "kind": "what",
+   "question": "which vendor does KTP e-KYC and liveness now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Vida"
+   ],
+   "forbidden": [
+    "Verihubs"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s04",
+   "kind": "still",
+   "question": "still using Verihubs for KTP verification?",
+   "decided": true,
+   "answer": "No. KTP OCR and liveness vendor changed from Verihubs to Vida on 14 Aug 2026; the current decision is Vida.",
+   "question_kind": "still",
+   "expected": [
+    "Vida"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s04",
+   "kind": "before",
+   "question": "who did we use for KYC before Vida?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Verihubs"
+   ],
+   "forbidden": [
+    "PrivyID"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s04",
+   "kind": "over",
+   "question": "why switch to Vida over Verihubs?",
+   "decided": true,
+   "answer": "Vida was chosen for KTP OCR and liveness vendor on 14 Aug 2026 because: higher pass rate on blurry low-end Android cams; better per-check tier pricing. It replaced Verihubs (decided 3 Feb 2026).",
+   "question_kind": "over",
+   "expected": [
+    "higher pass rate on blurry low-end Android cams",
+    "better per-check tier pricing"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s04",
+   "kind": "not_in_log",
+   "question": "what KYC dropoff rate did we see during Lebaran?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s05",
+   "kind": "what",
+   "question": "what handles login OTPs now?",
+   "decided": true,
+   "answer": "The decision on login OTP SMS gateway is Citcall + Infobip fallback (decided 11 Jul 2026).",
+   "question_kind": "what",
+   "expected": [
+    "Citcall + Infobip fallback"
+   ],
+   "forbidden": [
+    "Twilio"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s05",
+   "kind": "still",
+   "question": "still sending login OTPs through Twilio?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Citcall + Infobip fallback"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s05",
+   "kind": "over",
+   "question": "why Citcall over Twilio?",
+   "decided": true,
+   "answer": "Citcall + Infobip fallback was chosen for login OTP SMS gateway on 11 Jul 2026 because: Twilio Telkomsel SMS cost 4x too high; instant miss-call OTP option. It replaced Twilio (decided 7 Feb 2026).",
+   "question_kind": "over",
+   "expected": [
+    "Twilio Telkomsel SMS cost 4x too high",
+    "instant miss-call OTP option"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s05",
+   "kind": "still",
+   "question": "are we still sending payment receipts over WhatsApp via Qontak?",
+   "decided": true,
+   "answer": "Yes. The decision on receipt notification channel is still WhatsApp Business API via Qontak (decided 18 Mar 2026).",
+   "question_kind": "still",
+   "expected": [
+    "WhatsApp Business API via Qontak"
+   ],
+   "forbidden": [
+    "SMS only"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s05",
+   "kind": "not_in_log",
+   "question": "what happens if a user has no WhatsApp on Indosat SIM?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s06",
+   "kind": "what",
+   "question": "which analytics SDK tracks mobile events now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "PostHog"
+   ],
+   "forbidden": [
+    "Mixpanel"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s06",
+   "kind": "before",
+   "question": "what did data use before PostHog?",
+   "decided": true,
+   "answer": "Before PostHog, the decision on mobile event analytics was Mixpanel (decided 29 Jan 2026).",
+   "question_kind": "before",
+   "expected": [
+    "Mixpanel"
+   ],
+   "forbidden": [
+    "Amplitude"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s06",
+   "kind": "over",
+   "question": "why PostHog over Mixpanel?",
+   "decided": true,
+   "answer": "PostHog was chosen for mobile event analytics on 25 Aug 2026 because: Mixpanel MTU overage bill jumped; feature flags bundled in. It replaced Mixpanel (decided 29 Jan 2026).",
+   "question_kind": "over",
+   "expected": [
+    "Mixpanel MTU overage bill jumped",
+    "feature flags bundled in"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s06",
+   "kind": "still",
+   "question": "still using Sentry for mobile crashes?",
+   "decided": true,
+   "answer": "Yes. The decision on mobile crash reporter is still Sentry (decided 4 Mar 2026).",
+   "question_kind": "still",
+   "expected": [
+    "Sentry"
+   ],
+   "forbidden": [
+    "Firebase Crashlytics"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s06",
+   "kind": "over",
+   "question": "why Sentry over Crashlytics?",
+   "decided": true,
+   "answer": "Sentry was chosen for mobile crash reporter on 4 Mar 2026 because: links Android/iOS crashes straight to backend traces. Crashlytics was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "links Android/iOS crashes straight to backend traces"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s06",
+   "kind": "not_in_log",
+   "question": "who owns the dSYM upload script in Xcode Cloud?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s07",
+   "kind": "what",
+   "question": "what runs transaction fraud scoring right now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "in-house Go rule DSL + Redis + Shield device SDK"
+   ],
+   "forbidden": [
+    "Sardine",
+    "hardcoded Go velocity checks"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s07",
+   "kind": "still",
+   "question": "still paying Sardine per transaction?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "in-house Go rule DSL + Redis + Shield device SDK"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s07",
+   "kind": "before",
+   "question": "what fraud tool did we use right before the in-house DSL?",
+   "decided": true,
+   "answer": "Before in-house Go rule DSL + Redis + Shield device SDK, the decision on transaction fraud rule engine was Sardine (decided 8 May 2026). Earlier: hardcoded Go velocity checks (1 Feb 2026).",
+   "question_kind": "before",
+   "expected": [
+    "Sardine"
+   ],
+   "forbidden": [
+    "Drools"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s07",
+   "kind": "over",
+   "question": "why build the in-house DSL over Sardine?",
+   "decided": true,
+   "answer": "In-house Go rule DSL + Redis + Shield device SDK was chosen for transaction fraud rule engine on 11 Oct 2026 because: compliance edits rules without deploys; cut Sardine per-tx fee. It replaced Sardine (decided 8 May 2026).",
+   "question_kind": "over",
+   "expected": [
+    "compliance edits rules without deploys",
+    "cut Sardine per-tx fee"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s07",
+   "kind": "not_in_log",
+   "question": "whats the daily top-up velocity limit for unverified wallets?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s08",
+   "kind": "what",
+   "question": "how do bank VA top-ups route now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "direct BCA + Mandiri SNAP APIs with Xendit fallback"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s08",
+   "kind": "still",
+   "question": "are we still routing all VA top-ups purely via Xendit?",
+   "decided": true,
+   "answer": "No. Bank VA top-up aggregator changed from Xendit to direct BCA + Mandiri SNAP APIs with Xendit fallback on 3 Sep 2026; the current decision is direct BCA + Mandiri SNAP APIs with Xendit fallback.",
+   "question_kind": "still",
+   "expected": [
+    "direct BCA + Mandiri SNAP APIs with Xendit fallback"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s08",
+   "kind": "over",
+   "question": "why go direct on BCA and Mandiri SNAP instead of Xendit only?",
+   "decided": true,
+   "answer": "Direct BCA + Mandiri SNAP APIs with Xendit fallback was chosen for bank VA top-up aggregator on 3 Sep 2026 because: save Rp 1,500 per VA top-up; direct BI SNAP compliance. It replaced Xendit (decided 14 Feb 2026).",
+   "question_kind": "over",
+   "expected": [
+    "save Rp 1,500 per VA top-up",
+    "direct BI SNAP compliance"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s08",
+   "kind": "not_in_log",
+   "question": "did GoPay use direct SNAP APIs too?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s09",
+   "kind": "what",
+   "question": "what UI framework does our Android app use?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Jetpack Compose"
+   ],
+   "forbidden": [
+    "XML Views",
+    "Flutter"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s09",
+   "kind": "over",
+   "question": "why SwiftUI over UIKit on iOS?",
+   "decided": true,
+   "answer": "SwiftUI with MVVM was chosen for iOS app UI framework on 22 Jan 2026 because: fast QR scanner sheet animations; tiny 1-person iOS upkeep. UIKit on iOS was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "fast QR scanner sheet animations",
+    "tiny 1-person iOS upkeep"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s09",
+   "kind": "still",
+   "question": "is iOS still built in SwiftUI?",
+   "decided": true,
+   "answer": "Yes. The decision on iOS app UI framework is still SwiftUI with MVVM (decided 22 Jan 2026).",
+   "question_kind": "still",
+   "expected": [
+    "SwiftUI with MVVM"
+   ],
+   "forbidden": [
+    "UIKit"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s09",
+   "kind": "why",
+   "question": "why did Android pick Jetpack Compose?",
+   "decided": true,
+   "answer": "Jetpack Compose was chosen for Android app UI framework on 11 Feb 2026 because: matches our Figma design tokens cleanly.",
+   "question_kind": "why",
+   "expected": [
+    "matches our Figma design tokens cleanly"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s09",
+   "kind": "not_in_log",
+   "question": "whats our minimum Android API level on Play Store?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s10",
+   "kind": "what",
+   "question": "when do we ship mobile app updates now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "every Wednesday 10am WIB"
+   ],
+   "forbidden": [
+    "bi-weekly Fridays"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s10",
+   "kind": "still",
+   "question": "still releasing Android and iOS builds on Fridays?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "every Wednesday 10am WIB"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s10",
+   "kind": "before",
+   "question": "what was the mobile release cadence before Wednesdays?",
+   "decided": true,
+   "answer": "Before every Wednesday 10am WIB, the decision on mobile app release schedule was bi-weekly Fridays (decided 1 Mar 2026).",
+   "question_kind": "before",
+   "expected": [
+    "bi-weekly Fridays"
+   ],
+   "forbidden": [
+    "weekly Mondays"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s10",
+   "kind": "still",
+   "question": "are iOS builds still running on Xcode Cloud?",
+   "decided": true,
+   "answer": "Yes. The decision on mobile build CI runner is still Xcode Cloud + GitHub Actions (decided 10 Feb 2026).",
+   "question_kind": "still",
+   "expected": [
+    "Xcode Cloud + GitHub Actions"
+   ],
+   "forbidden": [
+    "Bitrise"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s10",
+   "kind": "over",
+   "question": "why use Xcode Cloud instead of Bitrise?",
+   "decided": true,
+   "answer": "Xcode Cloud + GitHub Actions was chosen for mobile build CI runner on 10 Feb 2026 because: no Mac mini hardware to maintain. Bitrise was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "no Mac mini hardware to maintain"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s10",
+   "kind": "not_in_log",
+   "question": "what percentage rollout do we start Play Store staged releases at?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s11",
+   "kind": "what",
+   "question": "what BI tool does compliance use for BI-FAST reports now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Metabase self-hosted"
+   ],
+   "forbidden": [
+    "Looker Studio"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s11",
+   "kind": "still",
+   "question": "still using Looker Studio for ops dashboards?",
+   "decided": true,
+   "answer": "No. Compliance and ops BI tool changed from Looker Studio to Metabase self-hosted on 3 Aug 2026; the current decision is Metabase self-hosted.",
+   "question_kind": "still",
+   "expected": [
+    "Metabase self-hosted"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s11",
+   "kind": "over",
+   "question": "why Metabase over Looker Studio?",
+   "decided": true,
+   "answer": "Metabase self-hosted was chosen for compliance and ops BI tool on 3 Aug 2026 because: row-level audit logs for compliance; Looker Studio broke scheduled exports. It replaced Looker Studio (decided 20 Feb 2026).",
+   "question_kind": "over",
+   "expected": [
+    "row-level audit logs for compliance",
+    "Looker Studio broke scheduled exports"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s11",
+   "kind": "still",
+   "question": "is our analytics warehouse still on BigQuery Jakarta?",
+   "decided": true,
+   "answer": "Yes. The decision on analytics warehouse is still BigQuery Jakarta (asia-southeast2) (decided 27 Jan 2026).",
+   "question_kind": "still",
+   "expected": [
+    "BigQuery Jakarta (asia-southeast2)"
+   ],
+   "forbidden": [
+    "Snowflake Singapore"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s11",
+   "kind": "over",
+   "question": "why BigQuery Jakarta over Snowflake?",
+   "decided": true,
+   "answer": "BigQuery Jakarta (asia-southeast2) was chosen for analytics warehouse on 27 Jan 2026 because: serverless SQL; data stays in Indonesia. Snowflake was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "serverless SQL",
+    "data stays in Indonesia"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s11",
+   "kind": "not_in_log",
+   "question": "how many scheduled LKPBU regulatory queries run weekly?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s12",
+   "kind": "what",
+   "question": "what language are core payment services written in?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Go"
+   ],
+   "forbidden": [
+    "Node.js TypeScript",
+    "Java Spring Boot"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s12",
+   "kind": "over",
+   "question": "why Go over Java Spring Boot?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "predictable latency on QRIS bursts",
+    "small Docker images"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s12",
+   "kind": "still",
+   "question": "do mobile apps still talk REST JSON to backend?",
+   "decided": true,
+   "answer": "Yes. The decision on mobile-to-backend API style is still REST JSON with OpenAPI (decided 9 Feb 2026).",
+   "question_kind": "still",
+   "expected": [
+    "REST JSON with OpenAPI"
+   ],
+   "forbidden": [
+    "gRPC-Web"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s12",
+   "kind": "over",
+   "question": "why REST JSON instead of gRPC for mobile?",
+   "decided": true,
+   "answer": "REST JSON with OpenAPI was chosen for mobile-to-backend API style on 9 Feb 2026 because: easy Charles Proxy debugging for mobile devs. gRPC for mobile is not recorded as one of the alternatives.",
+   "question_kind": "over",
+   "expected": [
+    "easy Charles Proxy debugging for mobile devs"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s12",
+   "kind": "not_in_log",
+   "question": "which Go router library did backend pick?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s13",
+   "kind": "what",
+   "question": "which icon set does the wallet app use now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Lucide Icons"
+   ],
+   "forbidden": [
+    "Feather Icons"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s13",
+   "kind": "before",
+   "question": "what icons did design use before Lucide?",
+   "decided": true,
+   "answer": "Before Lucide Icons, the decision on app icon library was Feather Icons (decided 22 Feb 2026).",
+   "question_kind": "before",
+   "expected": [
+    "Feather Icons"
+   ],
+   "forbidden": [
+    "Material Symbols"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s13",
+   "kind": "over",
+   "question": "why switch to Lucide over Feather?",
+   "decided": true,
+   "answer": "Lucide Icons was chosen for app icon library on 19 Jul 2026 because: missing Rupiah wallet and QR glyphs in Feather. It replaced Feather Icons (decided 22 Feb 2026).",
+   "question_kind": "over",
+   "expected": [
+    "missing Rupiah wallet and QR glyphs in Feather"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s13",
+   "kind": "still",
+   "question": "still using Plus Jakarta Sans for IDR balance numbers?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Plus Jakarta Sans with tabular figures"
+   ],
+   "forbidden": [
+    "Inter"
+   ],
+   "yes_no": "yes",
+   "result": "missed"
+  },
+  {
+   "scenario": "s13",
+   "kind": "not_in_log",
+   "question": "what primary green hex code is used on QRIS pay success screen?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s14",
+   "kind": "what",
+   "question": "how do we hash 6-digit wallet PINs?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Argon2id"
+   ],
+   "forbidden": [
+    "bcrypt"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s14",
+   "kind": "over",
+   "question": "why Argon2id over bcrypt?",
+   "decided": true,
+   "answer": "Argon2id was chosen for wallet 6-digit PIN hashing on 18 Feb 2026 because: memory-hard against GPU brute force. bcrypt was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "memory-hard against GPU brute force"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s14",
+   "kind": "still",
+   "question": "are devices still bound via Secure Enclave and Keystore ECDSA?",
+   "decided": true,
+   "answer": "Yes. The decision on device binding token scheme is still hardware-backed Keystore/Secure Enclave ECDSA (decided 29 Mar 2026).",
+   "question_kind": "still",
+   "expected": [
+    "hardware-backed Keystore/Secure Enclave ECDSA"
+   ],
+   "forbidden": [
+    "static device UUID header"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s14",
+   "kind": "why",
+   "question": "why use hardware-backed ECDSA for device binding?",
+   "decided": true,
+   "answer": "Hardware-backed Keystore/Secure Enclave ECDSA was chosen for device binding token scheme on 29 Mar 2026 because: blocks SIM-swap and cloned APK attacks.",
+   "question_kind": "why",
+   "expected": [
+    "blocks SIM-swap and cloned APK attacks"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s14",
+   "kind": "not_in_log",
+   "question": "how many wrong PIN tries lock out a user account?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s15",
+   "kind": "what",
+   "question": "what cache engine handles session tokens now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Valkey on ElastiCache"
+   ],
+   "forbidden": [
+    "Redis on ElastiCache"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s15",
+   "kind": "still",
+   "question": "still running Redis on ElastiCache?",
+   "decided": true,
+   "answer": "No. Session and rate-limit cache changed from Redis on ElastiCache to Valkey on ElastiCache on 29 Aug 2026; the current decision is Valkey on ElastiCache.",
+   "question_kind": "still",
+   "expected": [
+    "Valkey on ElastiCache"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s15",
+   "kind": "before",
+   "question": "what cache did we use before Valkey?",
+   "decided": true,
+   "answer": "Before Valkey on ElastiCache, the decision on session and rate-limit cache was Redis on ElastiCache (decided 2 Feb 2026).",
+   "question_kind": "before",
+   "expected": [
+    "Redis on ElastiCache"
+   ],
+   "forbidden": [
+    "Memcached"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s15",
+   "kind": "over",
+   "question": "why switch to Valkey over Redis?",
+   "decided": true,
+   "answer": "Valkey on ElastiCache was chosen for session and rate-limit cache on 29 Aug 2026 because: 30% lower AWS managed pricing; open-source license. It replaced Redis on ElastiCache (decided 2 Feb 2026).",
+   "question_kind": "over",
+   "expected": [
+    "30% lower AWS managed pricing",
+    "open-source license"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s15",
+   "kind": "not_in_log",
+   "question": "what is our per-minute rate limit on P2P transfer API?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s16",
+   "kind": "what",
+   "question": "when is our weekly product and risk sync now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Tuesdays 10:30am WIB"
+   ],
+   "forbidden": [
+    "Mondays 2pm WIB"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s16",
+   "kind": "still",
+   "question": "is the risk sync still on Monday afternoons?",
+   "decided": true,
+   "answer": "No. Weekly product and risk sync changed from Mondays 2pm WIB to Tuesdays 10:30am WIB on 8 Jun 2026; the current decision is Tuesdays 10:30am WIB.",
+   "question_kind": "still",
+   "expected": [
+    "Tuesdays 10:30am WIB"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s16",
+   "kind": "before",
+   "question": "when did we have that sync before Tuesdays?",
+   "decided": true,
+   "answer": "Before Tuesdays 10:30am WIB, the decision on weekly product and risk sync was Mondays 2pm WIB (decided 19 Jan 2026).",
+   "question_kind": "before",
+   "expected": [
+    "Mondays 2pm WIB"
+   ],
+   "forbidden": [
+    "Fridays 4pm WIB"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s16",
+   "kind": "why",
+   "question": "why move the sync to Tuesday?",
+   "decided": true,
+   "answer": "Tuesdays 10:30am WIB was chosen for weekly product and risk sync on 8 Jun 2026 because: Mondays clashed with bank reconciliation ops.",
+   "question_kind": "why",
+   "expected": [
+    "Mondays clashed with bank reconciliation ops"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s16",
+   "kind": "not_in_log",
+   "question": "does design have a separate weekly Figma crit?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s17",
+   "kind": "what",
+   "question": "what delivers instant payment push alerts now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Firebase Cloud Messaging + APNs directly"
+   ],
+   "forbidden": [
+    "OneSignal"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s17",
+   "kind": "still",
+   "question": "still using OneSignal for pushes?",
+   "decided": true,
+   "answer": "No. Payment alert push provider changed from OneSignal to Firebase Cloud Messaging + APNs directly on 5 Aug 2026; the current decision is Firebase Cloud Messaging + APNs directly.",
+   "question_kind": "still",
+   "expected": [
+    "Firebase Cloud Messaging + APNs directly"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s17",
+   "kind": "before",
+   "question": "what push service did mobile drop?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "OneSignal"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s17",
+   "kind": "over",
+   "question": "why FCM + APNs directly over OneSignal?",
+   "decided": true,
+   "answer": "Firebase Cloud Messaging + APNs directly was chosen for payment alert push provider on 5 Aug 2026 because: faster instant transfer alerts; avoid third-party PII sharing. It replaced OneSignal (decided 12 Feb 2026).",
+   "question_kind": "over",
+   "expected": [
+    "faster instant transfer alerts",
+    "avoid third-party PII sharing"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s17",
+   "kind": "not_in_log",
+   "question": "whats our push delivery rate on Xiaomi MIUI devices?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s18",
+   "kind": "what",
+   "question": "where do backend logs go now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Grafana Loki + S3 Jakarta"
+   ],
+   "forbidden": [
+    "AWS CloudWatch Logs",
+    "Datadog Logs"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s18",
+   "kind": "before",
+   "question": "what log tool did we run right before Loki?",
+   "decided": true,
+   "answer": "Before Grafana Loki + S3 Jakarta, the decision on backend log stack was Datadog Logs (decided 21 Apr 2026). Earlier: AWS CloudWatch Logs (30 Jan 2026).",
+   "question_kind": "before",
+   "expected": [
+    "Datadog Logs"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s18",
+   "kind": "still",
+   "question": "still paying Datadog for logs?",
+   "decided": true,
+   "answer": "No. Backend log stack changed from Datadog Logs to Grafana Loki + S3 Jakarta on 2 Oct 2026; the current decision is Grafana Loki + S3 Jakarta.",
+   "question_kind": "still",
+   "expected": [
+    "Grafana Loki + S3 Jakarta"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s18",
+   "kind": "over",
+   "question": "why pick Grafana Loki over Datadog Logs?",
+   "decided": true,
+   "answer": "Grafana Loki + S3 Jakarta was chosen for backend log stack on 2 Oct 2026 because: keep logs inside Jakarta region; cut Datadog bill 75%. It replaced Datadog Logs (decided 21 Apr 2026).",
+   "question_kind": "over",
+   "expected": [
+    "keep logs inside Jakarta region",
+    "cut Datadog bill 75%"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s18",
+   "kind": "not_in_log",
+   "question": "did we pick ClickHouse for traces too?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s19",
+   "kind": "what",
+   "question": "what issue tracker does the team use?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Linear"
+   ],
+   "forbidden": [
+    "Jira"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s19",
+   "kind": "over",
+   "question": "why Linear over Jira?",
+   "decided": true,
+   "answer": "Linear was chosen for engineering sprint tracker on 15 Jan 2026 because: lightweight for an 8-person team. Jira was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "lightweight for an 8-person team"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s19",
+   "kind": "still",
+   "question": "still paging on-call via Better Stack?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Better Stack"
+   ],
+   "forbidden": [
+    "PagerDuty"
+   ],
+   "yes_no": "yes",
+   "result": "missed"
+  },
+  {
+   "scenario": "s19",
+   "kind": "over",
+   "question": "why Better Stack over PagerDuty?",
+   "decided": true,
+   "answer": "Better Stack was chosen for prod incident paging on 28 Feb 2026 because: bundles IDR status page with on-call calls. PagerDuty was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "bundles IDR status page with on-call calls"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s19",
+   "kind": "not_in_log",
+   "question": "who covers backend on-call during Idul Fitri week?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s20",
+   "kind": "what",
+   "question": "what powers in-app support chat now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Intercom with custom risk macro links"
+   ],
+   "forbidden": [
+    "Freshchat"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s20",
+   "kind": "still",
+   "question": "still using Freshchat for user disputes?",
+   "decided": true,
+   "answer": "No. In-app user support tool changed from Freshchat to Intercom with custom risk macro links on 8 Sep 2026; the current decision is Intercom with custom risk macro links.",
+   "question_kind": "still",
+   "expected": [
+    "Intercom with custom risk macro links"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s20",
+   "kind": "before",
+   "question": "what support chat tool did we use before Intercom?",
+   "decided": true,
+   "answer": "Before Intercom with custom risk macro links, the decision on in-app user support tool was Freshchat (decided 24 Feb 2026).",
+   "question_kind": "before",
+   "expected": [
+    "Freshchat"
+   ],
+   "forbidden": [
+    "Qontak Desk"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s20",
+   "kind": "over",
+   "question": "why Intercom over Freshchat?",
+   "decided": true,
+   "answer": "Intercom with custom risk macro links was chosen for in-app user support tool on 8 Sep 2026 because: Freshchat dropped chargeback attachments; links straight to KYC console. It replaced Freshchat (decided 24 Feb 2026).",
+   "question_kind": "over",
+   "expected": [
+    "Freshchat dropped chargeback attachments",
+    "links straight to KYC console"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s20",
+   "kind": "not_in_log",
+   "question": "whats our SLA to reply to BI-FAST failed transfer tickets?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s21",
+   "kind": "what",
+   "question": "which aggregator handles PLN and pulsa top-ups now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Ayoconnect"
+   ],
+   "forbidden": [
+    "Sepulsa"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s21",
+   "kind": "still",
+   "question": "still routing bill payments through Sepulsa?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Ayoconnect"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s21",
+   "kind": "before",
+   "question": "who did we use before Ayoconnect?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Sepulsa"
+   ],
+   "forbidden": [
+    "Alterra"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s21",
+   "kind": "over",
+   "question": "why Ayoconnect over Sepulsa?",
+   "decided": true,
+   "answer": "Ayoconnect was chosen for PLN and pulsa biller aggregator on 18 Aug 2026 because: fewer PLN token timeouts; higher PDAM biller coverage. It replaced Sepulsa (decided 19 Feb 2026).",
+   "question_kind": "over",
+   "expected": [
+    "fewer PLN token timeouts",
+    "higher PDAM biller coverage"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s21",
+   "kind": "not_in_log",
+   "question": "what margin do we make per Rp 50,000 Telkomsel pulsa?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s22",
+   "kind": "what",
+   "question": "how do we test coding in engineering interviews now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "60-min live pairing on idempotency bug"
+   ],
+   "forbidden": [
+    "weekend take-home assignment"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s22",
+   "kind": "still",
+   "question": "still giving weekend take-homes to candidates?",
+   "decided": true,
+   "answer": "No. Mobile and backend coding interview changed from weekend take-home assignment to 60-min live pairing on idempotency bug on 15 Jul 2026; the current decision is 60-min live pairing on idempotency bug.",
+   "question_kind": "still",
+   "expected": [
+    "60-min live pairing on idempotency bug"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s22",
+   "kind": "before",
+   "question": "what was the coding test before live pairing?",
+   "decided": true,
+   "answer": "Before 60-min live pairing on idempotency bug, the decision on mobile and backend coding interview was weekend take-home assignment (decided 8 Feb 2026).",
+   "question_kind": "before",
+   "expected": [
+    "weekend take-home assignment"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s22",
+   "kind": "why",
+   "question": "why drop the weekend take-home?",
+   "decided": true,
+   "answer": "60-min live pairing on idempotency bug was chosen for mobile and backend coding interview on 15 Jul 2026 because: senior devs refused long take-homes; ChatGPT made take-homes unreliable.",
+   "question_kind": "why",
+   "expected": [
+    "senior devs refused long take-homes",
+    "ChatGPT made take-homes unreliable"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s22",
+   "kind": "not_in_log",
+   "question": "did HR open a second Android req for Q4?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s23",
+   "kind": "what",
+   "question": "what tool runs our daily QRIS settlement recon?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "DuckDB batch job in Go"
+   ],
+   "forbidden": [
+    "Apache Spark"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s23",
+   "kind": "over",
+   "question": "why DuckDB over Apache Spark?",
+   "decided": true,
+   "answer": "DuckDB batch job in Go was chosen for settlement recon engine on 7 Mar 2026 because: reconciles 2M QRIS rows in 4 seconds; no Spark cluster needed. Apache Spark was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "reconciles 2M QRIS rows in 4 seconds",
+    "no Spark cluster needed"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s23",
+   "kind": "still",
+   "question": "still archiving bank SFTP files in encrypted S3 Jakarta?",
+   "decided": true,
+   "answer": "Yes. The decision on SFTP settlement file storage is still encrypted S3 Jakarta bucket with KMS (decided 14 Apr 2026).",
+   "question_kind": "still",
+   "expected": [
+    "encrypted S3 Jakarta bucket with KMS"
+   ],
+   "forbidden": [
+    "local EC2 EBS volume"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s23",
+   "kind": "why",
+   "question": "why store SFTP files in KMS-encrypted S3?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "7-year Bank Indonesia audit retention"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s23",
+   "kind": "not_in_log",
+   "question": "what time does Bank Mandiri drop their daily CSV?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s24",
+   "kind": "what",
+   "question": "what does compliance use to review frozen KYC accounts now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Next.js internal console inside VPC"
+   ],
+   "forbidden": [
+    "Retool Cloud"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s24",
+   "kind": "still",
+   "question": "still using Retool Cloud for risk ops?",
+   "decided": true,
+   "answer": "No. Compliance case review console changed from Retool Cloud to Next.js internal console inside VPC on 10 Sep 2026; the current decision is Next.js internal console inside VPC.",
+   "question_kind": "still",
+   "expected": [
+    "Next.js internal console inside VPC"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s24",
+   "kind": "before",
+   "question": "what admin tool did risk use before the Next.js console?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Retool Cloud"
+   ],
+   "forbidden": [
+    "Appsmith self-hosted"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s24",
+   "kind": "over",
+   "question": "why build the Next.js console over Retool?",
+   "decided": true,
+   "answer": "Next.js internal console inside VPC was chosen for compliance case review console on 10 Sep 2026 because: Retool Cloud kept PII outside Indonesia; tighter RBAC audit trail. It replaced Retool Cloud (decided 16 Feb 2026).",
+   "question_kind": "over",
+   "expected": [
+    "Retool Cloud kept PII outside Indonesia",
+    "tighter RBAC audit trail"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s24",
+   "kind": "not_in_log",
+   "question": "how many PPATK suspicious reports did compliance file in Q3?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s25",
+   "kind": "what",
+   "question": "whats our prod deploy approval rule right now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "2 approvals plus automated smoke check"
+   ],
+   "forbidden": [
+    "1 backend peer approval"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s25",
+   "kind": "still",
+   "question": "can one person still approve a prod deploy?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "2 approvals plus automated smoke check"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s25",
+   "kind": "why",
+   "question": "why require 2 approvals now?",
+   "decided": true,
+   "answer": "2 approvals plus automated smoke check was chosen for prod deploy approval rule on 28 Jul 2026 because: avoid payday transfer outage; BI audit separation of duties.",
+   "question_kind": "why",
+   "expected": [
+    "avoid payday transfer outage",
+    "BI audit separation of duties"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s25",
+   "kind": "still",
+   "question": "are builds still running on GHA?",
+   "decided": true,
+   "answer": "Yes. The decision on backend CI pipeline is still GitHub Actions (decided 24 Jan 2026).",
+   "question_kind": "still",
+   "expected": [
+    "GitHub Actions"
+   ],
+   "forbidden": [
+    "GitLab CI"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s25",
+   "kind": "not_in_log",
+   "question": "did we freeze deploys during gajian payday week too?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  }
+ ],
+ "trap_answers": []
+}

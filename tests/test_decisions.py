@@ -304,9 +304,9 @@ def _queue(client, h):
     _decide(client, h, "Tamil course launch date", "August 1", ts=T0 + 32 * DAY, reasons=["voice-over not finished"])
 
 
-def test_loose_tier_is_off_by_default_and_answers_plainer_questions(client, api_keys, monkeypatch):
+def test_loose_tier_is_on_by_default_and_answers_plainer_questions(client, api_keys, monkeypatch):
     from backend import settings
-    assert (settings.get("recall.decisions") or {}).get("loose") is False  # config.yaml default (off again 8 Dec)
+    assert (settings.get("recall.decisions") or {}).get("loose") is True  # config.yaml default (on again 8 Dec, gemini_e2e4)
     h = api_keys["alice"]
     _queue(client, h)
     _loose(monkeypatch, on=False)

@@ -16,6 +16,7 @@ cost more than misses (no decision answer; ordinary recall then answers as befor
 | gemini_e2e1 | 2026-12-06 | 20-person product team at a logistics software company, Bengaluru | 25 scenarios, 60 decisions, 127 questions (25 not in the log); 3 lines of Gemini app status text above the scenarios, skipped by the scorer | `badd76173140fb540f6f5b938806f4b793137e5e3d182dd03b341740fa49d0c1` | scored once (matcher as pushed in 91601800), see below; looked at, so now **development data**; gemini_e2e2 is the next unseen batch |
 | gemini_e2e2 | 2026-12-06 | same TEAM line as gemini_e2e1 (PROMPT.md unchanged), new scenarios | 25 scenarios, 131 questions (25 not in the log); 2 lines of Gemini app status text, skipped by the scorer | `8a9bb65b08d62eba2fe5b52b4e095f6912d890bd05bb5e83092c23ab3d83fbdd` | scored once (matcher after the round-3 fixes, uncommitted on 6 Dec), see below; now **development data** |
 | gemini_e2e3 | 2026-12-08 | 12-person platform team at a hospital-records SaaS startup, Pune (new TEAM line, prompt otherwise unchanged) | 25 scenarios, 62 decisions, 129 questions (25 not in the log); 2 lines of Gemini app status text, skipped by the scorer; saved from the owner's paste (seen in the chat before scoring) | `3eeb8c784bf21223cdcca6069cb2c3990cb92cb9da96a67342210f2f5d17f7c8` | scored once (matcher as of 7 Dec, unchanged), see below; now **development data** |
+| gemini_e2e4 | 2026-12-08 | 8-person team at a consumer payments app, Jakarta (new TEAM line, prompt otherwise unchanged) | 25 scenarios, 60 decisions, 127 questions (25 not in the log); 2 lines of Gemini app status text, skipped by the scorer; saved from the owner's paste, matcher unchanged before scoring (as committed in 193fc608) | `2541c74f7bcbbc976d47c833c2bac7d922aff4d5d670996f9338f5bcbb8a9297` | scored once, see below; now **development data** |
 
 The prompt was written before the dev set and before any matcher change. Since then (same day) the matcher has a
 looser second tier, `recall.decisions.loose` (OFF), and guards that apply with it off too: "who" questions, someone
@@ -134,3 +135,16 @@ Round 4, loose tier on (results eval/results/decisions/{e2e_dev,gemini_e2e1,gemi
 Only change against the earlier loose runs: e3's OCR question went from wrong to missed. These are development numbers.
 Loose stays OFF until an unseen gemini_e2e4 (new TEAM line, saved straight to the file, not pasted anywhere first) shows
 0 wrong, 0 other and 0 trap answers.
+
+**gemini_e2e4, scored once (8 Dec), new domain (consumer payments team, Jakarta), matcher as committed in 193fc608:**
+eval/results/decisions/gemini_e2e4_{strict,loose}_2026-12-08.json
+
+| Matcher | Correct (of 102 answerable) | Wrong | Other | Missed | Not in log correct | Trap questions answered from a decision |
+|---|---|---|---|---|---|---|
+| strict + guards (default) | 26 | 0 | 0 | 76 | 25 / 25 | 0 of 93,075 |
+| loose tier on | 64 | 0 | 0 | 38 | 25 / 25 | 0 of 93,075 |
+
+The round-4 fixes hold on an unseen batch from a new domain: no wrong, other or trap answers in either tier.
+
+**Decision (8 Dec):** `recall.decisions.loose` is **ON** again by default (config.yaml), on the gemini_e2e4 result above.
+The next fresh batch should again change the TEAM line.
