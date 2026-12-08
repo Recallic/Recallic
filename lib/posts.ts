@@ -12,7 +12,7 @@ export interface Post {
 export const POSTS: Post[] = [
     {
         slug: "agent-memory-without-an-llm",
-        title: "Agent memory without an LLM: how it beat Mem0 and Zep on facts that change",
+        title: "Agent memory without an LLM: testing it against Mem0 and Zep on facts that change",
         description: "Recallic saves and searches agent memory without calling an LLM. Tested against Mem0 and Zep's Graphiti " +
             "on facts that change over time, including the first runs where it lost and what changed.",
         date: "2026-12-07",

@@ -3,7 +3,7 @@ Hi, my fellow developers. I have built Recallic, an agent memory without any big
 People change jobs, cities, and managers. An agent that remembers them should know that "I joined Zoho last week"
 replaces "I work at Infosys", and it should still answer "Where did I work in 2024?" correctly.
 
-Every popular memory layer handles this the same way: it sends each new message to an LLM, which extracts facts and
+The popular memory layers I tested, Mem0 and Zep, handle this the same way: they send each new message to an LLM, which extracts facts and
 decides what to update. That costs a call (often several) per message, takes seconds, and when the LLM misreads a
 change, the wrong fact is stored without anyone noticing.
 
@@ -24,7 +24,8 @@ where Recallic lost and what changed.
   instead of handing your model the nearest miss.
 
 Storing a message takes about 10 ms and costs nothing per call. The three models together are about 700 MB and run on a
-CPU. With 100,000 memories stored, recall's median was 179 ms.
+CPU. With 100,000 memories stored, recall's median was 179 ms (the 0.03 s in the test below is for that set's 178
+messages).
 
 ## The test
 
@@ -107,7 +108,8 @@ A new set of 60 scenarios and 71 questions, written by a separate agent, run onc
 | Graphiti + the AI | 50 | 3 | 18 | 13 |
 
 The lead in right answers is statistically significant on this set: Recallic answered 10 questions Mem0 missed and Mem0
-none that Recallic missed (exact McNemar test, p = 0.002); against Graphiti, 13 to 2 (p = 0.007).
+none that Recallic missed (exact McNemar test, p = 0.002); against Graphiti, 13 to 2 (p = 0.007). That is on one
+small set; see the caveats below.
 
 Was the validity line just a better prompt? I gave Mem0 and Graphiti the same line too. It helped Mem0 (51 to 56 right),
 not Graphiti (49), and Recallic still led with 62.
@@ -119,6 +121,10 @@ The cost of storing the same 178 messages:
 | OpenAI calls to save and search | **0** | 587 | 1,244 |
 | Time to save one message (median) | **0.01 s** | 2.1 s | 7.8 s |
 | Time to recall (median) | **0.03 s** | 0.3 s | 0.3 s |
+
+Mem0's and Graphiti's times include their OpenAI calls over the network (gpt-4o-mini, and OpenAI embeddings for
+storing and searching); Recallic ran in-process on the same Mac with its local models. So the gap is mostly the cost
+of having an LLM and a remote embedding API on the memory path, not a faster database.
 
 ## A second test: MemoryAgentBench
 
@@ -225,8 +231,8 @@ res = mem.answer("Where do I work?", llm=lambda system, user: my_llm(system, use
 print(res["answer"], res["source"])   # "llm", "recallic" or "none"
 ```
 
-There are integrations for LangChain, LlamaIndex, CrewAI, the Vercel AI SDK, n8n, Dify, Open WebUI, Hermes and others,
-and an MCP server.
+There are integrations for LangChain, LlamaIndex, CrewAI, the Vercel AI SDK, n8n, Dify, Open WebUI, Hermes (in its
+plugin catalog: `hermes plugins install recallic`) and others, and an MCP server.
 
 ## Reproduce it
 
