@@ -1,0 +1,1958 @@
+{
+ "data": "eval/data/fresh/decisions_e2e/gemini_e2e3.jsonl",
+ "scenarios": 25,
+ "non_json_lines_skipped": 2,
+ "settings": {
+  "recall.decisions": {
+   "enabled": true,
+   "from_text": false,
+   "loose": false
+  }
+ },
+ "summary": {
+  "why": {
+   "correct": 3,
+   "missed": 6,
+   "n": 9
+  },
+  "what": {
+   "missed": 25,
+   "n": 25
+  },
+  "still": {
+   "missed": 22,
+   "correct": 7,
+   "n": 29
+  },
+  "before": {
+   "missed": 13,
+   "correct": 5,
+   "n": 18
+  },
+  "over": {
+   "correct": 12,
+   "missed": 11,
+   "n": 23
+  },
+  "not_in_log": {
+   "correct": 25,
+   "n": 25
+  },
+  "all": {
+   "missed": 77,
+   "correct": 52,
+   "n": 129
+  },
+  "answerable": {
+   "missed": 77,
+   "correct": 27,
+   "n": 104
+  }
+ },
+ "traps": {
+  "questions": 3723,
+  "asked": 93075,
+  "answered_from_a_decision": 0
+ },
+ "rows": [
+  {
+   "scenario": "s01",
+   "kind": "what",
+   "question": "what db runs our EHR patient records now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "PostgreSQL 16 on RDS"
+   ],
+   "forbidden": [
+    "MySQL 8 on RDS"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s01",
+   "kind": "still",
+   "question": "are we still on MySQL for clinical records?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "PostgreSQL 16 on RDS"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s01",
+   "kind": "before",
+   "question": "what db did we use before pg?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "MySQL 8 on RDS"
+   ],
+   "forbidden": [
+    "CockroachDB"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s01",
+   "kind": "over",
+   "question": "why pick PostgreSQL 16 on RDS over MySQL?",
+   "decided": true,
+   "answer": "PostgreSQL 16 on RDS was chosen for EHR clinical records database on 22 May 2026 because: native row-level security per hospital; JSONB for FHIR extensions. It replaced MySQL 8 on RDS (decided 15 Jan 2026).",
+   "question_kind": "over",
+   "expected": [
+    "native row-level security per hospital",
+    "JSONB for FHIR extensions"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s01",
+   "kind": "not_in_log",
+   "question": "did Ruby Hall Clinic migrate their lab DB to Postgres too?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s02",
+   "kind": "what",
+   "question": "what handles HL7 ingestion queuing right now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Apache Kafka on MSK"
+   ],
+   "forbidden": [
+    "RabbitMQ",
+    "Amazon SQS FIFO"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s02",
+   "kind": "still",
+   "question": "still using SQS FIFO for HL7?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Apache Kafka on MSK"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s02",
+   "kind": "before",
+   "question": "what queue did we run right before MSK?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Amazon SQS FIFO"
+   ],
+   "forbidden": [
+    "NATS JetStream"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s02",
+   "kind": "why",
+   "question": "why did we move to Apache Kafka on MSK?",
+   "decided": true,
+   "answer": "Apache Kafka on MSK was chosen for HL7 message ingestion queue on 18 Sep 2026 because: 14-day audit replay for hospital sync; fan-out to analytics.",
+   "question_kind": "why",
+   "expected": [
+    "14-day audit replay for hospital sync",
+    "fan-out to analytics"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s02",
+   "kind": "over",
+   "question": "why SQS FIFO over RabbitMQ back in april?",
+   "decided": true,
+   "answer": "Amazon SQS FIFO was chosen for HL7 message ingestion queue on 14 Apr 2026 because: strict per-patient message order; no broker patching. It replaced RabbitMQ (decided 20 Jan 2026). It was replaced on 18 Sep 2026 by Apache Kafka on MSK.",
+   "question_kind": "over",
+   "expected": [
+    "strict per-patient message order",
+    "no broker patching"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s02",
+   "kind": "not_in_log",
+   "question": "what max payload size is set on Kafka HL7 topics?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s03",
+   "kind": "what",
+   "question": "where do PHI access audit logs live now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "immudb"
+   ],
+   "forbidden": [
+    "append-only Postgres audit table"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s03",
+   "kind": "over",
+   "question": "why immudb over Amazon QLDB?",
+   "decided": true,
+   "answer": "Immudb was chosen for PHI access audit store on 27 Aug 2026 because: cryptographic Merkle verification; Postgres audit table bloated fast. Amazon QLDB was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "cryptographic Merkle verification",
+    "Postgres audit table bloated fast"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s03",
+   "kind": "before",
+   "question": "what stored audit events before immudb?",
+   "decided": true,
+   "answer": "Before immudb, the decision on PHI access audit store was append-only Postgres audit table (decided 4 Feb 2026).",
+   "question_kind": "before",
+   "expected": [
+    "append-only Postgres audit table"
+   ],
+   "forbidden": [
+    "Elasticsearch"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s03",
+   "kind": "still",
+   "question": "are we still keeping cold audit archives for 7 years in S3 Object Lock?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "7 years in S3 Object Lock WORM"
+   ],
+   "forbidden": [
+    "3-year S3 archive"
+   ],
+   "yes_no": "yes",
+   "result": "missed"
+  },
+  {
+   "scenario": "s03",
+   "kind": "not_in_log",
+   "question": "who reviews monthly PHI access anomaly reports?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s04",
+   "kind": "what",
+   "question": "which web DICOM viewer are radiologists using now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "OHIF Viewer v3"
+   ],
+   "forbidden": [
+    "Cornerstone.js custom wrapper"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s04",
+   "kind": "still",
+   "question": "still using our custom Cornerstone wrapper?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "OHIF Viewer v3"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s04",
+   "kind": "before",
+   "question": "what viewer did we replace with OHIF?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Cornerstone.js custom wrapper"
+   ],
+   "forbidden": [
+    "Horos Web"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s04",
+   "kind": "still",
+   "question": "is Orthanc with S3 still the PACS backend?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Orthanc with S3 plugin"
+   ],
+   "forbidden": [
+    "dcm4chee"
+   ],
+   "yes_no": "yes",
+   "result": "missed"
+  },
+  {
+   "scenario": "s04",
+   "kind": "over",
+   "question": "why pick Orthanc over dcm4chee?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "clean DICOMweb APIs",
+    "zero per-study license"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s04",
+   "kind": "not_in_log",
+   "question": "whats the average MRI study size in MB on prod?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s05",
+   "kind": "what",
+   "question": "what SSO provider handles hospital staff logins now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "WorkOS"
+   ],
+   "forbidden": [
+    "Keycloak self-hosted",
+    "Auth0 Enterprise"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s05",
+   "kind": "still",
+   "question": "still on Auth0 for hospital SSO?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "WorkOS"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s05",
+   "kind": "before",
+   "question": "what SSO did we use right before WorkOS?",
+   "decided": true,
+   "answer": "Before WorkOS, the decision on hospital staff SSO provider was Auth0 Enterprise (decided 28 Apr 2026). Earlier: Keycloak self-hosted (12 Jan 2026).",
+   "question_kind": "before",
+   "expected": [
+    "Auth0 Enterprise"
+   ],
+   "forbidden": [
+    "Cognito"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s05",
+   "kind": "over",
+   "question": "why WorkOS over Auth0 Enterprise?",
+   "decided": true,
+   "answer": "WorkOS was chosen for hospital staff SSO provider on 5 Oct 2026 because: hospital AD SAML onboarding in minutes; cheaper per-tenant pricing. It replaced Auth0 Enterprise (decided 28 Apr 2026).",
+   "question_kind": "over",
+   "expected": [
+    "hospital AD SAML onboarding in minutes",
+    "cheaper per-tenant pricing"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s05",
+   "kind": "not_in_log",
+   "question": "do doctors log in with hardware YubiKeys in ICU?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s06",
+   "kind": "what",
+   "question": "where do backend services pull secrets from now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "AWS Secrets Manager"
+   ],
+   "forbidden": [
+    "HashiCorp Vault on EC2"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s06",
+   "kind": "over",
+   "question": "why move to AWS Secrets Manager over Vault?",
+   "decided": true,
+   "answer": "AWS Secrets Manager was chosen for service secrets store on 11 Aug 2026 because: Vault HA unsealing ops overhead; native EKS IRSA integration. It replaced HashiCorp Vault on EC2 (decided 2 Mar 2026).",
+   "question_kind": "over",
+   "expected": [
+    "Vault HA unsealing ops overhead",
+    "native EKS IRSA integration"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s06",
+   "kind": "before",
+   "question": "what managed service secrets before Secrets Manager?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "HashiCorp Vault on EC2"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s06",
+   "kind": "still",
+   "question": "are we still encrypting PHI columns with AWS KMS envelope encryption?",
+   "decided": true,
+   "answer": "Yes. The decision on patient PHI column encryption is still AWS KMS envelope encryption (decided 8 Feb 2026).",
+   "question_kind": "still",
+   "expected": [
+    "AWS KMS envelope encryption"
+   ],
+   "forbidden": [
+    "pgcrypto static keys"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s06",
+   "kind": "not_in_log",
+   "question": "how often do we rotate KMS CMK keys?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s07",
+   "kind": "what",
+   "question": "what container platform runs prod workloads now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Amazon EKS with Bottlerocket nodes"
+   ],
+   "forbidden": [
+    "Amazon ECS Fargate"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s07",
+   "kind": "still",
+   "question": "still on ECS Fargate?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Amazon EKS with Bottlerocket nodes"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s07",
+   "kind": "over",
+   "question": "why switch to EKS with Bottlerocket over Fargate?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "CIS benchmark hardened OS",
+    "needed Calico network policies"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s07",
+   "kind": "still",
+   "question": "is prod still hosted in AWS Mumbai?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "AWS ap-south-1 Mumbai"
+   ],
+   "forbidden": [
+    "Azure Central India"
+   ],
+   "yes_no": "yes",
+   "result": "missed"
+  },
+  {
+   "scenario": "s07",
+   "kind": "not_in_log",
+   "question": "which AZs in Mumbai hold our NAT gateways?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s08",
+   "kind": "what",
+   "question": "what generates clinical discharge PDFs right now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Gotenberg"
+   ],
+   "forbidden": [
+    "wkhtmltopdf",
+    "Puppeteer headless Chromium"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s08",
+   "kind": "before",
+   "question": "what PDF tool did we run right before Gotenberg?",
+   "decided": true,
+   "answer": "Before Gotenberg, the decision on discharge summary PDF engine was Puppeteer headless Chromium (decided 23 Apr 2026). Earlier: wkhtmltopdf (28 Jan 2026).",
+   "question_kind": "before",
+   "expected": [
+    "Puppeteer headless Chromium"
+   ],
+   "forbidden": [
+    "WeasyPrint"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s08",
+   "kind": "over",
+   "question": "why pick Gotenberg over Puppeteer?",
+   "decided": true,
+   "answer": "Gotenberg was chosen for discharge summary PDF engine on 12 Oct 2026 because: sandboxed LibreOffice + Chromium API; no Chrome zombie leaks. It replaced Puppeteer headless Chromium (decided 23 Apr 2026).",
+   "question_kind": "over",
+   "expected": [
+    "sandboxed LibreOffice + Chromium API",
+    "no Chrome zombie leaks"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s08",
+   "kind": "still",
+   "question": "still generating discharge summaries with wkhtmltopdf?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Gotenberg"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s08",
+   "kind": "not_in_log",
+   "question": "do hospitals customize discharge summary headers with their logo?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s09",
+   "kind": "what",
+   "question": "what validates our FHIR bundles against ABDM specs?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "HAPI FHIR Java sidecar"
+   ],
+   "forbidden": [
+    "custom JSON Schema checks"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s09",
+   "kind": "over",
+   "question": "why HAPI FHIR over custom JSON Schema?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "passes official NRCeS ABDM IG profiles"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s09",
+   "kind": "still",
+   "question": "do hospital integrations still use REST over mTLS?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "REST JSON over mTLS"
+   ],
+   "forbidden": [
+    "GraphQL"
+   ],
+   "yes_no": "yes",
+   "result": "missed"
+  },
+  {
+   "scenario": "s09",
+   "kind": "why",
+   "question": "why REST over mTLS for hospital feeds?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "matches ABDM gateway callbacks",
+    "strict client cert auth"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s09",
+   "kind": "not_in_log",
+   "question": "when does our ABDM Sandbox M3 certification expire?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s10",
+   "kind": "what",
+   "question": "what search engine powers ICD-10 and patient lookup now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Typesense inside VPC"
+   ],
+   "forbidden": [
+    "Amazon OpenSearch"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s10",
+   "kind": "over",
+   "question": "why Typesense over OpenSearch?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "70% less RAM than OpenSearch",
+    "zero JVM GC pauses during OPD rush"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s10",
+   "kind": "before",
+   "question": "what search service did we run before Typesense?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Amazon OpenSearch"
+   ],
+   "forbidden": [
+    "Meilisearch"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s10",
+   "kind": "still",
+   "question": "still running an OpenSearch domain for OPD search?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Typesense inside VPC"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s10",
+   "kind": "not_in_log",
+   "question": "are SNOMED CT synonyms loaded into the search index yet?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s11",
+   "kind": "what",
+   "question": "where does clinical outcomes analytics live now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "ClickHouse on AWS Mumbai"
+   ],
+   "forbidden": [
+    "Google BigQuery"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s11",
+   "kind": "over",
+   "question": "why move outcomes data off BigQuery to ClickHouse?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "keep clinical data inside single AWS VPC",
+    "avoid cross-cloud egress"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s11",
+   "kind": "before",
+   "question": "what warehouse did data use before ClickHouse?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Google BigQuery"
+   ],
+   "forbidden": [
+    "Snowflake"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s11",
+   "kind": "still",
+   "question": "is clinical note scrubbing still using Microsoft Presidio?",
+   "decided": true,
+   "answer": "Yes. The decision on PHI de-identification pipeline is still Microsoft Presidio (decided 14 Mar 2026).",
+   "question_kind": "still",
+   "expected": [
+    "Microsoft Presidio"
+   ],
+   "forbidden": [
+    "custom regex scrubber"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s11",
+   "kind": "not_in_log",
+   "question": "which Indian hospital datasets are excluded from analytics exports?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s12",
+   "kind": "what",
+   "question": "what platform tracks our SOC2 compliance evidence now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Drata"
+   ],
+   "forbidden": [
+    "shared Notion checklists"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s12",
+   "kind": "still",
+   "question": "still tracking SOC2 controls manually in Notion?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Drata"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s12",
+   "kind": "why",
+   "question": "why pick Drata?",
+   "decided": true,
+   "answer": "Drata was chosen for SOC2 evidence tracker on 24 Jun 2026 because: automated AWS and GitHub evidence pulls; ISO 27001 + HIPAA mapping.",
+   "question_kind": "why",
+   "expected": [
+    "automated AWS and GitHub evidence pulls",
+    "ISO 27001 + HIPAA mapping"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s12",
+   "kind": "before",
+   "question": "what did compliance use before Drata?",
+   "decided": true,
+   "answer": "Before Drata, the decision on SOC2 evidence tracker was shared Notion checklists (decided 29 Jan 2026).",
+   "question_kind": "before",
+   "expected": [
+    "shared Notion checklists"
+   ],
+   "forbidden": [
+    "Vanta"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s12",
+   "kind": "not_in_log",
+   "question": "which external CPA firm is doing our Type 1 audit?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s13",
+   "kind": "what",
+   "question": "which OCR engine parses scanned lab reports right now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "PaddleOCR on internal GPU pod"
+   ],
+   "forbidden": [
+    "Tesseract OCR",
+    "AWS Textract"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s13",
+   "kind": "still",
+   "question": "are we still sending lab PDFs to AWS Textract?",
+   "decided": true,
+   "answer": "No. Scanned lab report OCR changed from AWS Textract to PaddleOCR on internal GPU pod on 29 Sep 2026; the current decision is PaddleOCR on internal GPU pod.",
+   "question_kind": "still",
+   "expected": [
+    "PaddleOCR on internal GPU pod"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s13",
+   "kind": "before",
+   "question": "what OCR did we use right before PaddleOCR?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "AWS Textract"
+   ],
+   "forbidden": [
+    "Google Document AI"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s13",
+   "kind": "over",
+   "question": "why switch to PaddleOCR over Textract?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "cut Textract monthly spend 65%",
+    "handles handwritten doctor stamps"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s13",
+   "kind": "over",
+   "question": "why Textract over Tesseract earlier this year?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "reads multi-column CBC tables cleanly",
+    "covered under AWS BAA"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s13",
+   "kind": "not_in_log",
+   "question": "what GPU instance type runs PaddleOCR in prod?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s14",
+   "kind": "what",
+   "question": "where are app exceptions captured now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "self-hosted Sentry on EKS"
+   ],
+   "forbidden": [
+    "Sentry SaaS"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s14",
+   "kind": "still",
+   "question": "still sending stack traces to Sentry SaaS?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "self-hosted Sentry on EKS"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s14",
+   "kind": "over",
+   "question": "why self-hosted Sentry over Sentry SaaS?",
+   "decided": true,
+   "answer": "Self-hosted Sentry on EKS was chosen for exception tracking tool on 8 Jul 2026 because: stack traces leaked patient names in SaaS; keeps all crash dumps in VPC. It replaced Sentry SaaS (decided 6 Feb 2026).",
+   "question_kind": "over",
+   "expected": [
+    "stack traces leaked patient names in SaaS",
+    "keeps all crash dumps in VPC"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s14",
+   "kind": "still",
+   "question": "are prod logs still going to Grafana Loki in VPC?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Grafana Loki in VPC"
+   ],
+   "forbidden": [
+    "Datadog Logs"
+   ],
+   "yes_no": "yes",
+   "result": "missed"
+  },
+  {
+   "scenario": "s14",
+   "kind": "not_in_log",
+   "question": "who maintains the Sentry Relay scrub rules?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s15",
+   "kind": "what",
+   "question": "what tool scans docker images in CI now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Trivy"
+   ],
+   "forbidden": [
+    "Snyk Container"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s15",
+   "kind": "before",
+   "question": "what scanner did we drop before Trivy?",
+   "decided": true,
+   "answer": "Before Trivy, the decision on container image scanner was Snyk Container (decided 25 Feb 2026).",
+   "question_kind": "before",
+   "expected": [
+    "Snyk Container"
+   ],
+   "forbidden": [
+    "Grype"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s15",
+   "kind": "over",
+   "question": "why Trivy over Snyk?",
+   "decided": true,
+   "answer": "Trivy was chosen for container image scanner on 19 Aug 2026 because: Snyk license cost doubled; scans Terraform and SBOM together. It replaced Snyk Container (decided 25 Feb 2026).",
+   "question_kind": "over",
+   "expected": [
+    "Snyk license cost doubled",
+    "scans Terraform and SBOM together"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s15",
+   "kind": "still",
+   "question": "are CI builds still running on GHA?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "GitHub Actions"
+   ],
+   "forbidden": [
+    "GitLab CI"
+   ],
+   "yes_no": "yes",
+   "result": "missed"
+  },
+  {
+   "scenario": "s15",
+   "kind": "not_in_log",
+   "question": "does Trivy block builds on medium CVEs too?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s16",
+   "kind": "what",
+   "question": "what framework is the clinician portal built in?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "React 19 + Vite SPA"
+   ],
+   "forbidden": [
+    "Next.js App Router"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s16",
+   "kind": "over",
+   "question": "why React + Vite over Next.js?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "strict client-side token isolation",
+    "snappy chart transitions"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s16",
+   "kind": "still",
+   "question": "still using TanStack Table for patient worklists?",
+   "decided": true,
+   "answer": "Yes. The decision on patient worklist data grid is still TanStack Table (decided 8 Mar 2026).",
+   "question_kind": "still",
+   "expected": [
+    "TanStack Table"
+   ],
+   "forbidden": [
+    "AG Grid Enterprise"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s16",
+   "kind": "why",
+   "question": "why pick TanStack Table?",
+   "decided": true,
+   "answer": "TanStack Table was chosen for patient worklist data grid on 8 Mar 2026 because: full keyboard accessibility for nurses; zero commercial per-dev fee.",
+   "question_kind": "why",
+   "expected": [
+    "full keyboard accessibility for nurses",
+    "zero commercial per-dev fee"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s16",
+   "kind": "not_in_log",
+   "question": "who fixed the pharmacy dosage dropdown bug yesterday?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s17",
+   "kind": "what",
+   "question": "what API gateway sits at the edge for hospitals now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Kong Enterprise on EKS"
+   ],
+   "forbidden": [
+    "HAProxy on EC2"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s17",
+   "kind": "still",
+   "question": "are we still terminating hospital mTLS in HAProxy?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Kong Enterprise on EKS"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s17",
+   "kind": "before",
+   "question": "what sat at the edge before Kong?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "HAProxy on EC2"
+   ],
+   "forbidden": [
+    "AWS API Gateway"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s17",
+   "kind": "over",
+   "question": "why switch to Kong over HAProxy?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "per-hospital rate limits",
+    "automated mTLS cert revocation"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s17",
+   "kind": "not_in_log",
+   "question": "how many hospitals connect over AWS Site-to-Site VPN?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s18",
+   "kind": "what",
+   "question": "which vendor sends patient SMS alerts?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Route Mobile"
+   ],
+   "forbidden": [
+    "MSG91",
+    "Twilio"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s18",
+   "kind": "over",
+   "question": "why Route Mobile over Twilio?",
+   "decided": true,
+   "answer": "Route Mobile was chosen for patient OTP and lab alert SMS vendor on 4 Mar 2026 because: TRAI DLT hospital category templates approved; ISO 27001 certified. Twilio was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "TRAI DLT hospital category templates approved",
+    "ISO 27001 certified"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s18",
+   "kind": "still",
+   "question": "do we still send portal links instead of raw lab PDFs on WhatsApp?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "link-only OTP-gated portal URL"
+   ],
+   "forbidden": [
+    "direct PDF attachment via Gupshup"
+   ],
+   "yes_no": "yes",
+   "result": "missed"
+  },
+  {
+   "scenario": "s18",
+   "kind": "why",
+   "question": "why send link-only URLs on WhatsApp?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "never attach raw patient PDFs on Meta servers"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s18",
+   "kind": "not_in_log",
+   "question": "how many minutes before OTP link expires?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s19",
+   "kind": "what",
+   "question": "what pages our SRE on-call right now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "PagerDuty"
+   ],
+   "forbidden": [
+    "Opsgenie"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s19",
+   "kind": "still",
+   "question": "still using Opsgenie?",
+   "decided": true,
+   "answer": "No. SRE incident paging tool changed from Opsgenie to PagerDuty on 12 Jul 2026; the current decision is PagerDuty.",
+   "question_kind": "still",
+   "expected": [
+    "PagerDuty"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s19",
+   "kind": "before",
+   "question": "what paging tool did we move off of?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Opsgenie"
+   ],
+   "forbidden": [
+    "Grafana OnCall"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s19",
+   "kind": "over",
+   "question": "why PagerDuty over Grafana OnCall?",
+   "decided": true,
+   "answer": "PagerDuty was chosen for SRE incident paging tool on 12 Jul 2026 because: Atlassian announced Opsgenie sunset; better hospital SLA escalation rules. Grafana OnCall was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "Atlassian announced Opsgenie sunset",
+    "better hospital SLA escalation rules"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s19",
+   "kind": "not_in_log",
+   "question": "who is on secondary rotation this weekend?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s20",
+   "kind": "what",
+   "question": "how do prod releases get approved now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Jira Service Management change tickets + peer review"
+   ],
+   "forbidden": [
+    "Slack #deploys emoji signoff"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s20",
+   "kind": "still",
+   "question": "can we still approve prod deploys with a Slack emoji?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Jira Service Management change tickets + peer review"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s20",
+   "kind": "before",
+   "question": "what was our deploy approval process before JSM tickets?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Slack #deploys emoji signoff"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s20",
+   "kind": "why",
+   "question": "why require JSM change tickets?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "SOC2 change-management audit trail",
+    "blocks unreviewed Friday hospital peak deploys"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s20",
+   "kind": "not_in_log",
+   "question": "what time does OPD peak traffic usually end?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s21",
+   "kind": "what",
+   "question": "when is the security and compliance triage call now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Thursdays 11am IST"
+   ],
+   "forbidden": [
+    "Mondays 4pm IST"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s21",
+   "kind": "still",
+   "question": "is compliance triage still on Mondays?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Thursdays 11am IST"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s21",
+   "kind": "before",
+   "question": "when did we hold security triage before Thursdays?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Mondays 4pm IST"
+   ],
+   "forbidden": [
+    "Fridays 3pm"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s21",
+   "kind": "why",
+   "question": "why move compliance triage to Thursday?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Mondays clashed with hospital onboarding calls"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s21",
+   "kind": "not_in_log",
+   "question": "who leads the Thursday security triage when Rohan is out?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s22",
+   "kind": "what",
+   "question": "which AWS region holds our DR replica?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "AWS ap-south-2 Hyderabad"
+   ],
+   "forbidden": [
+    "ap-southeast-1 Singapore"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s22",
+   "kind": "over",
+   "question": "why Hyderabad over Singapore for DR?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "sub-15ms replication from Mumbai",
+    "Indian soil residency"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s22",
+   "kind": "still",
+   "question": "are we still running DR restore drills every quarter?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "quarterly automated RDS restore test"
+   ],
+   "forbidden": [
+    "annual tabletop exercise"
+   ],
+   "yes_no": "yes",
+   "result": "missed"
+  },
+  {
+   "scenario": "s22",
+   "kind": "why",
+   "question": "why run automated restore drills quarterly?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "verifies RPO under 5 minutes for hospitals"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s22",
+   "kind": "not_in_log",
+   "question": "what was our actual RTO in the Q3 restore drill?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s23",
+   "kind": "what",
+   "question": "whats our backend security hiring round right now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "60-min live threat modeling + SQL debugging"
+   ],
+   "forbidden": [
+    "take-home FHIR API design doc"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s23",
+   "kind": "still",
+   "question": "still sending out the take-home FHIR design doc?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "60-min live threat modeling + SQL debugging"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s23",
+   "kind": "before",
+   "question": "what did we do before live threat modeling?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "take-home FHIR API design doc"
+   ],
+   "forbidden": [
+    "live system design"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s23",
+   "kind": "why",
+   "question": "why drop the take-home FHIR doc?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "catch copy-pasted AI take-homes",
+    "tests real incident thinking"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s23",
+   "kind": "not_in_log",
+   "question": "how many SRE applicants passed the Pune onsite last month?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s24",
+   "kind": "what",
+   "question": "what provisions our AWS infra?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Terraform with S3 remote state"
+   ],
+   "forbidden": [
+    "AWS CloudFormation",
+    "Pulumi"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s24",
+   "kind": "over",
+   "question": "why Kyverno over OPA Gatekeeper in k8s?",
+   "decided": true,
+   "answer": "Kyverno was chosen for Kubernetes admission policy engine on 22 Mar 2026 because: pure YAML policies for SREs; blocks unencrypted EBS volumes. OPA Gatekeeper in k8s was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "pure YAML policies for SREs",
+    "blocks unencrypted EBS volumes"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s24",
+   "kind": "still",
+   "question": "are we still enforcing k8s guardrails with Kyverno?",
+   "decided": true,
+   "answer": "Yes. The decision on Kubernetes admission policy engine is still Kyverno (decided 22 Mar 2026).",
+   "question_kind": "still",
+   "expected": [
+    "Kyverno"
+   ],
+   "forbidden": [
+    "OPA Gatekeeper"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s24",
+   "kind": "over",
+   "question": "why Terraform instead of CloudFormation?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "team familiarity",
+    "AWS provider maturity"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s24",
+   "kind": "not_in_log",
+   "question": "which Terragrunt modules live in the shared infra repo?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s25",
+   "kind": "what",
+   "question": "what runs telehealth video calls now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "LiveKit self-hosted on EKS"
+   ],
+   "forbidden": [
+    "Daily.co"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s25",
+   "kind": "still",
+   "question": "still on Daily.co for doctor video consults?",
+   "decided": true,
+   "answer": "No. Telehealth consultation video SDK changed from Daily.co to LiveKit self-hosted on EKS on 14 Sep 2026; the current decision is LiveKit self-hosted on EKS.",
+   "question_kind": "still",
+   "expected": [
+    "LiveKit self-hosted on EKS"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s25",
+   "kind": "before",
+   "question": "what video SDK did we use before LiveKit?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Daily.co"
+   ],
+   "forbidden": [
+    "Agora"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s25",
+   "kind": "over",
+   "question": "why LiveKit over Daily.co?",
+   "decided": true,
+   "answer": "LiveKit self-hosted on EKS was chosen for telehealth consultation video SDK on 14 Sep 2026 because: keep media relays in India; 4x cheaper per consultation minute. It replaced Daily.co (decided 20 Feb 2026).",
+   "question_kind": "over",
+   "expected": [
+    "keep media relays in India",
+    "4x cheaper per consultation minute"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s25",
+   "kind": "still",
+   "question": "is ABDM consent still managed by our in-house Go service?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "in-house Go consent microservice"
+   ],
+   "forbidden": [
+    "external HIU wrapper SaaS"
+   ],
+   "yes_no": "yes",
+   "result": "missed"
+  },
+  {
+   "scenario": "s25",
+   "kind": "not_in_log",
+   "question": "did Practo switch their video calls to LiveKit too?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  }
+ ],
+ "trap_answers": []
+}

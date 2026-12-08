@@ -15,6 +15,7 @@ cost more than misses (no decision answer; ordinary recall then answers as befor
 |---|---|---|---|---|---|
 | gemini_e2e1 | 2026-12-06 | 20-person product team at a logistics software company, Bengaluru | 25 scenarios, 60 decisions, 127 questions (25 not in the log); 3 lines of Gemini app status text above the scenarios, skipped by the scorer | `badd76173140fb540f6f5b938806f4b793137e5e3d182dd03b341740fa49d0c1` | scored once (matcher as pushed in 91601800), see below; looked at, so now **development data**; gemini_e2e2 is the next unseen batch |
 | gemini_e2e2 | 2026-12-06 | same TEAM line as gemini_e2e1 (PROMPT.md unchanged), new scenarios | 25 scenarios, 131 questions (25 not in the log); 2 lines of Gemini app status text, skipped by the scorer | `8a9bb65b08d62eba2fe5b52b4e095f6912d890bd05bb5e83092c23ab3d83fbdd` | scored once (matcher after the round-3 fixes, uncommitted on 6 Dec), see below; now **development data** |
+| gemini_e2e3 | 2026-12-08 | 12-person platform team at a hospital-records SaaS startup, Pune (new TEAM line, prompt otherwise unchanged) | 25 scenarios, 62 decisions, 129 questions (25 not in the log); 2 lines of Gemini app status text, skipped by the scorer; saved from the owner's paste (seen in the chat before scoring) | `3eeb8c784bf21223cdcca6069cb2c3990cb92cb9da96a67342210f2f5d17f7c8` | scored once (matcher as of 7 Dec, unchanged), see below; now **development data** |
 
 The prompt was written before the dev set and before any matcher change. Since then (same day) the matcher has a
 looser second tier, `recall.decisions.loose` (OFF), and guards that apply with it off too: "who" questions, someone
@@ -94,3 +95,19 @@ replace / drop / move away from", 5 "still ...?", 1 "why did frontend avoid X");
 
 **Decision (7 Dec):** `recall.decisions.loose` is **ON** by default (config.yaml), on the gemini_e2e2 result above.
 The next fresh batch should change the TEAM line, to test a different kind of team.
+
+**gemini_e2e3, scored once (8 Dec), new domain (hospital-records platform team, Pune):**
+eval/results/decisions/gemini_e2e3_{strict,loose}_2026-12-08.json
+
+| Matcher | Correct (of 104 answerable) | Wrong | Other | Missed | Not in log correct | Trap questions answered from a decision |
+|---|---|---|---|---|---|---|
+| strict + guards | 27 | 0 | 0 | 77 | 25 / 25 | 0 of 93,075 |
+| loose tier on (the default since 7 Dec) | 69 | 1 | 0 | 34 | 25 / 25 | 2 of 93,075 |
+
+Findings (loose tier only; strict is clean):
+- **1 wrong (s13):** "which OCR engine parses scanned lab reports right now?" was answered "Scanned lab report OCR was
+  Tesseract OCR from 23 Jan 2026; it is now PaddleOCR on internal GPU pod". The current choice is right, but the subject
+  changed twice and the answer names the first choice as the one replaced, skipping AWS Textract.
+- **2 trap answers (s18), one case:** "What mobile network am I on now?" and "Which mobile network provider do I use
+  currently?" were answered with the SMS vendor "Route Mobile": the single name-like word "Mobile" in the choice counted
+  as naming it.

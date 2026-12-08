@@ -193,6 +193,9 @@ _TEAMS = (r"we|you|they|i|us|the team|our team|everyone|data|infra|mobile|web|ba
 _THIRD = re.compile(rf"\b(?:did|does|has|have)\s+(?!(?:{_TEAMS})\b)[\w&.'-]+(?:\s+[\w&.'-]+)?"
                     r"\s+(?:choose|chose|pick|picked|select|selected|go with|decide|decided|adopt|adopted|use)\b", re.I)
 _LOOSE_STILL = re.compile(r"\b(?:is|are|do|does|can)\b.*\bstill\b|^\W*still\b", re.I)
+# A question about the asker ("What mobile network am I on now?", "where do I live?"): personal memory, not a team
+# decision, unless it names a decision's subject (gemini_e2e3 traps: "Mobile" in the choice "Route Mobile").
+_ME = re.compile(r"\b(?:i|i'?m|i'?ve|i'?d|me|my|mine|myself)\b", re.I)
 _DROP = re.compile(r"\b(?:drop(?:ped)?|ditch(?:ed)?|stop(?:ped)? using|leave|left|abandon(?:ed)?|retire(?:d)?|kill(?:ed)?|"
                    r"move(?:d)? (?:off|away from)|switch(?:ed)? (?:off|away from|from)|get rid of|got rid of)\b", re.I)
 
@@ -261,6 +264,7 @@ def match_loose(query, groups):
     raw = set(re.findall(r"[a-z0-9][a-z0-9.+#-]*", str(query or "").lower()))
     if not q or _THIRD.search(str(query)):
         return []
+    personal = bool(_ME.search(str(query or "")))
     owner = {}
     for i, g in enumerate(groups):
         for d in g["history"]:
@@ -268,8 +272,11 @@ def match_loose(query, groups):
                 owner.setdefault(t, set()).add(i)
 
     def hits(choice, i, qt=q):
+        # a word the choice shares with its own subject ("OCR" in "Tesseract OCR" for "scanned lab report OCR")
+        # names the subject, not this choice (gemini_e2e3 s13: it picked the first of three OCR choices)
+        subj_t = _ltokens(groups[i]["subject"])
         toks = {t for t in _ltokens(choice, min_part=4) if (len(t) >= 3 or any(c.isdigit() for c in t))
-                and owner.get(t) == {i}}
+                and owner.get(t) == {i} and t not in subj_t}
         found = toks & qt
         if len(found) == 1 and not _name_like(next(iter(found)), choice):
             found = set()  # one plain word ("live" in "75-minute live pairing") does not name a choice
@@ -298,6 +305,8 @@ def match_loose(query, groups):
                 best_n, best = 1, rep_
         subject_hit = bool(subj) and len(cover) * 2 >= len(subj) and any(len(t) >= 3 for t in cover)
         if not best_n and not subject_hit:
+            continue
+        if personal and not subject_hit:
             continue
         known = subj | _LOOSE_OK | {t for d in g["history"] for x in [d["choice"], *d["alternatives"]] for t in _ltokens(x)}
         left = {t for t in q - known if len(t) > 2 and not any(
@@ -453,8 +462,8 @@ def _answer(kind, query, group, named, tz):
     # "what"
     text = f"The decision on {subj} is {cur['choice']} (decided {_day(cur['decided_at'], tz)})."
     if named is not None and named is not cur:
-        text = (f"{subj[:1].upper() + subj[1:]} was {named['choice']} from {when}; it is now {cur['choice']} "
-                f"(decided {_day(cur['decided_at'], tz)}).")
+        text = (f"{subj[:1].upper() + subj[1:]} was {named['choice']} from {when} until "
+                f"{_day(replaced['decided_at'], tz)}; it is now {cur['choice']} (decided {_day(cur['decided_at'], tz)}).")
     return text, cur
 
 

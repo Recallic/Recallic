@@ -304,9 +304,9 @@ def _queue(client, h):
     _decide(client, h, "Tamil course launch date", "August 1", ts=T0 + 32 * DAY, reasons=["voice-over not finished"])
 
 
-def test_loose_tier_is_on_by_default_and_answers_plainer_questions(client, api_keys, monkeypatch):
+def test_loose_tier_is_off_by_default_and_answers_plainer_questions(client, api_keys, monkeypatch):
     from backend import settings
-    assert (settings.get("recall.decisions") or {}).get("loose") is True  # config.yaml default
+    assert (settings.get("recall.decisions") or {}).get("loose") is False  # config.yaml default (off again 8 Dec)
     h = api_keys["alice"]
     _queue(client, h)
     _loose(monkeypatch, on=False)
@@ -329,7 +329,8 @@ def test_loose_tier_guards_against_wrong_answers(client, api_keys, monkeypatch):
               "What did John do the week before August 3, 2023?",   # "August" alone does not name "August 1"
               "Why is the job queue so slow today?",                # an unexplained word ("slow")
               "Is the job queue still on Kafka?",                   # names a choice not on record
-              "Why did we choose Kafka?"):                          # nobody chose it
+              "Why did we choose Kafka?",                           # nobody chose it
+              "Which Amazon account do I use?"):                    # one name-like choice word, about the asker
         assert _ask(client, h, q)["intent"] != "decision", q
 
 
@@ -358,3 +359,17 @@ def test_a_negated_still_question_gets_no_yes_or_no(client, api_keys, monkeypatc
         assert _ask(client, h, "Aren't we still on the no public social launch plan?")["intent"] != "decision"
     out = _ask(client, h, "Why did we choose public launch allowed, but not Reddit?")
     assert out["answer"]["text"].startswith("Public launch allowed, but not Reddit was chosen")  # capitalised
+
+
+def test_loose_word_shared_with_the_subject_does_not_name_a_replaced_choice(client, api_keys, monkeypatch):
+    """gemini_e2e3 s13: "OCR" is in the subject and in the first choice "Tesseract OCR"; a "what ... now" question
+    must get the current choice, not "was Tesseract OCR"."""
+    h = api_keys["alice"]
+    for n, choice in enumerate(("Tesseract OCR", "AWS Textract", "PaddleOCR on internal GPU pod")):
+        _decide(client, h, "scanned lab report OCR", choice, ts=T0 + n * 60 * DAY)
+    _loose(monkeypatch)
+    out = _ask(client, h, "which OCR engine parses scanned lab reports right now?")
+    if out["intent"] == "decision":  # a decision answer, if any, names the current choice only
+        assert "PaddleOCR on internal GPU pod" in out["answer"]["text"] and "Tesseract" not in out["answer"]["text"]
+    text = _ask(client, h, "what's the scanned lab report OCR now?")["answer"]["text"]
+    assert "PaddleOCR on internal GPU pod" in text and "Tesseract" not in text, text

@@ -1,0 +1,2001 @@
+{
+ "data": "eval/data/fresh/decisions_e2e/gemini_e2e2.jsonl",
+ "scenarios": 25,
+ "non_json_lines_skipped": 2,
+ "settings": {
+  "recall.decisions": {
+   "enabled": true,
+   "from_text": false,
+   "loose": true
+  }
+ },
+ "summary": {
+  "why": {
+   "correct": 6,
+   "missed": 1,
+   "n": 7
+  },
+  "what": {
+   "missed": 20,
+   "correct": 5,
+   "n": 25
+  },
+  "still": {
+   "correct": 26,
+   "missed": 5,
+   "n": 31
+  },
+  "before": {
+   "correct": 15,
+   "missed": 7,
+   "n": 22
+  },
+  "over": {
+   "correct": 21,
+   "n": 21
+  },
+  "not_in_log": {
+   "correct": 25,
+   "n": 25
+  },
+  "all": {
+   "missed": 33,
+   "correct": 98,
+   "n": 131
+  },
+  "answerable": {
+   "missed": 33,
+   "correct": 73,
+   "n": 106
+  }
+ },
+ "traps": {
+  "questions": 3723,
+  "asked": 93075,
+  "answered_from_a_decision": 0
+ },
+ "rows": [
+  {
+   "scenario": "s01",
+   "kind": "what",
+   "question": "where are we storing live truck GPS pings now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Redis Geospatial + ClickHouse"
+   ],
+   "forbidden": [
+    "PostGIS on PostgreSQL",
+    "TimescaleDB"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s01",
+   "kind": "still",
+   "question": "still on TimescaleDB for GPS telemetry?",
+   "decided": true,
+   "answer": "No. GPS ping storage engine changed from TimescaleDB to Redis Geospatial + ClickHouse on 28 Sep 2026; the current decision is Redis Geospatial + ClickHouse.",
+   "question_kind": "still",
+   "expected": [
+    "Redis Geospatial + ClickHouse"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s01",
+   "kind": "before",
+   "question": "what did we run for GPS pings right before Redis + ClickHouse?",
+   "decided": true,
+   "answer": "Before Redis Geospatial + ClickHouse, the decision on GPS ping storage engine was TimescaleDB (decided 17 Apr 2026). Earlier: PostGIS on PostgreSQL (11 Jan 2026).",
+   "question_kind": "before",
+   "expected": [
+    "TimescaleDB"
+   ],
+   "forbidden": [
+    "InfluxDB"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s01",
+   "kind": "over",
+   "question": "why pick Redis Geospatial + ClickHouse over Timescale?",
+   "decided": true,
+   "answer": "Redis Geospatial + ClickHouse was chosen for GPS ping storage engine on 28 Sep 2026 because: sub-10ms live hub proximity checks; cheaper cold GPS history. Timescale is not recorded as one of the alternatives.",
+   "question_kind": "over",
+   "expected": [
+    "sub-10ms live hub proximity checks",
+    "cheaper cold GPS history"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s01",
+   "kind": "not_in_log",
+   "question": "what GPS ping interval do Tata Ace vehicles send?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s02",
+   "kind": "what",
+   "question": "what MQTT broker handles cold-chain sensors now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "EMQX Enterprise on EKS"
+   ],
+   "forbidden": [
+    "HiveMQ Cloud"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s02",
+   "kind": "over",
+   "question": "why did iot move to EMQX over HiveMQ?",
+   "decided": true,
+   "answer": "EMQX Enterprise on EKS was chosen for IoT sensor MQTT broker on 19 Aug 2026 because: lower cost at 25k trucks; direct Kafka sink plugin. It replaced HiveMQ Cloud (decided 9 Feb 2026).",
+   "question_kind": "over",
+   "expected": [
+    "lower cost at 25k trucks",
+    "direct Kafka sink plugin"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s02",
+   "kind": "before",
+   "question": "what broker did we use before EMQX?",
+   "decided": true,
+   "answer": "Before EMQX Enterprise on EKS, the decision on IoT sensor MQTT broker was HiveMQ Cloud (decided 9 Feb 2026).",
+   "question_kind": "before",
+   "expected": [
+    "HiveMQ Cloud"
+   ],
+   "forbidden": [
+    "Mosquitto"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s02",
+   "kind": "still",
+   "question": "are we still paying HiveMQ Cloud?",
+   "decided": true,
+   "answer": "No. IoT sensor MQTT broker changed from HiveMQ Cloud to EMQX Enterprise on EKS on 19 Aug 2026; the current decision is EMQX Enterprise on EKS.",
+   "question_kind": "still",
+   "expected": [
+    "EMQX Enterprise on EKS"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s02",
+   "kind": "not_in_log",
+   "question": "which vendor manufactures our reefer temp sensors?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s03",
+   "kind": "what",
+   "question": "what orchestrates partner payouts now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Temporal Cloud"
+   ],
+   "forbidden": [
+    "Celery with Redis"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s03",
+   "kind": "still",
+   "question": "still using Celery for settlements?",
+   "decided": true,
+   "answer": "No. Partner settlement workflow engine changed from Celery with Redis to Temporal Cloud on 21 Jul 2026; the current decision is Temporal Cloud.",
+   "question_kind": "still",
+   "expected": [
+    "Temporal Cloud"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s03",
+   "kind": "before",
+   "question": "what did we run before Temporal?",
+   "decided": true,
+   "answer": "Before Temporal Cloud, the decision on partner settlement workflow engine was Celery with Redis (decided 24 Jan 2026).",
+   "question_kind": "before",
+   "expected": [
+    "Celery with Redis"
+   ],
+   "forbidden": [
+    "AWS Step Functions"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s03",
+   "kind": "why",
+   "question": "why did backend switch to Temporal Cloud?",
+   "decided": true,
+   "answer": "Temporal Cloud was chosen for partner settlement workflow engine on 21 Jul 2026 because: durable retries across bank outages; clear state history.",
+   "question_kind": "why",
+   "expected": [
+    "durable retries across bank outages",
+    "clear state history"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s03",
+   "kind": "still",
+   "question": "are cron jobs still on Kubernetes CronJobs?",
+   "decided": true,
+   "answer": "Yes. The decision on scheduled cron runner is still Kubernetes CronJobs (decided 15 Mar 2026).",
+   "question_kind": "still",
+   "expected": [
+    "Kubernetes CronJobs"
+   ],
+   "forbidden": [
+    "AWS EventBridge Scheduler"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s03",
+   "kind": "not_in_log",
+   "question": "who owns the Temporal namespace billing alert?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s04",
+   "kind": "what",
+   "question": "what IaC tool does infra run now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "OpenTofu with S3 state backend"
+   ],
+   "forbidden": [
+    "Terraform Cloud"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s04",
+   "kind": "over",
+   "question": "why OpenTofu over Terraform Cloud?",
+   "decided": true,
+   "answer": "OpenTofu with S3 state backend was chosen for infrastructure as code tool on 30 Aug 2026 because: avoid Terraform Cloud per-resource pricing; open-source governance. It replaced Terraform Cloud (decided 18 Jan 2026).",
+   "question_kind": "over",
+   "expected": [
+    "avoid Terraform Cloud per-resource pricing",
+    "open-source governance"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s04",
+   "kind": "still",
+   "question": "are we still using External Secrets Operator in k8s?",
+   "decided": true,
+   "answer": "Yes. The decision on Kubernetes secrets sync is still External Secrets Operator (decided 6 Apr 2026).",
+   "question_kind": "still",
+   "expected": [
+    "External Secrets Operator"
+   ],
+   "forbidden": [
+    "Sealed Secrets"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s04",
+   "kind": "before",
+   "question": "what IaC tool did we use before OpenTofu?",
+   "decided": true,
+   "answer": "Before OpenTofu with S3 state backend, the decision on infrastructure as code tool was Terraform Cloud (decided 18 Jan 2026).",
+   "question_kind": "before",
+   "expected": [
+    "Terraform Cloud"
+   ],
+   "forbidden": [
+    "Pulumi"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s04",
+   "kind": "not_in_log",
+   "question": "which region hosts our S3 Terraform state bucket?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s05",
+   "kind": "what",
+   "question": "what feature flag platform are we using right now?",
+   "decided": true,
+   "answer": "The decision on feature flag system is Unleash self-hosted (decided 14 Oct 2026).",
+   "question_kind": "what",
+   "expected": [
+    "Unleash self-hosted"
+   ],
+   "forbidden": [
+    "LaunchDarkly",
+    "custom Postgres config table"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s05",
+   "kind": "over",
+   "question": "why switch to Unleash over LaunchDarkly?",
+   "decided": true,
+   "answer": "Unleash self-hosted was chosen for feature flag system on 14 Oct 2026 because: LaunchDarkly seat cost tripled; keep client flag rules in VPC. It replaced LaunchDarkly (decided 3 May 2026).",
+   "question_kind": "over",
+   "expected": [
+    "LaunchDarkly seat cost tripled",
+    "keep client flag rules in VPC"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s05",
+   "kind": "before",
+   "question": "what did we use for flags right before Unleash?",
+   "decided": true,
+   "answer": "Before Unleash self-hosted, the decision on feature flag system was LaunchDarkly (decided 3 May 2026). Earlier: custom Postgres config table (29 Jan 2026).",
+   "question_kind": "before",
+   "expected": [
+    "LaunchDarkly"
+   ],
+   "forbidden": [
+    "Flagsmith"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s05",
+   "kind": "still",
+   "question": "still on LaunchDarkly?",
+   "decided": true,
+   "answer": "No. Feature flag system changed from LaunchDarkly to Unleash self-hosted on 14 Oct 2026; the current decision is Unleash self-hosted.",
+   "question_kind": "still",
+   "expected": [
+    "Unleash self-hosted"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s05",
+   "kind": "not_in_log",
+   "question": "how long do stale feature flags stay before cleanup?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s06",
+   "kind": "what",
+   "question": "what sends our transactional invoice emails now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Amazon SES"
+   ],
+   "forbidden": [
+    "Mailgun"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s06",
+   "kind": "over",
+   "question": "why SES over Mailgun?",
+   "decided": true,
+   "answer": "Amazon SES was chosen for transactional email provider on 8 Aug 2026 because: 90% lower cost for manifest digests; dedicated Mumbai IP warmup. It replaced Mailgun (decided 4 Feb 2026).",
+   "question_kind": "over",
+   "expected": [
+    "90% lower cost for manifest digests",
+    "dedicated Mumbai IP warmup"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s06",
+   "kind": "still",
+   "question": "are email templates still built with React Email?",
+   "decided": true,
+   "answer": "Yes. The decision on email template engine is still React Email (decided 22 Mar 2026).",
+   "question_kind": "still",
+   "expected": [
+    "React Email"
+   ],
+   "forbidden": [
+    "MJML",
+    "Handlebars"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s06",
+   "kind": "before",
+   "question": "what email vendor did we replace?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Mailgun"
+   ],
+   "forbidden": [
+    "Postmark"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s06",
+   "kind": "not_in_log",
+   "question": "whats our SPF DKIM bounce rate last week?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s07",
+   "kind": "what",
+   "question": "what ORM are new Node services using now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Drizzle ORM"
+   ],
+   "forbidden": [
+    "Prisma"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s07",
+   "kind": "still",
+   "question": "still using Prisma in backend TS?",
+   "decided": true,
+   "answer": "No. Node service ORM changed from Prisma to Drizzle ORM on 14 Jul 2026; the current decision is Drizzle ORM.",
+   "question_kind": "still",
+   "expected": [
+    "Drizzle ORM"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s07",
+   "kind": "before",
+   "question": "what ORM did we move away from?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Prisma"
+   ],
+   "forbidden": [
+    "TypeORM"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s07",
+   "kind": "over",
+   "question": "why pick Drizzle over Prisma?",
+   "decided": true,
+   "answer": "Drizzle ORM was chosen for Node service ORM on 14 Jul 2026 because: zero binary cold-start overhead; explicit SQL join control. It replaced Prisma (decided 21 Jan 2026).",
+   "question_kind": "over",
+   "expected": [
+    "zero binary cold-start overhead",
+    "explicit SQL join control"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s07",
+   "kind": "still",
+   "question": "are we still validating payloads with Zod?",
+   "decided": true,
+   "answer": "Yes. The decision on request payload validator is still Zod (decided 27 Feb 2026).",
+   "question_kind": "still",
+   "expected": [
+    "Zod"
+   ],
+   "forbidden": [
+    "Joi",
+    "Yup"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s07",
+   "kind": "not_in_log",
+   "question": "did Porter open-source their Go Postgres driver?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s08",
+   "kind": "what",
+   "question": "which web map library renders the fleet console today?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "MapLibre GL JS"
+   ],
+   "forbidden": [
+    "Leaflet",
+    "Mapbox GL JS"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s08",
+   "kind": "before",
+   "question": "what did we use right before MapLibre?",
+   "decided": true,
+   "answer": "Before MapLibre GL JS, the decision on fleet console map library was Mapbox GL JS (decided 12 Apr 2026). Earlier: Leaflet (15 Jan 2026).",
+   "question_kind": "before",
+   "expected": [
+    "Mapbox GL JS"
+   ],
+   "forbidden": [
+    "OpenLayers"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s08",
+   "kind": "over",
+   "question": "why MapLibre over Mapbox GL JS?",
+   "decided": true,
+   "answer": "MapLibre GL JS was chosen for fleet console map library on 12 Sep 2026 because: works with NextBillion vector tiles; no Mapbox MAU license fee. It replaced Mapbox GL JS (decided 12 Apr 2026).",
+   "question_kind": "over",
+   "expected": [
+    "works with NextBillion vector tiles",
+    "no Mapbox MAU license fee"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s08",
+   "kind": "still",
+   "question": "still paying Mapbox MAU fees for web maps?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "MapLibre GL JS"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s08",
+   "kind": "not_in_log",
+   "question": "what cluster radius pixels did frontend set at zoom level 8?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s09",
+   "kind": "what",
+   "question": "how does the driver app persist offline deliveries now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Android Room with SQLite"
+   ],
+   "forbidden": [
+    "AsyncStorage JSON queue",
+    "WatermelonDB"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s09",
+   "kind": "before",
+   "question": "what offline db did mobile use before Room?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "WatermelonDB"
+   ],
+   "forbidden": [
+    "Realm"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s09",
+   "kind": "over",
+   "question": "why move to Room over WatermelonDB?",
+   "decided": true,
+   "answer": "Android Room with SQLite was chosen for driver offline delivery cache on 2 Sep 2026 because: native Kotlin rewrite; zero JS bridge serialization lag. It replaced WatermelonDB (decided 14 May 2026).",
+   "question_kind": "over",
+   "expected": [
+    "native Kotlin rewrite",
+    "zero JS bridge serialization lag"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s09",
+   "kind": "still",
+   "question": "are we still using WatermelonDB?",
+   "decided": true,
+   "answer": "No. Driver offline delivery cache changed from WatermelonDB to Android Room with SQLite on 2 Sep 2026; the current decision is Android Room with SQLite.",
+   "question_kind": "still",
+   "expected": [
+    "Android Room with SQLite"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s09",
+   "kind": "not_in_log",
+   "question": "do we encrypt the offline sqlite file with SQLCipher?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s10",
+   "kind": "what",
+   "question": "what sends push alerts to drivers now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Firebase Cloud Messaging directly"
+   ],
+   "forbidden": [
+    "OneSignal"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s10",
+   "kind": "still",
+   "question": "still on OneSignal for driver pushes?",
+   "decided": true,
+   "answer": "No. Driver push notification service changed from OneSignal to Firebase Cloud Messaging directly on 21 Aug 2026; the current decision is Firebase Cloud Messaging directly.",
+   "question_kind": "still",
+   "expected": [
+    "Firebase Cloud Messaging directly"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s10",
+   "kind": "before",
+   "question": "what push provider did we drop?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "OneSignal"
+   ],
+   "forbidden": [
+    "AWS SNS Mobile Push"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s10",
+   "kind": "over",
+   "question": "why FCM directly over OneSignal?",
+   "decided": true,
+   "answer": "Firebase Cloud Messaging directly was chosen for driver push notification service on 21 Aug 2026 because: cut 4-second dispatch ping delay; remove OneSignal MAU billing. It replaced OneSignal (decided 19 Feb 2026).",
+   "question_kind": "over",
+   "expected": [
+    "cut 4-second dispatch ping delay",
+    "remove OneSignal MAU billing"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s10",
+   "kind": "not_in_log",
+   "question": "what custom ringtone sound plays for high-priority pickups?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s11",
+   "kind": "what",
+   "question": "which product analytics tool do we use now?",
+   "decided": true,
+   "answer": "The decision on product funnel analytics tool is PostHog Cloud (decided 2 Jul 2026).",
+   "question_kind": "what",
+   "expected": [
+    "PostHog Cloud"
+   ],
+   "forbidden": [
+    "Mixpanel"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s11",
+   "kind": "over",
+   "question": "why did product pick PostHog over Mixpanel?",
+   "decided": true,
+   "answer": "PostHog Cloud was chosen for product funnel analytics tool on 2 Jul 2026 because: bundles session replay with funnels; cheaper event pricing. It replaced Mixpanel (decided 8 Feb 2026).",
+   "question_kind": "over",
+   "expected": [
+    "bundles session replay with funnels",
+    "cheaper event pricing"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s11",
+   "kind": "before",
+   "question": "what did PM use before PostHog?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Mixpanel"
+   ],
+   "forbidden": [
+    "Amplitude"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s11",
+   "kind": "still",
+   "question": "are we still sending UI events to Mixpanel?",
+   "decided": true,
+   "answer": "No. Product funnel analytics tool changed from Mixpanel to PostHog Cloud on 2 Jul 2026; the current decision is PostHog Cloud.",
+   "question_kind": "still",
+   "expected": [
+    "PostHog Cloud"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s11",
+   "kind": "not_in_log",
+   "question": "what is our week-1 retention rate for SMB shippers?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s12",
+   "kind": "what",
+   "question": "what helpdesk tool handles shipper support now?",
+   "decided": true,
+   "answer": "The decision on shipper support helpdesk is Intercom (decided 16 Sep 2026).",
+   "question_kind": "what",
+   "expected": [
+    "Intercom"
+   ],
+   "forbidden": [
+    "Freshdesk"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s12",
+   "kind": "over",
+   "question": "why Intercom over Freshdesk?",
+   "decided": true,
+   "answer": "Intercom was chosen for shipper support helpdesk on 16 Sep 2026 because: in-app chat widget inside portal; auto-links shipper account ID. It replaced Freshdesk (decided 27 Jan 2026).",
+   "question_kind": "over",
+   "expected": [
+    "in-app chat widget inside portal",
+    "auto-links shipper account ID"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s12",
+   "kind": "before",
+   "question": "what support tool did we replace?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Freshdesk"
+   ],
+   "forbidden": [
+    "Front"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s12",
+   "kind": "still",
+   "question": "still using Jam.dev for QA bug links?",
+   "decided": true,
+   "answer": "Yes. The decision on QA bug capture extension is still Jam.dev (decided 11 Apr 2026).",
+   "question_kind": "still",
+   "expected": [
+    "Jam.dev"
+   ],
+   "forbidden": [
+    "Loom"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s12",
+   "kind": "not_in_log",
+   "question": "how many support agents work the night shift in Koramangala?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s13",
+   "kind": "what",
+   "question": "what linter and formatter is the web repo using now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Biome"
+   ],
+   "forbidden": [
+    "ESLint + Prettier"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s13",
+   "kind": "still",
+   "question": "still running ESLint and Prettier on pre-commit?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Biome"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s13",
+   "kind": "why",
+   "question": "why switch to Biome?",
+   "decided": true,
+   "answer": "Biome was chosen for JS linter and formatter on 18 Aug 2026 because: 15x faster pre-commit checks; single config file.",
+   "question_kind": "why",
+   "expected": [
+    "15x faster pre-commit checks",
+    "single config file"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s13",
+   "kind": "still",
+   "question": "are we still using Turborepo for the JS monorepo?",
+   "decided": true,
+   "answer": "Yes. The decision on JS monorepo task runner is still Turborepo (decided 13 Jan 2026).",
+   "question_kind": "still",
+   "expected": [
+    "Turborepo"
+   ],
+   "forbidden": [
+    "Nx",
+    "Lerna"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s13",
+   "kind": "over",
+   "question": "why did frontend pick Turborepo over Nx?",
+   "decided": true,
+   "answer": "Turborepo was chosen for JS monorepo task runner on 13 Jan 2026 because: remote S3 build cache across CI. Nx is not recorded as one of the alternatives.",
+   "question_kind": "over",
+   "expected": [
+    "remote S3 build cache across CI"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s13",
+   "kind": "not_in_log",
+   "question": "what Node version is pinned in .nvmrc?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s14",
+   "kind": "what",
+   "question": "what library renders SLA charts in the portal now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Apache ECharts"
+   ],
+   "forbidden": [
+    "Recharts"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s14",
+   "kind": "over",
+   "question": "why Apache ECharts over Recharts?",
+   "decided": true,
+   "answer": "Apache ECharts was chosen for fleet SLA charting library on 7 Sep 2026 because: canvas rendering handles 50k route points; built-in zoom sliders. It replaced Recharts (decided 8 Mar 2026).",
+   "question_kind": "over",
+   "expected": [
+    "canvas rendering handles 50k route points",
+    "built-in zoom sliders"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s14",
+   "kind": "before",
+   "question": "what charting lib did we replace?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Recharts"
+   ],
+   "forbidden": [
+    "Visx"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s14",
+   "kind": "still",
+   "question": "are manifest tables still built with TanStack Table?",
+   "decided": true,
+   "answer": "Yes. The decision on dispatch manifest table library is still TanStack Table (decided 23 Feb 2026).",
+   "question_kind": "still",
+   "expected": [
+    "TanStack Table"
+   ],
+   "forbidden": [
+    "AG Grid"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s14",
+   "kind": "why",
+   "question": "why did frontend avoid AG Grid?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "headless virtualized rows for 10k shipments"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s14",
+   "kind": "not_in_log",
+   "question": "what hex color does the SLA chart use for delayed trucks?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s15",
+   "kind": "what",
+   "question": "how do Postgres order changes reach ClickHouse now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Debezium + Kafka Connect"
+   ],
+   "forbidden": [
+    "Airbyte Cloud"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s15",
+   "kind": "still",
+   "question": "still syncing Postgres with Airbyte Cloud?",
+   "decided": true,
+   "answer": "No. Postgres-to-warehouse sync changed from Airbyte Cloud to Debezium + Kafka Connect on 14 Aug 2026; the current decision is Debezium + Kafka Connect.",
+   "question_kind": "still",
+   "expected": [
+    "Debezium + Kafka Connect"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s15",
+   "kind": "before",
+   "question": "what did data use before Debezium?",
+   "decided": true,
+   "answer": "Before Debezium + Kafka Connect, the decision on Postgres-to-warehouse sync was Airbyte Cloud (decided 1 Feb 2026).",
+   "question_kind": "before",
+   "expected": [
+    "Airbyte Cloud"
+   ],
+   "forbidden": [
+    "Fivetran"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s15",
+   "kind": "over",
+   "question": "why Debezium over Airbyte?",
+   "decided": true,
+   "answer": "Debezium + Kafka Connect was chosen for Postgres-to-warehouse sync on 14 Aug 2026 because: under 5-second CDC lag; Airbyte sync volume got pricey. It replaced Airbyte Cloud (decided 1 Feb 2026).",
+   "question_kind": "over",
+   "expected": [
+    "under 5-second CDC lag",
+    "Airbyte sync volume got pricey"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s15",
+   "kind": "still",
+   "question": "are we still transforming warehouse tables with dbt Core?",
+   "decided": true,
+   "answer": "Yes. The decision on warehouse SQL transformation is still dbt Core (decided 29 Mar 2026).",
+   "question_kind": "still",
+   "expected": [
+    "dbt Core"
+   ],
+   "forbidden": [
+    "raw scheduled SQL scripts"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s15",
+   "kind": "not_in_log",
+   "question": "which slot name did Postgres assign for Debezium replication?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s16",
+   "kind": "what",
+   "question": "what serves the ETA prediction models now?",
+   "decided": true,
+   "answer": "The decision on ETA model serving runtime is Triton Inference Server (decided 8 Oct 2026).",
+   "question_kind": "what",
+   "expected": [
+    "Triton Inference Server"
+   ],
+   "forbidden": [
+    "FastAPI on CPU EC2"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s16",
+   "kind": "over",
+   "question": "why switch to Triton over FastAPI on CPU?",
+   "decided": true,
+   "answer": "Triton Inference Server was chosen for ETA model serving runtime on 8 Oct 2026 because: dynamic batching cut p99 latency 4x; supports ONNX and PyTorch together. It replaced FastAPI on CPU EC2 (decided 9 Apr 2026).",
+   "question_kind": "over",
+   "expected": [
+    "dynamic batching cut p99 latency 4x",
+    "supports ONNX and PyTorch together"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s16",
+   "kind": "before",
+   "question": "what served ETA models before Triton?",
+   "decided": true,
+   "answer": "Before Triton Inference Server, the decision on ETA model serving runtime was FastAPI on CPU EC2 (decided 9 Apr 2026).",
+   "question_kind": "before",
+   "expected": [
+    "FastAPI on CPU EC2"
+   ],
+   "forbidden": [
+    "BentoML"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s16",
+   "kind": "still",
+   "question": "is ML still logging training runs in MLflow?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "MLflow"
+   ],
+   "forbidden": [
+    "Weights & Biases"
+   ],
+   "yes_no": "yes",
+   "result": "missed"
+  },
+  {
+   "scenario": "s16",
+   "kind": "not_in_log",
+   "question": "what MAE error did our Mumbai-Pune highway ETA model get?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s17",
+   "kind": "what",
+   "question": "what metrics backend stores Prometheus scrapes?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Amazon Managed Prometheus"
+   ],
+   "forbidden": [
+    "VictoriaMetrics",
+    "Datadog Metrics"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s17",
+   "kind": "over",
+   "question": "why OpenTelemetry over New Relic?",
+   "decided": true,
+   "answer": "OpenTelemetry was chosen for distributed tracing SDK on 17 Mar 2026 because: vendor-neutral across Go and Node services. New Relic was among the alternatives considered.",
+   "question_kind": "over",
+   "expected": [
+    "vendor-neutral across Go and Node services"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s17",
+   "kind": "still",
+   "question": "are services still instrumented with OpenTelemetry?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "OpenTelemetry"
+   ],
+   "forbidden": [
+    "New Relic agent"
+   ],
+   "yes_no": "yes",
+   "result": "missed"
+  },
+  {
+   "scenario": "s17",
+   "kind": "why",
+   "question": "why did infra pick Amazon Managed Prometheus?",
+   "decided": true,
+   "answer": "Amazon Managed Prometheus was chosen for service metrics backend on 25 Feb 2026 because: zero TSDB compaction ops.",
+   "question_kind": "why",
+   "expected": [
+    "zero TSDB compaction ops"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s17",
+   "kind": "not_in_log",
+   "question": "why did we reject Honeycomb for tracing?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s18",
+   "kind": "what",
+   "question": "which API gateway sits in front of partner APIs now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Kong Gateway on EKS"
+   ],
+   "forbidden": [
+    "AWS API Gateway"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s18",
+   "kind": "still",
+   "question": "are we still using AWS API Gateway?",
+   "decided": true,
+   "answer": "No. External API gateway changed from AWS API Gateway to Kong Gateway on EKS on 24 Sep 2026; the current decision is Kong Gateway on EKS.",
+   "question_kind": "still",
+   "expected": [
+    "Kong Gateway on EKS"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s18",
+   "kind": "before",
+   "question": "what did we use before Kong?",
+   "decided": true,
+   "answer": "Before Kong Gateway on EKS, the decision on external API gateway was AWS API Gateway (decided 13 Feb 2026).",
+   "question_kind": "before",
+   "expected": [
+    "AWS API Gateway"
+   ],
+   "forbidden": [
+    "Envoy Gateway"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s18",
+   "kind": "over",
+   "question": "why Kong over AWS API Gateway?",
+   "decided": true,
+   "answer": "Kong Gateway on EKS was chosen for external API gateway on 24 Sep 2026 because: custom HMAC verification plugins; lower cost at 80M requests/day. It replaced AWS API Gateway (decided 13 Feb 2026).",
+   "question_kind": "over",
+   "expected": [
+    "custom HMAC verification plugins",
+    "lower cost at 80M requests/day"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s18",
+   "kind": "still",
+   "question": "still using CoreDNS for internal service discovery?",
+   "decided": true,
+   "answer": "Yes. The decision on internal service discovery is still Kubernetes CoreDNS (decided 22 Apr 2026).",
+   "question_kind": "still",
+   "expected": [
+    "Kubernetes CoreDNS"
+   ],
+   "forbidden": [
+    "Consul"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s18",
+   "kind": "not_in_log",
+   "question": "what timeout seconds is set on bulk manifest upload route?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s19",
+   "kind": "what",
+   "question": "what OCR service parses lorry receipts and eway bills now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "AWS Textract"
+   ],
+   "forbidden": [
+    "Tesseract OCR"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s19",
+   "kind": "over",
+   "question": "why AWS Textract over Tesseract?",
+   "decided": true,
+   "answer": "AWS Textract was chosen for eway bill OCR engine on 25 Jul 2026 because: 96% accuracy on crumpled lorry receipts; extracts key-value tables. It replaced Tesseract OCR (decided 28 Feb 2026).",
+   "question_kind": "over",
+   "expected": [
+    "96% accuracy on crumpled lorry receipts",
+    "extracts key-value tables"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s19",
+   "kind": "before",
+   "question": "what OCR engine did we use before Textract?",
+   "decided": true,
+   "answer": "Before AWS Textract, the decision on eway bill OCR engine was Tesseract OCR (decided 28 Feb 2026).",
+   "question_kind": "before",
+   "expected": [
+    "Tesseract OCR"
+   ],
+   "forbidden": [
+    "Azure Document Intelligence"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s19",
+   "kind": "still",
+   "question": "is the driver app still using Google ML Kit for barcode scans?",
+   "decided": true,
+   "answer": "Yes. The decision on driver mobile barcode scanner is still Google ML Kit (decided 30 Mar 2026).",
+   "question_kind": "still",
+   "expected": [
+    "Google ML Kit"
+   ],
+   "forbidden": [
+    "ZXing"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s19",
+   "kind": "not_in_log",
+   "question": "how long does NIC e-Way Bill portal keep IRN tokens valid?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s20",
+   "kind": "what",
+   "question": "when do we hold sprint planning now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "alternate Wednesdays 11am"
+   ],
+   "forbidden": [
+    "alternate Mondays 10am"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s20",
+   "kind": "still",
+   "question": "is sprint planing still on Mondays?",
+   "decided": true,
+   "answer": "No. Bi-weekly sprint planning slot changed from alternate Mondays 10am to alternate Wednesdays 11am on 10 Jun 2026; the current decision is alternate Wednesdays 11am.",
+   "question_kind": "still",
+   "expected": [
+    "alternate Wednesdays 11am"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s20",
+   "kind": "before",
+   "question": "when was sprint planning before Wednesdays?",
+   "decided": true,
+   "answer": "Before alternate Wednesdays 11am, the decision on bi-weekly sprint planning slot was alternate Mondays 10am (decided 14 Jan 2026).",
+   "question_kind": "before",
+   "expected": [
+    "alternate Mondays 10am"
+   ],
+   "forbidden": [
+    "Fridays 3pm"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s20",
+   "kind": "still",
+   "question": "are we still doing on-call handoffs on Thursdays 4:30pm?",
+   "decided": true,
+   "answer": "Yes. The decision on on-call rotation handoff meeting is still Thursdays 4:30pm (decided 4 Mar 2026).",
+   "question_kind": "still",
+   "expected": [
+    "Thursdays 4:30pm"
+   ],
+   "forbidden": [
+    "Mondays 9:30am"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s20",
+   "kind": "not_in_log",
+   "question": "who facilitates the bi-weekly retrospective?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s21",
+   "kind": "what",
+   "question": "what is our incident postmortem policy?",
+   "decided": true,
+   "answer": "The decision on incident postmortem SLA is blameless Notion writeup within 48 hours (decided 12 Mar 2026).",
+   "question_kind": "what",
+   "expected": [
+    "blameless Notion writeup within 48 hours"
+   ],
+   "forbidden": [
+    "monthly ops summary doc"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s21",
+   "kind": "why",
+   "question": "why require postmortems within 48 hours?",
+   "decided": true,
+   "answer": "Blameless Notion writeup within 48 hours was chosen for incident postmortem SLA on 12 Mar 2026 because: keep timeline fresh; fix root cause before next release.",
+   "question_kind": "why",
+   "expected": [
+    "keep timeline fresh",
+    "fix root cause before next release"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s21",
+   "kind": "still",
+   "question": "are enterprise contracts still on 99.95% uptime SLA?",
+   "decided": true,
+   "answer": "Yes. The decision on enterprise API uptime commitment is still 99.95% monthly uptime SLA (decided 28 Apr 2026).",
+   "question_kind": "still",
+   "expected": [
+    "99.95% monthly uptime SLA"
+   ],
+   "forbidden": [
+    "99.9% uptime"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s21",
+   "kind": "over",
+   "question": "why 99.95% over 99.9% uptime?",
+   "decided": true,
+   "answer": "99.95% monthly uptime SLA was chosen for enterprise API uptime commitment on 28 Apr 2026 because: required by top 3 e-commerce contracts.",
+   "question_kind": "why",
+   "expected": [
+    "required by top 3 e-commerce contracts"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s21",
+   "kind": "not_in_log",
+   "question": "did we hit 99.95% uptime during August?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s22",
+   "kind": "what",
+   "question": "which icon set are we using across products now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Phosphor Icons"
+   ],
+   "forbidden": [
+    "Heroicons"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s22",
+   "kind": "over",
+   "question": "why Phosphor over Heroicons?",
+   "decided": true,
+   "answer": "Phosphor Icons was chosen for product icon set on 3 Aug 2026 because: has warehouse and truck glyphs; multiple weights. It replaced Heroicons (decided 1 Mar 2026).",
+   "question_kind": "over",
+   "expected": [
+    "has warehouse and truck glyphs",
+    "multiple weights"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s22",
+   "kind": "before",
+   "question": "what icons did we use before Phosphor?",
+   "decided": true,
+   "answer": "Before Phosphor Icons, the decision on product icon set was Heroicons (decided 1 Mar 2026).",
+   "question_kind": "before",
+   "expected": [
+    "Heroicons"
+   ],
+   "forbidden": [
+    "Feather Icons"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s22",
+   "kind": "still",
+   "question": "still syncing design tokens with Figma Variables + Style Dictionary?",
+   "decided": true,
+   "answer": "Yes. The decision on design token management is still Figma Variables synced via Style Dictionary (decided 17 Feb 2026).",
+   "question_kind": "still",
+   "expected": [
+    "Figma Variables synced via Style Dictionary"
+   ],
+   "forbidden": [
+    "Tokens Studio JSON"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s22",
+   "kind": "not_in_log",
+   "question": "how many custom brand illustrations did Ananya draw?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s23",
+   "kind": "what",
+   "question": "how do we screen frontend candidates now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "60-minute live React table debugging"
+   ],
+   "forbidden": [
+    "offline Figma-to-React assignment"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s23",
+   "kind": "still",
+   "question": "still sending out Figma-to-React take-home tests?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "60-minute live React table debugging"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "missed"
+  },
+  {
+   "scenario": "s23",
+   "kind": "before",
+   "question": "what did frontend do before live debugging?",
+   "decided": true,
+   "answer": "Before 60-minute live React table debugging, the decision on frontend technical screening was offline Figma-to-React assignment (decided 21 Feb 2026).",
+   "question_kind": "before",
+   "expected": [
+    "offline Figma-to-React assignment"
+   ],
+   "forbidden": [
+    "LeetCode medium round"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s23",
+   "kind": "why",
+   "question": "why drop the offline Figma-to-React assignment?",
+   "decided": true,
+   "answer": "60-minute live React table debugging was chosen for frontend technical screening on 11 Jul 2026 because: candidates complained about unpaid weekend work; faster hiring loop.",
+   "question_kind": "why",
+   "expected": [
+    "candidates complained about unpaid weekend work",
+    "faster hiring loop"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s23",
+   "kind": "not_in_log",
+   "question": "how many offers did we extend for React devs in Q2?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s24",
+   "kind": "what",
+   "question": "what is our orders DB backup setup right now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "continuous PITR with Hyderabad cross-region replica"
+   ],
+   "forbidden": [
+    "nightly RDS automated snapshots"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s24",
+   "kind": "still",
+   "question": "are we still relying only on nightly snapshots?",
+   "decided": true,
+   "answer": "No. Orders DB backup strategy changed from nightly RDS automated snapshots to continuous PITR with Hyderabad cross-region replica on 19 Jun 2026; the current decision is continuous PITR with Hyderabad cross-region replica.",
+   "question_kind": "still",
+   "expected": [
+    "continuous PITR with Hyderabad cross-region replica"
+   ],
+   "forbidden": [],
+   "yes_no": "no",
+   "result": "correct"
+  },
+  {
+   "scenario": "s24",
+   "kind": "why",
+   "question": "why upgrade to continuous PITR with Hyderabad replica?",
+   "decided": true,
+   "answer": "Continuous PITR with Hyderabad cross-region replica was chosen for orders DB backup strategy on 19 Jun 2026 because: 5-minute RPO for SOC2 audit; Mumbai zone outage protection.",
+   "question_kind": "why",
+   "expected": [
+    "5-minute RPO for SOC2 audit",
+    "Mumbai zone outage protection"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s24",
+   "kind": "before",
+   "question": "what backup setup did we have before PITR?",
+   "decided": true,
+   "answer": "Before continuous PITR with Hyderabad cross-region replica, the decision on orders DB backup strategy was nightly RDS automated snapshots (decided 31 Jan 2026).",
+   "question_kind": "before",
+   "expected": [
+    "nightly RDS automated snapshots"
+   ],
+   "forbidden": [
+    "pg_dump to S3"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s24",
+   "kind": "not_in_log",
+   "question": "when did infra run the last DR restore drill?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s25",
+   "kind": "what",
+   "question": "what WAF protects our tracking endpoints now?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [
+    "Cloudflare Pro WAF"
+   ],
+   "forbidden": [
+    "AWS WAF"
+   ],
+   "yes_no": null,
+   "result": "missed"
+  },
+  {
+   "scenario": "s25",
+   "kind": "before",
+   "question": "what WAF did we use before Cloudflare?",
+   "decided": true,
+   "answer": "Before Cloudflare Pro WAF, the decision on edge WAF and DDoS shield was AWS WAF (decided 7 Mar 2026).",
+   "question_kind": "before",
+   "expected": [
+    "AWS WAF"
+   ],
+   "forbidden": [
+    "Fastly Next-Gen WAF"
+   ],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s25",
+   "kind": "over",
+   "question": "why switch to Cloudflare Pro WAF?",
+   "decided": true,
+   "answer": "Cloudflare Pro WAF was chosen for edge WAF and DDoS shield on 1 Oct 2026 because: blocked scraper bots hitting tracking links; cheaper DDoS mitigation.",
+   "question_kind": "why",
+   "expected": [
+    "blocked scraper bots hitting tracking links",
+    "cheaper DDoS mitigation"
+   ],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  },
+  {
+   "scenario": "s25",
+   "kind": "still",
+   "question": "are shippers still isolated via tenant_id RLS in shared tables?",
+   "decided": true,
+   "answer": "Yes. The decision on multi-tenant DB isolation model is still shared Postgres tables with tenant_id RLS (decided 7 Feb 2026).",
+   "question_kind": "still",
+   "expected": [
+    "shared Postgres tables with tenant_id RLS"
+   ],
+   "forbidden": [
+    "database-per-tenant"
+   ],
+   "yes_no": "yes",
+   "result": "correct"
+  },
+  {
+   "scenario": "s25",
+   "kind": "not_in_log",
+   "question": "which customer requested dedicated VPC peering in Q4?",
+   "decided": false,
+   "answer": null,
+   "question_kind": null,
+   "expected": [],
+   "forbidden": [],
+   "yes_no": null,
+   "result": "correct"
+  }
+ ],
+ "trap_answers": []
+}
