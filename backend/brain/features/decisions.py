@@ -272,9 +272,10 @@ def match_loose(query, groups):
                 owner.setdefault(t, set()).add(i)
 
     def hits(choice, i, qt=q):
-        # a word the choice shares with its own subject ("OCR" in "Tesseract OCR" for "scanned lab report OCR")
-        # names the subject, not this choice (gemini_e2e3 s13: it picked the first of three OCR choices)
-        subj_t = _ltokens(groups[i]["subject"])
+        # a word a replaced choice shares with its own subject ("OCR" in "Tesseract OCR" for "scanned lab report OCR")
+        # names the subject, not that old choice (gemini_e2e3 s13: it picked the first of three OCR choices); for
+        # the current choice it may still count ("viewer" in "OHIF Viewer v3"): the answer is the current one anyway
+        subj_t = set() if choice == groups[i]["current"]["choice"] else _ltokens(groups[i]["subject"])
         toks = {t for t in _ltokens(choice, min_part=4) if (len(t) >= 3 or any(c.isdigit() for c in t))
                 and owner.get(t) == {i} and t not in subj_t}
         found = toks & qt

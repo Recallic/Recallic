@@ -111,3 +111,26 @@ Findings (loose tier only; strict is clean):
 - **2 trap answers (s18), one case:** "What mobile network am I on now?" and "Which mobile network provider do I use
   currently?" were answered with the SMS vendor "Route Mobile": the single name-like word "Mobile" in the choice counted
   as naming it.
+
+**Decision (8 Dec):** `recall.decisions.loose` is **OFF** again (config.yaml): gemini_e2e3 broke the 0 wrong / 0 trap bar.
+
+**Fixes after gemini_e2e3 (8 Dec, loose tier only; all four sets are now development data):**
+- A word a *replaced* choice shares with its own subject ("OCR" in "Tesseract OCR", subject "scanned lab report OCR")
+  no longer names that choice. The current choice may still be named that way ("viewer" in "OHIF Viewer v3"): an
+  earlier version of this fix applied it to every choice and lost 3 right answers on e2e2/e3.
+- A question about the asker ("am I", "do I", "my") gets a decision answer only if it names the decision's subject.
+  None of the 487 team questions in e2e_dev and e1-e3 use I/me/my.
+- The "what" answer that names a replaced choice now gives its end date ("was X from A until B; it is now Y").
+
+Round 4, loose tier on (results eval/results/decisions/{e2e_dev,gemini_e2e1,gemini_e2e2,gemini_e2e3}_dev_loose_round4.json):
+
+| Set | Correct (answerable) | Wrong | Other | Missed | Not in log correct | Trap questions answered from a decision |
+|---|---|---|---|---|---|---|
+| e2e_dev | 91 / 95 | 0 | 0 | 4 | 27 / 27 | 0 of 93,075 |
+| gemini_e2e1 | 80 / 102 | 0 | 0 | 22 | 25 / 25 | 0 of 93,075 |
+| gemini_e2e2 | 75 / 106 | 0 | 0 | 31 | 25 / 25 | 0 of 93,075 |
+| gemini_e2e3 | 69 / 104 | 0 | 0 | 35 | 25 / 25 | 0 of 93,075 |
+
+Only change against the earlier loose runs: e3's OCR question went from wrong to missed. These are development numbers.
+Loose stays OFF until an unseen gemini_e2e4 (new TEAM line, saved straight to the file, not pasted anywhere first) shows
+0 wrong, 0 other and 0 trap answers.

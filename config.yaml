@@ -205,9 +205,10 @@ recall:
     from_text: false
     # A looser second tier for decision questions: plainer wordings ("what's the queue now?"), a choice named by one
     # distinctive word, its initials or a prefix ("SQS", "RN", "postgres"), half a subject's words; guarded (one
-    # subject must win; no unexplained words; no one else's decision; no "who" questions). ON since 7 Dec: fresh
-    # gemini_e2e2 (scored once) 75/106 right vs 38 strict, 0 wrong, 0 other, 25/25 not-in-log questions refused, 0
-    # answers to 93,075 personal-memory questions (eval/data/fresh/decisions_e2e/README.md). false = strict tier only.
+    # subject must win; no unexplained words; no one else's decision; no "who" questions). ON 7 Dec on gemini_e2e2;
+    # OFF again since 8 Dec: fresh gemini_e2e3 (new domain, scored once) gave 1 wrong answer and 2 answers to
+    # personal-memory questions. Both fixed on dev data (0 wrong, 0 traps on all four sets); stays off until an unseen
+    # gemini_e2e4 confirms (eval/data/fresh/decisions_e2e/README.md). false = strict tier only.
     loose: false
   candidate_pool: 200       # max candidates from each of lexical and vector search
   backfill_per_query: 50     # max legacy rows embedded lazily per query

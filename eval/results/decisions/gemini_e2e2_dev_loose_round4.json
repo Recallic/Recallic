@@ -16,8 +16,8 @@
    "n": 7
   },
   "what": {
-   "missed": 20,
-   "correct": 5,
+   "missed": 18,
+   "correct": 7,
    "n": 25
   },
   "still": {
@@ -39,13 +39,13 @@
    "n": 25
   },
   "all": {
-   "missed": 33,
-   "correct": 98,
+   "missed": 31,
+   "correct": 100,
    "n": 131
   },
   "answerable": {
-   "missed": 33,
-   "correct": 73,
+   "missed": 31,
+   "correct": 75,
    "n": 106
   }
  },
@@ -520,9 +520,9 @@
    "scenario": "s07",
    "kind": "what",
    "question": "what ORM are new Node services using now?",
-   "decided": false,
-   "answer": null,
-   "question_kind": null,
+   "decided": true,
+   "answer": "The decision on Node service ORM is Drizzle ORM (decided 14 Jul 2026).",
+   "question_kind": "what",
    "expected": [
     "Drizzle ORM"
    ],
@@ -530,7 +530,7 @@
     "Prisma"
    ],
    "yes_no": null,
-   "result": "missed"
+   "result": "correct"
   },
   {
    "scenario": "s07",
@@ -1704,9 +1704,9 @@
    "scenario": "s22",
    "kind": "what",
    "question": "which icon set are we using across products now?",
-   "decided": false,
-   "answer": null,
-   "question_kind": null,
+   "decided": true,
+   "answer": "The decision on product icon set is Phosphor Icons (decided 3 Aug 2026).",
+   "question_kind": "what",
    "expected": [
     "Phosphor Icons"
    ],
@@ -1714,7 +1714,7 @@
     "Heroicons"
    ],
    "yes_no": null,
-   "result": "missed"
+   "result": "correct"
   },
   {
    "scenario": "s22",
