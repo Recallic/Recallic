@@ -118,3 +118,27 @@ def test_recall_across_partitions_ranks_them_together(client, api_keys):
 
 def test_default_provider_adds_no_routes():
     assert access.provider_routers() == []
+
+
+class SessionSpace(TeamSpace):
+    """A provider that also signs requests in without a key (as Recallic Spaces does with its session cookie)."""
+
+    def authenticate_request(self, request):
+        if request.cookies.get("session") == "good":
+            return {"user_id": "pr_person1", "role": "spaces", "key_prefix": "session"}
+        return None
+
+
+def test_provider_may_sign_in_a_request_without_a_key(client, api_keys, monkeypatch):
+    monkeypatch.setattr(access, "provider", lambda: SessionSpace())
+    try:
+        client.cookies.set("session", "good")
+        assert client.post("/memory/store", json={"content": "Standup is at 10."}).status_code == 200
+        monkeypatch.setattr(access, "provider", lambda: TeamSpace())  # a provider without the hook: as before
+        assert client.post("/memory/recall", json={"query": "x"}).status_code == 401
+        monkeypatch.setattr(access, "provider", lambda: SessionSpace())
+        client.cookies.set("session", "bad")
+        r = client.post("/memory/recall", json={"query": "x"})
+        assert r.status_code == 401 and "API key missing" in r.json()["detail"]
+    finally:
+        client.cookies.clear()

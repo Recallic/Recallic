@@ -26,6 +26,9 @@ A provider implements:
     authenticate(key) -> dict | None      (optional)
         a principal for a key Recallic's own key file does not know (the provider's own keys); the dict needs
         `user_id` (used for rate limits and logs) and may carry anything the provider's other methods read
+    authenticate_request(request) -> dict | None   (optional)
+        a principal for a request that carries no X-API-Key (Recallic Spaces: a browser session cookie); called
+        only when the header is missing; may raise HTTPException (e.g. 403 for a missing CSRF token)
     describe(writer_ids) -> dict          (optional)
         {writer id: {"kind", "name"}} for the people and agents the provider knows (recall shows who wrote what)
     audit(event)                          (optional)

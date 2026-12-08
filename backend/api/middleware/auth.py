@@ -1,7 +1,8 @@
 """
 Authentication and authorisation dependencies.
 
-  verify_api_key   X-API-Key -> principal {user_id, role, ...}; 401 if missing, 403 if unknown
+  verify_api_key   X-API-Key -> principal {user_id, role, ...}; 401 if missing, 403 if unknown; without a key, the
+                   access provider's authenticate_request(request) may sign the request in (e.g. a session cookie)
   acting_user      the user a request operates on: the key's own user, or —
                    for service/admin keys only — an explicit user_id
   require_admin    admin role, for /internal/*
@@ -16,7 +17,7 @@ import time
 from collections import defaultdict, deque
 from contextlib import contextmanager
 
-from fastapi import Depends, HTTPException
+from fastapi import Depends, HTTPException, Request
 from fastapi.security import APIKeyHeader
 
 from backend import settings
@@ -29,11 +30,18 @@ api_key_header = APIKeyHeader(name="X-API-Key", auto_error=False, scheme_name="A
                               description="Your Recallic API key (create one with: python -m backend.tools.keys create --user <id>)")
 
 
-async def verify_api_key(key: str | None = Depends(api_key_header)):
+async def verify_api_key(request: Request, key: str | None = Depends(api_key_header)):
     from backend import audit
     audit.note(key_prefix=key[:10] if key else None)  # which key (a prefix, never the key), for the audit log
     if not key:
-        raise HTTPException(status_code=401, detail="API key missing (X-API-Key header)")
+        # an access provider may sign people in another way (Recallic Spaces: a browser session cookie)
+        from backend.access import provider
+        by_request = getattr(provider(), "authenticate_request", None)
+        principal = by_request(request) if callable(by_request) else None
+        if principal is None:
+            raise HTTPException(status_code=401, detail="API key missing (X-API-Key header)")
+        audit.note(key_prefix=principal.get("key_prefix"), principal=principal)
+        return principal
     principal = keys.lookup(key)
     if principal is None:
         # an access provider (backend/access.py) may issue its own keys, e.g. Recallic Spaces' rs_ keys
