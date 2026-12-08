@@ -19,8 +19,9 @@ import contextlib
 import io
 import json
 import pathlib
+import re
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT), str(ROOT / "eval")]
@@ -42,6 +43,21 @@ def ts(date):
     return datetime.strptime(date, "%Y-%m-%d").replace(hour=12, tzinfo=timezone.utc).timestamp()
 
 
+_AHEAD = re.compile(r"\{\+(\d+):([^}]+)\}")
+
+
+def said(msg, run_start):
+    """(text, timestamp) of a message: "date" is absolute; "days_ago" is relative to when the run started (for
+    questions about now that fall between a change being announced and the day it takes effect). "{+N:fmt}" in the
+    text is the date N days after the message was said, written with strftime fmt ("Moving on {+25:%-d %B}")."""
+    if "days_ago" in msg:
+        when = run_start - timedelta(days=msg["days_ago"])
+    else:
+        when = datetime.fromtimestamp(ts(msg["date"]), tz=timezone.utc)
+    text = _AHEAD.sub(lambda m: (when + timedelta(days=int(m.group(1)))).strftime(m.group(2)), msg["text"])
+    return text, when.timestamp()
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("out")
@@ -55,11 +71,13 @@ def main():
     with contextlib.redirect_stdout(io.StringIO()):
         mm = get_memory_manager()
     rows = []
+    run_start = datetime.now(timezone.utc)
     for i, line in enumerate(open(args.data)):
         s = json.loads(line)
         user = f"asof-{i}"
         for msg in s["messages"]:
-            mm.store(user, msg["text"], timestamp=ts(msg["date"]))
+            text, when = said(msg, run_start)
+            mm.store(user, text, timestamp=when)
         for q in s["questions"]:
             with contextlib.redirect_stdout(io.StringIO()):
                 out = mm.retrieve(user, q["q"], limit=5)
@@ -68,7 +86,8 @@ def main():
                          "answer": top, "expected": q["answer_contains_any"], "forbidden": q["answer_not_contains"],
                          "result": score(top, q["answer_contains_any"], q["answer_not_contains"])})
     summary = {}
-    for g in ("as_of", "current", "unchanged", "no_record", "other_person", "all"):
+    groups = list(dict.fromkeys(r["group"] for r in rows))
+    for g in groups + ["all"]:
         rs = [r for r in rows if g == "all" or r["group"] == g]
         summary[g] = dict(collections.Counter(r["result"] for r in rs), n=len(rs))
     json.dump({"data": str(pathlib.Path(args.data).resolve().relative_to(ROOT)), "summary": summary, "rows": rows},

@@ -176,6 +176,12 @@ recall:
     # outdates the old value only from when it was said, and when every answer found was said after the time asked
     # about, the recall declines instead of answering with no answer. Fresh set 7: 51/7/26 -> 55/7/22 (correct /
     # wrong / declined); as-of development 527 questions 369/55/87 -> 376/55/79; LoCoMo dev identical.
+    # future_starts / relative_starts (9 Dec 2026, eval/results/as_of/future_starts): a start date said relative to the
+    # message. future: "I'm joining Freshworks on March 3", "moving to Hyderabad next month" count from that date, and
+    # a question about now asked before it ("Where do I work?") still gets the earlier value. relative: "joined
+    # Zomato last week", "moved to Bengaluru last month" count from then. Both OFF until a held-out set decides.
+    future_starts: false
+    relative_starts: false
     # durations: "worked at Infosys for three years", "moved here two years ago" count from when the fact began.
     # OFF: on fresh set 7 it added 3 correct and 1 wrong ("moved to Porto 3 years ago... lived in Lisbon before" ->
     # "Lisbon" for 2024).

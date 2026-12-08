@@ -673,8 +673,10 @@ class RecallEngine:
         truth = TruthEngine()
         as_of = None
         if (settings.get("recall.as_of", {}) or {}).get("enabled", False):  # "Where did I work in 2024?"
-            from backend.brain.features.as_of import parse as parse_as_of
+            from backend.brain.features.as_of import parse as parse_as_of, pending_now
             as_of = parse_as_of(effective_query)
+            if as_of is None:  # recall.as_of.future_starts: "Where do I work?" before an announced new job begins
+                as_of = pending_now(effective_query, ranked[:50], time.time())
         resolved = truth.resolve(ranked, as_of=as_of)
 
         # Multi-hop: pull in facts about an entity the top memories point to;
@@ -1130,7 +1132,7 @@ class RecallEngine:
         outdated memories hold an answer (the update says "cancelled", with no new value), there is no
         top-level answer rather than the outdated one.
         """
-        from backend.brain.features.as_of import effective_time
+        from backend.brain.features.as_of import effective_time, plans_a_change
         cutoff = RecallEngine._as_of_cutoff(as_of, final)
         accepted = [(m, out) for m, out in zip(final, memories) if m.get("_answer_ok") and m.get("answer")]
         # An update outdates what it replaces only from the time it was said: "gave up on japanese, switching to korean"
@@ -1152,7 +1154,8 @@ class RecallEngine:
                 floor = float((settings.get("recall.answer_conflicts", {}) or {}).get("override_min_margin", -0.5))
                 confident = max(accepted, key=lambda p: p[0].get("answer_margin", float("-inf")))
                 pool = [p for p in accepted if p is confident or
-                        (about_the_user(p[0].get("content")) and float(p[0].get("answer_margin") or -99) >= floor)]
+                        ((about_the_user(p[0].get("content")) or plans_a_change(p[0].get("content")))
+                         and float(p[0].get("answer_margin") or -99) >= floor)]
                 m, out = max(pool, key=lambda p: effective_time(p[0]))
                 return {"text": m["answer"], "memory_id": out.get("id"), "margin": m.get("answer_margin")}
         if asks_about_now(query):

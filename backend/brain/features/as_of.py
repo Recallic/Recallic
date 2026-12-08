@@ -93,6 +93,8 @@ def without_time(query, parsed):
                      "", str(query), flags=re.I)
         out = re.sub(r"\s{2,}", " ", out).strip()
         return re.sub(r"\s+([?.!,])", r"\1", out)
+    if not parsed.get("phrase"):
+        return query
     out = re.sub(r"\s{2,}", " ", str(query).replace(parsed["phrase"], " ")).strip()
     return re.sub(r"\s+([?.!,])", r"\1", out)
 
@@ -137,15 +139,187 @@ def _duration_start(text, said):
     return min(starts) if starts else None
 
 
+# Start dates relative to when a message was said (recall.as_of.relative_starts / future_starts, 9 Dec 2026, from a
+# reader's question on the dev.to article: "what about a change said before it takes effect?").
+#   back:   "joined Zomato last week", "moved to Bengaluru last month", "picked up my new Creta yesterday" -- a change
+#           verb followed in the same sentence by the date it happened; the fact began then, not when it was said.
+#   future: "I'm joining them on March 3", "moving to Hyderabad next month", "porting to Airtel in two weeks",
+#           "from next Monday I'll be reporting to Tomasz" -- a future cue and a date after the message; the fact
+#           begins on that date, so until then the earlier value still holds. "Was supposed to join Swiggy next month
+#           but they withdrew the offer" is no start at all (cancelled).
+# A start applies to the whole memory: "I live in Pune, moving to Chennai next month" counts from next month.
+_PAST_CHANGE = (r"(?:joined|started|moved|relocated|shifted|switched|began|got|bought|picked\s+up|signed\s+up|enrolled|"
+                r"transferred|became|married|ported|took\s+up|adopted)")
+_BACK = re.compile(rf"\b{_PAST_CHANGE}\b[^.!?;\n]{{0,60}}?\b(?P<rel>the\s+day\s+before\s+yesterday|yesterday|last\s+night|"
+                   rf"last\s+week|last\s+month|last\s+year|(?P<days>\d+|a|an|one|two|three|four|five|six|seven|ten)\s+days?\s+ago)\b",
+                   re.I)
+_SENTENCES = re.compile(r"[^.!?\n]+")
+_CANCELLED = re.compile(r"\b(?:supposed\s+to|was\s+going\s+to|were\s+going\s+to|planned\s+to|cancel+(?:ed|led|s)?|"
+                        r"withdr[ae]wn?|fell\s+through|called\s+off|postpon\w*|didn'?t|did\s+not|won'?t|not\s+going|"
+                        r"backed\s+out|turned\s+down|declined|might|maybe|thinking\s+(?:of|about)|considering)\b", re.I)
+_FUTURE_CUE = re.compile(r"(?:\b(?:will|shall|going\s+to|gonna|joining|moving|shifting|relocating|switching|starting|"
+                         r"porting|transferring|reporting|begins?|starts?|start|delivery|due|scheduled|from|effective)\b|'ll\b)",
+                         re.I)
+_PERFECT = re.compile(r"\b(?:been|have|has|had|'ve)\b", re.I)
+_WEEKDAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
+_FWD_NUM = r"(?P<n>\d+|a|an|one|two|three|four|five|six|seven|eight|nine|ten|twelve|a\s+couple\s+of)"
+_FUTURE_REL = re.compile(rf"\b(?:(?P<dat>the\s+day\s+after\s+tomorrow)|(?P<tom>tomorrow)|"
+                         rf"(?:next|this\s+coming|from|on)\s+(?P<wd>{'|'.join(_WEEKDAYS)})|"
+                         rf"next\s+(?P<per>week|month|year)|in\s+{_FWD_NUM}\s+(?P<unit>days?|weeks?|months?|years?))\b", re.I)
+_DAY_MONTH = re.compile(rf"\b(?P<day>\d{{1,2}})(?:st|nd|rd|th)?\s+(?:of\s+)?{_MONTH}(?:\s*,?\s*{_YEAR})?\b", re.I)
+_MONTH_DAY = re.compile(rf"\b{_MONTH}\s+(?P<day>\d{{1,2}})(?:st|nd|rd|th)?\b(?:\s*,?\s*{_YEAR})?", re.I)
+_MONTH_ONLY = re.compile(rf"\b(?:in|from|starting(?:\s+in)?|by|this|come)\s+(?:early\s+)?{_MONTH}(?:\s*,?\s*{_YEAR})?\b", re.I)
+_FWD_WORDS = dict(_NUM_WORDS, **{"a couple of": 2})
+
+
+def _local(ts):
+    return datetime.fromtimestamp(ts, tz=settings.tz())
+
+
+def _midnight(d):
+    return datetime(d.year, d.month, d.day, tzinfo=settings.tz())
+
+
+def _month_start(year, month, shift=0):
+    m = month - 1 + shift
+    return datetime(year + m // 12, m % 12 + 1, 1, tzinfo=settings.tz())
+
+
+def relative_start(text, said):
+    """When a fact a past-tense change verb dates relative to the message began ("joined Zomato last week"), or None."""
+    m = _BACK.search(str(text or ""))
+    if not m:
+        return None
+    d = _local(said)
+    rel = re.sub(r"\s+", " ", m.group("rel").lower())
+    if rel == "the day before yesterday":
+        start = _midnight(d - timedelta(days=2))
+    elif rel in ("yesterday", "last night"):
+        start = _midnight(d - timedelta(days=1))
+    elif rel == "last week":
+        start = _midnight(d - timedelta(days=7))
+    elif rel == "last month":
+        start = _month_start(d.year, d.month, -1)
+    elif rel == "last year":
+        start = datetime(d.year - 1, 1, 1, tzinfo=settings.tz())
+    else:
+        n = m.group("days").lower()
+        start = _midnight(d - timedelta(days=int(n) if n.isdigit() else _NUM_WORDS[n]))
+    return min(said, start.timestamp())
+
+
+def _future_date(sentence, d):
+    """The first date after `d` that a future phrase in the sentence names, or None."""
+    m = _FUTURE_REL.search(sentence)
+    if m:
+        if m.group("dat"):
+            return _midnight(d + timedelta(days=2))
+        if m.group("tom"):
+            return _midnight(d + timedelta(days=1))
+        if m.group("wd"):
+            ahead = (_WEEKDAYS.index(m.group("wd").lower()) - d.weekday()) % 7 or 7
+            return _midnight(d + timedelta(days=ahead))
+        if m.group("per"):
+            per = m.group("per").lower()
+            if per == "week":
+                return _midnight(d + timedelta(days=7 - d.weekday()))  # next Monday
+            if per == "month":
+                return _month_start(d.year, d.month, 1)
+            return datetime(d.year + 1, 1, 1, tzinfo=settings.tz())
+        n = re.sub(r"\s+", " ", m.group("n").lower())
+        count = int(n) if n.isdigit() else _FWD_WORDS[n]
+        unit = m.group("unit")[0].lower()
+        if unit == "m":
+            return _month_start(d.year, d.month, count).replace(day=min(d.day, 28))
+        days = {"d": 1, "w": 7, "y": 365}[unit] * count
+        return _midnight(d + timedelta(days=days))
+    for rx in (_DAY_MONTH, _MONTH_DAY):
+        m = rx.search(sentence)
+        if m:
+            month = _MONTHS[m.group("month").lower().rstrip(".")]
+            try:
+                day = int(m.group("day"))
+                year = int(m.group("year")) if m.group("year") else d.year
+                when = datetime(year, month, day, tzinfo=settings.tz())
+                if not m.group("year") and when.date() <= d.date():
+                    when = datetime(year + 1, month, day, tzinfo=settings.tz())
+            except ValueError:
+                return None
+            return when if when.date() > d.date() else None
+    m = _MONTH_ONLY.search(sentence)
+    if m:
+        month = _MONTHS[m.group("month").lower().rstrip(".")]
+        if m.group("year"):
+            when = datetime(int(m.group("year")), month, 1, tzinfo=settings.tz())
+            return when if when.date() > d.date() else None
+        if month == d.month:
+            return None  # "in December", said in December: this month, not a later start
+        return datetime(d.year + (month < d.month), month, 1, tzinfo=settings.tz())
+    return None
+
+
+def future_start(text, said):
+    """When a fact the message says begins later begins ("I'm joining them on March 3"), or None."""
+    d = _local(said)
+    for sentence in _SENTENCES.findall(str(text or "")):
+        if not _FUTURE_CUE.search(sentence) or _CANCELLED.search(sentence) or _PERFECT.search(sentence):
+            continue
+        when = _future_date(sentence, d)
+        if when is not None and when.timestamp() > said:
+            return when.timestamp()
+    return None
+
+
+_FUTURE_Q = re.compile(r"\b(?:will|going\s+to|gonna|joining|moving\s+to|switching\s+to|starting|next|upcoming|planning|"
+                       r"plan\s+to|about\s+to|new)\b", re.I)
+
+
+def asks_future(query):
+    """"Which company am I joining?", "Where will I live?": the question is about a planned change, not the present."""
+    return bool(_FUTURE_Q.search(str(query or "")))
+
+
+_PLAN_FIRST = re.compile(r"^\W*(?:moving|joining|switching|starting|shifting|relocating|porting|transferring)\b", re.I)
+
+
+def plans_a_change(content):
+    """recall.as_of.future_starts: a texting-style plan with the subject left out ("Moving to Hyderabad next month") is
+    about the user, as "moved to Hyderabad" already is (updates.about_the_user)."""
+    return bool((settings.get("recall.as_of", {}) or {}).get("future_starts", False) and _PLAN_FIRST.match(str(content or "")))
+
+
+def pending_now(query, memories, now):
+    """An as-of time of `now` for a question about the present when a candidate memory's fact only begins later ("I start
+    at Atlassian in three weeks", said two days ago: "Where do I work?" is still the old job), else None."""
+    cfg = settings.get("recall.as_of", {}) or {}
+    if not cfg.get("future_starts", False) or asks_future(query):
+        return None
+    from backend.brain.memory.updates import asks_about_now
+    if not asks_about_now(query):
+        return None
+    if any(effective_time(m) > now for m in memories):
+        return {"at": now, "phrase": "", "pending": True}
+    return None
+
+
 def effective_time(memory):
     said = float(memory.get("timestamp") or 0.0)
     text = str(memory.get("content") or "")
     if not said:
         return said
-    if (settings.get("recall.as_of", {}) or {}).get("durations", True):
+    cfg = settings.get("recall.as_of", {}) or {}
+    if cfg.get("future_starts", False):
+        start = future_start(text, said)
+        if start is not None:
+            return start
+    if cfg.get("durations", True):
         start = _duration_start(text, said)
         if start is not None:
             return min(said, start)
+    if cfg.get("relative_starts", False):
+        start = relative_start(text, said)
+        if start is not None:
+            return start
     m = _SINCE.search(text)
     if not m:
         return said
