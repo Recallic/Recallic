@@ -246,6 +246,7 @@ Every scenario, question, answer and score, plus the protocol written before eac
   `eval/memoryagentbench/PROTOCOL.md` (amendments 1-5)
 - Code: https://github.com/Recallic/Recallic
 - Comparison page: https://www.recallic.com/compare
+- Try it in your browser, no signup: https://www.recallic.com/demo
 
 Recallic's server is source-available under the Functional Source License (free to use and self-host); the SDKs and
 integrations are Apache 2.0.
