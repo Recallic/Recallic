@@ -27,6 +27,8 @@ Storing a message takes about 10 ms and costs nothing per call. The three models
 CPU. With 100,000 memories stored, recall's median was 179 ms (the 0.03 s in the test below is for that set's 178
 messages).
 
+![Mem0 and Zep call an LLM on every saved message; Recallic stores the message as said and derives versioned, dated facts with rules and small local models, so an LLM is used only at the end to write the answer.](/blog/agent-memory-architecture.png)
+
 ## The test
 
 Each test set is a list of short scenarios, each a few dated messages one person sent to an assistant over months or

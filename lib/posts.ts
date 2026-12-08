@@ -15,8 +15,8 @@ export const POSTS: Post[] = [
         title: "Agent memory without an LLM: testing it against Mem0 and Zep on facts that change",
         description: "Recallic saves and searches agent memory without calling an LLM. Tested against Mem0 and Zep's Graphiti " +
             "on facts that change over time, including the first runs where it lost and what changed.",
-        date: "2026-12-07",
-        devto: null,
+        date: "2026-12-08",
+        devto: "https://dev.to/ayishikd/agent-memory-without-an-llm-testing-it-against-mem0-and-zep-on-facts-that-change-4l4j",
         file: "docs/blog/agent-memory-without-an-llm.md",
     },
 ];

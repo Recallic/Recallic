@@ -45,6 +45,9 @@ const MD: Components = {
     },
     blockquote: ({ children }) => <blockquote className="my-6 border-l-2 border-line pl-5 text-ink-2">{children}</blockquote>,
     hr: () => <hr className="my-12 border-line" />,
+    // eslint-disable-next-line @next/next/no-img-element -- static diagrams from public/blog, shown at full width
+    img: ({ src, alt }) => <img src={typeof src === "string" ? src : undefined} alt={alt ?? ""} loading="lazy"
+                                className="my-8 w-full h-auto rounded-[20px] border border-line" />,
     pre: ({ children }) => (
         <pre className="tone-navy my-6 rounded-[20px] bg-code border border-white/10 p-5 text-[13px] leading-relaxed whitespace-pre-wrap [overflow-wrap:anywhere]">
             {children}
