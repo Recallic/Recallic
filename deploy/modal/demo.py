@@ -1,6 +1,6 @@
 """
-The public Recallic demo on Modal (https://modal.com): the real engine and memory pipeline in one container,
-behind a small demo API that www.recallic.com/demo calls.
+The public Recallic demo on Modal (https://modal.com): the real memory pipeline in one container, behind a small demo
+API that www.recallic.com/demo calls.
 
     uvx --from modal modal deploy deploy/modal/demo.py      # from the repo root; prints the demo's URL
     uvx --from modal modal serve deploy/modal/demo.py       # temporary, live-reloading copy for testing
@@ -11,8 +11,12 @@ Safe to leave public:
 * Limits per session (messages, length) and per visitor (requests per minute).
 * Memories live in the container's /tmp only. They are gone when it shuts down, a few minutes after the last
   visitor; nothing is written to disk that outlives the container.
-* One container at most (max_containers=1), so cost has a ceiling. The models are baked into the image, so a
-  cold start only loads them from local disk.
+* One container at most (max_containers=1), so cost has a ceiling.
+
+Fast wake-up (8 Dec 2026): the engine runs in-process (embedded mode, no C++ service) and the models run on ONNX
+Runtime instead of torch, with the same weights and the same answers (eval: embedded mode, 3 Dec). The ONNX files are
+baked into the image, and Modal keeps a memory snapshot taken after every model is loaded, so a cold start restores
+that snapshot instead of importing and loading everything again.
 """
 import pathlib
 
@@ -23,37 +27,31 @@ _HERE = pathlib.Path(__file__).resolve()
 # the local paths below are not used, so any value works there
 ROOT = _HERE.parents[2] if len(_HERE.parents) > 2 else _HERE.parent
 PACKAGES = ["fastapi>=0.110", "uvicorn>=0.27", "pydantic>=2.5", "requests>=2.33.0", "numpy>=1.26", "pyyaml>=6.0",
-            "python-dotenv>=1.2.2", "starlette>=1.3.1", "h11>=0.16.0", "urllib3>=2.8.0",
-            "sentence-transformers>=5.6.0", "transformers>=5.10.0", "jinja2>=3.1.6"]
+            "python-dotenv>=1.2.2", "starlette>=1.3.1", "h11>=0.16.0", "urllib3>=2.8.0", "jinja2>=3.1.6",
+            "onnxruntime>=1.20", "transformers>=5.10.0", "huggingface_hub>=0.30"]
+ENV = {"RECALLIC_ENGINE": "embedded", "RECALLIC_MODEL_RUNTIME": "onnx", "RECALLIC_ONNX_DIR": "/models/onnx",
+       "HF_HOME": "/models/hf", "RECALLIC_EMBEDDING_PROVIDER": "local", "PYTHONPATH": "/app"}
 
+# Downloads the ONNX models into the image (models.onnx downloads them on first use) by running the demo's own path
 WARM_MODELS = """
 import os
-os.environ.setdefault("RECALLIC_STORAGE_ROOT", "/tmp/warm"); os.environ.setdefault("RECALLIC_INTERNAL_KEY", "build-only-not-a-secret")
-from backend.brain.models.model_router import ModelRouter
-from backend.brain.features.answer_check import AnswerChecker
-assert ModelRouter().get_embedding("warm up"), "embedding model failed to load"
-AnswerChecker.from_config()
-from backend.brain.features import modes, answer_verify
-token = modes.use("cautious")
-AnswerChecker.from_config(); answer_verify.AnswerVerifier.from_config()
-modes.reset(token)
+os.environ["RECALLIC_STORAGE_ROOT"] = "/tmp/warm"; os.environ.setdefault("RECALLIC_INTERNAL_KEY", "build-only-not-a-secret")
+from backend.api.deps import get_memory_manager
+mm = get_memory_manager()
+mm.store("warm", "I work at Infosys.", agent_id="demo"); mm.retrieve("warm", "Where do I work?", agent_id="demo")
+import sys; assert "torch" not in sys.modules, "torch was imported"
 print("models baked into the image")
 """
 
 image = (
     modal.Image.debian_slim(python_version="3.12")
-    .apt_install("cmake", "g++", "make")
-    .pip_install("torch>=2.13.0", index_url="https://download.pytorch.org/whl/cpu")
     .pip_install(*PACKAGES)
-    .add_local_dir(ROOT / "backend" / "infra_cpp", "/src/engine", copy=True, ignore=["build", "build/**"])
-    .run_commands(
-        "cmake -S /src/engine -B /src/build -DCMAKE_BUILD_TYPE=Release -DRECALLIC_DISABLE_AVX2=ON -DRECALLIC_TSAN=OFF"
-        " && cmake --build /src/build --target memory_service -j4 && cp /src/build/memory_service /usr/local/bin/")
-    .env({"HF_HOME": "/models", "RECALLIC_EMBEDDING_PROVIDER": "local", "PYTHONPATH": "/app"})
+    .env(ENV)
     .add_local_dir(ROOT / "backend", "/app/backend", copy=True,
-                   ignore=["infra_cpp/build", "infra_cpp/build/**", "storage", "storage/**", "**/__pycache__/**"])
+                   ignore=["infra_cpp", "infra_cpp/**", "storage", "storage/**", "**/__pycache__/**"])
     .add_local_file(ROOT / "config.yaml", "/app/config.yaml", copy=True)
-    .run_commands(f"cd /app && python -c '{WARM_MODELS.strip()}'".replace("\n", "; ").replace("; ;", ";"))
+    .run_commands(f"cd /app && python -c '{WARM_MODELS.strip()}' && rm -rf /tmp/warm"
+                  .replace("\n", "; ").replace("; ;", ";"))
 )
 
 app = modal.App("recallic-demo", image=image)
@@ -66,40 +64,26 @@ DAILY_REQUESTS = 3000      # all visitors together per UTC day, so nobody can ru
 DAY_ZERO = 1_767_225_600   # 2026-01-01 UTC: demo messages are dated one day apart from here
 
 
-@app.cls(cpu=2.0, memory=2048, scaledown_window=300, timeout=60, max_containers=1,
+@app.cls(cpu=2.0, memory=2048, scaledown_window=300, timeout=60, max_containers=1, enable_memory_snapshot=True,
          secrets=[modal.Secret.from_name("recallic-demo-gate")])  # GATE_SECRET, shared with the Cloudflare Worker
 @modal.concurrent(max_inputs=20)
 class Demo:
-    @modal.enter()
+    @modal.enter(snap=True)
     def start(self):
+        """Runs once, before the snapshot: every model is loaded here, so a restored container is ready at once."""
         import os
-        import secrets
-        import subprocess
         import sys
-        import time
-        import urllib.request
 
-        os.environ.update(RECALLIC_INTERNAL_KEY=secrets.token_hex(16), RECALLIC_ENGINE_HOST="127.0.0.1",
-                          RECALLIC_ENGINE_PORT="8080", RECALLIC_ENGINE_URL="http://127.0.0.1:8080",
-                          RECALLIC_STORAGE_ROOT="/tmp/recallic")
+        os.environ["RECALLIC_STORAGE_ROOT"] = "/tmp/recallic"
         os.makedirs("/tmp/recallic", exist_ok=True)
-        self.engine = subprocess.Popen(["memory_service"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        for _ in range(100):
-            try:
-                urllib.request.urlopen("http://127.0.0.1:8080/health", timeout=1)
-                break
-            except Exception:
-                time.sleep(0.1)
         sys.path.insert(0, "/app")
         os.chdir("/app")
+        from backend import settings
+        settings.reload()
         from backend.api.deps import get_memory_manager
         self.mm = get_memory_manager()
         self.mm.store("demo-warmup", "Warm-up message.", agent_id="demo")
-        self.mm.retrieve("demo-warmup", "warm up?", agent_id="demo")  # loads every model before the first visitor
-
-    @modal.exit()
-    def stop(self):
-        self.engine.terminate()
+        self.mm.retrieve("demo-warmup", "warm up?", agent_id="demo")  # loads every model before the snapshot
 
     @modal.asgi_app()
     def web(self):
