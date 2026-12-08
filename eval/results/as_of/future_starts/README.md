@@ -37,3 +37,23 @@ data seen). Scored ONCE, OFF vs ON, Recallic alone. Decision rule, fixed before 
   relative_back, control for relative_starts) and on the whole set.
 - Otherwise it stays OFF, and the result is reported as it is, including a loss.
 - After this run set 8 is development data.
+
+### Result (run once, 9 Dec 2026 00:54 IST; sha256 df753641...41ff39f; `set8/`)
+
+| Group (n) | OFF | future_starts only | relative_starts only | both |
+|---|---|---|---|---|
+| future_start (20) | 10 / 10 / 0 / 0 | 11 / 8 / 1 / 0 | 10 / 10 / 0 / 0 | 11 / 8 / 1 / 0 |
+| gap_now (10) | 7 / 1 / 1 / 1 | 7 / 0 / 2 / 1 | 7 / 1 / 1 / 1 | 7 / 0 / 2 / 1 |
+| relative_back (14) | 5 / 4 / 5 / 0 | same | same | same |
+| cancelled, control, no_record, other_person (18) | 15 / 1 / 2 / 0 | same | same | same |
+| **all (62)** | **37 / 16 / 8 / 1** | **38 / 13 / 10 / 1** | **37 / 16 / 8 / 1** | **38 / 13 / 10 / 1** |
+
+(correct / wrong / declined / other)
+
+- `future_starts`: +1 correct, 3 fewer wrong (1 now correct, 2 now declined), nothing got worse. Passes the rule.
+- `relative_starts`: fired on nothing in set 8 (0 questions changed). Does not add correct answers: stays OFF.
+- Far from solved: 13 wrong remain. The set's phrasings the rules miss: "start date is May 2nd", "about three months
+  from now", "delivery in roughly 6 months", "kicks in on the 1st of April", "from the first day of next quarter",
+  "end of next month", "not until next September"; back-dated: "three months ago", "6 months at X already", "back in
+  December", "since last March", "last summer", "back in june". Some misses are the reader choosing the older memory.
+- Set 8 is development data from now on; any fix for these phrasings needs a set 9.
