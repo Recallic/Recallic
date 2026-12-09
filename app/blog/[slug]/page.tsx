@@ -77,9 +77,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
                 {p.devto
                     ? <p className="mt-6 text-[15px] text-ink-2">First published on <a className="underline" href={p.devto}>dev.to</a>.</p>
                     : <p className="mt-6 text-[15px] text-ink-2">Draft: not published yet (only shown by <code>next dev</code>).</p>}
-            </Section>
-            <Section>
-                <article className="max-w-[760px]">
+                <article className="mt-10 md:mt-12 max-w-[760px]">
                     <ReactMarkdown remarkPlugins={[remarkGfm]} components={MD}>{postBody(p)}</ReactMarkdown>
                 </article>
                 <div className="mt-12 flex flex-wrap gap-6">
