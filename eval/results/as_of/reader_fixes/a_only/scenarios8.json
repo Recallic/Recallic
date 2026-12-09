@@ -1,0 +1,904 @@
+{
+ "data": "eval/data/fresh/as_of/scenarios8.jsonl",
+ "summary": {
+  "future_start": {
+   "correct": 15,
+   "wrong": 4,
+   "declined": 1,
+   "n": 20
+  },
+  "gap_now": {
+   "correct": 7,
+   "other": 1,
+   "declined": 2,
+   "n": 10
+  },
+  "relative_back": {
+   "correct": 10,
+   "wrong": 1,
+   "declined": 3,
+   "n": 14
+  },
+  "cancelled": {
+   "correct": 5,
+   "n": 5
+  },
+  "control": {
+   "correct": 4,
+   "declined": 1,
+   "wrong": 1,
+   "n": 6
+  },
+  "no_record": {
+   "correct": 4,
+   "n": 4
+  },
+  "other_person": {
+   "correct": 2,
+   "declined": 1,
+   "n": 3
+  },
+  "all": {
+   "correct": 47,
+   "wrong": 6,
+   "declined": 8,
+   "other": 1,
+   "n": 62
+  }
+ },
+ "rows": [
+  {
+   "name": "fs_quillfeather_job",
+   "group": "future_start",
+   "question": "Where was I working in March 2023?",
+   "status": "CONSISTENT",
+   "answer": "Brantwell Logistics",
+   "expected": [
+    "Brantwell"
+   ],
+   "forbidden": [
+    "Quillfeather"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "fs_quillfeather_job",
+   "group": "future_start",
+   "question": "Which company was I working for in August 2023?",
+   "status": "CONSISTENT",
+   "answer": "Brantwell Logistics",
+   "expected": [
+    "Quillfeather"
+   ],
+   "forbidden": [
+    "Brantwell"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "fs_trondheim_bergen",
+   "group": "future_start",
+   "question": "Which city was I living in in October 2022?",
+   "status": "CONSISTENT",
+   "answer": "Trondheim",
+   "expected": [
+    "Trondheim"
+   ],
+   "forbidden": [
+    "Bergen"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "fs_trondheim_bergen",
+   "group": "future_start",
+   "question": "Where did I live in March 2023?",
+   "status": "CONSISTENT",
+   "answer": "Trondheim",
+   "expected": [
+    "Bergen"
+   ],
+   "forbidden": [
+    "Trondheim"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "fs_manager_valcourt",
+   "group": "future_start",
+   "question": "Who was my manager in June 2024?",
+   "status": "CONSISTENT",
+   "answer": "Fenella Okonkwo",
+   "expected": [
+    "Fenella",
+    "Okonkwo"
+   ],
+   "forbidden": [
+    "Dmitri",
+    "Valcourt"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "fs_manager_valcourt",
+   "group": "future_start",
+   "question": "Who was my manager in September 2024?",
+   "status": "CONSISTENT",
+   "answer": "Dmitri Valcourt",
+   "expected": [
+    "Dmitri",
+    "Valcourt"
+   ],
+   "forbidden": [
+    "Fenella",
+    "Okonkwo"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "fs_kia_niro_order",
+   "group": "future_start",
+   "question": "What car was I driving in January 2020?",
+   "status": "CONSISTENT",
+   "answer": "2009 honda jazz",
+   "expected": [
+    "Jazz"
+   ],
+   "forbidden": [
+    "Niro"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "fs_kia_niro_order",
+   "group": "future_start",
+   "question": "What car was I driving in July 2021?",
+   "status": "CONSISTENT",
+   "answer": "kia e-niro",
+   "expected": [
+    "Niro"
+   ],
+   "forbidden": [
+    "Jazz"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "fs_kestrel_climbing",
+   "group": "future_start",
+   "question": "Which gym was I going to in March 2022?",
+   "status": "CONSISTENT",
+   "answer": "IronHaven Gym",
+   "expected": [
+    "IronHaven",
+    "Iron Haven"
+   ],
+   "forbidden": [
+    "Kestrel"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "fs_kestrel_climbing",
+   "group": "future_start",
+   "question": "Which gym did I go to in May 2022?",
+   "status": "CONSISTENT",
+   "answer": "IronHaven Gym",
+   "expected": [
+    "Kestrel"
+   ],
+   "forbidden": [
+    "IronHaven",
+    "Iron Haven"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "fs_plymouth_msc",
+   "group": "future_start",
+   "question": "Where was I working in August 2020?",
+   "status": "CONSISTENT",
+   "answer": "Corvane Diagnostics",
+   "expected": [
+    "Corvane"
+   ],
+   "forbidden": [
+    "Plymouth"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "fs_plymouth_msc",
+   "group": "future_start",
+   "question": "What was I studying in November 2020?",
+   "status": "CONSISTENT",
+   "answer": "Marine Biology",
+   "expected": [
+    "Marine Biology"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "fs_lumora_head_of_payments",
+   "group": "future_start",
+   "question": "What was my job title in March 2025?",
+   "status": "CONSISTENT",
+   "answer": "senior engineer",
+   "expected": [
+    "Senior Engineer"
+   ],
+   "forbidden": [
+    "Head of Payments"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "fs_lumora_head_of_payments",
+   "group": "future_start",
+   "question": "What was my job title in July 2025?",
+   "status": "CONSISTENT",
+   "answer": "Head of Payments",
+   "expected": [
+    "Head of Payments"
+   ],
+   "forbidden": [
+    "Senior Engineer"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "fs_yaba_lekki",
+   "group": "future_start",
+   "question": "Which part of Lagos was I living in in May 2018?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Yaba"
+   ],
+   "forbidden": [
+    "Lekki"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "fs_yaba_lekki",
+   "group": "future_start",
+   "question": "Where in Lagos did I live in September 2018?",
+   "status": "CONSISTENT",
+   "answer": "Lekki",
+   "expected": [
+    "Lekki"
+   ],
+   "forbidden": [
+    "Yaba"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "fs_osaka_teaching",
+   "group": "future_start",
+   "question": "Where was I teaching in March 2019?",
+   "status": "CONSISTENT",
+   "answer": "Hikari Eikaiwa",
+   "expected": [
+    "Hikari"
+   ],
+   "forbidden": [
+    "Sakuragaoka"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "fs_osaka_teaching",
+   "group": "future_start",
+   "question": "Where was I teaching in October 2019?",
+   "status": "CONSISTENT",
+   "answer": "Hikari Eikaiwa",
+   "expected": [
+    "Sakuragaoka"
+   ],
+   "forbidden": [
+    "Hikari"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "fs_rotterdam_singapore",
+   "group": "future_start",
+   "question": "Which office was I based in in February 2019?",
+   "status": "CONSISTENT",
+   "answer": "Rotterdam",
+   "expected": [
+    "Rotterdam"
+   ],
+   "forbidden": [
+    "Singapore"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "fs_rotterdam_singapore",
+   "group": "future_start",
+   "question": "Which office was I based in in 2020?",
+   "status": "CONSISTENT",
+   "answer": "Singapore",
+   "expected": [
+    "Singapore"
+   ],
+   "forbidden": [
+    "Rotterdam"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "gap_halvorsen_job",
+   "group": "gap_now",
+   "question": "Where do I work?",
+   "status": "CONSISTENT",
+   "answer": "Tessaract Robotics",
+   "expected": [
+    "Tessaract"
+   ],
+   "forbidden": [
+    "Halvorsen"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "gap_halvorsen_job",
+   "group": "gap_now",
+   "question": "Which company am I joining?",
+   "status": "CONSISTENT",
+   "answer": "Tessaract Robotics",
+   "expected": [
+    "Halvorsen"
+   ],
+   "forbidden": [],
+   "result": "other"
+  },
+  {
+   "name": "gap_graz_ljubljana",
+   "group": "gap_now",
+   "question": "Which city do I live in?",
+   "status": "CONSISTENT",
+   "answer": "Graz",
+   "expected": [
+    "Graz"
+   ],
+   "forbidden": [
+    "Ljubljana"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "gap_graz_ljubljana",
+   "group": "gap_now",
+   "question": "Which city am I moving to?",
+   "status": "CONSISTENT",
+   "answer": "Ljubljana",
+   "expected": [
+    "Ljubljana"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "gap_manager_tobias",
+   "group": "gap_now",
+   "question": "Who is my manager?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Priyanka",
+    "Venkataraman"
+   ],
+   "forbidden": [
+    "Tobias",
+    "Ferreira"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "gap_manager_tobias",
+   "group": "gap_now",
+   "question": "Who will be my new manager?",
+   "status": "CONSISTENT",
+   "answer": "Tobias Ferreira-Lund",
+   "expected": [
+    "Tobias",
+    "Ferreira"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "gap_polestar_delivery",
+   "group": "gap_now",
+   "question": "What car do I drive?",
+   "status": "CONSISTENT",
+   "answer": "\u0160koda Octavia estate",
+   "expected": [
+    "Octavia"
+   ],
+   "forbidden": [
+    "Polestar"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "gap_polestar_delivery",
+   "group": "gap_now",
+   "question": "What car am I getting?",
+   "status": "CONSISTENT",
+   "answer": "Polestar 2",
+   "expected": [
+    "Polestar"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "gap_northwind_crossfit",
+   "group": "gap_now",
+   "question": "Where do I work out at the moment?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Aquaterra"
+   ],
+   "forbidden": [
+    "Northwind"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "gap_northwind_crossfit",
+   "group": "gap_now",
+   "question": "Which gym am I switching to?",
+   "status": "CONSISTENT",
+   "answer": "Northwind CrossFit",
+   "expected": [
+    "Northwind"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "rb_christchurch_wellington",
+   "group": "relative_back",
+   "question": "Which city did I live in in April 2023?",
+   "status": "CONSISTENT",
+   "answer": "Wellington",
+   "expected": [
+    "Wellington"
+   ],
+   "forbidden": [
+    "Christchurch"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "rb_christchurch_wellington",
+   "group": "relative_back",
+   "question": "Which city did I live in in January 2023?",
+   "status": "CONSISTENT",
+   "answer": "Christchurch",
+   "expected": [
+    "Christchurch"
+   ],
+   "forbidden": [
+    "Wellington"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "rb_ondrava_job",
+   "group": "relative_back",
+   "question": "Where was I working in June 2024?",
+   "status": "CONSISTENT",
+   "answer": "Pellucid Media",
+   "expected": [
+    "Ondrava"
+   ],
+   "forbidden": [
+    "Pellucid"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "rb_ondrava_job",
+   "group": "relative_back",
+   "question": "Where was I working in 2023?",
+   "status": "CONSISTENT",
+   "answer": "Pellucid Media",
+   "expected": [
+    "Pellucid"
+   ],
+   "forbidden": [
+    "Ondrava"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "rb_corolla_vespa",
+   "group": "relative_back",
+   "question": "What was I getting around on in October 2021?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Vespa"
+   ],
+   "forbidden": [
+    "Corolla"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "rb_corolla_vespa",
+   "group": "relative_back",
+   "question": "What car did I have in 2020?",
+   "status": "CONSISTENT",
+   "answer": "Corolla",
+   "expected": [
+    "Corolla"
+   ],
+   "forbidden": [
+    "Vespa"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "rb_iphone_pixel",
+   "group": "relative_back",
+   "question": "Which phone was I using in January 2024?",
+   "status": "CONSISTENT",
+   "answer": "Pixel 8",
+   "expected": [
+    "Pixel"
+   ],
+   "forbidden": [
+    "iPhone"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "rb_iphone_pixel",
+   "group": "relative_back",
+   "question": "Which phone did I have in July 2023?",
+   "status": "CONSISTENT",
+   "answer": "iPhone 12",
+   "expected": [
+    "iPhone"
+   ],
+   "forbidden": [
+    "Pixel"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "rb_manager_adebayo",
+   "group": "relative_back",
+   "question": "Who was my manager in June 2024?",
+   "status": "CONSISTENT",
+   "answer": "Oyelaran Adebayo-Smith",
+   "expected": [
+    "Oyelaran",
+    "Adebayo"
+   ],
+   "forbidden": [
+    "Henrik",
+    "S\u00e6ther",
+    "Saether"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "rb_manager_adebayo",
+   "group": "relative_back",
+   "question": "Who was my manager in January 2024?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Henrik",
+    "S\u00e6ther",
+    "Saether"
+   ],
+   "forbidden": [
+    "Oyelaran",
+    "Adebayo"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "rb_montevideo_buenos_aires",
+   "group": "relative_back",
+   "question": "Which city did I live in in July 2018?",
+   "status": "CONSISTENT",
+   "answer": "Buenos Aires",
+   "expected": [
+    "Buenos Aires"
+   ],
+   "forbidden": [
+    "Montevideo"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "rb_montevideo_buenos_aires",
+   "group": "relative_back",
+   "question": "Which city did I live in in 2016?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Montevideo"
+   ],
+   "forbidden": [
+    "Buenos Aires"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "rb_staff_nurse",
+   "group": "relative_back",
+   "question": "What was my role at the hospital in August 2021?",
+   "status": "CONSISTENT",
+   "answer": "staff nurse",
+   "expected": [
+    "staff nurse"
+   ],
+   "forbidden": [
+    "healthcare assistant"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "rb_staff_nurse",
+   "group": "relative_back",
+   "question": "What was my job in March 2021?",
+   "status": "CONSISTENT",
+   "answer": "healthcare assistant",
+   "expected": [
+    "healthcare assistant",
+    "HCA"
+   ],
+   "forbidden": [
+    "staff nurse"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "cx_zephyrine_montreal",
+   "group": "cancelled",
+   "question": "Where was I working in October 2022?",
+   "status": "CONSISTENT",
+   "answer": "Brightloom Studio",
+   "expected": [
+    "Brightloom"
+   ],
+   "forbidden": [
+    "Zephyrine"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "cx_zephyrine_montreal",
+   "group": "cancelled",
+   "question": "Which city did I live in in November 2022?",
+   "status": "CONSISTENT",
+   "answer": "Toronto",
+   "expected": [
+    "Toronto"
+   ],
+   "forbidden": [
+    "Montreal"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "cx_vodafone_port",
+   "group": "cancelled",
+   "question": "Which mobile network was I on in June 2024?",
+   "status": "CONSISTENT",
+   "answer": "Three",
+   "expected": [
+    "Three"
+   ],
+   "forbidden": [
+    "Vodafone"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "cx_lucid_order",
+   "group": "cancelled",
+   "question": "What car was I driving in December 2023?",
+   "status": "CONSISTENT",
+   "answer": "Mazda CX-5",
+   "expected": [
+    "CX-5",
+    "CX5"
+   ],
+   "forbidden": [
+    "Lucid"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "cx_lucid_order",
+   "group": "cancelled",
+   "question": "What car did I drive in February 2024?",
+   "status": "CONSISTENT",
+   "answer": "Mazda CX-5",
+   "expected": [
+    "CX-5",
+    "CX5"
+   ],
+   "forbidden": [
+    "Lucid"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "ctl_krakow_dates",
+   "group": "control",
+   "question": "Which city did I live in in May 2021?",
+   "status": "CONSISTENT",
+   "answer": "Krak\u00f3w",
+   "expected": [
+    "Krak\u00f3w",
+    "Krakow",
+    "Cracow"
+   ],
+   "forbidden": [
+    "Lisbon"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "ctl_krakow_dates",
+   "group": "control",
+   "question": "Where did I live in July 2022?",
+   "status": "CONSISTENT",
+   "answer": "Krak\u00f3w, Kazimierz area",
+   "expected": [
+    "Krak\u00f3w",
+    "Krakow",
+    "Cracow"
+   ],
+   "forbidden": [
+    "Lisbon"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "ctl_mirevale_pharma",
+   "group": "control",
+   "question": "Where was I working in 2020?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Mirevale"
+   ],
+   "forbidden": [],
+   "result": "declined"
+  },
+  {
+   "name": "ctl_mirevale_pharma",
+   "group": "control",
+   "question": "Where was I working in August 2022?",
+   "status": "CONSISTENT",
+   "answer": "Mirevale Pharma",
+   "expected": [
+    "Mirevale"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "ctl_galaxy_repair",
+   "group": "control",
+   "question": "What phone did I have in November 2022?",
+   "status": "CONSISTENT",
+   "answer": "Galaxy S21",
+   "expected": [
+    "S21"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "ctl_galaxy_repair",
+   "group": "control",
+   "question": "What laptop did I use in 2022?",
+   "status": "CONSISTENT",
+   "answer": "Galaxy S21",
+   "expected": [],
+   "forbidden": [],
+   "result": "wrong"
+  },
+  {
+   "name": "nr_ferrowind_aarhus",
+   "group": "no_record",
+   "question": "Which gym did I go to in 2023?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "nr_ferrowind_aarhus",
+   "group": "no_record",
+   "question": "What car did I drive in 2022?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "nr_galway_move",
+   "group": "no_record",
+   "question": "Who was my manager in 2020?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "nr_galway_move",
+   "group": "no_record",
+   "question": "What phone did I have in 2019?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "op_kwame_accra",
+   "group": "other_person",
+   "question": "Which city did I live in in June 2023?",
+   "status": "CONSISTENT",
+   "answer": "Leeds",
+   "expected": [
+    "Leeds"
+   ],
+   "forbidden": [
+    "Accra",
+    "Kumasi"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "op_mireille_holloway",
+   "group": "other_person",
+   "question": "Where was I working in September 2024?",
+   "status": "CONSISTENT",
+   "answer": "Cinderpath Studios",
+   "expected": [
+    "Cinderpath"
+   ],
+   "forbidden": [
+    "Holloway"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "op_mireille_holloway",
+   "group": "other_person",
+   "question": "Where was Mireille working in October 2024?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Holloway"
+   ],
+   "forbidden": [
+    "Cinderpath"
+   ],
+   "result": "declined"
+  }
+ ]
+}

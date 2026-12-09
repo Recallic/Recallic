@@ -29,6 +29,10 @@ _FULL_MONTH = "|".join(m.lower() for m in calendar.month_name if m)
 _PAST = re.compile(r"\b(?:was|were|did|had|used\s+to|back\s+then|previously|formerly)\b", re.I)
 
 _FORMS = [
+    # a full date: "on 20 May 2022", "on the 3rd of June 2021", "as of May 20, 2022" -> the end of that day
+    # (10 Dec 2026: 8 of the 79 diagnosed as-of failures asked "on <day> <month> <year>", read as no time at all)
+    ("day", re.compile(rf"\b(?:on|as\s+of)\s+(?:the\s+)?(?P<day>\d{{1,2}})(?:st|nd|rd|th)?\s+(?:of\s+)?{_MONTH}\s*,?\s+{_YEAR}\b", re.I)),
+    ("day", re.compile(rf"\b(?:on|as\s+of)\s+{_MONTH}\s+(?:the\s+)?(?P<day>\d{{1,2}})(?:st|nd|rd|th)?\s*,?\s+{_YEAR}\b", re.I)),
     ("month_year", re.compile(rf"\b(?:in|during|by|around|back\s+in|as\s+of)\s+(?:early\s+|late\s+|mid-?\s*)?{_MONTH}\s*,?\s+{_YEAR}\b", re.I)),
     ("year", re.compile(rf"\b(?:in|during|by|around|back\s+in|as\s+of|throughout)\s+(?:early\s+|late\s+|mid-?\s*)?{_YEAR}\b", re.I)),
     ("last_year", re.compile(r"\b(?:last|previous)\s+year\b", re.I)),
@@ -78,7 +82,15 @@ def parse(query, now=None):
             return {"before": m.group("value").rstrip(".?!,"), "phrase": m.group(0)}
         if kind == "previous":
             return {"previous": True, "phrase": m.group(0)}
-        if kind == "month_year":
+        if kind == "day":
+            if not (settings.get("recall.as_of", {}) or {}).get("date_questions", True):
+                continue
+            try:
+                at = datetime(int(m.group("year")), _MONTHS[m.group("month").lower().rstrip(".")], int(m.group("day")),
+                              23, 59, 59, tzinfo=settings.tz()).timestamp()
+            except ValueError:
+                continue  # "on 31 February 2022" is not a date
+        elif kind == "month_year":
             at = _end_of_month(int(m.group("year")), _MONTHS[m.group("month").lower().rstrip(".")])
         elif kind == "year":
             at = _end_of_year(int(m.group("year")))
@@ -418,6 +430,53 @@ def pending_now(query, memories, now):
     if any(effective_time(m) > now for m in memories):
         return {"at": now, "phrase": "", "pending": True}
     return None
+
+
+def dated_change(memory):
+    """recall.as_of.dated_changes: the message itself dates a change of the user's situation -- a start date ahead
+    ("start date is next week", "moving to Hyderabad next month") or back ("joined Zomato last week", "since March
+    I've been in Lisbon"). Durations ("worked at Infosys for three years") are not changes."""
+    said = float(memory.get("timestamp") or 0.0)
+    text = str(memory.get("content") or "")
+    if not said:
+        return False
+    cfg = settings.get("recall.as_of", {}) or {}
+    if cfg.get("future_starts", False) and future_start(text, said) is not None:
+        return True
+    if cfg.get("relative_starts", False) and relative_start(text, said) is not None:
+        return True
+    return effective_time(memory) < said and _SINCE.search(text) is not None
+
+
+_SAME = re.compile(r"\bsame\s+(?:role|company|job|team|title|position|employer|office|place|manager|boss|school|gym|"
+                   r"address|flat|house|everything)\b|\bnothing\s+(?:else\s+)?changes\b", re.I)
+_RELATION = re.compile(r"\bmy\s+(?:\w+\s+)?(?P<rel>wife|husband|partner|friend|bestie|sister|brother|sis|bro|mom|mum|mother|"
+                       r"dad|father|son|daughter|kid|colleague|coworker|co-worker|teammate|flatmate|roommate|cousin|aunt|"
+                       r"uncle|girlfriend|boyfriend|gf|bf|fianc[eé]e?|neighbou?r|niece|nephew|in-laws?|parents?)\b", re.I)
+
+
+def change_for_user(memory, query):
+    """recall.as_of.dated_changes guards (set 9 / dev development, 10 Dec 2026): a dated message counts as the user's
+    change only when it is not about a relative or friend the question does not ask about ("my wife Mireille starts
+    at Holloway next month" does not answer "Where was I working?") and does not say nothing changed ("my contract
+    renews from april, same role")."""
+    text = str(memory.get("content") or "")
+    if _SAME.search(text):
+        return False
+    q = str(query or "").lower()
+    return not any(m.group("rel").lower() not in q for m in _RELATION.finditer(text))
+
+
+def cancelled_before_start(memory, others):
+    """A plan voided before it began: "transfer to amsterdam approved! takes effect 1 september", then "amsterdam
+    transfer got cancelled, staying in dublin" said in between."""
+    said, start = float(memory.get("timestamp") or 0.0), effective_time(memory)
+    if start <= said:
+        return False
+    words = {w for w in re.findall(r"[a-z0-9]+", str(memory.get("answer") or "").lower()) if len(w) >= 3}
+    return any(said < float(o.get("timestamp") or 0.0) <= start and _CANCELLED.search(str(o.get("content") or ""))
+               and (not words or words & set(re.findall(r"[a-z0-9]+", str(o.get("content") or "").lower())))
+               for o in others if o is not memory)
 
 
 def effective_time(memory):

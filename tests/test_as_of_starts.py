@@ -1,4 +1,5 @@
 """recall.as_of.future_starts / relative_starts: start dates said relative to the message."""
+import re
 from datetime import datetime
 
 import pytest
@@ -131,3 +132,65 @@ def test_relative_questions(q, at):
                                "Where do I work?"])
 def test_not_relative_questions(q):
     assert as_of.parse(q, NOW) is None
+
+
+# Fix A (10 Dec 2026, eval/results/as_of/reader_fixes): a full date in the question is that day
+@pytest.mark.parametrize("q, at", [
+    ("Where was I working on 20 May 2022?", "2022-05-20"),
+    ("Who was my manager on 1 November 2017?", "2017-11-01"),
+    ("Where did I live on the 3rd of June 2021?", "2021-06-03"),
+    ("Where was I working as of May 20, 2022?", "2022-05-20"),
+    ("Which gym was I going to on February 20th, 2019?", "2019-02-20"),
+])
+def test_date_questions(q, at):
+    p = as_of.parse(q, NOW)
+    assert datetime.fromtimestamp(p["at"], tz=settings.tz()).strftime("%Y-%m-%d") == at
+    assert not re.search(r"\d", as_of.without_time(q, p))  # the reader gets the question without the date
+
+
+@pytest.mark.parametrize("q", ["Where was I working on 31 February 2022?", "Where will I work on 20 May 2030?",
+                               "Where was Mireille working on 20 May 2022?"])
+def test_not_date_questions(q):
+    assert as_of.parse(q, NOW) is None
+
+
+# Fix B (recall.as_of.dated_changes): which later messages count as a dated change of the user's situation
+def mem(text, day):
+    return {"content": text, "timestamp": said(day)}
+
+
+@pytest.mark.parametrize("text, day", [
+    ("Signed with Razorpay, start date is next week", "2022-06-01"),
+    ("joined Zomato last week", "2024-03-04"),
+    ("Moving to Dublin in about three months", "2020-09-10"),
+])
+def test_dated_change(starts_on, text, day):
+    assert as_of.dated_change(mem(text, day))
+
+
+@pytest.mark.parametrize("text, day", [
+    ("I worked at Infosys for three years", "2024-03-04"),        # a duration, not a change
+    ("I work at Infosys", "2024-03-04"),
+])
+def test_not_dated_change(starts_on, text, day):
+    assert not as_of.dated_change(mem(text, day))
+
+
+@pytest.mark.parametrize("text, q, ok", [
+    ("my wife Mireille starts at Holloway & Strand next month, so happy for her", "Where was I working?", False),
+    ("my friend mateo switched to android last month and won't stop bragging", "What phone did I have?", False),
+    ("my contract renews from april, same role, small raise", "Where did I work?", False),
+    ("our office moves to the new building next quarter, same company", "Where was I working?", False),
+    ("from next Monday my manager is Tomasz", "Who was my manager?", True),
+    ("Signed with Razorpay, start date is next week", "Where was I working?", True),
+])
+def test_change_for_user(text, q, ok):
+    assert as_of.change_for_user({"content": text}, q) is ok
+
+
+def test_cancelled_before_start(starts_on):
+    plan = dict(mem("transfer to amsterdam approved! takes effect 1 september", "2023-06-10"), answer="amsterdam")
+    cancel = mem("amsterdam transfer got cancelled, staying in dublin", "2023-07-20")
+    unrelated = mem("cancelled my gym membership", "2023-07-20")
+    assert as_of.cancelled_before_start(plan, [plan, cancel])
+    assert not as_of.cancelled_before_start(plan, [plan, unrelated])

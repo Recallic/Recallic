@@ -1149,13 +1149,34 @@ class RecallEngine:
             if cutoff is not None:
                 accepted = [(m, out) for m, out in accepted if effective_time(m) <= cutoff
                             and not someone_elses(m.get("content"), query)]
-                if not accepted:
+                # recall.as_of.dated_changes (10 Dec 2026, eval/results/as_of/reader_diagnosis): a later message that
+                # itself dates a change of the user's situation ("start date is next week", "joined Zomato last week")
+                # replaces the earlier value from that date even when the reader is unsure of its span, as a stated
+                # change already does for questions about now. Not someone else's change, not a plan cancelled
+                # before it began.
+                changes = []
+                if (settings.get("recall.as_of", {}) or {}).get("dated_changes", False):
+                    from backend.brain.features.as_of import cancelled_before_start, change_for_user, dated_change
+                    from backend.brain.features.facts import change_values
+                    taken = {id(m) for m, _ in accepted}
+                    changes = [(m, out) for m, out in zip(final, memories)
+                               if id(m) not in taken and m.get("answer") and effective_time(m) <= cutoff
+                               and m.get("id", out.get("id")) not in outdated
+                               and not someone_elses(m.get("content"), query)
+                               and (about_the_user(m.get("content")) or plans_a_change(m.get("content")))
+                               and (dated_change(m) or states_change(m.get("content"), query)
+                                    or _norm_answer(m.get("answer")) in change_values(m.get("content")))
+                               and change_for_user(m, query) and not cancelled_before_start(m, final)]
+                if not accepted and not changes:
                     return None
+                if not accepted:
+                    m, out = max(changes, key=lambda p: effective_time(p[0]))
+                    return {"text": m["answer"], "memory_id": out.get("id"), "margin": m.get("answer_margin")}
                 floor = float((settings.get("recall.answer_conflicts", {}) or {}).get("override_min_margin", -0.5))
                 confident = max(accepted, key=lambda p: p[0].get("answer_margin", float("-inf")))
                 pool = [p for p in accepted if p is confident or
                         ((about_the_user(p[0].get("content")) or plans_a_change(p[0].get("content")))
-                         and float(p[0].get("answer_margin") or -99) >= floor)]
+                         and float(p[0].get("answer_margin") or -99) >= floor)] + changes
                 m, out = max(pool, key=lambda p: effective_time(p[0]))
                 return {"text": m["answer"], "memory_id": out.get("id"), "margin": m.get("answer_margin")}
         if asks_about_now(query):
