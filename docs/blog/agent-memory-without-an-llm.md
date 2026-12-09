@@ -109,6 +109,18 @@ A new set of 60 scenarios and 71 questions, written by a separate agent, run onc
 | Mem0 + the AI | 51 | **0** | 20 | 8 |
 | Graphiti + the AI | 50 | 3 | 18 | 13 |
 
+By question type (same run):
+
+| Question type | Recallic | Recallic as context only | Mem0 + the AI | Graphiti + the AI |
+|---|---|---|---|---|
+| Past time (24) | **17** | 12 | 8 | 13 |
+| Now (13) | 11 | 11 | 11 | 11 |
+| Unchanged (13) | 12 | 9 | 12 | 10 |
+| Nothing on record (10) | 10 | 10 | 10 | 8 |
+| Someone else's fact (11) | 11 | 11 | 10 | 8 |
+
+Against Mem0, 9 of Recallic's 10 extra right answers are past-time questions and 1 is someone else's fact; the other types are tied. Against Graphiti, the gap is spread: past time +4, someone else's fact +3, unchanged +2, nothing on record +2. Thanks to kestrelfield for suggesting the split.
+
 The lead in right answers is statistically significant on this set: Recallic answered 10 questions Mem0 missed and Mem0
 none that Recallic missed (exact McNemar test, p = 0.002); against Graphiti, 13 to 2 (p = 0.007). That is on one
 small set; see the caveats below.
