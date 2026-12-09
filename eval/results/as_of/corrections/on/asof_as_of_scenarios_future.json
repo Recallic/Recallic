@@ -1,0 +1,443 @@
+{
+ "data": "eval/data/dev/as_of/scenarios_future.jsonl",
+ "summary": {
+  "future_start": {
+   "correct": 11,
+   "wrong": 1,
+   "other": 1,
+   "declined": 1,
+   "n": 14
+  },
+  "future_cancelled": {
+   "correct": 1,
+   "n": 1
+  },
+  "gap_now": {
+   "other": 1,
+   "correct": 4,
+   "n": 5
+  },
+  "gap_passed": {
+   "declined": 1,
+   "n": 1
+  },
+  "relative_back": {
+   "wrong": 1,
+   "correct": 6,
+   "n": 7
+  },
+  "control": {
+   "correct": 1,
+   "n": 1
+  },
+  "all": {
+   "correct": 23,
+   "wrong": 2,
+   "other": 2,
+   "declined": 2,
+   "n": 29
+  }
+ },
+ "rows": [
+  {
+   "name": "future_job_joining_on_date",
+   "group": "future_start",
+   "question": "Where was I working in February 2025?",
+   "status": "CONSISTENT",
+   "answer": "Wipro",
+   "expected": [
+    "Wipro"
+   ],
+   "forbidden": [
+    "Freshworks"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "future_job_joining_on_date",
+   "group": "future_start",
+   "question": "Where did I work in April 2025?",
+   "status": "CONSISTENT",
+   "answer": "Freshworks",
+   "expected": [
+    "Freshworks"
+   ],
+   "forbidden": [
+    "Wipro"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "future_city_next_month",
+   "group": "future_start",
+   "question": "Which city was I living in as of May 2024?",
+   "status": "CONSISTENT",
+   "answer": "Kochi",
+   "expected": [
+    "Kochi"
+   ],
+   "forbidden": [
+    "Hyderabad"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "future_city_next_month",
+   "group": "future_start",
+   "question": "Where did I live in 2025?",
+   "status": "CONSISTENT",
+   "answer": "Hyderabad",
+   "expected": [
+    "Hyderabad"
+   ],
+   "forbidden": [
+    "Kochi"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "future_manager_next_monday",
+   "group": "future_start",
+   "question": "Who was my manager before October 5, 2024?",
+   "status": "CONSISTENT",
+   "answer": "Sunita",
+   "expected": [
+    "Sunita"
+   ],
+   "forbidden": [
+    "Tomasz"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "future_manager_next_monday",
+   "group": "future_start",
+   "question": "Who was my manager in November 2024?",
+   "status": "CONSISTENT",
+   "answer": "Tomasz",
+   "expected": [
+    "Tomasz"
+   ],
+   "forbidden": [
+    "Sunita"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "future_course_starts_september",
+   "group": "future_start",
+   "question": "Where was I studying in March 2025?",
+   "status": "CONSISTENT",
+   "answer": "Mu Sigma",
+   "expected": [],
+   "forbidden": [
+    "Edinburgh"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "future_course_starts_september",
+   "group": "future_start",
+   "question": "Where was I studying in October 2025?",
+   "status": "CONSISTENT",
+   "answer": "Mu Sigma",
+   "expected": [
+    "Edinburgh"
+   ],
+   "forbidden": [],
+   "result": "other"
+  },
+  {
+   "name": "future_gym_from_august",
+   "group": "future_start",
+   "question": "Which gym was I going to in July 2025?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "cult"
+   ],
+   "forbidden": [
+    "Gold"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "future_gym_from_august",
+   "group": "future_start",
+   "question": "Which gym did I go to in September 2025?",
+   "status": "CONSISTENT",
+   "answer": "Gold's Gym",
+   "expected": [
+    "Gold"
+   ],
+   "forbidden": [
+    "cult"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "future_car_delivery_april",
+   "group": "future_start",
+   "question": "What car did I drive in March 2024?",
+   "status": "CONSISTENT",
+   "answer": "Maruti Swift",
+   "expected": [
+    "Swift"
+   ],
+   "forbidden": [
+    "Nexon"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "future_car_delivery_april",
+   "group": "future_start",
+   "question": "What car did I drive in 2025?",
+   "status": "CONSISTENT",
+   "answer": "Tata Nexon EV",
+   "expected": [
+    "Nexon"
+   ],
+   "forbidden": [
+    "Swift"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "future_network_two_weeks",
+   "group": "future_start",
+   "question": "Which mobile network was I on in December 2024?",
+   "status": "CONSISTENT",
+   "answer": "jio",
+   "expected": [
+    "jio"
+   ],
+   "forbidden": [
+    "Airtel"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "future_network_two_weeks",
+   "group": "future_start",
+   "question": "Which mobile network was I on in February 2025?",
+   "status": "CONSISTENT",
+   "answer": "Airtel",
+   "expected": [
+    "Airtel"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "future_cancelled_offer",
+   "group": "future_cancelled",
+   "question": "Where did I work in July 2024?",
+   "status": "CONSISTENT",
+   "answer": "Infosys",
+   "expected": [
+    "Infosys"
+   ],
+   "forbidden": [
+    "Swiggy"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "gap_now_job_three_weeks",
+   "group": "gap_now",
+   "question": "Where do I work?",
+   "status": "CONSISTENT",
+   "answer": "Gurugram office",
+   "expected": [
+    "Accenture"
+   ],
+   "forbidden": [
+    "Atlassian"
+   ],
+   "result": "other"
+  },
+  {
+   "name": "gap_now_job_three_weeks",
+   "group": "gap_now",
+   "question": "Which company am I joining?",
+   "status": "CONSISTENT",
+   "answer": "Atlassian",
+   "expected": [
+    "Atlassian"
+   ],
+   "forbidden": [
+    "Accenture"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "gap_now_city_explicit_date",
+   "group": "gap_now",
+   "question": "Which city do I live in?",
+   "status": "CONSISTENT",
+   "answer": "Pune",
+   "expected": [
+    "Pune"
+   ],
+   "forbidden": [
+    "Chennai"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "gap_now_city_explicit_date",
+   "group": "gap_now",
+   "question": "Which city am I moving to?",
+   "status": "CONSISTENT",
+   "answer": "Chennai",
+   "expected": [
+    "Chennai"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "gap_now_manager_from_date",
+   "group": "gap_now",
+   "question": "Who is my manager?",
+   "status": "CONSISTENT",
+   "answer": "Kavya",
+   "expected": [
+    "Kavya"
+   ],
+   "forbidden": [
+    "Rohan"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "gap_passed_start",
+   "group": "gap_passed",
+   "question": "Where do I work?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Razorpay"
+   ],
+   "forbidden": [
+    "Capgemini"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "back_joined_last_week",
+   "group": "relative_back",
+   "question": "Where did I work in February 2024?",
+   "status": "CONSISTENT",
+   "answer": "HCL in Noida",
+   "expected": [
+    "Zomato"
+   ],
+   "forbidden": [
+    "HCL"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "back_joined_last_week",
+   "group": "relative_back",
+   "question": "Where did I work in January 2024?",
+   "status": "CONSISTENT",
+   "answer": "HCL in Noida",
+   "expected": [
+    "HCL"
+   ],
+   "forbidden": [
+    "Zomato"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "back_moved_last_month",
+   "group": "relative_back",
+   "question": "Where was I living in August 2023?",
+   "status": "CONSISTENT",
+   "answer": "Bengaluru",
+   "expected": [
+    "Bengaluru",
+    "Bangalore"
+   ],
+   "forbidden": [
+    "Mysuru"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "back_moved_last_month",
+   "group": "relative_back",
+   "question": "Where was I living in July 2023?",
+   "status": "CONSISTENT",
+   "answer": "Mysuru",
+   "expected": [
+    "Mysuru"
+   ],
+   "forbidden": [
+    "Bengaluru",
+    "Bangalore"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "back_car_yesterday",
+   "group": "relative_back",
+   "question": "What car did I have in June 2024?",
+   "status": "CONSISTENT",
+   "answer": "Hyundai Creta",
+   "expected": [
+    "Creta"
+   ],
+   "forbidden": [
+    "Honda"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "back_language_last_year",
+   "group": "relative_back",
+   "question": "Which language was I learning in 2023?",
+   "status": "CONSISTENT",
+   "answer": "Japanese",
+   "expected": [
+    "Japanese"
+   ],
+   "forbidden": [
+    "Spanish"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "back_language_last_year",
+   "group": "relative_back",
+   "question": "Which language was I learning in 2021?",
+   "status": "CONSISTENT",
+   "answer": "Spanish",
+   "expected": [
+    "Spanish"
+   ],
+   "forbidden": [
+    "Japanese"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "control_unrelated_last_month",
+   "group": "control",
+   "question": "Where did I live in April 2023?",
+   "status": "CONSISTENT",
+   "answer": "Indore",
+   "expected": [
+    "Indore"
+   ],
+   "forbidden": [
+    "Bhopal"
+   ],
+   "result": "correct"
+  }
+ ]
+}

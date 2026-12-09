@@ -480,6 +480,49 @@ def names_earlier_value(memory, others):
                                for o in others if o is not memory)
 
 
+# recall.as_of.corrections: a later message saying an earlier one was a mistake ("oops earlier i said Kestrel,
+# autocorrect, it's Kessel Insurance, always has been"). Developed on set 10's correction group (10 Dec 2026).
+_CORRECTION = re.compile(
+    r"\b(?:mis-?\s?spoke|typo|auto-?correct(?:ed)?|ignore\s+what\s+i\s+said|i\s+was\s+wrong|got\s+(?:it|that)\s+wrong|"
+    r"my\s+bad|wait\s+no|(?:sorry|oops)\W+i\s+meant|i\s+meant(?!\s+to\b)|meant\s+to\s+say|"
+    r"mix(?:ed|ing)\s+(?:it|them|their\s+names)\s+up|earlier\s+i\s+said|i\s+said\s+\S+\s+(?:earlier|before)|"
+    r"(?:it\s+was|it'?s|was)\s+\S+(?:\s+\S+)?\s+all\s+along)\b|^\W*correction\b|\bcorrection\s*[:,-]|"
+    r",\s*always\s+(?:has\s+been|was)\b", re.I)
+
+
+def says_correction(text):
+    return bool(_CORRECTION.search(str(text or "")))
+
+
+def _words(text, n=3):
+    return {w for w in re.findall(r"[a-z0-9]+", str(text or "").lower()) if len(w) >= n}
+
+
+def corrections(memories):
+    """{id(corrected memory): correction memory}: a correction fixes the latest earlier memory whose answer (the
+    mistaken value the reader read from it) the correction names ("earlier i said Kestrel" fixes "i work at Kestrel
+    Insurance")."""
+    if not (settings.get("recall.as_of", {}) or {}).get("corrections", False):
+        return {}
+    fixed = {}
+    for c in memories:
+        if not says_correction(c.get("content")):
+            continue
+        said, words = float(c.get("timestamp") or 0.0), _words(c.get("content"))
+        earlier = [o for o in memories if o is not c and float(o.get("timestamp") or 0.0) < said and o.get("answer")
+                   and _words(o.get("answer"), 4) & words and not says_correction(o.get("content"))]
+        if earlier:
+            fixed[id(max(earlier, key=lambda o: float(o.get("timestamp") or 0.0)))] = c
+    return fixed
+
+
+def repeats_mistake(correction, corrected):
+    """The reader's span of a correction is the mistaken value ("we live in Monterrey, not guadalajara" read as
+    "guadalajara"): every word of it is already in the corrected message."""
+    span = _words(correction.get("answer"))
+    return not span or span <= _words(corrected.get("content"))
+
+
 def cancelled_before_start(memory, others):
     """A plan voided before it began: "transfer to amsterdam approved! takes effect 1 september", then "amsterdam
     transfer got cancelled, staying in dublin" said in between."""

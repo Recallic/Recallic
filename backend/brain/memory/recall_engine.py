@@ -50,7 +50,7 @@ def _parts(user_id):
 
 
 _INTERNAL_KEYS = ("_query_slot", "_slot_id", "_slot_value", "features", "semantic_score", "bm25_score",
-                  "symbolic_match", "pool", "_answer_ok", "_counts")
+                  "symbolic_match", "pool", "_answer_ok", "_counts", "_corrects")
 
 
 # Speakers that are the person asking: an app stores its user's messages as {"speaker": "User"}, and that user asks
@@ -1140,15 +1140,35 @@ class RecallEngine:
         outdated = {m.get("update_of") for m in final if m.get("update_of") is not None
                     and (cutoff is None or effective_time(m) <= cutoff)}
         accepted = [(m, out) for m, out in accepted if m.get("id", out.get("id")) not in outdated]
-        if not accepted:
+        # recall.as_of.corrections (10 Dec 2026, eval/results/as_of/corrections): "oops earlier i said Kestrel,
+        # autocorrect, it's Kessel Insurance" -- the corrected message never answers, and the correction holds from
+        # when the corrected one began, not from the day it was said. A correction whose span is the mistaken value
+        # answers nothing.
+        from backend.brain.features.as_of import corrections as find_corrections, repeats_mistake
+        fixed = find_corrections(final)                                   # id(corrected) -> correction
+        fixed_by = {id(c): o for o in final for c in [fixed.get(id(o))] if c is not None}
+        for m in final:  # a later correction the truth engine kept, whose corrected memory did not come back
+            if m.get("_corrects") and id(m) not in fixed_by:
+                fixed_by[id(m)] = {"content": m["_corrects"]["content"], "timestamp": m["_corrects"]["from"]}
+        def eff(m):
+            o = fixed_by.get(id(m))
+            return min(effective_time(o), effective_time(m)) if o is not None else effective_time(m)
+        def usable(m):
+            return id(m) not in fixed and not (id(m) in fixed_by and repeats_mistake(m, fixed_by[id(m)]))
+        accepted = [(m, out) for m, out in accepted if usable(m)]
+        fix_pool = [(m, out) for m, out in zip(final, memories) if id(m) in fixed_by and m.get("answer") and usable(m)]
+        if not accepted and not (fix_pool and as_of and not as_of.get("previous")):
             return None
         if as_of and not as_of.get("previous"):
             # recall.as_of: "Where did I work in 2023?" -- the state at a time is the latest thing the user said up to
             # then. Answers stated later are not candidates (also for facts no pattern knows: cars, gyms, phones),
             # and among the user's own confident answers the latest before the time wins.
             if cutoff is not None:
-                accepted = [(m, out) for m, out in accepted if effective_time(m) <= cutoff
+                accepted = [(m, out) for m, out in accepted if eff(m) <= cutoff
                             and not someone_elses(m.get("content"), query)]
+                taken = {id(m) for m, _ in accepted}
+                accepted += [(m, out) for m, out in fix_pool if id(m) not in taken and eff(m) <= cutoff
+                             and not someone_elses(m.get("content"), query)]
                 # recall.as_of.dated_changes (10 Dec 2026, eval/results/as_of/reader_diagnosis): a later message that
                 # itself dates a change of the user's situation ("start date is next week", "joined Zomato last week")
                 # replaces the earlier value from that date even when the reader is unsure of its span, as a stated
@@ -1160,7 +1180,7 @@ class RecallEngine:
                     from backend.brain.features.facts import change_values
                     taken = {id(m) for m, _ in accepted}
                     changes = [(m, out) for m, out in zip(final, memories)
-                               if id(m) not in taken and m.get("answer") and effective_time(m) <= cutoff
+                               if id(m) not in taken and m.get("answer") and eff(m) <= cutoff and usable(m)
                                and m.get("id", out.get("id")) not in outdated
                                and not someone_elses(m.get("content"), query)
                                and (about_the_user(m.get("content")) or plans_a_change(m.get("content")))
@@ -1171,15 +1191,18 @@ class RecallEngine:
                 if not accepted and not changes:
                     return None
                 if not accepted:
-                    m, out = max(changes, key=lambda p: effective_time(p[0]))
+                    m, out = max(changes, key=lambda p: eff(p[0]))
                     return {"text": m["answer"], "memory_id": out.get("id"), "margin": m.get("answer_margin")}
                 floor = float((settings.get("recall.answer_conflicts", {}) or {}).get("override_min_margin", -0.5))
                 confident = max(accepted, key=lambda p: p[0].get("answer_margin", float("-inf")))
-                pool = [p for p in accepted if p is confident or
+                pool = [p for p in accepted if p is confident or id(p[0]) in fixed_by or
                         ((about_the_user(p[0].get("content")) or plans_a_change(p[0].get("content")))
                          and float(p[0].get("answer_margin") or -99) >= floor)] + changes
-                m, out = max(pool, key=lambda p: effective_time(p[0]))
+                # a correction replaces what it corrects: it wins a tie on start time
+                m, out = max(pool, key=lambda p: (eff(p[0]), id(p[0]) in fixed_by))
                 return {"text": m["answer"], "memory_id": out.get("id"), "margin": m.get("answer_margin")}
+        if not accepted:
+            return None
         if asks_about_now(query):
             # a value a later message says has ended ("resigned from infosys", "sold the honda") is not the user's
             # present: no answer rather than the outdated one

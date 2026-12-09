@@ -78,10 +78,27 @@ class TruthEngine:
                     earlier = current_since is not None and any(when(x) < current_since for x in values)
                     cutoff = current_since - 1e-6 if earlier else None
                 if cutoff is not None:
+                    # recall.as_of.corrections: a correction said later ("correction, my manager is Chen, not Lin")
+                    # may still apply to the asked time; the answer step dates it from what it corrects
+                    from backend import settings
+                    from backend.brain.features.as_of import says_correction
+                    keep = (lambda x: says_correction(x.get("content"))) \
+                        if (settings.get("recall.as_of", {}) or {}).get("corrections", False) else (lambda x: False)
                     for x in ordered:
-                        if when(x) > cutoff:
+                        if when(x) > cutoff and keep(x):
+                            # the earlier value it corrects ("Lin Yu-ting" in "correction, my manager is Chen Mei-hua,
+                            # not Lin Yu-ting"): the correction holds from when that value began
+                            words = _value_tokens(x.get("content", ""))
+                            prev = [y for y in ordered if y is not x and when(y) < when(x) and not keep(y)
+                                    and {t for t in _value_tokens(y.get("_slot_value", "")) if len(t) >= 3} & words]
+                            if prev:
+                                y = prev[-1]
+                                x["_corrects"] = {"from": when(y), "content": y.get("content", "")}
+                    kept = lambda x: when(x) <= cutoff or keep(x)  # unmatched: the answer step dates it from what it corrects
+                    for x in ordered:
+                        if not kept(x):
                             x["truth_status"] = "later"
-                    ordered = [x for x in ordered if when(x) <= cutoff]
+                    ordered = [x for x in ordered if kept(x)]
             for m in ordered:
                 if _NEGATED_FACT.search(str(m.get("content", ""))) or _NEGATED_VALUE.match(str(m.get("_slot_value", ""))):
                     # "X is not V" invalidates the value V only. If V is the current

@@ -212,3 +212,45 @@ def test_names_earlier_value(starts_on):
     change = mem("Left Stripe for Plaid, start date is next week", "2025-02-03")
     assert as_of.names_earlier_value(dict(change, answer="Left Stripe"), [old, change])
     assert not as_of.names_earlier_value(dict(change, answer="Plaid"), [old, change])
+
+
+# recall.as_of.corrections (10 Dec 2026, eval/results/as_of/corrections)
+@pytest.mark.parametrize("text", [
+    "oops earlier i said Kestrel, autocorrect 🤦 it's Kessel Insurance, always has been",
+    "wait i misspoke before, we live in Monterrey, not guadalajara",
+    "sorry i meant IIM Kozhikode, not indore",
+    "ignore what i said about the car, it's actually a Ford Fiesta",
+    "correction, my manager is Chen Mei-hua, not Lin Yu-ting",
+    "wait no, it was GTBank all along, Zenith is my wife's account",
+])
+def test_says_correction(text):
+    assert as_of.says_correction(text)
+
+
+@pytest.mark.parametrize("text", ["I meant to call you yesterday", "Left Stripe for Plaid, start date is next week",
+                                  "I knew it all along", "she always has been kind to me",
+                                  "we need a course correction on the roadmap"])
+def test_not_correction(text):
+    assert not as_of.says_correction(text)
+
+
+@pytest.fixture
+def corrections_on(monkeypatch):
+    cfg = dict(settings.get("recall.as_of", {}) or {}, future_starts=True, relative_starts=True, corrections=True)
+    real = settings.get
+    monkeypatch.setattr(settings, "get", lambda key, default=None: cfg if key == "recall.as_of" else real(key, default))
+
+
+def test_corrections_pair(corrections_on):
+    old = dict(mem("i bank with Zenith Bank, the app is ok", "2022-02-10"), answer="Zenith Bank")
+    chat = dict(mem("how long to soak beans for moi moi", "2022-02-25"), answer="how long")
+    fix = dict(mem("wait no, it was GTBank all along, Zenith is my wife's account. sorry", "2022-03-15"), answer="GTBank")
+    assert as_of.corrections([old, chat, fix]) == {id(old): fix}
+    assert not as_of.repeats_mistake(fix, old)
+    assert as_of.repeats_mistake(dict(fix, answer="Zenith"), old)
+
+
+def test_corrections_off_by_default(starts_on):
+    old = dict(mem("i bank with Zenith Bank", "2022-02-10"), answer="Zenith Bank")
+    fix = dict(mem("wait no, it was GTBank all along", "2022-03-15"), answer="GTBank")
+    assert as_of.corrections([old, fix]) == {}
