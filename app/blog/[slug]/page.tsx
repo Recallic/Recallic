@@ -49,13 +49,13 @@ const MD: Components = {
     img: ({ src, alt }) => <img src={typeof src === "string" ? src : undefined} alt={alt ?? ""} loading="lazy"
                                 className="my-8 w-full h-auto rounded-[20px] border border-line" />,
     pre: ({ children }) => (
-        <pre className="tone-navy my-6 rounded-[20px] bg-code border border-white/10 p-5 text-[13px] leading-relaxed whitespace-pre-wrap [overflow-wrap:anywhere]">
+        <pre className="tone-navy my-6 rounded-[20px] bg-code border border-white/10 p-5 text-[13px] leading-relaxed text-ink whitespace-pre-wrap [overflow-wrap:anywhere] [&_code]:bg-transparent [&_code]:p-0 [&_code]:rounded-none [&_code]:text-[1em]">
             {children}
         </pre>
     ),
     code: ({ className, children }) => className
         ? <code className={className}>{children}</code>                                  // inside a fenced block
-        : <code className="rounded bg-cloud px-1.5 py-0.5 text-[0.9em] [overflow-wrap:anywhere]">{children}</code>,
+        : <code className="rounded bg-card text-ink px-1.5 py-0.5 text-[0.9em] [overflow-wrap:anywhere]">{children}</code>,
     table: ({ children }) => (
         <div className="my-6 overflow-x-auto rounded-[20px] card-edge">
             <table className="w-full text-[14px]">{children}</table>

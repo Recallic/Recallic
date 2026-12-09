@@ -33,7 +33,7 @@ export default function BlogIndex() {
                     <ul className="space-y-4 max-w-[760px]">
                         {list.map((p) => (
                             <li key={p.slug}>
-                                <Link href={`/blog/${p.slug}`} className="block rounded-[20px] card-edge p-6 hover:bg-paper">
+                                <Link href={`/blog/${p.slug}`} className="block rounded-[20px] card-edge p-6 transition-colors hover:bg-card">
                                     <p className="type-caption text-ink-3">{formatDate(p.date)}{!p.devto && " · draft"}</p>
                                     <h2 className="mt-2 text-[20px] font-medium leading-snug text-ink">{p.title}</h2>
                                     <p className="mt-2 text-[15px] leading-relaxed text-ink-2">{p.description}</p>
