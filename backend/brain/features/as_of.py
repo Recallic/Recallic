@@ -25,20 +25,29 @@ _MONTHS = {m.lower(): i for i, m in enumerate(calendar.month_name) if m}
 _MONTHS.update({m.lower(): i for i, m in enumerate(calendar.month_abbr) if m})
 _MONTH = r"(?P<month>" + "|".join(sorted(_MONTHS, key=len, reverse=True)) + r")\.?"
 _YEAR = r"(?P<year>(?:19|20)\d{2})"
+_FULL_MONTH = "|".join(m.lower() for m in calendar.month_name if m)
 _PAST = re.compile(r"\b(?:was|were|did|had|used\s+to|back\s+then|previously|formerly)\b", re.I)
 
 _FORMS = [
     ("month_year", re.compile(rf"\b(?:in|during|by|around|back\s+in|as\s+of)\s+(?:early\s+|late\s+|mid-?\s*)?{_MONTH}\s*,?\s+{_YEAR}\b", re.I)),
     ("year", re.compile(rf"\b(?:in|during|by|around|back\s+in|as\s+of|throughout)\s+(?:early\s+|late\s+|mid-?\s*)?{_YEAR}\b", re.I)),
     ("last_year", re.compile(r"\b(?:last|previous)\s+year\b", re.I)),
-    ("years_ago", re.compile(r"\b(?P<n>\d+|a|one|two|three|four|five)\s+years?\s+ago\b", re.I)),
+    # "two months ago", "a few weeks back", "about 3 years ago" (9 Dec 2026: "Where did I live two months ago?" declined)
+    ("ago", re.compile(r"\b(?:about\s+|around\s+|roughly\s+|almost\s+|nearly\s+)?(?P<n>\d+|a|an|one|two|three|four|five|six|"
+                       r"seven|eight|nine|ten|eleven|twelve|a\s+couple\s+of|a\s+few)\s+(?P<unit>days?|weeks?|months?|years?)"
+                       r"\s+(?:ago|back)\b", re.I)),
+    ("last_period", re.compile(r"\b(?:last|previous)\s+(?P<per>week|month)\b", re.I)),
+    ("last_month_name", re.compile(rf"\blast\s+(?P<mname>{_FULL_MONTH})\b", re.I)),
+    ("month_only", re.compile(rf"\b(?:in|during|back\s+in)\s+(?:early\s+|late\s+|mid-?\s*)?(?P<mname>{_FULL_MONTH})\b"
+                              r"(?!\s*,?\s*(?:19|20)\d{2})", re.I)),
     ("previous", re.compile(r"\b(?:used\s+to|did\b[^?]*?\buse\s+to|previously|formerly|my\s+(?:previous|former|old|last|earlier)\s+\w+|"
                             r"the\s+(?:previous|former)\s+\w+|before\s+that|originally)\b", re.I)),
     ("before_date", re.compile(rf"\bbefore\s+{_MONTH}\s+(?P<day>\d{{1,2}})(?:st|nd|rd|th)?\s*,?\s+{_YEAR}\b", re.I)),
     ("before", re.compile(r"\bbefore\s+(?:I\s+(?:joined|moved\s+to|started\s+at|switched\s+to)\s+|joining\s+|moving\s+to\s+)?"
                           r"(?P<value>[A-Z][\w&.-]*(?:\s+[A-Z][\w&.-]*){0,3})")),
 ]
-_WORDS = {"a": 1, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5}
+_WORDS = {"a": 1, "an": 1, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8,
+          "nine": 9, "ten": 10, "eleven": 11, "twelve": 12, "a couple of": 2, "a few": 3}
 
 
 def _end_of_year(y):
@@ -75,9 +84,25 @@ def parse(query, now=None):
             at = _end_of_year(int(m.group("year")))
         elif kind == "last_year":
             at = _end_of_year(now_dt.year - 1)
+        elif kind == "last_period":
+            if m.group("per").lower() == "week":
+                at = (now_dt - timedelta(days=7)).timestamp()
+            else:
+                prev = now_dt.replace(day=1) - timedelta(days=1)
+                at = _end_of_month(prev.year, prev.month)
+        elif kind in ("last_month_name", "month_only"):
+            if kind == "month_only" and not _PAST.search(q):
+                continue  # "Where will I live in March?" is the future; only "did / was / were" questions look back
+            month = _MONTHS[m.group("mname").lower()]
+            if month == now_dt.month and kind == "month_only":
+                return None  # "in December", asked in December: that is now
+            year = now_dt.year - 1 if month >= now_dt.month else now_dt.year
+            at = _end_of_month(year, month)
         else:
-            n = int(m.group("n")) if m.group("n").isdigit() else _WORDS[m.group("n").lower()]
-            at = (now_dt - timedelta(days=365 * n)).timestamp()
+            n = re.sub(r"\s+", " ", m.group("n").lower())
+            n = int(n) if n.isdigit() else _WORDS[n]
+            days = {"d": 1, "w": 7, "m": 30.44, "y": 365.25}[m.group("unit")[0].lower()]
+            at = (now_dt - timedelta(days=days * n)).timestamp()
         if at >= now_dt.timestamp():
             return None  # "in 2026" asked in 2026: that is now, the newest value already answers it
         return {"at": at, "phrase": m.group(0)}

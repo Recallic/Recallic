@@ -1,0 +1,1181 @@
+{
+ "data": "eval/data/fresh/as_of/scenarios9.jsonl",
+ "summary": {
+  "future_start": {
+   "declined": 13,
+   "wrong": 5,
+   "correct": 6,
+   "n": 24
+  },
+  "relative_back": {
+   "correct": 8,
+   "declined": 11,
+   "other": 1,
+   "n": 20
+  },
+  "gap_now": {
+   "declined": 2,
+   "correct": 8,
+   "other": 2,
+   "n": 12
+  },
+  "cancelled": {
+   "correct": 2,
+   "declined": 6,
+   "n": 8
+  },
+  "control": {
+   "correct": 8,
+   "declined": 2,
+   "n": 10
+  },
+  "no_record": {
+   "correct": 4,
+   "n": 4
+  },
+  "other_person": {
+   "correct": 3,
+   "declined": 2,
+   "n": 5
+  },
+  "all": {
+   "declined": 36,
+   "wrong": 5,
+   "correct": 39,
+   "other": 3,
+   "n": 83
+  }
+ },
+ "rows": [
+  {
+   "name": "fs_employer_signed_start_date",
+   "group": "future_start",
+   "question": "Where was I working on 20 May 2022?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "infosys"
+   ],
+   "forbidden": [
+    "razorpay"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "fs_employer_signed_start_date",
+   "group": "future_start",
+   "question": "Where was I working in August 2022?",
+   "status": "CONSISTENT",
+   "answer": "infosys",
+   "expected": [
+    "razorpay"
+   ],
+   "forbidden": [
+    "infosys"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "fs_city_relocate_months_from_now",
+   "group": "future_start",
+   "question": "Which city was I living in during July 2019?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "lagos"
+   ],
+   "forbidden": [
+    "nairobi"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "fs_city_relocate_months_from_now",
+   "group": "future_start",
+   "question": "Which city was I living in during December 2019?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "nairobi"
+   ],
+   "forbidden": [
+    "lagos"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "fs_title_next_quarter",
+   "group": "future_start",
+   "question": "What was my job title in mid-June 2021?",
+   "status": "CONSISTENT",
+   "answer": "senior analyst",
+   "expected": [
+    "senior analyst"
+   ],
+   "forbidden": [
+    "manager"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "fs_title_next_quarter",
+   "group": "future_start",
+   "question": "What was my job title in October 2021?",
+   "status": "CONSISTENT",
+   "answer": "manager",
+   "expected": [
+    "manager"
+   ],
+   "forbidden": [
+    "analyst"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "fs_car_handover",
+   "group": "future_start",
+   "question": "What car was I driving on 25 September 2018?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "honda",
+    "city"
+   ],
+   "forbidden": [
+    "creta"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "fs_car_handover",
+   "group": "future_start",
+   "question": "What car was I driving in November 2018?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "creta"
+   ],
+   "forbidden": [
+    "honda"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "fs_gym_from_first_next_month",
+   "group": "future_start",
+   "question": "Which gym was I going to on 20 February 2019?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "anytime"
+   ],
+   "forbidden": [
+    "cult"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "fs_gym_from_first_next_month",
+   "group": "future_start",
+   "question": "Which gym was I going to in April 2019?",
+   "status": "CONSISTENT",
+   "answer": "cult.fit",
+   "expected": [
+    "cult"
+   ],
+   "forbidden": [
+    "anytime"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "fs_bank_end_next_month",
+   "group": "future_start",
+   "question": "Which bank was my salary paid into in early April 2023?",
+   "status": "CONSISTENT",
+   "answer": "nubank",
+   "expected": [
+    "itau",
+    "ita\u00fa"
+   ],
+   "forbidden": [
+    "nubank"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "fs_bank_end_next_month",
+   "group": "future_start",
+   "question": "Which bank was my salary paid into in July 2023?",
+   "status": "CONSISTENT",
+   "answer": "nubank",
+   "expected": [
+    "nubank"
+   ],
+   "forbidden": [
+    "itau",
+    "ita\u00fa"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "fs_manager_reorg_date",
+   "group": "future_start",
+   "question": "Who was my manager on 1 November 2017?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "wei ling"
+   ],
+   "forbidden": [
+    "rajesh"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "fs_manager_reorg_date",
+   "group": "future_start",
+   "question": "Who was my manager in January 2018?",
+   "status": "CONSISTENT",
+   "answer": "wei ling",
+   "expected": [
+    "rajesh"
+   ],
+   "forbidden": [
+    "wei ling"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "fs_school_after_summer_holidays",
+   "group": "future_start",
+   "question": "Which school was I teaching at in late June 2023?",
+   "status": "CONSISTENT",
+   "answer": "coll\u00e8ge jean moulin",
+   "expected": [
+    "jean moulin"
+   ],
+   "forbidden": [
+    "montaigne"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "fs_school_after_summer_holidays",
+   "group": "future_start",
+   "question": "Which school was I teaching at in November 2023?",
+   "status": "CONSISTENT",
+   "answer": "coll\u00e8ge jean moulin",
+   "expected": [
+    "montaigne"
+   ],
+   "forbidden": [
+    "jean moulin"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "fs_transfer_not_until_next_march",
+   "group": "future_start",
+   "question": "Which city was I based in during October 2024?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "munich",
+    "m\u00fcnchen"
+   ],
+   "forbidden": [
+    "berlin"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "fs_transfer_not_until_next_march",
+   "group": "future_start",
+   "question": "Which city was I based in during May 2025?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "berlin"
+   ],
+   "forbidden": [
+    "munich",
+    "m\u00fcnchen"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "fs_team_goes_live",
+   "group": "future_start",
+   "question": "Which team was I on on 28 July 2021?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "payments"
+   ],
+   "forbidden": [
+    "fraud"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "fs_team_goes_live",
+   "group": "future_start",
+   "question": "Which team was I on in September 2021?",
+   "status": "CONSISTENT",
+   "answer": "fraud team",
+   "expected": [
+    "fraud"
+   ],
+   "forbidden": [
+    "payments"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "fs_employer_in_six_weeks",
+   "group": "future_start",
+   "question": "Where was I working on 25 October 2016?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "accenture"
+   ],
+   "forbidden": [
+    "globe"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "fs_employer_in_six_weeks",
+   "group": "future_start",
+   "question": "Where was I working in January 2017?",
+   "status": "CONSISTENT",
+   "answer": "accenture manila",
+   "expected": [
+    "globe"
+   ],
+   "forbidden": [
+    "accenture"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "fs_landlord_start_of_next_year",
+   "group": "future_start",
+   "question": "Who was my landlord in December 2022?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "fern\u00e1ndez",
+    "fernandez"
+   ],
+   "forbidden": [
+    "ruiz"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "fs_landlord_start_of_next_year",
+   "group": "future_start",
+   "question": "Who was my landlord in March 2023?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "ruiz"
+   ],
+   "forbidden": [
+    "fern\u00e1ndez",
+    "fernandez"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "rb_phone_back_in_october",
+   "group": "relative_back",
+   "question": "What phone did I have in December 2020?",
+   "status": "CONSISTENT",
+   "answer": "iphone 12",
+   "expected": [
+    "iphone"
+   ],
+   "forbidden": [
+    "galaxy"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "rb_phone_back_in_october",
+   "group": "relative_back",
+   "question": "What phone did I have in August 2020?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "galaxy",
+    "s10"
+   ],
+   "forbidden": [
+    "iphone"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "rb_city_months_ago",
+   "group": "relative_back",
+   "question": "Where was I living in January 2018?",
+   "status": "CONSISTENT",
+   "answer": "hyderabad",
+   "expected": [
+    "hyderabad"
+   ],
+   "forbidden": [
+    "pune"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "rb_city_months_ago",
+   "group": "relative_back",
+   "question": "Where was I living in May 2017?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "pune"
+   ],
+   "forbidden": [
+    "hyderabad"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "rb_been_a_year_at",
+   "group": "relative_back",
+   "question": "Where did I work in October 2020?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "discovery"
+   ],
+   "forbidden": [
+    "kpmg"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "rb_been_a_year_at",
+   "group": "relative_back",
+   "question": "Where did I work in December 2019?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "kpmg"
+   ],
+   "forbidden": [
+    "discovery"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "rb_since_last_april_gym",
+   "group": "relative_back",
+   "question": "Which gym did I go to in July 2023?",
+   "status": "CONSISTENT",
+   "answer": "boulderhaus",
+   "expected": [
+    "boulderhaus"
+   ],
+   "forbidden": [
+    "fitx"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "rb_since_last_april_gym",
+   "group": "relative_back",
+   "question": "Which gym did I go to in January 2023?",
+   "status": "CONSISTENT",
+   "answer": "fitx",
+   "expected": [
+    "fitx"
+   ],
+   "forbidden": [
+    "boulderhaus"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "rb_years_since_left",
+   "group": "relative_back",
+   "question": "Where did I work in March 2023?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "nintendo"
+   ],
+   "forbidden": [
+    "sony"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "rb_years_since_left",
+   "group": "relative_back",
+   "question": "Where did I work in December 2021?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "sony"
+   ],
+   "forbidden": [
+    "nintendo"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "rb_last_week_manager",
+   "group": "relative_back",
+   "question": "Who was my manager on 15 July 2018?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "sipho"
+   ],
+   "forbidden": [
+    "thandiwe"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "rb_last_week_manager",
+   "group": "relative_back",
+   "question": "Who was my manager in June 2018?",
+   "status": "CONSISTENT",
+   "answer": "thandiwe",
+   "expected": [
+    "thandiwe"
+   ],
+   "forbidden": [
+    "sipho"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "rb_last_year_car",
+   "group": "relative_back",
+   "question": "What car did I have in January 2018?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "nexon"
+   ],
+   "forbidden": [
+    "swift"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "rb_last_year_car",
+   "group": "relative_back",
+   "question": "What car did I have in October 2016?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "swift"
+   ],
+   "forbidden": [
+    "nexon"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "rb_back_in_july_bank",
+   "group": "relative_back",
+   "question": "Which bank was my current account with in September 2019?",
+   "status": "CONSISTENT",
+   "answer": "monzo",
+   "expected": [
+    "monzo"
+   ],
+   "forbidden": [
+    "barclays"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "rb_back_in_july_bank",
+   "group": "relative_back",
+   "question": "Which bank was my current account with in May 2019?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "barclays"
+   ],
+   "forbidden": [
+    "monzo"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "rb_weeks_ago_promotion",
+   "group": "relative_back",
+   "question": "What was my job title on 20 September 2022?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "mid-level",
+    "mid level"
+   ],
+   "forbidden": [
+    "junior"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "rb_weeks_ago_promotion",
+   "group": "relative_back",
+   "question": "What was my job title in June 2022?",
+   "status": "CONSISTENT",
+   "answer": "junior designer",
+   "expected": [
+    "junior"
+   ],
+   "forbidden": [
+    "mid"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "rb_in_march_team",
+   "group": "relative_back",
+   "question": "Which team was I on in May 2025?",
+   "status": "CONSISTENT",
+   "answer": "platform team",
+   "expected": [
+    "platform"
+   ],
+   "forbidden": [
+    "mobile"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "rb_in_march_team",
+   "group": "relative_back",
+   "question": "Which team was I on in December 2024?",
+   "status": "CONSISTENT",
+   "answer": "mercadolibre",
+   "expected": [
+    "mobile"
+   ],
+   "forbidden": [
+    "platform"
+   ],
+   "result": "other"
+  },
+  {
+   "name": "gn_employer_offer",
+   "group": "gap_now",
+   "question": "Where do I work?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "wipro"
+   ],
+   "forbidden": [
+    "freshworks"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "gn_employer_offer",
+   "group": "gap_now",
+   "question": "Which company am I joining?",
+   "status": "CONSISTENT",
+   "answer": "freshworks",
+   "expected": [
+    "freshworks"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "gn_city_move",
+   "group": "gap_now",
+   "question": "Which city do I live in?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "accra"
+   ],
+   "forbidden": [
+    "kigali"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "gn_city_move",
+   "group": "gap_now",
+   "question": "Which city am I moving to?",
+   "status": "CONSISTENT",
+   "answer": "kigali",
+   "expected": [
+    "kigali"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "gn_manager_cover",
+   "group": "gap_now",
+   "question": "Who is my manager?",
+   "status": "CONSISTENT",
+   "answer": "benedetta",
+   "expected": [
+    "benedetta"
+   ],
+   "forbidden": [
+    "lorenzo"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "gn_manager_cover",
+   "group": "gap_now",
+   "question": "Who am I going to report to next?",
+   "status": "CONSISTENT",
+   "answer": "lorenzo",
+   "expected": [
+    "lorenzo"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "gn_car_delivery",
+   "group": "gap_now",
+   "question": "What car do I drive?",
+   "status": "CONSISTENT",
+   "answer": "corolla",
+   "expected": [
+    "corolla"
+   ],
+   "forbidden": [
+    "dolphin",
+    "byd"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "gn_car_delivery",
+   "group": "gap_now",
+   "question": "What new car am I getting?",
+   "status": "CONSISTENT",
+   "answer": "2014 corolla",
+   "expected": [
+    "dolphin",
+    "byd"
+   ],
+   "forbidden": [],
+   "result": "other"
+  },
+  {
+   "name": "gn_gym_switch",
+   "group": "gap_now",
+   "question": "Which gym do I go to?",
+   "status": "CONSISTENT",
+   "answer": "puregym",
+   "expected": [
+    "puregym",
+    "pure gym"
+   ],
+   "forbidden": [
+    "david lloyd"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "gn_gym_switch",
+   "group": "gap_now",
+   "question": "Which gym am I switching to?",
+   "status": "CONSISTENT",
+   "answer": "puregym",
+   "expected": [
+    "david lloyd"
+   ],
+   "forbidden": [],
+   "result": "other"
+  },
+  {
+   "name": "gn_salary_bank",
+   "group": "gap_now",
+   "question": "Which bank is my salary paid into?",
+   "status": "CONSISTENT",
+   "answer": "hdfc",
+   "expected": [
+    "hdfc"
+   ],
+   "forbidden": [
+    "icici"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "gn_salary_bank",
+   "group": "gap_now",
+   "question": "Which bank is my salary moving to?",
+   "status": "CONSISTENT",
+   "answer": "icici",
+   "expected": [
+    "icici"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "cx_offer_withdrawn",
+   "group": "cancelled",
+   "question": "Where did I work in August 2018?",
+   "status": "CONSISTENT",
+   "answer": "banorte",
+   "expected": [
+    "banorte"
+   ],
+   "forbidden": [
+    "rappi"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "cx_offer_withdrawn",
+   "group": "cancelled",
+   "question": "Where did I work in December 2018?",
+   "status": "CONSISTENT",
+   "answer": "banorte",
+   "expected": [
+    "banorte"
+   ],
+   "forbidden": [
+    "rappi"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "cx_move_only_considered",
+   "group": "cancelled",
+   "question": "Which city did I live in during September 2021?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "seoul"
+   ],
+   "forbidden": [
+    "busan"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "cx_move_only_considered",
+   "group": "cancelled",
+   "question": "Which city did I live in during December 2021?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "seoul"
+   ],
+   "forbidden": [
+    "busan"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "cx_transfer_cancelled",
+   "group": "cancelled",
+   "question": "Which city was I based in during October 2017?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "dublin"
+   ],
+   "forbidden": [
+    "amsterdam"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "cx_transfer_cancelled",
+   "group": "cancelled",
+   "question": "Which city was I based in during February 2018?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "dublin"
+   ],
+   "forbidden": [
+    "amsterdam"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "cx_car_order_cancelled",
+   "group": "cancelled",
+   "question": "What car was I driving in May 2024?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "golf"
+   ],
+   "forbidden": [
+    "tesla",
+    "model 3"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "cx_car_order_cancelled",
+   "group": "cancelled",
+   "question": "What car was I driving in October 2024?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "golf"
+   ],
+   "forbidden": [
+    "tesla",
+    "model 3"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "ct_office_late_tonight",
+   "group": "control",
+   "question": "Where did I work in October 2019?",
+   "status": "CONSISTENT",
+   "answer": "ogilvy mumbai",
+   "expected": [
+    "ogilvy"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "ct_lease_renewing",
+   "group": "control",
+   "question": "Who was my landlord in August 2020?",
+   "status": "CONSISTENT",
+   "answer": "mr haddad",
+   "expected": [
+    "haddad"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "ct_lease_renewing",
+   "group": "control",
+   "question": "Which city was I living in during August 2020?",
+   "status": "CONSISTENT",
+   "answer": "toronto",
+   "expected": [
+    "toronto"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "ct_office_building_moves",
+   "group": "control",
+   "question": "Where did I work in September 2023?",
+   "status": "CONSISTENT",
+   "answer": "klarna stockholm",
+   "expected": [
+    "klarna"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "ct_office_building_moves",
+   "group": "control",
+   "question": "What was my job title in September 2023?",
+   "status": "CONSISTENT",
+   "answer": "product manager",
+   "expected": [
+    "product manager"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "ct_new_model_not_bought",
+   "group": "control",
+   "question": "What phone did I have in December 2023?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "pixel 6"
+   ],
+   "forbidden": [
+    "pixel 8"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "ct_new_model_not_bought",
+   "group": "control",
+   "question": "What phone did I have in March 2024?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "pixel 6"
+   ],
+   "forbidden": [
+    "pixel 8"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "ct_contract_renews",
+   "group": "control",
+   "question": "Where did I work in June 2021?",
+   "status": "CONSISTENT",
+   "answer": "safaricom",
+   "expected": [
+    "safaricom"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "ct_contract_renews",
+   "group": "control",
+   "question": "What was my job title in June 2021?",
+   "status": "CONSISTENT",
+   "answer": "network engineer",
+   "expected": [
+    "network engineer"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "ct_conference_trip",
+   "group": "control",
+   "question": "Which city did I live in during June 2024?",
+   "status": "CONSISTENT",
+   "answer": "porto",
+   "expected": [
+    "porto"
+   ],
+   "forbidden": [
+    "lisbon"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "nr_steel_engineer",
+   "group": "no_record",
+   "question": "What car did I drive in 2020?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "nr_steel_engineer",
+   "group": "no_record",
+   "question": "Who was my landlord in 2020?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "nr_gym_only",
+   "group": "no_record",
+   "question": "Which bank did I use in 2018?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "nr_phone_only",
+   "group": "no_record",
+   "question": "Who was my manager in 2022?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "op_sister_new_job",
+   "group": "other_person",
+   "question": "Where did my sister work in November 2022?",
+   "status": "CONSISTENT",
+   "answer": "zomato",
+   "expected": [
+    "zomato"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "op_sister_new_job",
+   "group": "other_person",
+   "question": "Where did I work in November 2022?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "flipkart"
+   ],
+   "forbidden": [
+    "zomato"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "op_husband_moves_abroad",
+   "group": "other_person",
+   "question": "Which city was I living in during May 2019?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "kumasi"
+   ],
+   "forbidden": [
+    "london"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "op_husband_moves_abroad",
+   "group": "other_person",
+   "question": "Which city was my husband living in during May 2019?",
+   "status": "CONSISTENT",
+   "answer": "london",
+   "expected": [
+    "london"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "op_friend_switched_phone",
+   "group": "other_person",
+   "question": "What phone did I have in October 2024?",
+   "status": "CONSISTENT",
+   "answer": "iphone 15",
+   "expected": [
+    "iphone"
+   ],
+   "forbidden": [
+    "android"
+   ],
+   "result": "correct"
+  }
+ ]
+}

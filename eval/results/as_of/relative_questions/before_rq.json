@@ -1,0 +1,132 @@
+{
+ "data": "eval/data/dev/as_of/scenarios_relative_q.jsonl",
+ "summary": {
+  "relative_question": {
+   "declined": 4,
+   "wrong": 1,
+   "correct": 2,
+   "other": 1,
+   "n": 8
+  },
+  "all": {
+   "declined": 4,
+   "wrong": 1,
+   "correct": 2,
+   "other": 1,
+   "n": 8
+  }
+ },
+ "rows": [
+  {
+   "name": "rq_city_months_ago",
+   "group": "relative_question",
+   "question": "Where did I live two months ago?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Pune"
+   ],
+   "forbidden": [
+    "Chennai"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "rq_city_months_ago",
+   "group": "relative_question",
+   "question": "Where do I live?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Chennai"
+   ],
+   "forbidden": [
+    "Pune"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "rq_job_last_month",
+   "group": "relative_question",
+   "question": "Where was I working last month?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Infosys"
+   ],
+   "forbidden": [
+    "Razorpay"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "rq_job_last_month",
+   "group": "relative_question",
+   "question": "Where was I working a few weeks back?",
+   "status": "CONSISTENT",
+   "answer": "Razorpay",
+   "expected": [
+    "Infosys"
+   ],
+   "forbidden": [
+    "Razorpay"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "rq_phone_year_ago",
+   "group": "relative_question",
+   "question": "What phone did I have a year ago?",
+   "status": "CONSISTENT",
+   "answer": "Galaxy S21",
+   "expected": [
+    "Galaxy",
+    "S21"
+   ],
+   "forbidden": [
+    "Pixel"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "rq_phone_year_ago",
+   "group": "relative_question",
+   "question": "What phone did I have three months ago?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Pixel"
+   ],
+   "forbidden": [
+    "Galaxy"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "rq_future_month",
+   "group": "relative_question",
+   "question": "Where do I live?",
+   "status": "CONSISTENT",
+   "answer": "Kochi",
+   "expected": [
+    "Kochi"
+   ],
+   "forbidden": [
+    "Dublin"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "rq_future_month",
+   "group": "relative_question",
+   "question": "Where am I moving to?",
+   "status": "CONSISTENT",
+   "answer": "Kochi",
+   "expected": [
+    "Dublin"
+   ],
+   "forbidden": [],
+   "result": "other"
+  }
+ ]
+}

@@ -107,3 +107,27 @@ def test_relative_starts_more(starts_on, text, day, expected):
 ])
 def test_not_backdated(starts_on, text, day):
     assert start(text, day) >= day
+
+
+# questions that name a relative time (9 Dec 2026: "Where did I live two months ago?" was declined)
+NOW = said("2026-12-09")
+
+
+@pytest.mark.parametrize("q, at", [
+    ("Where did I live two months ago?", "2026-10-09"),
+    ("Who was my manager last month?", "2026-11-30"),
+    ("What car did I drive a few weeks back?", "2026-11-18"),
+    ("Where did I live last March?", "2026-03-31"),
+    ("Where did I work in March?", "2026-03-31"),
+    ("Where did I work 2 years ago?", "2024-12-09"),
+])
+def test_relative_questions(q, at):
+    p = as_of.parse(q, NOW)
+    assert datetime.fromtimestamp(p["at"], tz=settings.tz()).strftime("%Y-%m-%d") == at
+    assert as_of.without_time(q, p).count(" ") <= 4
+
+
+@pytest.mark.parametrize("q", ["Where will I live in March?", "Where do I work in December?", "What did Mel do two months ago?",
+                               "Where do I work?"])
+def test_not_relative_questions(q):
+    assert as_of.parse(q, NOW) is None
