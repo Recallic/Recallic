@@ -148,24 +148,48 @@ def _duration_start(text, said):
 #           begins on that date, so until then the earlier value still holds. "Was supposed to join Swiggy next month
 #           but they withdrew the offer" is no start at all (cancelled).
 # A start applies to the whole memory: "I live in Pune, moving to Chennai next month" counts from next month.
+_WEEKDAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
 _PAST_CHANGE = (r"(?:joined|started|moved|relocated|shifted|switched|began|got|bought|picked\s+up|signed\s+up|enrolled|"
-                r"transferred|became|married|ported|took\s+up|adopted)")
+                r"transferred|became|married|ported|took\s+up|adopted|"
+                # set 9 development: "left Montevideo", "got promoted ... back in june", "upgraded to"
+                r"left|quit|promoted|graduated|retired|upgraded|changed|traded)")
+_BACK_NUM = r"(?P<n>\d+|a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|a\s+couple\s+of|a\s+few)"
 _BACK = re.compile(rf"\b{_PAST_CHANGE}\b[^.!?;\n]{{0,60}}?\b(?P<rel>the\s+day\s+before\s+yesterday|yesterday|last\s+night|"
-                   rf"last\s+week|last\s+month|last\s+year|(?P<days>\d+|a|an|one|two|three|four|five|six|seven|ten)\s+days?\s+ago)\b",
+                   rf"last\s+week|last\s+month|last\s+year|last\s+(?P<lwd>{'|'.join(_WEEKDAYS)})|"
+                   rf"(?:about\s+|around\s+|almost\s+|nearly\s+|over\s+|roughly\s+|just\s+over\s+)?{_BACK_NUM}\s+"
+                   rf"(?P<unit>days?|weeks?|months?|years?)\s+ago|"
+                   rf"(?P<mword>back\s+in|in|last)\s+{_MONTH}(?:\s*,?\s*{_YEAR})?|(?:back\s+)?in\s+(?P<yr>(?:19|20)\d{{2}}))\b",
                    re.I)
+# "it's been 6 months at Ondrava already", "almost two years since I left Montevideo for Buenos Aires"
+_BEEN_FOR = re.compile(rf"\bbeen\s+(?:almost\s+|about\s+|nearly\s+|over\s+|just\s+over\s+|roughly\s+)?{_BACK_NUM}\s+"
+                       rf"(?P<unit>weeks?|months?|years?)\s+(?:now\s+)?(?:at|with|in|since)\b|"
+                       rf"\b(?:almost\s+|about\s+|nearly\s+|over\s+|just\s+over\s+)?{_BACK_NUM.replace('?P<n>', '?P<n_b>')}\s+(?P<unit_b>weeks?|months?|years?)"
+                       rf"\s+since\s+(?:i|we)\s+{_PAST_CHANGE}\b", re.I)
+_BACK_WORDS = dict(_NUM_WORDS, **{"eleven": 11, "a couple of": 2, "a few": 3})
+_SINCE_LAST = re.compile(rf"\bsince\s+last\s+{_MONTH}\b", re.I)   # "since last March my manager has been ..."
 _SENTENCES = re.compile(r"[^.!?\n]+")
-_CANCELLED = re.compile(r"\b(?:supposed\s+to|was\s+going\s+to|were\s+going\s+to|planned\s+to|cancel+(?:ed|led|s)?|"
+_CANCELLED = re.compile(r"\b(?:supposed\s+to|was\s+going\s+to|were\s+going\s+to|was\s+gonna|were\s+gonna|planned\s+to|cancel+(?:ed|led|s)?|"
                         r"withdr[ae]wn?|fell\s+through|called\s+off|postpon\w*|didn'?t|did\s+not|won'?t|not\s+going|"
                         r"backed\s+out|turned\s+down|declined|might|maybe|thinking\s+(?:of|about)|considering)\b", re.I)
 _FUTURE_CUE = re.compile(r"(?:\b(?:will|shall|going\s+to|gonna|joining|moving|shifting|relocating|switching|starting|"
-                         r"porting|transferring|reporting|begins?|starts?|start|delivery|due|scheduled|from|effective)\b|'ll\b)",
+                         r"porting|transferring|reporting|begins?|starts?|start|delivery|due|scheduled|from|effective|"
+                         # set 9 development (set 8 misses): "membership kicks in on the 1st of April", "start date is
+                         # May 2nd", "first day is the 3rd", "takes effect", "goes live", "not until next September"
+                         r"kicks?\s+in|kicking\s+in|start\s+date|first\s+day|takes?\s+effect|taking\s+effect|"
+                         r"goes?\s+live|going\s+live|handover|not\s+until)\b|'ll\b)",
                          re.I)
 _PERFECT = re.compile(r"\b(?:been|have|has|had|'ve)\b", re.I)
-_WEEKDAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
 _FWD_NUM = r"(?P<n>\d+|a|an|one|two|three|four|five|six|seven|eight|nine|ten|twelve|a\s+couple\s+of)"
+_ROUGHLY = r"(?:(?:about|around|roughly|approximately|approx\.?|maybe|like|just\s+over|just\s+under|under|over|another)\s+)?"
 _FUTURE_REL = re.compile(rf"\b(?:(?P<dat>the\s+day\s+after\s+tomorrow)|(?P<tom>tomorrow)|"
                          rf"(?:next|this\s+coming|from|on)\s+(?P<wd>{'|'.join(_WEEKDAYS)})|"
-                         rf"next\s+(?P<per>week|month|year)|in\s+{_FWD_NUM}\s+(?P<unit>days?|weeks?|months?|years?))\b", re.I)
+                         rf"next\s+(?P<per>week|month|year)|in\s+{_ROUGHLY}{_FWD_NUM}\s+(?P<unit>days?|weeks?|months?|years?)|"
+                         rf"{_ROUGHLY}(?P<n2>\d+|a|an|one|two|three|four|five|six|seven|eight|nine|ten|twelve|a\s+couple\s+of)"
+                         rf"\s+(?P<unit2>days?|weeks?|months?|years?)\s+from\s+(?:now|today))\b", re.I)
+# "end of next month", "the start of next quarter", "from the first day of next quarter", "by the end of this year"
+_EDGE = re.compile(r"\b(?:(?P<edge>end|start|beginning|first\s+day|1st)\s+of\s+)?(?:the\s+)?"
+                   r"(?:(?P<which>next|this|coming)\s+)?(?P<per>month|quarter|year)\b", re.I)
+_NEXT_MONTH = re.compile(rf"\b(?:next|this\s+coming)\s+{_MONTH}\b", re.I)
 _DAY_MONTH = re.compile(rf"\b(?P<day>\d{{1,2}})(?:st|nd|rd|th)?\s+(?:of\s+)?{_MONTH}(?:\s*,?\s*{_YEAR})?\b", re.I)
 _MONTH_DAY = re.compile(rf"\b{_MONTH}\s+(?P<day>\d{{1,2}})(?:st|nd|rd|th)?\b(?:\s*,?\s*{_YEAR})?", re.I)
 _MONTH_ONLY = re.compile(rf"\b(?:in|from|starting(?:\s+in)?|by|this|come)\s+(?:early\s+)?{_MONTH}(?:\s*,?\s*{_YEAR})?\b", re.I)
@@ -187,11 +211,46 @@ def _month_start(year, month, shift=0):
 
 def relative_start(text, said):
     """When a fact a past-tense change verb dates relative to the message began ("joined Zomato last week"), or None."""
-    m = _BACK.search(str(text or ""))
-    if not m:
-        return None
+    text = str(text or "")
     d = _local(said)
+    m = next((x for x in _BACK.finditer(text) if not _FUTURE_CUE.search(x.group(0))), None)
+    if not m:
+        s = _SINCE_LAST.search(text)
+        if s:
+            month = _MONTHS[s.group("month").lower().rstrip(".")]
+            year = d.year - 1 if month >= d.month else d.year
+            return min(said, datetime(year, month, 1, tzinfo=settings.tz()).timestamp())
+        b = _BEEN_FOR.search(text)
+        if not b:
+            return None
+        n = re.sub(r"\s+", " ", (b.group("n") or b.group("n_b")).lower())
+        count = int(n) if n.isdigit() else _BACK_WORDS[n]
+        unit = (b.group("unit") or b.group("unit_b"))[0].lower()
+        return min(said, said - count * _UNIT_SECONDS[unit])
     rel = re.sub(r"\s+", " ", m.group("rel").lower())
+    if m.group("lwd"):
+        back = (d.weekday() - _WEEKDAYS.index(m.group("lwd").lower())) % 7 or 7
+        return min(said, _midnight(d - timedelta(days=back)).timestamp())
+    if m.group("unit"):
+        n = re.sub(r"\s+", " ", m.group("n").lower())
+        count = int(n) if n.isdigit() else _BACK_WORDS[n]
+        unit = m.group("unit")[0].lower()
+        if unit == "d":
+            return min(said, _midnight(d - timedelta(days=count)).timestamp())
+        if unit == "m":
+            return min(said, _month_start(d.year, d.month, -count).replace(day=min(d.day, 28)).timestamp())
+        return min(said, said - count * _UNIT_SECONDS[unit])
+    if m.group("month"):
+        month = _MONTHS[m.group("month").lower().rstrip(".")]
+        if m.group("year"):
+            year = int(m.group("year"))
+        elif month > d.month or (month == d.month and m.group("mword").lower() == "last"):
+            year = d.year - 1   # "back in December", said in March: last December
+        else:
+            year = d.year
+        return min(said, datetime(year, month, 1, tzinfo=settings.tz()).timestamp())
+    if m.group("yr"):
+        return min(said, datetime(int(m.group("yr")), 1, 1, tzinfo=settings.tz()).timestamp())
     if rel == "the day before yesterday":
         start = _midnight(d - timedelta(days=2))
     elif rel in ("yesterday", "last night"):
@@ -203,14 +262,44 @@ def relative_start(text, said):
     elif rel == "last year":
         start = datetime(d.year - 1, 1, 1, tzinfo=settings.tz())
     else:
-        n = m.group("days").lower()
-        start = _midnight(d - timedelta(days=int(n) if n.isdigit() else _NUM_WORDS[n]))
+        return None
     return min(said, start.timestamp())
+
+
+def _period_edge(m, d):
+    """The day an _EDGE match names ("end of next month" -> its last day), or None for a bare "month"/"the year"."""
+    edge, which = (m.group("edge") or "").lower(), (m.group("which") or "").lower()
+    if not edge and which not in ("next", "coming"):
+        return None
+    per, ahead = m.group("per").lower(), 1 if which in ("next", "coming") else 0
+    if per == "month":
+        first = _month_start(d.year, d.month, ahead)
+        span = 1
+    elif per == "quarter":
+        first = _month_start(d.year, 3 * ((d.month - 1) // 3) + 1, 3 * ahead)
+        span = 3
+    else:
+        first = datetime(d.year + ahead, 1, 1, tzinfo=settings.tz())
+        span = 12
+    if edge == "end":
+        return _month_start(first.year, first.month, span) - timedelta(days=1)
+    return first
 
 
 def _future_date(sentence, d):
     """The first date after `d` that a future phrase in the sentence names, or None."""
+    for m in _EDGE.finditer(sentence):
+        when = _period_edge(m, d)
+        if when is not None:
+            return when if when.date() > d.date() else None
     m = _FUTURE_REL.search(sentence)
+    if m and m.group("n2"):
+        n = re.sub(r"\s+", " ", m.group("n2").lower())
+        count = int(n) if n.isdigit() else _FWD_WORDS[n]
+        unit = m.group("unit2")[0].lower()
+        if unit == "m":
+            return _month_start(d.year, d.month, count).replace(day=min(d.day, 28))
+        return _midnight(d + timedelta(days={"d": 1, "w": 7, "y": 365}[unit] * count))
     if m:
         if m.group("dat"):
             return _midnight(d + timedelta(days=2))
@@ -233,6 +322,10 @@ def _future_date(sentence, d):
             return _month_start(d.year, d.month, count).replace(day=min(d.day, 28))
         days = {"d": 1, "w": 7, "y": 365}[unit] * count
         return _midnight(d + timedelta(days=days))
+    m = _NEXT_MONTH.search(sentence)
+    if m:  # "not until next September": the next one after this month (said in September: a year on)
+        month = _MONTHS[m.group("month").lower().rstrip(".")]
+        return datetime(d.year + (month <= d.month), month, 1, tzinfo=settings.tz())
     for rx in (_DAY_MONTH, _MONTH_DAY):
         m = rx.search(sentence)
         if m:

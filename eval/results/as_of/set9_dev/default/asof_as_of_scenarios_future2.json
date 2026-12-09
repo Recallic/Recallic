@@ -1,0 +1,383 @@
+{
+ "data": "eval/data/dev/as_of/scenarios_future2.jsonl",
+ "summary": {
+  "future_start": {
+   "correct": 8,
+   "wrong": 2,
+   "other": 2,
+   "n": 12
+  },
+  "relative_back": {
+   "wrong": 3,
+   "correct": 3,
+   "other": 2,
+   "n": 8
+  },
+  "control": {
+   "correct": 3,
+   "declined": 3,
+   "n": 6
+  },
+  "all": {
+   "correct": 14,
+   "wrong": 5,
+   "other": 4,
+   "declined": 3,
+   "n": 26
+  }
+ },
+ "rows": [
+  {
+   "name": "f2_kicks_in_bank",
+   "group": "future_start",
+   "question": "Which bank was my salary going into in May 2022?",
+   "status": "CONSISTENT",
+   "answer": "HDFC",
+   "expected": [
+    "HDFC"
+   ],
+   "forbidden": [
+    "Kotak"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "f2_kicks_in_bank",
+   "group": "future_start",
+   "question": "Which bank was my salary going into in September 2022?",
+   "status": "CONSISTENT",
+   "answer": "Kotak",
+   "expected": [
+    "Kotak"
+   ],
+   "forbidden": [
+    "HDFC"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "f2_months_from_now_city",
+   "group": "future_start",
+   "question": "Where did I live in June 2020?",
+   "status": "CONSISTENT",
+   "answer": "Kochi",
+   "expected": [
+    "Kochi"
+   ],
+   "forbidden": [
+    "Dublin"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "f2_months_from_now_city",
+   "group": "future_start",
+   "question": "Where did I live in December 2020?",
+   "status": "CONSISTENT",
+   "answer": "Kochi",
+   "expected": [
+    "Dublin"
+   ],
+   "forbidden": [
+    "Kochi"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "f2_next_quarter_title",
+   "group": "future_start",
+   "question": "What was my role in September 2023?",
+   "status": "CONSISTENT",
+   "answer": "team lead",
+   "expected": [
+    "team lead"
+   ],
+   "forbidden": [
+    "Engineering Manager"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "f2_next_quarter_title",
+   "group": "future_start",
+   "question": "What was my role in November 2023?",
+   "status": "CONSISTENT",
+   "answer": "Engineering Manager",
+   "expected": [
+    "Engineering Manager"
+   ],
+   "forbidden": [
+    "team lead"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "f2_not_until_next_month_name",
+   "group": "future_start",
+   "question": "Which team was I with in October 2019?",
+   "status": "CONSISTENT",
+   "answer": "Lagos team at Paystack-ish startup Ferrowave",
+   "expected": [
+    "Lagos"
+   ],
+   "forbidden": [
+    "Nairobi"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "f2_not_until_next_month_name",
+   "group": "future_start",
+   "question": "Which team was I with in May 2020?",
+   "status": "CONSISTENT",
+   "answer": "Lagos team at Paystack-ish startup Ferrowave",
+   "expected": [
+    "Nairobi"
+   ],
+   "forbidden": [
+    "Lagos"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "f2_in_about_weeks_gym",
+   "group": "future_start",
+   "question": "Where did I train in August 2021?",
+   "status": "CONSISTENT",
+   "answer": "Gold's in Andheri",
+   "expected": [
+    "Gold"
+   ],
+   "forbidden": [
+    "Cult"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "f2_in_about_weeks_gym",
+   "group": "future_start",
+   "question": "Where did I train in November 2021?",
+   "status": "CONSISTENT",
+   "answer": "Gold's in Andheri",
+   "expected": [
+    "Cult"
+   ],
+   "forbidden": [],
+   "result": "other"
+  },
+  {
+   "name": "f2_back_in_month_phone",
+   "group": "relative_back",
+   "question": "What phone did I use in March 2023?",
+   "status": "CONSISTENT",
+   "answer": "Redmi Note 9",
+   "expected": [
+    "OnePlus"
+   ],
+   "forbidden": [
+    "Redmi"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "f2_back_in_month_phone",
+   "group": "relative_back",
+   "question": "What phone did I use in December 2022?",
+   "status": "CONSISTENT",
+   "answer": "Redmi Note 9",
+   "expected": [
+    "Redmi"
+   ],
+   "forbidden": [
+    "OnePlus"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "f2_months_ago_job",
+   "group": "relative_back",
+   "question": "Where was I working in April 2022?",
+   "status": "CONSISTENT",
+   "answer": "the testing team",
+   "expected": [
+    "Razorpay"
+   ],
+   "forbidden": [
+    "Wipro"
+   ],
+   "result": "other"
+  },
+  {
+   "name": "f2_months_ago_job",
+   "group": "relative_back",
+   "question": "Where was I working in October 2021?",
+   "status": "CONSISTENT",
+   "answer": "the testing team",
+   "expected": [
+    "Wipro"
+   ],
+   "forbidden": [
+    "Razorpay"
+   ],
+   "result": "other"
+  },
+  {
+   "name": "f2_been_year_at",
+   "group": "relative_back",
+   "question": "Where was I teaching in February 2021?",
+   "status": "CONSISTENT",
+   "answer": "Ridgeway Primary",
+   "expected": [
+    "Holmfirth"
+   ],
+   "forbidden": [
+    "Ridgeway"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "f2_been_year_at",
+   "group": "relative_back",
+   "question": "Where was I teaching in March 2020?",
+   "status": "CONSISTENT",
+   "answer": "Ridgeway Primary",
+   "expected": [
+    "Ridgeway"
+   ],
+   "forbidden": [
+    "Holmfirth"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "f2_ctl_until_tonight",
+   "group": "control",
+   "question": "Where was I working in February 2022?",
+   "status": "CONSISTENT",
+   "answer": "Freshworks",
+   "expected": [
+    "Freshworks"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "f2_ctl_until_tonight",
+   "group": "control",
+   "question": "Where was I working in April 2022?",
+   "status": "CONSISTENT",
+   "answer": "Freshworks",
+   "expected": [
+    "Freshworks"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "f2_ctl_lease_renew",
+   "group": "control",
+   "question": "Where did I live in August 2021?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "Koramangala"
+   ],
+   "forbidden": [],
+   "result": "declined"
+  },
+  {
+   "name": "f2_ctl_office_moves",
+   "group": "control",
+   "question": "Where was I working in December 2020?",
+   "status": "CONSISTENT",
+   "answer": "Kanvas Labs",
+   "expected": [
+    "Kanvas"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "f2_trap_two_jobs_years",
+   "group": "control",
+   "question": "Where was I working in 2018?",
+   "status": "NO_MATCH",
+   "answer": null,
+   "expected": [
+    "Infosys"
+   ],
+   "forbidden": [
+    "TCS"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "f2_trap_two_jobs_years",
+   "group": "control",
+   "question": "Where was I working in 2022?",
+   "status": "NO_MATCH",
+   "answer": null,
+   "expected": [
+    "TCS"
+   ],
+   "forbidden": [
+    "Infosys"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "f2_trap_got_job_future",
+   "group": "future_start",
+   "question": "Where was I working in June 2023?",
+   "status": "CONSISTENT",
+   "answer": "Zoho",
+   "expected": [
+    "Zoho"
+   ],
+   "forbidden": [
+    "Postman"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "f2_trap_got_job_future",
+   "group": "future_start",
+   "question": "Where was I working in October 2023?",
+   "status": "CONSISTENT",
+   "answer": "Zoho",
+   "expected": [
+    "Postman"
+   ],
+   "forbidden": [],
+   "result": "other"
+  },
+  {
+   "name": "f2_since_last_month_name",
+   "group": "relative_back",
+   "question": "Who managed my flat in October 2023?",
+   "status": "CONSISTENT",
+   "answer": "Mr. Iyer",
+   "expected": [
+    "Nestaway"
+   ],
+   "forbidden": [
+    "Iyer"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "f2_since_last_month_name",
+   "group": "relative_back",
+   "question": "Who was my landlord in March 2023?",
+   "status": "CONSISTENT",
+   "answer": "Mr. Iyer",
+   "expected": [
+    "Iyer"
+   ],
+   "forbidden": [
+    "Nestaway"
+   ],
+   "result": "correct"
+  }
+ ]
+}

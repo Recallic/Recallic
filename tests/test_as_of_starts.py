@@ -58,9 +58,9 @@ def test_relative_starts(starts_on, text, day, expected):
     assert start(text, day) == expected
 
 
-def test_defaults():  # future_starts on, relative_starts off (9 Dec 2026, held-out set 8)
+def test_defaults():  # both on since 9 Dec 2026 (held-out sets 8 and 9)
     assert start("I'm joining them on March 3.", "2025-01-20") == "2025-03-03"
-    assert start("joined Zomato last week", "2024-03-04") == "2024-03-04"
+    assert start("joined Zomato last week", "2024-03-04") == "2024-02-26"
 
 
 def test_pending_now(starts_on):
@@ -71,3 +71,39 @@ def test_pending_now(starts_on):
     assert as_of.pending_now("Which company am I joining?", [old, plan], now) is None    # asks about the plan
     assert as_of.pending_now("Where do I work?", [old], now) is None                    # nothing pending
     assert as_of.without_time("Where do I work?", {"at": now, "phrase": ""}) == "Where do I work?"
+
+
+# set 9 development (9 Dec 2026): phrasings set 8 missed
+@pytest.mark.parametrize("text, day, expected", [
+    ("membership kicks in on the 1st of April, finishing March at the old gym", "2022-02-27", "2022-04-01"),
+    ("signed today! start date is May 2nd", "2023-02-10", "2023-05-02"),
+    ("the lease on the new flat starts about three months from now", "2022-09-20", "2022-12-20"),
+    ("dealer says delivery in roughly 6 months", "2019-10-12", "2020-04-12"),
+    ("from the first day of next quarter I'm officially Head of Payments", "2025-02-14", "2025-04-01"),
+    ("found a flat in Lekki, moving end of next month", "2018-05-10", "2018-06-30"),
+    ("going to the Singapore office, but not until next September", "2018-09-01", "2019-09-01"),
+    ("the new pricing takes effect at the start of next year", "2024-11-02", "2025-01-01"),
+])
+def test_future_starts_more(starts_on, text, day, expected):
+    assert start(text, day) == expected
+
+
+@pytest.mark.parametrize("text, day, expected", [
+    ("moved to Wellington three months ago, still getting used to the wind", "2023-06-14", "2023-03-14"),
+    ("switched to a Pixel 8 back in December, never going back", "2024-03-01", "2023-12-01"),
+    ("got promoted to staff nurse back in june!!", "2021-09-09", "2021-06-01"),
+    ("since last March my manager has been Oyelaran", "2025-02-10", "2024-03-01"),
+    ("can't believe it's been 6 months at Ondrava Systems already", "2024-10-02", "2024-04-02"),
+    ("almost two years since I left Montevideo for Buenos Aires", "2019-11-03", "2017-11-03"),
+])
+def test_relative_starts_more(starts_on, text, day, expected):
+    assert start(text, day)[:7] == expected[:7]
+
+
+@pytest.mark.parametrize("text, day", [
+    ("stuck at the office until 9 tonight, release day", "2022-03-10"),
+    ("was gonna switch to Vodafone next month but they botched the port so nah", "2024-03-19"),
+    ("got the job, starting in August after graduation", "2023-04-02"),   # future, not "last August"
+])
+def test_not_backdated(starts_on, text, day):
+    assert start(text, day) >= day
