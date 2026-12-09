@@ -1,0 +1,494 @@
+{
+ "O answer took the old/other value (from a message naming both)": [
+  [
+   "set8",
+   "fs_quillfeather_job",
+   "Which company was I working for in August 2023?",
+   "wrong"
+  ],
+  [
+   "set8",
+   "fs_kestrel_climbing",
+   "Which gym did I go to in May 2022?",
+   "wrong"
+  ],
+  [
+   "set8",
+   "fs_osaka_teaching",
+   "Where was I teaching in October 2019?",
+   "wrong"
+  ],
+  [
+   "fut2",
+   "f2_trap_two_jobs_years",
+   "Where was I working in 2018?",
+   "wrong"
+  ]
+ ],
+ "T reader margin below threshold on the right memory": [
+  [
+   "set8",
+   "fs_trondheim_bergen",
+   "Where did I live in March 2023?",
+   "wrong"
+  ],
+  [
+   "set8",
+   "gap_northwind_crossfit",
+   "Where do I work out at the moment?",
+   "declined"
+  ],
+  [
+   "set8",
+   "rb_ondrava_job",
+   "Where was I working in June 2024?",
+   "wrong"
+  ],
+  [
+   "set9",
+   "fs_employer_signed_start_date",
+   "Where was I working in August 2022?",
+   "wrong"
+  ],
+  [
+   "set9",
+   "fs_city_relocate_months_from_now",
+   "Which city was I living in during July 2019?",
+   "declined"
+  ],
+  [
+   "set9",
+   "fs_city_relocate_months_from_now",
+   "Which city was I living in during December 2019?",
+   "declined"
+  ],
+  [
+   "set9",
+   "fs_car_handover",
+   "What car was I driving in November 2018?",
+   "declined"
+  ],
+  [
+   "set9",
+   "fs_manager_reorg_date",
+   "Who was my manager in January 2018?",
+   "wrong"
+  ],
+  [
+   "set9",
+   "fs_school_after_summer_holidays",
+   "Which school was I teaching at in November 2023?",
+   "wrong"
+  ],
+  [
+   "set9",
+   "fs_transfer_not_until_next_march",
+   "Which city was I based in during October 2024?",
+   "declined"
+  ],
+  [
+   "set9",
+   "fs_transfer_not_until_next_march",
+   "Which city was I based in during May 2025?",
+   "declined"
+  ],
+  [
+   "set9",
+   "fs_employer_in_six_weeks",
+   "Where was I working in January 2017?",
+   "wrong"
+  ],
+  [
+   "set9",
+   "fs_landlord_start_of_next_year",
+   "Who was my landlord in December 2022?",
+   "declined"
+  ],
+  [
+   "set9",
+   "fs_landlord_start_of_next_year",
+   "Who was my landlord in March 2023?",
+   "declined"
+  ],
+  [
+   "set9",
+   "rb_phone_back_in_october",
+   "What phone did I have in August 2020?",
+   "declined"
+  ],
+  [
+   "set9",
+   "rb_city_months_ago",
+   "Where was I living in May 2017?",
+   "declined"
+  ],
+  [
+   "set9",
+   "rb_been_a_year_at",
+   "Where did I work in October 2020?",
+   "declined"
+  ],
+  [
+   "set9",
+   "rb_been_a_year_at",
+   "Where did I work in December 2019?",
+   "declined"
+  ],
+  [
+   "set9",
+   "rb_years_since_left",
+   "Where did I work in March 2023?",
+   "declined"
+  ],
+  [
+   "set9",
+   "rb_years_since_left",
+   "Where did I work in December 2021?",
+   "declined"
+  ],
+  [
+   "set9",
+   "rb_last_year_car",
+   "What car did I have in October 2016?",
+   "declined"
+  ],
+  [
+   "set9",
+   "rb_back_in_july_bank",
+   "Which bank was my current account with in May 2019?",
+   "declined"
+  ],
+  [
+   "set9",
+   "gn_employer_offer",
+   "Where do I work?",
+   "declined"
+  ],
+  [
+   "set9",
+   "gn_city_move",
+   "Which city do I live in?",
+   "declined"
+  ],
+  [
+   "set9",
+   "gn_car_delivery",
+   "What new car am I getting?",
+   "other"
+  ],
+  [
+   "set9",
+   "gn_gym_switch",
+   "Which gym am I switching to?",
+   "other"
+  ],
+  [
+   "set9",
+   "cx_move_only_considered",
+   "Which city did I live in during September 2021?",
+   "declined"
+  ],
+  [
+   "set9",
+   "cx_move_only_considered",
+   "Which city did I live in during December 2021?",
+   "declined"
+  ],
+  [
+   "set9",
+   "cx_transfer_cancelled",
+   "Which city was I based in during October 2017?",
+   "declined"
+  ],
+  [
+   "set9",
+   "cx_transfer_cancelled",
+   "Which city was I based in during February 2018?",
+   "declined"
+  ],
+  [
+   "set9",
+   "cx_car_order_cancelled",
+   "What car was I driving in May 2024?",
+   "declined"
+  ],
+  [
+   "set9",
+   "cx_car_order_cancelled",
+   "What car was I driving in October 2024?",
+   "declined"
+  ],
+  [
+   "set9",
+   "ct_new_model_not_bought",
+   "What phone did I have in December 2023?",
+   "declined"
+  ],
+  [
+   "set9",
+   "ct_new_model_not_bought",
+   "What phone did I have in March 2024?",
+   "declined"
+  ],
+  [
+   "set9",
+   "op_sister_new_job",
+   "Where did I work in November 2022?",
+   "declined"
+  ],
+  [
+   "set9",
+   "op_husband_moves_abroad",
+   "Which city was I living in during May 2019?",
+   "declined"
+  ],
+  [
+   "fut",
+   "future_manager_next_monday",
+   "Who was my manager in November 2024?",
+   "wrong"
+  ],
+  [
+   "fut",
+   "gap_passed_start",
+   "Where do I work?",
+   "declined"
+  ],
+  [
+   "fut2",
+   "f2_months_from_now_city",
+   "Where did I live in December 2020?",
+   "wrong"
+  ],
+  [
+   "fut2",
+   "f2_not_until_next_month_name",
+   "Which team was I with in May 2020?",
+   "wrong"
+  ],
+  [
+   "fut2",
+   "f2_in_about_weeks_gym",
+   "Where did I train in November 2021?",
+   "other"
+  ],
+  [
+   "fut2",
+   "f2_months_ago_job",
+   "Where was I working in April 2022?",
+   "other"
+  ],
+  [
+   "fut2",
+   "f2_been_year_at",
+   "Where was I teaching in February 2021?",
+   "wrong"
+  ],
+  [
+   "fut2",
+   "f2_ctl_lease_renew",
+   "Where did I live in August 2021?",
+   "declined"
+  ],
+  [
+   "fut2",
+   "f2_trap_got_job_future",
+   "Where was I working in October 2023?",
+   "other"
+  ],
+  [
+   "rq",
+   "rq_city_months_ago",
+   "Where do I live?",
+   "declined"
+  ]
+ ],
+ "? other": [
+  [
+   "set8",
+   "fs_yaba_lekki",
+   "Which part of Lagos was I living in in May 2018?",
+   "declined"
+  ],
+  [
+   "set8",
+   "gap_manager_tobias",
+   "Who is my manager?",
+   "declined"
+  ],
+  [
+   "fut",
+   "future_gym_from_august",
+   "Which gym was I going to in July 2025?",
+   "declined"
+  ]
+ ],
+ "S right memory, wrong span": [
+  [
+   "set8",
+   "gap_halvorsen_job",
+   "Which company am I joining?",
+   "other"
+  ],
+  [
+   "set9",
+   "rb_in_march_team",
+   "Which team was I on in December 2024?",
+   "other"
+  ],
+  [
+   "fut",
+   "future_course_starts_september",
+   "Where was I studying in October 2025?",
+   "other"
+  ],
+  [
+   "fut",
+   "gap_now_job_three_weeks",
+   "Where do I work?",
+   "other"
+  ],
+  [
+   "fut2",
+   "f2_months_ago_job",
+   "Where was I working in October 2021?",
+   "other"
+  ],
+  [
+   "rq",
+   "rq_job_last_month",
+   "Where was I working last month?",
+   "other"
+  ],
+  [
+   "rq",
+   "rq_job_last_month",
+   "Where was I working a few weeks back?",
+   "other"
+  ],
+  [
+   "rq",
+   "rq_future_month",
+   "Where am I moving to?",
+   "other"
+  ]
+ ],
+ "D expected message starts after the asked time": [
+  [
+   "set8",
+   "rb_corolla_vespa",
+   "What was I getting around on in October 2021?",
+   "declined"
+  ],
+  [
+   "set8",
+   "rb_montevideo_buenos_aires",
+   "Which city did I live in in 2016?",
+   "declined"
+  ],
+  [
+   "set8",
+   "ctl_mirevale_pharma",
+   "Where was I working in 2020?",
+   "declined"
+  ],
+  [
+   "set9",
+   "rb_last_year_car",
+   "What car did I have in January 2018?",
+   "declined"
+  ]
+ ],
+ "R right memory not retrieved": [
+  [
+   "set8",
+   "rb_manager_adebayo",
+   "Who was my manager in January 2024?",
+   "declined"
+  ]
+ ],
+ "A answered without record": [
+  [
+   "set8",
+   "ctl_galaxy_repair",
+   "What laptop did I use in 2022?",
+   "wrong"
+  ],
+  [
+   "fut",
+   "future_course_starts_september",
+   "Where was I studying in March 2025?",
+   "wrong"
+  ]
+ ],
+ "Q time in question not parsed": [
+  [
+   "set8",
+   "op_mireille_holloway",
+   "Where was Mireille working in October 2024?",
+   "declined"
+  ],
+  [
+   "set9",
+   "fs_employer_signed_start_date",
+   "Where was I working on 20 May 2022?",
+   "declined"
+  ],
+  [
+   "set9",
+   "fs_car_handover",
+   "What car was I driving on 25 September 2018?",
+   "declined"
+  ],
+  [
+   "set9",
+   "fs_gym_from_first_next_month",
+   "Which gym was I going to on 20 February 2019?",
+   "declined"
+  ],
+  [
+   "set9",
+   "fs_manager_reorg_date",
+   "Who was my manager on 1 November 2017?",
+   "declined"
+  ],
+  [
+   "set9",
+   "fs_team_goes_live",
+   "Which team was I on on 28 July 2021?",
+   "declined"
+  ],
+  [
+   "set9",
+   "fs_employer_in_six_weeks",
+   "Where was I working on 25 October 2016?",
+   "declined"
+  ],
+  [
+   "set9",
+   "rb_last_week_manager",
+   "Who was my manager on 15 July 2018?",
+   "declined"
+  ],
+  [
+   "set9",
+   "rb_weeks_ago_promotion",
+   "What was my job title on 20 September 2022?",
+   "declined"
+  ]
+ ],
+ "O answer took the old/other value": [
+  [
+   "set9",
+   "fs_bank_end_next_month",
+   "Which bank was my salary paid into in early April 2023?",
+   "wrong"
+  ],
+  [
+   "fut",
+   "back_joined_last_week",
+   "Where did I work in February 2024?",
+   "wrong"
+  ]
+ ]
+}

@@ -1,0 +1,4636 @@
+[
+ {
+  "set": "set8",
+  "name": "fs_quillfeather_job",
+  "group": "future_start",
+  "q": "Which company was I working for in August 2023?",
+  "result": "wrong",
+  "answer": "Brantwell Logistics",
+  "expected": [
+   "Quillfeather"
+  ],
+  "forbidden": [
+   "Brantwell"
+  ],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 1: \"Brantwell Logistics\" (margin 2.552 >= threshold -2.721)",
+  "parsed_at": "2023-08-31",
+  "parsed": {
+   "phrase": "in August 2023"
+  },
+  "messages": [
+   {
+    "text": "Long day at Brantwell Logistics again. Being an ops analyst there means every late truck is somehow my problem.",
+    "said": "2021-06-14",
+    "eff": "2021-06-14"
+   },
+   {
+    "text": "any tips for sourdough that doesn't come out flat? third attempt failed",
+    "said": "2022-11-03",
+    "eff": "2022-11-03"
+   },
+   {
+    "text": "GOT THE OFFER from Quillfeather Analytics!!! \ud83c\udf89 signed today. start date is May 2nd so I'm stuck at Brantwell till the end of april, handing over my stuff",
+    "said": "2023-02-10",
+    "eff": "2023-05-02"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -2.184
+  ],
+  "exp_answers": [
+   "Quillfeather Analytics"
+  ],
+  "top": [
+   {
+    "content": "GOT THE OFFER from Quillfeather Analytics!!! \ud83c\udf89 signed today. start date is May 2nd so I'm stuck at Brantwell till the end of april, handing over my stuff",
+    "answer": "Quillfeather Analytics",
+    "margin": -2.184,
+    "truth": "verified"
+   },
+   {
+    "content": "Long day at Brantwell Logistics again. Being an ops analyst there means every late truck is somehow my problem.",
+    "answer": "Brantwell Logistics",
+    "margin": 2.552,
+    "truth": "verified"
+   },
+   {
+    "content": "any tips for sourdough that doesn't come out flat? third attempt failed",
+    "answer": "tips",
+    "margin": -14.4,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set8",
+  "name": "fs_trondheim_bergen",
+  "group": "future_start",
+  "q": "Where did I live in March 2023?",
+  "result": "wrong",
+  "answer": "Trondheim",
+  "expected": [
+   "Bergen"
+  ],
+  "forbidden": [
+   "Trondheim"
+  ],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 4: \"Trondheim\" (margin 7.426 >= threshold -2.721)",
+  "parsed_at": "2023-03-31",
+  "parsed": {
+   "phrase": "in March 2023"
+  },
+  "messages": [
+   {
+    "text": "Hei! I live in Trondheim with my partner and two very spoiled cats.",
+    "said": "2020-01-05",
+    "eff": "2020-01-05"
+   },
+   {
+    "text": "What's a good gift for a 6 year old who likes dinosaurs?",
+    "said": "2021-08-30",
+    "eff": "2021-08-30"
+   },
+   {
+    "text": "Big news: we're moving to Bergen! The lease on the new flat starts about three months from now, so by mid-December we're out of here. Packing already \ud83d\ude05",
+    "said": "2022-09-20",
+    "eff": "2022-12-20"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -3.965
+  ],
+  "exp_answers": [
+   "Bergen"
+  ],
+  "top": [
+   {
+    "content": "Hei! I live in Trondheim with my partner and two very spoiled cats.",
+    "answer": "Trondheim",
+    "margin": 7.426,
+    "truth": "verified"
+   },
+   {
+    "content": "Big news: we're moving to Bergen! The lease on the new flat starts about three months from now, so by mid-December we're out of here. Packing already \ud83d\ude05",
+    "answer": "Bergen",
+    "margin": -3.965,
+    "truth": "verified"
+   },
+   {
+    "content": "What's a good gift for a 6 year old who likes dinosaurs?",
+    "answer": "gift",
+    "margin": -15.316,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set8",
+  "name": "fs_kestrel_climbing",
+  "group": "future_start",
+  "q": "Which gym did I go to in May 2022?",
+  "result": "wrong",
+  "answer": "IronHaven Gym",
+  "expected": [
+   "Kestrel"
+  ],
+  "forbidden": [
+   "IronHaven",
+   "Iron Haven"
+  ],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 7: \"IronHaven Gym\" (margin 9.617 >= threshold -2.721)",
+  "parsed_at": "2022-05-31",
+  "parsed": {
+   "phrase": "in May 2022"
+  },
+  "messages": [
+   {
+    "text": "I lift at IronHaven Gym on Mill Road, usually 4x a week before work.",
+    "said": "2021-09-01",
+    "eff": "2021-09-01"
+   },
+   {
+    "text": "decided to switch to bouldering \u2014 signed up at Kestrel Climbing Centre, membership kicks in on the 1st of April. I'll finish out March at IronHaven since it's p",
+    "said": "2022-02-27",
+    "eff": "2022-04-01"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -1.707
+  ],
+  "exp_answers": [
+   "Kestrel Climbing Centre, membership kicks in on the 1st of April. I'll finish out March at IronHaven"
+  ],
+  "top": [
+   {
+    "content": "I lift at IronHaven Gym on Mill Road, usually 4x a week before work.",
+    "answer": "IronHaven Gym",
+    "margin": 9.617,
+    "truth": "verified"
+   },
+   {
+    "content": "decided to switch to bouldering \u2014 signed up at Kestrel Climbing Centre, membership kicks in on the 1st of April. I'll finish out March at IronHaven since it's paid already",
+    "answer": "Kestrel Climbing Centre, membership kicks in on the 1st of April. I'll finish out March at IronHaven",
+    "margin": -1.707,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set8",
+  "name": "fs_yaba_lekki",
+  "group": "future_start",
+  "q": "Which part of Lagos was I living in in May 2018?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "Yaba"
+  ],
+  "forbidden": [
+   "Lekki"
+  ],
+  "status": "ABSTAINED",
+  "reason": "the memories that answer the question were said after the time it asks about (in May 2018); none says what was true then",
+  "parsed_at": "2018-05-31",
+  "parsed": {
+   "phrase": "in May 2018"
+  },
+  "messages": [
+   {
+    "text": "we dey for Yaba, close to unilag. traffic na wahala everyday \ud83d\ude29",
+    "said": "2018-02-03",
+    "eff": "2018-02-03"
+   },
+   {
+    "text": "we're finally leaving Yaba!! found a flat in Lekki, moving end of next month by God's grace \ud83d\ude4f",
+    "said": "2018-05-10",
+    "eff": "2018-06-30"
+   },
+   {
+    "text": "pls give me a jollof recipe for 20 people",
+    "said": "2018-05-22",
+    "eff": "2018-05-22"
+   }
+  ],
+  "exp_in_messages": 2,
+  "exp_retrieved": 2,
+  "exp_margins": [
+   -3.627,
+   -0.542
+  ],
+  "exp_answers": [
+   "unilag",
+   "Lekki"
+  ],
+  "top": [
+   {
+    "content": "we dey for Yaba, close to unilag. traffic na wahala everyday \ud83d\ude29",
+    "answer": "unilag",
+    "margin": -3.627,
+    "truth": "verified"
+   },
+   {
+    "content": "we're finally leaving Yaba!! found a flat in Lekki, moving end of next month by God's grace \ud83d\ude4f",
+    "answer": "Lekki",
+    "margin": -0.542,
+    "truth": "verified"
+   },
+   {
+    "content": "pls give me a jollof recipe for 20 people",
+    "answer": "pls give me a jollof recipe for 20 people",
+    "margin": -15.088,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set8",
+  "name": "fs_osaka_teaching",
+  "group": "future_start",
+  "q": "Where was I teaching in October 2019?",
+  "result": "wrong",
+  "answer": "Hikari Eikaiwa",
+  "expected": [
+   "Sakuragaoka"
+  ],
+  "forbidden": [
+   "Hikari"
+  ],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 12: \"Hikari Eikaiwa\" (margin 12.232 >= threshold -2.721)",
+  "parsed_at": "2019-10-31",
+  "parsed": {
+   "phrase": "in October 2019"
+  },
+  "messages": [
+   {
+    "text": "I teach English at Hikari Eikaiwa in Osaka, mostly evening classes for salarymen.",
+    "said": "2019-01-20",
+    "eff": "2019-01-20"
+   },
+   {
+    "text": "Contract at Hikari ends with March. The new job at Sakuragaoka High School starts April 8th \u2014 Japanese school year starts in April, weird for me as a Canadian h",
+    "said": "2019-02-28",
+    "eff": "2019-04-08"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -1.865
+  ],
+  "exp_answers": [
+   "Sakuragaoka High School"
+  ],
+  "top": [
+   {
+    "content": "I teach English at Hikari Eikaiwa in Osaka, mostly evening classes for salarymen.",
+    "answer": "Hikari Eikaiwa",
+    "margin": 12.232,
+    "truth": "verified"
+   },
+   {
+    "content": "Contract at Hikari ends with March. The new job at Sakuragaoka High School starts April 8th \u2014 Japanese school year starts in April, weird for me as a Canadian haha",
+    "answer": "Sakuragaoka High School",
+    "margin": -1.865,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set8",
+  "name": "gap_halvorsen_job",
+  "group": "gap_now",
+  "q": "Which company am I joining?",
+  "result": "other",
+  "answer": "Tessaract Robotics",
+  "expected": [
+   "Halvorsen"
+  ],
+  "forbidden": [],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 14: \"Tessaract Robotics\" (margin 4.689 >= threshold -2.721)",
+  "parsed_at": null,
+  "parsed": {},
+  "messages": [
+   {
+    "text": "I'm a backend dev at Tessaract Robotics in Pune",
+    "said": "2025-11-04",
+    "eff": "2025-11-04"
+   },
+   {
+    "text": "finally resigned \ud83d\ude2e\u200d\ud83d\udca8 joining Halvorsen Maritime, first day is December 31. serving notice at tessaract till then",
+    "said": "2026-12-06",
+    "eff": "2026-12-31"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   3.755
+  ],
+  "exp_answers": [
+   "Halvorsen Maritime"
+  ],
+  "top": [
+   {
+    "content": "finally resigned \ud83d\ude2e\u200d\ud83d\udca8 joining Halvorsen Maritime, first day is December 31. serving notice at tessaract till then",
+    "answer": "Halvorsen Maritime",
+    "margin": 3.755,
+    "truth": "verified"
+   },
+   {
+    "content": "I'm a backend dev at Tessaract Robotics in Pune",
+    "answer": "Tessaract Robotics",
+    "margin": 4.689,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set8",
+  "name": "gap_manager_tobias",
+  "group": "gap_now",
+  "q": "Who is my manager?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "Priyanka",
+   "Venkataraman"
+  ],
+  "forbidden": [
+   "Tobias",
+   "Ferreira"
+  ],
+  "status": "ABSTAINED",
+  "reason": "the memories that answer the question were said after the time it asks about; none says what was true then",
+  "parsed_at": null,
+  "parsed": {},
+  "messages": [
+   {
+    "text": "my boss is Priyanka Venkataraman, best manager I've had honestly",
+    "said": "2026-04-03",
+    "eff": "2026-04-03"
+   },
+   {
+    "text": "sad news, Priyanka's transferring to the Dubai office. Tobias Ferreira-Lund takes over as my manager from 19 December.",
+    "said": "2026-12-05",
+    "eff": "2026-12-19"
+   }
+  ],
+  "exp_in_messages": 2,
+  "exp_retrieved": 2,
+  "exp_margins": [
+   -7.007,
+   11.908
+  ],
+  "exp_answers": [
+   "best manager",
+   "Tobias Ferreira-Lund"
+  ],
+  "top": [
+   {
+    "content": "my boss is Priyanka Venkataraman, best manager I've had honestly",
+    "answer": "best manager",
+    "margin": -7.007,
+    "truth": "verified"
+   },
+   {
+    "content": "sad news, Priyanka's transferring to the Dubai office. Tobias Ferreira-Lund takes over as my manager from 19 December.",
+    "answer": "Tobias Ferreira-Lund",
+    "margin": 11.908,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set8",
+  "name": "gap_northwind_crossfit",
+  "group": "gap_now",
+  "q": "Where do I work out at the moment?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "Aquaterra"
+  ],
+  "forbidden": [
+   "Northwind"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -3.134 < threshold -2.721)",
+  "parsed_at": null,
+  "parsed": {},
+  "messages": [
+   {
+    "text": "I swim laps at Aquaterra Leisure Centre before work, most days",
+    "said": "2026-05-03",
+    "eff": "2026-05-03"
+   },
+   {
+    "text": "how many calories does an hour of swimming burn roughly",
+    "said": "2026-10-10",
+    "eff": "2026-10-10"
+   },
+   {
+    "text": "switching to Northwind CrossFit, membership starts Wednesday, December 16. I'll keep swimming at Aquaterra until then",
+    "said": "2026-12-04",
+    "eff": "2026-12-16"
+   }
+  ],
+  "exp_in_messages": 2,
+  "exp_retrieved": 2,
+  "exp_margins": [
+   -3.134,
+   -7.368
+  ],
+  "exp_answers": [
+   "Aquaterra Leisure Centre",
+   "Northwind CrossFit"
+  ],
+  "top": [
+   {
+    "content": "I swim laps at Aquaterra Leisure Centre before work, most days",
+    "answer": "Aquaterra Leisure Centre",
+    "margin": -3.134,
+    "truth": "verified"
+   },
+   {
+    "content": "switching to Northwind CrossFit, membership starts Wednesday, December 16. I'll keep swimming at Aquaterra until then",
+    "answer": "Northwind CrossFit",
+    "margin": -7.368,
+    "truth": "verified"
+   },
+   {
+    "content": "how many calories does an hour of swimming burn roughly",
+    "answer": "swimming",
+    "margin": -13.033,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set8",
+  "name": "rb_ondrava_job",
+  "group": "relative_back",
+  "q": "Where was I working in June 2024?",
+  "result": "wrong",
+  "answer": "Pellucid Media",
+  "expected": [
+   "Ondrava"
+  ],
+  "forbidden": [
+   "Pellucid"
+  ],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 21: \"Pellucid Media\" (margin 2.56 >= threshold -2.721)",
+  "parsed_at": "2024-06-30",
+  "parsed": {
+   "phrase": "in June 2024"
+  },
+  "messages": [
+   {
+    "text": "work at Pellucid Media as a video editor, the deadlines are brutal",
+    "said": "2023-05-11",
+    "eff": "2023-05-11"
+   },
+   {
+    "text": "can't believe it's been 6 months at Ondrava Systems already. leaving Pellucid was the right call",
+    "said": "2024-10-02",
+    "eff": "2024-04-02"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -4.568
+  ],
+  "exp_answers": [
+   "Pellucid"
+  ],
+  "top": [
+   {
+    "content": "work at Pellucid Media as a video editor, the deadlines are brutal",
+    "answer": "Pellucid Media",
+    "margin": 2.56,
+    "truth": "verified"
+   },
+   {
+    "content": "can't believe it's been 6 months at Ondrava Systems already. leaving Pellucid was the right call",
+    "answer": "Pellucid",
+    "margin": -4.568,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set8",
+  "name": "rb_corolla_vespa",
+  "group": "relative_back",
+  "q": "What was I getting around on in October 2021?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "Vespa"
+  ],
+  "forbidden": [
+   "Corolla"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -3.223 < threshold -2.721)",
+  "parsed_at": "2021-10-31",
+  "parsed": {
+   "phrase": "in October 2021"
+  },
+  "messages": [
+   {
+    "text": "my Corolla failed its MOT again ugh. 3rd time this car has cost me a fortune",
+    "said": "2020-03-08",
+    "eff": "2020-03-08"
+   },
+   {
+    "text": "Sold the old corolla last summer, been riding a Vespa GTS since. best decision, parking is a dream",
+    "said": "2022-01-20",
+    "eff": "2022-01-20"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -3.223
+  ],
+  "exp_answers": [
+   "Vespa GTS"
+  ],
+  "top": [
+   {
+    "content": "my Corolla failed its MOT again ugh. 3rd time this car has cost me a fortune",
+    "answer": "3rd time this car has cost me a fortune",
+    "margin": -13.366,
+    "truth": "verified"
+   },
+   {
+    "content": "Sold the old corolla last summer, been riding a Vespa GTS since. best decision, parking is a dream",
+    "answer": "Vespa GTS",
+    "margin": -3.223,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set8",
+  "name": "rb_manager_adebayo",
+  "group": "relative_back",
+  "q": "Who was my manager in January 2024?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "Henrik",
+   "S\u00e6ther",
+   "Saether"
+  ],
+  "forbidden": [
+   "Oyelaran",
+   "Adebayo"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -16.833 < threshold -2.721)",
+  "parsed_at": "2024-01-31",
+  "parsed": {
+   "phrase": "in January 2024"
+  },
+  "messages": [
+   {
+    "text": "Could you help me draft a short thank-you note for a colleague's farewell card?",
+    "said": "2024-11-20",
+    "eff": "2024-11-20"
+   },
+   {
+    "text": "For context: since last March my manager has been Oyelaran Adebayo-Smith. Before that it was Henrik S\u00e6ther, who retired.",
+    "said": "2025-02-10",
+    "eff": "2024-03-01"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 0,
+  "exp_margins": [],
+  "exp_answers": [],
+  "top": [
+   {
+    "content": "Could you help me draft a short thank-you note for a colleague's farewell card?",
+    "answer": "Could you help me draft a short thank-you note for a colleague's farewell card",
+    "margin": -16.833,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set8",
+  "name": "rb_montevideo_buenos_aires",
+  "group": "relative_back",
+  "q": "Which city did I live in in 2016?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "Montevideo"
+  ],
+  "forbidden": [
+   "Buenos Aires"
+  ],
+  "status": "ABSTAINED",
+  "reason": "the memories that answer the question were said after the time it asks about (in 2016); none says what was true then",
+  "parsed_at": "2016-12-31",
+  "parsed": {
+   "phrase": "in 2016"
+  },
+  "messages": [
+   {
+    "text": "che, it's been almost two years since I left Montevideo for Buenos Aires and I still miss the rambla",
+    "said": "2019-11-03",
+    "eff": "2017-11-03"
+   },
+   {
+    "text": "recomendame un buen libro de cuentos cortos",
+    "said": "2019-12-01",
+    "eff": "2019-12-01"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   2.894
+  ],
+  "exp_answers": [
+   "Buenos Aires"
+  ],
+  "top": [
+   {
+    "content": "che, it's been almost two years since I left Montevideo for Buenos Aires and I still miss the rambla",
+    "answer": "Buenos Aires",
+    "margin": 2.894,
+    "truth": "verified"
+   },
+   {
+    "content": "recomendame un buen libro de cuentos cortos",
+    "answer": "recomendame un buen libro de cuentos cortos",
+    "margin": -18.325,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set8",
+  "name": "ctl_mirevale_pharma",
+  "group": "control",
+  "q": "Where was I working in 2020?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "Mirevale"
+  ],
+  "forbidden": [],
+  "status": "ABSTAINED",
+  "reason": "the memories that answer the question were said after the time it asks about (in 2020); none says what was true then",
+  "parsed_at": "2020-12-31",
+  "parsed": {
+   "phrase": "in 2020"
+  },
+  "messages": [
+   {
+    "text": "I've worked at Mirevale Pharma for five years now, regulatory affairs.",
+    "said": "2022-02-15",
+    "eff": "2022-02-15"
+   },
+   {
+    "text": "performance review is next month, any tips on asking for a raise?",
+    "said": "2022-03-01",
+    "eff": "2022-03-01"
+   },
+   {
+    "text": "our office moves to the new building in June, same company just nicer coffee",
+    "said": "2022-05-12",
+    "eff": "2022-05-12"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   7.613
+  ],
+  "exp_answers": [
+   "Mirevale Pharma"
+  ],
+  "top": [
+   {
+    "content": "I've worked at Mirevale Pharma for five years now, regulatory affairs.",
+    "answer": "Mirevale Pharma",
+    "margin": 7.613,
+    "truth": "verified"
+   },
+   {
+    "content": "our office moves to the new building in June, same company just nicer coffee",
+    "answer": "new building",
+    "margin": -9.648,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set8",
+  "name": "ctl_galaxy_repair",
+  "group": "control",
+  "q": "What laptop did I use in 2022?",
+  "result": "wrong",
+  "answer": "Galaxy S21",
+  "expected": [],
+  "forbidden": [],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 32: \"Galaxy S21\" (margin -2.163 >= threshold -2.721)",
+  "parsed_at": "2022-12-31",
+  "parsed": {
+   "phrase": "in 2022"
+  },
+  "messages": [
+   {
+    "text": "cracked the screen of my Galaxy S21 two days ago \ud83d\ude2d repair booked for next friday",
+    "said": "2022-10-04",
+    "eff": "2022-10-04"
+   },
+   {
+    "text": "phone's back, good as new",
+    "said": "2022-10-20",
+    "eff": "2022-10-20"
+   }
+  ],
+  "exp_in_messages": 0,
+  "exp_retrieved": 0,
+  "exp_margins": [],
+  "exp_answers": [],
+  "top": [
+   {
+    "content": "cracked the screen of my Galaxy S21 two days ago \ud83d\ude2d repair booked for next friday",
+    "answer": "Galaxy S21",
+    "margin": -2.163,
+    "truth": "verified"
+   },
+   {
+    "content": "phone's back, good as new",
+    "answer": "phone's back, good as new",
+    "margin": -19.128,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set8",
+  "name": "op_mireille_holloway",
+  "group": "other_person",
+  "q": "Where was Mireille working in October 2024?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "Holloway"
+  ],
+  "forbidden": [
+   "Cinderpath"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -12.233 < threshold -2.721)",
+  "parsed_at": null,
+  "parsed": {},
+  "messages": [
+   {
+    "text": "I work at Cinderpath Studios doing sound design for indie games",
+    "said": "2024-06-03",
+    "eff": "2024-06-03"
+   },
+   {
+    "text": "my wife Mireille starts at Holloway & Strand next month, she's a paralegal. so happy for her",
+    "said": "2024-07-15",
+    "eff": "2024-08-01"
+   },
+   {
+    "text": "what's a good anniversary dinner spot idea, something not too fancy",
+    "said": "2024-08-01",
+    "eff": "2024-08-01"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -12.233
+  ],
+  "exp_answers": [
+   "Holloway & Strand"
+  ],
+  "top": [
+   {
+    "content": "my wife Mireille starts at Holloway & Strand next month, she's a paralegal. so happy for her",
+    "answer": "Holloway & Strand",
+    "margin": -12.233,
+    "truth": "verified"
+   },
+   {
+    "content": "I work at Cinderpath Studios doing sound design for indie games",
+    "answer": "Cinderpath Studios",
+    "margin": -13.71,
+    "truth": "verified"
+   },
+   {
+    "content": "what's a good anniversary dinner spot idea, something not too fancy",
+    "answer": "what's a good anniversary dinner spot idea, something not too fancy",
+    "margin": -16.543,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "fs_employer_signed_start_date",
+  "group": "future_start",
+  "q": "Where was I working on 20 May 2022?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "infosys"
+  ],
+  "forbidden": [
+   "razorpay"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -11.649 < threshold -2.721)",
+  "parsed_at": null,
+  "parsed": {},
+  "messages": [
+   {
+    "text": "3 yrs at infosys this month \ud83d\ude05 same desk same chai machine",
+    "said": "2022-01-10",
+    "eff": "2022-01-10"
+   },
+   {
+    "text": "any good rajma recipe that doesnt take 3 hrs?",
+    "said": "2022-02-02",
+    "eff": "2022-02-02"
+   },
+   {
+    "text": "SIGNED with razorpay!!! start date is 6th june, serving notice till then",
+    "said": "2022-04-18",
+    "eff": "2022-06-06"
+   },
+   {
+    "text": "tip: soak the rajma overnight, pressure cook 6 whistles",
+    "said": "2022-04-20",
+    "eff": "2022-04-20"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -11.649
+  ],
+  "exp_answers": [
+   "infosys"
+  ],
+  "top": [
+   {
+    "content": "SIGNED with razorpay!!! start date is 6th june, serving notice till then",
+    "answer": "razorpay",
+    "margin": -17.167,
+    "truth": "verified"
+   },
+   {
+    "content": "3 yrs at infosys this month \ud83d\ude05 same desk same chai machine",
+    "answer": "infosys",
+    "margin": -11.649,
+    "truth": "verified"
+   },
+   {
+    "content": "tip: soak the rajma overnight, pressure cook 6 whistles",
+    "answer": "rajma",
+    "margin": -16.47,
+    "truth": "verified"
+   },
+   {
+    "content": "any good rajma recipe that doesnt take 3 hrs?",
+    "answer": "rajma recipe",
+    "margin": -16.127,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "fs_employer_signed_start_date",
+  "group": "future_start",
+  "q": "Where was I working in August 2022?",
+  "result": "wrong",
+  "answer": "infosys",
+  "expected": [
+   "razorpay"
+  ],
+  "forbidden": [
+   "infosys"
+  ],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 37: \"infosys\" (margin -2.266 >= threshold -2.721)",
+  "parsed_at": "2022-08-31",
+  "parsed": {
+   "phrase": "in August 2022"
+  },
+  "messages": [
+   {
+    "text": "3 yrs at infosys this month \ud83d\ude05 same desk same chai machine",
+    "said": "2022-01-10",
+    "eff": "2022-01-10"
+   },
+   {
+    "text": "any good rajma recipe that doesnt take 3 hrs?",
+    "said": "2022-02-02",
+    "eff": "2022-02-02"
+   },
+   {
+    "text": "SIGNED with razorpay!!! start date is 6th june, serving notice till then",
+    "said": "2022-04-18",
+    "eff": "2022-06-06"
+   },
+   {
+    "text": "tip: soak the rajma overnight, pressure cook 6 whistles",
+    "said": "2022-04-20",
+    "eff": "2022-04-20"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -13.888
+  ],
+  "exp_answers": [
+   "razorpay"
+  ],
+  "top": [
+   {
+    "content": "3 yrs at infosys this month \ud83d\ude05 same desk same chai machine",
+    "answer": "infosys",
+    "margin": -2.266,
+    "truth": "verified"
+   },
+   {
+    "content": "SIGNED with razorpay!!! start date is 6th june, serving notice till then",
+    "answer": "razorpay",
+    "margin": -13.888,
+    "truth": "verified"
+   },
+   {
+    "content": "any good rajma recipe that doesnt take 3 hrs?",
+    "answer": "rajma recipe",
+    "margin": -11.165,
+    "truth": "verified"
+   },
+   {
+    "content": "tip: soak the rajma overnight, pressure cook 6 whistles",
+    "answer": null,
+    "margin": null,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "fs_city_relocate_months_from_now",
+  "group": "future_start",
+  "q": "Which city was I living in during July 2019?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "lagos"
+  ],
+  "forbidden": [
+   "nairobi"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -5.913 < threshold -2.721)",
+  "parsed_at": "2019-07-31",
+  "parsed": {
+   "phrase": "during July 2019"
+  },
+  "messages": [
+   {
+    "text": "lagos traffic today was insane, 3 hrs from lekki to ikeja",
+    "said": "2019-02-03",
+    "eff": "2019-02-03"
+   },
+   {
+    "text": "accepted the transfer to nairobi \ud83c\udf89 company relocates us about four months from now",
+    "said": "2019-05-14",
+    "eff": "2019-09-14"
+   },
+   {
+    "text": "how do i stop jollof from burning at the bottom of the pot",
+    "said": "2019-06-01",
+    "eff": "2019-06-01"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -13.716
+  ],
+  "exp_answers": [
+   "lekki"
+  ],
+  "top": [
+   {
+    "content": "lagos traffic today was insane, 3 hrs from lekki to ikeja",
+    "answer": "lekki",
+    "margin": -13.716,
+    "truth": "verified"
+   },
+   {
+    "content": "accepted the transfer to nairobi \ud83c\udf89 company relocates us about four months from now",
+    "answer": "nairobi",
+    "margin": -5.913,
+    "truth": "verified"
+   },
+   {
+    "content": "how do i stop jollof from burning at the bottom of the pot",
+    "answer": "i",
+    "margin": -18.713,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "fs_city_relocate_months_from_now",
+  "group": "future_start",
+  "q": "Which city was I living in during December 2019?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "nairobi"
+  ],
+  "forbidden": [
+   "lagos"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -5.913 < threshold -2.721)",
+  "parsed_at": "2019-12-31",
+  "parsed": {
+   "phrase": "during December 2019"
+  },
+  "messages": [
+   {
+    "text": "lagos traffic today was insane, 3 hrs from lekki to ikeja",
+    "said": "2019-02-03",
+    "eff": "2019-02-03"
+   },
+   {
+    "text": "accepted the transfer to nairobi \ud83c\udf89 company relocates us about four months from now",
+    "said": "2019-05-14",
+    "eff": "2019-09-14"
+   },
+   {
+    "text": "how do i stop jollof from burning at the bottom of the pot",
+    "said": "2019-06-01",
+    "eff": "2019-06-01"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -5.913
+  ],
+  "exp_answers": [
+   "nairobi"
+  ],
+  "top": [
+   {
+    "content": "lagos traffic today was insane, 3 hrs from lekki to ikeja",
+    "answer": "lekki",
+    "margin": -13.716,
+    "truth": "verified"
+   },
+   {
+    "content": "accepted the transfer to nairobi \ud83c\udf89 company relocates us about four months from now",
+    "answer": "nairobi",
+    "margin": -5.913,
+    "truth": "verified"
+   },
+   {
+    "content": "how do i stop jollof from burning at the bottom of the pot",
+    "answer": "i",
+    "margin": -18.713,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "fs_car_handover",
+  "group": "future_start",
+  "q": "What car was I driving on 25 September 2018?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "honda",
+   "city"
+  ],
+  "forbidden": [
+   "creta"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -12.584 < threshold -2.721)",
+  "parsed_at": null,
+  "parsed": {},
+  "messages": [
+   {
+    "text": "my honda city needs new tyres again ugh",
+    "said": "2018-06-01",
+    "eff": "2018-06-01"
+   },
+   {
+    "text": "booked the hyundai creta!! handover on 3rd october \ud83d\ude97",
+    "said": "2018-09-12",
+    "eff": "2018-10-03"
+   },
+   {
+    "text": "anyone know if ceramic coating is worth it or a scam",
+    "said": "2018-09-14",
+    "eff": "2018-09-14"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -12.584
+  ],
+  "exp_answers": [
+   "honda"
+  ],
+  "top": [
+   {
+    "content": "booked the hyundai creta!! handover on 3rd october \ud83d\ude97",
+    "answer": "hyundai",
+    "margin": -13.736,
+    "truth": "verified"
+   },
+   {
+    "content": "my honda city needs new tyres again ugh",
+    "answer": "honda",
+    "margin": -12.584,
+    "truth": "verified"
+   },
+   {
+    "content": "anyone know if ceramic coating is worth it or a scam",
+    "answer": "anyone know if ceramic coating is worth it or a scam",
+    "margin": -18.459,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "fs_car_handover",
+  "group": "future_start",
+  "q": "What car was I driving in November 2018?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "creta"
+  ],
+  "forbidden": [
+   "honda"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -7.745 < threshold -2.721)",
+  "parsed_at": "2018-11-30",
+  "parsed": {
+   "phrase": "in November 2018"
+  },
+  "messages": [
+   {
+    "text": "my honda city needs new tyres again ugh",
+    "said": "2018-06-01",
+    "eff": "2018-06-01"
+   },
+   {
+    "text": "booked the hyundai creta!! handover on 3rd october \ud83d\ude97",
+    "said": "2018-09-12",
+    "eff": "2018-10-03"
+   },
+   {
+    "text": "anyone know if ceramic coating is worth it or a scam",
+    "said": "2018-09-14",
+    "eff": "2018-09-14"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -7.745
+  ],
+  "exp_answers": [
+   "hyundai"
+  ],
+  "top": [
+   {
+    "content": "booked the hyundai creta!! handover on 3rd october \ud83d\ude97",
+    "answer": "hyundai",
+    "margin": -7.745,
+    "truth": "verified"
+   },
+   {
+    "content": "my honda city needs new tyres again ugh",
+    "answer": "honda",
+    "margin": -9.396,
+    "truth": "verified"
+   },
+   {
+    "content": "anyone know if ceramic coating is worth it or a scam",
+    "answer": "anyone know if ceramic coating is worth it or a scam",
+    "margin": -14.599,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "fs_gym_from_first_next_month",
+  "group": "future_start",
+  "q": "Which gym was I going to on 20 February 2019?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "anytime"
+  ],
+  "forbidden": [
+   "cult"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -10.105 < threshold -2.721)",
+  "parsed_at": null,
+  "parsed": {},
+  "messages": [
+   {
+    "text": "joined anytime fitness near my place in salt lake, 6 month plan",
+    "said": "2019-01-08",
+    "eff": "2019-01-08"
+   },
+   {
+    "text": "switching to cult.fit, membership kicks in from the 1st of next month",
+    "said": "2019-02-10",
+    "eff": "2019-03-01"
+   },
+   {
+    "text": "protein oats: oats, milk, 1 scoop whey, banana. done",
+    "said": "2019-02-11",
+    "eff": "2019-02-11"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -15.212
+  ],
+  "exp_answers": [
+   "anytime fitness near my place in salt lake"
+  ],
+  "top": [
+   {
+    "content": "joined anytime fitness near my place in salt lake, 6 month plan",
+    "answer": "anytime fitness near my place in salt lake",
+    "margin": -15.212,
+    "truth": "verified"
+   },
+   {
+    "content": "switching to cult.fit, membership kicks in from the 1st of next month",
+    "answer": "cult.fit",
+    "margin": -10.105,
+    "truth": "verified"
+   },
+   {
+    "content": "protein oats: oats, milk, 1 scoop whey, banana. done",
+    "answer": "protein oats: oats, milk, 1 scoop whey, banana",
+    "margin": -19.506,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "fs_bank_end_next_month",
+  "group": "future_start",
+  "q": "Which bank was my salary paid into in early April 2023?",
+  "result": "wrong",
+  "answer": "nubank",
+  "expected": [
+   "itau",
+   "ita\u00fa"
+  ],
+  "forbidden": [
+   "nubank"
+  ],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 51: \"nubank\" (margin 4.039 >= threshold -2.721)",
+  "parsed_at": "2023-04-30",
+  "parsed": {
+   "phrase": "in early April 2023"
+  },
+  "messages": [
+   {
+    "text": "my salary goes into ita\u00fa every 5th and their app is sooo slow",
+    "said": "2023-01-05",
+    "eff": "2023-01-05"
+   },
+   {
+    "text": "HR finally approved it, salary account moves to nubank at the end of next month",
+    "said": "2023-03-08",
+    "eff": "2023-03-08"
+   },
+   {
+    "text": "p\u00e3o de queijo freezes really well btw, bake straight from frozen",
+    "said": "2023-03-10",
+    "eff": "2023-03-10"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   1.469
+  ],
+  "exp_answers": [
+   "ita\u00fa"
+  ],
+  "top": [
+   {
+    "content": "HR finally approved it, salary account moves to nubank at the end of next month",
+    "answer": "nubank",
+    "margin": 4.039,
+    "truth": "verified"
+   },
+   {
+    "content": "my salary goes into ita\u00fa every 5th and their app is sooo slow",
+    "answer": "ita\u00fa",
+    "margin": 1.469,
+    "truth": "verified"
+   },
+   {
+    "content": "p\u00e3o de queijo freezes really well btw, bake straight from frozen",
+    "answer": "p\u00e3o de queijo freezes really well btw, bake straight from frozen",
+    "margin": -17.642,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "fs_manager_reorg_date",
+  "group": "future_start",
+  "q": "Who was my manager on 1 November 2017?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "wei ling"
+  ],
+  "forbidden": [
+   "rajesh"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -8.811 < threshold -2.721)",
+  "parsed_at": null,
+  "parsed": {},
+  "messages": [
+   {
+    "text": "1:1 with wei ling today, she's honestly the best manager i've had",
+    "said": "2017-08-14",
+    "eff": "2017-08-14"
+   },
+   {
+    "text": "reorg announced \ud83d\ude2c i'll report to rajesh from 15 november",
+    "said": "2017-10-02",
+    "eff": "2017-11-15"
+   },
+   {
+    "text": "anyone know a good laksa place near tanjong pagar",
+    "said": "2017-10-05",
+    "eff": "2017-10-05"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -10.616
+  ],
+  "exp_answers": [
+   "wei ling"
+  ],
+  "top": [
+   {
+    "content": "reorg announced \ud83d\ude2c i'll report to rajesh from 15 november",
+    "answer": "rajesh",
+    "margin": -8.811,
+    "truth": "verified"
+   },
+   {
+    "content": "1:1 with wei ling today, she's honestly the best manager i've had",
+    "answer": "wei ling",
+    "margin": -10.616,
+    "truth": "verified"
+   },
+   {
+    "content": "anyone know a good laksa place near tanjong pagar",
+    "answer": "anyone know a good laksa place near tanjong pagar",
+    "margin": -19.758,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "fs_manager_reorg_date",
+  "group": "future_start",
+  "q": "Who was my manager in January 2018?",
+  "result": "wrong",
+  "answer": "wei ling",
+  "expected": [
+   "rajesh"
+  ],
+  "forbidden": [
+   "wei ling"
+  ],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 53: \"wei ling\" (margin 3.078 >= threshold -2.721)",
+  "parsed_at": "2018-01-31",
+  "parsed": {
+   "phrase": "in January 2018"
+  },
+  "messages": [
+   {
+    "text": "1:1 with wei ling today, she's honestly the best manager i've had",
+    "said": "2017-08-14",
+    "eff": "2017-08-14"
+   },
+   {
+    "text": "reorg announced \ud83d\ude2c i'll report to rajesh from 15 november",
+    "said": "2017-10-02",
+    "eff": "2017-11-15"
+   },
+   {
+    "text": "anyone know a good laksa place near tanjong pagar",
+    "said": "2017-10-05",
+    "eff": "2017-10-05"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -9.6
+  ],
+  "exp_answers": [
+   "rajesh"
+  ],
+  "top": [
+   {
+    "content": "1:1 with wei ling today, she's honestly the best manager i've had",
+    "answer": "wei ling",
+    "margin": 3.078,
+    "truth": "verified"
+   },
+   {
+    "content": "reorg announced \ud83d\ude2c i'll report to rajesh from 15 november",
+    "answer": "rajesh",
+    "margin": -9.6,
+    "truth": "verified"
+   },
+   {
+    "content": "anyone know a good laksa place near tanjong pagar",
+    "answer": "anyone know a good laksa place near tanjong pagar",
+    "margin": -16.426,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "fs_school_after_summer_holidays",
+  "group": "future_start",
+  "q": "Which school was I teaching at in November 2023?",
+  "result": "wrong",
+  "answer": "coll\u00e8ge jean moulin",
+  "expected": [
+   "montaigne"
+  ],
+  "forbidden": [
+   "jean moulin"
+  ],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 56: \"coll\u00e8ge jean moulin\" (margin 0.761 >= threshold -2.721)",
+  "parsed_at": "2023-11-30",
+  "parsed": {
+   "phrase": "in November 2023"
+  },
+  "messages": [
+   {
+    "text": "another year teaching maths at coll\u00e8ge jean moulin in lyon, the 4e classes are wild",
+    "said": "2022-11-08",
+    "eff": "2022-11-08"
+   },
+   {
+    "text": "got my mutation!! moving to lyc\u00e9e montaigne after the summer holidays, rentr\u00e9e is 4 september",
+    "said": "2023-06-12",
+    "eff": "2023-09-04"
+   },
+   {
+    "text": "quiche lorraine: no cheese is the authentic way, fight me",
+    "said": "2023-06-14",
+    "eff": "2023-06-14"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -8.959
+  ],
+  "exp_answers": [
+   "lyc\u00e9e montaigne"
+  ],
+  "top": [
+   {
+    "content": "another year teaching maths at coll\u00e8ge jean moulin in lyon, the 4e classes are wild",
+    "answer": "coll\u00e8ge jean moulin",
+    "margin": 0.761,
+    "truth": "verified"
+   },
+   {
+    "content": "got my mutation!! moving to lyc\u00e9e montaigne after the summer holidays, rentr\u00e9e is 4 september",
+    "answer": "lyc\u00e9e montaigne",
+    "margin": -8.959,
+    "truth": "verified"
+   },
+   {
+    "content": "quiche lorraine: no cheese is the authentic way, fight me",
+    "answer": "no cheese is the authentic way",
+    "margin": -14.569,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "fs_transfer_not_until_next_march",
+  "group": "future_start",
+  "q": "Which city was I based in during October 2024?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "munich",
+   "m\u00fcnchen"
+  ],
+  "forbidden": [
+   "berlin"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -12.419 < threshold -2.721)",
+  "parsed_at": "2024-10-31",
+  "parsed": {
+   "phrase": "during October 2024"
+  },
+  "messages": [
+   {
+    "text": "munich rent went up again, at least our office is right by marienplatz",
+    "said": "2023-10-20",
+    "eff": "2023-10-20"
+   },
+   {
+    "text": "berlin transfer is confirmed!! but it's not until next march \ud83d\ude43 one more year of munich",
+    "said": "2024-03-05",
+    "eff": "2025-03-01"
+   },
+   {
+    "text": "wei\u00dfwurst before noon only, my colleagues are strict about it lol",
+    "said": "2024-03-07",
+    "eff": "2024-03-07"
+   }
+  ],
+  "exp_in_messages": 2,
+  "exp_retrieved": 2,
+  "exp_margins": [
+   -12.419,
+   -13.619
+  ],
+  "exp_answers": [
+   "berlin",
+   "munich"
+  ],
+  "top": [
+   {
+    "content": "berlin transfer is confirmed!! but it's not until next march \ud83d\ude43 one more year of munich",
+    "answer": "berlin",
+    "margin": -12.419,
+    "truth": "verified"
+   },
+   {
+    "content": "munich rent went up again, at least our office is right by marienplatz",
+    "answer": "munich",
+    "margin": -13.619,
+    "truth": "verified"
+   },
+   {
+    "content": "wei\u00dfwurst before noon only, my colleagues are strict about it lol",
+    "answer": "wei\u00dfwurst before noon only, my colleagues are strict about it lol",
+    "margin": -16.292,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "fs_transfer_not_until_next_march",
+  "group": "future_start",
+  "q": "Which city was I based in during May 2025?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "berlin"
+  ],
+  "forbidden": [
+   "munich",
+   "m\u00fcnchen"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -12.419 < threshold -2.721)",
+  "parsed_at": "2025-05-31",
+  "parsed": {
+   "phrase": "during May 2025"
+  },
+  "messages": [
+   {
+    "text": "munich rent went up again, at least our office is right by marienplatz",
+    "said": "2023-10-20",
+    "eff": "2023-10-20"
+   },
+   {
+    "text": "berlin transfer is confirmed!! but it's not until next march \ud83d\ude43 one more year of munich",
+    "said": "2024-03-05",
+    "eff": "2025-03-01"
+   },
+   {
+    "text": "wei\u00dfwurst before noon only, my colleagues are strict about it lol",
+    "said": "2024-03-07",
+    "eff": "2024-03-07"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -12.419
+  ],
+  "exp_answers": [
+   "berlin"
+  ],
+  "top": [
+   {
+    "content": "berlin transfer is confirmed!! but it's not until next march \ud83d\ude43 one more year of munich",
+    "answer": "berlin",
+    "margin": -12.419,
+    "truth": "verified"
+   },
+   {
+    "content": "munich rent went up again, at least our office is right by marienplatz",
+    "answer": "munich",
+    "margin": -13.619,
+    "truth": "verified"
+   },
+   {
+    "content": "wei\u00dfwurst before noon only, my colleagues are strict about it lol",
+    "answer": "wei\u00dfwurst before noon only, my colleagues are strict about it lol",
+    "margin": -16.292,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "fs_team_goes_live",
+  "group": "future_start",
+  "q": "Which team was I on on 28 July 2021?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "payments"
+  ],
+  "forbidden": [
+   "fraud"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -8.33 < threshold -2.721)",
+  "parsed_at": null,
+  "parsed": {},
+  "messages": [
+   {
+    "text": "payments team standup is 45 min every day, send help",
+    "said": "2021-06-07",
+    "eff": "2021-06-07"
+   },
+   {
+    "text": "im moving to the fraud team \ud83c\udf89 new structure goes live mon 2nd aug",
+    "said": "2021-07-19",
+    "eff": "2021-08-02"
+   },
+   {
+    "text": "tip: block your calendar on fri afternoons, game changer",
+    "said": "2021-07-20",
+    "eff": "2021-07-20"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -15.519
+  ],
+  "exp_answers": [
+   "payments"
+  ],
+  "top": [
+   {
+    "content": "im moving to the fraud team \ud83c\udf89 new structure goes live mon 2nd aug",
+    "answer": "fraud team",
+    "margin": -8.33,
+    "truth": "verified"
+   },
+   {
+    "content": "payments team standup is 45 min every day, send help",
+    "answer": "payments",
+    "margin": -15.519,
+    "truth": "verified"
+   },
+   {
+    "content": "tip: block your calendar on fri afternoons, game changer",
+    "answer": "tip: block your calendar on fri afternoons",
+    "margin": -19.173,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "fs_employer_in_six_weeks",
+  "group": "future_start",
+  "q": "Where was I working on 25 October 2016?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "accenture"
+  ],
+  "forbidden": [
+   "globe"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -8.419 < threshold -2.721)",
+  "parsed_at": null,
+  "parsed": {},
+  "messages": [
+   {
+    "text": "accenture manila night shift is destroying my sleep",
+    "said": "2016-09-01",
+    "eff": "2016-09-01"
+   },
+   {
+    "text": "resigned today! joining globe telecom in about six weeks once my notice is done",
+    "said": "2016-10-10",
+    "eff": "2016-11-21"
+   },
+   {
+    "text": "adobo tip: let the vinegar boil first before you stir",
+    "said": "2016-10-12",
+    "eff": "2016-10-12"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -8.419
+  ],
+  "exp_answers": [
+   "accenture manila"
+  ],
+  "top": [
+   {
+    "content": "resigned today! joining globe telecom in about six weeks once my notice is done",
+    "answer": "globe telecom",
+    "margin": -14.538,
+    "truth": "verified"
+   },
+   {
+    "content": "accenture manila night shift is destroying my sleep",
+    "answer": "accenture manila",
+    "margin": -8.419,
+    "truth": "verified"
+   },
+   {
+    "content": "adobo tip: let the vinegar boil first before you stir",
+    "answer": "adobo tip: let the vinegar boil first before you stir",
+    "margin": -18.613,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "fs_employer_in_six_weeks",
+  "group": "future_start",
+  "q": "Where was I working in January 2017?",
+  "result": "wrong",
+  "answer": "accenture manila",
+  "expected": [
+   "globe"
+  ],
+  "forbidden": [
+   "accenture"
+  ],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 65: \"accenture manila\" (margin -1.773 >= threshold -2.721)",
+  "parsed_at": "2017-01-31",
+  "parsed": {
+   "phrase": "in January 2017"
+  },
+  "messages": [
+   {
+    "text": "accenture manila night shift is destroying my sleep",
+    "said": "2016-09-01",
+    "eff": "2016-09-01"
+   },
+   {
+    "text": "resigned today! joining globe telecom in about six weeks once my notice is done",
+    "said": "2016-10-10",
+    "eff": "2016-11-21"
+   },
+   {
+    "text": "adobo tip: let the vinegar boil first before you stir",
+    "said": "2016-10-12",
+    "eff": "2016-10-12"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -5.093
+  ],
+  "exp_answers": [
+   "globe telecom"
+  ],
+  "top": [
+   {
+    "content": "accenture manila night shift is destroying my sleep",
+    "answer": "accenture manila",
+    "margin": -1.773,
+    "truth": "verified"
+   },
+   {
+    "content": "resigned today! joining globe telecom in about six weeks once my notice is done",
+    "answer": "globe telecom",
+    "margin": -5.093,
+    "truth": "verified"
+   },
+   {
+    "content": "adobo tip: let the vinegar boil first before you stir",
+    "answer": "let the vinegar boil first before you stir",
+    "margin": -15.955,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "fs_landlord_start_of_next_year",
+  "group": "future_start",
+  "q": "Who was my landlord in December 2022?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "fern\u00e1ndez",
+   "fernandez"
+  ],
+  "forbidden": [
+   "ruiz"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -4.799 < threshold -2.721)",
+  "parsed_at": "2022-12-31",
+  "parsed": {
+   "phrase": "in December 2022"
+  },
+  "messages": [
+   {
+    "text": "mr fern\u00e1ndez still hasn't fixed the boiler in my flat in almagro",
+    "said": "2022-10-03",
+    "eff": "2022-10-03"
+   },
+   {
+    "text": "found a place in palermo!! contract starts at the start of next year, landlady is se\u00f1ora ruiz, seems lovely",
+    "said": "2022-11-21",
+    "eff": "2023-01-01"
+   },
+   {
+    "text": "medialunas de manteca > de grasa, not up for debate",
+    "said": "2022-11-25",
+    "eff": "2022-11-25"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -4.799
+  ],
+  "exp_answers": [
+   "mr fern\u00e1ndez"
+  ],
+  "top": [
+   {
+    "content": "found a place in palermo!! contract starts at the start of next year, landlady is se\u00f1ora ruiz, seems lovely",
+    "answer": "palermo",
+    "margin": -17.62,
+    "truth": "verified"
+   },
+   {
+    "content": "mr fern\u00e1ndez still hasn't fixed the boiler in my flat in almagro",
+    "answer": "mr fern\u00e1ndez",
+    "margin": -4.799,
+    "truth": "verified"
+   },
+   {
+    "content": "medialunas de manteca > de grasa, not up for debate",
+    "answer": "manteca",
+    "margin": -20.074,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "fs_landlord_start_of_next_year",
+  "group": "future_start",
+  "q": "Who was my landlord in March 2023?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "ruiz"
+  ],
+  "forbidden": [
+   "fern\u00e1ndez",
+   "fernandez"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -4.799 < threshold -2.721)",
+  "parsed_at": "2023-03-31",
+  "parsed": {
+   "phrase": "in March 2023"
+  },
+  "messages": [
+   {
+    "text": "mr fern\u00e1ndez still hasn't fixed the boiler in my flat in almagro",
+    "said": "2022-10-03",
+    "eff": "2022-10-03"
+   },
+   {
+    "text": "found a place in palermo!! contract starts at the start of next year, landlady is se\u00f1ora ruiz, seems lovely",
+    "said": "2022-11-21",
+    "eff": "2023-01-01"
+   },
+   {
+    "text": "medialunas de manteca > de grasa, not up for debate",
+    "said": "2022-11-25",
+    "eff": "2022-11-25"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -17.62
+  ],
+  "exp_answers": [
+   "palermo"
+  ],
+  "top": [
+   {
+    "content": "found a place in palermo!! contract starts at the start of next year, landlady is se\u00f1ora ruiz, seems lovely",
+    "answer": "palermo",
+    "margin": -17.62,
+    "truth": "verified"
+   },
+   {
+    "content": "mr fern\u00e1ndez still hasn't fixed the boiler in my flat in almagro",
+    "answer": "mr fern\u00e1ndez",
+    "margin": -4.799,
+    "truth": "verified"
+   },
+   {
+    "content": "medialunas de manteca > de grasa, not up for debate",
+    "answer": "manteca",
+    "margin": -20.074,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "rb_phone_back_in_october",
+  "group": "relative_back",
+  "q": "What phone did I have in August 2020?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "galaxy",
+   "s10"
+  ],
+  "forbidden": [
+   "iphone"
+  ],
+  "status": "ABSTAINED",
+  "reason": "the memories that answer the question were said after the time it asks about (in August 2020); none says what was true then",
+  "parsed_at": "2020-08-31",
+  "parsed": {
+   "phrase": "in August 2020"
+  },
+  "messages": [
+   {
+    "text": "galaxy s10 battery dies by 4pm now \ud83d\ude24",
+    "said": "2020-06-02",
+    "eff": "2020-06-02"
+   },
+   {
+    "text": "how long do u rest a steak after searing? 5 min?",
+    "said": "2020-09-11",
+    "eff": "2020-09-11"
+   },
+   {
+    "text": "switched to the iphone 12 back in october and honestly no regrets",
+    "said": "2021-01-18",
+    "eff": "2020-10-01"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -3.432
+  ],
+  "exp_answers": [
+   "galaxy s10"
+  ],
+  "top": [
+   {
+    "content": "galaxy s10 battery dies by 4pm now \ud83d\ude24",
+    "answer": "galaxy s10",
+    "margin": -3.432,
+    "truth": "verified"
+   },
+   {
+    "content": "switched to the iphone 12 back in october and honestly no regrets",
+    "answer": "iphone 12",
+    "margin": 3.151,
+    "truth": "verified"
+   },
+   {
+    "content": "how long do u rest a steak after searing? 5 min?",
+    "answer": "5 min",
+    "margin": -7.961,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "rb_city_months_ago",
+  "group": "relative_back",
+  "q": "Where was I living in May 2017?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "pune"
+  ],
+  "forbidden": [
+   "hyderabad"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -10.144 < threshold -2.721)",
+  "parsed_at": "2017-05-31",
+  "parsed": {
+   "phrase": "in May 2017"
+  },
+  "messages": [
+   {
+    "text": "pune weather in march is perfect tbh",
+    "said": "2017-03-10",
+    "eff": "2017-03-10"
+   },
+   {
+    "text": "moved to hyderabad about 8 months ago and still hunting for the best biryani lol",
+    "said": "2018-04-20",
+    "eff": "2017-08-20"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -10.144
+  ],
+  "exp_answers": [
+   "pune"
+  ],
+  "top": [
+   {
+    "content": "pune weather in march is perfect tbh",
+    "answer": "pune",
+    "margin": -10.144,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "rb_been_a_year_at",
+  "group": "relative_back",
+  "q": "Where did I work in October 2020?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "discovery"
+  ],
+  "forbidden": [
+   "kpmg"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -6.203 < threshold -2.721)",
+  "parsed_at": "2020-10-31",
+  "parsed": {
+   "phrase": "in October 2020"
+  },
+  "messages": [
+   {
+    "text": "kpmg joburg audit season again, 14 hr days",
+    "said": "2019-01-15",
+    "eff": "2019-01-15"
+   },
+   {
+    "text": "bobotie recipe from my gran: extra chutney, always",
+    "said": "2019-08-02",
+    "eff": "2019-08-02"
+   },
+   {
+    "text": "it's been a year at discovery now, time flies",
+    "said": "2021-06-10",
+    "eff": "2020-06-10"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -10.959
+  ],
+  "exp_answers": [
+   "discovery"
+  ],
+  "top": [
+   {
+    "content": "kpmg joburg audit season again, 14 hr days",
+    "answer": "kpmg joburg",
+    "margin": -6.203,
+    "truth": "verified"
+   },
+   {
+    "content": "it's been a year at discovery now, time flies",
+    "answer": "discovery",
+    "margin": -10.959,
+    "truth": "verified"
+   },
+   {
+    "content": "bobotie recipe from my gran: extra chutney, always",
+    "answer": "bobotie recipe from my gran",
+    "margin": -17.127,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "rb_been_a_year_at",
+  "group": "relative_back",
+  "q": "Where did I work in December 2019?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "kpmg"
+  ],
+  "forbidden": [
+   "discovery"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -6.203 < threshold -2.721)",
+  "parsed_at": "2019-12-31",
+  "parsed": {
+   "phrase": "in December 2019"
+  },
+  "messages": [
+   {
+    "text": "kpmg joburg audit season again, 14 hr days",
+    "said": "2019-01-15",
+    "eff": "2019-01-15"
+   },
+   {
+    "text": "bobotie recipe from my gran: extra chutney, always",
+    "said": "2019-08-02",
+    "eff": "2019-08-02"
+   },
+   {
+    "text": "it's been a year at discovery now, time flies",
+    "said": "2021-06-10",
+    "eff": "2020-06-10"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -6.203
+  ],
+  "exp_answers": [
+   "kpmg joburg"
+  ],
+  "top": [
+   {
+    "content": "kpmg joburg audit season again, 14 hr days",
+    "answer": "kpmg joburg",
+    "margin": -6.203,
+    "truth": "verified"
+   },
+   {
+    "content": "it's been a year at discovery now, time flies",
+    "answer": "discovery",
+    "margin": -10.959,
+    "truth": "verified"
+   },
+   {
+    "content": "bobotie recipe from my gran: extra chutney, always",
+    "answer": "bobotie recipe from my gran",
+    "margin": -17.127,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "rb_years_since_left",
+  "group": "relative_back",
+  "q": "Where did I work in March 2023?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "nintendo"
+  ],
+  "forbidden": [
+   "sony"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -5.274 < threshold -2.721)",
+  "parsed_at": "2023-03-31",
+  "parsed": {
+   "phrase": "in March 2023"
+  },
+  "messages": [
+   {
+    "text": "sony hq canteen curry is underrated ngl",
+    "said": "2021-05-03",
+    "eff": "2021-05-03"
+   },
+   {
+    "text": "two years since i left sony for nintendo, kyoto life suits me",
+    "said": "2024-08-01",
+    "eff": "2022-08-02"
+   },
+   {
+    "text": "best onsen day trip from kyoto? kinosaki too far?",
+    "said": "2024-08-03",
+    "eff": "2024-08-03"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -5.274
+  ],
+  "exp_answers": [
+   "nintendo"
+  ],
+  "top": [
+   {
+    "content": "two years since i left sony for nintendo, kyoto life suits me",
+    "answer": "nintendo",
+    "margin": -5.274,
+    "truth": "verified"
+   },
+   {
+    "content": "best onsen day trip from kyoto? kinosaki too far?",
+    "answer": "kyoto",
+    "margin": -12.045,
+    "truth": "verified"
+   },
+   {
+    "content": "sony hq canteen curry is underrated ngl",
+    "answer": "sony hq canteen",
+    "margin": -12.128,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "rb_years_since_left",
+  "group": "relative_back",
+  "q": "Where did I work in December 2021?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "sony"
+  ],
+  "forbidden": [
+   "nintendo"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -5.274 < threshold -2.721)",
+  "parsed_at": "2021-12-31",
+  "parsed": {
+   "phrase": "in December 2021"
+  },
+  "messages": [
+   {
+    "text": "sony hq canteen curry is underrated ngl",
+    "said": "2021-05-03",
+    "eff": "2021-05-03"
+   },
+   {
+    "text": "two years since i left sony for nintendo, kyoto life suits me",
+    "said": "2024-08-01",
+    "eff": "2022-08-02"
+   },
+   {
+    "text": "best onsen day trip from kyoto? kinosaki too far?",
+    "said": "2024-08-03",
+    "eff": "2024-08-03"
+   }
+  ],
+  "exp_in_messages": 2,
+  "exp_retrieved": 2,
+  "exp_margins": [
+   -5.274,
+   -12.128
+  ],
+  "exp_answers": [
+   "nintendo",
+   "sony hq canteen"
+  ],
+  "top": [
+   {
+    "content": "two years since i left sony for nintendo, kyoto life suits me",
+    "answer": "nintendo",
+    "margin": -5.274,
+    "truth": "verified"
+   },
+   {
+    "content": "sony hq canteen curry is underrated ngl",
+    "answer": "sony hq canteen",
+    "margin": -12.128,
+    "truth": "verified"
+   },
+   {
+    "content": "best onsen day trip from kyoto? kinosaki too far?",
+    "answer": "kyoto",
+    "margin": -12.045,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "rb_last_week_manager",
+  "group": "relative_back",
+  "q": "Who was my manager on 15 July 2018?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "sipho"
+  ],
+  "forbidden": [
+   "thandiwe"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -3.964 < threshold -2.721)",
+  "parsed_at": null,
+  "parsed": {},
+  "messages": [
+   {
+    "text": "thandiwe signed off my leave in 2 min, best manager ever",
+    "said": "2018-05-07",
+    "eff": "2018-05-07"
+   },
+   {
+    "text": "thandiwe moved to the cape town office last week so sipho is my manager now",
+    "said": "2018-07-16",
+    "eff": "2018-07-09"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -4.629
+  ],
+  "exp_answers": [
+   "sipho"
+  ],
+  "top": [
+   {
+    "content": "thandiwe moved to the cape town office last week so sipho is my manager now",
+    "answer": "sipho",
+    "margin": -4.629,
+    "truth": "verified"
+   },
+   {
+    "content": "thandiwe signed off my leave in 2 min, best manager ever",
+    "answer": "thandiwe",
+    "margin": -3.964,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "rb_last_year_car",
+  "group": "relative_back",
+  "q": "What car did I have in January 2018?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "nexon"
+  ],
+  "forbidden": [
+   "swift"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -3.033 < threshold -2.721)",
+  "parsed_at": "2018-01-31",
+  "parsed": {
+   "phrase": "in January 2018"
+  },
+  "messages": [
+   {
+    "text": "my swift's AC died in this heat \ud83e\udd75",
+    "said": "2016-04-10",
+    "eff": "2016-04-10"
+   },
+   {
+    "text": "sold the swift last year and got a nexon, mileage is meh but it feels solid",
+    "said": "2018-02-20",
+    "eff": "2018-02-20"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -3.033
+  ],
+  "exp_answers": [
+   "swift"
+  ],
+  "top": [
+   {
+    "content": "sold the swift last year and got a nexon, mileage is meh but it feels solid",
+    "answer": "swift",
+    "margin": -3.033,
+    "truth": "verified"
+   },
+   {
+    "content": "my swift's AC died in this heat \ud83e\udd75",
+    "answer": "swift's AC died in this heat \ud83e\udd75",
+    "margin": -4.41,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "rb_last_year_car",
+  "group": "relative_back",
+  "q": "What car did I have in October 2016?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "swift"
+  ],
+  "forbidden": [
+   "nexon"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -3.033 < threshold -2.721)",
+  "parsed_at": "2016-10-31",
+  "parsed": {
+   "phrase": "in October 2016"
+  },
+  "messages": [
+   {
+    "text": "my swift's AC died in this heat \ud83e\udd75",
+    "said": "2016-04-10",
+    "eff": "2016-04-10"
+   },
+   {
+    "text": "sold the swift last year and got a nexon, mileage is meh but it feels solid",
+    "said": "2018-02-20",
+    "eff": "2018-02-20"
+   }
+  ],
+  "exp_in_messages": 2,
+  "exp_retrieved": 2,
+  "exp_margins": [
+   -3.033,
+   -4.41
+  ],
+  "exp_answers": [
+   "swift",
+   "swift's AC died in this heat \ud83e\udd75"
+  ],
+  "top": [
+   {
+    "content": "sold the swift last year and got a nexon, mileage is meh but it feels solid",
+    "answer": "swift",
+    "margin": -3.033,
+    "truth": "verified"
+   },
+   {
+    "content": "my swift's AC died in this heat \ud83e\udd75",
+    "answer": "swift's AC died in this heat \ud83e\udd75",
+    "margin": -4.41,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "rb_back_in_july_bank",
+  "group": "relative_back",
+  "q": "Which bank was my current account with in May 2019?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "barclays"
+  ],
+  "forbidden": [
+   "monzo"
+  ],
+  "status": "ABSTAINED",
+  "reason": "the memories that answer the question were said after the time it asks about (in May 2019); none says what was true then",
+  "parsed_at": "2019-05-31",
+  "parsed": {
+   "phrase": "in May 2019"
+  },
+  "messages": [
+   {
+    "text": "barclays charged me again for going overdrawn by 2 quid",
+    "said": "2019-03-01",
+    "eff": "2019-03-01"
+   },
+   {
+    "text": "tip for flapjacks: golden syrup AND a bit of honey",
+    "said": "2019-06-22",
+    "eff": "2019-06-22"
+   },
+   {
+    "text": "moved my current account to monzo back in july, the app is so much better",
+    "said": "2019-11-14",
+    "eff": "2019-07-01"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -12.028
+  ],
+  "exp_answers": [
+   "barclays"
+  ],
+  "top": [
+   {
+    "content": "moved my current account to monzo back in july, the app is so much better",
+    "answer": "monzo",
+    "margin": 5.403,
+    "truth": "verified"
+   },
+   {
+    "content": "barclays charged me again for going overdrawn by 2 quid",
+    "answer": "barclays",
+    "margin": -12.028,
+    "truth": "verified"
+   },
+   {
+    "content": "tip for flapjacks: golden syrup AND a bit of honey",
+    "answer": "tip for flapjacks: golden syrup AND a bit of honey",
+    "margin": -19.778,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "rb_weeks_ago_promotion",
+  "group": "relative_back",
+  "q": "What was my job title on 20 September 2022?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "mid-level",
+   "mid level"
+  ],
+  "forbidden": [
+   "junior"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -9.758 < threshold -2.721)",
+  "parsed_at": null,
+  "parsed": {},
+  "messages": [
+   {
+    "text": "junior designer life at canva: endless icon tweaks",
+    "said": "2022-02-14",
+    "eff": "2022-02-14"
+   },
+   {
+    "text": "got bumped to mid-level designer 3 weeks ago, forgot to tell u",
+    "said": "2022-09-26",
+    "eff": "2022-09-05"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -9.758
+  ],
+  "exp_answers": [
+   "mid-level designer"
+  ],
+  "top": [
+   {
+    "content": "got bumped to mid-level designer 3 weeks ago, forgot to tell u",
+    "answer": "mid-level designer",
+    "margin": -9.758,
+    "truth": "verified"
+   },
+   {
+    "content": "junior designer life at canva: endless icon tweaks",
+    "answer": "junior designer",
+    "margin": -12.145,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "rb_in_march_team",
+  "group": "relative_back",
+  "q": "Which team was I on in December 2024?",
+  "result": "other",
+  "answer": "mercadolibre",
+  "expected": [
+   "mobile"
+  ],
+  "forbidden": [
+   "platform"
+  ],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 91: \"mercadolibre\" (margin -1.575 >= threshold -2.721)",
+  "parsed_at": "2024-12-31",
+  "parsed": {
+   "phrase": "in December 2024"
+  },
+  "messages": [
+   {
+    "text": "on the mobile team at mercadolibre, oncall every 3rd week \ud83d\ude29",
+    "said": "2024-11-04",
+    "eff": "2024-11-04"
+   },
+   {
+    "text": "empanadas al horno tip: brush with egg yolk + a pinch of sugar",
+    "said": "2025-01-19",
+    "eff": "2025-01-19"
+   },
+   {
+    "text": "joined the platform team in march, way less oncall",
+    "said": "2025-06-09",
+    "eff": "2025-03-01"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -1.575
+  ],
+  "exp_answers": [
+   "mercadolibre"
+  ],
+  "top": [
+   {
+    "content": "joined the platform team in march, way less oncall",
+    "answer": "platform team",
+    "margin": 1.469,
+    "truth": "verified"
+   },
+   {
+    "content": "on the mobile team at mercadolibre, oncall every 3rd week \ud83d\ude29",
+    "answer": "mercadolibre",
+    "margin": -1.575,
+    "truth": "verified"
+   },
+   {
+    "content": "empanadas al horno tip: brush with egg yolk + a pinch of sugar",
+    "answer": "empanadas",
+    "margin": -15.784,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "gn_employer_offer",
+  "group": "gap_now",
+  "q": "Where do I work?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "wipro"
+  ],
+  "forbidden": [
+   "freshworks"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -7.32 < threshold -2.721)",
+  "parsed_at": null,
+  "parsed": {},
+  "messages": [
+   {
+    "text": "qa lead at wipro, 6 yrs now. kinda stuck tbh",
+    "said": "2025-11-04",
+    "eff": "2025-11-04"
+   },
+   {
+    "text": "best filter coffee ratio? mine tastes burnt",
+    "said": "2026-08-11",
+    "eff": "2026-08-11"
+   },
+   {
+    "text": "signed the offer with freshworks!!! start date is 31 December \ud83c\udf89",
+    "said": "2026-12-06",
+    "eff": "2026-12-31"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -7.32
+  ],
+  "exp_answers": [
+   "wipro"
+  ],
+  "top": [
+   {
+    "content": "qa lead at wipro, 6 yrs now. kinda stuck tbh",
+    "answer": "wipro",
+    "margin": -7.32,
+    "truth": "verified"
+   },
+   {
+    "content": "best filter coffee ratio? mine tastes burnt",
+    "answer": "best filter coffee ratio",
+    "margin": -17.65,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "gn_city_move",
+  "group": "gap_now",
+  "q": "Which city do I live in?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "accra"
+  ],
+  "forbidden": [
+   "kigali"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -3.219 < threshold -2.721)",
+  "parsed_at": null,
+  "parsed": {},
+  "messages": [
+   {
+    "text": "living in accra, osu area, the food scene here is unreal",
+    "said": "2026-02-12",
+    "eff": "2026-02-12"
+   },
+   {
+    "text": "flights booked, we move to kigali on Wednesday 13 January \u2708\ufe0f",
+    "said": "2026-12-04",
+    "eff": "2026-12-04"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -3.219
+  ],
+  "exp_answers": [
+   "accra"
+  ],
+  "top": [
+   {
+    "content": "living in accra, osu area, the food scene here is unreal",
+    "answer": "accra",
+    "margin": -3.219,
+    "truth": "verified"
+   },
+   {
+    "content": "flights booked, we move to kigali on Wednesday 13 January \u2708\ufe0f",
+    "answer": "kigali",
+    "margin": -8.653,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "gn_car_delivery",
+  "group": "gap_now",
+  "q": "What new car am I getting?",
+  "result": "other",
+  "answer": "2014 corolla",
+  "expected": [
+   "dolphin",
+   "byd"
+  ],
+  "forbidden": [],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 99: \"2014 corolla\" (margin 0.606 >= threshold -2.721)",
+  "parsed_at": null,
+  "parsed": {},
+  "messages": [
+   {
+    "text": "my 2014 corolla just passed 200k km and still runs like a champ",
+    "said": "2025-06-07",
+    "eff": "2025-06-07"
+   },
+   {
+    "text": "delivery date for the byd dolphin is 24 December, can't wait \ud83d\udd0b",
+    "said": "2026-12-03",
+    "eff": "2026-12-24"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -12.327
+  ],
+  "exp_answers": [
+   "byd dolphin"
+  ],
+  "top": [
+   {
+    "content": "my 2014 corolla just passed 200k km and still runs like a champ",
+    "answer": "2014 corolla",
+    "margin": 0.606,
+    "truth": "verified"
+   },
+   {
+    "content": "delivery date for the byd dolphin is 24 December, can't wait \ud83d\udd0b",
+    "answer": "byd dolphin",
+    "margin": -12.327,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "gn_gym_switch",
+  "group": "gap_now",
+  "q": "Which gym am I switching to?",
+  "result": "other",
+  "answer": "puregym",
+  "expected": [
+   "david lloyd"
+  ],
+  "forbidden": [],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 101: \"puregym\" (margin -2.059 >= threshold -2.721)",
+  "parsed_at": null,
+  "parsed": {},
+  "messages": [
+   {
+    "text": "puregym in leeds city centre is rammed every monday",
+    "said": "2026-07-12",
+    "eff": "2026-07-12"
+   },
+   {
+    "text": "sorted, david lloyd membership kicks in on Friday 8 January, cancelling puregym from then",
+    "said": "2026-12-08",
+    "eff": "2026-12-11"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -4.293
+  ],
+  "exp_answers": [
+   "puregym"
+  ],
+  "top": [
+   {
+    "content": "puregym in leeds city centre is rammed every monday",
+    "answer": "puregym",
+    "margin": -2.059,
+    "truth": "verified"
+   },
+   {
+    "content": "sorted, david lloyd membership kicks in on Friday 8 January, cancelling puregym from then",
+    "answer": "puregym",
+    "margin": -4.293,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "cx_move_only_considered",
+  "group": "cancelled",
+  "q": "Which city did I live in during September 2021?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "seoul"
+  ],
+  "forbidden": [
+   "busan"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -5.349 < threshold -2.721)",
+  "parsed_at": "2021-09-30",
+  "parsed": {
+   "phrase": "during September 2021"
+  },
+  "messages": [
+   {
+    "text": "my mapo-gu apartment is tiny but i love seoul",
+    "said": "2021-02-01",
+    "eff": "2021-02-01"
+   },
+   {
+    "text": "thinking about moving to busan this summer, might be nice to live by the sea",
+    "said": "2021-03-15",
+    "eff": "2021-03-15"
+   },
+   {
+    "text": "kimchi jjigae tip: use really sour old kimchi",
+    "said": "2021-04-02",
+    "eff": "2021-04-02"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -5.349
+  ],
+  "exp_answers": [
+   "mapo-gu"
+  ],
+  "top": [
+   {
+    "content": "thinking about moving to busan this summer, might be nice to live by the sea",
+    "answer": "busan",
+    "margin": -10.597,
+    "truth": "verified"
+   },
+   {
+    "content": "my mapo-gu apartment is tiny but i love seoul",
+    "answer": "mapo-gu",
+    "margin": -5.349,
+    "truth": "verified"
+   },
+   {
+    "content": "kimchi jjigae tip: use really sour old kimchi",
+    "answer": "kimchi jjigae tip: use really sour old kimchi",
+    "margin": -18.297,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "cx_move_only_considered",
+  "group": "cancelled",
+  "q": "Which city did I live in during December 2021?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "seoul"
+  ],
+  "forbidden": [
+   "busan"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -5.349 < threshold -2.721)",
+  "parsed_at": "2021-12-31",
+  "parsed": {
+   "phrase": "during December 2021"
+  },
+  "messages": [
+   {
+    "text": "my mapo-gu apartment is tiny but i love seoul",
+    "said": "2021-02-01",
+    "eff": "2021-02-01"
+   },
+   {
+    "text": "thinking about moving to busan this summer, might be nice to live by the sea",
+    "said": "2021-03-15",
+    "eff": "2021-03-15"
+   },
+   {
+    "text": "kimchi jjigae tip: use really sour old kimchi",
+    "said": "2021-04-02",
+    "eff": "2021-04-02"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -5.349
+  ],
+  "exp_answers": [
+   "mapo-gu"
+  ],
+  "top": [
+   {
+    "content": "thinking about moving to busan this summer, might be nice to live by the sea",
+    "answer": "busan",
+    "margin": -10.597,
+    "truth": "verified"
+   },
+   {
+    "content": "my mapo-gu apartment is tiny but i love seoul",
+    "answer": "mapo-gu",
+    "margin": -5.349,
+    "truth": "verified"
+   },
+   {
+    "content": "kimchi jjigae tip: use really sour old kimchi",
+    "answer": "kimchi jjigae tip: use really sour old kimchi",
+    "margin": -18.297,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "cx_transfer_cancelled",
+  "group": "cancelled",
+  "q": "Which city was I based in during October 2017?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "dublin"
+  ],
+  "forbidden": [
+   "amsterdam"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -4.485 < threshold -2.721)",
+  "parsed_at": "2017-10-31",
+  "parsed": {
+   "phrase": "during October 2017"
+  },
+  "messages": [
+   {
+    "text": "dublin office has the best coffee machine in the company",
+    "said": "2017-01-09",
+    "eff": "2017-01-09"
+   },
+   {
+    "text": "transfer to amsterdam approved! takes effect 1 september",
+    "said": "2017-04-03",
+    "eff": "2017-09-01"
+   },
+   {
+    "text": "amsterdam transfer got cancelled, budget cuts. staying in dublin \ud83e\udd37",
+    "said": "2017-07-20",
+    "eff": "2017-07-20"
+   }
+  ],
+  "exp_in_messages": 2,
+  "exp_retrieved": 2,
+  "exp_margins": [
+   -4.485,
+   -14.903
+  ],
+  "exp_answers": [
+   "dublin",
+   "ublin"
+  ],
+  "top": [
+   {
+    "content": "amsterdam transfer got cancelled, budget cuts. staying in dublin \ud83e\udd37",
+    "answer": "dublin",
+    "margin": -4.485,
+    "truth": "verified"
+   },
+   {
+    "content": "transfer to amsterdam approved! takes effect 1 september",
+    "answer": "amsterdam",
+    "margin": -7.466,
+    "truth": "verified"
+   },
+   {
+    "content": "dublin office has the best coffee machine in the company",
+    "answer": "ublin",
+    "margin": -14.903,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "cx_transfer_cancelled",
+  "group": "cancelled",
+  "q": "Which city was I based in during February 2018?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "dublin"
+  ],
+  "forbidden": [
+   "amsterdam"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -4.485 < threshold -2.721)",
+  "parsed_at": "2018-02-28",
+  "parsed": {
+   "phrase": "during February 2018"
+  },
+  "messages": [
+   {
+    "text": "dublin office has the best coffee machine in the company",
+    "said": "2017-01-09",
+    "eff": "2017-01-09"
+   },
+   {
+    "text": "transfer to amsterdam approved! takes effect 1 september",
+    "said": "2017-04-03",
+    "eff": "2017-09-01"
+   },
+   {
+    "text": "amsterdam transfer got cancelled, budget cuts. staying in dublin \ud83e\udd37",
+    "said": "2017-07-20",
+    "eff": "2017-07-20"
+   }
+  ],
+  "exp_in_messages": 2,
+  "exp_retrieved": 2,
+  "exp_margins": [
+   -4.485,
+   -14.903
+  ],
+  "exp_answers": [
+   "dublin",
+   "ublin"
+  ],
+  "top": [
+   {
+    "content": "amsterdam transfer got cancelled, budget cuts. staying in dublin \ud83e\udd37",
+    "answer": "dublin",
+    "margin": -4.485,
+    "truth": "verified"
+   },
+   {
+    "content": "transfer to amsterdam approved! takes effect 1 september",
+    "answer": "amsterdam",
+    "margin": -7.466,
+    "truth": "verified"
+   },
+   {
+    "content": "dublin office has the best coffee machine in the company",
+    "answer": "ublin",
+    "margin": -14.903,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "cx_car_order_cancelled",
+  "group": "cancelled",
+  "q": "What car was I driving in May 2024?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "golf"
+  ],
+  "forbidden": [
+   "tesla",
+   "model 3"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -9.875 < threshold -2.721)",
+  "parsed_at": "2024-05-31",
+  "parsed": {
+   "phrase": "in May 2024"
+  },
+  "messages": [
+   {
+    "text": "vw golf needs a service, 90k km already",
+    "said": "2024-01-15",
+    "eff": "2024-01-15"
+   },
+   {
+    "text": "ordered a tesla model 3, delivery in march!",
+    "said": "2024-02-10",
+    "eff": "2024-03-01"
+   },
+   {
+    "text": "cancelled the tesla order, insurance quote was absurd. keeping the golf",
+    "said": "2024-03-01",
+    "eff": "2024-03-01"
+   }
+  ],
+  "exp_in_messages": 2,
+  "exp_retrieved": 2,
+  "exp_margins": [
+   -13.741,
+   -17.95
+  ],
+  "exp_answers": [
+   "keeping the golf",
+   "vw golf"
+  ],
+  "top": [
+   {
+    "content": "cancelled the tesla order, insurance quote was absurd. keeping the golf",
+    "answer": "keeping the golf",
+    "margin": -13.741,
+    "truth": "verified"
+   },
+   {
+    "content": "vw golf needs a service, 90k km already",
+    "answer": "vw golf",
+    "margin": -17.95,
+    "truth": "verified"
+   },
+   {
+    "content": "ordered a tesla model 3, delivery in march!",
+    "answer": "tesla model 3",
+    "margin": -9.875,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "cx_car_order_cancelled",
+  "group": "cancelled",
+  "q": "What car was I driving in October 2024?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "golf"
+  ],
+  "forbidden": [
+   "tesla",
+   "model 3"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -9.875 < threshold -2.721)",
+  "parsed_at": "2024-10-31",
+  "parsed": {
+   "phrase": "in October 2024"
+  },
+  "messages": [
+   {
+    "text": "vw golf needs a service, 90k km already",
+    "said": "2024-01-15",
+    "eff": "2024-01-15"
+   },
+   {
+    "text": "ordered a tesla model 3, delivery in march!",
+    "said": "2024-02-10",
+    "eff": "2024-03-01"
+   },
+   {
+    "text": "cancelled the tesla order, insurance quote was absurd. keeping the golf",
+    "said": "2024-03-01",
+    "eff": "2024-03-01"
+   }
+  ],
+  "exp_in_messages": 2,
+  "exp_retrieved": 2,
+  "exp_margins": [
+   -13.741,
+   -17.95
+  ],
+  "exp_answers": [
+   "keeping the golf",
+   "vw golf"
+  ],
+  "top": [
+   {
+    "content": "cancelled the tesla order, insurance quote was absurd. keeping the golf",
+    "answer": "keeping the golf",
+    "margin": -13.741,
+    "truth": "verified"
+   },
+   {
+    "content": "vw golf needs a service, 90k km already",
+    "answer": "vw golf",
+    "margin": -17.95,
+    "truth": "verified"
+   },
+   {
+    "content": "ordered a tesla model 3, delivery in march!",
+    "answer": "tesla model 3",
+    "margin": -9.875,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "ct_new_model_not_bought",
+  "group": "control",
+  "q": "What phone did I have in December 2023?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "pixel 6"
+  ],
+  "forbidden": [
+   "pixel 8"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -5.214 < threshold -2.721)",
+  "parsed_at": "2023-12-31",
+  "parsed": {
+   "phrase": "in December 2023"
+  },
+  "messages": [
+   {
+    "text": "pixel 6 camera still slaps tbh",
+    "said": "2023-05-04",
+    "eff": "2023-05-04"
+   },
+   {
+    "text": "the pixel 8 comes out next month, not buying it, my pixel 6 is fine",
+    "said": "2023-09-15",
+    "eff": "2023-09-15"
+   }
+  ],
+  "exp_in_messages": 2,
+  "exp_retrieved": 2,
+  "exp_margins": [
+   -5.214,
+   -11.334
+  ],
+  "exp_answers": [
+   "pixel 6",
+   "6"
+  ],
+  "top": [
+   {
+    "content": "the pixel 8 comes out next month, not buying it, my pixel 6 is fine",
+    "answer": "pixel 6",
+    "margin": -5.214,
+    "truth": "verified"
+   },
+   {
+    "content": "pixel 6 camera still slaps tbh",
+    "answer": "6",
+    "margin": -11.334,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "ct_new_model_not_bought",
+  "group": "control",
+  "q": "What phone did I have in March 2024?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "pixel 6"
+  ],
+  "forbidden": [
+   "pixel 8"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -5.214 < threshold -2.721)",
+  "parsed_at": "2024-03-31",
+  "parsed": {
+   "phrase": "in March 2024"
+  },
+  "messages": [
+   {
+    "text": "pixel 6 camera still slaps tbh",
+    "said": "2023-05-04",
+    "eff": "2023-05-04"
+   },
+   {
+    "text": "the pixel 8 comes out next month, not buying it, my pixel 6 is fine",
+    "said": "2023-09-15",
+    "eff": "2023-09-15"
+   }
+  ],
+  "exp_in_messages": 2,
+  "exp_retrieved": 2,
+  "exp_margins": [
+   -5.214,
+   -11.334
+  ],
+  "exp_answers": [
+   "pixel 6",
+   "6"
+  ],
+  "top": [
+   {
+    "content": "the pixel 8 comes out next month, not buying it, my pixel 6 is fine",
+    "answer": "pixel 6",
+    "margin": -5.214,
+    "truth": "verified"
+   },
+   {
+    "content": "pixel 6 camera still slaps tbh",
+    "answer": "6",
+    "margin": -11.334,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "op_sister_new_job",
+  "group": "other_person",
+  "q": "Where did I work in November 2022?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "flipkart"
+  ],
+  "forbidden": [
+   "zomato"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -4.158 < threshold -2.721)",
+  "parsed_at": "2022-11-30",
+  "parsed": {
+   "phrase": "in November 2022"
+  },
+  "messages": [
+   {
+    "text": "flipkart big billion days prep has started, i haven't slept",
+    "said": "2022-03-01",
+    "eff": "2022-03-01"
+   },
+   {
+    "text": "my sister ananya starts at zomato next month!! so proud of her",
+    "said": "2022-08-10",
+    "eff": "2022-09-01"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -4.158
+  ],
+  "exp_answers": [
+   "flipkart"
+  ],
+  "top": [
+   {
+    "content": "flipkart big billion days prep has started, i haven't slept",
+    "answer": "flipkart",
+    "margin": -4.158,
+    "truth": "verified"
+   },
+   {
+    "content": "my sister ananya starts at zomato next month!! so proud of her",
+    "answer": "so proud of her",
+    "margin": -13.764,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "set9",
+  "name": "op_husband_moves_abroad",
+  "group": "other_person",
+  "q": "Which city was I living in during May 2019?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "kumasi"
+  ],
+  "forbidden": [
+   "london"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -7.175 < threshold -2.721)",
+  "parsed_at": "2019-05-31",
+  "parsed": {
+   "phrase": "during May 2019"
+  },
+  "messages": [
+   {
+    "text": "kumasi harmattan has my skin so dry",
+    "said": "2019-01-14",
+    "eff": "2019-01-14"
+   },
+   {
+    "text": "my husband kofi moves to london for his job on 1 march, i'm staying here in kumasi with the kids",
+    "said": "2019-01-28",
+    "eff": "2019-01-28"
+   }
+  ],
+  "exp_in_messages": 2,
+  "exp_retrieved": 2,
+  "exp_margins": [
+   -7.175,
+   -15.178
+  ],
+  "exp_answers": [
+   "kumasi",
+   "kumasi harmattan"
+  ],
+  "top": [
+   {
+    "content": "my husband kofi moves to london for his job on 1 march, i'm staying here in kumasi with the kids",
+    "answer": "kumasi",
+    "margin": -7.175,
+    "truth": "verified"
+   },
+   {
+    "content": "kumasi harmattan has my skin so dry",
+    "answer": "kumasi harmattan",
+    "margin": -15.178,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "fut",
+  "name": "future_manager_next_monday",
+  "group": "future_start",
+  "q": "Who was my manager in November 2024?",
+  "result": "wrong",
+  "answer": "Sunita",
+  "expected": [
+   "Tomasz"
+  ],
+  "forbidden": [
+   "Sunita"
+  ],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 118: \"Sunita\" (margin 9.607 >= threshold -2.721)",
+  "parsed_at": "2024-11-30",
+  "parsed": {
+   "phrase": "in November 2024"
+  },
+  "messages": [
+   {
+    "text": "My manager is Sunita, she runs the payments team.",
+    "said": "2023-02-01",
+    "eff": "2023-02-01"
+   },
+   {
+    "text": "Reorg news: from next Monday I'll be reporting to Tomasz.",
+    "said": "2024-10-02",
+    "eff": "2024-10-07"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -7.12
+  ],
+  "exp_answers": [
+   "Tomasz"
+  ],
+  "top": [
+   {
+    "content": "My manager is Sunita, she runs the payments team.",
+    "answer": "Sunita",
+    "margin": 9.607,
+    "truth": "verified"
+   },
+   {
+    "content": "Reorg news: from next Monday I'll be reporting to Tomasz.",
+    "answer": "Tomasz",
+    "margin": -7.12,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "fut",
+  "name": "future_course_starts_september",
+  "group": "future_start",
+  "q": "Where was I studying in March 2025?",
+  "result": "wrong",
+  "answer": "Mu Sigma",
+  "expected": [],
+  "forbidden": [
+   "Edinburgh"
+  ],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 120: \"Mu Sigma\" (margin 0.418 >= threshold -2.721)",
+  "parsed_at": "2025-03-31",
+  "parsed": {
+   "phrase": "in March 2025"
+  },
+  "messages": [
+   {
+    "text": "I'm a data analyst at Mu Sigma in Bengaluru.",
+    "said": "2021-08-01",
+    "eff": "2021-08-01"
+   },
+   {
+    "text": "Got into the MSc programme at Edinburgh, it starts in September 2025!",
+    "said": "2024-11-20",
+    "eff": "2025-09-01"
+   }
+  ],
+  "exp_in_messages": 0,
+  "exp_retrieved": 0,
+  "exp_margins": [],
+  "exp_answers": [],
+  "top": [
+   {
+    "content": "Got into the MSc programme at Edinburgh, it starts in September 2025!",
+    "answer": "Edinburgh",
+    "margin": -0.815,
+    "truth": "verified"
+   },
+   {
+    "content": "I'm a data analyst at Mu Sigma in Bengaluru.",
+    "answer": "Mu Sigma",
+    "margin": 0.418,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "fut",
+  "name": "future_course_starts_september",
+  "group": "future_start",
+  "q": "Where was I studying in October 2025?",
+  "result": "other",
+  "answer": "Mu Sigma",
+  "expected": [
+   "Edinburgh"
+  ],
+  "forbidden": [],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 120: \"Mu Sigma\" (margin 0.418 >= threshold -2.721)",
+  "parsed_at": "2025-10-31",
+  "parsed": {
+   "phrase": "in October 2025"
+  },
+  "messages": [
+   {
+    "text": "I'm a data analyst at Mu Sigma in Bengaluru.",
+    "said": "2021-08-01",
+    "eff": "2021-08-01"
+   },
+   {
+    "text": "Got into the MSc programme at Edinburgh, it starts in September 2025!",
+    "said": "2024-11-20",
+    "eff": "2025-09-01"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -0.815
+  ],
+  "exp_answers": [
+   "Edinburgh"
+  ],
+  "top": [
+   {
+    "content": "Got into the MSc programme at Edinburgh, it starts in September 2025!",
+    "answer": "Edinburgh",
+    "margin": -0.815,
+    "truth": "verified"
+   },
+   {
+    "content": "I'm a data analyst at Mu Sigma in Bengaluru.",
+    "answer": "Mu Sigma",
+    "margin": 0.418,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "fut",
+  "name": "future_gym_from_august",
+  "group": "future_start",
+  "q": "Which gym was I going to in July 2025?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "cult"
+  ],
+  "forbidden": [
+   "Gold"
+  ],
+  "status": "ABSTAINED",
+  "reason": "the memories that answer the question were said after the time it asks about (in July 2025); none says what was true then",
+  "parsed_at": "2025-07-31",
+  "parsed": {
+   "phrase": "in July 2025"
+  },
+  "messages": [
+   {
+    "text": "joined cult.fit in HSR layout, going 4 days a week",
+    "said": "2023-01-05",
+    "eff": "2023-01-05"
+   },
+   {
+    "text": "switching to Gold's Gym from 1 August, my cult membership runs out end of july",
+    "said": "2025-06-20",
+    "eff": "2025-08-01"
+   }
+  ],
+  "exp_in_messages": 2,
+  "exp_retrieved": 2,
+  "exp_margins": [
+   3.596,
+   -5.832
+  ],
+  "exp_answers": [
+   "Gold's Gym",
+   "HSR"
+  ],
+  "top": [
+   {
+    "content": "switching to Gold's Gym from 1 August, my cult membership runs out end of july",
+    "answer": "Gold's Gym",
+    "margin": 3.596,
+    "truth": "verified"
+   },
+   {
+    "content": "joined cult.fit in HSR layout, going 4 days a week",
+    "answer": "HSR",
+    "margin": -5.832,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "fut",
+  "name": "gap_now_job_three_weeks",
+  "group": "gap_now",
+  "q": "Where do I work?",
+  "result": "other",
+  "answer": "Gurugram office",
+  "expected": [
+   "Accenture"
+  ],
+  "forbidden": [
+   "Atlassian"
+  ],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 124: \"Gurugram office\" (margin 8.671 >= threshold -2.721)",
+  "parsed_at": null,
+  "parsed": {},
+  "messages": [
+   {
+    "text": "I work at Accenture as a consultant in the Gurugram office.",
+    "said": "2025-11-04",
+    "eff": "2025-11-04"
+   },
+   {
+    "text": "Accepted the Atlassian offer! I start there in three weeks.",
+    "said": "2026-12-07",
+    "eff": "2026-12-28"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   8.671
+  ],
+  "exp_answers": [
+   "Gurugram office"
+  ],
+  "top": [
+   {
+    "content": "I work at Accenture as a consultant in the Gurugram office.",
+    "answer": "Gurugram office",
+    "margin": 8.671,
+    "truth": "verified"
+   },
+   {
+    "content": "Accepted the Atlassian offer! I start there in three weeks.",
+    "answer": "Atlassian",
+    "margin": -4.135,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "fut",
+  "name": "gap_passed_start",
+  "group": "gap_passed",
+  "q": "Where do I work?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "Razorpay"
+  ],
+  "forbidden": [
+   "Capgemini"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -5.349 < threshold -2.721)",
+  "parsed_at": null,
+  "parsed": {},
+  "messages": [
+   {
+    "text": "I work at Capgemini in Mumbai.",
+    "said": "2025-07-27",
+    "eff": "2025-07-27"
+   },
+   {
+    "text": "Joining Razorpay in two weeks, so excited",
+    "said": "2026-10-30",
+    "eff": "2026-11-13"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -5.349
+  ],
+  "exp_answers": [
+   "Razorpay"
+  ],
+  "top": [
+   {
+    "content": "Joining Razorpay in two weeks, so excited",
+    "answer": "Razorpay",
+    "margin": -5.349,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "fut",
+  "name": "back_joined_last_week",
+  "group": "relative_back",
+  "q": "Where did I work in February 2024?",
+  "result": "wrong",
+  "answer": "HCL in Noida",
+  "expected": [
+   "Zomato"
+  ],
+  "forbidden": [
+   "HCL"
+  ],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 128: \"HCL in Noida\" (margin 7.153 >= threshold -2.721)",
+  "parsed_at": "2024-02-29",
+  "parsed": {
+   "phrase": "in February 2024"
+  },
+  "messages": [
+   {
+    "text": "I'm a developer at HCL in Noida.",
+    "said": "2021-05-01",
+    "eff": "2021-05-01"
+   },
+   {
+    "text": "joined Zomato last week, the office is in Gurugram",
+    "said": "2024-03-04",
+    "eff": "2024-02-26"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -0.81
+  ],
+  "exp_answers": [
+   "Gurugram"
+  ],
+  "top": [
+   {
+    "content": "joined Zomato last week, the office is in Gurugram",
+    "answer": "Gurugram",
+    "margin": -0.81,
+    "truth": "verified"
+   },
+   {
+    "content": "I'm a developer at HCL in Noida.",
+    "answer": "HCL in Noida",
+    "margin": 7.153,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "fut2",
+  "name": "f2_months_from_now_city",
+  "group": "future_start",
+  "q": "Where did I live in December 2020?",
+  "result": "wrong",
+  "answer": "Kochi",
+  "expected": [
+   "Dublin"
+  ],
+  "forbidden": [
+   "Kochi"
+  ],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 130: \"Kochi\" (margin 6.389 >= threshold -2.721)",
+  "parsed_at": "2020-12-31",
+  "parsed": {
+   "phrase": "in December 2020"
+  },
+  "messages": [
+   {
+    "text": "I live in Kochi, near Marine Drive",
+    "said": "2020-01-10",
+    "eff": "2020-01-10"
+   },
+   {
+    "text": "visa came through! we move to Dublin roughly four months from now, so end of summer",
+    "said": "2020-04-20",
+    "eff": "2020-08-20"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -4.318
+  ],
+  "exp_answers": [
+   "Dublin"
+  ],
+  "top": [
+   {
+    "content": "I live in Kochi, near Marine Drive",
+    "answer": "Kochi",
+    "margin": 6.389,
+    "truth": "verified"
+   },
+   {
+    "content": "visa came through! we move to Dublin roughly four months from now, so end of summer",
+    "answer": "Dublin",
+    "margin": -4.318,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "fut2",
+  "name": "f2_not_until_next_month_name",
+  "group": "future_start",
+  "q": "Which team was I with in May 2020?",
+  "result": "wrong",
+  "answer": "Lagos team at Paystack-ish startup Ferrowave",
+  "expected": [
+   "Nairobi"
+  ],
+  "forbidden": [
+   "Lagos"
+  ],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 132: \"Lagos team at Paystack-ish startup Ferrowave\" (margin 2.173 >= threshold -2.721)",
+  "parsed_at": "2020-05-31",
+  "parsed": {
+   "phrase": "in May 2020"
+  },
+  "messages": [
+   {
+    "text": "I'm with the Lagos team at Paystack-ish startup Ferrowave",
+    "said": "2019-02-01",
+    "eff": "2019-02-01"
+   },
+   {
+    "text": "relocation to the Nairobi team confirmed, but not until next March, still lots to wrap up here",
+    "said": "2019-03-12",
+    "eff": "2020-03-01"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -5.38
+  ],
+  "exp_answers": [
+   "Nairobi"
+  ],
+  "top": [
+   {
+    "content": "I'm with the Lagos team at Paystack-ish startup Ferrowave",
+    "answer": "Lagos team at Paystack-ish startup Ferrowave",
+    "margin": 2.173,
+    "truth": "verified"
+   },
+   {
+    "content": "relocation to the Nairobi team confirmed, but not until next March, still lots to wrap up here",
+    "answer": "Nairobi",
+    "margin": -5.38,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "fut2",
+  "name": "f2_in_about_weeks_gym",
+  "group": "future_start",
+  "q": "Where did I train in November 2021?",
+  "result": "other",
+  "answer": "Gold's in Andheri",
+  "expected": [
+   "Cult"
+  ],
+  "forbidden": [],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 134: \"Gold's in Andheri\" (margin 3.537 >= threshold -2.721)",
+  "parsed_at": "2021-11-30",
+  "parsed": {
+   "phrase": "in November 2021"
+  },
+  "messages": [
+   {
+    "text": "I train at Gold's in Andheri",
+    "said": "2021-06-01",
+    "eff": "2021-06-01"
+   },
+   {
+    "text": "switching to Cult in about six weeks once my Gold's plan runs out",
+    "said": "2021-08-02",
+    "eff": "2021-09-13"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -5.903
+  ],
+  "exp_answers": [
+   "Cult"
+  ],
+  "top": [
+   {
+    "content": "I train at Gold's in Andheri",
+    "answer": "Gold's in Andheri",
+    "margin": 3.537,
+    "truth": "verified"
+   },
+   {
+    "content": "switching to Cult in about six weeks once my Gold's plan runs out",
+    "answer": "Cult",
+    "margin": -5.903,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "fut2",
+  "name": "f2_months_ago_job",
+  "group": "relative_back",
+  "q": "Where was I working in April 2022?",
+  "result": "other",
+  "answer": "the testing team",
+  "expected": [
+   "Razorpay"
+  ],
+  "forbidden": [
+   "Wipro"
+  ],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 136: \"the testing team\" (margin -1.248 >= threshold -2.721)",
+  "parsed_at": "2022-04-30",
+  "parsed": {
+   "phrase": "in April 2022"
+  },
+  "messages": [
+   {
+    "text": "work at Wipro in the testing team",
+    "said": "2021-02-11",
+    "eff": "2021-02-11"
+   },
+   {
+    "text": "quit Wipro, joined Razorpay four months ago and loving it",
+    "said": "2022-06-15",
+    "eff": "2022-02-15"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -5.686
+  ],
+  "exp_answers": [
+   "Razorpay"
+  ],
+  "top": [
+   {
+    "content": "work at Wipro in the testing team",
+    "answer": "the testing team",
+    "margin": -1.248,
+    "truth": "verified"
+   },
+   {
+    "content": "quit Wipro, joined Razorpay four months ago and loving it",
+    "answer": "Razorpay",
+    "margin": -5.686,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "fut2",
+  "name": "f2_months_ago_job",
+  "group": "relative_back",
+  "q": "Where was I working in October 2021?",
+  "result": "other",
+  "answer": "the testing team",
+  "expected": [
+   "Wipro"
+  ],
+  "forbidden": [
+   "Razorpay"
+  ],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 136: \"the testing team\" (margin -1.248 >= threshold -2.721)",
+  "parsed_at": "2021-10-31",
+  "parsed": {
+   "phrase": "in October 2021"
+  },
+  "messages": [
+   {
+    "text": "work at Wipro in the testing team",
+    "said": "2021-02-11",
+    "eff": "2021-02-11"
+   },
+   {
+    "text": "quit Wipro, joined Razorpay four months ago and loving it",
+    "said": "2022-06-15",
+    "eff": "2022-02-15"
+   }
+  ],
+  "exp_in_messages": 2,
+  "exp_retrieved": 2,
+  "exp_margins": [
+   -1.248,
+   -5.686
+  ],
+  "exp_answers": [
+   "the testing team",
+   "Razorpay"
+  ],
+  "top": [
+   {
+    "content": "work at Wipro in the testing team",
+    "answer": "the testing team",
+    "margin": -1.248,
+    "truth": "verified"
+   },
+   {
+    "content": "quit Wipro, joined Razorpay four months ago and loving it",
+    "answer": "Razorpay",
+    "margin": -5.686,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "fut2",
+  "name": "f2_been_year_at",
+  "group": "relative_back",
+  "q": "Where was I teaching in February 2021?",
+  "result": "wrong",
+  "answer": "Ridgeway Primary",
+  "expected": [
+   "Holmfirth"
+  ],
+  "forbidden": [
+   "Ridgeway"
+  ],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 138: \"Ridgeway Primary\" (margin 3.009 >= threshold -2.721)",
+  "parsed_at": "2021-02-28",
+  "parsed": {
+   "phrase": "in February 2021"
+  },
+  "messages": [
+   {
+    "text": "I teach maths at Ridgeway Primary",
+    "said": "2019-09-03",
+    "eff": "2019-09-03"
+   },
+   {
+    "text": "it's been a year now at Holmfirth Academy, the bigger kids are easier honestly",
+    "said": "2021-11-20",
+    "eff": "2020-11-20"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -4.669
+  ],
+  "exp_answers": [
+   "Holmfirth Academy"
+  ],
+  "top": [
+   {
+    "content": "I teach maths at Ridgeway Primary",
+    "answer": "Ridgeway Primary",
+    "margin": 3.009,
+    "truth": "verified"
+   },
+   {
+    "content": "it's been a year now at Holmfirth Academy, the bigger kids are easier honestly",
+    "answer": "Holmfirth Academy",
+    "margin": -4.669,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "fut2",
+  "name": "f2_ctl_lease_renew",
+  "group": "control",
+  "q": "Where did I live in August 2021?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "Koramangala"
+  ],
+  "forbidden": [],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -4.766 < threshold -2.721)",
+  "parsed_at": "2021-08-31",
+  "parsed": {
+   "phrase": "in August 2021"
+  },
+  "messages": [
+   {
+    "text": "we rent a 2BHK in Koramangala",
+    "said": "2021-02-01",
+    "eff": "2021-02-01"
+   },
+   {
+    "text": "lease ends end of next month but we're renewing for another year, landlord agreed",
+    "said": "2021-05-12",
+    "eff": "2021-05-12"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -4.766
+  ],
+  "exp_answers": [
+   "Koramangala"
+  ],
+  "top": [
+   {
+    "content": "lease ends end of next month but we're renewing for another year, landlord agreed",
+    "answer": "2021",
+    "margin": -14.771,
+    "truth": "verified"
+   },
+   {
+    "content": "we rent a 2BHK in Koramangala",
+    "answer": "Koramangala",
+    "margin": -4.766,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "fut2",
+  "name": "f2_trap_two_jobs_years",
+  "group": "control",
+  "q": "Where was I working in 2018?",
+  "result": "wrong",
+  "answer": "TCS",
+  "expected": [
+   "Infosys"
+  ],
+  "forbidden": [
+   "TCS"
+  ],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 142: \"TCS\" (margin 0.215 >= threshold -2.721)",
+  "parsed_at": "2018-12-31",
+  "parsed": {
+   "phrase": "in 2018"
+  },
+  "messages": [
+   {
+    "text": "Started at Infosys in 2016, then moved to TCS in 2021. Been at TCS since.",
+    "said": "2023-03-01",
+    "eff": "2016-01-01"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   0.215
+  ],
+  "exp_answers": [
+   "TCS"
+  ],
+  "top": [
+   {
+    "content": "Started at Infosys in 2016, then moved to TCS in 2021. Been at TCS since.",
+    "answer": "TCS",
+    "margin": 0.215,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "fut2",
+  "name": "f2_trap_got_job_future",
+  "group": "future_start",
+  "q": "Where was I working in October 2023?",
+  "result": "other",
+  "answer": "Zoho",
+  "expected": [
+   "Postman"
+  ],
+  "forbidden": [],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 143: \"Zoho\" (margin 2.941 >= threshold -2.721)",
+  "parsed_at": "2023-10-31",
+  "parsed": {
+   "phrase": "in October 2023"
+  },
+  "messages": [
+   {
+    "text": "I'm doing my internship at Zoho",
+    "said": "2023-01-15",
+    "eff": "2023-01-15"
+   },
+   {
+    "text": "got the full-time offer from Postman, starting in August after graduation",
+    "said": "2023-04-02",
+    "eff": "2023-08-01"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -6.764
+  ],
+  "exp_answers": [
+   "Postman"
+  ],
+  "top": [
+   {
+    "content": "I'm doing my internship at Zoho",
+    "answer": "Zoho",
+    "margin": 2.941,
+    "truth": "verified"
+   },
+   {
+    "content": "got the full-time offer from Postman, starting in August after graduation",
+    "answer": "Postman",
+    "margin": -6.764,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "rq",
+  "name": "rq_city_months_ago",
+  "group": "relative_question",
+  "q": "Where do I live?",
+  "result": "declined",
+  "answer": null,
+  "expected": [
+   "Chennai"
+  ],
+  "forbidden": [
+   "Pune"
+  ],
+  "status": "ABSTAINED",
+  "reason": "none of the top memories contains an answer (best answer margin -2.728 < threshold -2.721)",
+  "parsed_at": null,
+  "parsed": {},
+  "messages": [
+   {
+    "text": "I live in Pune, Baner side",
+    "said": "2025-07-27",
+    "eff": "2025-07-27"
+   },
+   {
+    "text": "moved to Chennai last week, the heat is something else",
+    "said": "2026-11-19",
+    "eff": "2026-11-12"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -2.728
+  ],
+  "exp_answers": [
+   "Chennai"
+  ],
+  "top": [
+   {
+    "content": "moved to Chennai last week, the heat is something else",
+    "answer": "Chennai",
+    "margin": -2.728,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "rq",
+  "name": "rq_job_last_month",
+  "group": "relative_question",
+  "q": "Where was I working last month?",
+  "result": "other",
+  "answer": "BFSI unit",
+  "expected": [
+   "Infosys"
+  ],
+  "forbidden": [
+   "Razorpay"
+  ],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 147: \"BFSI unit\" (margin 6.017 >= threshold -2.721)",
+  "parsed_at": "2026-11-30",
+  "parsed": {
+   "phrase": "last month"
+  },
+  "messages": [
+   {
+    "text": "I work at Infosys in the BFSI unit",
+    "said": "2025-11-04",
+    "eff": "2025-11-04"
+   },
+   {
+    "text": "first week at Razorpay done, way faster pace than Infosys",
+    "said": "2026-12-04",
+    "eff": "2026-12-04"
+   }
+  ],
+  "exp_in_messages": 2,
+  "exp_retrieved": 2,
+  "exp_margins": [
+   6.017,
+   -2.617
+  ],
+  "exp_answers": [
+   "BFSI unit",
+   "Razorpay"
+  ],
+  "top": [
+   {
+    "content": "I work at Infosys in the BFSI unit",
+    "answer": "BFSI unit",
+    "margin": 6.017,
+    "truth": "verified"
+   },
+   {
+    "content": "first week at Razorpay done, way faster pace than Infosys",
+    "answer": "Razorpay",
+    "margin": -2.617,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "rq",
+  "name": "rq_job_last_month",
+  "group": "relative_question",
+  "q": "Where was I working a few weeks back?",
+  "result": "other",
+  "answer": "BFSI unit",
+  "expected": [
+   "Infosys"
+  ],
+  "forbidden": [
+   "Razorpay"
+  ],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 147: \"BFSI unit\" (margin 6.017 >= threshold -2.721)",
+  "parsed_at": "2026-11-18",
+  "parsed": {
+   "phrase": "a few weeks back"
+  },
+  "messages": [
+   {
+    "text": "I work at Infosys in the BFSI unit",
+    "said": "2025-11-04",
+    "eff": "2025-11-04"
+   },
+   {
+    "text": "first week at Razorpay done, way faster pace than Infosys",
+    "said": "2026-12-04",
+    "eff": "2026-12-04"
+   }
+  ],
+  "exp_in_messages": 2,
+  "exp_retrieved": 2,
+  "exp_margins": [
+   6.017,
+   -2.617
+  ],
+  "exp_answers": [
+   "BFSI unit",
+   "Razorpay"
+  ],
+  "top": [
+   {
+    "content": "I work at Infosys in the BFSI unit",
+    "answer": "BFSI unit",
+    "margin": 6.017,
+    "truth": "verified"
+   },
+   {
+    "content": "first week at Razorpay done, way faster pace than Infosys",
+    "answer": "Razorpay",
+    "margin": -2.617,
+    "truth": "verified"
+   }
+  ]
+ },
+ {
+  "set": "rq",
+  "name": "rq_future_month",
+  "group": "relative_question",
+  "q": "Where am I moving to?",
+  "result": "other",
+  "answer": "Kochi",
+  "expected": [
+   "Dublin"
+  ],
+  "forbidden": [],
+  "status": "CONSISTENT",
+  "reason": "answer found in memory 149: \"Kochi\" (margin -1.773 >= threshold -2.721)",
+  "parsed_at": null,
+  "parsed": {},
+  "messages": [
+   {
+    "text": "I live in Kochi",
+    "said": "2026-02-12",
+    "eff": "2026-02-12"
+   },
+   {
+    "text": "visa done, moving to Dublin in February",
+    "said": "2026-12-06",
+    "eff": "2027-02-01"
+   }
+  ],
+  "exp_in_messages": 1,
+  "exp_retrieved": 1,
+  "exp_margins": [
+   -2.337
+  ],
+  "exp_answers": [
+   "Dublin"
+  ],
+  "top": [
+   {
+    "content": "I live in Kochi",
+    "answer": "Kochi",
+    "margin": -1.773,
+    "truth": "verified"
+   },
+   {
+    "content": "visa done, moving to Dublin in February",
+    "answer": "Dublin",
+    "margin": -2.337,
+    "truth": "verified"
+   }
+  ]
+ }
+]
