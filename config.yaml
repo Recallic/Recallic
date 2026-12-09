@@ -188,6 +188,15 @@ recall:
     # is backdated whole ("moved to Porto 3 years ago... lived in Lisbon before").
     future_starts: true
     relative_starts: true
+    # date_questions / dated_changes (10 Dec 2026, eval/results/as_of/reader_fixes): "on 20 May 2022" in a question is
+    # that day ("early 2023" ends in April); and a later message that dates a change of the user's situation replaces
+    # the earlier value even when the reader is unsure of it (not someone else's, not "same role", not a cancelled
+    # plan). Held-out set 10 (91 q, run once, correction group apart): old 29/18 -> date_questions 46/17 ->
+    # + dated_changes 48/14 (correct / wrong); traps 16/2 both. dated_changes ON since 10 Dec 2026 (owner's decision).
+    # Known cost: corrections ("I said Kestrel, typo, it's Kessel") answer the mistaken value; date_questions turns 4
+    # such declines into wrong answers (correction group 3/5 -> 2/10).
+    date_questions: true
+    dated_changes: true
     # durations: "worked at Infosys for three years", "moved here two years ago" count from when the fact began.
     # OFF: on fresh set 7 it added 3 correct and 1 wrong ("moved to Porto 3 years ago... lived in Lisbon before" ->
     # "Lisbon" for 2024).

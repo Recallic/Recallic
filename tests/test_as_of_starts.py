@@ -194,3 +194,21 @@ def test_cancelled_before_start(starts_on):
     unrelated = mem("cancelled my gym membership", "2023-07-20")
     assert as_of.cancelled_before_start(plan, [plan, cancel])
     assert not as_of.cancelled_before_start(plan, [plan, unrelated])
+
+
+@pytest.mark.parametrize("q, at", [
+    ("Who was my manager in early 2023?", "2023-04-30"),
+    ("Where did I live in mid-2022?", "2022-06-30"),
+    ("Where did I live in late 2021?", "2021-12-31"),
+    ("Where did I work in 2020?", "2020-12-31"),
+])
+def test_part_of_year(q, at):
+    p = as_of.parse(q, NOW)
+    assert datetime.fromtimestamp(p["at"], tz=settings.tz()).strftime("%Y-%m-%d") == at
+
+
+def test_names_earlier_value(starts_on):
+    old = mem("Joined Stripe as a support engineer", "2022-01-10")
+    change = mem("Left Stripe for Plaid, start date is next week", "2025-02-03")
+    assert as_of.names_earlier_value(dict(change, answer="Left Stripe"), [old, change])
+    assert not as_of.names_earlier_value(dict(change, answer="Plaid"), [old, change])

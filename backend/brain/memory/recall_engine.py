@@ -1156,7 +1156,7 @@ class RecallEngine:
                 # before it began.
                 changes = []
                 if (settings.get("recall.as_of", {}) or {}).get("dated_changes", False):
-                    from backend.brain.features.as_of import cancelled_before_start, change_for_user, dated_change
+                    from backend.brain.features.as_of import cancelled_before_start, change_for_user, dated_change, names_earlier_value
                     from backend.brain.features.facts import change_values
                     taken = {id(m) for m, _ in accepted}
                     changes = [(m, out) for m, out in zip(final, memories)
@@ -1166,7 +1166,8 @@ class RecallEngine:
                                and (about_the_user(m.get("content")) or plans_a_change(m.get("content")))
                                and (dated_change(m) or states_change(m.get("content"), query)
                                     or _norm_answer(m.get("answer")) in change_values(m.get("content")))
-                               and change_for_user(m, query) and not cancelled_before_start(m, final)]
+                               and change_for_user(m, query) and not cancelled_before_start(m, final)
+                               and not names_earlier_value(m, final)]
                 if not accepted and not changes:
                     return None
                 if not accepted:

@@ -34,7 +34,7 @@ _FORMS = [
     ("day", re.compile(rf"\b(?:on|as\s+of)\s+(?:the\s+)?(?P<day>\d{{1,2}})(?:st|nd|rd|th)?\s+(?:of\s+)?{_MONTH}\s*,?\s+{_YEAR}\b", re.I)),
     ("day", re.compile(rf"\b(?:on|as\s+of)\s+{_MONTH}\s+(?:the\s+)?(?P<day>\d{{1,2}})(?:st|nd|rd|th)?\s*,?\s+{_YEAR}\b", re.I)),
     ("month_year", re.compile(rf"\b(?:in|during|by|around|back\s+in|as\s+of)\s+(?:early\s+|late\s+|mid-?\s*)?{_MONTH}\s*,?\s+{_YEAR}\b", re.I)),
-    ("year", re.compile(rf"\b(?:in|during|by|around|back\s+in|as\s+of|throughout)\s+(?:early\s+|late\s+|mid-?\s*)?{_YEAR}\b", re.I)),
+    ("year", re.compile(rf"\b(?:in|during|by|around|back\s+in|as\s+of|throughout)\s+(?:(?P<part>early|late|mid)-?\s*)?{_YEAR}\b", re.I)),
     ("last_year", re.compile(r"\b(?:last|previous)\s+year\b", re.I)),
     # "two months ago", "a few weeks back", "about 3 years ago" (9 Dec 2026: "Where did I live two months ago?" declined)
     ("ago", re.compile(r"\b(?:about\s+|around\s+|roughly\s+|almost\s+|nearly\s+)?(?P<n>\d+|a|an|one|two|three|four|five|six|"
@@ -93,7 +93,11 @@ def parse(query, now=None):
         elif kind == "month_year":
             at = _end_of_month(int(m.group("year")), _MONTHS[m.group("month").lower().rstrip(".")])
         elif kind == "year":
-            at = _end_of_year(int(m.group("year")))
+            # "early 2023" is not all of 2023: a change in July must not answer it (10 Dec 2026, as-of set 4
+            # "Who was my manager in early 2023?" with a July 2023 reorg). early -> end of April, mid -> end of June.
+            part = (m.group("part") or "").lower() if (settings.get("recall.as_of", {}) or {}).get("date_questions", True) else ""
+            y = int(m.group("year"))
+            at = _end_of_month(y, 4) if part == "early" else _end_of_month(y, 6) if part == "mid" else _end_of_year(y)
         elif kind == "last_year":
             at = _end_of_year(now_dt.year - 1)
         elif kind == "last_period":
@@ -465,6 +469,15 @@ def change_for_user(memory, query):
         return False
     q = str(query or "").lower()
     return not any(m.group("rel").lower() not in q for m in _RELATION.finditer(text))
+
+
+def names_earlier_value(memory, others):
+    """The reader's span is the value an earlier message already named: "Left Stripe for Plaid, start date is next
+    week" read as "Left Stripe". A dated change answers with the new value only (recall.as_of.dated_changes)."""
+    start = effective_time(memory)
+    words = {w for w in re.findall(r"[a-z0-9]+", str(memory.get("answer") or "").lower()) if len(w) >= 4}
+    return bool(words) and any(effective_time(o) < start and words & set(re.findall(r"[a-z0-9]+", str(o.get("content") or "").lower()))
+                               for o in others if o is not memory)
 
 
 def cancelled_before_start(memory, others):
