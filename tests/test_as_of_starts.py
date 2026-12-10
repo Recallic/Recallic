@@ -254,3 +254,52 @@ def test_corrections_off_by_default(starts_on):
     old = dict(mem("i bank with Zenith Bank", "2022-02-10"), answer="Zenith Bank")
     fix = dict(mem("wait no, it was GTBank all along", "2022-03-15"), answer="GTBank")
     assert as_of.corrections([old, fix]) == {}
+
+
+# corrections v2 (10 Dec 2026, eval/results/as_of/corrections/v2): wordings from set 11, dated changes excluded
+@pytest.mark.parametrize("text", [
+    "scratch that about the mazda. it's a Kia Cerato",
+    "my mistake earlier, Priyanka is the skip-level. the person i actually report to is Tomás Herrera",
+    "not GTBank, Zenith. salary account is zenith",
+    "i mixed up the names, the gym i joined is Forge Fitness",
+    "it's Dr. Sandberg, it's been Sandberg the whole time",
+    "brain fart earlier, i work at Gojek not grab",
+    "earlier i told you Bocconi but it's Politecnico",
+])
+def test_says_correction_v2(text):
+    assert as_of.says_correction(text)
+
+
+@pytest.mark.parametrize("text", ["not bad, the gym was empty today", "Not today, maybe tomorrow",
+                                  "i was nervous the whole time", "we mixed the paint colours"])
+def test_not_correction_v2(text):
+    assert not as_of.says_correction(text)
+
+
+@pytest.mark.parametrize("text, day", [
+    ("turns out i was wrong about bogotá being forever lol, moved to Medellín last week", "2023-03-10"),
+    ("correction to my org chart notes: Hiroshi moved to the osaka office, my manager is Yuki Mori since monday",
+     "2024-06-12"),
+])
+def test_dated_change_is_not_correction(corrections_on, text, day):
+    assert as_of.says_correction(text) and not as_of.is_correction(mem(text, day))
+
+
+def test_is_correction(corrections_on):
+    assert as_of.is_correction(mem("i misspoke last month, the flat is in Braga. no idea why i typed porto", "2022-02-14"))
+
+
+def test_dated_change_corrects_nothing(corrections_on):
+    old = dict(mem("my manager is Hiroshi Tanaka", "2024-05-02"), answer="Hiroshi Tanaka")
+    new = dict(mem("correction to my org chart notes: Hiroshi moved to the osaka office, my manager is Yuki Mori "
+                   "since monday", "2024-06-12"), answer="Yuki Mori")
+    assert as_of.corrections([old, new]) == {}
+
+
+@pytest.mark.parametrize("answer, corrected, expected", [
+    ("Bocconi but it's Politecnico", "starting my masters at Bocconi next week", "Politecnico"),
+    ("Kessel Insurance", "i work at Kestrel Insurance", "Kessel Insurance"),
+    ("Forge Fitness", "signed up at Iron Temple near the office", "Forge Fitness"),
+])
+def test_drop_mistake(answer, corrected, expected):
+    assert as_of.drop_mistake(answer, {"content": corrected}) == expected

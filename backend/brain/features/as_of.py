@@ -484,14 +484,35 @@ def names_earlier_value(memory, others):
 # autocorrect, it's Kessel Insurance, always has been"). Developed on set 10's correction group (10 Dec 2026).
 _CORRECTION = re.compile(
     r"\b(?:mis-?\s?spoke|typo|auto-?correct(?:ed)?|ignore\s+what\s+i\s+said|i\s+was\s+wrong|got\s+(?:it|that)\s+wrong|"
-    r"my\s+bad|wait\s+no|(?:sorry|oops)\W+i\s+meant|i\s+meant(?!\s+to\b)|meant\s+to\s+say|"
-    r"mix(?:ed|ing)\s+(?:it|them|their\s+names)\s+up|earlier\s+i\s+said|i\s+said\s+\S+\s+(?:earlier|before)|"
-    r"(?:it\s+was|it'?s|was)\s+\S+(?:\s+\S+)?\s+all\s+along)\b|^\W*correction\b|\bcorrection\s*[:,-]|"
-    r",\s*always\s+(?:has\s+been|was)\b", re.I)
+    r"my\s+bad|my\s+mistake|brain\s+fart|scratch\s+that|wait\s+no|(?:sorry|oops)\W+i\s+meant|i\s+meant(?!\s+to\b)|"
+    r"meant\s+to\s+say|mix(?:ed|ing)\s+(?:(?:it|them|the|their|those|both)\s+)?(?:names\s+)?up|"
+    r"mix(?:ed|ing)\s+up\s+(?:the\s+|their\s+)?names|"
+    r"earlier\s+i\s+(?:said|told\s+you|wrote|mentioned)|i\s+(?:said|told\s+you|wrote)\s+\S+\s+(?:earlier|before)|"
+    r"(?:it\s+was|it'?s|was)\s+\S+(?:\s+\S+)?\s+all\s+along|"
+    r"(?:it'?s\s+been|it\s+has\s+been|it\s+was|has\s+been)\s+\S+(?:\s+\S+)?\s+the\s+whole\s+time)\b|"
+    r"^\W*correction\b|\bcorrection\s*[:,-]|,\s*always\s+(?:has\s+been|was)\b", re.I)
+# "not GTBank, Zenith." -- a message that opens by negating a name and gives another (set 11 development)
+_NOT_X_Y = re.compile(r"^\W*(?:no\W+)?not\s+[A-Z][\w.&'-]*(?:\s+[A-Z][\w.&'-]*)?\s*[,;:-]\s*(?:it'?s\s+|its\s+)?[A-Za-z]")
 
 
 def says_correction(text):
-    return bool(_CORRECTION.search(str(text or "")))
+    text = str(text or "")
+    return bool(_CORRECTION.search(text) or _NOT_X_Y.search(text))
+
+
+_WHEN = (r"(?:yesterday|today|tonight|this\s+morning|(?:last|this)\s+(?:week|month|weekend|monday|tuesday|wednesday|"
+         r"thursday|friday|saturday|sunday)|monday|tuesday|wednesday|thursday|friday|saturday|sunday|\d+\s+(?:days?|weeks?)\s+ago)")
+# a change the message itself dates: "my manager is Yuki Mori since monday", "moved to Medellín last week"
+_CHANGE_SAID = re.compile(r"\bsince\s+" + _WHEN + r"\b|\b(?:moved|joined|started|switched|transferred|relocated|"
+                          r"changed|became)\b[^.!?\n]{0,40}\b" + _WHEN + r"\b", re.I)
+
+
+def is_correction(memory):
+    """A message that says an earlier one was a mistake, and does not itself date a change: "turns out i was wrong
+    about bogotá being forever, moved to Medellín last week" and "correction to my org chart notes: ... my manager is
+    Yuki Mori since monday" are changes (set 11, 10 Dec 2026)."""
+    text = str(memory.get("content") or "")
+    return says_correction(text) and not _CHANGE_SAID.search(text) and not dated_change(memory)
 
 
 def _words(text, n=3):
@@ -504,13 +525,13 @@ def corrections(memories):
     Insurance")."""
     if not (settings.get("recall.as_of", {}) or {}).get("corrections", False):
         return {}
-    fixed = {}
+    fixed, said_fix = {}, {id(m) for m in memories if is_correction(m)}
     for c in memories:
-        if not says_correction(c.get("content")):
+        if id(c) not in said_fix:
             continue
         said, words = float(c.get("timestamp") or 0.0), _words(c.get("content"))
         earlier = [o for o in memories if o is not c and float(o.get("timestamp") or 0.0) < said and o.get("answer")
-                   and _words(o.get("answer"), 4) & words and not says_correction(o.get("content"))]
+                   and _words(o.get("answer"), 4) & words and id(o) not in said_fix]
         if earlier:
             fixed[id(max(earlier, key=lambda o: float(o.get("timestamp") or 0.0)))] = c
     return fixed
@@ -521,6 +542,18 @@ def repeats_mistake(correction, corrected):
     "guadalajara"): every word of it is already in the corrected message."""
     span = _words(correction.get("answer"))
     return not span or span <= _words(corrected.get("content"))
+
+
+_SPLIT_MISTAKE = re.compile(r"\s*(?:\bbut\b|\bnot\b|\bactually\b|\bit'?s\b|\bit\s+is\b|[,;])\s*", re.I)
+
+
+def drop_mistake(answer, corrected):
+    """A correction's span that also holds the mistaken value ("Bocconi but it's Politecnico"): the last part that is
+    not already in the corrected message ("Politecnico"). Unchanged when the span has no such part to split off."""
+    old = _words(corrected.get("content"))
+    parts = [x.strip(" .!?") for x in _SPLIT_MISTAKE.split(str(answer or ""))]
+    new = [x for x in parts if _words(x) and not _words(x) <= old]
+    return new[-1] if len(parts) > 1 and new else answer
 
 
 def cancelled_before_start(memory, others):

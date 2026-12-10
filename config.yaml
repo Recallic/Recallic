@@ -200,6 +200,8 @@ recall:
     # corrections: "oops earlier i said Kestrel, it's Kessel" holds from the start and the mistake never answers
     # (eval/results/as_of/corrections). OFF: held-out set 11 (74 q) 38/16 -> 42/13 overall, but 2 new wrong answers
     # in the trap groups (real changes worded like corrections: "i was wrong about bogota... moved to Medellin").
+    # v2 (dated changes excluded, more wordings): held-out set 12 (71 q) 38/17 -> 38/16, traps 1 -> 2 wrong; a
+    # wording list does not generalise. Still OFF.
     corrections: false
     # durations: "worked at Infosys for three years", "moved here two years ago" count from when the fact began.
     # OFF: on fresh set 7 it added 3 correct and 1 wrong ("moved to Porto 3 years ago... lived in Lisbon before" ->

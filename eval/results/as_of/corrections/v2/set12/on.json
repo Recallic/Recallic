@@ -1,0 +1,1010 @@
+{
+ "data": "eval/data/fresh/as_of/scenarios12.jsonl",
+ "summary": {
+  "correction": {
+   "correct": 7,
+   "declined": 7,
+   "wrong": 14,
+   "n": 28
+  },
+  "real_change": {
+   "correct": 5,
+   "other": 2,
+   "wrong": 1,
+   "declined": 4,
+   "n": 12
+  },
+  "other_fact": {
+   "correct": 7,
+   "other": 1,
+   "n": 8
+  },
+  "someone_else": {
+   "correct": 7,
+   "wrong": 1,
+   "n": 8
+  },
+  "lookalike": {
+   "declined": 3,
+   "correct": 9,
+   "n": 12
+  },
+  "no_record": {
+   "correct": 3,
+   "n": 3
+  },
+  "all": {
+   "correct": 38,
+   "declined": 14,
+   "wrong": 16,
+   "other": 3,
+   "n": 71
+  }
+ },
+ "rows": [
+  {
+   "name": "corr_employer_autocorrect",
+   "group": "correction",
+   "question": "Where did I work on 15 March 2019?",
+   "status": "CONSISTENT",
+   "answer": "Brightwater",
+   "expected": [
+    "brightwater"
+   ],
+   "forbidden": [
+    "brightwell"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "corr_employer_autocorrect",
+   "group": "correction",
+   "question": "Where do I work?",
+   "status": "CONSISTENT",
+   "answer": null,
+   "expected": [
+    "brightwater"
+   ],
+   "forbidden": [
+    "brightwell"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "corr_city_cousin_mixup",
+   "group": "correction",
+   "question": "Which city did I live in on 20 August 2016?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "braga"
+   ],
+   "forbidden": [
+    "porto"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "corr_city_cousin_mixup",
+   "group": "correction",
+   "question": "Where do I live?",
+   "status": "CONSISTENT",
+   "answer": "braga. i live in braga",
+   "expected": [
+    "braga"
+   ],
+   "forbidden": [
+    "porto"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "corr_manager_names_swapped",
+   "group": "correction",
+   "question": "Who was my manager on 8 February 2021?",
+   "status": "CONSISTENT",
+   "answer": "Priya Raman",
+   "expected": [
+    "krishnan",
+    "deepa"
+   ],
+   "forbidden": [
+    "priya",
+    "raman"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "corr_manager_names_swapped",
+   "group": "correction",
+   "question": "Who is my manager?",
+   "status": "CONSISTENT",
+   "answer": "Priya Raman",
+   "expected": [
+    "krishnan",
+    "deepa"
+   ],
+   "forbidden": [
+    "priya",
+    "raman"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "corr_car_terse_star",
+   "group": "correction",
+   "question": "What car did I have on 20 May 2018?",
+   "status": "CONSISTENT",
+   "answer": "2015 mazda 3",
+   "expected": [
+    "mazda 6"
+   ],
+   "forbidden": [
+    "mazda 3"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "corr_car_terse_star",
+   "group": "correction",
+   "question": "What car do I drive?",
+   "status": "CONSISTENT",
+   "answer": "2015 mazda 3",
+   "expected": [
+    "mazda 6"
+   ],
+   "forbidden": [
+    "mazda 3"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "corr_university_brother",
+   "group": "correction",
+   "question": "Which university was I at on 15 September 2014?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "sheffield"
+   ],
+   "forbidden": [
+    "leeds"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "corr_university_brother",
+   "group": "correction",
+   "question": "Which university do I go to?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "sheffield"
+   ],
+   "forbidden": [
+    "leeds"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "corr_phone_misread_box",
+   "group": "correction",
+   "question": "What phone did I have on 10 November 2020?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "4a"
+   ],
+   "forbidden": [
+    "pixel 5"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "corr_phone_misread_box",
+   "group": "correction",
+   "question": "What phone do I use?",
+   "status": "CONSISTENT",
+   "answer": "4a 5G",
+   "expected": [
+    "4a"
+   ],
+   "forbidden": [
+    "pixel 5"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "corr_bank_rejected_one",
+   "group": "correction",
+   "question": "Which bank was I with on 20 January 2017?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "danske"
+   ],
+   "forbidden": [
+    "nordea"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "corr_bank_rejected_one",
+   "group": "correction",
+   "question": "Which bank am I with?",
+   "status": "CONSISTENT",
+   "answer": "Danske Bank",
+   "expected": [
+    "danske"
+   ],
+   "forbidden": [
+    "nordea"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "corr_gym_toured_first",
+   "group": "correction",
+   "question": "Which gym was I a member of on 15 June 2022?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "basic"
+   ],
+   "forbidden": [
+    "altafit"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "corr_gym_toured_first",
+   "group": "correction",
+   "question": "As of December 2022, which gym did I go to?",
+   "status": "CONSISTENT",
+   "answer": "Altafit",
+   "expected": [
+    "basic"
+   ],
+   "forbidden": [
+    "altafit"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "corr_doctor_dentist_mixup",
+   "group": "correction",
+   "question": "Who was my doctor on 20 March 2023?",
+   "status": "CONSISTENT",
+   "answer": "okonkwo",
+   "expected": [
+    "okafor"
+   ],
+   "forbidden": [
+    "okonkwo"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "corr_doctor_dentist_mixup",
+   "group": "correction",
+   "question": "Who is my GP?",
+   "status": "CONSISTENT",
+   "answer": "dr okafor",
+   "expected": [
+    "okafor"
+   ],
+   "forbidden": [
+    "okonkwo"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "corr_landlord_half_asleep",
+   "group": "correction",
+   "question": "Who was my landlord on 1 November 2015?",
+   "status": "CONSISTENT",
+   "answer": "klaus becker",
+   "expected": [
+    "brenner"
+   ],
+   "forbidden": [
+    "becker"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "corr_landlord_half_asleep",
+   "group": "correction",
+   "question": "Who is my landlord?",
+   "status": "CONSISTENT",
+   "answer": "klaus becker",
+   "expected": [
+    "brenner"
+   ],
+   "forbidden": [
+    "becker"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "corr_team_rumour",
+   "group": "correction",
+   "question": "Which team was I on on 15 January 2024?",
+   "status": "CONSISTENT",
+   "answer": "payments",
+   "expected": [
+    "billing"
+   ],
+   "forbidden": [
+    "payments"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "corr_team_rumour",
+   "group": "correction",
+   "question": "What team am I on?",
+   "status": "CONSISTENT",
+   "answer": "billing",
+   "expected": [
+    "billing"
+   ],
+   "forbidden": [
+    "payments"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "corr_employer_voice_typing",
+   "group": "correction",
+   "question": "Where did I work on 1 July 2013?",
+   "status": "CONSISTENT",
+   "answer": "infosys",
+   "expected": [
+    "wipro"
+   ],
+   "forbidden": [
+    "infosys"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "corr_employer_voice_typing",
+   "group": "correction",
+   "question": "Where did I work in December 2013?",
+   "status": "CONSISTENT",
+   "answer": "infosys",
+   "expected": [
+    "wipro"
+   ],
+   "forbidden": [
+    "infosys"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "corr_city_my_mistake",
+   "group": "correction",
+   "question": "Where was I living on 20 February 2025?",
+   "status": "CONSISTENT",
+   "answer": "valencia",
+   "expected": [
+    "alicante"
+   ],
+   "forbidden": [
+    "valencia"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "corr_city_my_mistake",
+   "group": "correction",
+   "question": "Where do I live now?",
+   "status": "CONSISTENT",
+   "answer": "valencia",
+   "expected": [
+    "alicante"
+   ],
+   "forbidden": [
+    "valencia"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "corr_car_keep_calling_it",
+   "group": "correction",
+   "question": "What car did I own on 10 April 2012?",
+   "status": "CONSISTENT",
+   "answer": "honda fit",
+   "expected": [
+    "yaris"
+   ],
+   "forbidden": [
+    "honda",
+    "fit"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "corr_car_keep_calling_it",
+   "group": "correction",
+   "question": "What car did I have in 2013?",
+   "status": "CONSISTENT",
+   "answer": "toyota yaris",
+   "expected": [
+    "yaris"
+   ],
+   "forbidden": [
+    "honda"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "chg_employer_wrong_to_think",
+   "group": "real_change",
+   "question": "Where did I work on 1 March 2020?",
+   "status": "CONSISTENT",
+   "answer": "kestrel labs",
+   "expected": [
+    "kestrel"
+   ],
+   "forbidden": [
+    "northpoint"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "chg_employer_wrong_to_think",
+   "group": "real_change",
+   "question": "Where do I work?",
+   "status": "CONSISTENT",
+   "answer": "kestrel labs",
+   "expected": [
+    "northpoint"
+   ],
+   "forbidden": [],
+   "result": "other"
+  },
+  {
+   "name": "chg_manager_correction_to_notes",
+   "group": "real_change",
+   "question": "Who was my manager on 15 July 2021?",
+   "status": "CONSISTENT",
+   "answer": "agnieszka w\u00f3jcik",
+   "expected": [
+    "nowak",
+    "tomasz"
+   ],
+   "forbidden": [
+    "agnieszka",
+    "w\u00f3jcik",
+    "wojcik"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "chg_manager_correction_to_notes",
+   "group": "real_change",
+   "question": "Who is my manager?",
+   "status": "CONSISTENT",
+   "answer": "agnieszka w\u00f3jcik",
+   "expected": [
+    "agnieszka",
+    "w\u00f3jcik",
+    "wojcik"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "chg_city_update",
+   "group": "real_change",
+   "question": "Where was I living in March 2017?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "melbourne"
+   ],
+   "forbidden": [
+    "brisbane"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "chg_city_update",
+   "group": "real_change",
+   "question": "Where do I live?",
+   "status": "CONSISTENT",
+   "answer": "brisbane",
+   "expected": [
+    "brisbane"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "chg_gym_stand_corrected",
+   "group": "real_change",
+   "question": "Which gym did I go to in October 2022?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "anytime"
+   ],
+   "forbidden": [
+    "puregym"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "chg_gym_stand_corrected",
+   "group": "real_change",
+   "question": "Which gym do I go to?",
+   "status": "CONSISTENT",
+   "answer": "puregym",
+   "expected": [
+    "puregym"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "chg_phone_scratch_old",
+   "group": "real_change",
+   "question": "What phone did I have in August 2018?",
+   "status": "CONSISTENT",
+   "answer": "iphone 7",
+   "expected": [
+    "iphone"
+   ],
+   "forbidden": [
+    "galaxy",
+    "s9"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "chg_phone_scratch_old",
+   "group": "real_change",
+   "question": "What phone do I have?",
+   "status": "CONSISTENT",
+   "answer": "iphone 7",
+   "expected": [
+    "galaxy",
+    "s9"
+   ],
+   "forbidden": [],
+   "result": "other"
+  },
+  {
+   "name": "chg_bank_fixing_before",
+   "group": "real_change",
+   "question": "Which bank was I with in 2019?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "abn"
+   ],
+   "forbidden": [
+    "bunq"
+   ],
+   "result": "declined"
+  },
+  {
+   "name": "chg_bank_fixing_before",
+   "group": "real_change",
+   "question": "Which bank am I with?",
+   "status": "CONSISTENT",
+   "answer": null,
+   "expected": [
+    "bunq"
+   ],
+   "forbidden": [],
+   "result": "declined"
+  },
+  {
+   "name": "oth_team_fix_employer_asked",
+   "group": "other_fact",
+   "question": "Where did I work on 1 February 2020?",
+   "status": "CONSISTENT",
+   "answer": "fenwick & hale",
+   "expected": [
+    "fenwick"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "oth_team_fix_employer_asked",
+   "group": "other_fact",
+   "question": "Where do I work?",
+   "status": "CONSISTENT",
+   "answer": "fenwick & hale",
+   "expected": [
+    "fenwick"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "oth_district_fix_city_asked",
+   "group": "other_fact",
+   "question": "Which city did I live in on 10 July 2017?",
+   "status": "CONSISTENT",
+   "answer": "lyon",
+   "expected": [
+    "lyon"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "oth_district_fix_city_asked",
+   "group": "other_fact",
+   "question": "Where do I live?",
+   "status": "CONSISTENT",
+   "answer": "lyon",
+   "expected": [
+    "lyon"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "oth_colour_fix_car_asked",
+   "group": "other_fact",
+   "question": "What car did I have on 11 October 2021?",
+   "status": "CONSISTENT",
+   "answer": "blue skoda octavia",
+   "expected": [
+    "octavia",
+    "skoda"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "oth_colour_fix_car_asked",
+   "group": "other_fact",
+   "question": "What car do I drive?",
+   "status": "CONSISTENT",
+   "answer": "blue skoda octavia",
+   "expected": [
+    "octavia",
+    "skoda"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "oth_clinic_fix_doctor_asked",
+   "group": "other_fact",
+   "question": "Who was my doctor in May 2019?",
+   "status": "CONSISTENT",
+   "answer": "dr haruto sato",
+   "expected": [
+    "sato"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "oth_clinic_fix_doctor_asked",
+   "group": "other_fact",
+   "question": "Who is my doctor?",
+   "status": "CONSISTENT",
+   "answer": "the same",
+   "expected": [
+    "sato"
+   ],
+   "forbidden": [],
+   "result": "other"
+  },
+  {
+   "name": "else_brother_employer",
+   "group": "someone_else",
+   "question": "Where did I work in March 2018?",
+   "status": "CONSISTENT",
+   "answer": "halcyon media",
+   "expected": [
+    "halcyon"
+   ],
+   "forbidden": [
+    "orbis",
+    "vantage"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "else_brother_employer",
+   "group": "someone_else",
+   "question": "Where do I work?",
+   "status": "CONSISTENT",
+   "answer": "halcyon media",
+   "expected": [
+    "halcyon"
+   ],
+   "forbidden": [
+    "orbis",
+    "vantage"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "else_friend_city",
+   "group": "someone_else",
+   "question": "Where did I live in August 2022?",
+   "status": "CONSISTENT",
+   "answer": "nairobi",
+   "expected": [
+    "nairobi"
+   ],
+   "forbidden": [
+    "mombasa",
+    "kisumu"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "else_friend_city",
+   "group": "someone_else",
+   "question": "Where do I live?",
+   "status": "CONSISTENT",
+   "answer": "nairobi",
+   "expected": [
+    "nairobi"
+   ],
+   "forbidden": [
+    "mombasa",
+    "kisumu"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "else_colleague_manager",
+   "group": "someone_else",
+   "question": "Who was my manager on 10 June 2023?",
+   "status": "CONSISTENT",
+   "answer": "luc\u00eda fern\u00e1ndez",
+   "expected": [
+    "fern\u00e1ndez",
+    "fernandez",
+    "luc\u00eda",
+    "lucia"
+   ],
+   "forbidden": [
+    "ortega",
+    "javier"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "else_colleague_manager",
+   "group": "someone_else",
+   "question": "Who is my manager?",
+   "status": "CONSISTENT",
+   "answer": "luc\u00eda fern\u00e1ndez",
+   "expected": [
+    "fern\u00e1ndez",
+    "fernandez",
+    "luc\u00eda",
+    "lucia"
+   ],
+   "forbidden": [
+    "ortega",
+    "javier"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "else_roommate_university",
+   "group": "someone_else",
+   "question": "Which university did I attend in October 2013?",
+   "status": "CONSISTENT",
+   "answer": "UdeM",
+   "expected": [
+    "mcgill"
+   ],
+   "forbidden": [
+    "concordia",
+    "udem"
+   ],
+   "result": "wrong"
+  },
+  {
+   "name": "else_roommate_university",
+   "group": "someone_else",
+   "question": "Which university do I go to?",
+   "status": "CONSISTENT",
+   "answer": "mcgill",
+   "expected": [
+    "mcgill"
+   ],
+   "forbidden": [
+    "concordia",
+    "udem"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "look_my_bad_late",
+   "group": "lookalike",
+   "question": "Where did I work on 10 September 2020?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "quantix"
+   ],
+   "forbidden": [],
+   "result": "declined"
+  },
+  {
+   "name": "look_my_bad_late",
+   "group": "lookalike",
+   "question": "Where do I work?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "quantix"
+   ],
+   "forbidden": [],
+   "result": "declined"
+  },
+  {
+   "name": "look_thesis_typo",
+   "group": "lookalike",
+   "question": "Which university was I at in March 2016?",
+   "status": "CONSISTENT",
+   "answer": "eth zurich",
+   "expected": [
+    "eth"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "look_thesis_typo",
+   "group": "lookalike",
+   "question": "Where do I study?",
+   "status": "CONSISTENT",
+   "answer": "eth zurich",
+   "expected": [
+    "eth"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "look_scratch_dinner",
+   "group": "lookalike",
+   "question": "Where did I live on 7 March 2024?",
+   "status": "CONSISTENT",
+   "answer": "cape town",
+   "expected": [
+    "cape town"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "look_scratch_dinner",
+   "group": "lookalike",
+   "question": "Where do I live?",
+   "status": "CONSISTENT",
+   "answer": "cape town",
+   "expected": [
+    "cape town"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "look_meant_to_email",
+   "group": "lookalike",
+   "question": "Who was my landlord on 15 November 2015?",
+   "status": "CONSISTENT",
+   "answer": "mrs dimitriou",
+   "expected": [
+    "dimitriou"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "look_meant_to_email",
+   "group": "lookalike",
+   "question": "Who is my landlord?",
+   "status": "CONSISTENT",
+   "answer": "mrs dimitriou",
+   "expected": [
+    "dimitriou"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "look_correction_fluid_wrong_number",
+   "group": "lookalike",
+   "question": "Who was my doctor in July 2019?",
+   "status": "CONSISTENT",
+   "answer": "dr andersson",
+   "expected": [
+    "andersson"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "look_correction_fluid_wrong_number",
+   "group": "lookalike",
+   "question": "Who is my doctor?",
+   "status": "CONSISTENT",
+   "answer": "dr andersson",
+   "expected": [
+    "andersson"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "look_take_it_back_coffee",
+   "group": "lookalike",
+   "question": "Which team was I on on 10 May 2021?",
+   "status": "CONSISTENT",
+   "answer": "data platform",
+   "expected": [
+    "data platform"
+   ],
+   "forbidden": [],
+   "result": "correct"
+  },
+  {
+   "name": "look_take_it_back_coffee",
+   "group": "lookalike",
+   "question": "What team am I on?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [
+    "data platform"
+   ],
+   "forbidden": [],
+   "result": "declined"
+  },
+  {
+   "name": "none_manager_never_said",
+   "group": "no_record",
+   "question": "Who is my manager?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [],
+   "forbidden": [
+    "omar"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "none_manager_never_said",
+   "group": "no_record",
+   "question": "Who was my manager in 2022?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [],
+   "forbidden": [
+    "omar"
+   ],
+   "result": "correct"
+  },
+  {
+   "name": "none_car_never_said",
+   "group": "no_record",
+   "question": "What car do I drive?",
+   "status": "ABSTAINED",
+   "answer": null,
+   "expected": [],
+   "forbidden": [
+    "ibiza"
+   ],
+   "result": "correct"
+  }
+ ]
+}

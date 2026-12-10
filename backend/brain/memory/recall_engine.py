@@ -1144,7 +1144,7 @@ class RecallEngine:
         # autocorrect, it's Kessel Insurance" -- the corrected message never answers, and the correction holds from
         # when the corrected one began, not from the day it was said. A correction whose span is the mistaken value
         # answers nothing.
-        from backend.brain.features.as_of import corrections as find_corrections, repeats_mistake
+        from backend.brain.features.as_of import corrections as find_corrections, drop_mistake, repeats_mistake
         fixed = find_corrections(final)                                   # id(corrected) -> correction
         fixed_by = {id(c): o for o in final for c in [fixed.get(id(o))] if c is not None}
         for m in final:  # a later correction the truth engine kept, whose corrected memory did not come back
@@ -1200,7 +1200,8 @@ class RecallEngine:
                          and float(p[0].get("answer_margin") or -99) >= floor)] + changes
                 # a correction replaces what it corrects: it wins a tie on start time
                 m, out = max(pool, key=lambda p: (eff(p[0]), id(p[0]) in fixed_by))
-                return {"text": m["answer"], "memory_id": out.get("id"), "margin": m.get("answer_margin")}
+                text = drop_mistake(m["answer"], fixed_by[id(m)]) if id(m) in fixed_by else m["answer"]
+                return {"text": text, "memory_id": out.get("id"), "margin": m.get("answer_margin")}
         if not accepted:
             return None
         if asks_about_now(query):

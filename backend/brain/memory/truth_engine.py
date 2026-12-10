@@ -81,9 +81,10 @@ class TruthEngine:
                     # recall.as_of.corrections: a correction said later ("correction, my manager is Chen, not Lin")
                     # may still apply to the asked time; the answer step dates it from what it corrects
                     from backend import settings
-                    from backend.brain.features.as_of import says_correction
-                    keep = (lambda x: says_correction(x.get("content"))) \
-                        if (settings.get("recall.as_of", {}) or {}).get("corrections", False) else (lambda x: False)
+                    from backend.brain.features.as_of import is_correction
+                    on = (settings.get("recall.as_of", {}) or {}).get("corrections", False)
+                    said_fix = {id(x) for x in ordered if on and is_correction(x)}  # once per memory, not per pair
+                    keep = lambda x: id(x) in said_fix
                     for x in ordered:
                         if when(x) > cutoff and keep(x):
                             # the earlier value it corrects ("Lin Yu-ting" in "correction, my manager is Chen Mei-hua,
