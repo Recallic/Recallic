@@ -5,6 +5,8 @@ Open memory benchmark harness: any memory system, same data, same scoring.
         --systems recallix,recallix-ranked,vector-search,bm25 --embedder st:BAAI/bge-small-en-v1.5 \\
         --json results.json
 
+    python eval/harness.py --dataset limit --data eval/data/limit_small --k 2,10,20 ...
+
     python eval/harness.py --dataset longmemeval --data longmemeval_s_cleaned.json --limit 50 ...
 
 Systems implement eval/adapters/base.py (four methods). Built in: recallix (what it
@@ -52,6 +54,15 @@ def conversations(dataset, data, split, limit):
             evidence = {key for key, _, _, has in raw if has}
             unanswerable = item["question_id"].endswith("_abs")
             yield f"lme_{item['question_id']}", turns, [(item["question"], evidence, not unanswerable)]
+    elif dataset == "limit":
+        # LIMIT (Weller et al. 2025, arXiv 2508.21038): "X likes A, B, ..." documents, "Who likes A?" queries,
+        # 2 relevant documents per query. One user holds the whole corpus; every query is answerable.
+        turns = [(d["_id"], d["text"], None, 1_700_000_000.0 + i) for i, d in enumerate(data["corpus"])]
+        rel = defaultdict(set)
+        for r in data["qrels"]:
+            if r["score"] > 0:
+                rel[r["query-id"]].add(r["corpus-id"])
+        yield "limit", turns, [(q["text"], rel[q["_id"]], True) for q in data["queries"][:limit]]
     else:
         raise SystemExit(f"unknown dataset {dataset!r}")
 
@@ -109,7 +120,7 @@ def run(dataset, data, split, limit, systems, ks):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--dataset", required=True, choices=["locomo", "longmemeval"])
+    ap.add_argument("--dataset", required=True, choices=["locomo", "longmemeval", "limit"])
     ap.add_argument("--data", required=True)
     ap.add_argument("--split", default="dev", choices=["dev", "test", "all"], help="LoCoMo only")
     ap.add_argument("--limit", type=int, default=None, help="first N conversations / questions")
@@ -119,8 +130,13 @@ def main(argv=None):
     ap.add_argument("--json", default=None)
     args = ap.parse_args(argv)
 
-    raw = Path(args.data).read_bytes()
-    data = json.loads(raw)
+    if args.dataset == "limit":  # --data is the folder with corpus.jsonl, queries.jsonl, qrels.jsonl
+        parts = {n: Path(args.data, f"{n}.jsonl").read_bytes() for n in ("corpus", "queries", "qrels")}
+        raw = b"".join(parts.values())
+        data = {n: [json.loads(line) for line in b.splitlines() if line.strip()] for n, b in parts.items()}
+    else:
+        raw = Path(args.data).read_bytes()
+        data = json.loads(raw)
     ks = [int(x) for x in args.k.split(",")]
     systems = [make_system(n.strip(), args.embedder) for n in args.systems.split(",") if n.strip()]
     try:
