@@ -19,6 +19,7 @@ the SDKs and integrations are Apache-2.0. Details: [License](#license).
 [![LangChain docs](https://img.shields.io/badge/LangChain_docs-RecallicMiddleware-1C3C3C)](https://docs.langchain.com/oss/python/integrations/middleware)
 [![Recallic MCP server](https://glama.ai/mcp/servers/Recallic/Recallic/badges/score.svg)](https://glama.ai/mcp/servers/Recallic/Recallic)
 [![Hermes Agent](https://img.shields.io/badge/Hermes_Agent-plugin_catalog-7C3AED)](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/recallic.yaml)
+[![awesome-ai-agents](https://img.shields.io/badge/awesome--ai--agents-long--term_memory-FC60A8)](https://github.com/slavakurilyak/awesome-ai-agents/blob/main/catalog/categories/long-term-memory.md)
 
 [![Watch the 50-second demo: a week of messy texting, three answers, and one honest decline](public/videos/recallic-demo-poster.jpg)](https://www.recallic.com/videos/recallic-demo.mp4)
 

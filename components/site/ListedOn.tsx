@@ -6,6 +6,7 @@ export const LISTINGS = [
     { name: "MCP Registry", href: "https://registry.modelcontextprotocol.io/v0/servers?search=com.recallic/recallic" },
     { name: "Glama", href: "https://glama.ai/mcp/servers/Recallic/Recallic" },
     { name: "Hermes Agent", href: "https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/recallic.yaml" },
+    { name: "awesome-ai-agents", href: "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/catalog/categories/long-term-memory.md" },
 ];
 
 export function ListedOn({ className = "" }: { className?: string }) {
