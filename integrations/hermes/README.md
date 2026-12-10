@@ -23,8 +23,14 @@ into `$HERMES_HOME/plugins/recallic/` and installs its one Python dependency, th
 own environment (re-applied on `hermes update`).
 
 ```bash
-hermes plugins install Recallic/Recallic/integrations/hermes
+hermes plugins install recallic                              # from the Hermes plugin catalog
+hermes plugins install Recallic/Recallic/integrations/hermes # or straight from this repo
 ```
+
+Hermes 1.0 asks before it installs a plugin's Python dependencies: answer **y**. If the question is skipped (a
+"no", or an install run from a script), the plugin installs but cannot reach Recallic ("No module named
+'recallic'" in the log); run `hermes plugins enable recallic` to install the dependency then, or pass `--yes-deps`
+to `hermes plugins install` to answer yes up front.
 
 Run Recallic ([quickstart](../../docs/quickstart.md)) and create a key with role `service`, which acts for each of
 your users:
