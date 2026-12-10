@@ -1,0 +1,35 @@
+# The public demo API (demo_server.py) on 127.0.0.1:8000, reached only through the Cloudflare Tunnel.
+[Unit]
+Description=Recallic public demo API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=recallic
+Group=recallic
+WorkingDirectory=/opt/recallic-demo/app
+# GATE_SECRET=... (shared with the Cloudflare Worker); readable by root only
+EnvironmentFile=/etc/recallic-demo.env
+Environment=RECALLIC_APP_DIR=/opt/recallic-demo/app
+Environment=RECALLIC_ENGINE=embedded
+Environment=RECALLIC_MODEL_RUNTIME=onnx
+Environment=RECALLIC_ONNX_DIR=/opt/recallic-demo/models/onnx
+Environment=HF_HOME=/opt/recallic-demo/models/hf
+Environment=RECALLIC_EMBEDDING_PROVIDER=local
+Environment=RECALLIC_INTERNAL_KEY=demo-not-a-secret
+# memories: a RuntimeDirectory, deleted whenever the service stops (and it restarts every night)
+RuntimeDirectory=recallic-demo
+Environment=RECALLIC_STORAGE_ROOT=/run/recallic-demo
+ExecStart=/opt/recallic-demo/venv/bin/uvicorn demo_server:api --app-dir /opt/recallic-demo --host 127.0.0.1 --port 8000 --workers 1
+Restart=always
+RestartSec=3
+# hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/recallic-demo/models
+MemoryMax=8G
+
+[Install]
+WantedBy=multi-user.target

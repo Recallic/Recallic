@@ -1,0 +1,6 @@
+[Unit]
+Description=Wipe the public demo's memories (restart recallic-demo)
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/systemctl restart recallic-demo.service
