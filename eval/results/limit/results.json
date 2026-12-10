@@ -1,0 +1,84 @@
+{
+  "conversations": 1,
+  "questions": 1000,
+  "systems": {
+    "recallix": {
+      "config": {
+        "embedder": "st:BAAI/bge-small-en-v1.5",
+        "mode": "served",
+        "extractor": "rules-72ae6f3e3609",
+        "llm_calls": 0
+      },
+      "recall@2": 0.9015,
+      "hit@2": 0.958,
+      "recall@10": 0.9455,
+      "hit@10": 0.962,
+      "recall@100": 0.946,
+      "hit@100": 0.962,
+      "declined_unanswerable": null,
+      "wrongly_declined_answerable": 0.013
+    },
+    "recallix-ranked": {
+      "config": {
+        "embedder": "st:BAAI/bge-small-en-v1.5",
+        "mode": "ranked",
+        "extractor": "rules-72ae6f3e3609",
+        "llm_calls": 0
+      },
+      "recall@2": 0.9035,
+      "hit@2": 0.935,
+      "recall@10": 0.95,
+      "hit@10": 0.958,
+      "recall@100": 0.965,
+      "hit@100": 0.974,
+      "declined_unanswerable": null,
+      "wrongly_declined_answerable": 0.0
+    },
+    "vector-search": {
+      "config": {
+        "embedder": "st:BAAI/bge-small-en-v1.5"
+      },
+      "recall@2": 0.001,
+      "hit@2": 0.002,
+      "recall@10": 0.0055,
+      "hit@10": 0.01,
+      "recall@100": 0.019,
+      "hit@100": 0.035,
+      "declined_unanswerable": null,
+      "wrongly_declined_answerable": 0.0
+    },
+    "bm25": {
+      "config": {
+        "k1": 1.2,
+        "b": 0.75
+      },
+      "recall@2": 0.9275,
+      "hit@2": 0.944,
+      "recall@10": 0.946,
+      "hit@10": 0.953,
+      "recall@100": 0.9635,
+      "hit@100": 0.975,
+      "declined_unanswerable": null,
+      "wrongly_declined_answerable": 0.0
+    }
+  },
+  "timing_seconds": {
+    "recallix_ingest_s": 1796.73,
+    "recallix-ranked_ingest_s": 0.0,
+    "vector-search_ingest_s": 644.76,
+    "bm25_ingest_s": 0.89,
+    "recallix_query_s": 587.55,
+    "recallix-ranked_query_s": 0.2,
+    "vector-search_query_s": 12.36,
+    "bm25_query_s": 31.55
+  },
+  "dataset": "limit",
+  "split": null,
+  "limit": null,
+  "data_sha256": "094f080a0ea7014d",
+  "ks": [
+    2,
+    10,
+    100
+  ]
+}
