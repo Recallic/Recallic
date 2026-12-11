@@ -23,8 +23,8 @@ export const INTEGRATIONS: Integration[] = [
     {
         slug: "open-webui",
         name: "Open WebUI",
-        title: "Long-term memory for Open WebUI",
-        description: "A filter that gives every Open WebUI chat long-term memory from your own Recallic server: it recalls what each user said before, says when there is no record, and needs no LLM calls for memory.",
+        title: "Long-term memory plugin for Open WebUI",
+        description: "Self-hosted long-term memory plugin for Open WebUI, an alternative to Mem0: recalls what each user said before, says when there is no record, no LLM calls.",
         lede: "One filter, no code. Every chat remembers what each user told any model before, and when nothing answers, the model is told there is no record instead of guessing.",
         packageName: "recallic_memory_filter.py",
         install: "Admin Panel → Functions → Import from URL",
