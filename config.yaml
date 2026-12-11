@@ -444,6 +444,25 @@ recall:
     seeds: 3           # first facts (per name in the question) followed further
     pool: 500          # keyword-search pool per name
     threshold: 0.0     # reader margin the chain's answer must reach
+  # Question splitter (recall_engine._split, features/splitter.py, training/splitter; no LLM): a small model of our
+  # own marks the innermost nested phrase of a question, the reader answers it from the newest stated facts about
+  # the names in it, the answer takes its place, and the question is read again. One-step questions (nothing
+  # marked) are unchanged. OFF by default; needs a model folder (model below or RECALLIC_SPLIT_MODEL); switch on
+  # here or with RECALLIC_SPLIT=1. Goes before recall.chain when both are on.
+  split:
+    enabled: false
+    model: ""            # folder with splitter.pt and splitter.json
+    margin: 0.0          # how far a phrase must beat "no phrase"
+    per_name: 12         # facts read per name, most like the step's question first
+    beams: 2             # answers carried forward per step
+    steps: 3             # lookups before the final question
+    pool: 500            # keyword-search pool per name
+    step_threshold: 0.0  # reader margin a step's answer must reach
+    threshold: 0.0       # reader margin the final answer must reach
+    who: false           # also ask each step as "Who is ...?"
+    loose: true          # among a name's facts, recall.supersede's loose rule picks the current value
+    same_sentence: true  # and so does the same sentence with one name or number changed (later one is current)
+    score: min           # which chain wins: weakest step (min), sum, or final
   multi_hop:
     enabled: true
     seeds: 3

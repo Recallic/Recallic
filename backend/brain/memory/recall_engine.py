@@ -686,6 +686,101 @@ class RecallEngine:
                 return {"answer": {"text": answer.strip(), "margin": round(margin, 3)}, "path": p[::-1]}
         return {"answer": None, "path": []}
 
+    def _split(self, user_id, agent_id, question, checker, threshold):
+        """
+        recall.split (off by default): a nested question is answered one lookup at a time. The splitter model marks
+        the innermost phrase ("the company that makes the Model 3"); the reader answers it from the newest stated
+        facts about the names in it; the answer takes the phrase's place and the question is read again, until no
+        phrase is marked. Returns None when nothing is marked or the names have no stated facts (the usual answer
+        stands), else {"answer": None or {"text", "margin"}, "path": [memories, the answer's fact first]}: with no
+        answer the recall declines.
+        """
+        from backend.brain.features import chain as ch, splitter as sp
+        cfg = settings.get("recall.split", {}) or {}
+        if checker is None or not sp.enabled(cfg):
+            return None
+        first = sp.phrase(question, cfg)
+        if first is None:
+            return None
+        per_name, width, max_steps = int(cfg.get("per_name", 12)), int(cfg.get("beams", 2)), int(cfg.get("steps", 3))
+        pool, step_t = int(cfg.get("pool", 500)), float(cfg.get("step_threshold", 0.0))
+        t = float(cfg["threshold"]) if cfg.get("threshold") is not None else threshold
+        forms = ["What is %s?"] + (["Who is %s?"] if cfg.get("who", False) else [])
+        guard = bool((settings.get("recall.supersede", {}) or {}).get("value_guard", True))
+        fresh = {}
+
+        def about(term):
+            """The stated facts that mention the name, newest value only (recall.supersede's loose rule among them)."""
+            if term not in fresh:
+                hits = {h["id"]: h for part in _parts(user_id)
+                        for h in self.episodic.search(part, term, agent_id=agent_id, limit=pool)
+                        if ch.mentions(term, ch.text(h)) and memory_speaker(h) is None and ch.is_statement(ch.text(h))}
+                hits = sorted(hits.values(), key=lambda h: (float(h.get("timestamp") or 0), str(h["id"])))
+                texts = [ch.text(h) for h in hits]
+                # an update: recall.supersede's loose rule (unless a name was "replaced" by a number), or the same
+                # sentence with one name or number changed
+                drop = {i for i, j in replaced_by(hits, text_of=ch.text, loose=True, value_guard=guard).items()
+                        if sp.kinds_agree(texts[i], texts[j])} if cfg.get("loose", True) else set()
+                if cfg.get("same_sentence", True):
+                    drop |= {i for i in range(len(hits)) if any(sp.same_but_value(texts[i], texts[j])
+                                                                for j in range(i + 1, len(hits)))}
+                fresh[term] = [h for i, h in enumerate(hits) if i not in drop]
+            return fresh[term]
+
+        def read(ask, text, extra=()):
+            """(margin, answer, memory) for each distinct answer the reader finds, best first."""
+            names = ch.anchors(text, list(extra) + sp.names_in(text, self._names), lambda a: bool(about(a)))
+            if not names:
+                return None
+            vec = self.semantic.embed(ask[0])
+            mems = {}
+            for n in names:
+                cand = [dict(h) for h in about(n)]
+                self._attach_semantic_scores(vec, cand)
+                for h in sorted(cand, key=lambda h: -float(h.get("semantic_score") or 0))[:per_name]:
+                    mems.setdefault(h["id"], h)
+            mems = list(mems.values())
+            ctx, best = [ch.text(m) for m in mems], {}
+            for q in ask:
+                for r, m in zip(checker.check(q, ctx), mems):
+                    a = (r["answer"] or "").strip(" .,")
+                    key = sp.norm(a)
+                    if not key or key in sp.norm(text) or any(key == sp.norm(n) for n in names):
+                        continue  # nothing found, or the reader handed back a name the question already has
+                    if key not in best or r["margin"] > best[key][0]:
+                        best[key] = (float(r["margin"]), a, m)
+            return sorted(best.values(), key=lambda x: -x[0])
+
+        beams, done = [(question, first, [], [], ())], []     # question now, its phrase, path, margins, names so far
+        for step in range(max_steps + 1):
+            nxt = []
+            for cur, ph, path, margins, carried in beams:
+                if ph is None:
+                    found = read([cur], cur, carried)
+                    for margin, answer, m in (found or [])[:1]:
+                        if margin >= t and not any(m["id"] == x["id"] for x in path):
+                            done.append((margins + [margin], answer, path + [m]))
+                    continue
+                if step == max_steps:
+                    continue
+                found = read([f % ph for f in forms], ph, carried)
+                if found is None and step == 0:
+                    return None   # the names have no stated facts (a chat, or lower case): leave the question alone
+                for margin, answer, m in (found or [])[:width]:
+                    if margin < step_t or any(m["id"] == x["id"] for x in path):
+                        continue
+                    after = cur.replace(ph, answer, 1)
+                    nxt.append((after, sp.phrase(after, cfg), path + [m], margins + [margin], (sp.as_name(answer),)))
+            beams = nxt
+            if not beams:
+                break
+        if not done:
+            return {"answer": None, "path": []}
+        rank = {"min": min, "sum": sum, "final": lambda ms: ms[-1]}[cfg.get("score", "min")]
+        margins, answer, path = max(done, key=lambda d: rank(d[0]))
+        return {"answer": {"text": answer, "margin": round(margins[-1], 3)}, "path": path[::-1],
+                "steps": [round(x, 3) for x in margins]}
+
     @staticmethod
     def _drop_superseded(resolved, as_of):
         """recall.supersede (on by default since 4 Dec 2026): among the top candidates, drop a memory that a later one restates
@@ -931,10 +1026,16 @@ class RecallEngine:
             if as_of is None and not outsider:
                 # recall.chain: a nested question is answered from the end of a chain of facts, or declined; never
                 # with the middle of the chain ("Nintendo" for "Who founded the company that developed Super Mario Bros.?")
-                chained = self._chain(user_id, agent_id, asked, q_vec, checker,
-                                      float((settings.get("recall.chain", {}) or {}).get("threshold") or 0.0))
+                # recall.split (its own model marks the phrase to look up first) goes before recall.chain (wording rules)
+                chained = self._split(user_id, agent_id, asked, checker,
+                                      float((settings.get("recall.split", {}) or {}).get("threshold") or 0.0))
+                if chained is None:
+                    chained = self._chain(user_id, agent_id, asked, q_vec, checker,
+                                          float((settings.get("recall.chain", {}) or {}).get("threshold") or 0.0))
                 if chained is not None:
                     answer_check["chain"] = {"answer": chained["answer"], "path": [m["id"] for m in chained["path"]]}
+                    if chained.get("steps"):
+                        answer_check["chain"]["steps"] = chained["steps"]  # recall.split: reader margin per lookup
                     if chained["answer"]:
                         known = {m["id"]: m for m in resolved}
                         new = [m for m in chained["path"] if m["id"] not in known]
