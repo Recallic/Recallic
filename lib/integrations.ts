@@ -15,6 +15,7 @@ export type Integration = {
     settings: [string, string, string][];   // option, default, what it does
     readme: string;          // path in the repo
     registry?: { label: string; href: string };
+    comingFrom?: string;     // one line for people who searched for a competitor's integration; links to /compare
 };
 
 const REPO = "https://github.com/Recallic/Recallic/blob/main";
@@ -25,6 +26,7 @@ export const INTEGRATIONS: Integration[] = [
         name: "Open WebUI",
         title: "Long-term memory plugin for Open WebUI",
         description: "Self-hosted long-term memory plugin for Open WebUI, an alternative to Mem0: recalls what each user said before, says when there is no record, no LLM calls.",
+        comingFrom: "Coming from Mem0? Mem0 asks an LLM to extract memories from every message; Recallic stores what the user said with no LLM calls, and tells the model when there is no record.",
         lede: "One filter, no code. Every chat remembers what each user told any model before, and when nothing answers, the model is told there is no record instead of guessing.",
         packageName: "recallic_memory_filter.py",
         install: "Admin Panel → Functions → Import from URL",

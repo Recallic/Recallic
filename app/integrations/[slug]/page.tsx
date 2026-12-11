@@ -42,6 +42,11 @@ export default async function IntegrationPage({ params }: { params: Promise<{ sl
                         <li key={p} className="rounded-[20px] card-edge p-6 text-[16px] leading-relaxed text-ink">{p}</li>
                     ))}
                 </ul>
+                {i.comingFrom && (
+                    <p className="mt-10 text-[16px] leading-relaxed text-ink max-w-[720px]">
+                        {i.comingFrom} <a className="underline" href="/compare">See the comparison ›</a>
+                    </p>
+                )}
             </Section>
             <Section>
                 <Headline>Settings</Headline>
