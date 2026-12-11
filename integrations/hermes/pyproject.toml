@@ -3,7 +3,7 @@
 # deliberately no [build-system]: with one, Hermes would also try to build and install this directory as a package.
 [project]
 name = "hermes-plugin-recallic"
-version = "0.1.1"
+version = "0.1.2"
 description = "Recallic as the Hermes Agent memory provider: self-hosted, no LLM calls for memory, says when it has no record."
 readme = "README.md"
 license = "Apache-2.0"

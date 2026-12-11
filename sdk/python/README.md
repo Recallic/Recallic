@@ -124,4 +124,10 @@ Memories stay in that folder on your machine; no API key, no LLM. Tools in this 
 `store_memory`, `forget_memory`, `export_memories`. Use the full path to `recallic-mcp` (`which recallic-mcp`) if your
 MCP client doesn't see your virtualenv.
 
+Optional: add `"RECALLIC_CHAIN": "1"` to `env` to answer nested questions ("Who founded the company that developed
+X?") by following stated facts one step at a time, instead of answering with the middle of the chain. Off by default:
+on a held-out test it answered more multi-hop questions correctly and gave fewer wrong answers overall, but made a
+few new mistakes ([results](https://github.com/Recallic/Recallic/blob/main/eval/results/chain_set5_2026-12-11/README.md)).
+It only follows plain statements of fact, not chat messages. The same variable works with `LocalMemory` and the server.
+
 License: Apache-2.0.

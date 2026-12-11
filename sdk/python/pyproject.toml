@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "recallic"
-version = "0.3.7"
+version = "0.3.8"
 description = "Python client and MCP server for Recallic, an LLM-free memory layer for AI agents"
 readme = "README.md"
 requires-python = ">=3.9"
@@ -14,7 +14,7 @@ keywords = ["memory", "ai-agents", "llm", "mcp", "rag"]
 
 [project.optional-dependencies]
 # Recallic in your own process, no server: `from recallic import LocalMemory` (recallic-engine is FSL-1.1-ALv2)
-local = ["recallic-engine>=0.1.6; python_version >= '3.10'"]
+local = ["recallic-engine>=0.1.11; python_version >= '3.10'"]
 
 [project.urls]
 Homepage = "https://www.recallic.com"
