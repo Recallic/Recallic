@@ -1,0 +1,26 @@
+{
+ "n": 120,
+ "all": {
+  "n": 120,
+  "correct": 58,
+  "wrong": 34,
+  "declined": 28
+ },
+ "2": {
+  "n": 80,
+  "correct": 42,
+  "wrong": 24,
+  "declined": 14
+ },
+ "3": {
+  "n": 40,
+  "correct": 16,
+  "wrong": 10,
+  "declined": 14
+ },
+ "declined_at_step": {
+  "1": 15,
+  "2": 11,
+  "3": 2
+ }
+}

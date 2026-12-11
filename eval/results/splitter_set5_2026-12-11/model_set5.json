@@ -1,0 +1,2882 @@
+{
+ "fresh5_mh|0": {
+  "q": "What is the country where the league in which the Los Angeles Lakers competes is organised?",
+  "gold": [
+   "Spain"
+  ],
+  "plain": "Venice",
+  "plain_result": "wrong",
+  "split": "Spain",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the league in which the Los Angeles Lakers competes",
+    "margin": 21.6,
+    "answer": "Big Bash League"
+   }
+  ]
+ },
+ "fresh5_mh|1": {
+  "q": "Who is the president of the university where Frida Kahlo was educated?",
+  "gold": [
+   "Sofia Coppola"
+  ],
+  "plain": "Sofia Coppola",
+  "plain_result": "correct",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "the university where Frida Kahlo was educated",
+    "margin": 21.6,
+    "answer": null
+   }
+  ]
+ },
+ "fresh5_mh|2": {
+  "q": "Who is the person who serves as mayor of the birthplace of Mark Twain?",
+  "gold": [
+   "Claude Monet"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": "Lata Mangeshkar",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the birthplace of Mark Twain",
+    "margin": 21.5,
+    "answer": "Tbilisi"
+   }
+  ]
+ },
+ "fresh5_mh|3": {
+  "q": "Which company owns the studio that produced the film The Shining?",
+  "gold": [
+   "Volkswagen"
+  ],
+  "plain": "General Dynamics",
+  "plain_result": "wrong",
+  "split": "Volkswagen",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the studio that produced the film The Shining",
+    "margin": 21.5,
+    "answer": "General Dynamics"
+   }
+  ]
+ },
+ "fresh5_mh|4": {
+  "q": "What language is spoken officially in the country of citizenship of Steven Spielberg?",
+  "gold": [
+   "Romanian"
+  ],
+  "plain": "Kenya",
+  "plain_result": "wrong",
+  "split": "Romanian",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the country of citizenship of Steven Spielberg",
+    "margin": 21.5,
+    "answer": "Kenya"
+   }
+  ]
+ },
+ "fresh5_mh|5": {
+  "q": "Who heads \u00c9cole Polytechnique's founder's alma mater?",
+  "gold": [
+   "Bj\u00f6rk"
+  ],
+  "plain": "Keanu Reeves",
+  "plain_result": "wrong",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "\u00c9cole Polytechnique's founder",
+    "margin": 21.2,
+    "answer": "Chinua Achebe"
+   },
+   {
+    "phrase": "Chinua Achebe's alma mater",
+    "margin": 21.6,
+    "answer": null
+   }
+  ]
+ },
+ "fresh5_mh|6": {
+  "q": "What is the alma mater of Renzo Piano's employer's chief executive?",
+  "gold": [
+   "Cairo University"
+  ],
+  "plain": "Island Records",
+  "plain_result": "wrong",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "Renzo Piano's employer",
+    "margin": 21.7,
+    "answer": "IKEA"
+   },
+   {
+    "phrase": "IKEA's chief executive",
+    "margin": 21.6,
+    "answer": null
+   }
+  ]
+ },
+ "fresh5_mh|7": {
+  "q": "Where does the river that flows through Johannesburg have its source?",
+  "gold": [
+   "Brazil"
+  ],
+  "plain": "Tigris",
+  "plain_result": "wrong",
+  "split": "India",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the river that flows through Johannesburg",
+    "margin": 21.5,
+    "answer": "Tigris"
+   }
+  ]
+ },
+ "fresh5_mh|8": {
+  "q": "What is the national sport of the country where the league Celtic plays in is organised?",
+  "gold": [
+   "volleyball"
+  ],
+  "plain": "Pakistan Super League",
+  "plain_result": "wrong",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "the league Celtic plays in",
+    "margin": 21.6,
+    "answer": "Pakistan Super League"
+   },
+   {
+    "phrase": "the country where Pakistan Super League is organised",
+    "margin": 21.5,
+    "answer": null
+   }
+  ]
+ },
+ "fresh5_mh|9": {
+  "q": "At which university was the lead singer of Kraftwerk educated?",
+  "gold": [
+   "University of Tokyo"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "the lead singer of Kraftwerk",
+    "margin": 21.6,
+    "answer": null
+   }
+  ]
+ },
+ "fresh5_mh|10": {
+  "q": "In what year was the currency of the country of citizenship of C. V. Raman first issued?",
+  "gold": [
+   "1998"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "the country of citizenship of C. V. Raman",
+    "margin": 21.6,
+    "answer": "Uganda"
+   },
+   {
+    "phrase": "the currency of Uganda",
+    "margin": 21.2,
+    "answer": "Swedish krona"
+   }
+  ]
+ },
+ "fresh5_mh|11": {
+  "q": "Who is the head of state of the country the Big Bash League is based in?",
+  "gold": [
+   "Mark Zuckerberg"
+  ],
+  "plain": "Abu Dhabi",
+  "plain_result": "wrong",
+  "split": "Mark Zuckerberg",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the country the Big Bash League is based in",
+    "margin": 21.6,
+    "answer": "Spain"
+   }
+  ]
+ },
+ "fresh5_mh|12": {
+  "q": "What is the headquarters city of the title sponsor of the Argentine Primera Divisi\u00f3n?",
+  "gold": [
+   "Zagreb"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": "Zagreb",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the title sponsor of the Argentine Primera Divisi\u00f3n",
+    "margin": 21.7,
+    "answer": "Alibaba"
+   }
+  ]
+ },
+ "fresh5_mh|13": {
+  "q": "Which river flows through the birthplace of the person who serves as mayor of Lima?",
+  "gold": [
+   "Dnieper"
+  ],
+  "plain": "Colorado River",
+  "plain_result": "wrong",
+  "split": "The Dnieper",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the person who serves as mayor of Lima",
+    "margin": 21.5,
+    "answer": "Johann Sebastian Bach"
+   },
+   {
+    "phrase": "the birthplace of Johann Sebastian Bach",
+    "margin": 21.5,
+    "answer": "Vienna"
+   }
+  ]
+ },
+ "fresh5_mh|14": {
+  "q": "In which country does the river that flows through the city where IKEA is headquartered rise?",
+  "gold": [
+   "Georgia"
+  ],
+  "plain": "Amazon River",
+  "plain_result": "wrong",
+  "split": "Germany",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the city where IKEA is headquartered",
+    "margin": 21.7,
+    "answer": "Florence"
+   },
+   {
+    "phrase": "the river that flows through Florence",
+    "margin": 21.4,
+    "answer": "Yellow River"
+   }
+  ]
+ },
+ "fresh5_mh|15": {
+  "q": "In what country does the city in which the Centre Pompidou is located lie?",
+  "gold": [
+   "Republic of the Congo"
+  ],
+  "plain": "805",
+  "plain_result": "wrong",
+  "split": "South America",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the Centre Pompidou is located",
+    "margin": 21.6,
+    "answer": "Lahore"
+   },
+   {
+    "phrase": "the city in which Lahore lie",
+    "margin": 19.9,
+    "answer": "The Republic of the Congo"
+   }
+  ]
+ },
+ "fresh5_mh|16": {
+  "q": "In what country does the city Oprah Winfrey was born in lie?",
+  "gold": [
+   "France"
+  ],
+  "plain": "Seoul",
+  "plain_result": "wrong",
+  "split": "Ghana",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the city Oprah Winfrey was born in",
+    "margin": 21.7,
+    "answer": "Perth"
+   }
+  ]
+ },
+ "fresh5_mh|17": {
+  "q": "Who is the mayor of the city in which Bayern Munich's home ground is located?",
+  "gold": [
+   "Ricky Martin"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": "Ricky Martin",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "Bayern Munich's home ground",
+    "margin": 21.9,
+    "answer": "Allianz Arena"
+   },
+   {
+    "phrase": "the city in which Allianz Arena is located",
+    "margin": 21.6,
+    "answer": "Tehran"
+   }
+  ]
+ },
+ "fresh5_mh|18": {
+  "q": "What is the country whose citizenship the CEO of IKEA holds?",
+  "gold": [
+   "Saudi Arabia"
+  ],
+  "plain": "Iceland",
+  "plain_result": "wrong",
+  "split": "Saudi Arabia",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the CEO of IKEA",
+    "margin": 21.6,
+    "answer": "Margaret Mitchell"
+   }
+  ]
+ },
+ "fresh5_mh|19": {
+  "q": "What sport does the country Olympique Lyonnais' coach is a citizen of have as its national sport?",
+  "gold": [
+   "cycling"
+  ],
+  "plain": "football",
+  "plain_result": "wrong",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "Olympique Lyonnais' coach",
+    "margin": 21.6,
+    "answer": null
+   }
+  ]
+ },
+ "fresh5_mh|20": {
+  "q": "Who founded the company that owns the company that employs Ella Fitzgerald?",
+  "gold": [
+   "Denzel Washington"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "the company that employs Ella Fitzgerald",
+    "margin": 21.5,
+    "answer": "Paramount Pictures"
+   },
+   {
+    "phrase": "the company that owns Paramount Pictures",
+    "margin": 21.4,
+    "answer": null
+   }
+  ]
+ },
+ "fresh5_mh|21": {
+  "q": "Which currency is used in the country of citizenship of Andy Warhol?",
+  "gold": [
+   "Indonesian rupiah"
+  ],
+  "plain": "Croatian",
+  "plain_result": "wrong",
+  "split": "Mexican peso",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the country of citizenship of Andy Warhol",
+    "margin": 21.4,
+    "answer": "Croatian"
+   }
+  ]
+ },
+ "fresh5_mh|22": {
+  "q": "Where was the person who runs Nokia educated?",
+  "gold": [
+   "University of Tokyo"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": "The University of Tokyo",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the person who runs Nokia",
+    "margin": 21.3,
+    "answer": "Usain Bolt"
+   }
+  ]
+ },
+ "fresh5_mh|23": {
+  "q": "What river does the city IKEA is based in lie on?",
+  "gold": [
+   "Rh\u00f4ne"
+  ],
+  "plain": "Indus",
+  "plain_result": "wrong",
+  "split": "Danube",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the city IKEA is based in",
+    "margin": 21.6,
+    "answer": "Florence"
+   }
+  ]
+ },
+ "fresh5_mh|24": {
+  "q": "What is the city where the home ground of Fenerbah\u00e7e stands?",
+  "gold": [
+   "Lahore"
+  ],
+  "plain": "Sofia",
+  "plain_result": "wrong",
+  "split": "Lahore",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the home ground of Fenerbah\u00e7e",
+    "margin": 21.6,
+    "answer": "Centre Pompidou"
+   }
+  ]
+ },
+ "fresh5_mh|25": {
+  "q": "Where is the home ground of SSC Napoli?",
+  "gold": [
+   "Abu Dhabi"
+  ],
+  "plain": "Maracan\u00e3 Stadium",
+  "plain_result": "wrong",
+  "split": "Abu Dhabi",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the home ground of SSC Napoli",
+    "margin": 21.4,
+    "answer": "Maracan\u00e3 Stadium"
+   }
+  ]
+ },
+ "fresh5_mh|26": {
+  "q": "Who designed the venue where Inter Miami plays its home matches?",
+  "gold": [
+   "Jack Nicholson"
+  ],
+  "plain": "Heydar Aliyev Center",
+  "plain_result": "wrong",
+  "split": "Jack Nicholson",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the venue where Inter Miami plays its home matches",
+    "margin": 21.5,
+    "answer": "Heydar Aliyev Center"
+   }
+  ]
+ },
+ "fresh5_mh|27": {
+  "q": "What is the place of residence of the founder of the record label of the album Kind of Blue?",
+  "gold": [
+   "Montreal"
+  ],
+  "plain": "Mastercard",
+  "plain_result": "wrong",
+  "split": "Montreal",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the record label of the album Kind of Blue",
+    "margin": 21.6,
+    "answer": "Mastercard"
+   },
+   {
+    "phrase": "the founder of Mastercard",
+    "margin": 21.6,
+    "answer": "Sundar Pichai"
+   }
+  ]
+ },
+ "fresh5_mh|28": {
+  "q": "Which company employs the person who heads the University of Amsterdam?",
+  "gold": [
+   "Infosys"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": "Pixar",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the person who heads the University of Amsterdam",
+    "margin": 21.4,
+    "answer": "Satyajit Ray"
+   }
+  ]
+ },
+ "fresh5_mh|29": {
+  "q": "In what year was the city Johann Sebastian Bach was born in founded?",
+  "gold": [
+   "1849"
+  ],
+  "plain": "1937",
+  "plain_result": "wrong",
+  "split": "1849",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the city Johann Sebastian Bach was born in",
+    "margin": 21.5,
+    "answer": "Vienna"
+   }
+  ]
+ },
+ "fresh5_mh|30": {
+  "q": "What is the population of the city where the venue where the Golden State Warriors plays its home matches stands?",
+  "gold": [
+   "8,271,000",
+   "8271000"
+  ],
+  "plain": "Islamabad",
+  "plain_result": "wrong",
+  "split": "8,271,000",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the venue where the Golden State Warriors plays its home matches",
+    "margin": 21.7,
+    "answer": "Louvre Pyramid"
+   },
+   {
+    "phrase": "the city where Louvre Pyramid stands",
+    "margin": 21.5,
+    "answer": "Minsk"
+   }
+  ]
+ },
+ "fresh5_mh|31": {
+  "q": "What language is the mother tongue of Leiden University's president?",
+  "gold": [
+   "Swedish"
+  ],
+  "plain": "German",
+  "plain_result": "wrong",
+  "split": "Swedish",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "Leiden University's president",
+    "margin": 21.6,
+    "answer": "Robbie Williams"
+   }
+  ]
+ },
+ "fresh5_mh|32": {
+  "q": "Which language family does the language that is official in the country where La Liga is organised belong to?",
+  "gold": [
+   "Uralic"
+  ],
+  "plain": "Indonesian",
+  "plain_result": "wrong",
+  "split": "Uralic",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the country where La Liga is organised",
+    "margin": 21.5,
+    "answer": "Ghana"
+   },
+   {
+    "phrase": "the language that is official in Ghana",
+    "margin": 21.4,
+    "answer": "Serbian"
+   }
+  ]
+ },
+ "fresh5_mh|33": {
+  "q": "What is the country where the league in which PSV Eindhoven competes is organised?",
+  "gold": [
+   "New Zealand"
+  ],
+  "plain": "Pakistan",
+  "plain_result": "wrong",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "the league in which PSV Eindhoven competes",
+    "margin": 21.6,
+    "answer": "Pakistan Super League"
+   }
+  ]
+ },
+ "fresh5_mh|34": {
+  "q": "Who is the head of state of the country where Steven Spielberg's city of residence is located?",
+  "gold": [
+   "Tu Youyou"
+  ],
+  "plain": "Vienna",
+  "plain_result": "wrong",
+  "split": "Tu Youyou",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "Steven Spielberg's city of residence",
+    "margin": 21.8,
+    "answer": "Vienna"
+   },
+   {
+    "phrase": "the country where Vienna is located",
+    "margin": 21.6,
+    "answer": "Bulgaria"
+   }
+  ]
+ },
+ "fresh5_mh|35": {
+  "q": "Which city does the Australian National University's president live in?",
+  "gold": [
+   "London"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": "London",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the Australian National University's president",
+    "margin": 21.5,
+    "answer": "Sofia Coppola"
+   }
+  ]
+ },
+ "fresh5_mh|36": {
+  "q": "Who governs Frida Kahlo's city of residence as mayor?",
+  "gold": [
+   "Antoni Gaud\u00ed"
+  ],
+  "plain": "Akio Morita",
+  "plain_result": "wrong",
+  "split": "Winston Churchill",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "Frida Kahlo's city of residence",
+    "margin": 21.7,
+    "answer": "Reykjav\u00edk"
+   }
+  ]
+ },
+ "fresh5_mh|37": {
+  "q": "What is the official language of the country in which the Tigris has its source?",
+  "gold": [
+   "Bengali"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "the country in which the Tigris has its source",
+    "margin": 21.6,
+    "answer": null
+   }
+  ]
+ },
+ "fresh5_mh|38": {
+  "q": "What is the founding year of the employer of the person who owns the Golden State Warriors?",
+  "gold": [
+   "1934"
+  ],
+  "plain": "4549",
+  "plain_result": "wrong",
+  "split": "2101",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the person who owns the Golden State Warriors",
+    "margin": 21.6,
+    "answer": "Ella Fitzgerald"
+   },
+   {
+    "phrase": "the employer of Ella Fitzgerald",
+    "margin": 21.5,
+    "answer": "Paramount Pictures"
+   }
+  ]
+ },
+ "fresh5_mh|39": {
+  "q": "Where does the river that flows through Red Hot Chili Peppers' hometown have its source?",
+  "gold": [
+   "Kenya"
+  ],
+  "plain": "Bogot\u00e1",
+  "plain_result": "wrong",
+  "split": "Kenya",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "Red Hot Chili Peppers' hometown",
+    "margin": 21.7,
+    "answer": "Bogot\u00e1"
+   },
+   {
+    "phrase": "the river that flows through Bogot\u00e1",
+    "margin": 21.4,
+    "answer": "Murray River"
+   }
+  ]
+ },
+ "fresh5_mh|40": {
+  "q": "Where was Stanford University's founder educated?",
+  "gold": [
+   "University College London",
+   "UCL"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": "University College London",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "Stanford University's founder",
+    "margin": 21.1,
+    "answer": "Jane Goodall"
+   }
+  ]
+ },
+ "fresh5_mh|41": {
+  "q": "What is the country whose citizenship the person who heads the London School of Economics holds?",
+  "gold": [
+   "Kenya"
+  ],
+  "plain": "United Kingdom",
+  "plain_result": "wrong",
+  "split": "Kenya",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the person who heads the London School of Economics",
+    "margin": 21.6,
+    "answer": "Steven Spielberg"
+   }
+  ]
+ },
+ "fresh5_mh|42": {
+  "q": "What language is the mother tongue of the founder of Leiden University?",
+  "gold": [
+   "Arabic"
+  ],
+  "plain": "Korean",
+  "plain_result": "wrong",
+  "split": "Bangkok",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the founder of Leiden University",
+    "margin": 21.6,
+    "answer": "Satyajit Ray"
+   }
+  ]
+ },
+ "fresh5_mh|43": {
+  "q": "Who is the president of Madonna's alma mater?",
+  "gold": [
+   "Lionel Messi"
+  ],
+  "plain": "Carl Sagan",
+  "plain_result": "wrong",
+  "split": "Lionel Messi",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "Madonna's alma mater",
+    "margin": 21.5,
+    "answer": "The University of Amsterdam"
+   }
+  ]
+ },
+ "fresh5_mh|44": {
+  "q": "Which university did the founder of the alma mater of James Clerk Maxwell graduate from?",
+  "gold": [
+   "University of Vienna"
+  ],
+  "plain": "University of Tokyo",
+  "plain_result": "wrong",
+  "split": "University of Tokyo",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the alma mater of James Clerk Maxwell",
+    "margin": 21.6,
+    "answer": "University of Tokyo"
+   },
+   {
+    "phrase": "the founder of University of Tokyo",
+    "margin": 21.5,
+    "answer": "Le Corbusier"
+   }
+  ]
+ },
+ "fresh5_mh|45": {
+  "q": "Which country is the city where the founder of Stanford University lives located in?",
+  "gold": [
+   "Malaysia"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": "Malaysia",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the founder of Stanford University",
+    "margin": 21.7,
+    "answer": "Jane Goodall"
+   },
+   {
+    "phrase": "the city where Jane Goodall lives",
+    "margin": 21.5,
+    "answer": "Montreal"
+   }
+  ]
+ },
+ "fresh5_mh|46": {
+  "q": "What is the country of citizenship of the person who runs the company that published the novel The Godfather?",
+  "gold": [
+   "Angola"
+  ],
+  "plain": "Venezuela",
+  "plain_result": "wrong",
+  "split": "Iran",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the company that published the novel The Godfather",
+    "margin": 21.7,
+    "answer": "Warner Bros"
+   },
+   {
+    "phrase": "the person who runs Warner Bros",
+    "margin": 21.7,
+    "answer": "Simone Biles"
+   }
+  ]
+ },
+ "fresh5_mh|47": {
+  "q": "By whom was the title sponsor of the Golden State Warriors' league founded?",
+  "gold": [
+   "Charles Darwin"
+  ],
+  "plain": "BMW",
+  "plain_result": "wrong",
+  "split": "Greta Gerwig",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the Golden State Warriors' league",
+    "margin": 21.6,
+    "answer": "Ligue 1"
+   },
+   {
+    "phrase": "the title sponsor of Ligue 1",
+    "margin": 21.5,
+    "answer": "Meta"
+   }
+  ]
+ },
+ "fresh5_mh|48": {
+  "q": "What is the parent company of the company that sponsors Ligue 1?",
+  "gold": [
+   "Siemens"
+  ],
+  "plain": "BP",
+  "plain_result": "wrong",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "the company that sponsors Ligue 1",
+    "margin": 21.6,
+    "answer": "Mercedes-Benz"
+   }
+  ]
+ },
+ "fresh5_mh|49": {
+  "q": "Where does the founder of the studio that produced the film Dracula live?",
+  "gold": [
+   "Toronto"
+  ],
+  "plain": "Bucharest",
+  "plain_result": "wrong",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "the studio that produced the film Dracula",
+    "margin": 21.5,
+    "answer": null
+   }
+  ]
+ },
+ "fresh5_mh|50": {
+  "q": "Who is the person who founded the university where the person who founded the University of Toronto was educated?",
+  "gold": [
+   "Satyajit Ray"
+  ],
+  "plain": "Denis Villeneuve",
+  "plain_result": "wrong",
+  "split": "Satyajit Ray",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the person who founded the University of Toronto",
+    "margin": 21.5,
+    "answer": "Denis Villeneuve"
+   },
+   {
+    "phrase": "the university where Denis Villeneuve was educated",
+    "margin": 21.6,
+    "answer": "Leiden University"
+   }
+  ]
+ },
+ "fresh5_mh|51": {
+  "q": "Which writing system does the native language of the head of state of Mexico use?",
+  "gold": [
+   "Kana syllabaries"
+  ],
+  "plain": "Tagalog is the Latin script",
+  "plain_result": "wrong",
+  "split": "Kana syllabaries",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the head of state of Mexico",
+    "margin": 21.6,
+    "answer": "Mahatma Gandhi"
+   },
+   {
+    "phrase": "the native language of Mahatma Gandhi",
+    "margin": 21.4,
+    "answer": "English"
+   }
+  ]
+ },
+ "fresh5_mh|52": {
+  "q": "What is the main river of the capital of the country where the Ganges rises?",
+  "gold": [
+   "Nile"
+  ],
+  "plain": "Seine",
+  "plain_result": "wrong",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "the country where the Ganges rises",
+    "margin": 21.6,
+    "answer": null
+   }
+  ]
+ },
+ "fresh5_mh|53": {
+  "q": "Which city was the University of Cambridge's president born in?",
+  "gold": [
+   "Paris"
+  ],
+  "plain": "Edinburgh",
+  "plain_result": "wrong",
+  "split": "New York City",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the University of Cambridge's president",
+    "margin": 21.5,
+    "answer": "Homi J. Bhabha"
+   }
+  ]
+ },
+ "fresh5_mh|54": {
+  "q": "What is the official currency of the country the Indian Super League is based in?",
+  "gold": [
+   "Danish krone"
+  ],
+  "plain": "4951",
+  "plain_result": "wrong",
+  "split": "naira",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the country the Indian Super League is based in",
+    "margin": 21.6,
+    "answer": "Nigeria"
+   }
+  ]
+ },
+ "fresh5_mh|55": {
+  "q": "What is the company that owns the record label of the album Random Access Memories?",
+  "gold": [
+   "Spotify"
+  ],
+  "plain": "The Walt Disney Company",
+  "plain_result": "wrong",
+  "split": "Spotify",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the record label of the album Random Access Memories",
+    "margin": 21.6,
+    "answer": "The Walt Disney Company"
+   }
+  ]
+ },
+ "fresh5_mh|56": {
+  "q": "What is the founding year of the city IKEA is based in?",
+  "gold": [
+   "403"
+  ],
+  "plain": "2972",
+  "plain_result": "wrong",
+  "split": "1756",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the city IKEA is based in",
+    "margin": 21.5,
+    "answer": "Florence"
+   }
+  ]
+ },
+ "fresh5_mh|57": {
+  "q": "What is the native language of the mayor of the capital city of France?",
+  "gold": [
+   "German"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": "German",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the capital city of France",
+    "margin": 21.5,
+    "answer": "Abu Dhabi"
+   },
+   {
+    "phrase": "the mayor of Abu Dhabi",
+    "margin": 21.5,
+    "answer": "Pierre Curie"
+   }
+  ]
+ },
+ "fresh5_mh|58": {
+  "q": "Who is the person who leads the country of citizenship of the person who wrote the novel To Kill a Mockingbird as head of state?",
+  "gold": [
+   "Paul Allen"
+  ],
+  "plain": "Charles Dickens",
+  "plain_result": "wrong",
+  "split": "Paul Allen",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the person who wrote the novel To Kill a Mockingbird",
+    "margin": 21.6,
+    "answer": "Frank Herbert"
+   },
+   {
+    "phrase": "the country of citizenship of Frank Herbert as head of state",
+    "margin": 21.4,
+    "answer": "Denmark"
+   }
+  ]
+ },
+ "fresh5_mh|59": {
+  "q": "What year was the capital city of the country Serie A is based in established in?",
+  "gold": [
+   "671"
+  ],
+  "plain": "362",
+  "plain_result": "wrong",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "the country Serie A is based in",
+    "margin": 21.7,
+    "answer": null
+   }
+  ]
+ },
+ "fresh5_mh|60": {
+  "q": "Who is the mayor of the city Borussia Dortmund's coach was born in?",
+  "gold": [
+   "Renzo Piano"
+  ],
+  "plain": "Carlo Ancelotti",
+  "plain_result": "wrong",
+  "split": "Renzo Piano",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "Borussia Dortmund's coach",
+    "margin": 21.6,
+    "answer": "M. F. Husain"
+   },
+   {
+    "phrase": "the city M. F. Husain was born in",
+    "margin": 21.7,
+    "answer": "Bucharest"
+   }
+  ]
+ },
+ "fresh5_mh|61": {
+  "q": "Which language does the head of state of the country Serie A is based in speak natively?",
+  "gold": [
+   "Persian"
+  ],
+  "plain": "Italy",
+  "plain_result": "wrong",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "the country Serie A is based in",
+    "margin": 21.7,
+    "answer": null
+   }
+  ]
+ },
+ "fresh5_mh|62": {
+  "q": "What is the city where the author of the novel To Kill a Mockingbird lives?",
+  "gold": [
+   "Busan"
+  ],
+  "plain": "Santiago",
+  "plain_result": "wrong",
+  "split": "Busan",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the author of the novel To Kill a Mockingbird",
+    "margin": 21.6,
+    "answer": "Frank Herbert"
+   }
+  ]
+ },
+ "fresh5_mh|63": {
+  "q": "Which company sponsors Inter Milan's league?",
+  "gold": [
+   "Nike"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "Inter Milan's league",
+    "margin": 21.6,
+    "answer": "Serie A"
+   }
+  ]
+ },
+ "fresh5_mh|64": {
+  "q": "What is the city where the person who runs the record label of Oasis lives?",
+  "gold": [
+   "Manchester"
+  ],
+  "plain": "Mexico City",
+  "plain_result": "wrong",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "the record label of Oasis",
+    "margin": 21.7,
+    "answer": null
+   }
+  ]
+ },
+ "fresh5_mh|65": {
+  "q": "What is the field of work of the person who serves as mayor of Los Angeles?",
+  "gold": [
+   "politics"
+  ],
+  "plain": "Louis Armstrong",
+  "plain_result": "wrong",
+  "split": "sports science",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the person who serves as mayor of Los Angeles",
+    "margin": 21.6,
+    "answer": "Louis Armstrong"
+   }
+  ]
+ },
+ "fresh5_mh|66": {
+  "q": "In which country does the river Kinshasa lies on rise?",
+  "gold": [
+   "Bulgaria"
+  ],
+  "plain": "Algeria",
+  "plain_result": "wrong",
+  "split": "India",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the river Kinshasa lies on",
+    "margin": 21.6,
+    "answer": "The Tiber"
+   }
+  ]
+ },
+ "fresh5_mh|67": {
+  "q": "Where was the head coach of Manchester City educated?",
+  "gold": [
+   "University of Vienna"
+  ],
+  "plain": "Manchester",
+  "plain_result": "wrong",
+  "split": "Dakar",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the head coach of Manchester City",
+    "margin": 21.4,
+    "answer": "Venus Williams"
+   }
+  ]
+ },
+ "fresh5_mh|68": {
+  "q": "How many inhabitants does the city in which St Paul's Cathedral is located have?",
+  "gold": [
+   "18,120,000",
+   "18120000"
+  ],
+  "plain": "2673",
+  "plain_result": "wrong",
+  "split": "18,120,000",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the city in which St Paul's Cathedral is located",
+    "margin": 21.6,
+    "answer": "Ho Chi Minh City"
+   }
+  ]
+ },
+ "fresh5_mh|69": {
+  "q": "Which university did Borussia Dortmund's coach graduate from?",
+  "gold": [
+   "University of Lisbon"
+  ],
+  "plain": "University of Lisbon",
+  "plain_result": "correct",
+  "split": "University of Lisbon",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "Borussia Dortmund's coach",
+    "margin": 21.6,
+    "answer": "M. F. Husain"
+   }
+  ]
+ },
+ "fresh5_mh|70": {
+  "q": "Which city is the label that released the album Kind of Blue based in?",
+  "gold": [
+   "Dublin"
+  ],
+  "plain": "621",
+  "plain_result": "wrong",
+  "split": "Dublin",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the label that released the album Kind of Blue",
+    "margin": 21.5,
+    "answer": "Mastercard"
+   }
+  ]
+ },
+ "fresh5_mh|71": {
+  "q": "Who is Chinua Achebe's alma mater's president?",
+  "gold": [
+   "Bj\u00f6rk"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "Chinua Achebe's alma mater",
+    "margin": 21.6,
+    "answer": null
+   }
+  ]
+ },
+ "fresh5_mh|72": {
+  "q": "In which city was the person who serves as mayor of the city where the film Pride and Prejudice was filmed born?",
+  "gold": [
+   "Seville"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": "Seville",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the city where the film Pride and Prejudice was filmed",
+    "margin": 21.6,
+    "answer": "Quito"
+   },
+   {
+    "phrase": "the person who serves as mayor of Quito",
+    "margin": 21.7,
+    "answer": "Michael Faraday"
+   }
+  ]
+ },
+ "fresh5_mh|73": {
+  "q": "Which company is the company that employs the CEO of Reliance Industries a subsidiary of?",
+  "gold": [
+   "Pixar"
+  ],
+  "plain": "Peugeot",
+  "plain_result": "wrong",
+  "split": "Peugeot",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the CEO of Reliance Industries",
+    "margin": 21.6,
+    "answer": "Emma Stone"
+   },
+   {
+    "phrase": "the company that employs Emma Stone",
+    "margin": 21.3,
+    "answer": "Reliance Industries"
+   }
+  ]
+ },
+ "fresh5_mh|74": {
+  "q": "In what year was the employer of the president of Leiden University founded?",
+  "gold": [
+   "1972"
+  ],
+  "plain": "4980",
+  "plain_result": "wrong",
+  "split": "1972",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the president of Leiden University",
+    "margin": 21.6,
+    "answer": "Robbie Williams"
+   },
+   {
+    "phrase": "the employer of Robbie Williams",
+    "margin": 21.2,
+    "answer": "Starbucks"
+   }
+  ]
+ },
+ "fresh5_mh|75": {
+  "q": "Who is the head of state of the country that Miami lies in?",
+  "gold": [
+   "Scarlett Johansson"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": "Timoth\u00e9e Chalamet",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the country that Miami lies in",
+    "margin": 21.6,
+    "answer": "Ethiopia"
+   }
+  ]
+ },
+ "fresh5_mh|76": {
+  "q": "Which country is Tata Steel's headquarters city located in?",
+  "gold": [
+   "Democratic Republic of the Congo",
+   "DR Congo",
+   "DRC"
+  ],
+  "plain": "Accra",
+  "plain_result": "wrong",
+  "split": "Democratic Republic of the Congo",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "Tata Steel's headquarters city",
+    "margin": 21.6,
+    "answer": "Accra"
+   }
+  ]
+ },
+ "fresh5_mh|77": {
+  "q": "Which city is the employer of the person who designed the Beijing National Stadium based in?",
+  "gold": [
+   "Dar es Salaam"
+  ],
+  "plain": "Atlanta",
+  "plain_result": "wrong",
+  "split": "Dar es Salaam",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the person who designed the Beijing National Stadium",
+    "margin": 21.6,
+    "answer": "Alfred Hitchcock"
+   },
+   {
+    "phrase": "the employer of Alfred Hitchcock",
+    "margin": 21.4,
+    "answer": "General Electric"
+   }
+  ]
+ },
+ "fresh5_mh|78": {
+  "q": "Where was the architect of the New York Yankees' home ground educated?",
+  "gold": [
+   "Kyoto University"
+  ],
+  "plain": "New York City",
+  "plain_result": "wrong",
+  "split": "Kyiv",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the New York Yankees' home ground",
+    "margin": 21.6,
+    "answer": "Beijing National Stadium"
+   },
+   {
+    "phrase": "the architect of Beijing National Stadium",
+    "margin": 21.4,
+    "answer": "Alfred Hitchcock"
+   }
+  ]
+ },
+ "fresh5_mh|79": {
+  "q": "Which city does the person who runs the record label of The White Stripes live in?",
+  "gold": [
+   "Mumbai",
+   "Bombay"
+  ],
+  "plain": "Naples",
+  "plain_result": "wrong",
+  "split": "Birmingham",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the record label of The White Stripes",
+    "margin": 21.6,
+    "answer": "Reliance Industries"
+   },
+   {
+    "phrase": "the person who runs Reliance Industries",
+    "margin": 21.5,
+    "answer": "Walt Disney"
+   }
+  ]
+ },
+ "fresh5_mh|80": {
+  "q": "What is Kyoto's mayor's employer?",
+  "gold": [
+   "SpaceX"
+  ],
+  "plain": "Shell",
+  "plain_result": "wrong",
+  "split": "General Dynamics",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "Kyoto's mayor",
+    "margin": 21.2,
+    "answer": "Gustave Eiffel"
+   }
+  ]
+ },
+ "fresh5_mh|81": {
+  "q": "Which city is the studio that produced the film Dracula based in?",
+  "gold": [
+   "Birmingham"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "the studio that produced the film Dracula",
+    "margin": 21.4,
+    "answer": null
+   }
+  ]
+ },
+ "fresh5_mh|82": {
+  "q": "How many inhabitants does the city where Ronaldo Naz\u00e1rio's alma mater is located have?",
+  "gold": [
+   "6,630,000",
+   "6630000"
+  ],
+  "plain": "4909",
+  "plain_result": "wrong",
+  "split": "19,652,000",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "Ronaldo Naz\u00e1rio's alma mater",
+    "margin": 21.7,
+    "answer": "University College London"
+   },
+   {
+    "phrase": "the city where University College London is located",
+    "margin": 21.5,
+    "answer": "Islamabad"
+   }
+  ]
+ },
+ "fresh5_mh|83": {
+  "q": "What is the place of residence of the person who heads the London School of Economics?",
+  "gold": [
+   "Vienna"
+  ],
+  "plain": "Helsinki",
+  "plain_result": "wrong",
+  "split": "Vienna",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the person who heads the London School of Economics",
+    "margin": 21.6,
+    "answer": "Steven Spielberg"
+   }
+  ]
+ },
+ "fresh5_mh|84": {
+  "q": "Which currency is used in J\u00fcrgen Klopp's country of citizenship?",
+  "gold": [
+   "Indonesian rupiah"
+  ],
+  "plain": "Senegal",
+  "plain_result": "wrong",
+  "split": "Indonesian rupiah",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "J\u00fcrgen Klopp's country of citizenship",
+    "margin": 21.6,
+    "answer": "Senegal"
+   }
+  ]
+ },
+ "fresh5_mh|85": {
+  "q": "Where does the person who produced the album Hybrid Theory live?",
+  "gold": [
+   "Luanda"
+  ],
+  "plain": "Luanda",
+  "plain_result": "correct",
+  "split": "Luanda",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the person who produced the album Hybrid Theory",
+    "margin": 21.4,
+    "answer": "Paul McCartney"
+   }
+  ]
+ },
+ "fresh5_mh|86": {
+  "q": "Who is the head of state of the country in which the main river of Kinshasa has its source?",
+  "gold": [
+   "Tu Youyou"
+  ],
+  "plain": "Timoth\u00e9e Chalamet",
+  "plain_result": "wrong",
+  "split": "Sergey Brin",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the main river of Kinshasa",
+    "margin": 21.6,
+    "answer": "The Tiber"
+   },
+   {
+    "phrase": "the country in which The Tiber has its source",
+    "margin": 21.6,
+    "answer": "India"
+   }
+  ]
+ },
+ "fresh5_mh|87": {
+  "q": "What is the field the Sagrada Fam\u00edlia's architect works in?",
+  "gold": [
+   "literature"
+  ],
+  "plain": "Wankhede Stadium",
+  "plain_result": "wrong",
+  "split": "literature",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the Sagrada Fam\u00edlia's architect",
+    "margin": 21.7,
+    "answer": "Yayoi Kusama"
+   }
+  ]
+ },
+ "fresh5_mh|88": {
+  "q": "What language is the mother tongue of the person who runs the employer of Robbie Williams?",
+  "gold": [
+   "Croatian"
+  ],
+  "plain": "Swedish",
+  "plain_result": "wrong",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "the employer of Robbie Williams",
+    "margin": 21.6,
+    "answer": "Starbucks"
+   },
+   {
+    "phrase": "the person who runs Starbucks",
+    "margin": 21.6,
+    "answer": "Toni Morrison"
+   }
+  ]
+ },
+ "fresh5_mh|89": {
+  "q": "What is the river that flows through the capital of Lima's country?",
+  "gold": [
+   "Rhine"
+  ],
+  "plain": "Colorado River",
+  "plain_result": "wrong",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "Lima's country",
+    "margin": 21.5,
+    "answer": null
+   }
+  ]
+ },
+ "fresh5_mh|90": {
+  "q": "Which writing system does the language the novel The God of Small Things was originally written in use?",
+  "gold": [
+   "Thai script"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "the language the novel The God of Small Things was originally written in",
+    "margin": 21.4,
+    "answer": "Hong Kong"
+   }
+  ]
+ },
+ "fresh5_mh|91": {
+  "q": "What is Oscar Niemeyer's alma mater's founder's city of residence?",
+  "gold": [
+   "Colombo"
+  ],
+  "plain": "Mexico City",
+  "plain_result": "wrong",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "Oscar Niemeyer's alma mater",
+    "margin": 21.6,
+    "answer": null
+   }
+  ]
+ },
+ "fresh5_mh|92": {
+  "q": "Which country is the city where Srinivasa Ramanujan was born located in?",
+  "gold": [
+   "Turkey"
+  ],
+  "plain": "Miami",
+  "plain_result": "wrong",
+  "split": "Ethiopia",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the city where Srinivasa Ramanujan was born",
+    "margin": 21.6,
+    "answer": "Miami"
+   }
+  ]
+ },
+ "fresh5_mh|93": {
+  "q": "Who is the mayor of the city where Alan Turing was born?",
+  "gold": [
+   "Carl Sagan"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": "Louis Armstrong",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the city where Alan Turing was born",
+    "margin": 21.6,
+    "answer": "Los Angeles"
+   }
+  ]
+ },
+ "fresh5_mh|94": {
+  "q": "Where is Al Ahly's home ground?",
+  "gold": [
+   "Ho Chi Minh City",
+   "Saigon"
+  ],
+  "plain": "Krak\u00f3w",
+  "plain_result": "wrong",
+  "split": "Mexico",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "Al Ahly's home ground",
+    "margin": 21.5,
+    "answer": "Krak\u00f3w"
+   }
+  ]
+ },
+ "fresh5_mh|95": {
+  "q": "In which city is the Indian Premier League's title sponsor headquartered?",
+  "gold": [
+   "Sofia"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": "Sofia",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the Indian Premier League's title sponsor",
+    "margin": 21.6,
+    "answer": "Samsung Electronics"
+   }
+  ]
+ },
+ "fresh5_mh|96": {
+  "q": "In which country is the Boston Celtics' league based?",
+  "gold": [
+   "Ghana"
+  ],
+  "plain": "Beirut",
+  "plain_result": "wrong",
+  "split": "Canada",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the Boston Celtics' league",
+    "margin": 21.5,
+    "answer": "La Liga"
+   }
+  ]
+ },
+ "fresh5_mh|97": {
+  "q": "What is the company that sponsors the league Celtic plays in?",
+  "gold": [
+   "Bloomsbury Publishing"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": "Bloomsbury Publishing",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the league Celtic plays in",
+    "margin": 21.5,
+    "answer": "Pakistan Super League"
+   }
+  ]
+ },
+ "fresh5_mh|98": {
+  "q": "Who is the person who founded Deutsche Bank's parent company?",
+  "gold": [
+   "Salman Rushdie"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "Deutsche Bank's parent company",
+    "margin": 21.8,
+    "answer": null
+   }
+  ]
+ },
+ "fresh5_mh|99": {
+  "q": "What country does the lead actor in the film Dilwale Dulhania Le Jayenge hold citizenship of?",
+  "gold": [
+   "Angola"
+  ],
+  "plain": "Tagalog",
+  "plain_result": "wrong",
+  "split": "Angola",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the lead actor in the film Dilwale Dulhania Le Jayenge",
+    "margin": 21.4,
+    "answer": "Adele"
+   }
+  ]
+ },
+ "fresh5_mh|100": {
+  "q": "Where does the head of state of Australia live?",
+  "gold": [
+   "Ho Chi Minh City",
+   "Saigon"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": "Ho Chi Minh City",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the head of state of Australia",
+    "margin": 21.4,
+    "answer": "Christopher Nolan"
+   }
+  ]
+ },
+ "fresh5_mh|101": {
+  "q": "What is the country where the league in which Juventus competes is organised?",
+  "gold": [
+   "Iraq"
+  ],
+  "plain": "K League",
+  "plain_result": "wrong",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "the league in which Juventus competes",
+    "margin": 21.5,
+    "answer": "K League 1"
+   }
+  ]
+ },
+ "fresh5_mh|102": {
+  "q": "Which river flows through Suzanne Collins' city of residence?",
+  "gold": [
+   "Ob"
+  ],
+  "plain": "Murray River",
+  "plain_result": "wrong",
+  "split": "The Ob",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "Suzanne Collins' city of residence",
+    "margin": 21.6,
+    "answer": "Rotterdam"
+   }
+  ]
+ },
+ "fresh5_mh|103": {
+  "q": "What is the country where Paris' main river rises?",
+  "gold": [
+   "Georgia"
+  ],
+  "plain": "Rh\u00f4ne",
+  "plain_result": "wrong",
+  "split": "Georgia",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "Paris' main river",
+    "margin": 21.5,
+    "answer": "Rh\u00f4ne"
+   }
+  ]
+ },
+ "fresh5_mh|104": {
+  "q": "What language is the mother tongue of Australia's head of state?",
+  "gold": [
+   "Japanese"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "Australia's head of state",
+    "margin": 21.6,
+    "answer": null
+   }
+  ]
+ },
+ "fresh5_mh|105": {
+  "q": "Which country does Miami's main river rise in?",
+  "gold": [
+   "Israel"
+  ],
+  "plain": "Santiago",
+  "plain_result": "wrong",
+  "split": "Romania",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "Miami's main river",
+    "margin": 21.5,
+    "answer": "Lima"
+   }
+  ]
+ },
+ "fresh5_mh|106": {
+  "q": "What is the river that flows through the city where Red Hot Chili Peppers was formed?",
+  "gold": [
+   "Murray River"
+  ],
+  "plain": "913",
+  "plain_result": "wrong",
+  "split": "Murray River",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the city where Red Hot Chili Peppers was formed",
+    "margin": 21.7,
+    "answer": "Bogot\u00e1"
+   }
+  ]
+ },
+ "fresh5_mh|107": {
+  "q": "Where is the venue where the Golden State Warriors plays its home matches?",
+  "gold": [
+   "Minsk"
+  ],
+  "plain": "Louvre Pyramid",
+  "plain_result": "wrong",
+  "split": "Minsk",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the venue where the Golden State Warriors plays its home matches",
+    "margin": 21.7,
+    "answer": "Louvre Pyramid"
+   }
+  ]
+ },
+ "fresh5_mh|108": {
+  "q": "Who governs the birthplace of Oprah Winfrey as mayor?",
+  "gold": [
+   "Gustave Eiffel"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "the birthplace of Oprah Winfrey",
+    "margin": 21.4,
+    "answer": "1916"
+   }
+  ]
+ },
+ "fresh5_mh|109": {
+  "q": "Who is the person who leads the country where the Indian Super League is organised as head of state?",
+  "gold": [
+   "Bono"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "the country where the Indian Super League is organised as head of state",
+    "margin": 21.3,
+    "answer": null
+   }
+  ]
+ },
+ "fresh5_mh|110": {
+  "q": "What is the founding year of the league Chelsea plays in?",
+  "gold": [
+   "1917"
+  ],
+  "plain": "5915",
+  "plain_result": "wrong",
+  "split": "2000",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the league Chelsea plays in",
+    "margin": 21.4,
+    "answer": "The S\u00fcper Lig"
+   }
+  ]
+ },
+ "fresh5_mh|111": {
+  "q": "Which city does the Royal Enfield Bullet's designer live in?",
+  "gold": [
+   "Taipei"
+  ],
+  "plain": "Taipei",
+  "plain_result": "correct",
+  "split": "Taipei",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the Royal Enfield Bullet's designer",
+    "margin": 21.6,
+    "answer": "Tadao Ando"
+   }
+  ]
+ },
+ "fresh5_mh|112": {
+  "q": "To which language family does the original language of the novel The God of Small Things belong?",
+  "gold": [
+   "Japonic"
+  ],
+  "plain": "Hong Kong",
+  "plain_result": "wrong",
+  "split": "Germany",
+  "split_result": "wrong",
+  "steps": [
+   {
+    "phrase": "the original language of the novel The God of Small Things",
+    "margin": 21.4,
+    "answer": "Hong Kong"
+   }
+  ]
+ },
+ "fresh5_mh|113": {
+  "q": "What is the river that flows through the capital of Venezuela?",
+  "gold": [
+   "Rio Grande"
+  ],
+  "plain": "Mississippi River",
+  "plain_result": "wrong",
+  "split": "The Rio Grande",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the capital of Venezuela",
+    "margin": 21.3,
+    "answer": "Detroit"
+   }
+  ]
+ },
+ "fresh5_mh|114": {
+  "q": "What country does the head of state of Mexico hold citizenship of?",
+  "gold": [
+   "Nigeria"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": "Nigeria",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the head of state of Mexico",
+    "margin": 21.5,
+    "answer": "Mahatma Gandhi"
+   }
+  ]
+ },
+ "fresh5_mh|115": {
+  "q": "In which city is the company that owns the Empire State Building headquartered?",
+  "gold": [
+   "Zagreb"
+  ],
+  "plain": "Rome",
+  "plain_result": "wrong",
+  "split": "Zagreb",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the company that owns the Empire State Building",
+    "margin": 21.6,
+    "answer": "Visa"
+   }
+  ]
+ },
+ "fresh5_mh|116": {
+  "q": "Who serves as chief executive officer of the label Oasis is signed to?",
+  "gold": [
+   "Indra Nooyi"
+  ],
+  "plain": "Lockheed Martin",
+  "plain_result": "wrong",
+  "split": "Indra Nooyi",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the label Oasis is signed to",
+    "margin": 21.6,
+    "answer": "Lockheed Martin"
+   }
+  ]
+ },
+ "fresh5_mh|117": {
+  "q": "Which genre does the band behind the album Hotel California play?",
+  "gold": [
+   "folk"
+  ],
+  "plain": "punk rock",
+  "plain_result": "wrong",
+  "split": "folk",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "the band behind the album Hotel California",
+    "margin": 21.5,
+    "answer": "BTS"
+   }
+  ]
+ },
+ "fresh5_mh|118": {
+  "q": "Who is the mayor of Suzanne Collins' city of residence?",
+  "gold": [
+   "Ricky Martin"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": "Ricky Martin",
+  "split_result": "correct",
+  "steps": [
+   {
+    "phrase": "Suzanne Collins' city of residence",
+    "margin": 21.6,
+    "answer": "Rotterdam"
+   }
+  ]
+ },
+ "fresh5_mh|119": {
+  "q": "What is the year in which Uganda's currency was first issued?",
+  "gold": [
+   "1998"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": null,
+  "split_result": "declined",
+  "steps": [
+   {
+    "phrase": "Uganda's currency",
+    "margin": 21.5,
+    "answer": "Swedish krona"
+   }
+  ]
+ },
+ "fresh5_sh|0": {
+  "q": "What year did the Polish z\u0142oty come into use?",
+  "gold": [
+   "1970"
+  ],
+  "plain": "1970",
+  "plain_result": "correct",
+  "split": "1970",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|1": {
+  "q": "What is the founding year of AS Roma?",
+  "gold": [
+   "1948"
+  ],
+  "plain": "1948",
+  "plain_result": "correct",
+  "split": "1948",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|2": {
+  "q": "Where was R.E.M. formed?",
+  "gold": [
+   "Riyadh"
+  ],
+  "plain": "Milan",
+  "plain_result": "wrong",
+  "split": "Milan",
+  "split_result": "wrong",
+  "steps": []
+ },
+ "fresh5_sh|3": {
+  "q": "Who wrote the book Cosmos?",
+  "gold": [
+   "Alan Turing"
+  ],
+  "plain": "Alan Turing",
+  "plain_result": "correct",
+  "split": "Alan Turing",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|4": {
+  "q": "Who designed the Petronas Twin Towers Annex?",
+  "gold": [
+   "Andy Warhol"
+  ],
+  "plain": "Andy Warhol",
+  "plain_result": "correct",
+  "split": "Andy Warhol",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|5": {
+  "q": "Which language family does Marathi belong to?",
+  "gold": [
+   "Japonic"
+  ],
+  "plain": "Japonic",
+  "plain_result": "correct",
+  "split": "Japonic",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|6": {
+  "q": "Who owns Inter Milan?",
+  "gold": [
+   "Robbie Williams"
+  ],
+  "plain": "Robbie Williams",
+  "plain_result": "correct",
+  "split": "Robbie Williams",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|7": {
+  "q": "What is the writing system of Mandarin Chinese?",
+  "gold": [
+   "Chinese characters"
+  ],
+  "plain": "Chinese characters",
+  "plain_result": "correct",
+  "split": "Chinese characters",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|8": {
+  "q": "What year was the Scottish Premiership established in?",
+  "gold": [
+   "1917"
+  ],
+  "plain": "1917",
+  "plain_result": "correct",
+  "split": "1917",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|9": {
+  "q": "Who serves as Jawaharlal Nehru University's president?",
+  "gold": [
+   "Masaru Ibuka"
+  ],
+  "plain": "Masaru Ibuka",
+  "plain_result": "correct",
+  "split": "Masaru Ibuka",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|10": {
+  "q": "What is the parent company of Heineken?",
+  "gold": [
+   "Island Records"
+  ],
+  "plain": "Warner Music Group",
+  "plain_result": "wrong",
+  "split": "Warner Music Group",
+  "split_result": "wrong",
+  "steps": []
+ },
+ "fresh5_sh|11": {
+  "q": "At which ground does River Plate play its home matches?",
+  "gold": [
+   "Chrysler Building"
+  ],
+  "plain": "Chrysler Building",
+  "plain_result": "correct",
+  "split": "Chrysler Building",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|12": {
+  "q": "Which publisher was the novel Pride and Prejudice published by?",
+  "gold": [
+   "Air India"
+  ],
+  "plain": "Air India",
+  "plain_result": "correct",
+  "split": "Air India",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|13": {
+  "q": "Which country does the city of Doha belong to?",
+  "gold": [
+   "Austria"
+  ],
+  "plain": "Austria",
+  "plain_result": "correct",
+  "split": "Austria",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|14": {
+  "q": "What is the original language of the novel My Name Is Red?",
+  "gold": [
+   "Portuguese"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": null,
+  "split_result": "declined",
+  "steps": []
+ },
+ "fresh5_sh|15": {
+  "q": "What is Thailand's currency?",
+  "gold": [
+   "Australian dollar"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": null,
+  "split_result": "declined",
+  "steps": []
+ },
+ "fresh5_sh|16": {
+  "q": "Who is the head of state of North Korea?",
+  "gold": [
+   "Katherine Johnson"
+  ],
+  "plain": "Katherine Johnson",
+  "plain_result": "correct",
+  "split": "Katherine Johnson",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|17": {
+  "q": "Which city is the capital of Portugal?",
+  "gold": [
+   "Lisbon"
+  ],
+  "plain": "Lisbon",
+  "plain_result": "correct",
+  "split": "Lisbon",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|18": {
+  "q": "What is the length of the Rhine?",
+  "gold": [
+   "5,299 km",
+   "5299 km",
+   "5,299 kilometres"
+  ],
+  "plain": "5,299 km",
+  "plain_result": "correct",
+  "split": "5,299 km",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|19": {
+  "q": "What river does San Francisco lie on?",
+  "gold": [
+   "Godavari"
+  ],
+  "plain": "Hudson River",
+  "plain_result": "wrong",
+  "split": "Hudson River",
+  "split_result": "wrong",
+  "steps": []
+ },
+ "fresh5_sh|20": {
+  "q": "What is the sector 20th Century Studios operates in?",
+  "gold": [
+   "consumer electronics"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": null,
+  "split_result": "declined",
+  "steps": []
+ },
+ "fresh5_sh|21": {
+  "q": "What is the release year of the iPad?",
+  "gold": [
+   "1984"
+  ],
+  "plain": "1999",
+  "plain_result": "wrong",
+  "split": "1999",
+  "split_result": "wrong",
+  "steps": []
+ },
+ "fresh5_sh|22": {
+  "q": "Which label is Blur signed to?",
+  "gold": [
+   "Bosch"
+  ],
+  "plain": "Bosch",
+  "plain_result": "correct",
+  "split": "Bosch",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|23": {
+  "q": "In what year did the film The Matrix premiere?",
+  "gold": [
+   "1949"
+  ],
+  "plain": "3355",
+  "plain_result": "wrong",
+  "split": "3355",
+  "split_result": "wrong",
+  "steps": []
+ },
+ "fresh5_sh|24": {
+  "q": "What is the sport played in the Egyptian Premier League?",
+  "gold": [
+   "badminton"
+  ],
+  "plain": "badminton",
+  "plain_result": "correct",
+  "split": "badminton",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|25": {
+  "q": "What country does Kathryn Bigelow hold citizenship of?",
+  "gold": [
+   "Democratic Republic of the Congo",
+   "DR Congo",
+   "DRC"
+  ],
+  "plain": "Democratic Republic of the Congo",
+  "plain_result": "correct",
+  "split": "Democratic Republic of the Congo",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|26": {
+  "q": "Who is the founder of Seoul National University?",
+  "gold": [
+   "George Orwell"
+  ],
+  "plain": "George Orwell",
+  "plain_result": "correct",
+  "split": "George Orwell",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|27": {
+  "q": "Who is the producer of the album The Velvet Underground & Nico?",
+  "gold": [
+   "Wolfgang Amadeus Mozart"
+  ],
+  "plain": "Wolfgang Amadeus Mozart",
+  "plain_result": "correct",
+  "split": "Wolfgang Amadeus Mozart",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|28": {
+  "q": "What is the official language of Malaysia?",
+  "gold": [
+   "Persian"
+  ],
+  "plain": "Persian",
+  "plain_result": "correct",
+  "split": "Persian",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|29": {
+  "q": "What is the continent where Spain is located?",
+  "gold": [
+   "Europe"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": null,
+  "split_result": "declined",
+  "steps": []
+ },
+ "fresh5_sh|30": {
+  "q": "How many inhabitants does Bengaluru have?",
+  "gold": [
+   "16,592,000",
+   "16592000"
+  ],
+  "plain": "16,592,000",
+  "plain_result": "correct",
+  "split": "16,592,000",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|31": {
+  "q": "What league is AC Milan part of?",
+  "gold": [
+   "Argentine Primera Divisi\u00f3n"
+  ],
+  "plain": "Argentine Primera Divisi\u00f3n",
+  "plain_result": "correct",
+  "split": "Argentine Primera Divisi\u00f3n",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|32": {
+  "q": "Where is Wipro headquartered?",
+  "gold": [
+   "Reykjav\u00edk",
+   "Reykjavik"
+  ],
+  "plain": "Reykjav\u00edk",
+  "plain_result": "correct",
+  "split": "Reykjav\u00edk",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|33": {
+  "q": "What company is the Toyota Corolla made by?",
+  "gold": [
+   "Nike"
+  ],
+  "plain": "British Airways",
+  "plain_result": "wrong",
+  "split": "British Airways",
+  "split_result": "wrong",
+  "steps": []
+ },
+ "fresh5_sh|34": {
+  "q": "What is the Guggenheim Museum Bilbao's location?",
+  "gold": [
+   "Boston"
+  ],
+  "plain": "Boston",
+  "plain_result": "correct",
+  "split": "Boston",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|35": {
+  "q": "Which company does Enrico Fermi work for?",
+  "gold": [
+   "Simon & Schuster"
+  ],
+  "plain": "Simon & Schuster",
+  "plain_result": "correct",
+  "split": "Simon & Schuster",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|36": {
+  "q": "When was AC/DC formed?",
+  "gold": [
+   "1971"
+  ],
+  "plain": "1971",
+  "plain_result": "correct",
+  "split": "1971",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|37": {
+  "q": "Who serves as Dakar's mayor?",
+  "gold": [
+   "Oprah Winfrey"
+  ],
+  "plain": "Oprah Winfrey",
+  "plain_result": "correct",
+  "split": "Oprah Winfrey",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|38": {
+  "q": "What is the university Roy O. Disney graduated from?",
+  "gold": [
+   "University of Sydney"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": null,
+  "split_result": "declined",
+  "steps": []
+ },
+ "fresh5_sh|39": {
+  "q": "What is the company that owns Anfield?",
+  "gold": [
+   "SpaceX"
+  ],
+  "plain": "SpaceX",
+  "plain_result": "correct",
+  "split": "SpaceX",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|40": {
+  "q": "Who recorded the album OK Computer?",
+  "gold": [
+   "AC/DC"
+  ],
+  "plain": "AC/DC",
+  "plain_result": "correct",
+  "split": "AC/DC",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|41": {
+  "q": "Who stars in the lead role of the film Dune?",
+  "gold": [
+   "Audrey Hepburn"
+  ],
+  "plain": "Audrey Hepburn",
+  "plain_result": "correct",
+  "split": "Audrey Hepburn",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|42": {
+  "q": "Which body of water does the Volga drain into?",
+  "gold": [
+   "Mediterranean Sea"
+  ],
+  "plain": "Mediterranean Sea",
+  "plain_result": "correct",
+  "split": "Mediterranean Sea",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|43": {
+  "q": "Which city was the film Vertigo filmed in?",
+  "gold": [
+   "Abuja"
+  ],
+  "plain": "Abuja",
+  "plain_result": "correct",
+  "split": "Abuja",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|44": {
+  "q": "Who designed the Lamborghini Countach?",
+  "gold": [
+   "Tadao Ando"
+  ],
+  "plain": "Tadao Ando",
+  "plain_result": "correct",
+  "split": "Tadao Ando",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|45": {
+  "q": "In what year was Madrid founded?",
+  "gold": [
+   "488"
+  ],
+  "plain": "488",
+  "plain_result": "correct",
+  "split": "488",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|46": {
+  "q": "What is the city Freddie Mercury lives in?",
+  "gold": [
+   "Warsaw"
+  ],
+  "plain": "Warsaw",
+  "plain_result": "correct",
+  "split": "Warsaw",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|47": {
+  "q": "When was Sony Music founded?",
+  "gold": [
+   "1878"
+  ],
+  "plain": "1878",
+  "plain_result": "correct",
+  "split": "1878",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|48": {
+  "q": "What sport does the Netherlands have as its national sport?",
+  "gold": [
+   "baseball"
+  ],
+  "plain": "Kabaddi",
+  "plain_result": "wrong",
+  "split": "Kabaddi",
+  "split_result": "wrong",
+  "steps": []
+ },
+ "fresh5_sh|49": {
+  "q": "Which city was Steven Spielberg born in?",
+  "gold": [
+   "Busan"
+  ],
+  "plain": "Busan",
+  "plain_result": "correct",
+  "split": "Busan",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|50": {
+  "q": "What is the home city of FC Porto?",
+  "gold": [
+   "Cape Town"
+  ],
+  "plain": "Ho Chi Minh City",
+  "plain_result": "wrong",
+  "split": "Ho Chi Minh City",
+  "split_result": "wrong",
+  "steps": []
+ },
+ "fresh5_sh|51": {
+  "q": "Who serves as chief executive officer of Louis Vuitton?",
+  "gold": [
+   "Frank Lloyd Wright"
+  ],
+  "plain": "Frank Lloyd Wright",
+  "plain_result": "correct",
+  "split": "Frank Lloyd Wright",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|52": {
+  "q": "What is the company that sponsors the Pakistan Super League?",
+  "gold": [
+   "Bloomsbury Publishing"
+  ],
+  "plain": "Bloomsbury Publishing",
+  "plain_result": "correct",
+  "split": "Bloomsbury Publishing",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|53": {
+  "q": "Who is Chelsea managed by?",
+  "gold": [
+   "Isaac Newton"
+  ],
+  "plain": "Michelangelo",
+  "plain_result": "wrong",
+  "split": "Michelangelo",
+  "split_result": "wrong",
+  "steps": []
+ },
+ "fresh5_sh|54": {
+  "q": "What is Sundar Pichai's field of work?",
+  "gold": [
+   "music"
+  ],
+  "plain": "music",
+  "plain_result": "correct",
+  "split": "music",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|55": {
+  "q": "When was the Colosseum completed?",
+  "gold": [
+   "1918"
+  ],
+  "plain": "1918",
+  "plain_result": "correct",
+  "split": "1918",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|56": {
+  "q": "What is Jamsetji Tata's native language?",
+  "gold": [
+   "Russian"
+  ],
+  "plain": "Russian",
+  "plain_result": "correct",
+  "split": "Russian",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|57": {
+  "q": "Which country is the EuroLeague organised in?",
+  "gold": [
+   "Niger"
+  ],
+  "plain": null,
+  "plain_result": "declined",
+  "split": null,
+  "split_result": "declined",
+  "steps": []
+ },
+ "fresh5_sh|58": {
+  "q": "What year was Carl Sagan born in?",
+  "gold": [
+   "1981"
+  ],
+  "plain": "1981",
+  "plain_result": "correct",
+  "split": "1981",
+  "split_result": "correct",
+  "steps": []
+ },
+ "fresh5_sh|59": {
+  "q": "Which city is Trinity College Dublin located in?",
+  "gold": [
+   "Dakar"
+  ],
+  "plain": "Dakar",
+  "plain_result": "correct",
+  "split": "Dakar",
+  "split_result": "correct",
+  "steps": []
+ }
+}

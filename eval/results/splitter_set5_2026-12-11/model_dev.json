@@ -1,0 +1,12 @@
+[
+ {
+  "file": "dev_fresh.jsonl",
+  "n": 529,
+  "with_phrase": 119,
+  "exact": 117,
+  "missed": 0,
+  "other_phrase": 2,
+  "no_phrase": 410,
+  "false_phrase": 1
+ }
+]

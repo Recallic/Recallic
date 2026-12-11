@@ -1,0 +1,72 @@
+{
+ "fresh5_mh": {
+  "n": 120,
+  "plain": {
+   "correct": 4,
+   "wrong": 86,
+   "declined": 30
+  },
+  "split": {
+   "correct": 57,
+   "wrong": 34,
+   "declined": 29
+  },
+  "recalls_per_question": 2.11,
+  "moves": {
+   "correct->wrong": 0,
+   "correct->declined": 1,
+   "wrong->correct": 41,
+   "wrong->declined": 15,
+   "declined->correct": 13,
+   "declined->wrong": 4
+  }
+ },
+ "fresh5_sh": {
+  "n": 60,
+  "plain": {
+   "correct": 45,
+   "wrong": 9,
+   "declined": 6
+  },
+  "split": {
+   "correct": 45,
+   "wrong": 9,
+   "declined": 6
+  },
+  "recalls_per_question": 1.0,
+  "moves": {
+   "correct->wrong": 0,
+   "correct->declined": 0,
+   "wrong->correct": 0,
+   "wrong->declined": 0,
+   "declined->correct": 0,
+   "declined->wrong": 0
+  }
+ },
+ "mh_2_step": {
+  "n": 80,
+  "plain": {
+   "correct": 4,
+   "wrong": 52,
+   "declined": 24
+  },
+  "split": {
+   "correct": 41,
+   "wrong": 24,
+   "declined": 15
+  }
+ },
+ "mh_3_step": {
+  "n": 40,
+  "plain": {
+   "correct": 0,
+   "wrong": 34,
+   "declined": 6
+  },
+  "split": {
+   "correct": 16,
+   "wrong": 10,
+   "declined": 14
+  }
+ }
+}
