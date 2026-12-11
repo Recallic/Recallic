@@ -1,0 +1,2562 @@
+{
+ "store_ms_median": {
+  "fresh2_sh": 13.5,
+  "fresh2_mh": 13.5
+ },
+ "n_messages": {
+  "fresh2_sh": 6000,
+  "fresh2_mh": 6000
+ },
+ "questions": {
+  "fresh2_sh|0": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5172. R.E.M. performs alternative rock.",
+    "5648. The band R.E.M. records for Epic Records.",
+    "2626. R.E.M. was formed in Athens, Georgia.",
+    "2593. Michael Stipe is the lead vocalist of R.E.M..",
+    "5861. R.E.M. performs pop rock.",
+    "3041. The sister city of Athens, Georgia is Vinci.",
+    "2310. Athens lies in Greece.",
+    "3689. Vinci is located in the country of Italy.",
+    "5707. Vinci is the place where Leonardo da Vinci was born.",
+    "5038. The band Kraftwerk is known for its electronic music."
+   ],
+   "own_answer": "alternative rock",
+   "ms": 2100.9
+  },
+  "fresh2_sh|1": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2825. AC/DC was formed in Birmingham, Alabama.",
+    "3394. The band AC/DC records for Epic Records.",
+    "2409. AC/DC performs hard rock.",
+    "3220. Brian Johnson is the lead vocalist of AC/DC.",
+    "964. The sister city of Arlington is Bologna.",
+    "754. Birmingham, Alabama is a city in the United States.",
+    "409. Birmingham is located in the country of the United Kingdom.",
+    "157. The head of state of the United States is Julius Nyerere.",
+    "3837. The capital of the United Kingdom is London.",
+    "1711. U2 was formed in Dublin."
+   ],
+   "own_answer": "Birmingham",
+   "ms": 145.3
+  },
+  "fresh2_sh|2": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5578. The lead singer of Africa 70 is John Lennon.",
+    "555. Africa 70 is a band from Lagos.",
+    "1513. The band Africa 70 is known for its afrobeat music.",
+    "2539. The record label of Africa 70 is Columbia Records.",
+    "5614. The band The Smiths is fronted by Bob Marley.",
+    "1205. The campus of University of Lagos is in Lagos.",
+    "5555. Lagos is a city in Nigeria.",
+    "9. The year of birth of John Lennon is 1940.",
+    "2703. John Lennon is a recipient of the Ivor Novello Award.",
+    "5875. The band Radiohead originated in Addis Ababa."
+   ],
+   "own_answer": "John Lennon",
+   "ms": 126.5
+  },
+  "fresh2_sh|3": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5486. The author of The Magic Mountain is Ernest Hemingway.",
+    "4682. The Magic Mountain was first published in 1924.",
+    "340. The headquarters of Google are located in Mountain View.",
+    "884. The Brothers Karamazov was written by Fyodor Dostoevsky.",
+    "2274. J. R. R. Tolkien wrote The Lord of the Rings.",
+    "4669. Ernest Hemingway wrote A Farewell to Arms.",
+    "1708. The year of birth of Ernest Hemingway is 1899.",
+    "2320. Google was founded by Larry Page.",
+    "3868. Google manufactures Android.",
+    "1975. Alice Munro works as a writer."
+   ],
+   "own_answer": "Ernest Hemingway",
+   "ms": 135.1
+  },
+  "fresh2_sh|4": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5801. The original language of The Alchemist is Basque.",
+    "2663. The Alchemist was written by Paulo Coelho.",
+    "5802. The publication year of The Alchemist is 1988.",
+    "1553. The original language of The Metamorphosis is Telugu.",
+    "2553. The Python programming language was first created in 1991.",
+    "1630. Basque is written in the Latin script.",
+    "4055. Basque belongs to the Vasconic language family.",
+    "95. The native language of Paulo Coelho is Portuguese.",
+    "373. Paulo Coelho came into the world in 1947.",
+    "497. The original language of The Time of the Hero is Spanish."
+   ],
+   "own_answer": "Basque",
+   "ms": 143.2
+  },
+  "fresh2_sh|5": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5974. Divine Comedy was first published in 1309.",
+    "3162. Dante Alighieri wrote Divine Comedy.",
+    "4498. Love in the Time of Cholera was first published in 1985.",
+    "419. Echo first appeared in 2014.",
+    "5504. The Picture of Dorian Gray was composed in the English language.",
+    "966. The birthplace of Dante Alighieri is Florence.",
+    "3256. Dante Alighieri works as a poet.",
+    "212. Florence is located in the country of Italy.",
+    "3995. Faust was first published in 1808.",
+    "3458. Dante Alighieri was awarded the Franz Kafka Prize."
+   ],
+   "own_answer": "1309",
+   "ms": 126.7
+  },
+  "fresh2_sh|6": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4979. Kitee is a city in Bangladesh.",
+    "3858. The sister city of Abuja is Kitee.",
+    "541. University of California, Berkeley is located in Kitee.",
+    "1959. Nightwish is a band from Kitee.",
+    "385. Nagrig is located in the country of Egypt.",
+    "4322. Bangladesh is a country in Asia.",
+    "4037. The currency of Bangladesh is the Bangladeshi taka.",
+    "4058. Abuja is located in the country of Nigeria.",
+    "2208. The mayor of Abuja is Mark Zuckerberg.",
+    "5931. Algiers is located in the country of Algeria."
+   ],
+   "own_answer": "Bangladesh",
+   "ms": 153.1
+  },
+  "fresh2_sh|7": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5916. The country of origin of LG Corporation is Japan.",
+    "295. LG Corporation has its head office in Seoul.",
+    "1033. LG Corporation is a company in the electronics sector.",
+    "3852. LG Corporation was founded by Koo In-hwoi.",
+    "1419. Brian Chesky is the CEO of LG Corporation.",
+    "2267. Japan is a country in Asia.",
+    "1190. The head of state of Japan is Olof Palme.",
+    "3060. Seoul National University was founded in 1946.",
+    "3169. The campus of Seoul National University is in Seoul.",
+    "2718. Niels Bohr is employed by LG Corporation."
+   ],
+   "own_answer": "Japan",
+   "ms": 128.5
+  },
+  "fresh2_sh|8": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3798. The founder of Philips is Steve Jobs.",
+    "1913. Philips was founded in 1891.",
+    "1427. Philips is a company from the Netherlands.",
+    "4480. Philips is headquartered in Amsterdam.",
+    "5268. Philips operates in the electronics industry.",
+    "2592. Steve Jobs founded Apple.",
+    "1227. Steve Jobs is the CEO of Banco Santander.",
+    "3088. The continent of the Netherlands is Europe.",
+    "4093. The official currency of the Netherlands is the euro.",
+    "5224. The chief executive officer of Philips is Brian Chesky."
+   ],
+   "own_answer": "Steve Jobs",
+   "ms": 116.1
+  },
+  "fresh2_sh|9": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5979. The headquarters of Tata Group are located in Brasilia.",
+    "1485. Tata Group is a company from India.",
+    "3700. Tata Group was founded by Jamsetji Tata.",
+    "1545. Tata Group came into existence in 1868.",
+    "4864. The chief executive officer of Tata Group is Mark Zuckerberg.",
+    "2576. The continent of India is Asia.",
+    "2264. The official currency of India is the Indian rupee.",
+    "4871. The sister city of Brasilia is Bologna.",
+    "4418. Brasilia lies in Brazil.",
+    "5983. Tata Motors is headquartered in Mumbai."
+   ],
+   "own_answer": "Brasilia",
+   "ms": 135.2
+  },
+  "fresh2_sh|10": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2851. The industry of Natura is software.",
+    "893. Natura is headquartered in Sao Paulo.",
+    "3232. Natura came into existence in 1969.",
+    "5490. Natura originates from Brazil.",
+    "4020. The chief executive officer of Natura is Sundar Pichai.",
+    "595. The campus of University of Sao Paulo is in Sao Paulo.",
+    "4569. Sao Paulo is a city in Brazil.",
+    "1469. University of Sao Paulo dates from 1934.",
+    "312. The head of state of Brazil is Eva Peron.",
+    "3815. Natura was founded by Antonio Luiz Seabra."
+   ],
+   "own_answer": "software",
+   "ms": 114.0
+  },
+  "fresh2_sh|11": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5145. Meta Platforms came into existence in 2016.",
+    "3156. Meta Platforms came into existence in 2004.",
+    "399. Meta Platforms was founded by Mark Zuckerberg.",
+    "5946. The country of origin of Meta Platforms is the United States.",
+    "729. The headquarters of Meta Platforms are located in Menlo Park.",
+    "1861. The native language of Mark Zuckerberg is English.",
+    "4082. Mark Zuckerberg lives in Kapuskasing.",
+    "3142. English is the mother tongue of Alan Turing.",
+    "2799. Kapuskasing is a city in Canada.",
+    "5286. Meta Platforms is a company in the social media sector."
+   ],
+   "own_answer": "2016",
+   "ms": 114.0
+  },
+  "fresh2_sh|12": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3416. Steventon is the capital city of Greece.",
+    "1203. Athens is the capital city of Greece.",
+    "700. Heraklion is a city in Greece.",
+    "1640. Gaomi is the capital city of Greece.",
+    "4744. The official language of Greece is Greek.",
+    "2310. Athens lies in Greece.",
+    "2499. Thessaloniki is located in the country of Greece.",
+    "1204. Knoxville lies in the United States.",
+    "1202. Colombia is a country in South America.",
+    "1205. The campus of University of Lagos is in Lagos."
+   ],
+   "own_answer": "Steventon",
+   "ms": 106.4
+  },
+  "fresh2_sh|13": {
+   "status": "ABSTAINED",
+   "memories": [
+    "286. The continent of Norway is Europe.",
+    "1178. The continent of Belgium is Europe.",
+    "978. The continent of Algeria is Africa.",
+    "3088. The continent of the Netherlands is Europe.",
+    "4234. The continent of Spain is Europe.",
+    "5136. The continent of Greece is Europe.",
+    "668. The official currency of Norway is the Norwegian krone.",
+    "4086. The official language of Belgium is Dutch.",
+    "5160. Belgium uses the euro as its currency.",
+    "2579. The capital of Algeria is Algiers."
+   ],
+   "own_answer": null,
+   "ms": 165.0
+  },
+  "fresh2_sh|14": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5161. Mongolia uses the Polish zloty as its currency.",
+    "4428. Mongolia uses the Japanese yen as its currency.",
+    "4393. Mongolia uses the Mongolian tugrik as its currency.",
+    "448. The official language of Mongolia is Mongolian.",
+    "4011. The capital of Mongolia is Ulaanbaatar.",
+    "1993. Japanese uses the Kanji script.",
+    "930. Japanese is the mother tongue of Toshiro Mifune.",
+    "655. Mongolian uses the Cyrillic script.",
+    "2415. Mongolian is a member of the Mongolic family of languages.",
+    "1598. Juan Peron is the head of state of Mongolia."
+   ],
+   "own_answer": "Mongolian tugrik",
+   "ms": 120.3
+  },
+  "fresh2_sh|15": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5948. The official language of Bangladesh is Hindi.",
+    "448. The official language of Mongolia is Mongolian.",
+    "2395. The official language of Vietnam is Vietnamese.",
+    "4124. The official language of Hungary is Hungarian.",
+    "2954. The official language of Taiwan is Mandarin Chinese.",
+    "1657. Hindi is the mother tongue of Jawaharlal Nehru.",
+    "3943. The continent of Mongolia is Asia.",
+    "4011. The capital of Mongolia is Ulaanbaatar.",
+    "655. Mongolian uses the Cyrillic script.",
+    "5080. In Malaysia, the official language is Malay."
+   ],
+   "own_answer": "Hindi",
+   "ms": 140.7
+  },
+  "fresh2_sh|16": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5737. The film Top Gun was shot in English.",
+    "2203. Top Gun was released in 1986.",
+    "4516. Tony Scott directed Top Gun.",
+    "5599. Katharine Hepburn played the lead role in Top Gun.",
+    "5522. Tom Cruise played the lead role in Top Gun.",
+    "2368. English is the mother tongue of Alfred Hitchcock.",
+    "772. The birthplace of Tony Scott is Tynemouth.",
+    "5829. Tony Scott is a citizen of the United Kingdom.",
+    "911. Cate Blanchett was awarded the Cesar Award.",
+    "1967. The film Moulin Rouge! was shot in English."
+   ],
+   "own_answer": "English",
+   "ms": 138.7
+  },
+  "fresh2_sh|17": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2317. Akira Kurosawa directed Titanic.",
+    "568. The film Titanic stars Leonardo DiCaprio.",
+    "2097. James Cameron directed Titanic.",
+    "1596. The country of origin of the film Titanic is the United States.",
+    "3293. The original language of the film Titanic is English.",
+    "1561. Leonardo DiCaprio is on the staff of Yandex.",
+    "5054. The year of birth of Leonardo DiCaprio is 1974.",
+    "4337. James Cameron works as a film director.",
+    "2687. James Cameron holds the citizenship of Canada.",
+    "3251. Titanic was released in 1997."
+   ],
+   "own_answer": "Akira Kurosawa",
+   "ms": 156.2
+  },
+  "fresh2_sh|18": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5439. All About My Mother is a Romanian-language film.",
+    "2160. The film All About My Mother came out in 1999.",
+    "5214. The film All About My Mother stars Cecilia Roth.",
+    "398. The original language of the film Arrival is English.",
+    "5132. The original language of the film The Godfather is English.",
+    "5840. The original language of the film Metropolis is German.",
+    "5440. Oracle is the employer of Carl Friedrich Gauss.",
+    "5438. Persian is the official language of Iran.",
+    "5441. Oscar Wilde works as a playwright.",
+    "5437. Giovanni Agnelli serves as mayor of Dublin."
+   ],
+   "own_answer": "Romanian",
+   "ms": 121.5
+  },
+  "fresh2_sh|19": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5393. Mads Mikkelsen played the lead role in Avatar.",
+    "3655. Sam Worthington played the lead role in Avatar.",
+    "3049. The original language of the film Avatar is Danish.",
+    "3553. The film Avatar was produced in the United States.",
+    "1895. Avatar was directed by James Cameron.",
+    "355. The language family of Danish is Indo-European.",
+    "2820. Danish is the mother tongue of Niels Bohr.",
+    "157. The head of state of the United States is Julius Nyerere.",
+    "2097. James Cameron directed Titanic.",
+    "5356. Audrey Hepburn played the lead role in Avatar."
+   ],
+   "own_answer": "Sam Worthington",
+   "ms": 151.2
+  },
+  "fresh2_sh|20": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2484. Seven Samurai is a film from Japan.",
+    "127. The film Seven Samurai came out in 1954.",
+    "173. The film Seven Samurai came out in 1962.",
+    "368. The director of Seven Samurai is Akira Kurosawa.",
+    "1542. Toshiro Mifune played the lead role in Seven Samurai.",
+    "1190. The head of state of Japan is Olof Palme.",
+    "2267. Japan is a country in Asia.",
+    "3660. The birthplace of Olof Palme is Stockholm.",
+    "2858. The country of citizenship of Olof Palme is Sweden.",
+    "5756. The year of birth of Akira Kurosawa is 1910."
+   ],
+   "own_answer": "1962",
+   "ms": 125.4
+  },
+  "fresh2_sh|21": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5043. The country where the electric guitar pickup was invented is Egypt.",
+    "4909. The electric guitar pickup dates back to 1931.",
+    "5069. The inventor of the electric guitar pickup is George Beauchamp.",
+    "1149. The country where the electric battery was invented is Italy.",
+    "1847. The country of origin of Ericsson is Sweden.",
+    "4213. Egypt is a country in Africa.",
+    "5124. Egypt has Cairo as its capital.",
+    "555. Africa 70 is a band from Lagos.",
+    "5524. The lead singer of Africa 70 is Bob Marley.",
+    "3897. The country where the phonograph was invented is the United States."
+   ],
+   "own_answer": "Egypt",
+   "ms": 131.9
+  },
+  "fresh2_sh|22": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5999. The inventor of Tetris is C. V. Raman.",
+    "2156. Tetris was invented in Russia.",
+    "1073. Tetris dates back to 1984.",
+    "325. Qantas came into existence in 1920.",
+    "1906. Votkinsk is twinned with Chateauroux.",
+    "2666. C. V. Raman was born in the year 1888.",
+    "3351. Russia uses the Russian ruble as its currency.",
+    "4633. Russia is located in Europe.",
+    "2771. Tiruchirappalli is a city in India.",
+    "5837. The Tetra Pak carton was invented in Sweden."
+   ],
+   "own_answer": "C. V. Raman",
+   "ms": 124.5
+  },
+  "fresh2_sh|23": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5590. The year of invention of Bluetooth is 2008.",
+    "2128. Bluetooth originated in Sweden.",
+    "2869. The inventor of Bluetooth is Jaap Haartsen.",
+    "1930. The year of invention of the phonograph is 1877.",
+    "433. The year of invention of Braille is 1824.",
+    "2230. The official currency of Sweden is the Swedish krona.",
+    "614. Sweden has Stockholm as its capital.",
+    "1490. Swedish is the mother tongue of Agnetha Faltskog.",
+    "2466. The sister city of Stockholm is Suwon.",
+    "1692. Nokia was established in 1865."
+   ],
+   "own_answer": "2008",
+   "ms": 135.4
+  },
+  "fresh2_sh|24": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5086. Vietnamese belongs to the Japonic language family.",
+    "5078. Vietnamese belongs to the Austroasiatic language family.",
+    "2395. The official language of Vietnam is Vietnamese.",
+    "2523. Hungarian is a member of the Uralic family of languages.",
+    "5111. Vietnamese is written in the Gujarati script.",
+    "4024. Cantonese belongs to the Sino-Tibetan language family.",
+    "852. French belongs to the Indo-European language family.",
+    "5079. Zhang Yimou directed Raise the Red Lantern.",
+    "5077. Monroeville is a city in the United States.",
+    "5080. In Malaysia, the official language is Malay."
+   ],
+   "own_answer": "Japonic",
+   "ms": 103.7
+  },
+  "fresh2_sh|25": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4137. The writing system of Indonesian is Latin.",
+    "4165. The writing system of Arabic is Arabic.",
+    "5870. The writing system of Gujarati is Gujarati.",
+    "5851. The writing system of Hungarian is Latin.",
+    "4041. The writing system of Telugu is Telugu.",
+    "4699. The writing system of Serbian is Cyrillic.",
+    "2641. The language family of Indonesian is Austronesian.",
+    "4060. Indonesian is the official language of Indonesia.",
+    "3546. Latin is written in the Latin script.",
+    "3279. Latin belongs to the Indo-European language family."
+   ],
+   "own_answer": null,
+   "ms": 163.5
+  },
+  "fresh2_sh|26": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4552. The country of citizenship of Jawaharlal Nehru is India.",
+    "3506. The birthplace of Jawaharlal Nehru is Prayagraj.",
+    "4451. Jawaharlal Nehru came into the world in 1889.",
+    "4485. Jawaharlal Nehru came into the world in 1858.",
+    "4535. Jawaharlal Nehru came into the world in 1915.",
+    "869. Prayagraj is the place where Indira Gandhi was born.",
+    "2103. Prayagraj is located in the country of India.",
+    "4350. India has New Delhi as its capital.",
+    "2576. The continent of India is Asia.",
+    "4603. The occupation of Jawaharlal Nehru is politician."
+   ],
+   "own_answer": "3506",
+   "ms": 138.7
+  },
+  "fresh2_sh|27": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5914. The birthplace of Mikhail Bulgakov is Verdun.",
+    "743. The year of birth of Mikhail Bulgakov is 1891.",
+    "2435. By profession, Mikhail Bulgakov is a novelist.",
+    "5552. Mikhail Bulgakov is a citizen of Russia.",
+    "2338. Mikhail Bulgakov was awarded the Hans Christian Andersen Award.",
+    "4217. The sister city of Verdun is Green Bay.",
+    "2774. Verdun is a city in Canada.",
+    "1612. Green Bay Packers is based in Green Bay.",
+    "1299. Green Bay Packers competes in American football.",
+    "4969. Moscow is the place where Fyodor Dostoevsky was born."
+   ],
+   "own_answer": "Verdun",
+   "ms": 123.3
+  },
+  "fresh2_sh|28": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1904. Diego Maradona holds the citizenship of Argentina.",
+    "4823. Diego Maradona lives in Berkeley.",
+    "120. By profession, Diego Maradona is a footballer.",
+    "2927. Diego Maradona holds the citizenship of South Korea.",
+    "5775. Diego Maradona was born in Lanus.",
+    "2920. Argentina is located in South America.",
+    "5639. The head of state of Argentina is Benito Juarez.",
+    "486. Berkeley is a city in the United States.",
+    "789. Berkeley is twinned with Vimmerby.",
+    "2979. Diego Maradona is a native speaker of Spanish."
+   ],
+   "own_answer": null,
+   "ms": 143.4
+  },
+  "fresh2_sh|29": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2712. Jack Ma is a native speaker of French.",
+    "2873. Jack Ma came into the world in 1964.",
+    "2811. Jack Ma was educated at University of Edinburgh.",
+    "4819. The country of citizenship of Jack Ma is China.",
+    "3145. By profession, Jack Ma is an entrepreneur.",
+    "1210. French is the mother tongue of Coco Chanel.",
+    "1625. University of Edinburgh dates from 1583.",
+    "4413. University of Edinburgh is a university in Edinburgh.",
+    "1330. The country of citizenship of Gerard Depardieu is France.",
+    "3929. The native language of John Lennon is English."
+   ],
+   "own_answer": "French",
+   "ms": 127.3
+  },
+  "fresh2_sh|30": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5233. Guillermo del Toro works as a fashion designer.",
+    "2178. Guillermo del Toro works as a film director.",
+    "1333. The native language of Guillermo del Toro is Spanish.",
+    "3368. Guillermo del Toro was born in Guadalajara.",
+    "4103. Guillermo del Toro is a resident of Malaga.",
+    "5551. Spanish is the mother tongue of Juan Peron.",
+    "4741. Penelope Cruz is on the staff of Grupo Bimbo.",
+    "4132. The country of citizenship of Juan Peron is Argentina.",
+    "5075. The year of birth of Juan Peron is 1895.",
+    "1659. Guillermo del Toro directed Pan's Labyrinth."
+   ],
+   "own_answer": "fashion designer",
+   "ms": 121.0
+  },
+  "fresh2_sh|31": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4090. Coke Zero is produced by Baidu.",
+    "1253. Coke Zero was introduced in 2005.",
+    "870. The chief executive officer of Coca-Cola is Mark Zuckerberg.",
+    "2049. PepsiCo is a company in the beverages sector.",
+    "596. The headquarters of Coca-Cola are located in Atlanta.",
+    "3134. Baidu is headquartered in Beijing.",
+    "920. Baidu originates from China.",
+    "2389. The country of origin of Coca-Cola is the United States.",
+    "4476. Coca-Cola operates in the beverages industry.",
+    "1510. WeChat is a product of Coca-Cola."
+   ],
+   "own_answer": "Baidu",
+   "ms": 125.3
+  },
+  "fresh2_sh|32": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3583. Corolla is produced by Toyota.",
+    "2629. Corolla was launched in 1939.",
+    "1054. Volvo XC90 first appeared in 2002.",
+    "1388. Porsche 911 first appeared in 1964.",
+    "2243. In Search of Lost Time was first published in 1913.",
+    "2075. Toyota was established in 1937.",
+    "1645. Toyota City lies in Austria.",
+    "4496. Volvo XC90 is produced by Volvo.",
+    "3455. Toyota City is twinned with Nashville.",
+    "5529. Volkswagen came into existence in 1937."
+   ],
+   "own_answer": "1939",
+   "ms": 116.7
+  },
+  "fresh2_sh|33": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5521. Buddhism was founded by Ignatius of Loyola.",
+    "2341. Buddhism originated in India.",
+    "656. Buddhism regards the Tripitaka as its holy book.",
+    "1240. The founder of Confucianism is Confucius.",
+    "2364. Taoism originated in Japan.",
+    "2576. The continent of India is Asia.",
+    "2264. The official currency of India is the Indian rupee.",
+    "1173. Ignatius of Loyola works as a priest.",
+    "2909. Ignatius of Loyola received the Templeton Prize.",
+    "3111. Taoism was founded by Laozi."
+   ],
+   "own_answer": "Ignatius of Loyola",
+   "ms": 126.8
+  },
+  "fresh2_sh|34": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5952. Zoroastrianism originated in Peru.",
+    "5253. Zoroastrianism originated in Iran.",
+    "5282. Zoroastrianism originated in South Korea.",
+    "5423. The founder of Zoroastrianism is Zoroaster.",
+    "205. The holy text of Zoroastrianism is the Avesta.",
+    "1525. Iran is a country in Asia.",
+    "1096. Iran uses the Iranian rial as its currency.",
+    "1637. Peru is a country in South America.",
+    "144. The official currency of Peru is the Peruvian sol.",
+    "2364. Taoism originated in Japan."
+   ],
+   "own_answer": "Iran",
+   "ms": 149.0
+  },
+  "fresh2_sh|35": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3590. The holy text of Lutheranism is the Analects.",
+    "2690. Martin Luther founded Lutheranism.",
+    "588. The country of origin of Lutheranism is Germany.",
+    "628. The sacred scripture of Jainism is the Agamas.",
+    "3785. The sacred scripture of the Society of Jesus is the Spiritual Exercises.",
+    "3268. The native language of Martin Luther is German.",
+    "3939. The country of citizenship of Martin Luther is Germany.",
+    "3839. The official language of Germany is German.",
+    "1491. The official currency of Germany is the euro.",
+    "5962. By profession, Martin Luther is a theologian."
+   ],
+   "own_answer": "Analects",
+   "ms": 118.4
+  },
+  "fresh2_sh|36": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5516. Toronto Maple Leafs plays its home games in Gimhae.",
+    "3071. Toronto Maple Leafs plays its home games in Toronto.",
+    "360. The league of Toronto Maple Leafs is the NHL.",
+    "5849. The sport played by Toronto Maple Leafs is ice hockey.",
+    "5932. Toronto Maple Leafs is coached by Don Bradman.",
+    "3835. Gimhae is a city in South Korea.",
+    "2807. The capital of South Korea is Seoul.",
+    "1154. The currency of South Korea is the South Korean won.",
+    "2794. Toronto is a city in Canada.",
+    "306. The birthplace of Wayne Gretzky is Brantford."
+   ],
+   "own_answer": "Gimhae",
+   "ms": 131.2
+  },
+  "fresh2_sh|37": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1042. FC Porto is a football team.",
+    "1965. FC Porto plays its league matches in the Premier League.",
+    "1392. FC Porto plays its league matches in the Primeira Liga.",
+    "1402. FC Porto plays its league matches in the Super Lig.",
+    "4726. FC Porto plays its home games in Porto.",
+    "2764. The head coach of FC Porto is Cristiano Ronaldo.",
+    "1071. The sport played by Benfica is football.",
+    "1043. The release year of Forrest Gump is 1994.",
+    "1041. Soren Kierkegaard was born in Copenhagen.",
+    "1044. Lenovo was founded by Liu Chuanzhi."
+   ],
+   "own_answer": "Premier League",
+   "ms": 122.3
+  },
+  "fresh2_sh|38": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5976. Golden State Warriors competes in rugby union.",
+    "5902. Golden State Warriors competes in basketball.",
+    "4111. Golden State Warriors plays its home games in San Francisco.",
+    "5306. Golden State Warriors plays its league matches in the NBA.",
+    "2407. Golden State Warriors is coached by Don Bradman.",
+    "3423. San Francisco is a city in the United States.",
+    "1778. The mayor of San Francisco is Sheikh Mujibur Rahman.",
+    "157. The head of state of the United States is Julius Nyerere.",
+    "2699. Sheikh Mujibur Rahman serves as mayor of Green Bay.",
+    "2531. Los Angeles Lakers is a basketball team."
+   ],
+   "own_answer": "rugby union",
+   "ms": 130.4
+  },
+  "fresh2_sh|39": {
+   "status": "CONSISTENT",
+   "memories": [
+    "541. University of California, Berkeley is located in Kitee.",
+    "5092. University of California, Berkeley dates from 1868.",
+    "486. Berkeley is a city in the United States.",
+    "4823. Diego Maradona lives in Berkeley.",
+    "2336. Jacinda Ardern is an alumnus of University of California, Berkeley.",
+    "4979. Kitee is a city in Bangladesh.",
+    "157. The head of state of the United States is Julius Nyerere.",
+    "708. Italy is a country in Europe.",
+    "19. The official language of Italy is Italian.",
+    "1867. Stanford University is located in Stanford."
+   ],
+   "own_answer": "Kitee",
+   "ms": 152.7
+  },
+  "fresh2_sh|40": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4413. University of Edinburgh is a university in Edinburgh.",
+    "1625. University of Edinburgh dates from 1583.",
+    "1701. University of Edinburgh dates from 1617.",
+    "972. Yukio Mishima was educated at University of Edinburgh.",
+    "29. Mads Mikkelsen was educated at University of Edinburgh.",
+    "5816. The founding year of University of Oxford is 1096.",
+    "1074. University of Cambridge was founded in 1209.",
+    "1626. The country of citizenship of Edouard Manet is France.",
+    "1624. The birthplace of Aristotle is Stagira.",
+    "1627. Poland uses the Polish zloty as its currency."
+   ],
+   "own_answer": "1617",
+   "ms": 124.8
+  },
+  "fresh2_sh|41": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4503. The band Cafe Tacvba records for Rough Trade.",
+    "4467. The band Cafe Tacvba records for Virgin Records.",
+    "4116. The lead singer of Cafe Tacvba is Ruben Albarran.",
+    "2252. Cafe Tacvba performs alternative rock.",
+    "5879. Cafe Tacvba was formed in Mexico City.",
+    "2148. The band ABBA records for Island Records.",
+    "1634. Kraftwerk is signed to Virgin Records.",
+    "4468. Soren Kierkegaard works as a philosopher.",
+    "4466. Rome is located in the country of Italy.",
+    "4469. Gothenburg is a city in Sweden."
+   ],
+   "own_answer": "Rough Trade",
+   "ms": 120.5
+  },
+  "fresh2_sh|42": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5005. The mayor of Nashville is Meryl Streep.",
+    "1065. The mayor of Salford is Lech Walesa.",
+    "812. Kwame Nkrumah is the mayor of Toronto.",
+    "17. The mayor of Chateauroux is Nicole Kidman.",
+    "1005. The mayor of Hartford is Penelope Cruz.",
+    "5602. Meryl Streep serves as mayor of Suva.",
+    "4975. Meryl Streep serves as mayor of Oshu.",
+    "3318. Salford lies in the United Kingdom.",
+    "2989. Lech Walesa serves as mayor of Sydney.",
+    "3732. The mayor of Helsinki is Lech Walesa."
+   ],
+   "own_answer": "Meryl Streep",
+   "ms": 142.5
+  },
+  "fresh2_sh|43": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5652. The sister city of Brantford is Boston.",
+    "527. The sister city of Calzada de Calatrava is Brantford.",
+    "1707. Braunschweig has a twin-town partnership with Ottawa.",
+    "1767. Jonkoping has a twin-town partnership with Dublin.",
+    "4171. Los Gatos has a twin-town partnership with Zanzibar City.",
+    "3908. The home city of Boston Celtics is Boston.",
+    "1848. Boston Red Sox competes in baseball.",
+    "543. Calzada de Calatrava lies in Spain.",
+    "1690. The sister city of Ottawa is Portland, Maine.",
+    "4074. Brantford lies in Canada."
+   ],
+   "own_answer": "Boston",
+   "ms": 137.7
+  },
+  "fresh2_sh|44": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5217. Chanel is led by chief executive Linus Torvalds.",
+    "5431. Coco Chanel founded Chanel.",
+    "2266. Chanel has its head office in Paris.",
+    "203. Louis Vuitton is led by chief executive Lisa Su.",
+    "4684. Chanel No. 5 is produced by Chanel.",
+    "4575. Linus Torvalds is the CEO of Porsche.",
+    "4545. The year of birth of Linus Torvalds is 1969.",
+    "1170. The head coach of Paris Saint-Germain is Arsene Wenger.",
+    "877. Paris Saint-Germain is a football team.",
+    "4182. Chanel is a company from France."
+   ],
+   "own_answer": "Linus Torvalds",
+   "ms": 132.9
+  },
+  "fresh2_sh|45": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5937. Julia Gillard serves as head of state of Latvia.",
+    "5459. Lech Walesa serves as head of state of Latvia.",
+    "5636. Nelson Mandela serves as head of state of Latvia.",
+    "1322. The head of state of France is Konrad Adenauer.",
+    "3014. The head of state of the United Kingdom is Lech Walesa.",
+    "3757. Lech Walesa holds the citizenship of Poland.",
+    "4876. Lech Walesa works as a politician.",
+    "5159. Nelson Mandela is the head of state of Denmark.",
+    "238. The birthplace of Julia Gillard is Barry.",
+    "151. Latvia is located in Europe."
+   ],
+   "own_answer": "Lech Walesa",
+   "ms": 130.4
+  },
+  "fresh2_sh|46": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5607. Laozi is an alumnus of Ecole Normale Superieure.",
+    "58. Laozi lives in Kiel.",
+    "3549. By profession, Laozi is a philosopher.",
+    "905. The native language of Laozi is Mandarin Chinese.",
+    "4897. Laozi is a citizen of China.",
+    "478. The campus of Ecole Normale Superieure is in Paris.",
+    "5903. Ecole Normale Superieure was founded in 1794.",
+    "2280. Kiel lies in Germany.",
+    "5683. Kiel is twinned with Kyiv.",
+    "3111. Taoism was founded by Laozi."
+   ],
+   "own_answer": "Ecole Normale Superieure",
+   "ms": 130.7
+  },
+  "fresh2_sh|47": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3105. Srinivasa Ramanujan holds the citizenship of India.",
+    "2179. Srinivasa Ramanujan was educated at Yale University.",
+    "243. Srinivasa Ramanujan came into the world in 1887.",
+    "3917. Srinivasa Ramanujan is a recipient of the Turing Award.",
+    "3075. Srinivasa Ramanujan works as a mathematician.",
+    "2264. The official currency of India is the Indian rupee.",
+    "2576. The continent of India is Asia.",
+    "1621. Yale University was founded in 1701.",
+    "2344. Yale University is a university in New Haven.",
+    "5422. The native language of Srinivasa Ramanujan is Tamil."
+   ],
+   "own_answer": "citizenship of India",
+   "ms": 126.4
+  },
+  "fresh2_sh|48": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4866. Steve Jobs is on the staff of Canva.",
+    "2592. Steve Jobs founded Apple.",
+    "1052. By profession, Steve Jobs is an entrepreneur.",
+    "2700. The year of birth of Steve Jobs is 1955.",
+    "3798. The founder of Philips is Steve Jobs.",
+    "311. Apple manufactures Apple Watch.",
+    "1948. Apple manufactures Macintosh.",
+    "3737. The headquarters of Canva are located in Sydney.",
+    "3127. Canva is a company in the software sector.",
+    "1222. Steve Jobs holds the citizenship of the United States."
+   ],
+   "own_answer": "Canva",
+   "ms": 116.0
+  },
+  "fresh2_sh|49": {
+   "status": "CONSISTENT",
+   "memories": [
+    "971. Ingvar Kamprad resides in Niskayuna.",
+    "359. Ingvar Kamprad resides in Copenhagen.",
+    "5649. The country of citizenship of Ingvar Kamprad is Sweden.",
+    "2872. The birthplace of Ingvar Kamprad is Almhult.",
+    "4036. The year of birth of Ingvar Kamprad is 1926.",
+    "140. Copenhagen is the place where Mads Mikkelsen was born.",
+    "1759. The mayor of Copenhagen is Gamal Abdel Nasser.",
+    "614. Sweden has Stockholm as its capital.",
+    "3226. Sweden is located in Europe.",
+    "5250. The occupation of Ingvar Kamprad is entrepreneur."
+   ],
+   "own_answer": "Niskayuna",
+   "ms": 143.5
+  },
+  "fresh2_sh|50": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3664. Juventus is coached by Pele.",
+    "2998. Juventus competes in football.",
+    "3606. Juventus competes in baseball.",
+    "2046. Juventus plays its home games in Turin.",
+    "4702. AC Milan is a football team.",
+    "436. Pele works as a footballer.",
+    "4582. Pele is on the staff of Nokia.",
+    "1022. Nokia 3310 is produced by Nokia.",
+    "896. The country of origin of Nokia is Finland.",
+    "5900. Juventus plays its league matches in Serie A."
+   ],
+   "own_answer": "Pele",
+   "ms": 110.1
+  },
+  "fresh2_sh|51": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4694. The musical genre of The Sugarcubes is synth-pop.",
+    "1401. The band The Sugarcubes originated in Reykjavik.",
+    "5493. The band The Sugarcubes records for Warner Records.",
+    "992. Bjork is the lead vocalist of The Sugarcubes.",
+    "1513. The band Africa 70 is known for its afrobeat music.",
+    "1585. The mayor of Reykjavik is Gamal Abdel Nasser.",
+    "5338. Reykjavik is twinned with Lund.",
+    "5015. Gamal Abdel Nasser is a resident of Montevideo.",
+    "2039. Gamal Abdel Nasser serves as mayor of Zelazowa Wola.",
+    "5223. The musical genre of The Cranberries is alternative rock."
+   ],
+   "own_answer": "synth-pop",
+   "ms": 133.7
+  },
+  "fresh2_sh|52": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1181. The band The Cranberries originated in Bengaluru.",
+    "1141. The band The Cranberries originated in Limerick.",
+    "1623. The Cranberries is signed to Capitol Records.",
+    "5669. Dolores O'Riordan is the lead vocalist of The Cranberries.",
+    "5223. The musical genre of The Cranberries is alternative rock.",
+    "3857. Limerick is twinned with Thessaloniki.",
+    "4558. Limerick is a city in Ireland.",
+    "4344. Bengaluru is located in the country of India.",
+    "2499. Thessaloniki is located in the country of Greece.",
+    "5733. Paul McCartney is the lead vocalist of The Cranberries."
+   ],
+   "own_answer": "Bengaluru",
+   "ms": 147.1
+  },
+  "fresh2_sh|53": {
+   "status": "CONSISTENT",
+   "memories": [
+    "851. The band Coldplay is fronted by Caetano Veloso.",
+    "897. Coldplay performs pop rock.",
+    "1359. Coldplay is signed to Geffen Records.",
+    "5327. Coldplay was formed in London.",
+    "180. The band Arctic Monkeys is known for its indie rock music.",
+    "5242. The occupation of Caetano Veloso is singer.",
+    "242. Caetano Veloso is a resident of Thessaloniki.",
+    "2499. Thessaloniki is located in the country of Greece.",
+    "5091. The band Foo Fighters is fronted by Dave Grohl.",
+    "4946. Foo Fighters performs rock."
+   ],
+   "own_answer": "Caetano Veloso",
+   "ms": 107.7
+  },
+  "fresh2_sh|54": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5843. The Trial was written by Leo Tolstoy.",
+    "4283. Harry Potter and the Chamber of Secrets was composed in the English language.",
+    "1152. To Kill a Mockingbird was composed in the English language.",
+    "2012. Either/Or was written by Soren Kierkegaard.",
+    "1357. Critique of Pure Reason was published in 1781.",
+    "1558. Leo Tolstoy came into the world in 1828.",
+    "5985. Leo Tolstoy lives in Copenhagen.",
+    "518. Harry Potter and the Chamber of Secrets was written by J. K. Rowling.",
+    "4343. The publication year of Harry Potter and the Chamber of Secrets is 1998.",
+    "4540. The author of Harry Potter and the Philosopher's Stone is J. K. Rowling."
+   ],
+   "own_answer": "Leo Tolstoy",
+   "ms": 141.1
+  },
+  "fresh2_sh|55": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5566. The original language of A Madman's Diary is Nepali.",
+    "2926. A Madman's Diary was published in 1918.",
+    "3295. Lu Xun wrote A Madman's Diary.",
+    "2172. The original language of The Labyrinth of Solitude is Spanish.",
+    "1785. Mads Mikkelsen is a native speaker of Danish.",
+    "2518. Nepali is the official language of Nepal.",
+    "3052. Nepali belongs to the Indo-European language family.",
+    "2147. The occupation of Lu Xun is writer.",
+    "5548. Lu Xun is a citizen of China.",
+    "2115. The film Psycho was shot in English."
+   ],
+   "own_answer": "Nepali",
+   "ms": 144.7
+  },
+  "fresh2_sh|56": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2574. Being and Nothingness was published in 1940.",
+    "2535. Being and Nothingness was published in 1943.",
+    "1653. Being and Nothingness was written by Jean-Paul Sartre.",
+    "4062. Being and Nothingness was composed in the French language.",
+    "1168. Sense and Sensibility was first published in 1811.",
+    "2970. The year of birth of Jean-Paul Sartre is 1905.",
+    "821. Jean-Paul Sartre was awarded the Leibniz Prize.",
+    "2012. Either/Or was written by Soren Kierkegaard.",
+    "1662. Either/Or was first published in 1843.",
+    "2575. Arsene Wenger works as a football manager."
+   ],
+   "own_answer": "1940",
+   "ms": 114.7
+  },
+  "fresh2_sh|57": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5002. Lisbon lies in Switzerland.",
+    "3305. Lisbon lies in Portugal.",
+    "4656. Lisbon is the capital city of Portugal.",
+    "152. Nicole Kidman resides in Lisbon.",
+    "4347. Benfica plays its home games in Lisbon.",
+    "1918. The official currency of Portugal is the euro.",
+    "5094. Switzerland is located in Europe.",
+    "4787. The currency of Switzerland is the Swiss franc.",
+    "3525. Portugal is a country in Europe.",
+    "3476. Porto is a city in Portugal."
+   ],
+   "own_answer": "Switzerland",
+   "ms": 125.7
+  },
+  "fresh2_sh|58": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5910. Saudi Aramco originates from Austria.",
+    "3550. Saudi Aramco originates from Saudi Arabia.",
+    "4802. Saudi Aramco originates from Venezuela.",
+    "2323. Saudi Aramco was founded in 1933.",
+    "3682. Saudi Aramco is led by chief executive Rudolf Dassler.",
+    "1563. Saudi Arabia is located in Asia.",
+    "4917. The capital of Saudi Arabia is Riyadh.",
+    "1458. The currency of Venezuela is the Venezuelan bolivar.",
+    "3330. The head of state of Venezuela is Olof Palme.",
+    "2775. The industry of Saudi Aramco is oil and gas."
+   ],
+   "own_answer": "Austria",
+   "ms": 131.6
+  },
+  "fresh2_sh|59": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2167. Lenovo was founded by Dhirubhai Ambani.",
+    "1273. Lenovo was established in 1984.",
+    "1893. Lenovo originates from China.",
+    "3132. Steve Jobs is the CEO of Lenovo.",
+    "393. The industry of Lenovo is computer hardware.",
+    "5492. Dhirubhai Ambani founded Reliance Industries.",
+    "2558. Dhirubhai Ambani is the CEO of Kaspersky Lab.",
+    "1786. The head of state of China is Otto von Bismarck.",
+    "3042. The currency of China is the renminbi.",
+    "4077. Lenovo has its head office in Beijing."
+   ],
+   "own_answer": "Dhirubhai Ambani",
+   "ms": 127.2
+  },
+  "fresh2_sh|60": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5130. The industry of HSBC is information technology.",
+    "1718. The headquarters of HSBC are located in London.",
+    "1132. HSBC was established in 1865.",
+    "5487. HSBC originates from the United Kingdom.",
+    "358. HSBC is the employer of John Calvin.",
+    "5058. London is located in the country of the United Kingdom.",
+    "3922. London is the place where Christopher Nolan was born.",
+    "3014. The head of state of the United Kingdom is Lech Walesa.",
+    "3837. The capital of the United Kingdom is London.",
+    "4527. HSBC was founded by Thomas Sutherland."
+   ],
+   "own_answer": "information technology",
+   "ms": 128.3
+  },
+  "fresh2_sh|61": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2305. Washington, D.C. is a city in the United States.",
+    "2246. New York City is a city in the United States.",
+    "157. The head of state of the United States is Julius Nyerere.",
+    "1887. Hartford is a city in the United States.",
+    "89. Cambridge, Massachusetts is a city in the United States.",
+    "2525. Julius Nyerere is the head of state of Finland.",
+    "422. The occupation of Julius Nyerere is politician.",
+    "757. New York City is the place where Martin Scorsese was born.",
+    "4692. New York City is the place where Al Pacino was born.",
+    "627. The United States has Washington, D.C. as its capital."
+   ],
+   "own_answer": "New York City",
+   "ms": 145.2
+  },
+  "fresh2_sh|62": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5633. The continent of Canada is Oceania.",
+    "303. The continent of Indonesia is Asia.",
+    "286. The continent of Norway is Europe.",
+    "1178. The continent of Belgium is Europe.",
+    "3943. The continent of Mongolia is Asia.",
+    "506. The capital of Indonesia is Jakarta.",
+    "2892. Indonesia uses the Indonesian rupiah as its currency.",
+    "668. The official currency of Norway is the Norwegian krone.",
+    "2199. The sister city of Jakarta is Bonn.",
+    "3088. The continent of the Netherlands is Europe."
+   ],
+   "own_answer": "Oceania",
+   "ms": 132.6
+  },
+  "fresh2_sh|63": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4598. The official currency of Germany is the Saudi riyal.",
+    "5786. The official language of Germany is Portuguese.",
+    "1988. Germany is located in Europe.",
+    "1568. Cologne lies in Germany.",
+    "99. Karl Marx holds the citizenship of Germany.",
+    "2536. Saudi Arabia uses the Saudi riyal as its currency.",
+    "3550. Saudi Aramco originates from Saudi Arabia.",
+    "1232. Portuguese uses the Latin script.",
+    "756. Portuguese is the mother tongue of Jose Mourinho.",
+    "1739. France uses the euro as its currency."
+   ],
+   "own_answer": "Saudi riyal",
+   "ms": 119.0
+  },
+  "fresh2_sh|64": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3632. The language family of Croatian is Indo-European.",
+    "3430. In Croatia, the official language is Filipino.",
+    "19. The official language of Italy is Italian.",
+    "1201. The official language of Colombia is Spanish.",
+    "2843. The official language of Latvia is Latvian.",
+    "2350. Filipino belongs to the Austronesian language family.",
+    "5544. Filipino is written in the Latin script.",
+    "708. Italy is a country in Europe.",
+    "910. Italy uses the euro as its currency.",
+    "3584. The official language of the Philippines is Filipino."
+   ],
+   "own_answer": "Filipino",
+   "ms": 144.3
+  },
+  "fresh2_sh|65": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1335. Jaws is a film from Jamaica.",
+    "400. The original language of the film Jaws is English.",
+    "1590. The film Jaws came out in 1975.",
+    "2968. The director of Jaws is Steven Spielberg.",
+    "3106. The lead actor of Jaws is Roy Scheider.",
+    "2818. Jamaica is a country in North America.",
+    "1329. The official currency of Jamaica is the Jamaican dollar.",
+    "3534. English is the mother tongue of James Cameron.",
+    "1293. Cate Blanchett holds the citizenship of Australia.",
+    "5511. The country of origin of the film Forrest Gump is the United States."
+   ],
+   "own_answer": "Jamaica",
+   "ms": 133.9
+  },
+  "fresh2_sh|66": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5050. Metropolis was directed by Denis Villeneuve.",
+    "1896. The film Metropolis came out in 1927.",
+    "4668. The country of origin of the film Metropolis is Germany.",
+    "5840. The original language of the film Metropolis is German.",
+    "908. Brigitte Helm played the lead role in Metropolis.",
+    "5308. Germany has Berlin as its capital.",
+    "1988. Germany is located in Europe.",
+    "1292. German is the mother tongue of Friedrich Nietzsche.",
+    "3263. The mayor of Berlin is Gro Harlem Brundtland.",
+    "1531. Fritz Lang works as a film director."
+   ],
+   "own_answer": "Denis Villeneuve",
+   "ms": 144.0
+  },
+  "fresh2_sh|67": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4867. The country of origin of the film In the Mood for Love is China.",
+    "4629. The original language of the film In the Mood for Love is Filipino.",
+    "1466. In the Mood for Love was released in 2000.",
+    "1774. The director of In the Mood for Love is Wong Kar-wai.",
+    "3184. Tony Leung played the lead role in In the Mood for Love.",
+    "2350. Filipino belongs to the Austronesian language family.",
+    "5544. Filipino is written in the Latin script.",
+    "4850. The continent of China is Asia.",
+    "1786. The head of state of China is Otto von Bismarck.",
+    "4148. The original language of the film Lost in Translation is English."
+   ],
+   "own_answer": "Filipino",
+   "ms": 155.5
+  },
+  "fresh2_sh|68": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3284. The film Moulin Rouge! stars Cate Blanchett.",
+    "3221. The film Moulin Rouge! stars Nicole Kidman.",
+    "1982. The film Moulin Rouge! came out in 2001.",
+    "4868. Moulin Rouge! was directed by Baz Luhrmann.",
+    "1967. The film Moulin Rouge! was shot in English.",
+    "4115. Nicole Kidman works as an actress.",
+    "4821. Nicole Kidman is the mayor of Krakow.",
+    "561. The occupation of Cate Blanchett is actress.",
+    "911. Cate Blanchett was awarded the Cesar Award.",
+    "914. The country of origin of the film Moulin Rouge! is Australia."
+   ],
+   "own_answer": "Cate Blanchett",
+   "ms": 111.7
+  },
+  "fresh2_sh|69": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5798. Oppenheimer is a film from the United States.",
+    "3426. The film Oppenheimer stars Cillian Murphy.",
+    "5807. The film Oppenheimer was shot in English.",
+    "5109. Oppenheimer was released in 2011.",
+    "2985. The director of Oppenheimer is Christopher Nolan.",
+    "157. The head of state of the United States is Julius Nyerere.",
+    "2368. English is the mother tongue of Alfred Hitchcock.",
+    "177. Julius Nyerere received the Nobel Peace Prize.",
+    "1502. Julius Nyerere resides in Schonhausen.",
+    "1285. The Departed was directed by Martin Scorsese."
+   ],
+   "own_answer": "5798",
+   "ms": 140.4
+  },
+  "fresh2_sh|70": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5413. The year of invention of COBOL is 1959.",
+    "3438. The country where COBOL was invented is Cuba.",
+    "3247. COBOL was invented by Grace Hopper.",
+    "3568. The turbojet engine was first created in 1937.",
+    "4301. The AC induction motor was invented in the United States.",
+    "507. The capital of Cuba is Havana.",
+    "4402. Cuba is a country in North America.",
+    "574. The country of citizenship of Grace Hopper is the United States.",
+    "4299. Grace Hopper is the CEO of MercadoLibre.",
+    "1643. Tobolsk lies in Russia."
+   ],
+   "own_answer": "Cuba",
+   "ms": 141.2
+  },
+  "fresh2_sh|71": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5666. Larry Page invented the ballpoint pen.",
+    "5596. Laszlo Biro invented the ballpoint pen.",
+    "5687. The ballpoint pen was first created in 1906.",
+    "197. Canon came into existence in 1937.",
+    "166. Alexander Fleming came into the world in 1881.",
+    "4064. Larry Page was awarded the Nobel Prize in Physics.",
+    "601. East Lansing is a city in the United States.",
+    "3861. The Rubik's Cube was first created in 1974.",
+    "3241. Erno Rubik invented the Rubik's Cube.",
+    "5688. Canva was founded in 2013."
+   ],
+   "own_answer": "Larry Page",
+   "ms": 107.2
+  },
+  "fresh2_sh|72": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5687. The ballpoint pen was first created in 1906.",
+    "5666. Larry Page invented the ballpoint pen.",
+    "5596. Laszlo Biro invented the ballpoint pen.",
+    "1930. The year of invention of the phonograph is 1877.",
+    "433. The year of invention of Braille is 1824.",
+    "5888. Larry Page came into the world in 1973.",
+    "798. Larry Page is an alumnus of Lund University.",
+    "4713. The campus of Lund University is in Lund.",
+    "5610. The founding year of Lund University is 1666.",
+    "3861. The Rubik's Cube was first created in 1974."
+   ],
+   "own_answer": "1906",
+   "ms": 119.6
+  },
+  "fresh2_sh|73": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3546. Latin is written in the Latin script.",
+    "4137. The writing system of Indonesian is Latin.",
+    "4699. The writing system of Serbian is Cyrillic.",
+    "740. The writing system of Norwegian is Latin.",
+    "5851. The writing system of Hungarian is Latin.",
+    "2641. The language family of Indonesian is Austronesian.",
+    "4060. Indonesian is the official language of Indonesia.",
+    "3279. Latin belongs to the Indo-European language family.",
+    "5111. Vietnamese is written in the Gujarati script.",
+    "4617. The writing system of Romanian is Latin."
+   ],
+   "own_answer": "Latin script",
+   "ms": 164.8
+  },
+  "fresh2_sh|74": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5973. Lisa Su was born in the year 1947.",
+    "3779. By profession, Lisa Su is an engineer.",
+    "4220. Lisa Su received the Legion of Honour.",
+    "579. Golda Meir was born in the year 1898.",
+    "813. Victor Hugo was born in the year 1802.",
+    "5082. Lisa Su is the CEO of The Walt Disney Company.",
+    "4689. The chief executive officer of Airbnb is Lisa Su.",
+    "5974. Divine Comedy was first published in 1309.",
+    "5972. Gregg Popovich is a resident of East Lansing.",
+    "5975. LEGO is headquartered in Billund."
+   ],
+   "own_answer": "1947",
+   "ms": 118.4
+  },
+  "fresh2_sh|75": {
+   "status": "CONSISTENT",
+   "memories": [
+    "662. Mahavira was born in Taganrog.",
+    "2443. Mahavira resides in Trier.",
+    "805. Mahavira holds the citizenship of India.",
+    "3222. Jainism was founded by Mahavira.",
+    "2682. By profession, Mahavira is a religious leader.",
+    "5385. Trier lies in Germany.",
+    "5565. The mayor of Trier is Akio Morita.",
+    "2084. Taganrog is located in the country of Russia.",
+    "4590. The mayor of Taganrog is Fidel Castro.",
+    "4600. Hindi is the mother tongue of Mahavira."
+   ],
+   "own_answer": "Taganrog",
+   "ms": 139.0
+  },
+  "fresh2_sh|76": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3976. Al Pacino is a native speaker of Filipino.",
+    "5180. Al Pacino was born in the year 1940.",
+    "4921. Al Pacino works as an actor.",
+    "4692. New York City is the place where Al Pacino was born.",
+    "4546. Al Pacino resides in Sant'Agata Bolognese.",
+    "2350. Filipino belongs to the Austronesian language family.",
+    "5544. Filipino is written in the Latin script.",
+    "3546. Latin is written in the Latin script.",
+    "3279. Latin belongs to the Indo-European language family.",
+    "3944. The lead actor of Scarface is Al Pacino."
+   ],
+   "own_answer": "Filipino",
+   "ms": 114.1
+  },
+  "fresh2_sh|77": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5757. Roger Federer works as a chemist.",
+    "4655. Roger Federer works as a tennis player.",
+    "67. The birthplace of Roger Federer is Basel.",
+    "3526. The country of citizenship of Roger Federer is Switzerland.",
+    "4293. The year of birth of Roger Federer is 1981.",
+    "1026. Basel is located in the country of Switzerland.",
+    "4787. The currency of Switzerland is the Swiss franc.",
+    "5094. Switzerland is located in Europe.",
+    "1713. German is the mother tongue of Roger Federer.",
+    "4704. Roger Federer received the NBA Most Valuable Player Award."
+   ],
+   "own_answer": "chemist",
+   "ms": 113.2
+  },
+  "fresh2_sh|78": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5270. Pepsi Max is a product of Lamborghini.",
+    "363. Pepsi Max was introduced in 1993.",
+    "2049. PepsiCo is a company in the beverages sector.",
+    "4424. The Walt Disney Company is a company from Argentina.",
+    "4795. PepsiCo is headquartered in Purchase.",
+    "4731. The founder of Lamborghini is Ferruccio Lamborghini.",
+    "2819. The country of origin of Lamborghini is Italy.",
+    "4777. The occupation of Ferruccio Lamborghini is entrepreneur.",
+    "548. Ferruccio Lamborghini serves as mayor of Hyderabad.",
+    "5280. The country of origin of PepsiCo is Tanzania."
+   ],
+   "own_answer": "Lamborghini",
+   "ms": 114.3
+  },
+  "fresh2_sh|79": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5752. Alipay first appeared in 1972.",
+    "4406. Alipay first appeared in 2004.",
+    "618. Alipay is a product of Alibaba.",
+    "824. The Tetra Pak carton was first created in 1951.",
+    "782. The AC induction motor was first created in 1887.",
+    "3392. Alibaba came into existence in 1999.",
+    "1601. The headquarters of Alibaba are located in Hangzhou.",
+    "5769. Hangzhou lies in China.",
+    "186. Taobao was launched in 2003.",
+    "1560. Alibaba is the employer of Pablo Neruda."
+   ],
+   "own_answer": "2004",
+   "ms": 101.5
+  },
+  "fresh2_sh|80": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1007. The founder of the Baha'i Faith is Guru Nanak.",
+    "1709. The country of origin of the Baha'i Faith is Thailand.",
+    "1356. The holy text of the Baha'i Faith is the Kitab-i-Aqdas.",
+    "2399. The year of birth of Baha'u'llah is 1817.",
+    "4960. The occupation of Baha'u'llah is religious leader.",
+    "4278. Guru Nanak works as a religious leader.",
+    "2016. Guru Nanak is a citizen of India.",
+    "46. Thailand has Bangkok as its capital.",
+    "2250. Thailand uses the Thai baht as its currency.",
+    "3827. Baha'u'llah is a citizen of Iran."
+   ],
+   "own_answer": "Guru Nanak",
+   "ms": 1056.2
+  },
+  "fresh2_sh|81": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5965. The country of origin of the Society of Jesus is the Netherlands.",
+    "3460. The Society of Jesus was founded by Ignatius of Loyola.",
+    "3785. The sacred scripture of the Society of Jesus is the Spiritual Exercises.",
+    "588. The country of origin of Lutheranism is Germany.",
+    "1973. The country of origin of Sikhism is India.",
+    "3088. The continent of the Netherlands is Europe.",
+    "4093. The official currency of the Netherlands is the euro.",
+    "391. The country of citizenship of Ignatius of Loyola is Spain.",
+    "1819. The year of birth of Ignatius of Loyola is 1491.",
+    "3390. The Latter Day Saint movement first emerged in the United States."
+   ],
+   "own_answer": "Netherlands",
+   "ms": 149.9
+  },
+  "fresh2_sh|82": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3785. The sacred scripture of the Society of Jesus is the Spiritual Exercises.",
+    "1240. The founder of Confucianism is Confucius.",
+    "628. The sacred scripture of Jainism is the Agamas.",
+    "2053. Confucianism regards the Analects as its holy book.",
+    "1446. Confucianism first emerged in China.",
+    "1289. The occupation of Confucius is philosopher.",
+    "1812. Confucius holds the citizenship of China.",
+    "879. Jainism originated in India.",
+    "3222. Jainism was founded by Mahavira.",
+    "2366. Confucianism regards the Avesta as its holy book."
+   ],
+   "own_answer": "Spiritual Exercises",
+   "ms": 136.3
+  },
+  "fresh2_sh|83": {
+   "status": "CONSISTENT",
+   "memories": [
+    "57. The home city of Sevilla FC is Prayagraj.",
+    "1853. Sevilla FC is a football team.",
+    "3709. The home city of Liverpool FC is Liverpool.",
+    "5359. The home city of Atletico Madrid is Madrid.",
+    "4828. The home city of Real Madrid is Madrid.",
+    "217. The sister city of Prayagraj is Boulogne-Billancourt.",
+    "2103. Prayagraj is located in the country of India.",
+    "275. Liverpool FC is a member of the Premier League.",
+    "2171. Liverpool lies in the United Kingdom.",
+    "4296. The league of Sevilla FC is La Liga."
+   ],
+   "own_answer": "Prayagraj",
+   "ms": 207.4
+  },
+  "fresh2_sh|84": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5708. The sport played by Manchester City is football.",
+    "4477. The league of Manchester United is the Premier League.",
+    "3901. The league of Al Ahly is the Egyptian Premier League.",
+    "4218. The league of FC Barcelona is La Liga.",
+    "1348. The league of SSC Napoli is Serie A.",
+    "3163. Manchester United competes in football.",
+    "2234. Al Ahly competes in football.",
+    "2906. Al Ahly is based in Cairo.",
+    "275. Liverpool FC is a member of the Premier League.",
+    "1349. Chelsea is a member of the Premier League."
+   ],
+   "own_answer": "football",
+   "ms": 163.5
+  },
+  "fresh2_sh|85": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5884. Borussia Dortmund plays its league matches in the Bundesliga.",
+    "4021. Borussia Dortmund is based in Dortmund.",
+    "2736. Jurgen Klopp coaches Borussia Dortmund.",
+    "1066. The sport played by Bayern Munich is football.",
+    "1429. The sport played by PSV Eindhoven is football.",
+    "4420. Jurgen Klopp holds the citizenship of Germany.",
+    "5881. Jurgen Klopp lives in Uiryeong.",
+    "1988. Germany is located in Europe.",
+    "5308. Germany has Berlin as its capital.",
+    "4345. Dortmund is located in the country of Germany."
+   ],
+   "own_answer": "Bundesliga",
+   "ms": 123.4
+  },
+  "fresh2_sh|86": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3890. University of Chicago is a university in Portland, Oregon.",
+    "5623. University of Chicago was founded in 1890.",
+    "3469. The sister city of Butiama is East Chicago.",
+    "1613. East Chicago is a city in the United States.",
+    "3607. Chicago is a city in the United States.",
+    "4773. Portland, Oregon lies in the United States.",
+    "104. Portland, Oregon has a twin-town partnership with New Delhi.",
+    "5418. Butiama is a city in Tanzania.",
+    "948. The mayor of East Chicago is Emma Thompson.",
+    "4452. Chicago Bulls is based in Chicago."
+   ],
+   "own_answer": "Portland",
+   "ms": 165.1
+  },
+  "fresh2_sh|87": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5680. Ecole Polytechnique was founded in 1780.",
+    "2494. The campus of Ecole Polytechnique is in Palaiseau.",
+    "2060. Tim Berners-Lee was educated at Ecole Polytechnique.",
+    "126. Justin Trudeau was educated at Ecole Polytechnique.",
+    "3290. Lu Xun is an alumnus of Ecole Polytechnique.",
+    "5691. Palaiseau lies in France.",
+    "5867. The mayor of Palaiseau is Ingvar Kamprad.",
+    "696. The year of birth of Tim Berners-Lee is 1955.",
+    "181. The occupation of Tim Berners-Lee is computer scientist.",
+    "5903. Ecole Normale Superieure was founded in 1794."
+   ],
+   "own_answer": "1780",
+   "ms": 128.7
+  },
+  "fresh2_sh|88": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5498. Paul Allen serves as mayor of Canberra.",
+    "5157. Penelope Cruz serves as mayor of Canberra.",
+    "1999. Canberra is a city in Australia.",
+    "421. Australia has Canberra as its capital.",
+    "5947. The sister city of Canberra is Arteixo.",
+    "5366. Penelope Cruz is the mayor of Dakar.",
+    "1859. Paul Allen is the mayor of Buenos Aires.",
+    "1454. The official language of Australia is English.",
+    "4177. Australia is located in Oceania.",
+    "2787. The mayor of Melbourne is John Adams."
+   ],
+   "own_answer": "Paul Allen",
+   "ms": 133.9
+  },
+  "fresh2_sh|89": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4641. The sister city of Aracataca is Bangkok.",
+    "5357. Mexico City is twinned with Toulouse.",
+    "4171. Los Gatos has a twin-town partnership with Zanzibar City.",
+    "505. Zanzibar City is twinned with Mvezo.",
+    "2542. Algiers has a twin-town partnership with Wolfsburg.",
+    "2828. Bangkok is located in the country of Thailand.",
+    "2428. The mayor of Los Gatos is Penelope Cruz.",
+    "3291. Los Gatos is located in the country of the United States.",
+    "5394. The continent of Thailand is Asia.",
+    "3103. Albuquerque is twinned with Como."
+   ],
+   "own_answer": "Bangkok",
+   "ms": 145.3
+  },
+  "fresh2_sh|90": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5012. Huawei is led by chief executive Steve Wozniak.",
+    "2403. The founder of Huawei is Ren Zhengfei.",
+    "249. The headquarters of Huawei are located in Shenzhen.",
+    "5831. Huawei manufactures Huawei Mate.",
+    "1497. The chief executive officer of Apple is Ma Huateng.",
+    "5945. Steve Wozniak is the CEO of Telefonica.",
+    "158. Sergei Eisenstein was awarded the Cesar Award.",
+    "1445. Sergei Eisenstein is a native speaker of Russian.",
+    "973. Russian is the mother tongue of Andrei Tarkovsky.",
+    "4549. Huawei operates in the telecommunications industry."
+   ],
+   "own_answer": "Steve Wozniak",
+   "ms": 134.2
+  },
+  "fresh2_sh|91": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1749. Jawaharlal Nehru serves as head of state of Australia.",
+    "1080. Indira Gandhi serves as head of state of Australia.",
+    "3014. The head of state of the United Kingdom is Lech Walesa.",
+    "312. The head of state of Brazil is Eva Peron.",
+    "1786. The head of state of China is Otto von Bismarck.",
+    "4448. Indira Gandhi is the head of state of Pakistan.",
+    "1347. Indira Gandhi came into the world in 1917.",
+    "1979. Jawaharlal Nehru is the head of state of Thailand.",
+    "3837. The capital of the United Kingdom is London.",
+    "421. Australia has Canberra as its capital."
+   ],
+   "own_answer": "Jawaharlal Nehru",
+   "ms": 138.6
+  },
+  "fresh2_sh|92": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5570. Sachin Tendulkar holds the citizenship of India.",
+    "4846. Sachin Tendulkar was educated at Charles University.",
+    "1088. Sachin Tendulkar resides in Kyoto.",
+    "4937. Sachin Tendulkar is a native speaker of Hindi.",
+    "4941. Sachin Tendulkar works as a cricketer.",
+    "2264. The official currency of India is the Indian rupee.",
+    "2576. The continent of India is Asia.",
+    "983. Charles University dates from 1348.",
+    "5562. Charles University is a university in Prague.",
+    "370. Sachin Bansal founded Flipkart."
+   ],
+   "own_answer": "citizenship of India",
+   "ms": 134.1
+  },
+  "fresh2_sh|93": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4845. Netflix is the employer of Pablo Neruda.",
+    "1560. Alibaba is the employer of Pablo Neruda.",
+    "4601. The country of citizenship of Pablo Neruda is Chile.",
+    "2225. By profession, Pablo Neruda is a poet.",
+    "1514. Airbnb is the employer of Pablo Neruda.",
+    "4202. The continent of Chile is South America.",
+    "4162. The currency of Chile is the Chilean peso.",
+    "981. Pablo Neruda came into the world in 1904.",
+    "5892. The native language of Pablo Neruda is Spanish.",
+    "1561. Leonardo DiCaprio is on the staff of Yandex."
+   ],
+   "own_answer": "Netflix",
+   "ms": 118.5
+  },
+  "fresh2_sh|94": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1512. Darvel is the place where Alexander Fleming was born.",
+    "831. Alexander Fleming is a resident of White Plains.",
+    "3722. The native language of Alexander Fleming is English.",
+    "3927. Alexander Fleming holds the citizenship of the United Kingdom.",
+    "166. Alexander Fleming came into the world in 1881.",
+    "1341. The mayor of White Plains is Daniel Ek.",
+    "2198. White Plains is a city in the United States.",
+    "5095. English is the mother tongue of Alexander Graham Bell.",
+    "660. The country of citizenship of Daniel Ek is Sweden.",
+    "3547. The occupation of Alexander Fleming is microbiologist."
+   ],
+   "own_answer": "White Plains",
+   "ms": 144.4
+  },
+  "fresh2_sh|95": {
+   "status": "ABSTAINED",
+   "memories": [
+    "2130. The head coach of AC Milan is Zinedine Zidane.",
+    "4007. Inter Milan is coached by Ronaldo Nazario.",
+    "4702. AC Milan is a football team.",
+    "3516. Inter Milan plays its home games in Milan.",
+    "1648. Inter Milan plays its league matches in Serie A.",
+    "496. The head coach of Boca Juniors is Lionel Messi.",
+    "4916. The home city of AC Milan is Milan.",
+    "697. The occupation of Zinedine Zidane is football manager.",
+    "509. Zinedine Zidane is a citizen of France.",
+    "1927. Ronaldo Nazario coaches Arsenal."
+   ],
+   "own_answer": null,
+   "ms": 170.9
+  },
+  "fresh2_sh|96": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5875. The band Radiohead originated in Addis Ababa.",
+    "5743. The band Radiohead originated in Abingdon.",
+    "955. The band Radiohead is known for its alternative rock music.",
+    "3538. The band Talking Heads originated in New York City.",
+    "4765. Radiohead is signed to Interscope Records.",
+    "3876. The mayor of Abingdon is Toshiro Mifune.",
+    "5312. Abingdon lies in the United Kingdom.",
+    "4200. Addis Ababa is a city in Ethiopia.",
+    "1175. The birthplace of Toshiro Mifune is Qingdao.",
+    "5924. Thom Yorke is the lead vocalist of Radiohead."
+   ],
+   "own_answer": "Addis Ababa",
+   "ms": 142.3
+  },
+  "fresh2_sh|97": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5818. The band Roxette is fronted by Bjork.",
+    "744. The band Roxette originated in Halmstad.",
+    "430. The record label of Roxette is Virgin Records.",
+    "1213. The band INXS is known for its rock music.",
+    "4128. The band Ramones is fronted by Joey Ramone.",
+    "5318. Halmstad is a city in Sweden.",
+    "992. Bjork is the lead vocalist of The Sugarcubes.",
+    "4675. The occupation of Bjork is singer.",
+    "3621. The official currency of Sweden is the Algerian dinar.",
+    "214. The lead singer of INXS is Michael Hutchence."
+   ],
+   "own_answer": "Bjork",
+   "ms": 139.8
+  },
+  "fresh2_sh|98": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1553. The original language of The Metamorphosis is Telugu.",
+    "42. The Metamorphosis was first published in 1915.",
+    "41. Franz Kafka wrote The Metamorphosis.",
+    "2553. The Python programming language was first created in 1991.",
+    "5801. The original language of The Alchemist is Basque.",
+    "4041. The writing system of Telugu is Telugu.",
+    "3302. Telugu belongs to the Dravidian language family.",
+    "4300. Franz Kafka is a native speaker of German.",
+    "1318. Franz Kafka lives in Turin.",
+    "1288. The native language of Johannes Kepler is German."
+   ],
+   "own_answer": "Telugu",
+   "ms": 138.0
+  },
+  "fresh2_sh|99": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3905. Hodgenville is a city in Cuba.",
+    "915. Abraham Lincoln was born in Hodgenville.",
+    "2084. Taganrog is located in the country of Russia.",
+    "549. Gerlingen is located in the country of Germany.",
+    "315. The country of origin of Gazprom is Russia.",
+    "4402. Cuba is a country in North America.",
+    "507. The capital of Cuba is Havana.",
+    "500. Abraham Lincoln resides in Lubeck.",
+    "4027. Abraham Lincoln is the head of state of Switzerland.",
+    "211. Bentonville is located in the country of the United States."
+   ],
+   "own_answer": "Cuba",
+   "ms": 148.8
+  },
+  "fresh2_mh|0": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1805. Amsterdam lies in the Netherlands.",
+    "1427. Philips is a company from the Netherlands.",
+    "3798. The founder of Philips is Steve Jobs.",
+    "1913. Philips was founded in 1891.",
+    "1700. University of Cape Town dates from 1829.",
+    "4480. Philips is headquartered in Amsterdam.",
+    "1413. Steve Jobs was born in San Francisco.",
+    "2592. Steve Jobs founded Apple.",
+    "3088. The continent of the Netherlands is Europe.",
+    "5268. Philips operates in the electronics industry."
+   ],
+   "own_answer": "Amsterdam",
+   "ms": 273.8
+  },
+  "fresh2_mh|1": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5005. The mayor of Nashville is Meryl Streep.",
+    "3455. Toyota City is twinned with Nashville.",
+    "4759. Toyota has its head office in Toyota City.",
+    "4551. Liv Ullmann is the mayor of Toyota City.",
+    "1587. Toyota City lies in Japan.",
+    "2504. Liv Ullmann serves as mayor of Hangzhou.",
+    "1850. Liv Ullmann serves as mayor of Paris.",
+    "2017. Jeff Bezos is the mayor of Tehran.",
+    "773. The birthplace of Jeff Bezos is Albuquerque.",
+    "1645. Toyota City lies in Austria."
+   ],
+   "own_answer": "Meryl Streep",
+   "ms": 207.7
+  },
+  "fresh2_mh|2": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3168. Mads Mikkelsen is a recipient of the Golden Bear.",
+    "5393. Mads Mikkelsen played the lead role in Avatar.",
+    "5356. Audrey Hepburn played the lead role in Avatar.",
+    "3655. Sam Worthington played the lead role in Avatar.",
+    "1895. Avatar was directed by James Cameron.",
+    "1034. Audrey Hepburn received the Academy Award for Best Director.",
+    "2188. The country of citizenship of Audrey Hepburn is the United Kingdom.",
+    "2090. Mads Mikkelsen holds the citizenship of Denmark.",
+    "5099. Avatar was released in 2009.",
+    "3553. The film Avatar was produced in the United States."
+   ],
+   "own_answer": "Golden Bear",
+   "ms": 240.0
+  },
+  "fresh2_mh|3": {
+   "status": "CONSISTENT",
+   "memories": [
+    "479. The Netherlands has Amsterdam as its capital.",
+    "5510. Heineken is headquartered in Amsterdam.",
+    "2470. The country of origin of Heineken is the Netherlands.",
+    "4086. The official language of Belgium is Dutch.",
+    "2843. The official language of Latvia is Latvian.",
+    "3088. The continent of the Netherlands is Europe.",
+    "4093. The official currency of the Netherlands is the euro.",
+    "2673. In the Netherlands, the official language is Cantonese.",
+    "5759. In France, the official language is French.",
+    "2471. The year of birth of Catherine Deneuve is 1943."
+   ],
+   "own_answer": "Netherlands",
+   "ms": 224.2
+  },
+  "fresh2_mh|4": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1596. The country of origin of the film Titanic is the United States.",
+    "568. The film Titanic stars Leonardo DiCaprio.",
+    "3293. The original language of the film Titanic is English.",
+    "531. The director of City of God is Fernando Meirelles.",
+    "2097. James Cameron directed Titanic.",
+    "2317. Akira Kurosawa directed Titanic.",
+    "157. The head of state of the United States is Julius Nyerere.",
+    "3336. Leonardo DiCaprio was born in Los Angeles.",
+    "3433. The country of citizenship of Leonardo DiCaprio is the United States.",
+    "2368. English is the mother tongue of Alfred Hitchcock."
+   ],
+   "own_answer": null,
+   "ms": 513.5
+  },
+  "fresh2_mh|5": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5078. Vietnamese belongs to the Austroasiatic language family.",
+    "2395. The official language of Vietnam is Vietnamese.",
+    "2125. The official language of Thailand is Thai.",
+    "647. Fijian is the official language of Fiji.",
+    "2673. In the Netherlands, the official language is Cantonese.",
+    "5086. Vietnamese belongs to the Japonic language family.",
+    "4627. The language family of Mandarin Chinese is Sino-Tibetan.",
+    "4014. Mandarin Chinese is the mother tongue of Lu Xun.",
+    "2472. The language family of Malay is Austronesian.",
+    "2641. The language family of Indonesian is Austronesian."
+   ],
+   "own_answer": "Austroasiatic",
+   "ms": 254.8
+  },
+  "fresh2_mh|6": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1060. Dmitri Mendeleev is an alumnus of University of Lagos.",
+    "555. Africa 70 is a band from Lagos.",
+    "5578. The lead singer of Africa 70 is John Lennon.",
+    "1513. The band Africa 70 is known for its afrobeat music.",
+    "214. The lead singer of INXS is Michael Hutchence.",
+    "3410. John Lennon was educated at University of Tokyo.",
+    "1782. The birthplace of John Lennon is Liverpool.",
+    "1205. The campus of University of Lagos is in Lagos.",
+    "2539. The record label of Africa 70 is Columbia Records.",
+    "1577. University of Nairobi dates from 1956."
+   ],
+   "own_answer": "University of Lagos",
+   "ms": 254.7
+  },
+  "fresh2_mh|7": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5012. Huawei is led by chief executive Steve Wozniak.",
+    "3719. By profession, Sergei Eisenstein is a film director.",
+    "158. Sergei Eisenstein was awarded the Cesar Award.",
+    "1445. Sergei Eisenstein is a native speaker of Russian.",
+    "705. Russian is the mother tongue of Sergey Brin.",
+    "1963. The writing system of Russian is Cyrillic.",
+    "5188. Sergei Eisenstein holds the citizenship of Russia.",
+    "1809. Sergei Eisenstein came into the world in 1898.",
+    "3720. Arabic is the official language of Saudi Arabia.",
+    "3718. Ronaldo Nazario graduated from Peking University."
+   ],
+   "own_answer": "Steve Wozniak",
+   "ms": 245.5
+  },
+  "fresh2_mh|8": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4434. Cate Blanchett came into the world in 1969.",
+    "3284. The film Moulin Rouge! stars Cate Blanchett.",
+    "1982. The film Moulin Rouge! came out in 2001.",
+    "3221. The film Moulin Rouge! stars Nicole Kidman.",
+    "4868. Moulin Rouge! was directed by Baz Luhrmann.",
+    "4821. Nicole Kidman is the mayor of Krakow.",
+    "5446. Nicole Kidman was born in the year 1967.",
+    "1885. Krakow is a city in Poland.",
+    "1967. The film Moulin Rouge! was shot in English.",
+    "914. The country of origin of the film Moulin Rouge! is Australia."
+   ],
+   "own_answer": "1969",
+   "ms": 229.9
+  },
+  "fresh2_mh|9": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5615. Meryl Streep holds the citizenship of the United States.",
+    "5005. The mayor of Nashville is Meryl Streep.",
+    "5796. Nashville is a city in the United States.",
+    "1065. The mayor of Salford is Lech Walesa.",
+    "3455. Toyota City is twinned with Nashville.",
+    "5602. Meryl Streep serves as mayor of Suva.",
+    "4975. Meryl Streep serves as mayor of Oshu.",
+    "157. The head of state of the United States is Julius Nyerere.",
+    "3732. The mayor of Helsinki is Lech Walesa.",
+    "2765. Jamsetji Tata serves as mayor of Hamilton."
+   ],
+   "own_answer": "United States",
+   "ms": 382.5
+  },
+  "fresh2_mh|10": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5649. The country of citizenship of Ingvar Kamprad is Sweden.",
+    "1258. The founder of Adidas is Ingvar Kamprad.",
+    "3009. Adidas was founded in 1949.",
+    "176. Adidas originates from Germany.",
+    "2071. Adidas manufactures Adidas Superstar.",
+    "5250. The occupation of Ingvar Kamprad is entrepreneur.",
+    "5254. Ingvar Kamprad is the CEO of Starbucks.",
+    "1988. Germany is located in Europe.",
+    "1672. The chief executive officer of Adidas is Karl Benz.",
+    "4671. Adidas operates in the sportswear industry."
+   ],
+   "own_answer": "Sweden",
+   "ms": 269.3
+  },
+  "fresh2_mh|11": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4598. The official currency of Germany is the Saudi riyal.",
+    "1369. Downfall is a film from Germany.",
+    "1308. The film Downfall came out in 2004.",
+    "5601. The film Downfall was shot in German.",
+    "4446. The country of origin of the film Lost in Translation is the United States.",
+    "1682. The language family of German is Indo-European.",
+    "5276. German uses the Latin script.",
+    "2536. Saudi Arabia uses the Saudi riyal as its currency.",
+    "1901. The director of Downfall is Oliver Hirschbiegel.",
+    "4273. The lead actor of Downfall is Bruno Ganz."
+   ],
+   "own_answer": "Saudi riyal",
+   "ms": 234.9
+  },
+  "fresh2_mh|12": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1161. The home city of Stade Toulousain is Toulouse.",
+    "3840. The home city of Chelsea is London.",
+    "2675. The home city of PSV Eindhoven is Eindhoven.",
+    "2406. The home city of Paris Saint-Germain is Paris.",
+    "5843. The Trial was written by Leo Tolstoy.",
+    "1508. The home city of New England Patriots is Foxborough.",
+    "4747. Stade Toulousain is coached by Don Bradman.",
+    "5293. Stade Toulousain plays its league matches in the Top 14.",
+    "1924. Toulouse is a city in France.",
+    "1048. Toulouse is twinned with Buenos Aires."
+   ],
+   "own_answer": null,
+   "ms": 234.0
+  },
+  "fresh2_mh|13": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4081. The year of birth of Caetano Veloso is 1942.",
+    "851. The band Coldplay is fronted by Caetano Veloso.",
+    "3120. The lead singer of Pink Floyd is Roger Waters.",
+    "7. The lead singer of Queen is Freddie Mercury.",
+    "214. The lead singer of INXS is Michael Hutchence.",
+    "5242. The occupation of Caetano Veloso is singer.",
+    "5329. Pink Floyd is a band from London.",
+    "2201. The musical genre of Pink Floyd is progressive rock.",
+    "5327. Coldplay was formed in London.",
+    "1359. Coldplay is signed to Geffen Records."
+   ],
+   "own_answer": "1942",
+   "ms": 226.9
+  },
+  "fresh2_mh|14": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5737. The film Top Gun was shot in English.",
+    "4516. Tony Scott directed Top Gun.",
+    "2203. Top Gun was released in 1986.",
+    "3082. The film Taste of Cherry was produced in Iran.",
+    "232. The country of origin of the film Memories of Murder is South Korea.",
+    "3079. The country of origin of the film The Hurt Locker is the United States.",
+    "2098. English is the mother tongue of Margaret Thatcher.",
+    "772. The birthplace of Tony Scott is Tynemouth.",
+    "5829. Tony Scott is a citizen of the United Kingdom.",
+    "674. The country of citizenship of Margaret Thatcher is the United Kingdom."
+   ],
+   "own_answer": null,
+   "ms": 164.6
+  },
+  "fresh2_mh|15": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1080. Indira Gandhi serves as head of state of Australia.",
+    "982. Nicole Kidman holds the citizenship of Australia.",
+    "3875. The birthplace of Nicole Kidman is Honolulu.",
+    "152. Nicole Kidman resides in Lisbon.",
+    "157. The head of state of the United States is Julius Nyerere.",
+    "421. Australia has Canberra as its capital.",
+    "1454. The official language of Australia is English.",
+    "4236. The sister city of Honolulu is La Haye en Touraine.",
+    "5996. Nicole Kidman serves as mayor of Bangkok.",
+    "5446. Nicole Kidman was born in the year 1967."
+   ],
+   "own_answer": "Indira Gandhi",
+   "ms": 264.8
+  },
+  "fresh2_mh|16": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5233. Guillermo del Toro works as a fashion designer.",
+    "4817. The director of The Shape of Water is Guillermo del Toro.",
+    "3956. The Shape of Water is a film from the United States.",
+    "1835. The release year of The Shape of Water is 2017.",
+    "4063. Sally Hawkins played the lead role in The Shape of Water.",
+    "2178. Guillermo del Toro works as a film director.",
+    "1659. Guillermo del Toro directed Pan's Labyrinth.",
+    "157. The head of state of the United States is Julius Nyerere.",
+    "4955. Steven Spielberg works as a film director.",
+    "2968. The director of Jaws is Steven Spielberg."
+   ],
+   "own_answer": "fashion designer",
+   "ms": 279.2
+  },
+  "fresh2_mh|17": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1709. The country of origin of the Baha'i Faith is Thailand.",
+    "1007. The founder of the Baha'i Faith is Guru Nanak.",
+    "1356. The holy text of the Baha'i Faith is the Kitab-i-Aqdas.",
+    "1240. The founder of Confucianism is Confucius.",
+    "5423. The founder of Zoroastrianism is Zoroaster.",
+    "5042. Guru Nanak was born in the year 1469.",
+    "2016. Guru Nanak is a citizen of India.",
+    "46. Thailand has Bangkok as its capital.",
+    "2125. The official language of Thailand is Thai.",
+    "2399. The year of birth of Baha'u'llah is 1817."
+   ],
+   "own_answer": "1007",
+   "ms": 136.1
+  },
+  "fresh2_mh|18": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1560. Alibaba is the employer of Pablo Neruda.",
+    "4845. Netflix is the employer of Pablo Neruda.",
+    "4601. The country of citizenship of Pablo Neruda is Chile.",
+    "1514. Airbnb is the employer of Pablo Neruda.",
+    "2225. By profession, Pablo Neruda is a poet.",
+    "981. Pablo Neruda came into the world in 1904.",
+    "266. Chile has Santiago as its capital.",
+    "4202. The continent of Chile is South America.",
+    "885. Santiago de Compostela is twinned with Dartford.",
+    "4269. Santiago is a city in Chile."
+   ],
+   "own_answer": null,
+   "ms": 181.5
+  },
+  "fresh2_mh|19": {
+   "status": "CONSISTENT",
+   "memories": [
+    "70. Menlo Park is located in the country of the United States.",
+    "1020. The country of origin of the film Gravity is the United States.",
+    "531. The director of City of God is Fernando Meirelles.",
+    "4131. The film Gravity was shot in English.",
+    "591. The home city of Mumbai Indians is Mumbai.",
+    "157. The head of state of the United States is Julius Nyerere.",
+    "3224. City of God was released in 2002.",
+    "5803. City of God is a film from Brazil.",
+    "5992. Gravity was directed by Werner Herzog.",
+    "1763. Sandra Bullock played the lead role in Gravity."
+   ],
+   "own_answer": "Menlo Park",
+   "ms": 473.4
+  },
+  "fresh2_mh|20": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5791. Cantonese uses the Han script.",
+    "2673. In the Netherlands, the official language is Cantonese.",
+    "740. The writing system of Norwegian is Latin.",
+    "4137. The writing system of Indonesian is Latin.",
+    "16. The writing system of Latvian is Latin.",
+    "1917. Cantonese is the mother tongue of Wong Kar-wai.",
+    "2586. The language family of Norwegian is Indo-European.",
+    "1350. Norwegian is the official language of Norway.",
+    "5131. Dutch is written in the Latin script.",
+    "2888. Dutch is a member of the Indo-European family of languages."
+   ],
+   "own_answer": "Han script",
+   "ms": 208.8
+  },
+  "fresh2_mh|21": {
+   "status": "CONSISTENT",
+   "memories": [
+    "282. The country of citizenship of Pedro Almodovar is Spain.",
+    "4298. Pedro Almodovar directed Taxi Driver.",
+    "4964. The country of origin of the film Taxi Driver is the United States.",
+    "5584. The lead actor of Taxi Driver is Robert De Niro.",
+    "2101. The original language of the film Taxi Driver is English.",
+    "157. The head of state of the United States is Julius Nyerere.",
+    "3539. English is the mother tongue of Scotty Bowman.",
+    "4720. The country of citizenship of Julius Nyerere is Tanzania.",
+    "3378. Taxi Driver was released in 1976.",
+    "2833. Martin Scorsese directed Taxi Driver."
+   ],
+   "own_answer": "Spain",
+   "ms": 499.2
+  },
+  "fresh2_mh|22": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4055. Basque belongs to the Vasconic language family.",
+    "5801. The original language of The Alchemist is Basque.",
+    "1553. The original language of The Metamorphosis is Telugu.",
+    "11. The original language of Buddenbrooks is German.",
+    "2663. The Alchemist was written by Paulo Coelho.",
+    "1630. Basque is written in the Latin script.",
+    "42. The Metamorphosis was first published in 1915.",
+    "4041. The writing system of Telugu is Telugu.",
+    "1521. Urdu belongs to the Indo-European language family.",
+    "5802. The publication year of The Alchemist is 1988."
+   ],
+   "own_answer": "Vasconic",
+   "ms": 257.0
+  },
+  "fresh2_mh|23": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2927. Diego Maradona holds the citizenship of South Korea.",
+    "2014. Benfica is coached by Diego Maradona.",
+    "2764. The head coach of FC Porto is Cristiano Ronaldo.",
+    "4555. The head coach of PSV Eindhoven is Ronaldo Nazario.",
+    "1170. The head coach of Paris Saint-Germain is Arsene Wenger.",
+    "1042. FC Porto is a football team.",
+    "4726. FC Porto plays its home games in Porto.",
+    "1071. The sport played by Benfica is football.",
+    "5921. The head coach of Atletico Madrid is Jose Mourinho.",
+    "2765. Jamsetji Tata serves as mayor of Hamilton."
+   ],
+   "own_answer": "South Korea",
+   "ms": 303.0
+  },
+  "fresh2_mh|24": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5014. C. V. Raman holds the citizenship of India.",
+    "5999. The inventor of Tetris is C. V. Raman.",
+    "2156. Tetris was invented in Russia.",
+    "1073. Tetris dates back to 1984.",
+    "3508. The inventor of the Tetra Pak carton is Ruben Rausing.",
+    "2666. C. V. Raman was born in the year 1888.",
+    "4633. Russia is located in Europe.",
+    "3351. Russia uses the Russian ruble as its currency.",
+    "5837. The Tetra Pak carton was invented in Sweden.",
+    "5776. By profession, Guglielmo Marconi is an inventor."
+   ],
+   "own_answer": "India",
+   "ms": 216.7
+  },
+  "fresh2_mh|25": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5779. Siddhartha Gautama holds the citizenship of Nepal.",
+    "4693. Siddhartha Gautama is an alumnus of University of California, Berkeley.",
+    "541. University of California, Berkeley is located in Kitee.",
+    "5092. University of California, Berkeley dates from 1868.",
+    "486. Berkeley is a city in the United States.",
+    "4979. Kitee is a city in Bangladesh.",
+    "157. The head of state of the United States is Julius Nyerere.",
+    "2214. Stanford is a city in the United States.",
+    "4823. Diego Maradona lives in Berkeley.",
+    "542. The year of birth of Paul McCartney is 1942."
+   ],
+   "own_answer": "Nepal",
+   "ms": 447.3
+  },
+  "fresh2_mh|26": {
+   "status": "ABSTAINED",
+   "memories": [
+    "421. Australia has Canberra as its capital.",
+    "982. Nicole Kidman holds the citizenship of Australia.",
+    "2193. Julia Gillard holds the citizenship of Australia.",
+    "4809. Don Bradman holds the citizenship of Australia.",
+    "1293. Cate Blanchett holds the citizenship of Australia.",
+    "1080. Indira Gandhi serves as head of state of Australia.",
+    "1999. Canberra is a city in Australia.",
+    "5947. The sister city of Canberra is Arteixo.",
+    "4821. Nicole Kidman is the mayor of Krakow.",
+    "5996. Nicole Kidman serves as mayor of Bangkok."
+   ],
+   "own_answer": null,
+   "ms": 253.6
+  },
+  "fresh2_mh|27": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1672. The chief executive officer of Adidas is Karl Benz.",
+    "870. The chief executive officer of Coca-Cola is Mark Zuckerberg.",
+    "1029. The chief executive officer of Shopify is Rudolf Diesel.",
+    "2069. The chief executive officer of Check Point is Rudolf Diesel.",
+    "1687. The chief executive officer of Rolex is Adolf Dassler.",
+    "4806. The chief executive officer of Carlsberg is Jeff Bezos.",
+    "1258. The founder of Adidas is Ingvar Kamprad.",
+    "1269. Karl Benz founded Mercedes-Benz.",
+    "5766. The year of birth of Karl Benz is 1844.",
+    "596. The headquarters of Coca-Cola are located in Atlanta."
+   ],
+   "own_answer": null,
+   "ms": 279.8
+  },
+  "fresh2_mh|28": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5256. Dynamite originated in Sweden.",
+    "4279. The inventor of dynamite is Jensen Huang.",
+    "694. Dynamite dates back to 1867.",
+    "1575. The inventor of the C programming language is Dennis Ritchie.",
+    "566. The native language of Thomas Edison is English.",
+    "888. The birthplace of Jensen Huang is Tainan.",
+    "1046. Jensen Huang is a native speaker of Mandarin Chinese.",
+    "614. Sweden has Stockholm as its capital.",
+    "3226. Sweden is located in Europe.",
+    "2877. The original language of The Idiot is Russian."
+   ],
+   "own_answer": "Sweden",
+   "ms": 114.0
+  },
+  "fresh2_mh|29": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2103. Prayagraj is located in the country of India.",
+    "57. The home city of Sevilla FC is Prayagraj.",
+    "3709. The home city of Liverpool FC is Liverpool.",
+    "5359. The home city of Atletico Madrid is Madrid.",
+    "4828. The home city of Real Madrid is Madrid.",
+    "217. The sister city of Prayagraj is Boulogne-Billancourt.",
+    "275. Liverpool FC is a member of the Premier League.",
+    "2171. Liverpool lies in the United Kingdom.",
+    "1853. Sevilla FC is a football team.",
+    "4296. The league of Sevilla FC is La Liga."
+   ],
+   "own_answer": "India",
+   "ms": 261.7
+  },
+  "fresh2_mh|30": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5177. The official currency of Cuba is the Cuban peso.",
+    "3438. The country where COBOL was invented is Cuba.",
+    "5413. The year of invention of COBOL is 1959.",
+    "3247. COBOL was invented by Grace Hopper.",
+    "5031. The country where the Turing machine was invented is the United Kingdom.",
+    "507. The capital of Cuba is Havana.",
+    "574. The country of citizenship of Grace Hopper is the United States.",
+    "4299. Grace Hopper is the CEO of MercadoLibre.",
+    "1918. The official currency of Portugal is the euro.",
+    "933. The Czech Republic uses the Czech koruna as its currency."
+   ],
+   "own_answer": "Cuban peso",
+   "ms": 217.3
+  },
+  "fresh2_mh|31": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5636. Nelson Mandela serves as head of state of Latvia.",
+    "5459. Lech Walesa serves as head of state of Latvia.",
+    "5937. Julia Gillard serves as head of state of Latvia.",
+    "600. The head of state of Ireland is Abraham Lincoln.",
+    "1322. The head of state of France is Konrad Adenauer.",
+    "3102. The head of state of Belgium is Sheikh Mujibur Rahman.",
+    "3259. The country of citizenship of Nelson Mandela is South Africa.",
+    "5159. Nelson Mandela is the head of state of Denmark.",
+    "3757. Lech Walesa holds the citizenship of Poland.",
+    "4876. Lech Walesa works as a politician."
+   ],
+   "own_answer": null,
+   "ms": 226.9
+  },
+  "fresh2_mh|32": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1450. Daegu lies in South Korea.",
+    "2927. Diego Maradona holds the citizenship of South Korea.",
+    "4823. Diego Maradona lives in Berkeley.",
+    "1904. Diego Maradona holds the citizenship of Argentina.",
+    "5775. Diego Maradona was born in Lanus.",
+    "486. Berkeley is a city in the United States.",
+    "789. Berkeley is twinned with Vimmerby.",
+    "5639. The head of state of Argentina is Benito Juarez.",
+    "120. By profession, Diego Maradona is a footballer.",
+    "2979. Diego Maradona is a native speaker of Spanish."
+   ],
+   "own_answer": "Daegu",
+   "ms": 254.2
+  },
+  "fresh2_mh|33": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3635. Nestle originates from Switzerland.",
+    "5966. Nescafe is produced by Nestle.",
+    "2612. Nescafe was launched in 1938.",
+    "2035. Carlsberg is a company from South Korea.",
+    "2247. MercadoLibre is a company from Argentina.",
+    "4981. Nestle originates from Portugal.",
+    "1154. The currency of South Korea is the South Korean won.",
+    "2807. The capital of South Korea is Seoul.",
+    "3194. Bosch is a company from Germany.",
+    "2470. The country of origin of Heineken is the Netherlands."
+   ],
+   "own_answer": "Switzerland",
+   "ms": 193.5
+  },
+  "fresh2_mh|34": {
+   "status": "CONSISTENT",
+   "memories": [
+    "829. Jean-Paul Sartre holds the citizenship of France.",
+    "5496. The founder of Sikhism is Jean-Paul Sartre.",
+    "1973. The country of origin of Sikhism is India.",
+    "862. The holy text of Sikhism is the Guru Granth Sahib.",
+    "1240. The founder of Confucianism is Confucius.",
+    "2970. The year of birth of Jean-Paul Sartre is 1905.",
+    "2576. The continent of India is Asia.",
+    "4350. India has New Delhi as its capital.",
+    "879. Jainism originated in India.",
+    "1193. Nankana Sahib is the place where Guru Nanak was born."
+   ],
+   "own_answer": "France",
+   "ms": 245.5
+  },
+  "fresh2_mh|35": {
+   "status": "ABSTAINED",
+   "memories": [
+    "363. Pepsi Max was introduced in 1993.",
+    "5270. Pepsi Max is a product of Lamborghini.",
+    "2980. PepsiCo came into existence in 1965.",
+    "313. Frappuccino was launched in 1995.",
+    "5280. The country of origin of PepsiCo is Tanzania.",
+    "4795. PepsiCo is headquartered in Purchase.",
+    "4731. The founder of Lamborghini is Ferruccio Lamborghini.",
+    "2819. The country of origin of Lamborghini is Italy.",
+    "210. Ferruccio Lamborghini was born in the year 1916.",
+    "4777. The occupation of Ferruccio Lamborghini is entrepreneur."
+   ],
+   "own_answer": null,
+   "ms": 146.5
+  },
+  "fresh2_mh|36": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5122. The head of state of Saudi Arabia is Pierre Trudeau.",
+    "3550. Saudi Aramco originates from Saudi Arabia.",
+    "3682. Saudi Aramco is led by chief executive Rudolf Dassler.",
+    "2323. Saudi Aramco was founded in 1933.",
+    "4802. Saudi Aramco originates from Venezuela.",
+    "1391. The head of state of Kazakhstan is Gamal Abdel Nasser.",
+    "4917. The capital of Saudi Arabia is Riyadh.",
+    "1563. Saudi Arabia is located in Asia.",
+    "4044. Pierre Trudeau lives in Nine Mile.",
+    "3948. Pierre Trudeau serves as head of state of Senegal."
+   ],
+   "own_answer": null,
+   "ms": 244.0
+  },
+  "fresh2_mh|37": {
+   "status": "ABSTAINED",
+   "memories": [
+    "3548. BYD is the employer of Pablo Picasso.",
+    "75. The occupation of Pablo Picasso is painter.",
+    "2379. Pablo Picasso holds the citizenship of Spain.",
+    "3575. Pablo Picasso came into the world in 1881.",
+    "796. Malaga is the place where Pablo Picasso was born.",
+    "4403. Spanish is the mother tongue of Pablo Picasso.",
+    "1077. The head of state of Spain is Gamal Abdel Nasser.",
+    "4234. The continent of Spain is Europe.",
+    "417. Gamal Abdel Nasser serves as mayor of Hanoi.",
+    "5305. Gamal Abdel Nasser came into the world in 1918."
+   ],
+   "own_answer": null,
+   "ms": 114.1
+  },
+  "fresh2_mh|38": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5217. Chanel is led by chief executive Linus Torvalds.",
+    "1210. French is the mother tongue of Coco Chanel.",
+    "5431. Coco Chanel founded Chanel.",
+    "203. Louis Vuitton is led by chief executive Lisa Su.",
+    "942. Panasonic is led by chief executive Walt Disney.",
+    "1911. Nestle is led by chief executive Enzo Ferrari.",
+    "4332. The native language of Linus Torvalds is Finnish.",
+    "4575. Linus Torvalds is the CEO of Porsche.",
+    "4494. Coco Chanel was born in Saumur.",
+    "4719. Coco Chanel graduated from University of Lagos."
+   ],
+   "own_answer": null,
+   "ms": 188.8
+  },
+  "fresh2_mh|39": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5914. The birthplace of Mikhail Bulgakov is Verdun.",
+    "5453. The Master and Margarita was written by Mikhail Bulgakov.",
+    "3866. The Master and Margarita was originally written in Russian.",
+    "5387. The publication year of The Master and Margarita is 1967.",
+    "1826. The author of The House of the Spirits is Isabel Allende.",
+    "973. Russian is the mother tongue of Andrei Tarkovsky.",
+    "2257. The birthplace of Anton Chekhov is Taganrog.",
+    "2808. The Old Man and the Sea was written by Ernest Hemingway.",
+    "900. The House of the Spirits was originally written in Spanish.",
+    "3867. MTN Group has its head office in Johannesburg."
+   ],
+   "own_answer": "Verdun",
+   "ms": 305.1
+  },
+  "fresh2_mh|40": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3217. Dole is a city in France.",
+    "5153. The Stone Roses was formed in Dole.",
+    "4591. The band The Stone Roses is known for its indie rock music.",
+    "193. The Stone Roses is signed to Epic Records.",
+    "5138. New York City is the place where Michael Jordan was born.",
+    "33. Dole is twinned with Bergen.",
+    "2080. Bergen lies in Norway.",
+    "5772. Bergen is the place where Edvard Grieg was born.",
+    "5586. The Rolling Stones is a band from London.",
+    "5469. Ian Brown is the lead vocalist of The Stone Roses."
+   ],
+   "own_answer": "France",
+   "ms": 230.1
+  },
+  "fresh2_mh|41": {
+   "status": "CONSISTENT",
+   "memories": [
+    "750. Ronaldo Nazario lives in Taipei.",
+    "4007. Inter Milan is coached by Ronaldo Nazario.",
+    "2130. The head coach of AC Milan is Zinedine Zidane.",
+    "3516. Inter Milan plays its home games in Milan.",
+    "4916. The home city of AC Milan is Milan.",
+    "4702. AC Milan is a football team.",
+    "509. Zinedine Zidane is a citizen of France.",
+    "1648. Inter Milan plays its league matches in Serie A.",
+    "2046. Juventus plays its home games in Turin.",
+    "2131. Zelazowa Wola lies in Poland."
+   ],
+   "own_answer": "Taipei",
+   "ms": 188.6
+  },
+  "fresh2_mh|42": {
+   "status": "CONSISTENT",
+   "memories": [
+    "238. The birthplace of Julia Gillard is Barry.",
+    "2193. Julia Gillard holds the citizenship of Australia.",
+    "1749. Jawaharlal Nehru serves as head of state of Australia.",
+    "1080. Indira Gandhi serves as head of state of Australia.",
+    "1786. The head of state of China is Otto von Bismarck.",
+    "3506. The birthplace of Jawaharlal Nehru is Prayagraj.",
+    "1979. Jawaharlal Nehru is the head of state of Thailand.",
+    "4314. Abraham Lincoln is the head of state of New Zealand.",
+    "4809. Don Bradman holds the citizenship of Australia.",
+    "1750. The currency of Romania is the Romanian leu."
+   ],
+   "own_answer": "Barry",
+   "ms": 354.4
+  },
+  "fresh2_mh|43": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1804. The year of birth of Pele is 1940.",
+    "3664. Juventus is coached by Pele.",
+    "2130. The head coach of AC Milan is Zinedine Zidane.",
+    "1170. The head coach of Paris Saint-Germain is Arsene Wenger.",
+    "3243. The head coach of Corinthians is Mohamed Salah.",
+    "4916. The home city of AC Milan is Milan.",
+    "5470. The head coach of FC Barcelona is Pep Guardiola.",
+    "1317. Bayern Munich is coached by Carlo Ancelotti.",
+    "2131. Zelazowa Wola lies in Poland.",
+    "2129. The year of birth of Giovanni Agnelli is 1866."
+   ],
+   "own_answer": "1940",
+   "ms": 256.5
+  },
+  "fresh2_mh|44": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3680. Baidu is a company in the internet services sector.",
+    "4090. Coke Zero is produced by Baidu.",
+    "1253. Coke Zero was introduced in 2005.",
+    "870. The chief executive officer of Coca-Cola is Mark Zuckerberg.",
+    "596. The headquarters of Coca-Cola are located in Atlanta.",
+    "3134. Baidu is headquartered in Beijing.",
+    "920. Baidu originates from China.",
+    "1251. Coca-Cola came into existence in 1892.",
+    "4476. Coca-Cola operates in the beverages industry.",
+    "2389. The country of origin of Coca-Cola is the United States."
+   ],
+   "own_answer": "internet services",
+   "ms": 174.7
+  },
+  "fresh2_mh|45": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2226. Simone de Beauvoir was born in Paris.",
+    "5638. Simone de Beauvoir is employed by Xiaomi.",
+    "1497. The chief executive officer of Apple is Ma Huateng.",
+    "3840. The home city of Chelsea is London.",
+    "594. The chief executive officer of SAP is Sundar Pichai.",
+    "311. Apple manufactures Apple Watch.",
+    "234. Apple is headquartered in Cupertino.",
+    "3063. Xiaomi has its head office in Beijing.",
+    "3561. Ingvar Kamprad is the CEO of Xiaomi.",
+    "1498. Leinster Rugby plays its home games in Dublin."
+   ],
+   "own_answer": "Paris",
+   "ms": 252.7
+  },
+  "fresh2_mh|46": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1173. Ignatius of Loyola works as a priest.",
+    "5521. Buddhism was founded by Ignatius of Loyola.",
+    "1240. The founder of Confucianism is Confucius.",
+    "4346. The founder of the Latter Day Saint movement is Aristotle.",
+    "5496. The founder of Sikhism is Jean-Paul Sartre.",
+    "1446. Confucianism first emerged in China.",
+    "2342. Confucianism first emerged in Algeria.",
+    "1289. The occupation of Confucius is philosopher.",
+    "1007. The founder of the Baha'i Faith is Guru Nanak.",
+    "3111. Taoism was founded by Laozi."
+   ],
+   "own_answer": "priest",
+   "ms": 290.7
+  },
+  "fresh2_mh|47": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5126. The mayor of Milan is Walt Disney.",
+    "4916. The home city of AC Milan is Milan.",
+    "2825. AC/DC was formed in Birmingham, Alabama.",
+    "3394. The band AC/DC records for Epic Records.",
+    "5573. The mayor of Mexico City is Fidel Castro.",
+    "754. Birmingham, Alabama is a city in the United States.",
+    "409. Birmingham is located in the country of the United Kingdom.",
+    "3220. Brian Johnson is the lead vocalist of AC/DC.",
+    "2409. AC/DC performs hard rock.",
+    "2826. Drean is the place where Albert Camus was born."
+   ],
+   "own_answer": "Walt Disney",
+   "ms": 281.5
+  },
+  "fresh2_mh|48": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4866. Steve Jobs is on the staff of Canva.",
+    "3507. The mayor of Riga is Steve Jobs.",
+    "17. The mayor of Chateauroux is Nicole Kidman.",
+    "84. The mayor of Akron is Walt Disney.",
+    "225. The capital of Latvia is Riga.",
+    "2510. Steve Jobs serves as mayor of Manila.",
+    "351. Chateauroux is the place where Gerard Depardieu was born.",
+    "115. Giovanni Agnelli serves as mayor of Leon.",
+    "5582. Akio Morita is the mayor of Budapest.",
+    "3508. The inventor of the Tetra Pak carton is Ruben Rausing."
+   ],
+   "own_answer": "Canva",
+   "ms": 275.2
+  },
+  "fresh2_mh|49": {
+   "status": "CONSISTENT",
+   "memories": [
+    "978. The continent of Algeria is Africa.",
+    "2342. Confucianism first emerged in Algeria.",
+    "1446. Confucianism first emerged in China.",
+    "303. The continent of Indonesia is Asia.",
+    "3943. The continent of Mongolia is Asia.",
+    "1786. The head of state of China is Otto von Bismarck.",
+    "3042. The currency of China is the renminbi.",
+    "506. The capital of Indonesia is Jakarta.",
+    "2290. Taoism originated in China.",
+    "1812. Confucius holds the citizenship of China."
+   ],
+   "own_answer": "Africa",
+   "ms": 254.8
+  }
+ }
+}

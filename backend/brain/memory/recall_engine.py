@@ -35,7 +35,7 @@ from ..features.implicit import ImplicitInference, rules_config as implicit_conf
 from ..features.facts import EXTRACTOR_VERSION
 from . import freshness
 from ..features import trust
-from ..features.supersede import superseded
+from ..features.supersede import fold_key, replaced_by, superseded
 from ..features import dates as date_resolution
 from .updates import _norm_answer, about_the_user, asks_about_now, ended_values, matches_purpose, promote_updates, purpose_stems, resolve_answer_conflicts, someone_elses, states_a_change, states_change, user_perspective, without_other_people
 
@@ -245,7 +245,7 @@ class RecallEngine:
         if top_k <= keep or not (sp.get("enabled", False) or rerank_after):
             return final
         # recall.multi_hop's finds stay too: the second pass's neighbouring messages would otherwise replace them
-        head = final[:keep] + [m for m in final[keep:] if m.get("_answer_ok") or m.get("found_by") == "multi_hop"]
+        head = final[:keep] + [m for m in final[keep:] if m.get("_answer_ok") or m.get("found_by") in ("multi_hop", "chain")]
         kept = {m["id"] for m in head}
         rest = [m for m in final[keep:] if m["id"] not in kept]
         rest += [m for m in resolved if m["id"] not in kept and m["id"] not in {r["id"] for r in rest}]
@@ -603,6 +603,89 @@ class RecallEngine:
         ids = {m["id"] for m in head + picked}
         return head + picked + [m for m in resolved[keep:] if m["id"] not in ids]
 
+    def _chain(self, user_id, agent_id, question, q_vec, checker, threshold):
+        """
+        recall.chain (off by default): answers a nested question ("Who founded the company that developed Super Mario
+        Bros.?") by following facts name by name, never with the middle of the chain. Returns None when the question
+        is not nested or no memory mentions its names (the usual answer stands), else {"answer": None or {"text",
+        "margin"}, "path": [memories, the answer's fact first]}: with no answer the recall declines.
+        """
+        from backend.brain.features import chain as ch
+        cfg = settings.get("recall.chain", {}) or {}
+        want = min(ch.depth(question), 3)
+        if not ch.enabled(cfg) or want < 2 or checker is None:
+            return None
+        per_name, n_seeds = int(cfg.get("per_name", 8)), int(cfg.get("seeds", 3))
+        pool = int(cfg.get("pool", 500))
+        raw, fresh, dropped = {}, {}, {}
+
+        def about(term):
+            """The memories that mention the name, newest value only (recall.supersede's loose rule among them)."""
+            if term not in raw:
+                hits = {h["id"]: h for part in _parts(user_id)
+                        for h in self.episodic.search(part, term, agent_id=agent_id, limit=pool)
+                        if ch.mentions(term, ch.text(h)) and memory_speaker(h) is None and ch.is_statement(ch.text(h))}
+                hits = sorted(hits.values(), key=lambda h: (float(h.get("timestamp") or 0), str(h["id"])))
+                drop = superseded(hits, text_of=ch.text, loose=True,
+                                  value_guard=bool((settings.get("recall.supersede", {}) or {}).get("value_guard", True)))
+                raw[term] = hits
+                dropped[term] = {hits[i]["id"] for i in drop}
+                fresh[term] = [h for i, h in enumerate(hits) if i not in drop]
+                self._attach_semantic_scores(q_vec, fresh[term])
+            return fresh[term]
+
+        def top(term):
+            return sorted(about(term), key=lambda h: -float(h.get("semantic_score") or 0))[:per_name]
+
+        def stale(m):  # a later memory about one of its names restates it with a new value
+            for n in self._names(ch.text(m)):
+                about(n)
+                if m["id"] in dropped[n]:
+                    return True
+            return False
+
+        names = ch.anchors(question, self._names(question), lambda a: bool(about(a)))
+        if not names:
+            return None
+        asked = {a.lower() for a in names}
+
+        def read(paths, chained):
+            if not paths:
+                return []
+            ctx = [" ".join(ch.text(m) for m in p) if chained else ch.text(p[-1]) for p in paths]
+            return [(r["margin"], r["answer"], p) for r, p in zip(checker.check(question, ctx), paths)]
+
+        def extend(paths):
+            out, seen = [], set()
+            for p in paths:
+                used = set(asked) | {n.lower() for m in p[:-1] for n in self._names(ch.text(m))}
+                for b in self._names(ch.text(p[-1])):
+                    if b.lower() in used or b.lower() in question.lower():
+                        continue
+                    for m in top(b):
+                        key = tuple(x["id"] for x in p) + (m["id"],)
+                        if key in seen or any(m["id"] == x["id"] for x in p) \
+                                or any(ch.mentions(a, ch.text(m)) for a in names):  # back to the name asked about
+                            continue
+                        seen.add(key)
+                        out.append(p + [m])
+            return out
+
+        seeds = []
+        for a in names:  # the first facts the reader finds most answer-like, per name in the question
+            seeds += [p for _, _, p in sorted(read([[m] for m in top(a)], False), key=lambda x: -x[0])[:n_seeds]]
+        level = read(extend(seeds), True)
+        for _ in range(want - 2):
+            usable = [x for x in sorted(level, key=lambda x: -x[0]) if not any(stale(m) for m in x[2])]
+            level = read(extend([p for _, _, p in usable[:n_seeds]]), True)
+        t = float(cfg["threshold"]) if cfg.get("threshold") is not None else threshold
+        for margin, answer, p in sorted(level, key=lambda x: -x[0]):
+            if margin < t:
+                break
+            if ch.answer_in_last(answer, [ch.text(m) for m in p]) and not any(stale(m) for m in p):
+                return {"answer": {"text": answer.strip(), "margin": round(margin, 3)}, "path": p[::-1]}
+        return {"answer": None, "path": []}
+
     @staticmethod
     def _drop_superseded(resolved, as_of):
         """recall.supersede (on by default since 4 Dec 2026): among the top candidates, drop a memory that a later one restates
@@ -610,14 +693,52 @@ class RecallEngine:
         caller's AI see only the newer value; the next candidates move up. Not with an "as of" time, which needs the
         value that held then."""
         cfg = settings.get("recall.supersede", {}) or {}
-        if not cfg.get("enabled", False) or as_of or not resolved:
+        if as_of or not resolved:
             return resolved
         window = int(cfg.get("window", 50))
-        drop = superseded(resolved[:window], loose=bool(cfg.get("loose", True)),
-                          value_guard=bool(cfg.get("value_guard", True)))
-        if not drop:
-            return resolved
-        return [m for i, m in enumerate(resolved[:window]) if i not in drop] + resolved[window:]
+        loose, guard = bool(cfg.get("loose", True)), bool(cfg.get("value_guard", True))
+        if cfg.get("enabled", False):
+            drop = superseded(resolved[:window], loose=loose, value_guard=guard)
+            if drop:
+                resolved = [m for i, m in enumerate(resolved[:window]) if i not in drop] + resolved[window:]
+        if (settings.get("recall.fold_duplicates", {}) or {}).get("enabled", False):
+            resolved = RecallEngine._fold_duplicates(resolved, window)
+        if cfg.get("enabled", False) and cfg.get("mark_loose", False) and not loose:
+            RecallEngine._mark_replaced(resolved[:window], guard)
+        return resolved
+
+    @staticmethod
+    def _fold_duplicates(resolved, window):
+        """recall.fold_duplicates (off by default): a memory that repeats an earlier-ranked one word for word (case,
+        spacing and punctuation around words ignored; same speaker) is folded into it, so one fact said three times takes
+        one of the served slots, not three. The kept memory lists the folded ones and when the words were last said."""
+        kept, seen, out = {}, {}, []
+        for i, m in enumerate(resolved):
+            if i >= window:
+                out.append(m)
+                continue
+            key = (fold_key(m.get("content")), memory_speaker(m) or "")
+            if not key[0]:
+                out.append(m)
+                continue
+            first = seen.get(key)
+            if first is None:
+                seen[key] = m
+                out.append(m)
+                continue
+            rep = first.setdefault("repeats", {"ids": [], "last_said": float(first.get("timestamp") or 0)})
+            if m["id"] not in rep["ids"]:
+                rep["ids"].append(m["id"])
+            rep["last_said"] = max(rep["last_said"], float(m.get("timestamp") or 0))
+        return out
+
+    @staticmethod
+    def _mark_replaced(top, value_guard):
+        """recall.supersede.mark_loose (off by default): while dropping uses the strict rule, the loose rule only marks a
+        memory a later one probably replaces ("Service X listens on port 8080" / later "... on port 9090"). The marked
+        memory is still served, with the newer one named, so a wrong match never removes the right answer."""
+        for i, j in replaced_by(top, loose=True, value_guard=value_guard).items():
+            top[i]["may_be_replaced_by"] = {"id": top[j]["id"], "timestamp": top[j].get("timestamp")}
 
     def _adaptive_recall(self, user_id, query, agent_id, top_k, return_candidates, keep_on_decline, cfg):
         first = self._recall(user_id, query, agent_id, top_k, return_candidates, None, keep_on_decline, record=False,
@@ -807,6 +928,29 @@ class RecallEngine:
                 final = sorted(final, key=lambda m: not m.get("_answer_ok"))
             if status == "CONSISTENT" and not answer_check.get("inferred_from"):
                 final = resolve_answer_conflicts(final, asked)  # recall.answer_conflicts: later answer first
+            if as_of is None and not outsider:
+                # recall.chain: a nested question is answered from the end of a chain of facts, or declined; never
+                # with the middle of the chain ("Nintendo" for "Who founded the company that developed Super Mario Bros.?")
+                chained = self._chain(user_id, agent_id, asked, q_vec, checker,
+                                      float((settings.get("recall.chain", {}) or {}).get("threshold") or 0.0))
+                if chained is not None:
+                    answer_check["chain"] = {"answer": chained["answer"], "path": [m["id"] for m in chained["path"]]}
+                    if chained["answer"]:
+                        known = {m["id"]: m for m in resolved}
+                        new = [m for m in chained["path"] if m["id"] not in known]
+                        if new:
+                            self._attach_semantic_scores(q_vec, new)
+                            self._score(new, analysis, agent_id)  # relevance and features, as every served memory
+                        chained["path"] = [known.get(m["id"], m) for m in chained["path"]]
+                        ids = {m["id"] for m in chained["path"]}
+                        for m in chained["path"]:
+                            m["found_by"] = "chain"
+                        chained["path"][0]["_answer_ok"] = True
+                        status = "CONSISTENT"
+                        final = (chained["path"] + [m for m in resolved if m["id"] not in ids])[:top_k]
+                    else:
+                        status = "ABSTAINED"
+                        final = resolved[:top_k] if keep_on_decline else []
         elif resolved[0]["relevance"] < threshold:
             status, final = "ABSTAINED", (resolved[:top_k] if keep_on_decline else [])
         else:
@@ -880,6 +1024,10 @@ class RecallEngine:
             m["trust"] = trust.score(m)
 
         answer = self._best_answer(final, memories, asked, as_of=as_of) if status == "CONSISTENT" else None
+        chained = (answer_check or {}).get("chain") or {}
+        if status == "CONSISTENT" and chained.get("answer") and chained["path"][0] in {m.get("id") for m in memories}:
+            # recall.chain: the answer is read from the last fact of the chain; the receipt lists the chain, answer first
+            answer = {**chained["answer"], "memory_id": chained["path"][0], "chain": chained["path"]}
         if answer is not None and answer_check is not None:
             answer_check["answer_memory"] = answer["memory_id"]  # the receipt names the memory the answer came from
         result = {
@@ -1139,6 +1287,11 @@ class RecallEngine:
         # (2023) does not outdate "started learning japanese" (2020) for "Which language was I studying in 2021?"
         outdated = {m.get("update_of") for m in final if m.get("update_of") is not None
                     and (cutoff is None or effective_time(m) <= cutoff)}
+        # recall.supersede.mark_loose: a memory marked as probably replaced does not give the answer while the newer
+        # memory came back with it ("port 8080" / later "port 9090": the answer is 9090 or none, never 8080)
+        served_ids = {m.get("id") for m in final}
+        outdated |= {m.get("id") for m in final
+                     if (m.get("may_be_replaced_by") or {}).get("id") in served_ids and cutoff is None}
         accepted = [(m, out) for m, out in accepted if m.get("id", out.get("id")) not in outdated]
         # recall.as_of.corrections (10 Dec 2026, eval/results/as_of/corrections): "oops earlier i said Kestrel,
         # autocorrect, it's Kessel Insurance" -- the corrected message never answers, and the correction holds from

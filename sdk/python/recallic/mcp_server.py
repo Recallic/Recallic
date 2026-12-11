@@ -38,7 +38,7 @@ def _version():
         return "0.0.0"
 
 
-from .context import UNSURE_NOTE, VALIDITY, _when  # noqa: E402
+from .context import UNSURE_NOTE, VALIDITY, _when, memory_notes  # noqa: E402
 
 SERVER_INFO = {"name": "recallic", "version": _version()}
 SUPPORTED_VERSIONS = ("2025-06-18", "2025-03-26", "2024-11-05")
@@ -299,7 +299,8 @@ class RecallicMCP:
             answer = f" | answer: {m['answer']}" if m.get("answer") and out.get("status") == "CONSISTENT" else ""
             lines.append(f"- [memory {m.get('id')}]{(' [' + where + ']') if where else ''}"
                          f"{(' [' + when + ']') if when else ''} "
-                         f"{m.get('content_resolved') or m.get('content')}{answer} (relevance {m.get('relevance')})")
+                         f"{m.get('content_resolved') or m.get('content')}{answer}{memory_notes(m, zone, ids=True)} "
+                         f"(relevance {m.get('relevance')})")
         if memories and out.get("status") != "CONSISTENT":
             lines.append(UNSURE_NOTE)
         return "\n".join(lines)

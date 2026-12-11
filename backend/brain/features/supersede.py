@@ -103,13 +103,30 @@ def same_statement(older, newer, loose=True, value_guard=True):
     return False
 
 
-def superseded(memories, time_of=lambda m: float(m.get("timestamp") or 0), text_of=lambda m: m.get("content") or "",
-               loose=True, value_guard=True):
-    """Indexes of memories replaced by a later memory in the same list."""
-    out = set()
+def replaced_by(memories, time_of=lambda m: float(m.get("timestamp") or 0), text_of=lambda m: m.get("content") or "",
+                loose=True, value_guard=True):
+    """{index of a memory: index of the first later memory in the same list that replaces it}."""
+    out = {}
     for i, m in enumerate(memories):
         for j, n in enumerate(memories):
             if i != j and time_of(n) > time_of(m) and same_statement(text_of(m), text_of(n), loose, value_guard):
-                out.add(i)
+                out[i] = j
                 break
     return out
+
+
+def superseded(memories, time_of=lambda m: float(m.get("timestamp") or 0), text_of=lambda m: m.get("content") or "",
+               loose=True, value_guard=True):
+    """Indexes of memories replaced by a later memory in the same list."""
+    return set(replaced_by(memories, time_of, text_of, loose, value_guard))
+
+
+_EDGE = re.compile(r"^[^\w]+|[^\w]+$", re.U)
+
+
+def fold_key(text):
+    """The text with case, spacing and the punctuation around words ignored: two memories with the same key say the
+    same words ("The deploy key lives in ~/.ssh/k." / "the deploy key lives in  `~/.ssh/k`!"). Punctuation inside a
+    word stays, so "3.5" and "35", or "v1.2" and "v12", stay different."""
+    words = (_EDGE.sub("", w) for w in (text or "").lower().split())
+    return " ".join(w for w in words if w)

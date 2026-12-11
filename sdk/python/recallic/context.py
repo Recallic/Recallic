@@ -48,6 +48,24 @@ def _when(ts: Any, zone: Optional[str] = None, fmt: str = "%d %b %Y") -> str:
         return ""
 
 
+def memory_notes(m: Dict[str, Any], zone: Optional[str] = None, ids: bool = False) -> str:
+    """What the engine noticed about a memory, as text after it: a later memory that may replace it
+    (recall.supersede.mark_loose) and the same words said again (recall.fold_duplicates). Empty when neither."""
+    out = ""
+    newer = m.get("may_be_replaced_by")
+    if isinstance(newer, dict) and newer.get("id") is not None:
+        when = _when(newer.get("timestamp"), zone)
+        if ids:
+            out += f" (a later memory may replace this: memory {newer['id']}{(', ' + when) if when else ''})"
+        else:
+            out += f" (a later memory{(' from ' + when) if when else ''} may replace this)"
+    rep = m.get("repeats")
+    if isinstance(rep, dict) and rep.get("ids"):
+        when = _when(rep.get("last_said"), zone)
+        out += f" (said {len(rep['ids']) + 1} times{(', last ' + when) if when else ''})"
+    return out
+
+
 def format_context(out: Dict[str, Any], limit: int = 10, header: str = HEADER) -> str:
     """A recall result (ideally made with keep_on_decline=True) as text for an LLM."""
     memories = (out or {}).get("memories") or []
@@ -56,7 +74,8 @@ def format_context(out: Dict[str, Any], limit: int = 10, header: str = HEADER) -
     lines = [header, VALIDITY]
     for m in memories[:limit]:
         when = _when(m.get("timestamp"), out.get("timezone"))
-        lines.append(f"- {('[' + when + '] ') if when else ''}{m.get('content_resolved') or m.get('content', '')}")
+        lines.append(f"- {('[' + when + '] ') if when else ''}{m.get('content_resolved') or m.get('content', '')}"
+                     f"{memory_notes(m, out.get('timezone'))}")
     computed = out.get("computed_answer")
     if computed and computed.get("text"):
         lines.append(f"Worked out from these memories: {computed['text']} "

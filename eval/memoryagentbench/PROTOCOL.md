@@ -136,3 +136,30 @@ MAB 51/22/15 -> 71/53/46, sets 1-3 15/4/4 -> 33/24/32 of 50). **Answer model for
 (gemini-3.5-flash-lite, free tier, temperature 0), not gpt-4o-mini: the owner asked not to use the OpenAI key on
 5 Dec.** Both arms use the same model, so the on/off comparison holds; the numbers are not comparable with the
 gpt-4o-mini runs. The no-LLM top-10 proxy is reported as well.
+
+## Amendment 6: mark/fold and chained answering, tested on fresh set 5 (2026-12-11, written before set 5 exists)
+
+Fresh set 4 is now development data. Three changes were built and tuned on dev only (fresh sets 1-4, Recallic's own
+answer, no LLM; eval/results/mark_fold_2026-12-11 and eval/results/chain_2026-12-11): `recall.supersede.mark_loose`
+and `recall.fold_duplicates` (single-hop wrong 89 -> 57 of 350, no new wrong), and `recall.chain` (multi-hop own answer
+20/172/58 -> 107/59/84 of 250 correct/wrong/declined, 11 questions newly wrong; the question-depth rule was tuned on
+these sets' wording). All three are on by the owner's decision (11 Dec). Single-hop, the updates dev set and LoCoMo dev
+are identical with `recall.chain` on.
+
+- **Data:** `eval/data/fresh/memoryagentbench/set5.json`, written by another separate agent under the same instructions
+  as sets 1-4 (the benchmark's format; told nothing about Recallic's code, rules or results; not allowed to read them
+  or sets 1-4), with question wording of its own. Weighted to multi-hop. Not looked at by us before the run beyond
+  counting facts and questions.
+- **Run:** one fact per message, top 10, `eval/memoryagentbench/run_recallic.py` (fact arm), embedder bge-small. Two
+  arms, each run once: current config (all three on), and the same with `recall.chain` off. Measure: Recallic's own
+  answer (no LLM), correct / wrong / declined, correct = a gold answer contained in it (normalised, as
+  eval/results/chain_2026-12-11/score.py), per hop count; recall median ms. No LLM-answer arm.
+- **Published whichever way it falls**, in eval/results/chain_set5_2026-12-11. `recall.chain` stays on only if, on set 5,
+  multi-hop wrong answers fall and single-hop does not drop; otherwise it goes back to off and the result says why.
+
+### Amendment 6, result (2026-12-11, 21:10 IST)
+
+Set 5, own answer, chain off -> on: multi-hop 4/86/30 -> 18/52/50 of 120 (correct/wrong/declined); single-hop
+45/9/6 -> 44/9/7 of 60. Multi-hop wrong fell, but single-hop dropped by one, so by the rule above `recall.chain` is off
+again. mark_loose and fold_duplicates were on in both arms (not compared here). Details:
+eval/results/chain_set5_2026-12-11/README.md.

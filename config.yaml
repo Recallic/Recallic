@@ -221,6 +221,19 @@ recall:
     # value_guard (4 Dec): a value holds no relation ("produced in India" vs "shot in English" are two statements).
     # Fresh set 3 (clean): single-hop 65 -> 83 with it; 0 firings on the safety pairs.
     value_guard: true
+    # mark_loose (11 Dec): with loose off, the loose rule still MARKS a memory a later one probably replaces
+    # ("Service X listens on port 8080" / later "... on port 9090"): it stays served, with `may_be_replaced_by`
+    # naming the newer memory, so a wrong match never removes the right answer; a marked memory never gives the
+    # top-level answer while the newer one is served. ON since 11 Dec (dev only, eval/results/mark_fold_2026-12-11):
+    # MemoryAgentBench fresh 1-4 single-hop own answer 243/89 -> 271/57 correct/wrong, 0 new wrong; updates dev and
+    # LoCoMo dev unchanged. Not yet tested on a held-out set.
+    mark_loose: true
+  # Fold word-for-word repeats (11 Dec): a memory whose words match an earlier-ranked one (case, spacing and the
+  # punctuation around words ignored; same speaker) is folded into it (`repeats` on the kept one), so one fact said
+  # three times takes one served slot. Punctuation inside words counts ("3.5" vs "35"). ON since 11 Dec, with
+  # mark_loose (same runs; repeats are rare in those sets, so its own effect is not measured there).
+  fold_duplicates:
+    enabled: true
   # Decision memory (backend/brain/features/decisions.py): decisions recorded through POST /memory/decision answer
   # "why did we pick X?", "are we still on Y?", "what did we use before Z?" from the decision and its history; other
   # questions, and decision questions no recorded decision names, use ordinary recall.
@@ -413,6 +426,24 @@ recall:
   # 1 -> 30 of 100, single-hop 74 -> 74 (Gemini); LoCoMo dev unchanged in every category
   # (eval/results/memoryagentbench/multihop-2026-12-05). With `fast` (5 Dec): recall +5% on chats, ~1.3x on fact
   # lists, multi-hop top-10 291 vs 295 of 550 (eval/results/memoryagentbench/multihop-fast-2026-12-05).
+  # Chained answering (recall_engine._chain, features/chain.py; LLM-free): a nested question ("Who founded the company
+  # that developed X?", depth read from its wording) is answered from the last fact of a chain of exactly that many
+  # facts, followed name by name (newest value of each), or declined; never with the middle of the chain. Questions
+  # that are not nested, and those whose names no memory mentions, are unchanged. Chains follow only stated facts (no
+  # recorded speaker, no "[date] Name:", no I / we / you). ON since 11 Dec 2026 (owner's decision). Dev only
+  # (eval/results/chain_2026-12-11; MemoryAgentBench fresh sets 1-4, used for tuning): multi-hop own answer
+  # 20/172/58 -> 107/59/84 of 250 (correct/wrong/declined), 11 questions newly wrong; single-hop, updates and LoCoMo dev
+  # identical; multi-hop recall ~148 -> ~262 ms. Held-out fresh set 5 (PROTOCOL.md amendment 6,
+  # eval/results/chain_set5_2026-12-11): multi-hop 4/86/30 -> 18/52/50 of 120, but single-hop 45 -> 44 correct of 60
+  # ("the city of Doha" read as two steps; declined, not wrong) and 8 questions newly wrong, so OFF again by the
+  # pre-registered rule (11 Dec 21:10); kept OFF by default by the owner, users opt in: true here, or the
+  # environment variable RECALLIC_CHAIN=1 (also for the packaged engine and MCP local mode).
+  chain:
+    enabled: false
+    per_name: 8        # memories per name, most like the question first
+    seeds: 3           # first facts (per name in the question) followed further
+    pool: 500          # keyword-search pool per name
+    threshold: 0.0     # reader margin the chain's answer must reach
   multi_hop:
     enabled: true
     seeds: 3

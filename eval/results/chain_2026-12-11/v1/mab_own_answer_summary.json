@@ -1,0 +1,41 @@
+{
+ "current": {
+  "sh": {
+   "correct": 271,
+   "wrong": 57,
+   "declined": 22,
+   "median_ms": 131.7
+  },
+  "mh": {
+   "correct": 20,
+   "wrong": 172,
+   "declined": 58,
+   "median_ms": 148.2
+  }
+ },
+ "chain": {
+  "sh": {
+   "correct": 261,
+   "wrong": 60,
+   "declined": 29,
+   "median_ms": 127.1
+  },
+  "mh": {
+   "correct": 108,
+   "wrong": 56,
+   "declined": 86,
+   "median_ms": 260.1
+  }
+ },
+ "changes": {
+  "mh correct->declined": 8,
+  "mh correct->wrong": 3,
+  "mh declined->correct": 22,
+  "mh declined->wrong": 9,
+  "mh wrong->correct": 77,
+  "mh wrong->declined": 51,
+  "sh correct->declined": 5,
+  "sh correct->wrong": 5,
+  "sh wrong->declined": 2
+ }
+}

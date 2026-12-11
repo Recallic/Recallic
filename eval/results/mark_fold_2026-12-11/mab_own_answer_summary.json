@@ -1,0 +1,18 @@
+{
+ "off": {
+  "mh_correct": 20,
+  "mh_declined": 55,
+  "mh_wrong": 175,
+  "sh_correct": 243,
+  "sh_declined": 18,
+  "sh_wrong": 89
+ },
+ "on": {
+  "mh_correct": 20,
+  "mh_declined": 58,
+  "mh_wrong": 172,
+  "sh_correct": 271,
+  "sh_declined": 22,
+  "sh_wrong": 57
+ }
+}

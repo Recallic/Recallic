@@ -1,0 +1,51 @@
+{
+ "off": {
+  "1-hop": {
+   "correct": 45,
+   "wrong": 9,
+   "declined": 6
+  },
+  "2-hop": {
+   "correct": 4,
+   "wrong": 52,
+   "declined": 24
+  },
+  "3-hop": {
+   "correct": 0,
+   "wrong": 34,
+   "declined": 6
+  },
+  "sh_median_ms": 143.2,
+  "mh_median_ms": 157.0
+ },
+ "on": {
+  "1-hop": {
+   "correct": 44,
+   "wrong": 9,
+   "declined": 7
+  },
+  "2-hop": {
+   "correct": 16,
+   "wrong": 33,
+   "declined": 31
+  },
+  "3-hop": {
+   "correct": 2,
+   "wrong": 19,
+   "declined": 19
+  },
+  "sh_median_ms": 140.3,
+  "mh_median_ms": 276.7
+ },
+ "changes_off_to_on": {
+  "1-hop correct->declined": 1,
+  "2-hop correct->declined": 1,
+  "2-hop declined->correct": 1,
+  "2-hop declined->wrong": 6,
+  "2-hop wrong->correct": 12,
+  "2-hop wrong->declined": 13,
+  "3-hop declined->wrong": 2,
+  "3-hop wrong->correct": 2,
+  "3-hop wrong->declined": 15
+ }
+}

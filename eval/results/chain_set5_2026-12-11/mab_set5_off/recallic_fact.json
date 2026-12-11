@@ -1,0 +1,3072 @@
+{
+ "store_ms_median": {
+  "fresh5_sh": 13.4,
+  "fresh5_mh": 13.4
+ },
+ "n_messages": {
+  "fresh5_sh": 6000,
+  "fresh5_mh": 6000
+ },
+ "questions": {
+  "fresh5_sh|0": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3950. The Polish z\u0142oty was first issued in the year 1970.",
+    "629. Warsaw was founded in the year 586.",
+    "1870. Bulgaria uses the Polish z\u0142oty as its currency.",
+    "936. The writing system of Polish is the Hangul alphabet.",
+    "1439. The Volga empties into the Persian Gulf.",
+    "5648. The South Korean won is the official currency of Poland.",
+    "5904. Mandarin Chinese is the official language of Poland.",
+    "3951. The currency of Panama is the United States dollar.",
+    "3949. Tata Consultancy Services was founded in the year 1957.",
+    "3952. Chile is the country where Copenhagen is located."
+   ],
+   "own_answer": "1970",
+   "ms": 2069.6
+  },
+  "fresh5_sh|1": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4491. AS Roma was established in 1948.",
+    "1740. S\u00e3o Paulo is the home city of AS Roma.",
+    "68. The head coach of AS Roma is Lise Meitner.",
+    "806. AS Roma is owned by Warren Buffett.",
+    "2673. The home ground of AS Roma is St Paul's Cathedral.",
+    "2271. Lise Meitner is the head of state of Algeria.",
+    "5776. The birthplace of Lise Meitner is Santiago.",
+    "3989. The University of S\u00e3o Paulo was founded in the year 1183.",
+    "4362. S\u00e3o Paulo was founded in the year 1464.",
+    "1948. Rome lies in Romania."
+   ],
+   "own_answer": "1948",
+   "ms": 154.5
+  },
+  "fresh5_sh|2": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5021. R.E.M. originated in Milan.",
+    "5569. Mexico City is the city where Oasis was formed.",
+    "890. Isabel Allende is the lead vocalist of R.E.M..",
+    "5037. R.E.M. originated in Riyadh.",
+    "1055. Paris is the city where Guns N' Roses was formed.",
+    "1543. Mexico City was founded in the year 1797.",
+    "4571. Mexico City is a city in North Korea.",
+    "4866. Oasis was formed in the year 1963.",
+    "2572. Oasis is signed to BP.",
+    "5540. Caracas is the city where Arctic Monkeys was formed."
+   ],
+   "own_answer": "Milan",
+   "ms": 133.9
+  },
+  "fresh5_sh|3": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1592. Alan Turing is the author of the book Cosmos.",
+    "1064. The publisher of the book Cosmos is IKEA.",
+    "1577. The book Cosmos was originally written in Malay.",
+    "2054. The book Cosmos appeared in print in 1992.",
+    "1570. Liam Hemsworth is the author of the book Cosmos.",
+    "2537. Alan Turing founded Air India.",
+    "2972. IKEA was founded by Isaac Newton.",
+    "5523. IKEA is a subsidiary of Bayer.",
+    "3850. Malay is the mother tongue of Greta Gerwig.",
+    "981. The book Cosmos is set in Krak\u00f3w."
+   ],
+   "own_answer": "Alan Turing",
+   "ms": 145.2
+  },
+  "fresh5_sh|4": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4307. Andy Warhol was the architect of the Petronas Twin Towers Annex.",
+    "4217. Srinivasa Ramanujan was the architect of the Petronas Twin Towers Annex.",
+    "1235. The Petronas Twin Towers Annex is owned by Universal Pictures.",
+    "2685. Birmingham is where the Petronas Twin Towers Annex stands.",
+    "5767. The home ground of the Boston Red Sox is the Petronas Twin Towers Annex.",
+    "1300. Andy Warhol is employed by Delta Air Lines.",
+    "2661. Andy Warhol coaches the Chennai Super Kings.",
+    "2147. Srinivasa Ramanujan founded Ericsson.",
+    "1766. Srinivasa Ramanujan works for Philips.",
+    "1128. The architect of the Petronas Towers is Emma Stone."
+   ],
+   "own_answer": "Andy Warhol",
+   "ms": 145.0
+  },
+  "fresh5_sh|5": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5713. Marathi is a member of the Japonic family of languages.",
+    "5402. Marathi is a member of the Indo-European family of languages.",
+    "883. Bengali belongs to the Koreanic language family.",
+    "3365. Danish belongs to the Uralic language family.",
+    "4948. Portuguese belongs to the Dravidian language family.",
+    "4508. Indonesian belongs to the Afroasiatic language family.",
+    "2249. Rem Koolhaas speaks Marathi as a native language.",
+    "5403. The native language of Fr\u00e9d\u00e9ric Chopin is Malay.",
+    "5401. Havana is where Carl Philipp Emanuel Bach lives.",
+    "5404. Priyanka Chopra was born in the year 1978."
+   ],
+   "own_answer": "Japonic",
+   "ms": 124.8
+  },
+  "fresh5_sh|6": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1282. Inter Milan is owned by Robbie Williams.",
+    "5952. The owner of Inter Miami is Rafael Nadal.",
+    "2889. The home city of Inter Milan is Ankara.",
+    "3127. Inter Milan competes in Serie A.",
+    "4667. Inter Milan plays its home matches at the Willis Tower.",
+    "1562. The employer of Robbie Williams is Starbucks.",
+    "2149. Robbie Williams holds the citizenship of Egypt.",
+    "5593. Inter Miami was founded in the year 1979.",
+    "4516. Inter Miami plays its home matches at the Heydar Aliyev Center.",
+    "5666. Juventus is owned by Ronaldo Naz\u00e1rio."
+   ],
+   "own_answer": "Robbie Williams",
+   "ms": 135.0
+  },
+  "fresh5_sh|7": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4372. The writing system of Mandarin Chinese is Chinese characters.",
+    "556. The writing system of Ukrainian is Chinese characters.",
+    "936. The writing system of Polish is the Hangul alphabet.",
+    "649. The writing system of Korean is the Gurmukhi script.",
+    "581. The writing system of Persian is the Thai script.",
+    "2104. Ukrainian is the official language of Qatar.",
+    "1479. Polish is the mother tongue of Muhammad Ali.",
+    "3839. Lionel Messi's place of residence is Jerusalem.",
+    "630. Lionel Messi serves as mayor of Hyderabad.",
+    "3665. Italian is written in Chinese characters."
+   ],
+   "own_answer": "Chinese characters",
+   "ms": 147.5
+  },
+  "fresh5_sh|8": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4347. The Scottish Premiership was established in 1917.",
+    "3540. Real Madrid competes in the Scottish Premiership.",
+    "5915. The Scottish Premiership is the league in which Chelsea plays.",
+    "1945. Tottenham Hotspur was established in 1871.",
+    "1426. The Indian Premier League was established in 1888.",
+    "204. The home city of Real Madrid is Frankfurt.",
+    "2552. The head coach of Real Madrid is Brian May.",
+    "1315. Chelsea plays its home matches at the Willis Tower.",
+    "5223. The home city of Chelsea is Barcelona.",
+    "3873. The Pakistan Super League is the league in which Celtic plays."
+   ],
+   "own_answer": "1917",
+   "ms": 132.1
+  },
+  "fresh5_sh|9": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5726. Jawaharlal Nehru University is headed by its president, Masaru Ibuka.",
+    "3829. Jawaharlal Nehru serves as president of the University of Vienna.",
+    "1517. The founder of Jawaharlal Nehru University was I. M. Pei.",
+    "355. Jawaharlal Nehru was educated at Yale University.",
+    "4869. Jawaharlal Nehru University was established in 1427.",
+    "2596. The founder of the University of Vienna was Margaret Thatcher.",
+    "986. The country of citizenship of Masaru Ibuka is Australia.",
+    "1578. The employer of Masaru Ibuka is Nike.",
+    "1194. I. M. Pei founded Def Jam Recordings.",
+    "5768. The University of Delhi is headed by its president, Carl Sagan."
+   ],
+   "own_answer": "Masaru Ibuka",
+   "ms": 145.2
+  },
+  "fresh5_sh|10": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5384. The parent company of Warner Music Group is Heineken.",
+    "5169. The parent company of Louis Vuitton is Heineken.",
+    "437. The parent company of Apple is Procter & Gamble.",
+    "996. The parent company of American Airlines is Red Bull.",
+    "2364. The parent company of Shell is Philips.",
+    "2169. The founder of Louis Vuitton is Bob Dylan.",
+    "2989. Louis Vuitton owns Lufthansa as a subsidiary.",
+    "245. Warner Music Group operates in the banking industry.",
+    "3451. The headquarters of Warner Music Group are in Delhi.",
+    "5997. Heineken is a subsidiary of Island Records."
+   ],
+   "own_answer": "Warner Music Group",
+   "ms": 150.3
+  },
+  "fresh5_sh|11": {
+   "status": "CONSISTENT",
+   "memories": [
+    "479. The home ground of River Plate is the Chrysler Building.",
+    "1051. The home ground of Celtic is Yankee Stadium.",
+    "3792. The home ground of the Kolkata Knight Riders is the Gateway of India.",
+    "805. The home ground of Fenerbah\u00e7e is the Centre Pompidou.",
+    "5107. The home ground of LA Galaxy is Wembley Stadium.",
+    "1230. The architect of the Chrysler Building is Keanu Reeves.",
+    "4013. The owner of the Chrysler Building is LG Electronics.",
+    "3004. The head coach of Celtic is Bram Stoker.",
+    "1615. Celtic was established in 1972.",
+    "5361. The Campeonato Brasileiro S\u00e9rie A is the league in which River Plate plays."
+   ],
+   "own_answer": "Chrysler Building",
+   "ms": 162.6
+  },
+  "fresh5_sh|12": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5331. The novel Pride and Prejudice was published by Air India.",
+    "4256. The novel Pride and Prejudice was published by Meta.",
+    "5664. The novel Pride and Prejudice was first published in 1867.",
+    "2776. The novel Pride and Prejudice was written by Carl Philipp Emanuel Bach.",
+    "3679. The novel Pride and Prejudice was originally written in Swahili.",
+    "2109. Meta was founded by Greta Gerwig.",
+    "593. The headquarters of Meta are in Seattle.",
+    "3106. Air India is run by chief executive I. M. Pei.",
+    "509. The country of citizenship of Greta Gerwig is Belgium.",
+    "5400. The film Pride and Prejudice was released in 1989."
+   ],
+   "own_answer": "Air India",
+   "ms": 140.3
+  },
+  "fresh5_sh|13": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4968. Doha lies in Austria.",
+    "444. The city of Doha was established in 443.",
+    "869. Doha is the city where Indra Nooyi was born.",
+    "2058. Akio Morita lives in Doha.",
+    "1785. Panama City is the city where Peter Jackson was born.",
+    "562. The country of citizenship of Indra Nooyi is Denmark.",
+    "5338. Indra Nooyi works for Nissan.",
+    "985. The employer of Akio Morita is Shell.",
+    "5137. Akio Morita is a citizen of Egypt.",
+    "4572. Doha lies in Greece."
+   ],
+   "own_answer": "Austria",
+   "ms": 158.3
+  },
+  "fresh5_sh|14": {
+   "status": "ABSTAINED",
+   "memories": [
+    "3576. The novel My Name Is Red was published by Inditex.",
+    "359. The original language of the novel Norwegian Wood is Serbian.",
+    "3511. The original language of the novel Mrs Dalloway is Ukrainian.",
+    "3061. The original language of the novel Don Quixote is Finnish.",
+    "5816. The novel The God of Small Things is set in Hong Kong.",
+    "4841. The original language of the novel Anna Karenina is Tagalog.",
+    "32. The chief executive officer of Inditex is Rabindranath Tagore.",
+    "3454. The headquarters of Inditex are in Tunis.",
+    "1641. The writing system of Serbian is the Tamil script.",
+    "3721. Serbian is the mother tongue of J\u00fcrgen Klopp."
+   ],
+   "own_answer": null,
+   "ms": 1102.6
+  },
+  "fresh5_sh|15": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5393. The Australian dollar is the official currency of Lebanon.",
+    "2433. The Egyptian pound is the official currency of Kuwait.",
+    "2451. The Argentine peso is the official currency of Serbia.",
+    "878. The currency of Malaysia is the Icelandic kr\u00f3na.",
+    "159. The currency of Cuba is the Sri Lankan rupee.",
+    "619. The currency of Ghana is the Chinese yuan.",
+    "5589. The president of the Australian National University is Jamsetji Tata.",
+    "46. The founder of the Australian National University was Fyodor Dostoevsky.",
+    "1248. Kuwait City lies in Nepal.",
+    "1593. The capital of Kuwait is Lagos."
+   ],
+   "own_answer": null,
+   "ms": 184.4
+  },
+  "fresh5_sh|16": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5309. North Korea is led by head of state Katherine Johnson.",
+    "1555. The head of state of South Korea is George Orwell.",
+    "2745. The head of state of Kuwait is Michael Crichton.",
+    "2010. The head of state of Israel is Pedro Almod\u00f3var.",
+    "3589. The head of state of Jordan is Usain Bolt.",
+    "4171. The capital of South Korea is Oslo.",
+    "1610. South Korea is a country in Asia.",
+    "1647. The native language of George Orwell is Turkish.",
+    "5098. George Orwell works for Mitsubishi Motors.",
+    "1403. Saudi Arabia is led by head of state Ang Lee."
+   ],
+   "own_answer": "Katherine Johnson",
+   "ms": 142.2
+  },
+  "fresh5_sh|17": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1708. Portugal's capital is Lisbon.",
+    "3031. The capital of Cuba is New York City.",
+    "730. The capital of Spain is Abu Dhabi.",
+    "5159. Egypt's capital is Mexico City.",
+    "2148. Ho Chi Minh City is the home city of FC Porto.",
+    "2588. Lisbon lies on the Danube.",
+    "2827. The University of Lisbon is located in Washington, D.C..",
+    "159. The currency of Cuba is the Sri Lankan rupee.",
+    "1667. Cuba is led by head of state Ludwig Mies van der Rohe.",
+    "4412. Lima is the capital city of Romania."
+   ],
+   "own_answer": "Lisbon",
+   "ms": 145.9
+  },
+  "fresh5_sh|18": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1519. The length of the Rhine is 5,299 km.",
+    "514. The length of the Yenisei is 4,152 km.",
+    "3688. The length of the Seine is 5,111 km.",
+    "3687. The length of the Mississippi River is 2,713 km.",
+    "2648. The Rhine flows through Marseille.",
+    "4009. The source of the Yenisei is in Ethiopia.",
+    "3888. The source of the Seine is in Iran.",
+    "1880. Ethiopia's capital is New York City.",
+    "2447. Ethiopia is the country where New York City is located.",
+    "5739. The Rh\u00f4ne is 2,749 km long."
+   ],
+   "own_answer": "5,299 km",
+   "ms": 131.4
+  },
+  "fresh5_sh|19": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3841. The Godavari flows through San Francisco.",
+    "3836. The Hudson River flows through San Francisco.",
+    "1369. The Colosseum stands in San Francisco.",
+    "4986. Canada's capital is San Francisco.",
+    "3791. Los Angeles lies on the St. Lawrence River.",
+    "5116. San Francisco is home to the University of Toronto.",
+    "4791. Spain is where the Hudson River has its source.",
+    "3837. The mayor of Kolkata is Greta Gerwig.",
+    "3835. The novel The Remains of the Day was written by Zaha Hadid.",
+    "3838. Erasmus Darwin was born in Istanbul."
+   ],
+   "own_answer": "Hudson River",
+   "ms": 117.3
+  },
+  "fresh5_sh|20": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1444. 20th Century Studios owns Metro-Goldwyn-Mayer as a subsidiary.",
+    "5638. 20th Century Studios is run by chief executive Nikola Tesla.",
+    "3243. 20th Century Studios was founded in the year 1963.",
+    "477. The founder of 20th Century Studios is Roger Federer.",
+    "1216. Pablo Picasso works for 20th Century Studios.",
+    "512. Intel is a subsidiary of 20th Century Studios.",
+    "5089. Metro-Goldwyn-Mayer is run by chief executive Ang Lee.",
+    "5611. Nikola Tesla lives in Toronto.",
+    "107. Nikola Tesla is employed by Penguin Random House.",
+    "1345. Oslo is home to the headquarters of Barclays."
+   ],
+   "own_answer": null,
+   "ms": 179.1
+  },
+  "fresh5_sh|21": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4905. The iPad was designed by Fr\u00e9d\u00e9ric Chopin.",
+    "1605. The iPad first went on sale in 1999.",
+    "2503. The iPad first went on sale in 1984.",
+    "3214. Nestl\u00e9 makes the iPad.",
+    "116. Apple was founded in the year 1904.",
+    "2650. Fr\u00e9d\u00e9ric Chopin is the CEO of Volkswagen.",
+    "2316. Fr\u00e9d\u00e9ric Chopin was born in the year 1960.",
+    "5015. The iPod was released in 2004.",
+    "1606. The United Kingdom is the country where Ho Chi Minh City is located.",
+    "1604. Warren Buffett is employed by Kia."
+   ],
+   "own_answer": "1999",
+   "ms": 126.4
+  },
+  "fresh5_sh|22": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4550. Blur is signed to Bosch.",
+    "97. Blur is fronted by Taylor Swift.",
+    "3840. Blur got together in 2009.",
+    "1057. The record label of U2 is Chanel.",
+    "5413. The album Hotel California was recorded by Blur.",
+    "3625. The parent company of Bosch is Universal Music Group.",
+    "433. Bosch is run by chief executive Taylor Swift.",
+    "2287. Taylor Swift works for Panasonic.",
+    "3362. Taylor Swift is a citizen of Turkey.",
+    "4738. Tehran is the city where Blur was formed."
+   ],
+   "own_answer": "Bosch",
+   "ms": 120.2
+  },
+  "fresh5_sh|23": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3355. The film The Matrix was originally filmed in Bengali.",
+    "3181. Steve Martin directed the film The Matrix.",
+    "4402. The film The Matrix stars Jawaharlal Nehru in the lead role.",
+    "5232. The principal filming location of the film The Matrix is Addis Ababa.",
+    "547. The film Blade Runner premiered in 2000.",
+    "44. Steve Martin was born in the year 1930.",
+    "5032. Steve Martin works for Porsche.",
+    "5800. Bengali is the mother tongue of Denis Villeneuve.",
+    "4869. Jawaharlal Nehru University was established in 1427.",
+    "3182. HarperCollins operates in the aerospace industry."
+   ],
+   "own_answer": "3355",
+   "ms": 159.2
+  },
+  "fresh5_sh|24": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4114. The sport played in the Egyptian Premier League is badminton.",
+    "5657. The Egyptian Premier League is organised in Germany.",
+    "1193. H&M is the title sponsor of the Egyptian Premier League.",
+    "4865. The sport played in the Saudi Pro League is cricket.",
+    "930. AS Roma competes in the Indian Premier League.",
+    "538. The national sport of Germany is handball.",
+    "1048. The currency of Germany is the Nepalese rupee.",
+    "5123. The subunit of the Nepalese rupee is the piastre.",
+    "4855. The Primeira Liga is a league based in Canada.",
+    "1913. Ronaldinho is a citizen of Egypt."
+   ],
+   "own_answer": "badminton",
+   "ms": 117.8
+  },
+  "fresh5_sh|25": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3207. The birthplace of Kathryn Bigelow is Berlin.",
+    "552. Kathryn Bigelow lives in Buenos Aires.",
+    "2809. Kathryn Bigelow is a citizen of the Democratic Republic of the Congo.",
+    "79. Kathryn Bigelow speaks English as a native language.",
+    "3343. The employer of Kathryn Bigelow is Sony Music.",
+    "3537. Buenos Aires is a city in South Africa.",
+    "240. The University of Buenos Aires is the alma mater of Cate Blanchett.",
+    "5694. Berlin is a city in Germany.",
+    "90. Berlin is the capital city of Algeria.",
+    "5963. Kathryn Bigelow was educated at University College London."
+   ],
+   "own_answer": "Democratic Republic of the Congo",
+   "ms": 145.9
+  },
+  "fresh5_sh|26": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5005. Seoul National University was founded by George Orwell.",
+    "2782. Thomas Hardy serves as president of Seoul National University.",
+    "5217. Seoul National University is the alma mater of Marie Curie.",
+    "167. Roy O. Disney is a graduate of Seoul National University.",
+    "46. The founder of the Australian National University was Fyodor Dostoevsky.",
+    "5594. George Orwell was born in Kuala Lumpur.",
+    "1098. George Orwell is a citizen of Sri Lanka.",
+    "2601. Thomas Hardy is employed by Kia.",
+    "1573. The native language of Thomas Hardy is Tamil.",
+    "4568. Seoul was founded in the year 1697."
+   ],
+   "own_answer": "George Orwell",
+   "ms": 140.3
+  },
+  "fresh5_sh|27": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3677. The album The Velvet Underground & Nico was produced by Wolfgang Amadeus Mozart.",
+    "2717. The album The Velvet Underground & Nico is an album by Massive Attack.",
+    "2137. The album The Velvet Underground & Nico came out in 2004.",
+    "1394. The record label of the album The Velvet Underground & Nico is Paramount Pictures.",
+    "4308. The producer of the album Abbey Road is Liam Hemsworth.",
+    "3337. Wolfgang Amadeus Mozart's place of residence is Amsterdam.",
+    "3612. The birthplace of Wolfgang Amadeus Mozart is Lyon.",
+    "201. Massive Attack plays grunge music.",
+    "4254. Massive Attack originated in Zagreb.",
+    "1126. The Velvet Underground was formed in Rio de Janeiro."
+   ],
+   "own_answer": "Wolfgang Amadeus Mozart",
+   "ms": 148.2
+  },
+  "fresh5_sh|28": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4045. The official language of Malaysia is Persian.",
+    "4243. In India, the official language is Malay.",
+    "3112. In Bangladesh, the official language is Spanish.",
+    "2990. Dutch is the official language of the Netherlands.",
+    "3935. In Spain, the official language is Dutch.",
+    "581. The writing system of Persian is the Thai script.",
+    "2273. Persian is the mother tongue of Arundhati Roy.",
+    "3314. Spanish belongs to the Austronesian language family.",
+    "5305. Spanish is the mother tongue of Peter Jackson.",
+    "4142. The native language of Pel\u00e9 is Malay."
+   ],
+   "own_answer": "Persian",
+   "ms": 133.5
+  },
+  "fresh5_sh|29": {
+   "status": "ABSTAINED",
+   "memories": [
+    "197. Poland is located on the continent of Europe.",
+    "356. Tunisia is located on the continent of Europe.",
+    "2339. Canada is located on the continent of Europe.",
+    "2297. Chile is located on the continent of Africa.",
+    "4042. Morocco is located on the continent of Asia.",
+    "3230. Mexico is located on the continent of Africa.",
+    "5279. Hungary is located on the continent of Europe.",
+    "4068. Peru is located on the continent of Oceania.",
+    "1624. Ukraine is located on the continent of South America.",
+    "5762. Qatar is located on the continent of Europe."
+   ],
+   "own_answer": null,
+   "ms": 139.7
+  },
+  "fresh5_sh|30": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4479. 16,592,000 people live in Bengaluru.",
+    "4471. 19,516,000 people live in Bengaluru.",
+    "1338. The city of Bengaluru was established in 976.",
+    "2565. Bram Stoker serves as mayor of Bengaluru.",
+    "4437. The Philippines is the country where Bengaluru is located.",
+    "5333. The Mackenzie River flows through Bengaluru.",
+    "5853. Bengaluru is where Fyodor Dostoevsky lives.",
+    "4472. Werner Heisenberg works in the field of mathematics.",
+    "4470. Raja Ravi Varma lives in Hanoi.",
+    "4473. Camp Nou is located in the city of Guadalajara."
+   ],
+   "own_answer": "16,592,000",
+   "ms": 92.5
+  },
+  "fresh5_sh|31": {
+   "status": "CONSISTENT",
+   "memories": [
+    "81. AC Milan competes in the Argentine Primera Divisi\u00f3n.",
+    "50. AC Milan competes in the Big Bash League.",
+    "3127. Inter Milan competes in Serie A.",
+    "1282. Inter Milan is owned by Robbie Williams.",
+    "4693. The home city of AC Milan is Sydney.",
+    "1273. The title sponsor of the Big Bash League is BMW.",
+    "4310. The title sponsor of the Argentine Primera Divisi\u00f3n is Alibaba.",
+    "4110. BMW was founded in the year 1913.",
+    "3384. Paris Saint-Germain competes in Serie A.",
+    "51. Dhaka lies on the Niger River."
+   ],
+   "own_answer": "Argentine Primera Divisi\u00f3n",
+   "ms": 147.6
+  },
+  "fresh5_sh|32": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5081. Wipro is headquartered in Reykjav\u00edk.",
+    "2360. The parent company of Wipro is Mitsubishi Electric.",
+    "2600. The employer of Bono is Wipro.",
+    "2953. Wipro is run by chief executive Satya Nadella.",
+    "1330. Ratan Tata founded Wipro.",
+    "1333. The main river of Reykjav\u00edk is the Mekong.",
+    "3310. The mayor of Reykjav\u00edk is Winston Churchill.",
+    "1307. Mitsubishi Electric was established in 1863.",
+    "3455. Mitsubishi Electric owns Universal Music Group as a subsidiary.",
+    "2017. The publisher of the novel Jurassic Park is Wipro."
+   ],
+   "own_answer": "Reykjav\u00edk",
+   "ms": 129.9
+  },
+  "fresh5_sh|33": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4772. Nike makes the Toyota Corolla.",
+    "4552. British Airways makes the Toyota Corolla.",
+    "2664. The Toyota Corolla was designed by Orhan Pamuk.",
+    "366. The parent company of Capitol Records is Renault.",
+    "3700. The manufacturer of the Toyota Prius is Lockheed Martin.",
+    "4688. The parent company of British Airways is AMD.",
+    "2643. British Airways owns Nokia as a subsidiary.",
+    "2047. Orhan Pamuk works for Lockheed Martin.",
+    "974. The year of birth of Orhan Pamuk is 1959.",
+    "2892. Alibaba is a subsidiary of Toyota."
+   ],
+   "own_answer": "British Airways",
+   "ms": 127.0
+  },
+  "fresh5_sh|34": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1238. The Guggenheim Museum Bilbao stands in Boston.",
+    "1222. The Guggenheim Museum Bilbao stands in Warsaw.",
+    "13. The Guggenheim Museum Bilbao was completed in 1864.",
+    "2705. The owner of the Guggenheim Museum Bilbao is ByteDance.",
+    "2870. The architect of the Guggenheim Museum Bilbao is Oprah Winfrey.",
+    "1174. Warsaw is the city where Sachin Tendulkar was born.",
+    "5354. Warsaw is where Freddie Mercury lives.",
+    "5767. The home ground of the Boston Red Sox is the Petronas Twin Towers Annex.",
+    "2910. Boston is home to the headquarters of Faber and Faber.",
+    "2242. The Solomon R. Guggenheim Museum stands in New York City."
+   ],
+   "own_answer": "Boston",
+   "ms": 144.4
+  },
+  "fresh5_sh|35": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3671. Enrico Fermi works for Simon & Schuster.",
+    "3580. Enrico Fermi lives in Ankara.",
+    "348. The year of birth of Enrico Fermi is 1912.",
+    "241. Enrico Fermi works in the field of photography.",
+    "3875. The birthplace of Enrico Fermi is S\u00e3o Paulo.",
+    "1891. Simon & Schuster is headquartered in Osaka.",
+    "2374. Ankara is where Winston Churchill lives.",
+    "2760. The mayor of Ankara is Madonna.",
+    "1277. The city of Osaka was established in 1117.",
+    "5689. Enrico Fermi is a graduate of the University of Cambridge."
+   ],
+   "own_answer": "Simon & Schuster",
+   "ms": 129.8
+  },
+  "fresh5_sh|36": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4015. AC/DC was formed in the year 1971.",
+    "1099. AC/DC originated in Houston.",
+    "600. ABBA was formed in Cologne.",
+    "1820. Montevideo is the city where Green Day was formed.",
+    "3886. The musical genre of AC/DC is heavy metal.",
+    "3074. The city of Houston was established in 1024.",
+    "2441. Houston is the capital city of Uruguay.",
+    "4027. Cologne was founded in the year 1347.",
+    "3943. Cologne lies in France.",
+    "4716. The lead singer of AC/DC is Freddie Mercury."
+   ],
+   "own_answer": "1971",
+   "ms": 122.9
+  },
+  "fresh5_sh|37": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5315. The mayor of Dakar is Oprah Winfrey.",
+    "1035. Sachin Tendulkar serves as mayor of Zagreb.",
+    "1470. Sachin Tendulkar serves as mayor of Kyoto.",
+    "602. Marie Curie serves as mayor of Algiers.",
+    "701. Serena Williams serves as mayor of Kuala Lumpur.",
+    "564. Oprah Winfrey is employed by American Express.",
+    "1079. Oprah Winfrey was born in Kyiv.",
+    "434. The country of citizenship of Sachin Tendulkar is Belgium.",
+    "1961. Sachin Tendulkar is employed by Heineken.",
+    "518. Dakar is home to the headquarters of Honda."
+   ],
+   "own_answer": "Oprah Winfrey",
+   "ms": 137.0
+  },
+  "fresh5_sh|38": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5221. Roy O. Disney is a citizen of Ghana.",
+    "1076. The founder of Moscow State University was Roy O. Disney.",
+    "5186. Walt Disney was educated at Princeton University.",
+    "1341. Roy O. Disney works for Sony.",
+    "5213. Helsinki is where Roy O. Disney lives.",
+    "5821. Roy O. Disney works in the field of music.",
+    "1074. Ghana's capital is Reykjav\u00edk.",
+    "619. The currency of Ghana is the Chinese yuan.",
+    "2935. The president of Moscow State University is Katherine Johnson.",
+    "1798. Moscow State University is located in Sofia."
+   ],
+   "own_answer": null,
+   "ms": 189.2
+  },
+  "fresh5_sh|39": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1401. The owner of Anfield is SpaceX.",
+    "1365. Ford Motor Company owns Gucci as a subsidiary.",
+    "1257. Anfield is located in the city of Florence.",
+    "3419. Capitol Records owns Ford Motor Company as a subsidiary.",
+    "5819. Ford Motor Company owns Mitsubishi Electric as a subsidiary.",
+    "3495. The founder of SpaceX is Amitabh Bachchan.",
+    "842. SpaceX is a company in the logistics sector.",
+    "1733. Ford Motor Company is headquartered in Lyon.",
+    "2272. Ford Motor Company was founded by Steven Spielberg.",
+    "1323. The owner of Yankee Stadium is American Airlines."
+   ],
+   "own_answer": "SpaceX",
+   "ms": 147.5
+  },
+  "fresh5_sh|40": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4643. The album OK Computer is an album by AC/DC.",
+    "3960. The record label of the album OK Computer is Uber.",
+    "3287. The album OK Computer was produced by Est\u00e9e Lauder.",
+    "548. The album Rumours was recorded by Fleetwood Mac.",
+    "1477. The album Abbey Road was recorded by Radiohead.",
+    "4693. The home city of AC Milan is Sydney.",
+    "4933. The home ground of AC Milan is Camp Nou.",
+    "2317. Uber is a company in the recorded music sector.",
+    "2839. The founder of Uber is Lise Meitner.",
+    "5630. The record label of the album In Utero is Toshiba."
+   ],
+   "own_answer": "AC/DC",
+   "ms": 141.4
+  },
+  "fresh5_sh|41": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5811. The film Dune stars Audrey Hepburn in the lead role.",
+    "5488. The film Dune stars Ludwig van Beethoven in the lead role.",
+    "2423. The film Alien stars Richard Branson in the lead role.",
+    "1110. The film Pan's Labyrinth stars Miles Davis in the lead role.",
+    "5004. The film Am\u00e9lie stars Jensen Huang in the lead role.",
+    "2140. Ludwig van Beethoven's place of residence is Toronto.",
+    "905. The country of citizenship of Ludwig van Beethoven is Nepal.",
+    "1761. Audrey Hepburn is employed by BP.",
+    "3278. The country of citizenship of Audrey Hepburn is Ghana.",
+    "3757. Vincent van Gogh directed the film Dune."
+   ],
+   "own_answer": "Audrey Hepburn",
+   "ms": 152.9
+  },
+  "fresh5_sh|42": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4764. The Volga empties into the Mediterranean Sea.",
+    "1439. The Volga empties into the Persian Gulf.",
+    "1335. The Volga flows through Sofia.",
+    "4025. The Rhine flows into the Pacific Ocean.",
+    "5457. The Volga flows through Chicago.",
+    "160. Sofia lies in Bangladesh.",
+    "1709. The city of Sofia was established in 1822.",
+    "2362. Bangladesh is a country in Africa.",
+    "4116. Bangladesh's capital is Abu Dhabi.",
+    "1962. The main river of Bangkok is the Volga."
+   ],
+   "own_answer": "Mediterranean Sea",
+   "ms": 117.5
+  },
+  "fresh5_sh|43": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3352. The film Vertigo was filmed in Abuja.",
+    "5955. The production company of the film Vertigo is Universal Pictures.",
+    "2015. The principal filming location of the film The Remains of the Day is Antwerp.",
+    "5285. The film Raiders of the Lost Ark was originally filmed in Hungarian.",
+    "5406. The original language of the film Vertigo is Malay.",
+    "4345. Abuja is where Sachin Tendulkar lives.",
+    "5359. The headquarters of Universal Pictures are in Jakarta.",
+    "4595. The parent company of Universal Pictures is British Airways.",
+    "3047. The city of Antwerp was established in 1651.",
+    "3983. The principal filming location of the film Pan's Labyrinth is Washington, D.C.."
+   ],
+   "own_answer": "Abuja",
+   "ms": 157.2
+  },
+  "fresh5_sh|44": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4261. The Lamborghini Countach was designed by Tadao Ando.",
+    "453. The Lamborghini Countach is manufactured by Lenovo.",
+    "393. The Louvre Pyramid was designed by the architect James Clerk Maxwell.",
+    "2519. The Model T was designed by Akio Morita.",
+    "2917. The Segway was designed by Benazir Bhutto.",
+    "404. The year of birth of Tadao Ando is 1946.",
+    "7. Tadao Ando owns Atl\u00e9tico Madrid.",
+    "2603. The founder of Lenovo is Lionel Messi.",
+    "983. Lenovo was established in 1946.",
+    "4474. The designer of the Toyota Prius is Zaha Hadid."
+   ],
+   "own_answer": "Tadao Ando",
+   "ms": 142.8
+  },
+  "fresh5_sh|45": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5417. Madrid was founded in the year 488.",
+    "1663. Seville was founded in the year 1768.",
+    "5569. Mexico City is the city where Oasis was formed.",
+    "1802. Atl\u00e9tico Madrid was established in 2000.",
+    "1507. Porto was founded in the year 947.",
+    "1543. Mexico City was founded in the year 1797.",
+    "4571. Mexico City is a city in North Korea.",
+    "4866. Oasis was formed in the year 1963.",
+    "2576. Oasis is signed to Lockheed Martin.",
+    "3209. Madrid is a city in South Korea."
+   ],
+   "own_answer": "488",
+   "ms": 146.9
+  },
+  "fresh5_sh|46": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5354. Warsaw is where Freddie Mercury lives.",
+    "3005. Freddie Mercury was born in Zagreb.",
+    "5257. Freddie Mercury works for Honda.",
+    "2238. The country of citizenship of Freddie Mercury is the United States.",
+    "2852. The city of Zagreb was established in 844.",
+    "737. Zagreb is home to the headquarters of Penguin Random House.",
+    "1247. Penguin Random House was established in 1943.",
+    "2982. Penguin Random House makes the Mini.",
+    "4060. Algiers is where Michael Jackson lives.",
+    "2597. George Michael's place of residence is Baghdad."
+   ],
+   "own_answer": "Warsaw",
+   "ms": 131.6
+  },
+  "fresh5_sh|47": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4237. Sony Music was founded in the year 1878.",
+    "78. The founder of Sony Music is Ronaldo Naz\u00e1rio.",
+    "271. Sony was founded in the year 1972.",
+    "1879. Christopher Wren is employed by Sony Music.",
+    "2484. Kobe Bryant founded Universal Music Group.",
+    "3125. Ronaldo Naz\u00e1rio works for McDonald's.",
+    "2039. Ronaldo Naz\u00e1rio was educated at Sorbonne University.",
+    "2501. McDonald's is run by chief executive Martin Scorsese.",
+    "3658. The headquarters of McDonald's are in Dublin.",
+    "5676. Georgia O'Keeffe founded Sony."
+   ],
+   "own_answer": "1878",
+   "ms": 117.2
+  },
+  "fresh5_sh|48": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5939. Baseball is the national sport of the Netherlands.",
+    "5928. Kabaddi is the national sport of the Netherlands.",
+    "538. The national sport of Germany is handball.",
+    "4081. The national sport of Ireland is handball.",
+    "243. The national sport of Malaysia is ice hockey.",
+    "5267. Germany is a country in North America.",
+    "1048. The currency of Germany is the Nepalese rupee.",
+    "5123. The subunit of the Nepalese rupee is the piastre.",
+    "5560. Handball is the national sport of Poland.",
+    "3421. The national sport of Australia is handball."
+   ],
+   "own_answer": "Kabaddi",
+   "ms": 119.2
+  },
+  "fresh5_sh|49": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4697. Steven Spielberg lives in Vienna.",
+    "2950. Steven Spielberg was born in Busan.",
+    "2767. The year of birth of Steven Spielberg is 1954.",
+    "3089. Kuwait City is the city where Ridley Scott was born.",
+    "3143. New York City is the city where Hayao Miyazaki was born.",
+    "659. Vienna is the city where Guillermo del Toro was born.",
+    "2487. The University of Vienna is the alma mater of Mark Twain.",
+    "661. Busan is the city where Miles Davis was born.",
+    "2461. Busan is where Frank Herbert lives.",
+    "2797. Steven Spielberg is a citizen of Kenya."
+   ],
+   "own_answer": "Busan",
+   "ms": 195.9
+  },
+  "fresh5_sh|50": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2159. Cape Town is the home city of FC Porto.",
+    "2148. Ho Chi Minh City is the home city of FC Porto.",
+    "4858. The home city of FC Barcelona is Marseille.",
+    "1701. The home city of Benfica is Zurich.",
+    "5702. The home city of Sevilla FC is Stockholm.",
+    "2625. The main river of Ho Chi Minh City is the Seine.",
+    "5380. The population of Ho Chi Minh City is 18,120,000.",
+    "4052. The city of Cape Town was established in 1821.",
+    "3428. Cape Town lies in Ukraine.",
+    "2399. FC Porto plays its home matches at Fallingwater."
+   ],
+   "own_answer": "Ho Chi Minh City",
+   "ms": 157.4
+  },
+  "fresh5_sh|51": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3422. Louis Vuitton is run by chief executive Frank Lloyd Wright.",
+    "3099. The chief executive officer of Mercedes-Benz is Adele.",
+    "5536. The chief executive officer of Siemens is Pen\u00e9lope Cruz.",
+    "657. The chief executive officer of American Express is Nikola Tesla.",
+    "1863. The chief executive officer of LG Electronics is Muhammad Ali.",
+    "2262. The year of birth of Frank Lloyd Wright is 1936.",
+    "789. Frank Lloyd Wright founded Kia.",
+    "2471. Mercedes-Benz was founded by Charles Darwin.",
+    "5897. Mercedes-Benz owns General Mills as a subsidiary.",
+    "5169. The parent company of Louis Vuitton is Heineken."
+   ],
+   "own_answer": "Frank Lloyd Wright",
+   "ms": 142.1
+  },
+  "fresh5_sh|52": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4705. The Pakistan Super League is sponsored by Bloomsbury Publishing.",
+    "663. PSV Eindhoven plays in the Pakistan Super League.",
+    "4092. The sport played in the Pakistan Super League is table tennis.",
+    "5437. Universal Pictures is the title sponsor of the Indian Super League.",
+    "4951. The Indian Super League is a league based in Nigeria.",
+    "5884. The parent company of Bloomsbury Publishing is Volkswagen.",
+    "1097. The headquarters of Bloomsbury Publishing are in Cologne.",
+    "571. The home city of PSV Eindhoven is Panama City.",
+    "5604. The head coach of PSV Eindhoven is Ronaldinho.",
+    "401. Bosch is the title sponsor of the Saudi Pro League."
+   ],
+   "own_answer": "Bloomsbury Publishing",
+   "ms": 143.2
+  },
+  "fresh5_sh|53": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2352. The owner of Chelsea is Michelangelo.",
+    "207. Bayern Munich is managed by Grace Hopper.",
+    "268. Tottenham Hotspur is managed by Jensen Huang.",
+    "4881. Masayoshi Son coaches Chelsea.",
+    "2662. Bayern Munich competes in the Eredivisie.",
+    "1980. Grace Hopper is employed by Adidas.",
+    "450. Grace Hopper's place of residence is Seoul.",
+    "1945. Tottenham Hotspur was established in 1871.",
+    "5233. The S\u00fcper Lig is the league in which Chelsea plays.",
+    "5915. The Scottish Premiership is the league in which Chelsea plays."
+   ],
+   "own_answer": "Michelangelo",
+   "ms": 148.2
+  },
+  "fresh5_sh|54": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5998. The field of work of Sundar Pichai is music.",
+    "4154. Sundar Pichai lives in Montreal.",
+    "2562. The Massachusetts Institute of Technology is the alma mater of Sundar Pichai.",
+    "4414. Sundar Pichai is employed by Def Jam Recordings.",
+    "3111. The founder of Mastercard is Sundar Pichai.",
+    "1389. The mayor of Montreal is Sundar Pichai.",
+    "1911. Montreal lies in Malaysia.",
+    "4804. Malaysia's capital is Shanghai.",
+    "878. The currency of Malaysia is the Icelandic kr\u00f3na.",
+    "5399. Munich is the city where Sundar Pichai was born."
+   ],
+   "own_answer": "music",
+   "ms": 130.9
+  },
+  "fresh5_sh|55": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2280. The Colosseum was completed in 1918.",
+    "13. The Guggenheim Museum Bilbao was completed in 1864.",
+    "1369. The Colosseum stands in San Francisco.",
+    "5157. The Brandenburg Gate was completed in 1828.",
+    "48. The Flatiron Building was completed in 1607.",
+    "2705. The owner of the Guggenheim Museum Bilbao is ByteDance.",
+    "2870. The architect of the Guggenheim Museum Bilbao is Oprah Winfrey.",
+    "4990. San Francisco is home to the headquarters of Shell.",
+    "3482. ByteDance is headquartered in Lyon.",
+    "5786. Construction of the Empire State Building was finished in 1621."
+   ],
+   "own_answer": "1918",
+   "ms": 145.7
+  },
+  "fresh5_sh|56": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2358. The native language of Jamsetji Tata is Russian.",
+    "5009. Jamsetji Tata's place of residence is Johannesburg.",
+    "614. The native language of Satya Nadella is Bengali.",
+    "2546. The country of citizenship of Jamsetji Tata is Germany.",
+    "3893. Tim Cook speaks Bengali as a native language.",
+    "4179. Russian is the mother tongue of Pablo Picasso.",
+    "261. Johannesburg is a city in Colombia.",
+    "5185. The main river of Johannesburg is the Tigris.",
+    "1850. Satya Nadella works for Fiat.",
+    "2139. Jamsetji Tata was educated at Uppsala University."
+   ],
+   "own_answer": "Russian",
+   "ms": 138.6
+  },
+  "fresh5_sh|57": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5453. The EuroLeague is the league in which SSC Napoli plays.",
+    "2112. The title sponsor of the EuroLeague is Mitsubishi Motors.",
+    "2602. The sport played in the EuroLeague is tennis.",
+    "3091. The Eredivisie is organised in South Africa.",
+    "5845. La Liga is organised in Ghana.",
+    "4183. SSC Napoli is based in Madrid.",
+    "1746. SSC Napoli plays its home matches at the Maracan\u00e3 Stadium.",
+    "3470. Serie A is sponsored by Nike.",
+    "538. The national sport of Germany is handball.",
+    "2845. The National Football League is organised in Spain."
+   ],
+   "own_answer": null,
+   "ms": 179.3
+  },
+  "fresh5_sh|58": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5311. The year of birth of Carl Sagan is 1981.",
+    "3120. Zurich is the city where Carl Sagan was born.",
+    "4210. The country of citizenship of Carl Sagan is Switzerland.",
+    "3266. Carl Sagan lives in Havana.",
+    "5615. Carl Sagan was educated at the University of Melbourne.",
+    "3959. Switzerland is a country in North America.",
+    "1450. Switzerland is led by head of state Louisa May Alcott.",
+    "2395. Louisa May Alcott holds the citizenship of Canada.",
+    "831. Louisa May Alcott serves as mayor of San Francisco.",
+    "3262. The native language of Carl Sagan is Serbian."
+   ],
+   "own_answer": "1981",
+   "ms": 112.4
+  },
+  "fresh5_sh|59": {
+   "status": "CONSISTENT",
+   "memories": [
+    "138. Trinity College Dublin has its main campus in Dakar.",
+    "108. Trinity College Dublin has its main campus in Stockholm.",
+    "114. Trinity College Dublin has its main campus in Helsinki.",
+    "4582. The president of Trinity College Dublin is Werner Heisenberg.",
+    "5482. The founder of Trinity College Dublin was Lise Meitner.",
+    "3076. The city of Stockholm was established in 1045.",
+    "1069. Stockholm is where Marie Curie lives.",
+    "598. The University of Helsinki was founded by Leonardo da Vinci.",
+    "2348. The University of Helsinki is the alma mater of Venus Williams.",
+    "3611. Trinity College Dublin is the alma mater of Lee Byung-chul."
+   ],
+   "own_answer": "Dakar",
+   "ms": 144.6
+  },
+  "fresh5_mh|0": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5483. The Los Angeles Lakers competes in the Big Bash League.",
+    "2755. The home city of the Los Angeles Lakers is Venice.",
+    "296. The Los Angeles Lakers was established in 1964.",
+    "3305. The home city of the Los Angeles Dodgers is Shenzhen.",
+    "1483. The home ground of the Los Angeles Dodgers is the Seagram Building.",
+    "5698. The city of Venice was established in 412.",
+    "3819. The main river of Venice is the Elbe.",
+    "1273. The title sponsor of the Big Bash League is BMW.",
+    "1967. The length of the Elbe is 4,050 km.",
+    "3855. The Big Bash League is organised in Spain."
+   ],
+   "own_answer": "Venice",
+   "ms": 129.9
+  },
+  "fresh5_mh|1": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5895. The president of the Australian National University is Sofia Coppola.",
+    "3435. The University of Salamanca was founded by Frida Kahlo.",
+    "3731. The Australian National University is the alma mater of Frida Kahlo.",
+    "1727. Kampala is the city where Frida Kahlo was born.",
+    "4075. The year of birth of Frida Kahlo is 1943.",
+    "899. Heidelberg University is located in Tokyo.",
+    "3193. Heidelberg University was founded in the year 1133.",
+    "2113. The University of Tokyo was founded by Venus Williams.",
+    "5372. Frida Kahlo is a citizen of Ireland.",
+    "1897. Reykjav\u00edk is where Frida Kahlo lives."
+   ],
+   "own_answer": "Sofia Coppola",
+   "ms": 189.2
+  },
+  "fresh5_mh|2": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4350. The birthplace of Mark Twain is Kyoto.",
+    "2386. Mark Twain lives in Tbilisi.",
+    "1553. The country of citizenship of Mark Twain is Bulgaria.",
+    "424. The lead singer of The Clash is Mark Twain.",
+    "871. The Who originated in Atlanta.",
+    "1381. Ghana is led by head of state Mark Twain.",
+    "496. The founder of Kyoto University was Lise Meitner.",
+    "2274. Kyoto is where David Bowie lives.",
+    "758. Tbilisi lies on the Paran\u00e1 River.",
+    "5995. Tbilisi lies in Denmark."
+   ],
+   "own_answer": null,
+   "ms": 171.0
+  },
+  "fresh5_mh|3": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1343. The production company of the film The Shining is General Dynamics.",
+    "2015. The principal filming location of the film The Remains of the Day is Antwerp.",
+    "3033. The film Dune was produced by the studio Amazon.",
+    "2883. The film Schindler's List was produced by the studio The Walt Disney Company.",
+    "4056. The production company of the film Frankenstein is IBM.",
+    "744. The headquarters of General Dynamics are in Beirut.",
+    "4391. The chief executive officer of General Dynamics is Elton John.",
+    "2376. Antwerp is where Andy Warhol lives.",
+    "1324. The mayor of Antwerp is Brian May.",
+    "3381. The director of the film The Shining is I. M. Pei."
+   ],
+   "own_answer": "General Dynamics",
+   "ms": 151.1
+  },
+  "fresh5_mh|4": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4697. Steven Spielberg lives in Vienna.",
+    "2797. Steven Spielberg is a citizen of Kenya.",
+    "2950. Steven Spielberg was born in Busan.",
+    "2425. Cantonese is the mother tongue of Steven Spielberg.",
+    "2767. The year of birth of Steven Spielberg is 1954.",
+    "659. Vienna is the city where Guillermo del Toro was born.",
+    "2487. The University of Vienna is the alma mater of Mark Twain.",
+    "336. Kenya is located on the continent of North America.",
+    "2205. Kenya is the country where Nagoya is located.",
+    "5447. The employer of Steven Spielberg is IKEA."
+   ],
+   "own_answer": "Kenya",
+   "ms": 141.7
+  },
+  "fresh5_mh|5": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1498. The founder of \u00c9cole Polytechnique was Chinua Achebe.",
+    "5395. The National Autonomous University of Mexico was founded by Keanu Reeves.",
+    "5806. \u00c9cole Polytechnique is the alma mater of LeBron James.",
+    "1875. The California Institute of Technology was founded by Tom Hardy.",
+    "2083. LeBron James founded Bayer.",
+    "2978. The birthplace of LeBron James is Kampala.",
+    "820. Chinua Achebe was born in Oslo.",
+    "309. The president of the National Autonomous University of Mexico is Fyodor Dostoevsky.",
+    "152. Homi J. Bhabha serves as president of \u00c9cole Polytechnique.",
+    "5814. Buenos Aires is home to \u00c9cole Polytechnique."
+   ],
+   "own_answer": "Keanu Reeves",
+   "ms": 162.9
+  },
+  "fresh5_mh|6": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5782. IBM is run by chief executive Renzo Piano.",
+    "1378. The chief executive officer of Island Records is Renzo Piano.",
+    "3295. Renzo Piano's place of residence is Melbourne.",
+    "4569. Nintendo is run by chief executive Renzo Piano.",
+    "4351. KU Leuven is the alma mater of Angela Merkel.",
+    "2306. The University of Melbourne is headed by its president, Usain Bolt.",
+    "776. Island Records was founded in the year 1865.",
+    "4985. The birthplace of Usain Bolt is Krak\u00f3w.",
+    "5367. The University of Tokyo is the alma mater of Usain Bolt.",
+    "5024. Manchester is the city where Renzo Piano was born."
+   ],
+   "own_answer": "Island Records",
+   "ms": 140.4
+  },
+  "fresh5_mh|7": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5185. The main river of Johannesburg is the Tigris.",
+    "2808. Kenya is where the Murray River has its source.",
+    "21. The Mississippi River flows through Munich.",
+    "3000. The Congo River flows through Cape Town.",
+    "2669. South Africa is where the Danube has its source.",
+    "3687. The length of the Mississippi River is 2,713 km.",
+    "1859. The mayor of Munich is Mary Shelley.",
+    "3169. Munich lies in Nigeria.",
+    "4625. The country of citizenship of Mary Shelley is Romania.",
+    "261. Johannesburg is a city in Colombia."
+   ],
+   "own_answer": "Tigris",
+   "ms": 133.5
+  },
+  "fresh5_mh|8": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2845. The National Football League is organised in Spain.",
+    "3873. The Pakistan Super League is the league in which Celtic plays.",
+    "1051. The home ground of Celtic is Yankee Stadium.",
+    "4081. The national sport of Ireland is handball.",
+    "4235. The National Hockey League is the league in which Liverpool F.C. plays.",
+    "1323. The owner of Yankee Stadium is American Airlines.",
+    "2867. Yankee Stadium is located in the city of Moscow.",
+    "2962. Spain is a country in Europe.",
+    "730. The capital of Spain is Abu Dhabi.",
+    "3540. Real Madrid competes in the Scottish Premiership."
+   ],
+   "own_answer": "Pakistan Super League",
+   "ms": 149.7
+  },
+  "fresh5_mh|9": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1521. The lead singer of Led Zeppelin is Steven Spielberg.",
+    "2097. The lead singer of The Smiths is Ronaldo Naz\u00e1rio.",
+    "2683. The lead singer of Radiohead is Carl Sagan.",
+    "763. The lead singer of Blackpink is Suzanne Collins.",
+    "694. The lead singer of Pink Floyd is Jane Goodall.",
+    "4546. The lead singer of Queen is Pep Guardiola.",
+    "5511. The record label of Led Zeppelin is Meta.",
+    "5576. Led Zeppelin originated in Colombo.",
+    "4697. Steven Spielberg lives in Vienna.",
+    "1703. Steven Spielberg is a graduate of the University of Zurich."
+   ],
+   "own_answer": null,
+   "ms": 192.5
+  },
+  "fresh5_mh|10": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4109. The South African rand was first issued in the year 1761.",
+    "5262. The Japanese yen was first issued in the year 1708.",
+    "4065. C. V. Raman's place of residence is Taipei.",
+    "299. The Mexican peso was first issued in the year 1811.",
+    "5035. The United States dollar is the official currency of the Democratic Republic of the Congo.",
+    "284. The Israeli new shekel was first issued in the year 1749.",
+    "3064. Japanese is the mother tongue of Ronaldo Naz\u00e1rio.",
+    "5860. Japanese is written in the Tamil script.",
+    "63. Taipei is the capital city of Greece.",
+    "679. The city of Taipei was established in 852."
+   ],
+   "own_answer": null,
+   "ms": 195.7
+  },
+  "fresh5_mh|11": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1989. The main river of Abu Dhabi is the Nile.",
+    "1273. The title sponsor of the Big Bash League is BMW.",
+    "3855. The Big Bash League is organised in Spain.",
+    "25. The Big Bash League was founded in the year 2015.",
+    "5483. The Los Angeles Lakers competes in the Big Bash League.",
+    "4110. BMW was founded in the year 1913.",
+    "730. The capital of Spain is Abu Dhabi.",
+    "3375. Spain is led by head of state Mark Zuckerberg.",
+    "50. AC Milan competes in the Big Bash League.",
+    "3860. The K League 1 is a league based in Iraq."
+   ],
+   "own_answer": "Abu Dhabi",
+   "ms": 176.6
+  },
+  "fresh5_mh|12": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4310. The title sponsor of the Argentine Primera Divisi\u00f3n is Alibaba.",
+    "3136. The title sponsor of La Liga is Meta.",
+    "4999. The title sponsor of Ligue 1 is Mercedes-Benz.",
+    "1256. The title sponsor of the National Hockey League is Adidas.",
+    "3119. The title sponsor of the Eredivisie is Alibaba.",
+    "4789. The title sponsor of Major League Soccer is Chanel.",
+    "2892. Alibaba is a subsidiary of Toyota.",
+    "4466. The founder of Alibaba is Ludwig van Beethoven.",
+    "4943. La Liga is organised in Tanzania.",
+    "1998. La Liga was established in 1883."
+   ],
+   "own_answer": null,
+   "ms": 193.7
+  },
+  "fresh5_mh|13": {
+   "status": "CONSISTENT",
+   "memories": [
+    "992. The main river of Lima is the Colorado River.",
+    "1528. Johann Sebastian Bach serves as mayor of Lima.",
+    "1368. The Jordan River flows through Amsterdam.",
+    "1081. The Mississippi River flows through Porto.",
+    "43. The Niger River flows through Jakarta.",
+    "129. The birthplace of Johann Sebastian Bach is Vienna.",
+    "3704. The source of the Jordan River is in Japan.",
+    "4426. Amsterdam is the city where Theodore Roosevelt was born.",
+    "2201. The president of the University of Amsterdam is Lionel Messi.",
+    "4598. The birthplace of Kazuo Ishiguro is Lima."
+   ],
+   "own_answer": "Colorado River",
+   "ms": 140.1
+  },
+  "fresh5_mh|14": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2538. The Amazon River flows through Kyoto.",
+    "1373. The Murray River flows through Nagoya.",
+    "3836. The Hudson River flows through San Francisco.",
+    "43. The Niger River flows through Jakarta.",
+    "5704. The Mackenzie River flows through Pune.",
+    "4497. Nagoya is the capital city of Iraq.",
+    "5385. Nagoya is the city where J\u00fcrgen Klopp was born.",
+    "4990. San Francisco is home to the headquarters of Shell.",
+    "2795. Iraq uses the Icelandic kr\u00f3na as its currency.",
+    "2522. Florence is home to the headquarters of IKEA."
+   ],
+   "own_answer": "Amazon River",
+   "ms": 144.7
+  },
+  "fresh5_mh|15": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1825. The Centre Pompidou stands in Lahore.",
+    "805. The home ground of Fenerbah\u00e7e is the Centre Pompidou.",
+    "1790. The Centre Pompidou stands in Accra.",
+    "5866. The owner of the Centre Pompidou is Air India.",
+    "918. The architect of the Centre Pompidou is David Lynch.",
+    "1457. The home city of Fenerbah\u00e7e is Sofia.",
+    "3867. The owner of Fenerbah\u00e7e is Thom Yorke.",
+    "2620. Accra lies in Senegal.",
+    "3107. Accra lies in the Democratic Republic of the Congo.",
+    "1090. Rio de Janeiro is a city in the Czech Republic."
+   ],
+   "own_answer": "805",
+   "ms": 152.3
+  },
+  "fresh5_mh|16": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5906. The mayor of Seoul is Oprah Winfrey.",
+    "3101. Perth is where Oprah Winfrey lives.",
+    "3497. Oprah Winfrey was born in the year 1916.",
+    "5302. The native language of Oprah Winfrey is Finnish.",
+    "3143. New York City is the city where Hayao Miyazaki was born.",
+    "4735. Seoul lies in Cuba.",
+    "1567. Seoul National University is the alma mater of Est\u00e9e Lauder.",
+    "4994. Seoul National University was founded by Carl Sagan.",
+    "3047. The city of Antwerp was established in 1651.",
+    "5410. Oprah Winfrey holds the citizenship of Chile."
+   ],
+   "own_answer": "Seoul",
+   "ms": 143.9
+  },
+  "fresh5_mh|17": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1299. The home ground of Bayern Munich is the Allianz Arena.",
+    "3770. Perth is the home city of Bayern Munich.",
+    "4916. The home ground of Atl\u00e9tico Madrid is Big Ben.",
+    "2148. Ho Chi Minh City is the home city of FC Porto.",
+    "805. The home ground of Fenerbah\u00e7e is the Centre Pompidou.",
+    "204. The home city of Real Madrid is Frankfurt.",
+    "1579. The owner of the Allianz Arena is IKEA.",
+    "1802. Atl\u00e9tico Madrid was established in 2000.",
+    "325. The owner of Big Ben is Tata Steel.",
+    "5444. The architect of Big Ben is Charles Darwin."
+   ],
+   "own_answer": null,
+   "ms": 177.5
+  },
+  "fresh5_mh|18": {
+   "status": "CONSISTENT",
+   "memories": [
+    "809. Peter Benchley holds the citizenship of Sweden.",
+    "239. Michael Crichton holds the citizenship of Iceland.",
+    "1266. Akio Morita is the CEO of IKEA.",
+    "1384. Greta Gerwig is the CEO of IKEA.",
+    "1398. Margaret Mitchell is the CEO of IKEA.",
+    "2058. Akio Morita lives in Doha.",
+    "985. The employer of Akio Morita is Shell.",
+    "509. The country of citizenship of Greta Gerwig is Belgium.",
+    "4992. Greta Gerwig lives in Seattle.",
+    "5523. IKEA is a subsidiary of Bayer."
+   ],
+   "own_answer": "Iceland",
+   "ms": 167.0
+  },
+  "fresh5_mh|19": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1082. Olympique Lyonnais plays in the National Basketball Association.",
+    "3205. The national sport of Switzerland is football.",
+    "4157. The national sport of Italy is football.",
+    "1182. The national sport of Algeria is baseball.",
+    "5790. Olympique Lyonnais is based in Tokyo.",
+    "329. The title sponsor of the National Basketball Association is Toyota.",
+    "3959. Switzerland is a country in North America.",
+    "2916. The official language of Switzerland is Urdu.",
+    "1885. The head of state of Italy is Lance Armstrong.",
+    "4141. Cristiano Ronaldo is a citizen of the Netherlands."
+   ],
+   "own_answer": "football",
+   "ms": 138.7
+  },
+  "fresh5_mh|20": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4549. Ella Fitzgerald owns the Golden State Warriors.",
+    "2237. The parent company of The Walt Disney Company is Spotify.",
+    "860. The parent company of Atlantic Records is Metro-Goldwyn-Mayer.",
+    "3627. Ella Fitzgerald is the CEO of Paramount Pictures.",
+    "648. The parent company of Spotify is Amazon.",
+    "2604. Ella Fitzgerald's place of residence is Riyadh.",
+    "337. The home ground of the Golden State Warriors is the Louvre Pyramid.",
+    "2513. The Walt Disney Company is headquartered in Lyon.",
+    "4294. The Walt Disney Company was established in 1955.",
+    "2244. The founder of Spotify is Woody Allen."
+   ],
+   "own_answer": null,
+   "ms": 180.7
+  },
+  "fresh5_mh|21": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2376. Antwerp is where Andy Warhol lives.",
+    "1717. Andy Warhol speaks Croatian as a native language.",
+    "1300. Andy Warhol is employed by Delta Air Lines.",
+    "2661. Andy Warhol coaches the Chennai Super Kings.",
+    "4381. The chief executive officer of Oracle is Andy Warhol.",
+    "2729. Croatian is the mother tongue of Renzo Piano.",
+    "2693. The writing system of Croatian is the Cyrillic script.",
+    "1776. The headquarters of Delta Air Lines are in Bucharest.",
+    "1568. Delta Air Lines is a subsidiary of Airbnb.",
+    "4307. Andy Warhol was the architect of the Petronas Twin Towers Annex."
+   ],
+   "own_answer": "Croatian",
+   "ms": 128.9
+  },
+  "fresh5_mh|22": {
+   "status": "ABSTAINED",
+   "memories": [
+    "473. Nokia was founded in the year 1860.",
+    "3240. The designer of the Nokia 3310 is Bill Gates.",
+    "1900. Steve Wozniak is employed by Nokia.",
+    "2333. Amitabh Bachchan founded Nokia.",
+    "3019. Usain Bolt is the CEO of Nokia.",
+    "3626. The headquarters of Nokia are in Ho Chi Minh City.",
+    "5792. Bill Gates founded Parlophone.",
+    "3981. The birthplace of Bill Gates is Nairobi.",
+    "455. Steve Wozniak was educated at the University of Zurich.",
+    "3020. The native language of Steve Wozniak is Thai."
+   ],
+   "own_answer": null,
+   "ms": 172.2
+  },
+  "fresh5_mh|23": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5489. The main river of Panama City is the Murray River.",
+    "3191. The main river of Kuwait City is the Indus.",
+    "2267. The main river of Santiago is the Hudson River.",
+    "2625. The main river of Ho Chi Minh City is the Seine.",
+    "2522. Florence is home to the headquarters of IKEA.",
+    "1066. Panama City is governed by mayor Akio Morita.",
+    "1785. Panama City is the city where Peter Jackson was born.",
+    "3089. Kuwait City is the city where Ridley Scott was born.",
+    "363. Kuwait City was founded in the year 1225.",
+    "3080. London is home to the headquarters of IKEA."
+   ],
+   "own_answer": "Indus",
+   "ms": 136.2
+  },
+  "fresh5_mh|24": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1457. The home city of Fenerbah\u00e7e is Sofia.",
+    "805. The home ground of Fenerbah\u00e7e is the Centre Pompidou.",
+    "4952. The home ground of Galatasaray is Wankhede Stadium.",
+    "2777. The home ground of Paris Saint-Germain is the Taj Mahal.",
+    "2815. The home ground of Ajax is Old Trafford.",
+    "918. The architect of the Centre Pompidou is David Lynch.",
+    "5866. The owner of the Centre Pompidou is Air India.",
+    "1709. The city of Sofia was established in 1822.",
+    "781. The country of citizenship of Sofia Coppola is Pakistan.",
+    "2215. Fenerbah\u00e7e competes in the K League 1."
+   ],
+   "own_answer": "Sofia",
+   "ms": 150.1
+  },
+  "fresh5_mh|25": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4183. SSC Napoli is based in Madrid.",
+    "1746. SSC Napoli plays its home matches at the Maracan\u00e3 Stadium.",
+    "1683. SSC Napoli was founded in the year 1993.",
+    "4952. The home ground of Galatasaray is Wankhede Stadium.",
+    "1299. The home ground of Bayern Munich is the Allianz Arena.",
+    "298. The owner of the Maracan\u00e3 Stadium is Nike.",
+    "1077. Madrid is the home city of Ajax.",
+    "3209. Madrid is a city in South Korea.",
+    "4538. Nike is headquartered in Milan.",
+    "5453. The EuroLeague is the league in which SSC Napoli plays."
+   ],
+   "own_answer": "Maracan\u00e3 Stadium",
+   "ms": 130.3
+  },
+  "fresh5_mh|26": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4516. Inter Miami plays its home matches at the Heydar Aliyev Center.",
+    "4667. Inter Milan plays its home matches at the Willis Tower.",
+    "2889. The home city of Inter Milan is Ankara.",
+    "2387. Beijing is the home city of Inter Miami.",
+    "1027. Sevilla FC plays its home matches at One World Trade Center.",
+    "4862. The architect of the Heydar Aliyev Center is Jack Nicholson.",
+    "1282. Inter Milan is owned by Robbie Williams.",
+    "3387. The architect of the Willis Tower is Kurt Cobain.",
+    "4929. The owner of the Willis Tower is Tata Motors.",
+    "4331. The Premier League is the league in which Inter Miami plays."
+   ],
+   "own_answer": "Heydar Aliyev Center",
+   "ms": 150.5
+  },
+  "fresh5_mh|27": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2516. The record label of the album Kind of Blue is Mastercard.",
+    "621. The album Kind of Blue was recorded by The Beach Boys.",
+    "2593. The producer of the album Kind of Blue is Simone Biles.",
+    "5630. The record label of the album In Utero is Toshiba.",
+    "3979. The record label of the album Born to Run is Boeing.",
+    "3111. The founder of Mastercard is Sundar Pichai.",
+    "4837. Mastercard was founded in the year 1990.",
+    "4332. The record label of The Beach Boys is General Dynamics.",
+    "2756. The Beach Boys got together in 2013.",
+    "4277. The record label of the album Hybrid Theory is General Mills."
+   ],
+   "own_answer": "Mastercard",
+   "ms": 155.8
+  },
+  "fresh5_mh|28": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1842. The University of Amsterdam was founded by Satyajit Ray.",
+    "2201. The president of the University of Amsterdam is Lionel Messi.",
+    "2812. Masayoshi Son was educated at the University of Amsterdam.",
+    "4860. The University of Amsterdam has its main campus in Beirut.",
+    "3337. Wolfgang Amadeus Mozart's place of residence is Amsterdam.",
+    "437. The parent company of Apple is Procter & Gamble.",
+    "181. Satyajit Ray works for Pixar.",
+    "4159. Satyajit Ray serves as president of the University of Oxford.",
+    "3839. Lionel Messi's place of residence is Jerusalem.",
+    "4946. The University of Delhi is the alma mater of Lionel Messi."
+   ],
+   "own_answer": null,
+   "ms": 193.2
+  },
+  "fresh5_mh|29": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5000. Johann Sebastian Bach was born in the year 1937.",
+    "129. The birthplace of Johann Sebastian Bach is Vienna.",
+    "144. The country of citizenship of Johann Sebastian Bach is the Netherlands.",
+    "1295. The native language of Johann Sebastian Bach is Tagalog.",
+    "4193. Carl Philipp Emanuel Bach was born in Rome.",
+    "4028. Vienna was founded in the year 1849.",
+    "4820. The University of Vienna was established in 1825.",
+    "3711. The currency of the Netherlands is the Pakistani rupee.",
+    "2596. The founder of the University of Vienna was Margaret Thatcher.",
+    "5422. The year of birth of Carl Philipp Emanuel Bach is 1903."
+   ],
+   "own_answer": "1937",
+   "ms": 138.2
+  },
+  "fresh5_mh|30": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5655. Islamabad is the home city of the Golden State Warriors.",
+    "337. The home ground of the Golden State Warriors is the Louvre Pyramid.",
+    "2786. The Golden State Warriors competes in Ligue 1.",
+    "447. The Golden State Warriors was established in 1969.",
+    "3342. Manchester City plays its home matches at Wembley Stadium.",
+    "4999. The title sponsor of Ligue 1 is Mercedes-Benz.",
+    "1639. The headquarters of Lufthansa are in Cape Town.",
+    "1603. The founder of Lufthansa is Sim\u00f3n Bol\u00edvar.",
+    "5897. Mercedes-Benz owns General Mills as a subsidiary.",
+    "2086. The Golden State Warriors is managed by I. M. Pei."
+   ],
+   "own_answer": "Islamabad",
+   "ms": 134.0
+  },
+  "fresh5_mh|31": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5527. German is the mother tongue of Jawaharlal Nehru.",
+    "5999. Leiden University is headed by its president, Robbie Williams.",
+    "4326. Korean is the mother tongue of Ludwig van Beethoven.",
+    "2089. French is the mother tongue of Richard Feynman.",
+    "3825. Dutch is the mother tongue of Kurt Cobain.",
+    "5343. Robbie Williams speaks Swedish as a native language.",
+    "1562. The employer of Robbie Williams is Starbucks.",
+    "4168. Jawaharlal Nehru University is headed by its president, Jos\u00e9 Mourinho.",
+    "2871. Jawaharlal Nehru's place of residence is Bras\u00edlia.",
+    "4980. The founder of Leiden University was Satyajit Ray."
+   ],
+   "own_answer": "German",
+   "ms": 145.1
+  },
+  "fresh5_mh|32": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1786. The official language of Uruguay is Ukrainian.",
+    "1656. The official language of Colombia is Indonesian.",
+    "1374. The official language of Tunisia is Danish.",
+    "544. The official language of South Africa is Swahili.",
+    "3044. The official language of Kuwait is Yoruba.",
+    "248. Colombia is a country in North America.",
+    "470. Colombia is the country where Hamburg is located.",
+    "4508. Indonesian belongs to the Afroasiatic language family.",
+    "2032. Indonesian is the official language of the United States.",
+    "3935. In Spain, the official language is Dutch."
+   ],
+   "own_answer": "Indonesian",
+   "ms": 136.7
+  },
+  "fresh5_mh|33": {
+   "status": "CONSISTENT",
+   "memories": [
+    "663. PSV Eindhoven plays in the Pakistan Super League.",
+    "571. The home city of PSV Eindhoven is Panama City.",
+    "5604. The head coach of PSV Eindhoven is Ronaldinho.",
+    "2230. PSV Eindhoven plays its home matches at the Chrysler Building.",
+    "2845. The National Football League is organised in Spain.",
+    "1066. Panama City is governed by mayor Akio Morita.",
+    "1785. Panama City is the city where Peter Jackson was born.",
+    "4775. Ronaldinho lives in Munich.",
+    "1913. Ronaldinho is a citizen of Egypt.",
+    "2662. Bayern Munich competes in the Eredivisie."
+   ],
+   "own_answer": "Pakistan",
+   "ms": 142.0
+  },
+  "fresh5_mh|34": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4697. Steven Spielberg lives in Vienna.",
+    "1785. Panama City is the city where Peter Jackson was born.",
+    "3143. New York City is the city where Hayao Miyazaki was born.",
+    "303. The head of state of Iceland is Morgan Freeman.",
+    "1606. The United Kingdom is the country where Ho Chi Minh City is located.",
+    "659. Vienna is the city where Guillermo del Toro was born.",
+    "2487. The University of Vienna is the alma mater of Mark Twain.",
+    "1066. Panama City is governed by mayor Akio Morita.",
+    "5489. The main river of Panama City is the Murray River.",
+    "2797. Steven Spielberg is a citizen of Kenya."
+   ],
+   "own_answer": "Vienna",
+   "ms": 167.6
+  },
+  "fresh5_mh|35": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5895. The president of the Australian National University is Sofia Coppola.",
+    "3170. Porto is home to the Australian National University.",
+    "3165. Antwerp is home to the Australian National University.",
+    "5395. The National Autonomous University of Mexico was founded by Keanu Reeves.",
+    "46. The founder of the Australian National University was Fyodor Dostoevsky.",
+    "4974. The Australian National University is the alma mater of Ludwig Mies van der Rohe.",
+    "781. The country of citizenship of Sofia Coppola is Pakistan.",
+    "3350. Sofia Coppola was educated at the University of Zurich.",
+    "5823. The head of state of Pakistan is Ars\u00e8ne Wenger.",
+    "2340. The official language of Pakistan is Greek."
+   ],
+   "own_answer": null,
+   "ms": 165.7
+  },
+  "fresh5_mh|36": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1066. Panama City is governed by mayor Akio Morita.",
+    "1727. Kampala is the city where Frida Kahlo was born.",
+    "3339. The mayor of Kuwait City is Carlo Ancelotti.",
+    "3481. Frida Kahlo works for Airbnb.",
+    "3623. Angela Merkel's place of residence is Kuwait City.",
+    "1785. Panama City is the city where Peter Jackson was born.",
+    "5489. The main river of Panama City is the Murray River.",
+    "2058. Akio Morita lives in Doha.",
+    "5801. Akio Morita serves as mayor of Osaka.",
+    "2035. Colombo is where Frida Kahlo lives."
+   ],
+   "own_answer": "Akio Morita",
+   "ms": 141.2
+  },
+  "fresh5_mh|37": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1329. Georgia is where the Rh\u00f4ne has its source.",
+    "220. Belgium is where the Elbe has its source.",
+    "2669. South Africa is where the Danube has its source.",
+    "71. France is where the Ganges has its source.",
+    "1045. Morocco is where the Mekong has its source.",
+    "1313. Qatar is where the Colorado River has its source.",
+    "1967. The length of the Elbe is 4,050 km.",
+    "544. The official language of South Africa is Swahili.",
+    "2574. South Africa's capital is Bras\u00edlia.",
+    "5857. Swahili is the official language of Venezuela."
+   ],
+   "own_answer": null,
+   "ms": 177.9
+  },
+  "fresh5_mh|38": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4549. Ella Fitzgerald owns the Golden State Warriors.",
+    "447. The Golden State Warriors was established in 1969.",
+    "2086. The Golden State Warriors is managed by I. M. Pei.",
+    "2786. The Golden State Warriors competes in Ligue 1.",
+    "337. The home ground of the Golden State Warriors is the Louvre Pyramid.",
+    "2604. Ella Fitzgerald's place of residence is Riyadh.",
+    "1468. Ella Fitzgerald is employed by Peugeot.",
+    "4795. I. M. Pei works for Sony.",
+    "3057. I. M. Pei lives in Quito.",
+    "5655. Islamabad is the home city of the Golden State Warriors."
+   ],
+   "own_answer": "4549",
+   "ms": 141.1
+  },
+  "fresh5_mh|39": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4506. Red Hot Chili Peppers originated in Bogot\u00e1.",
+    "913. The record label of Red Hot Chili Peppers is Emirates.",
+    "1293. Red Hot Chili Peppers plays jazz music.",
+    "140. The source of the Yellow River is in Germany.",
+    "3704. The source of the Jordan River is in Japan.",
+    "1386. The headquarters of Emirates are in Munich.",
+    "4383. The chief executive officer of Emirates is Tim Cook.",
+    "2081. The city of Bogot\u00e1 was established in 747.",
+    "3804. Bogot\u00e1 lies on the Murray River.",
+    "4507. Guadalajara is the home city of River Plate."
+   ],
+   "own_answer": "Bogot\u00e1",
+   "ms": 131.3
+  },
+  "fresh5_mh|40": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4784. The founder of Stanford University was Jane Goodall.",
+    "2470. Diego Maradona was educated at Stanford University.",
+    "3321. The founder of Sorbonne University was Michael B. Jordan.",
+    "4980. The founder of Leiden University was Satyajit Ray.",
+    "607. The founder of Charles University was Winston Churchill.",
+    "513. The founder of Cairo University was Margaret Mitchell.",
+    "3578. Jane Goodall's place of residence is Montreal.",
+    "3610. The employer of Jane Goodall is Island Records.",
+    "4424. Diego Maradona founded Deutsche Bank.",
+    "1291. The country of citizenship of Diego Maradona is Jordan."
+   ],
+   "own_answer": null,
+   "ms": 173.4
+  },
+  "fresh5_mh|41": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2173. Louis Armstrong holds the citizenship of the United Kingdom.",
+    "4977. The London School of Economics is the alma mater of Kazuo Ishiguro.",
+    "3538. Steven Spielberg serves as president of the London School of Economics.",
+    "2188. Phil Knight is a graduate of the London School of Economics.",
+    "3183. The London School of Economics has its main campus in Helsinki.",
+    "2922. Kazuo Ishiguro holds the citizenship of Colombia.",
+    "4555. Kazuo Ishiguro founded General Dynamics.",
+    "2797. Steven Spielberg is a citizen of Kenya.",
+    "4567. Steven Spielberg lives in Doha.",
+    "2672. The country of citizenship of Nikola Tesla is the United Kingdom."
+   ],
+   "own_answer": "United Kingdom",
+   "ms": 166.0
+  },
+  "fresh5_mh|42": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4326. Korean is the mother tongue of Ludwig van Beethoven.",
+    "4980. The founder of Leiden University was Satyajit Ray.",
+    "557. Finnish is the mother tongue of Erasmus Darwin.",
+    "2089. French is the mother tongue of Richard Feynman.",
+    "4863. Bengali is the mother tongue of Gustave Eiffel.",
+    "4159. Satyajit Ray serves as president of the University of Oxford.",
+    "5891. Satyajit Ray founded BMW.",
+    "2140. Ludwig van Beethoven's place of residence is Toronto.",
+    "905. The country of citizenship of Ludwig van Beethoven is Nepal.",
+    "5999. Leiden University is headed by its president, Robbie Williams."
+   ],
+   "own_answer": "Korean",
+   "ms": 211.4
+  },
+  "fresh5_mh|43": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5768. The University of Delhi is headed by its president, Carl Sagan.",
+    "1007. The University of Amsterdam is the alma mater of Madonna.",
+    "2348. The University of Helsinki is the alma mater of Venus Williams.",
+    "422. The Indian Institute of Science is the alma mater of Freddie Mercury.",
+    "3963. The University of Bologna is the alma mater of Paul McCartney.",
+    "2201. The president of the University of Amsterdam is Lionel Messi.",
+    "859. The president of the University of Helsinki is Steven Spielberg.",
+    "572. Venus Williams lives in Rotterdam.",
+    "5256. Venus Williams is the CEO of Nissan.",
+    "3776. The National University of Singapore is the alma mater of Ricky Martin."
+   ],
+   "own_answer": "Carl Sagan",
+   "ms": 184.3
+  },
+  "fresh5_mh|44": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5163. James Clerk Maxwell is a graduate of the University of Tokyo.",
+    "1793. James Clerk Maxwell lives in Vienna.",
+    "4941. James Clerk Maxwell was born in Dubai.",
+    "690. James Clerk Maxwell works in the field of medicine.",
+    "2611. James Clerk Maxwell holds the citizenship of Panama.",
+    "3345. The president of the University of Tokyo is Mary Shelley.",
+    "5080. Dubai is the city where Frank Herbert was born.",
+    "2281. The city of Dubai was established in 1758.",
+    "4974. The Australian National University is the alma mater of Ludwig Mies van der Rohe.",
+    "4927. The University of Edinburgh is the alma mater of Elton John."
+   ],
+   "own_answer": "University of Tokyo",
+   "ms": 144.3
+  },
+  "fresh5_mh|45": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4784. The founder of Stanford University was Jane Goodall.",
+    "1606. The United Kingdom is the country where Ho Chi Minh City is located.",
+    "3143. New York City is the city where Hayao Miyazaki was born.",
+    "4980. The founder of Leiden University was Satyajit Ray.",
+    "926. Kenya is the country where Panama City is located.",
+    "1898. The University of Zurich is located in Ho Chi Minh City.",
+    "3578. Jane Goodall's place of residence is Montreal.",
+    "1091. Jane Goodall holds the citizenship of South Africa.",
+    "5077. The capital of the United Kingdom is Colombo.",
+    "4161. The currency of the United Kingdom is the United States dollar."
+   ],
+   "own_answer": null,
+   "ms": 183.9
+  },
+  "fresh5_mh|46": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3702. The country of citizenship of Carlo Ancelotti is Venezuela.",
+    "509. The country of citizenship of Greta Gerwig is Belgium.",
+    "5748. The publisher of the novel The Godfather is Warner Bros..",
+    "113. The country of citizenship of Christopher Nolan is Russia.",
+    "2390. The novel The Godfather was written by Ang Lee.",
+    "1414. The founder of Warner Bros. is Simone Biles.",
+    "379. Warner Bros. operates in the oil and gas industry.",
+    "1458. The employer of Christopher Nolan is H&M.",
+    "1376. The birthplace of Christopher Nolan is Ankara.",
+    "3643. The film The Godfather was produced by the studio General Electric."
+   ],
+   "own_answer": "Venezuela",
+   "ms": 165.2
+  },
+  "fresh5_mh|47": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1273. The title sponsor of the Big Bash League is BMW.",
+    "1256. The title sponsor of the National Hockey League is Adidas.",
+    "329. The title sponsor of the National Basketball Association is Toyota.",
+    "447. The Golden State Warriors was established in 1969.",
+    "4789. The title sponsor of Major League Soccer is Chanel.",
+    "3432. The founder of Adidas is Emma Thompson.",
+    "3585. Adidas owns Meta as a subsidiary.",
+    "3700. The manufacturer of the Toyota Prius is Lockheed Martin.",
+    "4474. The designer of the Toyota Prius is Zaha Hadid.",
+    "2786. The Golden State Warriors competes in Ligue 1."
+   ],
+   "own_answer": "BMW",
+   "ms": 163.8
+  },
+  "fresh5_mh|48": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2840. Baidu is a subsidiary of BP.",
+    "4445. The parent company of AMD is Baidu.",
+    "5169. The parent company of Louis Vuitton is Heineken.",
+    "2364. The parent company of Shell is Philips.",
+    "3079. The parent company of HSBC is Peugeot.",
+    "1310. AMD is a company in the insurance sector.",
+    "5943. AMD was established in 2017.",
+    "1441. The founder of Baidu is Diego Maradona.",
+    "4999. The title sponsor of Ligue 1 is Mercedes-Benz.",
+    "3119. The title sponsor of the Eredivisie is Alibaba."
+   ],
+   "own_answer": "BP",
+   "ms": 204.7
+  },
+  "fresh5_mh|49": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2805. The headquarters of Studio Ghibli are in Bucharest.",
+    "2015. The principal filming location of the film The Remains of the Day is Antwerp.",
+    "2696. The founder of Studio Ghibli is Gabriel Garc\u00eda M\u00e1rquez.",
+    "36. The publisher of the novel Dracula is General Dynamics.",
+    "3047. The city of Antwerp was established in 1651.",
+    "86. Studio Ghibli is a subsidiary of Sony.",
+    "1367. Prague is where Guillermo del Toro lives.",
+    "395. The principal filming location of the film Frankenstein is Turin.",
+    "3048. Ecuador is the country where Houston is located.",
+    "3046. Jacinda Ardern is the CEO of Scholastic."
+   ],
+   "own_answer": "Bucharest",
+   "ms": 197.8
+  },
+  "fresh5_mh|50": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4067. The University of Toronto is the alma mater of Bj\u00f6rk.",
+    "2836. The founder of the University of Toronto was Denis Villeneuve.",
+    "1842. The University of Amsterdam was founded by Satyajit Ray.",
+    "3197. The University of Cambridge was founded by Tim Cook.",
+    "3471. The University of Delhi was established in 1902.",
+    "468. Bj\u00f6rk's place of residence is Moscow.",
+    "1957. Bj\u00f6rk was born in Baghdad.",
+    "4036. Denis Villeneuve's place of residence is Chicago.",
+    "4267. The employer of Denis Villeneuve is Microsoft.",
+    "5116. San Francisco is home to the University of Toronto."
+   ],
+   "own_answer": "Denis Villeneuve",
+   "ms": 154.7
+  },
+  "fresh5_mh|51": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1868. The writing system of Spanish is the Latin script.",
+    "4692. The writing system of Tagalog is the Latin script.",
+    "1729. The writing system of Marathi is the Thai script.",
+    "649. The writing system of Korean is the Gurmukhi script.",
+    "581. The writing system of Persian is the Thai script.",
+    "3314. Spanish belongs to the Austronesian language family.",
+    "5305. Spanish is the mother tongue of Peter Jackson.",
+    "2854. Tagalog belongs to the Japonic language family.",
+    "3880. Tagalog is the mother tongue of Martin Scorsese.",
+    "1769. In Mexico, the official language is Dutch."
+   ],
+   "own_answer": "Tagalog is the Latin script",
+   "ms": 140.3
+  },
+  "fresh5_mh|52": {
+   "status": "CONSISTENT",
+   "memories": [
+    "597. The main river of Caracas is the Seine.",
+    "948. The main river of Tunis is the Congo River.",
+    "121. The main river of Turin is the Congo River.",
+    "1989. The main river of Abu Dhabi is the Nile.",
+    "5185. The main river of Johannesburg is the Tigris.",
+    "815. Tunis lies in France.",
+    "4822. Tunis is governed by mayor Ernest Hemingway.",
+    "2803. The city of Turin was established in 1089.",
+    "19. The mayor of Turin is Jamsetji Tata.",
+    "1829. The main river of Milan is the Jordan River."
+   ],
+   "own_answer": "Seine",
+   "ms": 149.1
+  },
+  "fresh5_mh|53": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2288. The president of the University of Edinburgh is Bong Joon-ho.",
+    "5389. The University of Cambridge is headed by its president, Homi J. Bhabha.",
+    "1480. The president of the University of Zurich is Jackie Chan.",
+    "392. The president of Sorbonne University is Shakira.",
+    "859. The president of the University of Helsinki is Steven Spielberg.",
+    "798. Homi J. Bhabha was born in Paris.",
+    "4436. Homi J. Bhabha is a graduate of Peking University.",
+    "5686. The founder of the University of Zurich was Steve Jobs.",
+    "5340. Jackie Chan was educated at Imperial College London.",
+    "3434. Naples is home to the University of Cambridge."
+   ],
+   "own_answer": "Edinburgh",
+   "ms": 162.6
+  },
+  "fresh5_mh|54": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4951. The Indian Super League is a league based in Nigeria.",
+    "2606. The currency of India is the Saudi riyal.",
+    "718. The Indian Super League was founded in the year 2000.",
+    "3605. The currency of South Korea is the Indian rupee.",
+    "5307. The Chinese Super League is a league based in Tanzania.",
+    "1133. The currency of Nigeria is the Danish krone.",
+    "4287. The official language of Nigeria is Norwegian.",
+    "3543. The currency of Saudi Arabia is the Norwegian krone.",
+    "5138. The capital of Saudi Arabia is Sofia.",
+    "5349. The Indian rupee is the official currency of Argentina."
+   ],
+   "own_answer": "4951",
+   "ms": 135.4
+  },
+  "fresh5_mh|55": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5263. The album Random Access Memories was released on the label The Walt Disney Company.",
+    "1254. The producer of the album Random Access Memories is Jack Ma.",
+    "5630. The record label of the album In Utero is Toshiba.",
+    "923. The record label of the album Master of Puppets is Amazon.",
+    "2516. The record label of the album Kind of Blue is Mastercard.",
+    "2237. The parent company of The Walt Disney Company is Spotify.",
+    "4294. The Walt Disney Company was established in 1955.",
+    "1031. The employer of Jack Ma is Warner Bros..",
+    "150. Jack Ma was born in Rio de Janeiro.",
+    "4721. The record label of Arctic Monkeys is Paramount Pictures."
+   ],
+   "own_answer": "The Walt Disney Company",
+   "ms": 164.5
+  },
+  "fresh5_mh|56": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2972. IKEA was founded by Isaac Newton.",
+    "3089. Kuwait City is the city where Ridley Scott was born.",
+    "5460. Manchester City was founded in the year 1905.",
+    "5569. Mexico City is the city where Oasis was formed.",
+    "3080. London is home to the headquarters of IKEA.",
+    "2192. Isaac Newton's place of residence is Paris.",
+    "4892. The year of birth of Isaac Newton is 2002.",
+    "363. Kuwait City was founded in the year 1225.",
+    "1248. Kuwait City lies in Nepal.",
+    "2522. Florence is home to the headquarters of IKEA."
+   ],
+   "own_answer": "2972",
+   "ms": 164.2
+  },
+  "fresh5_mh|57": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5883. The capital of France is Abu Dhabi.",
+    "2731. The native language of Louis Pasteur is Czech.",
+    "2394. In France, the official language is English.",
+    "2358. The native language of Jamsetji Tata is Russian.",
+    "1690. The native language of Marie Curie is Ukrainian.",
+    "2730. The native language of Angela Merkel is Finnish.",
+    "1109. Abu Dhabi is the city where Fr\u00e9d\u00e9ric Chopin was born.",
+    "3525. Abu Dhabi is the city where Cristiano Ronaldo was born.",
+    "3006. Louis Pasteur lives in Frankfurt.",
+    "1157. The country of citizenship of Louis Pasteur is Chile."
+   ],
+   "own_answer": null,
+   "ms": 196.8
+  },
+  "fresh5_mh|58": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1767. The head of state of Niger is Charles Dickens.",
+    "825. The country of citizenship of Agatha Christie is Turkey.",
+    "1779. The country of citizenship of Howard Schultz is Australia.",
+    "4577. The country of citizenship of Stephen King is Mexico.",
+    "260. The country of citizenship of Christopher Wren is Nigeria.",
+    "742. The capital of Niger is Melbourne.",
+    "637. The official language of Niger is Bengali.",
+    "1996. The country of citizenship of Charles Dickens is Tanzania.",
+    "175. Charles Dickens works for Airbus.",
+    "4854. The head of state of Tunisia is Agatha Christie."
+   ],
+   "own_answer": "Charles Dickens",
+   "ms": 158.2
+  },
+  "fresh5_mh|59": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3732. Serie A was founded in the year 2006.",
+    "655. The city of Milan was established in 362.",
+    "1770. The city of Florence was established in 1756.",
+    "2803. The city of Turin was established in 1089.",
+    "2281. The city of Dubai was established in 1758.",
+    "1889. Florence is home to the headquarters of 20th Century Studios.",
+    "330. Florence is where Hayao Miyazaki lives.",
+    "2127. Milan lies in Hungary.",
+    "1829. The main river of Milan is the Jordan River.",
+    "3733. The headquarters of Starbucks are in Porto."
+   ],
+   "own_answer": "362",
+   "ms": 136.9
+  },
+  "fresh5_mh|60": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3339. The mayor of Kuwait City is Carlo Ancelotti.",
+    "2330. M. F. Husain lives in Miami.",
+    "1349. The head coach of Borussia Dortmund is M. F. Husain.",
+    "5110. The head coach of Manchester City is Venus Williams.",
+    "1633. The head coach of Ajax is Mahatma Gandhi.",
+    "3159. The birthplace of M. F. Husain is Bucharest.",
+    "1196. The home city of Manchester City is Manchester.",
+    "2862. Manchester City is owned by Martin Scorsese.",
+    "1943. Borussia Dortmund is based in Hyderabad.",
+    "136. Borussia Dortmund plays its home matches at the Lotte World Tower."
+   ],
+   "own_answer": "Carlo Ancelotti",
+   "ms": 182.7
+  },
+  "fresh5_mh|61": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2646. Italy is the country where Quito is located.",
+    "1885. The head of state of Italy is Lance Armstrong.",
+    "3370. The head of state of Brazil is Ludwig van Beethoven.",
+    "4344. The head of state of Uruguay is Masaru Ibuka.",
+    "4788. The head of state of Romania is Freddie Mercury.",
+    "3242. Italy's capital is Amman.",
+    "2052. Lance Armstrong's place of residence is Bucharest.",
+    "1352. Lance Armstrong holds the citizenship of Indonesia.",
+    "1699. In Italy, the official language is Romanian.",
+    "3732. Serie A was founded in the year 2006."
+   ],
+   "own_answer": "Italy",
+   "ms": 192.3
+  },
+  "fresh5_mh|62": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5484. The novel To Kill a Mockingbird was written by Frank Herbert.",
+    "155. The story of the novel To Kill a Mockingbird takes place in Santiago.",
+    "960. The original language of the novel To Kill a Mockingbird is Croatian.",
+    "1752. The author of the novel Carrie is Fr\u00e9d\u00e9ric Chopin.",
+    "740. The author of the novel The Shining is Ernest Hemingway.",
+    "5148. The mayor of Santiago is Jane Austen.",
+    "3215. The owner of the Santiago Bernab\u00e9u Stadium is Tesla.",
+    "1104. Frank Herbert is a citizen of Denmark.",
+    "5028. Frank Herbert works for The Walt Disney Company.",
+    "5179. Peter Jackson directed the film To Kill a Mockingbird."
+   ],
+   "own_answer": "Santiago",
+   "ms": 155.2
+  },
+  "fresh5_mh|63": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4331. The Premier League is the league in which Inter Miami plays.",
+    "3127. Inter Milan competes in Serie A.",
+    "5952. The owner of Inter Miami is Rafael Nadal.",
+    "3100. The title sponsor of the Premier League is Simon & Schuster.",
+    "5593. Inter Miami was founded in the year 1979.",
+    "4516. Inter Miami plays its home matches at the Heydar Aliyev Center.",
+    "5421. The employer of Rafael Nadal is Samsung Heavy Industries.",
+    "1282. Inter Milan is owned by Robbie Williams.",
+    "4332. The record label of The Beach Boys is General Dynamics.",
+    "4330. The University of California, Berkeley is the alma mater of Lee Kuan Yew."
+   ],
+   "own_answer": null,
+   "ms": 183.5
+  },
+  "fresh5_mh|64": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5569. Mexico City is the city where Oasis was formed.",
+    "1057. The record label of U2 is Chanel.",
+    "913. The record label of Red Hot Chili Peppers is Emirates.",
+    "3707. The record label of The Who is BMW.",
+    "2050. The record label of The Beatles is Xiaomi.",
+    "5095. Mexico City is home to the headquarters of SpaceX.",
+    "1293. Red Hot Chili Peppers plays jazz music.",
+    "4506. Red Hot Chili Peppers originated in Bogot\u00e1.",
+    "1386. The headquarters of Emirates are in Munich.",
+    "4866. Oasis was formed in the year 1963."
+   ],
+   "own_answer": "Mexico City",
+   "ms": 161.6
+  },
+  "fresh5_mh|65": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5126. Carl Sagan serves as mayor of Los Angeles.",
+    "4089. Louis Armstrong serves as mayor of Los Angeles.",
+    "831. Louisa May Alcott serves as mayor of San Francisco.",
+    "2689. Lata Mangeshkar serves as mayor of Venice.",
+    "2236. Guillermo del Toro serves as mayor of Houston.",
+    "5274. The employer of Louis Armstrong is Mastercard.",
+    "4395. Louis Armstrong is the CEO of Puma.",
+    "484. Carl Sagan works in the field of politics.",
+    "3266. Carl Sagan lives in Havana.",
+    "3666. Louis Armstrong serves as mayor of Hong Kong."
+   ],
+   "own_answer": "Louis Armstrong",
+   "ms": 152.7
+  },
+  "fresh5_mh|66": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4889. Algeria is the country where Kinshasa is located.",
+    "1846. Abuja lies on the Mississippi River.",
+    "605. The Tiber flows through Kinshasa.",
+    "2051. Havana lies on the Murray River.",
+    "426. Miami lies on the Mackenzie River.",
+    "3687. The length of the Mississippi River is 2,713 km.",
+    "3041. The source of the Tiber is in India.",
+    "3176. India's capital is Abuja.",
+    "2606. The currency of India is the Saudi riyal.",
+    "2753. The Euphrates flows through Kinshasa."
+   ],
+   "own_answer": "Algeria",
+   "ms": 134.7
+  },
+  "fresh5_mh|67": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1196. The home city of Manchester City is Manchester.",
+    "5110. The head coach of Manchester City is Venus Williams.",
+    "2570. The head coach of Manchester United is Satya Nadella.",
+    "5460. Manchester City was founded in the year 1905.",
+    "1349. The head coach of Borussia Dortmund is M. F. Husain.",
+    "572. Venus Williams lives in Rotterdam.",
+    "2348. The University of Helsinki is the alma mater of Venus Williams.",
+    "3445. The home ground of Manchester United is Madison Square Garden.",
+    "3342. Manchester City plays its home matches at Wembley Stadium.",
+    "5456. The head coach of FC Barcelona is Robin Williams."
+   ],
+   "own_answer": "Manchester",
+   "ms": 155.5
+  },
+  "fresh5_mh|68": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2673. The home ground of AS Roma is St Paul's Cathedral.",
+    "1536. St Paul's Cathedral stands in Milan.",
+    "1539. St Paul's Cathedral stands in Ho Chi Minh City.",
+    "2744. St Paul's Cathedral was completed in 1925.",
+    "4358. The owner of St Paul's Cathedral is Deutsche Bank.",
+    "655. The city of Milan was established in 362.",
+    "2127. Milan lies in Hungary.",
+    "2148. Ho Chi Minh City is the home city of FC Porto.",
+    "5380. The population of Ho Chi Minh City is 18,120,000.",
+    "4666. Rotterdam is the city where Paul McCartney was born."
+   ],
+   "own_answer": "2673",
+   "ms": 137.8
+  },
+  "fresh5_mh|69": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2320. Niels Bohr is a graduate of the University of Lisbon.",
+    "1349. The head coach of Borussia Dortmund is M. F. Husain.",
+    "1943. Borussia Dortmund is based in Hyderabad.",
+    "3002. Alex Ferguson is a graduate of the University of Lisbon.",
+    "2838. Rudolf Dassler is a graduate of Cairo University.",
+    "3968. M. F. Husain is a graduate of the University of Lisbon.",
+    "1836. The native language of M. F. Husain is Ukrainian.",
+    "1492. Hyderabad is home to Uppsala University.",
+    "5701. Hyderabad is the city where Coco Chanel was born.",
+    "2059. Ronaldinho was educated at the University of Calcutta."
+   ],
+   "own_answer": "University of Lisbon",
+   "ms": 140.4
+  },
+  "fresh5_mh|70": {
+   "status": "CONSISTENT",
+   "memories": [
+    "621. The album Kind of Blue was recorded by The Beach Boys.",
+    "2516. The record label of the album Kind of Blue is Mastercard.",
+    "2593. The producer of the album Kind of Blue is Simone Biles.",
+    "857. The record label of the album London Calling is Macmillan Publishers.",
+    "3111. The founder of Mastercard is Sundar Pichai.",
+    "4837. Mastercard was founded in the year 1990.",
+    "4332. The record label of The Beach Boys is General Dynamics.",
+    "2756. The Beach Boys got together in 2013.",
+    "5630. The record label of the album In Utero is Toshiba.",
+    "4277. The record label of the album Hybrid Theory is General Mills."
+   ],
+   "own_answer": "621",
+   "ms": 157.0
+  },
+  "fresh5_mh|71": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4329. Chinua Achebe's place of residence is Cologne.",
+    "1363. The country of citizenship of Chinua Achebe is Belgium.",
+    "5504. The year of birth of Chinua Achebe is 1911.",
+    "820. Chinua Achebe was born in Oslo.",
+    "2337. Chinua Achebe works for Ferrari.",
+    "1498. The founder of \u00c9cole Polytechnique was Chinua Achebe.",
+    "3943. Cologne lies in France.",
+    "5971. Cologne is governed by mayor Gustave Eiffel.",
+    "220. Belgium is where the Elbe has its source.",
+    "5225. The capital of Belgium is Abu Dhabi."
+   ],
+   "own_answer": null,
+   "ms": 160.5
+  },
+  "fresh5_mh|72": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5680. The film Pride and Prejudice was filmed in Oslo.",
+    "5826. The film Pride and Prejudice was filmed in Quito.",
+    "4742. The film Pride and Prejudice was originally filmed in Portuguese.",
+    "1533. The production company of the film Pride and Prejudice is Parlophone.",
+    "3701. The film Pride and Prejudice was directed by Norman Foster.",
+    "4241. The city of Oslo was established in 1554.",
+    "462. Oslo is governed by mayor Ringo Starr.",
+    "5419. Quito is the city where Lionel Messi was born.",
+    "119. Quito lies on the Ganges.",
+    "5203. The novel Pride and Prejudice is set in Tunis."
+   ],
+   "own_answer": null,
+   "ms": 174.0
+  },
+  "fresh5_mh|73": {
+   "status": "CONSISTENT",
+   "memories": [
+    "814. The chief executive officer of Peugeot is John Adams.",
+    "2991. The parent company of Reliance Industries is Peugeot.",
+    "4000. Walt Disney is the CEO of Reliance Industries.",
+    "2151. Reliance Industries is a company in the retail sector.",
+    "4011. Taylor Swift is the CEO of Reliance Industries.",
+    "2667. The headquarters of Peugeot are in Lima.",
+    "4509. The employer of Walt Disney is Starbucks.",
+    "2237. The parent company of The Walt Disney Company is Spotify.",
+    "5228. Emma Stone is the CEO of Reliance Industries.",
+    "4489. Reliance Industries was founded by Louis Armstrong."
+   ],
+   "own_answer": "Peugeot",
+   "ms": 180.7
+  },
+  "fresh5_mh|74": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4980. The founder of Leiden University was Satyajit Ray.",
+    "5999. Leiden University is headed by its president, Robbie Williams.",
+    "392. The president of Sorbonne University is Shakira.",
+    "1430. The president of Yale University is Hayao Miyazaki.",
+    "2201. The president of the University of Amsterdam is Lionel Messi.",
+    "4159. Satyajit Ray serves as president of the University of Oxford.",
+    "5891. Satyajit Ray founded BMW.",
+    "1562. The employer of Robbie Williams is Starbucks.",
+    "3551. The birthplace of Robbie Williams is Houston.",
+    "3321. The founder of Sorbonne University was Michael B. Jordan."
+   ],
+   "own_answer": "4980",
+   "ms": 168.0
+  },
+  "fresh5_mh|75": {
+   "status": "ABSTAINED",
+   "memories": [
+    "2965. The head of state of Panama is Ingvar Kamprad.",
+    "277. The head of state of Serbia is Richard Branson.",
+    "3370. The head of state of Brazil is Ludwig van Beethoven.",
+    "2209. The head of state of Ireland is Ludwig van Beethoven.",
+    "4788. The head of state of Romania is Freddie Mercury.",
+    "1171. The head of state of Finland is Masaru Ibuka.",
+    "1066. Panama City is governed by mayor Akio Morita.",
+    "1785. Panama City is the city where Peter Jackson was born.",
+    "1687. Ingvar Kamprad holds the citizenship of Morocco.",
+    "4113. Ingvar Kamprad lives in London."
+   ],
+   "own_answer": null,
+   "ms": 175.0
+  },
+  "fresh5_mh|76": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2546. The country of citizenship of Jamsetji Tata is Germany.",
+    "4802. Accra is home to the headquarters of Tata Steel.",
+    "2703. The headquarters of Tata Consultancy Services are in Pune.",
+    "3604. The country of citizenship of Ratan Tata is the United Kingdom.",
+    "2447. Ethiopia is the country where New York City is located.",
+    "3200. Tata Consultancy Services is a subsidiary of Puma.",
+    "3949. Tata Consultancy Services was founded in the year 1957.",
+    "965. Pune is where the Burj Khalifa stands.",
+    "5108. Pune is a city in Nepal.",
+    "2785. Tata Steel was established in 1908."
+   ],
+   "own_answer": "Accra",
+   "ms": 136.3
+  },
+  "fresh5_mh|77": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5937. The Beijing National Stadium is located in the city of Atlanta.",
+    "2143. The city of Beijing was established in 453.",
+    "4492. Rudolf Dassler was the architect of the Beijing National Stadium.",
+    "3201. Ed Sheeran was the architect of the Beijing National Stadium.",
+    "4528. Alfred Hitchcock was the architect of the Beijing National Stadium.",
+    "5316. Atlanta is where Warren Buffett lives.",
+    "4608. The employer of Rudolf Dassler is Warner Bros..",
+    "1021. The birthplace of Rudolf Dassler is Zurich.",
+    "1659. Warren Buffett was born in Panama City.",
+    "4398. The Beijing National Stadium was completed in 1638."
+   ],
+   "own_answer": "Atlanta",
+   "ms": 138.2
+  },
+  "fresh5_mh|78": {
+   "status": "CONSISTENT",
+   "memories": [
+    "729. Homi J. Bhabha's place of residence is New York City.",
+    "3633. New York City is governed by mayor Janet Jackson.",
+    "1051. The home ground of Celtic is Yankee Stadium.",
+    "1483. The home ground of the Los Angeles Dodgers is the Seagram Building.",
+    "2865. The owner of the New York Yankees is Louisa May Alcott.",
+    "3143. New York City is the city where Hayao Miyazaki was born.",
+    "4336. Janet Jackson lives in Los Angeles.",
+    "1162. Janet Jackson was born in Doha.",
+    "4781. The owner of Celtic is Isaac Newton.",
+    "3012. Frank Lloyd Wright was the architect of Yankee Stadium."
+   ],
+   "own_answer": "New York City",
+   "ms": 165.7
+  },
+  "fresh5_mh|79": {
+   "status": "CONSISTENT",
+   "memories": [
+    "466. The headquarters of Reliance Industries are in Naples.",
+    "4845. The record label of The White Stripes is Reliance Industries.",
+    "3394. The lead singer of The White Stripes is Benazir Bhutto.",
+    "589. The record label of Pearl Jam is Volkswagen.",
+    "913. The record label of Red Hot Chili Peppers is Emirates.",
+    "4489. Reliance Industries was founded by Louis Armstrong.",
+    "3917. Benazir Bhutto's place of residence is Liverpool.",
+    "1100. The birthplace of Benazir Bhutto is Jakarta.",
+    "3966. The White Stripes was formed in the year 1977.",
+    "1199. The album Appetite for Destruction was recorded by The White Stripes."
+   ],
+   "own_answer": "Naples",
+   "ms": 175.9
+  },
+  "fresh5_mh|80": {
+   "status": "CONSISTENT",
+   "memories": [
+    "985. The employer of Akio Morita is Shell.",
+    "1676. The employer of Angela Merkel is General Electric.",
+    "5. The employer of Indira Gandhi is Amazon.",
+    "4509. The employer of Walt Disney is Starbucks.",
+    "3447. The employer of Adele is Honda.",
+    "2021. Angela Merkel was born in Seville.",
+    "3623. Angela Merkel's place of residence is Kuwait City.",
+    "3134. General Electric is a subsidiary of LG Electronics.",
+    "5801. Akio Morita serves as mayor of Osaka.",
+    "1475. Gustave Eiffel serves as mayor of Kyoto."
+   ],
+   "own_answer": "Shell",
+   "ms": 146.4
+  },
+  "fresh5_mh|81": {
+   "status": "ABSTAINED",
+   "memories": [
+    "2015. The principal filming location of the film The Remains of the Day is Antwerp.",
+    "1934. The film Dracula premiered in 2007.",
+    "395. The principal filming location of the film Frankenstein is Turin.",
+    "2663. The film Casablanca was produced by the studio Procter & Gamble.",
+    "1103. The film Pulp Fiction was produced by the studio Hyundai.",
+    "5285. The film Raiders of the Lost Ark was originally filmed in Hungarian.",
+    "3047. The city of Antwerp was established in 1651.",
+    "1271. Antwerp is the city where Denis Villeneuve was born.",
+    "2803. The city of Turin was established in 1089.",
+    "1768. Turin lies in Nigeria."
+   ],
+   "own_answer": null,
+   "ms": 178.6
+  },
+  "fresh5_mh|82": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5946. Ronaldo Naz\u00e1rio's place of residence is Cairo.",
+    "4909. University College London is the alma mater of Cristiano Ronaldo.",
+    "3525. Abu Dhabi is the city where Cristiano Ronaldo was born.",
+    "4379. The National Autonomous University of Mexico is the alma mater of Ludwig van Beethoven.",
+    "1785. Panama City is the city where Peter Jackson was born.",
+    "3328. Cairo University has its main campus in Taipei.",
+    "5828. University College London was founded by Salvador Dal\u00ed.",
+    "5758. Cristiano Ronaldo's place of residence is Athens.",
+    "4141. Cristiano Ronaldo is a citizen of the Netherlands.",
+    "4053. Ronaldo Naz\u00e1rio was born in Glasgow."
+   ],
+   "own_answer": "4909",
+   "ms": 154.3
+  },
+  "fresh5_mh|83": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4977. The London School of Economics is the alma mater of Kazuo Ishiguro.",
+    "3183. The London School of Economics has its main campus in Helsinki.",
+    "2188. Phil Knight is a graduate of the London School of Economics.",
+    "3538. Steven Spielberg serves as president of the London School of Economics.",
+    "4517. Margaret Thatcher's place of residence is Glasgow.",
+    "4555. Kazuo Ishiguro founded General Dynamics.",
+    "5516. Kazuo Ishiguro lives in Oslo.",
+    "859. The president of the University of Helsinki is Steven Spielberg.",
+    "598. The University of Helsinki was founded by Leonardo da Vinci.",
+    "4909. University College London is the alma mater of Cristiano Ronaldo."
+   ],
+   "own_answer": "Helsinki",
+   "ms": 154.3
+  },
+  "fresh5_mh|84": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2998. J\u00fcrgen Klopp lives in Krak\u00f3w.",
+    "57. J\u00fcrgen Klopp is a citizen of Senegal.",
+    "1815. J\u00fcrgen Klopp works for Alibaba.",
+    "1955. The country of citizenship of Pep Guardiola is Indonesia.",
+    "5390. J\u00fcrgen Klopp was born in the year 1966.",
+    "4466. The founder of Alibaba is Ludwig van Beethoven.",
+    "2892. Alibaba is a subsidiary of Toyota.",
+    "5550. Senegal uses the South African rand as its currency.",
+    "5772. Senegal uses the Indonesian rupiah as its currency.",
+    "3721. Serbian is the mother tongue of J\u00fcrgen Klopp."
+   ],
+   "own_answer": "Senegal",
+   "ms": 141.1
+  },
+  "fresh5_mh|85": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5978. Paul McCartney lives in Luanda.",
+    "5575. The album Hybrid Theory was produced by Paul McCartney.",
+    "4277. The record label of the album Hybrid Theory is General Mills.",
+    "1711. The album Hybrid Theory came out in 2003.",
+    "112. The album Hybrid Theory is an album by The Beatles.",
+    "3520. Paul McCartney works for HSBC.",
+    "1764. The founder of General Mills is Diego Maradona.",
+    "2432. General Mills is headquartered in Stockholm.",
+    "4388. The producer of the album Definitely Maybe is Angela Merkel.",
+    "5705. The album Discovery was produced by Nikola Tesla."
+   ],
+   "own_answer": "Luanda",
+   "ms": 167.8
+  },
+  "fresh5_mh|86": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3756. The head of state of Ethiopia is Timoth\u00e9e Chalamet.",
+    "934. The head of state of Uganda is Lata Mangeshkar.",
+    "3313. The United States is where the Niger River has its source.",
+    "1313. Qatar is where the Colorado River has its source.",
+    "2808. Kenya is where the Murray River has its source.",
+    "1856. The capital of Uganda is Kyoto.",
+    "1489. Uganda is located on the continent of Oceania.",
+    "1502. Lata Mangeshkar lives in Birmingham.",
+    "1992. The year of birth of Lata Mangeshkar is 1997.",
+    "4889. Algeria is the country where Kinshasa is located."
+   ],
+   "own_answer": "Timoth\u00e9e Chalamet",
+   "ms": 153.1
+  },
+  "fresh5_mh|87": {
+   "status": "CONSISTENT",
+   "memories": [
+    "306. The architect of Wankhede Stadium is Lisa Su.",
+    "2079. Yayoi Kusama was the architect of the Sagrada Fam\u00edlia.",
+    "2019. Rosalind Franklin was the architect of the Sagrada Fam\u00edlia.",
+    "3774. The Sagrada Fam\u00edlia stands in Alexandria.",
+    "2533. Construction of the Sagrada Fam\u00edlia was finished in 1889.",
+    "3657. Yayoi Kusama works for American Express.",
+    "3142. The field of work of Yayoi Kusama is literature.",
+    "4566. The employer of Rosalind Franklin is Penguin Random House.",
+    "3912. Rosalind Franklin holds the citizenship of Ethiopia.",
+    "3282. The Sagrada Fam\u00edlia is owned by Spotify."
+   ],
+   "own_answer": "Wankhede Stadium",
+   "ms": 163.9
+  },
+  "fresh5_mh|88": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5343. Robbie Williams speaks Swedish as a native language.",
+    "1562. The employer of Robbie Williams is Starbucks.",
+    "1807. The native language of Serena Williams is Swahili.",
+    "1461. The employer of Venus Williams is BMW.",
+    "1203. Mandarin Chinese is the mother tongue of Venus Williams.",
+    "4359. The chief executive officer of Starbucks is Zinedine Zidane.",
+    "5222. The founder of Starbucks is Toni Morrison.",
+    "794. Serena Williams is employed by Volvo.",
+    "4124. The birthplace of Serena Williams is Wellington.",
+    "2149. Robbie Williams holds the citizenship of Egypt."
+   ],
+   "own_answer": "Swedish",
+   "ms": 142.9
+  },
+  "fresh5_mh|89": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1081. The Mississippi River flows through Porto.",
+    "992. The main river of Lima is the Colorado River.",
+    "1368. The Jordan River flows through Amsterdam.",
+    "1469. The Paran\u00e1 River flows through Brussels.",
+    "43. The Niger River flows through Jakarta.",
+    "3704. The source of the Jordan River is in Japan.",
+    "5177. Amsterdam is the capital city of Iceland.",
+    "1007. The University of Amsterdam is the alma mater of Madonna.",
+    "3687. The length of the Mississippi River is 2,713 km.",
+    "4412. Lima is the capital city of Romania."
+   ],
+   "own_answer": "Colorado River",
+   "ms": 149.7
+  },
+  "fresh5_mh|90": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5816. The novel The God of Small Things is set in Hong Kong.",
+    "3993. The author of the novel The God of Small Things is Oscar Niemeyer.",
+    "3978. The novel Little Women was originally written in Arabic.",
+    "2608. The novel The Little Prince was originally written in Hungarian.",
+    "4126. The original language of the novel Things Fall Apart is Greek.",
+    "3781. The novel The Lord of the Rings was published by Unilever.",
+    "200. Hong Kong is the city where Leonardo da Vinci was born.",
+    "2240. The University of Hong Kong was established in 1592.",
+    "1831. Oscar Niemeyer works for Huawei.",
+    "180. Oscar Niemeyer lives in Bogot\u00e1."
+   ],
+   "own_answer": null,
+   "ms": 206.8
+  },
+  "fresh5_mh|91": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4268. The birthplace of Oscar Niemeyer is Mexico City.",
+    "180. Oscar Niemeyer lives in Bogot\u00e1.",
+    "4475. The University of Salamanca is the alma mater of Martin Scorsese.",
+    "729. Homi J. Bhabha's place of residence is New York City.",
+    "1332. Peter Benchley's place of residence is Chicago.",
+    "2081. The city of Bogot\u00e1 was established in 747.",
+    "2342. The mayor of Bogot\u00e1 is Ricky Martin.",
+    "5095. Mexico City is home to the headquarters of SpaceX.",
+    "4733. Martin Scorsese's place of residence is Colombo.",
+    "5200. Oscar Niemeyer was born in the year 1942."
+   ],
+   "own_answer": "Mexico City",
+   "ms": 144.3
+  },
+  "fresh5_mh|92": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5071. The country of citizenship of Srinivasa Ramanujan is Argentina.",
+    "5049. Srinivasa Ramanujan lives in Montreal.",
+    "4601. Miami is the city where Srinivasa Ramanujan was born.",
+    "4449. Srinivasa Ramanujan was born in the year 2004.",
+    "1766. Srinivasa Ramanujan works for Philips.",
+    "6. The capital of Argentina is Quito.",
+    "3075. The head of state of Argentina is Norman Foster.",
+    "2324. The home ground of the Montreal Canadiens is the CN Tower.",
+    "1911. Montreal lies in Malaysia.",
+    "2528. Srinivasa Ramanujan speaks English as a native language."
+   ],
+   "own_answer": "Miami",
+   "ms": 130.5
+  },
+  "fresh5_mh|93": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5078. Alan Turing was born in Los Angeles.",
+    "1111. Porto is where Alan Turing lives.",
+    "1175. The year of birth of Alan Turing is 1922.",
+    "1946. The country of citizenship of Alan Turing is Denmark.",
+    "3667. The employer of Alan Turing is Coca-Cola.",
+    "2404. Alan Turing is a graduate of the University of Buenos Aires.",
+    "1483. The home ground of the Los Angeles Dodgers is the Seagram Building.",
+    "2755. The home city of the Los Angeles Lakers is Venice.",
+    "3305. The home city of the Los Angeles Dodgers is Shenzhen.",
+    "4901. The head coach of the Los Angeles Dodgers is John von Neumann."
+   ],
+   "own_answer": null,
+   "ms": 180.7
+  },
+  "fresh5_mh|94": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3653. The home city of Al Ahly is Krak\u00f3w.",
+    "805. The home ground of Fenerbah\u00e7e is the Centre Pompidou.",
+    "4952. The home ground of Galatasaray is Wankhede Stadium.",
+    "1051. The home ground of Celtic is Yankee Stadium.",
+    "1299. The home ground of Bayern Munich is the Allianz Arena.",
+    "394. The city of Krak\u00f3w was established in 323.",
+    "3467. Krak\u00f3w is home to the headquarters of Boeing.",
+    "1457. The home city of Fenerbah\u00e7e is Sofia.",
+    "2215. Fenerbah\u00e7e competes in the K League 1.",
+    "850. Al Ahly plays its home matches at St Paul's Cathedral."
+   ],
+   "own_answer": "Krak\u00f3w",
+   "ms": 135.7
+  },
+  "fresh5_mh|95": {
+   "status": "ABSTAINED",
+   "memories": [
+    "3100. The title sponsor of the Premier League is Simon & Schuster.",
+    "1256. The title sponsor of the National Hockey League is Adidas.",
+    "4999. The title sponsor of Ligue 1 is Mercedes-Benz.",
+    "1193. H&M is the title sponsor of the Egyptian Premier League.",
+    "5437. Universal Pictures is the title sponsor of the Indian Super League.",
+    "3136. The title sponsor of La Liga is Meta.",
+    "1891. Simon & Schuster is headquartered in Osaka.",
+    "4447. The headquarters of Adidas are in Oslo.",
+    "3585. Adidas owns Meta as a subsidiary.",
+    "1277. The city of Osaka was established in 1117."
+   ],
+   "own_answer": null,
+   "ms": 200.0
+  },
+  "fresh5_mh|96": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4496. La Liga is the league in which the Boston Celtics plays.",
+    "4273. Beirut is the home city of the Boston Celtics.",
+    "920. The Boston Red Sox is based in New York City.",
+    "1968. The head coach of the Boston Celtics is Diego Maradona.",
+    "2384. The Boston Celtics plays its home matches at the Gateway of India.",
+    "1998. La Liga was established in 1883.",
+    "3136. The title sponsor of La Liga is Meta.",
+    "5767. The home ground of the Boston Red Sox is the Petronas Twin Towers Annex.",
+    "3926. The head coach of the Boston Red Sox is Thomas Hardy.",
+    "802. The Boston Red Sox competes in the National Hockey League."
+   ],
+   "own_answer": "Beirut",
+   "ms": 150.3
+  },
+  "fresh5_mh|97": {
+   "status": "ABSTAINED",
+   "memories": [
+    "3873. The Pakistan Super League is the league in which Celtic plays.",
+    "5915. The Scottish Premiership is the league in which Chelsea plays.",
+    "4235. The National Hockey League is the league in which Liverpool F.C. plays.",
+    "1051. The home ground of Celtic is Yankee Stadium.",
+    "437. The parent company of Apple is Procter & Gamble.",
+    "4331. The Premier League is the league in which Inter Miami plays.",
+    "1315. Chelsea plays its home matches at the Willis Tower.",
+    "5223. The home city of Chelsea is Barcelona.",
+    "1256. The title sponsor of the National Hockey League is Adidas.",
+    "4929. The owner of the Willis Tower is Tata Motors."
+   ],
+   "own_answer": null,
+   "ms": 181.2
+  },
+  "fresh5_mh|98": {
+   "status": "ABSTAINED",
+   "memories": [
+    "3918. The parent company of Barclays is BASF.",
+    "1206. The parent company of Porsche is JPMorgan Chase.",
+    "1861. The parent company of Chanel is Toshiba.",
+    "3223. The parent company of Goldman Sachs is Unilever.",
+    "5728. The parent company of IBM is Airbus.",
+    "1596. The parent company of Lockheed Martin is Air India.",
+    "645. Barclays is a company in the banking sector.",
+    "3803. Barclays owns Scholastic as a subsidiary.",
+    "2455. The founder of BASF is George Michael.",
+    "381. BASF is a subsidiary of Coca-Cola."
+   ],
+   "own_answer": null,
+   "ms": 248.1
+  },
+  "fresh5_mh|99": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3189. The film Dilwale Dulhania Le Jayenge was originally filmed in Tagalog.",
+    "452. The lead actor in the film Dilwale Dulhania Le Jayenge is Adele.",
+    "4071. The director of the film Dilwale Dulhania Le Jayenge is Coco Chanel.",
+    "1371. The principal filming location of the film Dilwale Dulhania Le Jayenge is Boston.",
+    "1022. The country of citizenship of Akira Kurosawa is India.",
+    "3447. The employer of Adele is Honda.",
+    "4870. Adele holds the citizenship of Jordan.",
+    "1350. The country of citizenship of Coco Chanel is Croatia.",
+    "2013. The native language of Coco Chanel is Persian.",
+    "1303. Priyanka Chopra holds the citizenship of the Netherlands."
+   ],
+   "own_answer": "Tagalog",
+   "ms": 162.1
+  },
+  "fresh5_mh|100": {
+   "status": "ABSTAINED",
+   "memories": [
+    "3851. Jack Nicholson is the head of state of Australia.",
+    "3895. Christopher Nolan is the head of state of Australia.",
+    "848. The head of state of Canada is Freddie Mercury.",
+    "1171. The head of state of Finland is Masaru Ibuka.",
+    "934. The head of state of Uganda is Lata Mangeshkar.",
+    "3756. The head of state of Ethiopia is Timoth\u00e9e Chalamet.",
+    "1713. Jack Nicholson lives in Helsinki.",
+    "2824. The country of citizenship of Jack Nicholson is Angola.",
+    "3202. Christopher Nolan lives in Ho Chi Minh City.",
+    "5582. Christopher Nolan serves as mayor of Perth."
+   ],
+   "own_answer": null,
+   "ms": 171.0
+  },
+  "fresh5_mh|101": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3239. Juventus competes in the K League 1.",
+    "5765. The home ground of Juventus is the Lotus Temple.",
+    "2321. Juventus competes in Major League Soccer.",
+    "2845. The National Football League is organised in Spain.",
+    "50. AC Milan competes in the Big Bash League.",
+    "786. Major League Soccer is a league based in Austria.",
+    "4789. The title sponsor of Major League Soccer is Chanel.",
+    "2409. The architect of the Lotus Temple is Louisa May Alcott.",
+    "391. Austria is the country where Zagreb is located.",
+    "2875. Juventus is based in Krak\u00f3w."
+   ],
+   "own_answer": "K League",
+   "ms": 131.1
+  },
+  "fresh5_mh|102": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3836. The Hudson River flows through San Francisco.",
+    "5489. The main river of Panama City is the Murray River.",
+    "3331. Suzanne Collins' place of residence is Rotterdam.",
+    "4104. The country of citizenship of Suzanne Collins is Thailand.",
+    "2227. The native language of Suzanne Collins is Zulu.",
+    "1092. Rotterdam is the city where Emma Thompson was born.",
+    "5350. Rotterdam is the city where Emma Watson was born.",
+    "5557. Thailand is where the Mackenzie River has its source.",
+    "2517. The official language of Thailand is Marathi.",
+    "4562. Suzanne Collins was born in the year 1946."
+   ],
+   "own_answer": "Murray River",
+   "ms": 145.5
+  },
+  "fresh5_mh|103": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2498. The main river of Paris is the Rh\u00f4ne.",
+    "2625. The main river of Ho Chi Minh City is the Seine.",
+    "597. The main river of Caracas is the Seine.",
+    "121. The main river of Turin is the Congo River.",
+    "368. The main river of Zurich is the Niger River.",
+    "5595. Caracas lies in Russia.",
+    "23. Caracas is the city where Ringo Starr was born.",
+    "3888. The source of the Seine is in Iran.",
+    "3688. The length of the Seine is 5,111 km.",
+    "0. Vietnam is the country where Paris is located."
+   ],
+   "own_answer": "Rh\u00f4ne",
+   "ms": 142.6
+  },
+  "fresh5_mh|104": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1171. The head of state of Finland is Masaru Ibuka.",
+    "848. The head of state of Canada is Freddie Mercury.",
+    "3756. The head of state of Ethiopia is Timoth\u00e9e Chalamet.",
+    "1767. The head of state of Niger is Charles Dickens.",
+    "934. The head of state of Uganda is Lata Mangeshkar.",
+    "2209. The head of state of Ireland is Ludwig van Beethoven.",
+    "3529. Finland's capital is Taipei.",
+    "3678. Finland is located on the continent of Europe.",
+    "2363. The native language of Masaru Ibuka is Russian.",
+    "5736. Masaru Ibuka's place of residence is Guangzhou."
+   ],
+   "own_answer": null,
+   "ms": 178.3
+  },
+  "fresh5_mh|105": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2267. The main river of Santiago is the Hudson River.",
+    "992. The main river of Lima is the Colorado River.",
+    "597. The main river of Caracas is the Seine.",
+    "5489. The main river of Panama City is the Murray River.",
+    "1829. The main river of Milan is the Jordan River.",
+    "1979. Santiago is where Satyajit Ray lives.",
+    "3215. The owner of the Santiago Bernab\u00e9u Stadium is Tesla.",
+    "1385. Lima is where Mario Puzo lives.",
+    "4412. Lima is the capital city of Romania.",
+    "426. Miami lies on the Mackenzie River."
+   ],
+   "own_answer": "Santiago",
+   "ms": 134.9
+  },
+  "fresh5_mh|106": {
+   "status": "CONSISTENT",
+   "memories": [
+    "913. The record label of Red Hot Chili Peppers is Emirates.",
+    "4506. Red Hot Chili Peppers originated in Bogot\u00e1.",
+    "1293. Red Hot Chili Peppers plays jazz music.",
+    "5569. Mexico City is the city where Oasis was formed.",
+    "4669. Francis Ford Coppola is the lead vocalist of Red Hot Chili Peppers.",
+    "2081. The city of Bogot\u00e1 was established in 747.",
+    "2342. The mayor of Bogot\u00e1 is Ricky Martin.",
+    "1386. The headquarters of Emirates are in Munich.",
+    "4144. Emirates is a company in the steel sector.",
+    "5598. Chicago is the city where Pearl Jam was formed."
+   ],
+   "own_answer": "913",
+   "ms": 129.0
+  },
+  "fresh5_mh|107": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5655. Islamabad is the home city of the Golden State Warriors.",
+    "337. The home ground of the Golden State Warriors is the Louvre Pyramid.",
+    "2786. The Golden State Warriors competes in Ligue 1.",
+    "447. The Golden State Warriors was established in 1969.",
+    "438. The Chicago Bulls plays its home matches at Old Trafford.",
+    "2723. The title sponsor of Ligue 1 is Lufthansa.",
+    "4364. Ligue 1 is organised in Tanzania.",
+    "1639. The headquarters of Lufthansa are in Cape Town.",
+    "1603. The founder of Lufthansa is Sim\u00f3n Bol\u00edvar.",
+    "2086. The Golden State Warriors is managed by I. M. Pei."
+   ],
+   "own_answer": "Louvre Pyramid",
+   "ms": 125.4
+  },
+  "fresh5_mh|108": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5315. The mayor of Dakar is Oprah Winfrey.",
+    "5906. The mayor of Seoul is Oprah Winfrey.",
+    "3101. Perth is where Oprah Winfrey lives.",
+    "1734. Oprah Winfrey owns Arsenal.",
+    "5410. Oprah Winfrey holds the citizenship of Chile.",
+    "1823. Tesla is run by chief executive Oprah Winfrey.",
+    "3617. Dakar is where Neil Armstrong lives.",
+    "518. Dakar is home to the headquarters of Honda.",
+    "2605. Seoul National University is the alma mater of Peter Jackson.",
+    "2218. Neil Armstrong is the CEO of Apple."
+   ],
+   "own_answer": null,
+   "ms": 165.3
+  },
+  "fresh5_mh|109": {
+   "status": "ABSTAINED",
+   "memories": [
+    "718. The Indian Super League was founded in the year 2000.",
+    "4951. The Indian Super League is a league based in Nigeria.",
+    "1171. The head of state of Finland is Masaru Ibuka.",
+    "2876. Sevilla FC competes in the Indian Super League.",
+    "5823. The head of state of Pakistan is Ars\u00e8ne Wenger.",
+    "934. The head of state of Uganda is Lata Mangeshkar.",
+    "2706. Nigeria is led by head of state Bono.",
+    "1133. The currency of Nigeria is the Danish krone.",
+    "3529. Finland's capital is Taipei.",
+    "3712. Finland uses the South Korean won as its currency."
+   ],
+   "own_answer": null,
+   "ms": 184.1
+  },
+  "fresh5_mh|110": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5915. The Scottish Premiership is the league in which Chelsea plays.",
+    "5233. The S\u00fcper Lig is the league in which Chelsea plays.",
+    "1315. Chelsea plays its home matches at the Willis Tower.",
+    "3109. FC Porto plays in the Premier League.",
+    "4331. The Premier League is the league in which Inter Miami plays.",
+    "3387. The architect of the Willis Tower is Kurt Cobain.",
+    "4929. The owner of the Willis Tower is Tata Motors.",
+    "687. Kurt Cobain lives in Turin.",
+    "4930. Kurt Cobain was born in the year 1912.",
+    "1945. Tottenham Hotspur was established in 1871."
+   ],
+   "own_answer": "5915",
+   "ms": 131.3
+  },
+  "fresh5_mh|111": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4988. Tadao Ando's place of residence is Taipei.",
+    "5862. The manufacturer of the Royal Enfield Bullet is Xiaomi.",
+    "4776. The Royal Enfield Bullet was designed by Tadao Ando.",
+    "1935. The Royal Enfield Bullet first went on sale in 2000.",
+    "1264. The designer of the Range Rover is Grace Hopper.",
+    "3232. Xiaomi is headquartered in Stockholm.",
+    "1503. Xiaomi owns Mastercard as a subsidiary.",
+    "7. Tadao Ando owns Atl\u00e9tico Madrid.",
+    "4929. The owner of the Willis Tower is Tata Motors.",
+    "4817. Turin is the city where Virat Kohli was born."
+   ],
+   "own_answer": "Taipei",
+   "ms": 182.6
+  },
+  "fresh5_mh|112": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3993. The author of the novel The God of Small Things is Oscar Niemeyer.",
+    "5816. The novel The God of Small Things is set in Hong Kong.",
+    "4126. The original language of the novel Things Fall Apart is Greek.",
+    "1156. The original language of the novel Frankenstein is Indonesian.",
+    "611. The original language of the novel The Shining is Persian.",
+    "200. Hong Kong is the city where Leonardo da Vinci was born.",
+    "2240. The University of Hong Kong was established in 1592.",
+    "180. Oscar Niemeyer lives in Bogot\u00e1.",
+    "1831. Oscar Niemeyer works for Huawei.",
+    "2608. The novel The Little Prince was originally written in Hungarian."
+   ],
+   "own_answer": "Hong Kong",
+   "ms": 170.7
+  },
+  "fresh5_mh|113": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1081. The Mississippi River flows through Porto.",
+    "5167. Venezuela's capital is Detroit.",
+    "1368. The Jordan River flows through Amsterdam.",
+    "43. The Niger River flows through Jakarta.",
+    "1469. The Paran\u00e1 River flows through Brussels.",
+    "1625. Detroit is governed by mayor Sim\u00f3n Bol\u00edvar.",
+    "2370. Detroit lies in Uruguay.",
+    "3704. The source of the Jordan River is in Japan.",
+    "5177. Amsterdam is the capital city of Iceland.",
+    "597. The main river of Caracas is the Seine."
+   ],
+   "own_answer": "Mississippi River",
+   "ms": 162.0
+  },
+  "fresh5_mh|114": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4478. Mexico is led by head of state Mahatma Gandhi.",
+    "3075. The head of state of Argentina is Norman Foster.",
+    "4503. The head of state of Chile is Marie Curie.",
+    "3370. The head of state of Brazil is Ludwig van Beethoven.",
+    "4577. The country of citizenship of Stephen King is Mexico.",
+    "2965. The head of state of Panama is Ingvar Kamprad.",
+    "1432. The country of citizenship of Mahatma Gandhi is Nigeria.",
+    "4656. The year of birth of Mahatma Gandhi is 1985.",
+    "6. The capital of Argentina is Quito.",
+    "2245. Argentina is a country in North America."
+   ],
+   "own_answer": null,
+   "ms": 181.2
+  },
+  "fresh5_mh|115": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5542. The Empire State Building is owned by Visa.",
+    "1339. Rome is where the Empire State Building stands.",
+    "2125. The architect of the Empire State Building is Salvador Dal\u00ed.",
+    "4013. The owner of the Chrysler Building is LG Electronics.",
+    "5786. Construction of the Empire State Building was finished in 1621.",
+    "3807. Visa owns Pixar as a subsidiary.",
+    "5109. The headquarters of Visa are in Zagreb.",
+    "3224. Salvador Dal\u00ed works for Lufthansa.",
+    "2469. The birthplace of Salvador Dal\u00ed is Beirut.",
+    "4358. The owner of St Paul's Cathedral is Deutsche Bank."
+   ],
+   "own_answer": "Rome",
+   "ms": 146.7
+  },
+  "fresh5_mh|116": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2576. Oasis is signed to Lockheed Martin.",
+    "469. The chief executive officer of Universal Music Group is Lee Byung-chul.",
+    "4383. The chief executive officer of Emirates is Tim Cook.",
+    "4367. The chief executive officer of Adidas is John Adams.",
+    "1378. The chief executive officer of Island Records is Renzo Piano.",
+    "1596. The parent company of Lockheed Martin is Air India.",
+    "414. The founder of Lockheed Martin is Leo Tolstoy.",
+    "1386. The headquarters of Emirates are in Munich.",
+    "4144. Emirates is a company in the steel sector.",
+    "2176. Ludwig Mies van der Rohe is the lead vocalist of Oasis."
+   ],
+   "own_answer": "Lockheed Martin",
+   "ms": 149.6
+  },
+  "fresh5_mh|117": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5979. The album Hotel California was recorded by BTS.",
+    "877. The musical genre of The Beach Boys is punk rock.",
+    "2581. The album Hotel California came out in 1994.",
+    "2219. The musical genre of Guns N' Roses is indie rock.",
+    "1688. The musical genre of Radiohead is grunge.",
+    "502. The musical genre of BTS is folk.",
+    "526. The record label of BTS is Columbia Pictures.",
+    "4332. The record label of The Beach Boys is General Dynamics.",
+    "2756. The Beach Boys got together in 2013.",
+    "2923. Radiohead was formed in Vancouver."
+   ],
+   "own_answer": "punk rock",
+   "ms": 137.6
+  },
+  "fresh5_mh|118": {
+   "status": "ABSTAINED",
+   "memories": [
+    "3331. Suzanne Collins' place of residence is Rotterdam.",
+    "4104. The country of citizenship of Suzanne Collins is Thailand.",
+    "4562. Suzanne Collins was born in the year 1946.",
+    "2227. The native language of Suzanne Collins is Zulu.",
+    "364. Philips was founded by Suzanne Collins.",
+    "763. The lead singer of Blackpink is Suzanne Collins.",
+    "1092. Rotterdam is the city where Emma Thompson was born.",
+    "5350. Rotterdam is the city where Emma Watson was born.",
+    "2517. The official language of Thailand is Marathi.",
+    "1587. Emma Thompson works for Atlantic Records."
+   ],
+   "own_answer": null,
+   "ms": 174.2
+  },
+  "fresh5_mh|119": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4109. The South African rand was first issued in the year 1761.",
+    "5035. The United States dollar is the official currency of the Democratic Republic of the Congo.",
+    "5262. The Japanese yen was first issued in the year 1708.",
+    "299. The Mexican peso was first issued in the year 1811.",
+    "284. The Israeli new shekel was first issued in the year 1749.",
+    "3168. The Thai baht was first issued in the year 1954.",
+    "2458. The Pakistani rupee is the official currency of the United States.",
+    "3024. The national sport of the United States is golf.",
+    "5860. Japanese is written in the Tamil script.",
+    "3064. Japanese is the mother tongue of Ronaldo Naz\u00e1rio."
+   ],
+   "own_answer": null,
+   "ms": 182.9
+  }
+ }
+}

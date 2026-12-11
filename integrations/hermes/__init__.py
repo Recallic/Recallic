@@ -93,6 +93,20 @@ def _memory_text(m: dict) -> str:
     return m.get("content_resolved") or m.get("content", "")
 
 
+def _notes(m: dict) -> str:
+    """What Recallic noticed about a memory: a later memory that may replace it, and the same words said again."""
+    out = ""
+    newer = m.get("may_be_replaced_by")
+    if isinstance(newer, dict) and newer.get("id") is not None:
+        when = _when(newer.get("timestamp"))
+        out += f" (a later memory{(' from ' + when) if when else ''} may replace this)"
+    rep = m.get("repeats")
+    if isinstance(rep, dict) and rep.get("ids"):
+        when = _when(rep.get("last_said"))
+        out += f" (said {len(rep['ids']) + 1} times{(', last ' + when) if when else ''})"
+    return out
+
+
 def format_memories(out: dict, limit: int = 5, tell_model_on_decline: bool = True) -> str:
     """A recall result as context for the model: the dated memories (with a "not sure" note when Recallic declined),
     or, when no memory came back, the no-record note."""
@@ -101,7 +115,7 @@ def format_memories(out: dict, limit: int = 5, tell_model_on_decline: bool = Tru
     lines = [HEADER, VALIDITY]
     for m in out["memories"][:limit]:
         when = _when(m.get("timestamp"))
-        lines.append(f"- {('[' + when + '] ') if when else ''}{_memory_text(m)}")
+        lines.append(f"- {('[' + when + '] ') if when else ''}{_memory_text(m)}{_notes(m)}")
     computed = out.get("computed_answer")
     if computed and computed.get("text"):
         lines.append(f"Worked out from these memories: {computed['text']} "

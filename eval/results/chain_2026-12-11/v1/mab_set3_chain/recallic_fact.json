@@ -1,0 +1,2562 @@
+{
+ "store_ms_median": {
+  "fresh3_sh": 13.3,
+  "fresh3_mh": 13.3
+ },
+ "n_messages": {
+  "fresh3_sh": 6107,
+  "fresh3_mh": 6107
+ },
+ "questions": {
+  "fresh3_sh|0": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5287. The insulin extraction method was invented by Karl Benz.",
+    "4837. The Analytical Engine program was invented by Ada Lovelace.",
+    "51. Pasteurization was invented by Louis Pasteur.",
+    "1105. The telephone was invented by Alexander Graham Bell.",
+    "4106. The homopolar generator was invented by Michael Faraday.",
+    "1488. Karl Benz works in the field of physiology.",
+    "995. Karl Benz holds citizenship of Germany.",
+    "692. Louis Pasteur's doctoral advisor was Alan Turing.",
+    "1456. Louis Pasteur is employed by University of Barcelona.",
+    "5772. Stephen Hawking was awarded the Nobel Prize in Physiology or Medicine."
+   ],
+   "own_answer": "Karl Benz",
+   "ms": 2171.2
+  },
+  "fresh3_sh|1": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3612. Caetano Veloso is signed to One Little Independent.",
+    "1355. Caetano Veloso holds citizenship of Brazil.",
+    "3566. Caetano Veloso plays the accordion.",
+    "4584. The mother tongue of Caetano Veloso is Portuguese.",
+    "3115. Caetano Veloso studied at University of S\u00e3o Paulo.",
+    "2497. The capital of Brazil is Bras\u00edlia.",
+    "873. Brazil is located in South America.",
+    "5773. Bras\u00edlia is a city in Brazil.",
+    "1499. The architectural style of Cathedral of Bras\u00edlia is modernism.",
+    "4386. Caetano Veloso was awarded the Kennedy Center Honors."
+   ],
+   "own_answer": "One Little Independent",
+   "ms": 120.9
+  },
+  "fresh3_sh|2": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3897. Hinduism originated in Mexico.",
+    "3867. Hinduism originated in India.",
+    "3351. The principal scripture of Hinduism is the Vedas.",
+    "2584. John Curtin is an adherent of Hinduism.",
+    "1737. Carl Philipp Emanuel Bach is an adherent of Hinduism.",
+    "5155. India is located in Asia.",
+    "5173. The official language of India is Hindi.",
+    "2653. Mexico City is twinned with Athens.",
+    "38. Hindi belongs to the Indo-European language family.",
+    "3020. Buddhism originated in India."
+   ],
+   "own_answer": "Mexico",
+   "ms": 118.7
+  },
+  "fresh3_sh|3": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2580. James Clerk Maxwell's doctoral advisor was Abdus Salam.",
+    "1563. Abdus Salam's doctoral advisor was Alexander Graham Bell.",
+    "988. Frederick Banting's doctoral advisor was Abdus Salam.",
+    "82. Dmitri Mendeleev's doctoral advisor was Abdus Salam.",
+    "4041. Abdus Salam is employed by University of Zurich.",
+    "769. Alexander Graham Bell studied at University of Manchester.",
+    "1928. Alexander Graham Bell works in the field of physics.",
+    "5619. The president of University of Manchester is Nikola Tesla.",
+    "4438. University of Manchester is located in Manchester.",
+    "5433. Abdus Salam studied at University of S\u00e3o Paulo."
+   ],
+   "own_answer": "Alexander Graham Bell",
+   "ms": 113.9
+  },
+  "fresh3_sh|4": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5604. UBS operates in the consumer goods industry.",
+    "2853. UBS operates in the banking industry.",
+    "3129. UBS is headquartered in Zurich.",
+    "1643. The chief executive officer of UBS is Satya Nadella.",
+    "5528. Phil Knight founded UBS.",
+    "477. Zurich is a city in Switzerland.",
+    "4534. The president of University of Zurich is Max Planck.",
+    "5411. The capital of Switzerland is Bern.",
+    "4198. The official language of Switzerland is German.",
+    "4473. Shares of UBS are traded on the SIX Swiss Exchange."
+   ],
+   "own_answer": "consumer goods industry",
+   "ms": 126.3
+  },
+  "fresh3_sh|5": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3086. Xavi was born in Salvador.",
+    "4459. Xavi holds citizenship of Spain.",
+    "2240. The mother tongue of Xavi is Spanish.",
+    "4828. Xavi was awarded the European Golden Shoe.",
+    "5727. Xavi plays for Corinthians.",
+    "2234. Salvador Allende was born in Valpara\u00edso.",
+    "2576. Salvador Allende studied at University of S\u00e3o Paulo.",
+    "2094. Spain is located in Europe.",
+    "5107. The capital of Spain is Madrid.",
+    "1497. Xavi's playing position is central midfielder."
+   ],
+   "own_answer": "Salvador",
+   "ms": 126.6
+  },
+  "fresh3_sh|6": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4280. Finnish belongs to the Afroasiatic language family.",
+    "4137. Finnish belongs to the Uralic language family.",
+    "3587. The official language of Finland is Finnish.",
+    "1544. Hungarian belongs to the Uralic language family.",
+    "954. English belongs to the Indo-European language family.",
+    "818. The capital of Finland is Helsinki.",
+    "1059. Finland is located in Europe.",
+    "3974. Helsinki is a city in Finland.",
+    "4650. Helsinki is twinned with Porto.",
+    "3861. Norwegian belongs to the Indo-European language family."
+   ],
+   "own_answer": "Afroasiatic",
+   "ms": 130.1
+  },
+  "fresh3_sh|7": {
+   "status": "CONSISTENT",
+   "memories": [
+    "90. Shares of Panasonic are traded on the Korea Exchange.",
+    "664. Shares of Universal Pictures are traded on the New York Stock Exchange.",
+    "2096. Shares of General Electric are traded on the New York Stock Exchange.",
+    "374. Shares of Nintendo are traded on the Tokyo Stock Exchange.",
+    "2. Shares of Rolls-Royce Holdings are traded on the London Stock Exchange.",
+    "3885. Shares of Paramount Pictures are traded on the New York Stock Exchange.",
+    "466. Shares of Samsung Electronics are traded on the Korea Exchange.",
+    "91. General Motors operates in the automotive industry.",
+    "89. Johan Cruyff was born in Eindhoven.",
+    "92. Luiz In\u00e1cio Lula da Silva holds citizenship of Brazil."
+   ],
+   "own_answer": "Korea Exchange",
+   "ms": 127.1
+  },
+  "fresh3_sh|8": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2138. Fran\u00e7ois Mitterrand holds citizenship of France.",
+    "5916. Fran\u00e7ois Mitterrand was born in Lyon.",
+    "845. Fran\u00e7ois Mitterrand holds the office of Minister of the Interior.",
+    "4864. Fran\u00e7ois Mitterrand is the mayor of Nice.",
+    "4185. The head of government of France is Fran\u00e7ois Mitterrand.",
+    "511. The official language of France is French.",
+    "281. France uses the euro as its currency.",
+    "717. Lyon is a city in France.",
+    "313. Lyon is twinned with Dublin.",
+    "16. Charles de Gaulle holds citizenship of France."
+   ],
+   "own_answer": "citizenship of France",
+   "ms": 121.3
+  },
+  "fresh3_sh|9": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5500. Guns N' Roses records for Epic Records.",
+    "1043. Guns N' Roses records for Geffen Records.",
+    "615. Guns N' Roses was formed in Los Angeles.",
+    "1509. Appetite for Destruction is an album by Guns N' Roses.",
+    "2671. The lead vocalist of Guns N' Roses is Ennio Morricone.",
+    "2589. Los Angeles is a city in Mexico.",
+    "5038. Ho Chi Minh City is a city in Vietnam.",
+    "5700. Ho Chi Minh City lies on the banks of the Saigon.",
+    "5091. The capital of Mexico is Mexico City.",
+    "5904. Guns N' Roses is a hard rock band."
+   ],
+   "own_answer": "Epic Records",
+   "ms": 120.3
+  },
+  "fresh3_sh|10": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5725. Winston Churchill was born in Manchester.",
+    "3766. Winston Churchill lives in Monterrey.",
+    "1215. Winston Churchill studied at University of Glasgow.",
+    "986. Winston Churchill holds citizenship of United Kingdom.",
+    "5313. Winston Churchill is the mayor of Manchester.",
+    "1616. Monterrey is a city in Mexico.",
+    "4341. Monterrey is twinned with Shenzhen.",
+    "3691. Manchester City is based in Manchester.",
+    "734. University of Glasgow is located in Glasgow.",
+    "1842. Tony Blair lives in Oxford."
+   ],
+   "own_answer": "Monterrey",
+   "ms": 144.8
+  },
+  "fresh3_sh|11": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5927. The mechanical television was invented by Alan Turing.",
+    "1927. The Keplerian telescope was invented by Johannes Kepler.",
+    "1417. The phonograph was first demonstrated in New York City.",
+    "2645. The induction motor was first demonstrated in New York City.",
+    "4837. The Analytical Engine program was invented by Ada Lovelace.",
+    "1420. The radio transmitter was first demonstrated in London.",
+    "1308. Alan Turing was born in Cambridge.",
+    "3471. Alan Turing studied at University of Glasgow.",
+    "5597. Johannes Kepler lives in Hamburg.",
+    "2181. Johannes Kepler was born in Frankfurt."
+   ],
+   "own_answer": null,
+   "ms": 183.7
+  },
+  "fresh3_sh|12": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5456. St. Peter's Basilica was designed by Michelangelo.",
+    "484. St. Peter's Basilica stands in Rome.",
+    "5007. St. Peter's Basilica stands in Aarhus.",
+    "4020. The architectural style of St. Peter's Basilica is Renaissance architecture.",
+    "2653. Mexico City is twinned with Athens.",
+    "4339. Rome is a city in Italy.",
+    "417. The president of Sapienza University of Rome is Charles Darwin.",
+    "669. Aarhus is twinned with Manchester.",
+    "4400. Aarhus is a city in Denmark.",
+    "1768. Michelangelo was born in Rome."
+   ],
+   "own_answer": "Aarhus",
+   "ms": 152.4
+  },
+  "fresh3_sh|13": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2922. Cuba uses the Ethiopian birr as its currency.",
+    "2706. Cuba uses the Cuban peso as its currency.",
+    "3651. The capital of Cuba is Havana.",
+    "3530. Santiago de Cuba is a city in Cuba.",
+    "4267. The head of government of Cuba is Fidel Castro.",
+    "1837. Havana is a city in Cuba.",
+    "3214. Mexico uses the Mexican peso as its currency.",
+    "2707. Get\u00falio Vargas is a member of the Christian Democratic Union.",
+    "2705. Baidu operates in the internet services industry.",
+    "2708. My Name Is Red is a work of historical fiction."
+   ],
+   "own_answer": "Cuban peso",
+   "ms": 104.9
+  },
+  "fresh3_sh|14": {
+   "status": "ABSTAINED",
+   "memories": [
+    "3249. The Vistula rises in Poland.",
+    "3768. The Vistula flows into the Baltic Sea.",
+    "3320. The Vistula rises in Czech Republic.",
+    "1779. Warsaw lies on the banks of the Vistula.",
+    "2544. Krak\u00f3w lies on the banks of the Vistula.",
+    "543. Poland is located in Europe.",
+    "1503. The capital of Poland is Warsaw.",
+    "350. Poland uses the Polish zloty as its currency.",
+    "2964. Czech Republic is located in Europe.",
+    "804. Czech Republic uses the Czech koruna as its currency."
+   ],
+   "own_answer": null,
+   "ms": 193.7
+  },
+  "fresh3_sh|15": {
+   "status": "ABSTAINED",
+   "memories": [
+    "2959. Kaizer Chiefs plays its home games at FNB Stadium.",
+    "4756. Kaizer Chiefs competes in the South African Premiership.",
+    "5671. Kaizer Chiefs is managed by Alex Ferguson.",
+    "3901. Pel\u00e9 plays for Kaizer Chiefs.",
+    "3691. Manchester City is based in Manchester.",
+    "5038. Ho Chi Minh City is a city in Vietnam.",
+    "1542. Alex Ferguson began a coaching career at Manchester City.",
+    "1149. Alex Ferguson studied at University of Glasgow.",
+    "3834. Manchester City plays its home games at Etihad Stadium.",
+    "734. University of Glasgow is located in Glasgow."
+   ],
+   "own_answer": null,
+   "ms": 151.2
+  },
+  "fresh3_sh|16": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3809. Frank Lloyd Wright trained under Oscar Niemeyer.",
+    "587. Frank Lloyd Wright studied at University of Pennsylvania.",
+    "1684. Fallingwater was designed by Frank Lloyd Wright.",
+    "3398. Frank Lloyd Wright trained under Ludwig Mies van der Rohe.",
+    "4911. Frank Lloyd Wright was born in New Orleans.",
+    "2367. Oscar Niemeyer lives in Rome.",
+    "4412. Oscar Niemeyer is an adherent of Zoroastrianism.",
+    "1829. The president of University of Pennsylvania is Marie Curie.",
+    "2899. University of Pennsylvania is located in Philadelphia.",
+    "3374. Le Corbusier trained under Frank Lloyd Wright."
+   ],
+   "own_answer": "Oscar Niemeyer",
+   "ms": 134.6
+  },
+  "fresh3_sh|17": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2442. Nokia 3310 is assembled in Czech Republic.",
+    "327. Nokia is headquartered in Helsinki.",
+    "3130. Nokia was founded in Helsinki.",
+    "3310. The official language of Indonesia is Indonesian.",
+    "2114. Nokia operates in the telecommunications industry.",
+    "804. Czech Republic uses the Czech koruna as its currency.",
+    "2964. Czech Republic is located in Europe.",
+    "3974. Helsinki is a city in Finland.",
+    "4650. Helsinki is twinned with Porto.",
+    "1059. Finland is located in Europe."
+   ],
+   "own_answer": "Czech Republic",
+   "ms": 125.8
+  },
+  "fresh3_sh|18": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2366. Hidetoshi Nakata plays for Liverpool F.C..",
+    "2309. Hidetoshi Nakata plays for Boca Juniors.",
+    "4378. Hidetoshi Nakata's playing position is goalkeeper.",
+    "24. Hidetoshi Nakata was born in Kyoto.",
+    "1683. Hidetoshi Nakata holds citizenship of Japan.",
+    "1706. Boca Juniors plays its home games at La Bombonera.",
+    "5459. Boca Juniors is managed by Carlo Ancelotti.",
+    "4580. Liverpool F.C. is based in Liverpool.",
+    "689. Liverpool F.C. plays its home games at Anfield.",
+    "4183. Hidetoshi Nakata studied at University of Tokyo."
+   ],
+   "own_answer": "Liverpool",
+   "ms": 118.3
+  },
+  "fresh3_sh|19": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5833. The original language of Metropolis is Korean.",
+    "1943. Metropolis was produced by UFA.",
+    "5973. Metropolis was directed by Fritz Lang.",
+    "4226. Metropolis originates from Germany.",
+    "5719. The score of Metropolis was composed by Youssou N'Dour.",
+    "5371. Korean is written using the Hangul script.",
+    "3353. Korean belongs to the Koreanic language family.",
+    "1110. Fritz Lang is represented by Paradigm Talent Agency.",
+    "1961. Fritz Lang was awarded the BAFTA Fellowship.",
+    "957. Russell Crowe plays the lead role in Metropolis."
+   ],
+   "own_answer": "Korean",
+   "ms": 140.7
+  },
+  "fresh3_sh|20": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2838. Soichiro Honda founded Panasonic.",
+    "2393. Akio Morita founded Panasonic.",
+    "2612. Richard Branson founded Panasonic.",
+    "3907. Panasonic was founded in Saitama.",
+    "577. Panasonic is a subsidiary of Ericsson.",
+    "3973. Akio Morita works for Alibaba Group.",
+    "1999. Akio Morita holds citizenship of Japan.",
+    "657. Richard Branson founded Shell plc.",
+    "1524. Richard Branson was born in Cambridge.",
+    "47. The chief executive officer of Panasonic is Soichiro Honda."
+   ],
+   "own_answer": "Soichiro Honda",
+   "ms": 113.3
+  },
+  "fresh3_sh|21": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5874. Fran\u00e7ois Truffaut holds citizenship of France.",
+    "3500. Fran\u00e7ois Truffaut was awarded the Golden Lion.",
+    "5895. Fran\u00e7ois Truffaut is represented by William Morris Endeavor.",
+    "2966. The 400 Blows was directed by Fran\u00e7ois Truffaut.",
+    "2138. Fran\u00e7ois Mitterrand holds citizenship of France.",
+    "4185. The head of government of France is Fran\u00e7ois Mitterrand.",
+    "2371. The capital of France is Paris.",
+    "687. Paris Saint-Germain competes in the Ligue 1.",
+    "1045. G\u00e9rard Depardieu holds citizenship of France.",
+    "5535. Louis Pasteur holds citizenship of France."
+   ],
+   "own_answer": "Golden Lion",
+   "ms": 118.6
+  },
+  "fresh3_sh|22": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6090. Ridley Scott is represented by Independent Talent Group.",
+    "2120. Ridley Scott holds citizenship of United Kingdom.",
+    "1997. Ridley Scott was born in Manchester.",
+    "859. Asghar Farhadi is represented by Paradigm Talent Agency.",
+    "1724. Federico Fellini is represented by Paradigm Talent Agency.",
+    "780. The official language of United Kingdom is English.",
+    "4374. The head of government of United Kingdom is Winston Churchill.",
+    "3691. Manchester City is based in Manchester.",
+    "954. English belongs to the Indo-European language family.",
+    "4483. Ridley Scott studied at University of Oxford."
+   ],
+   "own_answer": "Independent Talent Group",
+   "ms": 128.3
+  },
+  "fresh3_sh|23": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3033. Swedish is written using the Thai script.",
+    "344. The official language of Sweden is Swedish.",
+    "934. Astrid Lindgren is best known for writing screenplays.",
+    "94. Swedish belongs to the Indo-European language family.",
+    "993. The original language of Persona is Swedish.",
+    "1061. Sweden uses the Swedish krona as its currency.",
+    "4130. The capital of Sweden is Stockholm.",
+    "2226. Thai is written using the Thai script.",
+    "2407. Thai belongs to the Kra-Dai language family.",
+    "4134. Norwegian is written using the Latin script."
+   ],
+   "own_answer": "Thai script",
+   "ms": 129.6
+  },
+  "fresh3_sh|24": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2624. Franz Kafka wrote The Trial.",
+    "5363. The Trial was originally written in German.",
+    "4996. The Trial is a work of absurdist fiction.",
+    "3804. The original language of Memories of Murder is Korean.",
+    "1474. The original language of The Departed is English.",
+    "4738. German is written using the Latin script.",
+    "3677. German belongs to the Indo-European language family.",
+    "1419. Franz Kafka was born in Prague.",
+    "1949. Franz Kafka holds citizenship of Czech Republic.",
+    "3773. Les Mis\u00e9rables was first published by Suhrkamp."
+   ],
+   "own_answer": "Franz Kafka",
+   "ms": 127.4
+  },
+  "fresh3_sh|25": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3155. Tim Cook works for Mitsubishi Motors.",
+    "3059. Tim Cook founded Microsoft.",
+    "4275. Tim Cook lives in Hamburg.",
+    "5495. Tim Cook founded Amazon.",
+    "4111. The chief executive officer of Intel is Tim Cook.",
+    "495. Mitsubishi Motors is a subsidiary of HSBC.",
+    "3580. The chief executive officer of Mitsubishi Motors is Soichiro Honda.",
+    "132. The chief executive officer of Microsoft is Jeff Bezos.",
+    "76. Microsoft was founded in Miami.",
+    "4932. The chief executive officer of General Mills is Tim Cook."
+   ],
+   "own_answer": "Mitsubishi Motors",
+   "ms": 128.8
+  },
+  "fresh3_sh|26": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5420. Sporting CP is based in Lisbon.",
+    "2889. Sporting CP competes in the Primeira Liga.",
+    "3136. Alphonso Davies plays for Sporting CP.",
+    "3034. Jay-Jay Okocha plays for Sporting CP.",
+    "3967. Francesco Totti plays for Sporting CP.",
+    "5503. Hugo S\u00e1nchez plays for Sporting CP.",
+    "3827. The president of University of Lisbon is Marie Curie.",
+    "2871. Lisbon is a city in Portugal.",
+    "5263. Alphonso Davies's playing position is second striker.",
+    "5851. Alphonso Davies holds citizenship of Canada."
+   ],
+   "own_answer": null,
+   "ms": 159.4
+  },
+  "fresh3_sh|27": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3683. The mother tongue of I. M. Pei is Mandarin Chinese.",
+    "231. I. M. Pei holds citizenship of United States.",
+    "2004. I. M. Pei was born in San Francisco.",
+    "4726. I. M. Pei lives in Lahore.",
+    "5681. I. M. Pei studied at Harvard University.",
+    "372. Mandarin Chinese is written using the Chinese script.",
+    "3743. Mandarin Chinese belongs to the Sino-Tibetan language family.",
+    "4839. The official language of United States is English.",
+    "3875. United States uses the United States dollar as its currency.",
+    "4402. I. M. Pei trained under Bjarke Ingels."
+   ],
+   "own_answer": "Mandarin Chinese",
+   "ms": 1043.3
+  },
+  "fresh3_sh|28": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5746. The president of University of Buenos Aires is Stephen Hawking.",
+    "5042. University of Buenos Aires is located in Nagoya.",
+    "3154. Diego Simeone studied at University of Buenos Aires.",
+    "1798. Diego Maradona studied at University of Buenos Aires.",
+    "3518. Juan Per\u00f3n studied at University of Buenos Aires.",
+    "3043. Stephen Hawking studied at University of Edinburgh.",
+    "2042. Stephen Hawking's doctoral advisor was Nicolaus Copernicus.",
+    "2596. Nagoya is a city in Japan.",
+    "3589. Nagoya is twinned with Cork.",
+    "3287. Jorge Luis Borges studied at University of Buenos Aires."
+   ],
+   "own_answer": "Stephen Hawking",
+   "ms": 136.8
+  },
+  "fresh3_sh|29": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1213. The head of government of Norway is Gro Harlem Brundtland.",
+    "3796. The head of government of Ghana is Kwame Nkrumah.",
+    "830. The head of government of Vietnam is Ho Chi Minh.",
+    "2296. Kwame Nkrumah holds the office of Minister of Finance.",
+    "4436. The head of government of Ireland is \u00c9amon de Valera.",
+    "2527. The head of government of Denmark is V\u00e1clav Havel.",
+    "3313. The capital of Norway is Oslo.",
+    "5513. The official language of Norway is Norwegian.",
+    "2471. Gro Harlem Brundtland is the mayor of Oslo.",
+    "3272. The capital of Ghana is Accra."
+   ],
+   "own_answer": null,
+   "ms": 167.3
+  },
+  "fresh3_sh|30": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4856. Sheikh Hasina is the mayor of Canberra.",
+    "1384. The capital of Australia is Sydney.",
+    "3657. Canberra is a city in Australia.",
+    "1128. Canberra is twinned with Montreal.",
+    "5473. John Curtin is the mayor of Sydney.",
+    "1188. Sheikh Hasina holds the office of Minister of Justice.",
+    "2040. The head of government of Australia is John Curtin.",
+    "60. Australia is located in Oceania.",
+    "3667. The president of University of Sydney is Pierre Curie.",
+    "3442. The head of government of New Zealand is Jacinda Ardern."
+   ],
+   "own_answer": "Sheikh Hasina",
+   "ms": 119.0
+  },
+  "fresh3_sh|31": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3690. Everton plays its home games at Est\u00e1dio da Luz.",
+    "3384. Everton plays its home games at Goodison Park.",
+    "2592. Everton is based in Liverpool.",
+    "5760. Everton competes in the Premier League.",
+    "4802. Everton is managed by Julian Nagelsmann.",
+    "4580. Liverpool F.C. is based in Liverpool.",
+    "3490. Liverpool F.C. competes in the Premier League.",
+    "689. Liverpool F.C. plays its home games at Anfield.",
+    "1108. Erling Haaland plays for Everton.",
+    "3385. Yukio Mishima lives in St. Louis."
+   ],
+   "own_answer": "Est\u00e1dio da Luz",
+   "ms": 127.7
+  },
+  "fresh3_sh|32": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3430. Matterhorn is part of the Sawatch Range.",
+    "4077. Matterhorn is situated in South Korea.",
+    "4767. Denali is part of the Alaska Range.",
+    "3846. Mount Kosciuszko is part of the Great Dividing Range.",
+    "4781. Mount Rainier is part of the Cascade Range.",
+    "1571. South Korea is located in Asia.",
+    "150. The capital of South Korea is Seoul.",
+    "875. Seoul National University is located in Seoul.",
+    "503. The president of Seoul National University is Abdus Salam.",
+    "3459. Mount Kazbek is situated in Georgia."
+   ],
+   "own_answer": "Sawatch Range",
+   "ms": 110.2
+  },
+  "fresh3_sh|33": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2829. Eiffel Tower stands in Paris.",
+    "1416. Gustave Eiffel studied at Sorbonne University.",
+    "2993. Eiffel Tower was designed by Gustave Eiffel.",
+    "4057. Gustave Eiffel holds citizenship of France.",
+    "5969. Gustave Eiffel was born in Toulouse.",
+    "1238. Sorbonne University is located in Paris.",
+    "4201. The president of Sorbonne University is Sofia Kovalevskaya.",
+    "3394. The architectural style of Eiffel Tower is structural expressionism.",
+    "4259. Gustave Eiffel holds citizenship of Nigeria.",
+    "1480. Gustave Eiffel trained under J\u00f8rn Utzon."
+   ],
+   "own_answer": "Eiffel Tower",
+   "ms": 156.5
+  },
+  "fresh3_sh|34": {
+   "status": "CONSISTENT",
+   "memories": [
+    "899. Wilbur Wright studied at University of Amsterdam.",
+    "625. Wilbur Wright studied at Rice University.",
+    "5735. Wilbur Wright is employed by Rice University.",
+    "5334. The president of Harvard University is Wilbur Wright.",
+    "71. Wilbur Wright holds citizenship of United States.",
+    "2498. Rice University is located in Houston.",
+    "1381. The president of Rice University is Srinivasa Ramanujan.",
+    "4322. University of Amsterdam is located in Amsterdam.",
+    "1686. University of Amsterdam is a member of the League of European Research Universities.",
+    "3957. Orville Wright studied at University of Washington."
+   ],
+   "own_answer": "University of Amsterdam",
+   "ms": 130.5
+  },
+  "fresh3_sh|35": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3733. Jacques Brel was awarded the Echo Music Prize.",
+    "3871. Jacques Brel holds citizenship of Belgium.",
+    "1364. Jacques Brel is signed to Columbia Records.",
+    "911. Jacques Brel lives in Lima.",
+    "2473. Jacques Brel studied at Australian National University.",
+    "5159. The head of government of Belgium is Winston Churchill.",
+    "2958. The capital of Belgium is Brussels.",
+    "870. Winston Churchill is the mayor of Birmingham.",
+    "2349. Brussels is a city in Belgium.",
+    "5711. The score of Raise the Red Lantern was composed by Jacques Brel."
+   ],
+   "own_answer": "Echo Music Prize",
+   "ms": 111.9
+  },
+  "fresh3_sh|36": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6020. Universal Pictures is a subsidiary of Banco Santander.",
+    "4492. The chief executive officer of Universal Pictures is Warren Buffett.",
+    "3415. Universal Pictures operates in the film industry.",
+    "4894. Steve Jobs founded Universal Pictures.",
+    "1523. Universal Pictures was founded in Houston.",
+    "3948. The chief executive officer of Banco Santander is Amancio Ortega.",
+    "5998. Banco Santander operates in the banking industry.",
+    "800. Warren Buffett works for Meta Platforms.",
+    "2105. The mother tongue of Warren Buffett is English.",
+    "664. Shares of Universal Pictures are traded on the New York Stock Exchange."
+   ],
+   "own_answer": "Banco Santander",
+   "ms": 125.0
+  },
+  "fresh3_sh|37": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5203. David Beckham's playing position is attacking midfielder.",
+    "3695. David Beckham plays for Manchester City.",
+    "1601. David Beckham holds citizenship of United Kingdom.",
+    "1382. David Beckham was born in Liverpool.",
+    "880. David Beckham studied at Imperial College London.",
+    "3691. Manchester City is based in Manchester.",
+    "780. The official language of United Kingdom is English.",
+    "3349. The national sport of United Kingdom is cricket.",
+    "3491. Alex Ferguson was born in Sheffield.",
+    "4703. Mohamed Salah's playing position is attacking midfielder."
+   ],
+   "own_answer": "attacking midfielder",
+   "ms": 150.0
+  },
+  "fresh3_sh|38": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5556. The capital of Chile is Santiago.",
+    "4982. Santiago is a city in Peru.",
+    "227. Santiago is twinned with Vancouver.",
+    "3530. Santiago de Cuba is a city in Cuba.",
+    "3629. Santiago Ram\u00f3n y Cajal was born in Santiago de Compostela.",
+    "5054. Peru is located in South America.",
+    "1460. The capital of Peru is Lima.",
+    "2644. Chile is located in South America.",
+    "4145. The official language of Chile is Spanish.",
+    "1977. Santiago de Compostela is a city in Spain."
+   ],
+   "own_answer": "Peru",
+   "ms": 117.1
+  },
+  "fresh3_sh|39": {
+   "status": "ABSTAINED",
+   "memories": [
+    "650. Emmanuel Macron was born in Marseille.",
+    "5425. Emmanuel Macron holds citizenship of France.",
+    "4540. The mother tongue of Emmanuel Macron is French.",
+    "5834. Emmanuel Macron is the mayor of Toulouse.",
+    "4141. Emmanuel Macron studied at Sorbonne University.",
+    "53. Barack Obama is a member of the Centre Party.",
+    "4616. Marseille is a city in France.",
+    "4185. The head of government of France is Fran\u00e7ois Mitterrand.",
+    "2371. The capital of France is Paris.",
+    "789. French belongs to the Indo-European language family."
+   ],
+   "own_answer": null,
+   "ms": 159.7
+  },
+  "fresh3_sh|40": {
+   "status": "CONSISTENT",
+   "memories": [
+    "719. Ange Postecoglou began a coaching career at Al Ahly.",
+    "299. Ange Postecoglou began a coaching career at Tottenham Hotspur.",
+    "3388. Ange Postecoglou was born in Melbourne.",
+    "4945. The mother tongue of Ange Postecoglou is English.",
+    "4092. Ange Postecoglou holds citizenship of Australia.",
+    "2206. Tottenham Hotspur is based in London.",
+    "2010. Al Ahly competes in the Egyptian Premier League.",
+    "5028. Al Ahly is managed by Luiz Felipe Scolari.",
+    "4543. Melbourne is a city in Australia.",
+    "5900. Olympique de Marseille is managed by Ange Postecoglou."
+   ],
+   "own_answer": "Al Ahly",
+   "ms": 141.0
+  },
+  "fresh3_sh|41": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1722. Charles Rennie Mackintosh lives in Detroit.",
+    "2670. The president of Charles University is Richard Feynman.",
+    "3095. V\u00e1clav Havel studied at Charles University.",
+    "3873. Charles University is a member of the Coimbra Group.",
+    "4542. Charles Darwin lives in Mombasa.",
+    "3125. Charles Rennie Mackintosh was born in Cambridge.",
+    "4390. Charles Rennie Mackintosh studied at University of Glasgow.",
+    "1053. Detroit lies on the banks of the Detroit River.",
+    "2714. Detroit is twinned with Hanover.",
+    "5374. Franz Kafka studied at Charles University."
+   ],
+   "own_answer": "Detroit",
+   "ms": 148.2
+  },
+  "fresh3_sh|42": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2003. St Paul's Cathedral was designed by Rem Koolhaas.",
+    "531. St Paul's Cathedral stands in London.",
+    "2048. The architectural style of St Paul's Cathedral is English Baroque.",
+    "3455. Florence Cathedral was designed by Filippo Brunelleschi.",
+    "5157. Cathedral of Bras\u00edlia was designed by Oscar Niemeyer.",
+    "1383. Rem Koolhaas lives in Vancouver.",
+    "1957. Rem Koolhaas holds citizenship of Netherlands.",
+    "1869. London lies on the banks of the Thames.",
+    "4214. London is a city in United Kingdom.",
+    "5456. St. Peter's Basilica was designed by Michelangelo."
+   ],
+   "own_answer": "Rem Koolhaas",
+   "ms": 135.0
+  },
+  "fresh3_sh|43": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4161. The lead vocalist of Metallica is Bob Dylan.",
+    "1064. Metallica records for Elektra Records.",
+    "498. The lead vocalist of Ramones is John Coltrane.",
+    "2978. The lead vocalist of Arctic Monkeys is Ennio Morricone.",
+    "760. The lead vocalist of Oasis is Antonio Vivaldi.",
+    "4205. Bob Dylan is signed to Sire Records.",
+    "4589. Bob Dylan plays the bass guitar.",
+    "5340. Ramones is a punk rock band.",
+    "5344. Ramones was formed in New York City.",
+    "3278. Metallica is a heavy metal band."
+   ],
+   "own_answer": "Bob Dylan",
+   "ms": 136.1
+  },
+  "fresh3_sh|44": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4243. The God of Small Things was originally written in French.",
+    "2294. Mario Vargas Llosa wrote The God of Small Things.",
+    "2020. Arundhati Roy wrote The God of Small Things.",
+    "3294. The God of Small Things is a work of family saga.",
+    "682. The original language of Parasite is Korean.",
+    "789. French belongs to the Indo-European language family.",
+    "3088. French is written using the Latin script.",
+    "1026. Mario Vargas Llosa is best known for writing travel writing.",
+    "3237. Mario Vargas Llosa holds citizenship of Pakistan.",
+    "1764. The mother tongue of Nicolaus Copernicus is Polish."
+   ],
+   "own_answer": "French",
+   "ms": 147.1
+  },
+  "fresh3_sh|45": {
+   "status": "CONSISTENT",
+   "memories": [
+    "302. The principal scripture of Judaism is the Talmud.",
+    "3596. Judaism originated in Israel.",
+    "2646. The Book of Disquiet was originally written in Portuguese.",
+    "1856. Cristiano Ronaldo is an adherent of Judaism.",
+    "1496. Fernando Pessoa wrote The Book of Disquiet.",
+    "1630. The capital of Israel is Jerusalem.",
+    "5879. The official language of Israel is Hebrew.",
+    "4345. Portuguese is written using the Latin script.",
+    "5798. Portuguese belongs to the Indo-European language family.",
+    "1516. Christianity originated in Israel."
+   ],
+   "own_answer": "the Talmud",
+   "ms": 133.0
+  },
+  "fresh3_sh|46": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5485. The Dark Side of the Moon was released under the Warner Records label.",
+    "6011. Moon Safari was released under the Virgin Records label.",
+    "939. Elephant was released under the XL Recordings label.",
+    "1407. Back in Black was released under the Atlantic Records label.",
+    "822. Remain in Light was released under the Sire Records label.",
+    "1672. Moon Safari is an album by Air.",
+    "618. Air records for Virgin Records.",
+    "1904. Air is a electronic band.",
+    "4933. Wolfgang Amadeus Phoenix was released under the Virgin Records label.",
+    "1709. Arctic Monkeys records for Domino Recording Company."
+   ],
+   "own_answer": "Warner Records",
+   "ms": 150.6
+  },
+  "fresh3_sh|47": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5857. Lyon is twinned with Abuja.",
+    "717. Lyon is a city in France.",
+    "2653. Mexico City is twinned with Athens.",
+    "5038. Ho Chi Minh City is a city in Vietnam.",
+    "2803. Zurich is twinned with Ho Chi Minh City.",
+    "2371. The capital of France is Paris.",
+    "739. France is located in Europe.",
+    "123. Athens is a city in Greece.",
+    "5700. Ho Chi Minh City lies on the banks of the Saigon.",
+    "2567. Charles de Gaulle is the mayor of Lyon."
+   ],
+   "own_answer": "Abuja",
+   "ms": 143.3
+  },
+  "fresh3_sh|48": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4580. Liverpool F.C. is based in Liverpool.",
+    "3490. Liverpool F.C. competes in the Premier League.",
+    "689. Liverpool F.C. plays its home games at Anfield.",
+    "5311. Thierry Henry plays for Liverpool F.C..",
+    "3688. Andrea Pirlo plays for Liverpool F.C..",
+    "2366. Hidetoshi Nakata plays for Liverpool F.C..",
+    "1889. Son Heung-min plays for Liverpool F.C..",
+    "2592. Everton is based in Liverpool.",
+    "414. Liverpool is a city in United Kingdom.",
+    "3691. Manchester City is based in Manchester."
+   ],
+   "own_answer": null,
+   "ms": 132.8
+  },
+  "fresh3_sh|49": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1384. The capital of Australia is Sydney.",
+    "5091. The capital of Mexico is Mexico City.",
+    "1125. The capital of Indonesia is Jakarta.",
+    "486. The capital of Austria is Vienna.",
+    "1460. The capital of Peru is Lima.",
+    "1900. Sydney is a city in Australia.",
+    "5953. Sydney Opera House stands in Sydney.",
+    "2653. Mexico City is twinned with Athens.",
+    "2352. Indonesia is located in Asia.",
+    "4543. Melbourne is a city in Australia."
+   ],
+   "own_answer": "Sydney",
+   "ms": 129.7
+  },
+  "fresh3_sh|50": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4330. Air was formed in Athens.",
+    "1904. Air is a electronic band.",
+    "4660. The lead vocalist of Air is Thom Yorke.",
+    "1970. Arrival originates from United States.",
+    "1605. Mexico City is a city in Mexico.",
+    "123. Athens is a city in Greece.",
+    "4136. The mother tongue of Thom Yorke is English.",
+    "5019. Thom Yorke was born in Birmingham.",
+    "1841. Greece is located in Europe.",
+    "1672. Moon Safari is an album by Air."
+   ],
+   "own_answer": "Athens",
+   "ms": 123.5
+  },
+  "fresh3_sh|51": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4569. Marlon Brando plays the lead role in The Seventh Seal.",
+    "3950. Max von Sydow plays the lead role in The Seventh Seal.",
+    "2949. The Seventh Seal was directed by Denis Villeneuve.",
+    "115. The original language of The Seventh Seal is Swedish.",
+    "3782. The score of The Seventh Seal was composed by Paul McCartney.",
+    "28. Marlon Brando holds citizenship of United States.",
+    "4166. Marlon Brando is represented by Conway van Gelder Grant.",
+    "4631. Max von Sydow was awarded the Golden Bear.",
+    "4707. Max von Sydow holds citizenship of Sweden.",
+    "4460. The Seventh Seal originates from Sweden."
+   ],
+   "own_answer": "Marlon Brando",
+   "ms": 136.8
+  },
+  "fresh3_sh|52": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1257. Pearl Jam is a hard rock band.",
+    "5744. Pearl Jam was formed in Hanover.",
+    "1908. The lead vocalist of Pearl Jam is Jack White.",
+    "4981. Pearl Jam records for Epic Records.",
+    "6048. Ten is an album by Pearl Jam.",
+    "4630. Hanover is a city in Germany.",
+    "1172. Hanover is twinned with Amsterdam.",
+    "1245. Jack White plays the double bass.",
+    "3880. Jack White is signed to Sub Pop.",
+    "5341. Soda Stereo is a rock band."
+   ],
+   "own_answer": "hard rock",
+   "ms": 120.2
+  },
+  "fresh3_sh|53": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3404. Achtung Baby was produced by Trevor Horn.",
+    "724. Achtung Baby is an album by U2.",
+    "2067. Mutter was produced by Brian Eno.",
+    "6017. The lead vocalist of U2 is Agnetha F\u00e4ltskog.",
+    "4476. Kid A is an album by Radiohead.",
+    "5572. Kid A was released under the Parlophone label.",
+    "1392. Agnetha F\u00e4ltskog was awarded the Echo Music Prize.",
+    "2725. Kraftwerk records for EMI.",
+    "2019. Nirvana records for Sub Pop.",
+    "3405. Alphonso Davies was born in Vancouver."
+   ],
+   "own_answer": "Trevor Horn",
+   "ms": 124.2
+  },
+  "fresh3_sh|54": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3092. Hungary is located in South America.",
+    "3510. The capital of Hungary is Budapest.",
+    "1623. Budapest is a city in Hungary.",
+    "5884. The official language of Hungary is Hungarian.",
+    "744. The national sport of Hungary is sumo.",
+    "5631. Budapest lies on the banks of the Danube.",
+    "4176. Austria is located in Europe.",
+    "2964. Czech Republic is located in Europe.",
+    "3093. Sundar Pichai holds citizenship of United States.",
+    "3091. The mother tongue of Carl Philipp Emanuel Bach is German."
+   ],
+   "own_answer": "South America",
+   "ms": 101.3
+  },
+  "fresh3_sh|55": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3162. Lee Kun-hee founded Samsung Heavy Industries.",
+    "1794. The chief executive officer of Samsung Heavy Industries is Reed Hastings.",
+    "2945. Samsung Heavy Industries is headquartered in Seoul.",
+    "4638. Robin Li founded Samsung Heavy Industries.",
+    "1705. Samsung Heavy Industries was founded in Busan.",
+    "4380. Reed Hastings works for Meta Platforms.",
+    "2233. Reed Hastings lives in Pittsburgh.",
+    "503. The president of Seoul National University is Abdus Salam.",
+    "4742. Lee Kun-hee works for HSBC.",
+    "4651. Samsung Heavy Industries operates in the shipbuilding industry."
+   ],
+   "own_answer": "Reed Hastings",
+   "ms": 121.0
+  },
+  "fresh3_sh|56": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2442. Nokia 3310 is assembled in Czech Republic.",
+    "327. Nokia is headquartered in Helsinki.",
+    "3130. Nokia was founded in Helsinki.",
+    "2114. Nokia operates in the telecommunications industry.",
+    "2022. Paul Allen works for Ford Motor Company.",
+    "804. Czech Republic uses the Czech koruna as its currency.",
+    "3974. Helsinki is a city in Finland.",
+    "4650. Helsinki is twinned with Porto.",
+    "2092. The capital of Czech Republic is Prague.",
+    "1954. Ericsson is headquartered in Stockholm."
+   ],
+   "own_answer": "Czech Republic",
+   "ms": 120.2
+  },
+  "fresh3_sh|57": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1300. Independent People is a work of picaresque fiction.",
+    "950. Independent People was originally written in Icelandic.",
+    "4780. Halld\u00f3r Laxness wrote Independent People.",
+    "2869. Independent People was first published by Faber and Faber.",
+    "3. Akira Kurosawa is represented by Independent Talent Group.",
+    "3546. Icelandic belongs to the Indo-European language family.",
+    "3134. Icelandic is written using the Latin script.",
+    "447. Halld\u00f3r Laxness holds citizenship of Iceland.",
+    "4528. Halld\u00f3r Laxness lives in Madrid.",
+    "5214. Arctic Monkeys is a indie rock band."
+   ],
+   "own_answer": "picaresque fiction",
+   "ms": 119.3
+  },
+  "fresh3_sh|58": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5666. Great Expectations was first published by Macmillan.",
+    "2142. Charles Dickens wrote Great Expectations.",
+    "2415. George Orwell wrote Great Expectations.",
+    "2886. Great Expectations is a work of coming-of-age fiction.",
+    "1752. F. Scott Fitzgerald wrote The Great Gatsby.",
+    "438. Charles Dickens was awarded the Hans Christian Andersen Award.",
+    "1129. George Orwell is best known for writing children's books.",
+    "4615. The mother tongue of George Orwell is English.",
+    "5737. English is written using the Latin script.",
+    "3713. The Great Gatsby was originally written in English."
+   ],
+   "own_answer": "George Orwell",
+   "ms": 121.6
+  },
+  "fresh3_sh|59": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1679. The head of government of Italy is V\u00e1clav Havel.",
+    "1317. Justin Trudeau is the head of state of Italy.",
+    "3457. Benazir Bhutto is the head of state of Pakistan.",
+    "1647. John F. Kennedy is the head of state of Italy.",
+    "2427. Charles de Gaulle is the head of state of Greece.",
+    "3702. V\u00e1clav Havel is the head of state of Czech Republic.",
+    "3577. The head of government of Pakistan is Benazir Bhutto.",
+    "3061. The capital of Pakistan is Islamabad.",
+    "1553. Justin Trudeau lives in Stockholm.",
+    "2943. The head of government of Portugal is Benazir Bhutto."
+   ],
+   "own_answer": "V\u00e1clav Havel",
+   "ms": 122.3
+  },
+  "fresh3_sh|60": {
+   "status": "ABSTAINED",
+   "memories": [
+    "2955. The Po flows into the Adriatic Sea.",
+    "101. The Thames flows into the North Sea.",
+    "1474. The original language of The Departed is English.",
+    "845. Fran\u00e7ois Mitterrand holds the office of Minister of the Interior.",
+    "1869. London lies on the banks of the Thames.",
+    "2666. The original language of The Fellowship of the Ring is English.",
+    "1304. The Departed originates from United States.",
+    "5314. The Departed was produced by Warner Bros..",
+    "5909. The score of The Departed was composed by A. R. Rahman.",
+    "3435. The capital of United States is Houston."
+   ],
+   "own_answer": null,
+   "ms": 171.9
+  },
+  "fresh3_sh|61": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3944. James Watt holds citizenship of United Kingdom.",
+    "586. James Watt studied at University of Glasgow.",
+    "1185. James Watt was born in Oxford.",
+    "3361. James Watt is an adherent of Buddhism.",
+    "4549. The mother tongue of James Watt is English.",
+    "780. The official language of United Kingdom is English.",
+    "4374. The head of government of United Kingdom is Winston Churchill.",
+    "627. The president of University of Glasgow is Tim Berners-Lee.",
+    "734. University of Glasgow is located in Glasgow.",
+    "268. James Watt works in the field of astronomy."
+   ],
+   "own_answer": "citizenship of United Kingdom",
+   "ms": 127.0
+  },
+  "fresh3_sh|62": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4648. Paris Saint-Germain competes in the Scottish Premiership.",
+    "687. Paris Saint-Germain competes in the Ligue 1.",
+    "4525. Paris Saint-Germain competes in the Bundesliga.",
+    "775. Paris Saint-Germain plays its home games at Parc des Princes.",
+    "1321. Andriy Shevchenko plays for Paris Saint-Germain.",
+    "5692. Paris Saint-Germain is based in Dortmund.",
+    "4853. Olympique Lyonnais competes in the Ligue 1.",
+    "688. Crowded House records for Capitol Records.",
+    "686. Schindler's List was produced by Universal Pictures.",
+    "689. Liverpool F.C. plays its home games at Anfield."
+   ],
+   "own_answer": "Scottish Premiership",
+   "ms": 111.1
+  },
+  "fresh3_sh|63": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3496. Mitsubishi Electric is headquartered in Tokyo.",
+    "412. Mitsubishi Electric was founded in Perth.",
+    "1698. Soichiro Honda founded Mitsubishi Electric.",
+    "6055. Mitsubishi Motors was founded in Osaka.",
+    "4467. The chief executive officer of Mitsubishi Electric is Masayoshi Son.",
+    "5435. Perth is a city in Australia.",
+    "5370. Perth lies on the banks of the Swan.",
+    "1349. Soichiro Honda was born in Osaka.",
+    "3037. Soichiro Honda works for Philips.",
+    "3094. Mitsubishi Motors is headquartered in Tokyo."
+   ],
+   "own_answer": "Perth",
+   "ms": 143.6
+  },
+  "fresh3_sh|64": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2949. The Seventh Seal was directed by Denis Villeneuve.",
+    "4569. Marlon Brando plays the lead role in The Seventh Seal.",
+    "3950. Max von Sydow plays the lead role in The Seventh Seal.",
+    "115. The original language of The Seventh Seal is Swedish.",
+    "3782. The score of The Seventh Seal was composed by Paul McCartney.",
+    "2532. Denis Villeneuve holds citizenship of Canada.",
+    "1437. Denis Villeneuve was born in Montreal.",
+    "28. Marlon Brando holds citizenship of United States.",
+    "4166. Marlon Brando is represented by Conway van Gelder Grant.",
+    "4460. The Seventh Seal originates from Sweden."
+   ],
+   "own_answer": "Denis Villeneuve",
+   "ms": 144.7
+  },
+  "fresh3_sh|65": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2557. Helmut Kohl holds the office of Minister of the Interior.",
+    "2250. Helmut Kohl holds the office of Minister of Culture.",
+    "3937. Helmut Kohl holds citizenship of Germany.",
+    "2179. Helmut Kohl holds the office of Speaker of Parliament.",
+    "5308. Helmut Kohl is the mayor of Munich.",
+    "5322. The head of government of Germany is Angela Merkel.",
+    "5127. The capital of Germany is Berlin.",
+    "1151. Angela Merkel holds the office of Minister of the Interior.",
+    "3306. Angela Merkel holds citizenship of Germany.",
+    "3082. Helmut Kohl was born in Hamburg."
+   ],
+   "own_answer": "Minister of the Interior",
+   "ms": 131.0
+  },
+  "fresh3_sh|66": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2083. Charles Dickens is best known for writing science fiction.",
+    "2598. Charles Dickens wrote Oliver Twist.",
+    "2142. Charles Dickens wrote Great Expectations.",
+    "170. Charles Dickens studied at University of Cambridge.",
+    "4546. Charles Dickens holds citizenship of United Kingdom.",
+    "2245. Oliver Twist is a work of social novel.",
+    "5666. Great Expectations was first published by Macmillan.",
+    "5737. English is written using the Latin script.",
+    "1795. Victor Hugo is best known for writing crime fiction.",
+    "2289. Virginia Woolf is best known for writing novels."
+   ],
+   "own_answer": "science fiction",
+   "ms": 108.7
+  },
+  "fresh3_sh|67": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5933. Alexander Graham Bell's doctoral advisor was Michael Faraday.",
+    "769. Alexander Graham Bell studied at University of Manchester.",
+    "2171. Alexander Graham Bell works in the field of astronomy.",
+    "1928. Alexander Graham Bell works in the field of physics.",
+    "380. Alexander Graham Bell holds citizenship of United Kingdom.",
+    "4609. Alexander Graham Bell was born in London.",
+    "1169. Michael Faraday studied at University of Cambridge.",
+    "1823. Michael Faraday works in the field of zoology.",
+    "4438. University of Manchester is located in Manchester.",
+    "5619. The president of University of Manchester is Nikola Tesla."
+   ],
+   "own_answer": null,
+   "ms": 155.9
+  },
+  "fresh3_sh|68": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2716. The official language of Czech Republic is Russian.",
+    "5884. The official language of Hungary is Hungarian.",
+    "5513. The official language of Norway is Norwegian.",
+    "511. The official language of France is French.",
+    "2571. The official language of South Africa is English.",
+    "3149. Russian belongs to the Indo-European language family.",
+    "4904. Russian is written using the Cyrillic script.",
+    "1194. Hungary is located in Europe.",
+    "3510. The capital of Hungary is Budapest.",
+    "4721. Czech belongs to the Indo-European language family."
+   ],
+   "own_answer": "Russian",
+   "ms": 122.6
+  },
+  "fresh3_sh|69": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1414. The national sport of Germany is handball.",
+    "621. The national sport of Netherlands is volleyball.",
+    "453. The national sport of Poland is volleyball.",
+    "441. The national sport of Mexico is volleyball.",
+    "4676. The national sport of Austria is baseball.",
+    "2184. Netherlands is located in Europe.",
+    "42. Netherlands uses the euro as its currency.",
+    "543. Poland is located in Europe.",
+    "1503. The capital of Poland is Warsaw.",
+    "649. Borussia Dortmund competes in the Bundesliga."
+   ],
+   "own_answer": "handball",
+   "ms": 111.8
+  },
+  "fresh3_sh|70": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5751. Louis Pasteur is employed by Peking University.",
+    "2524. Louis Pasteur studied at Sorbonne University.",
+    "609. Louis Pasteur was born in Frankfurt.",
+    "5535. Louis Pasteur holds citizenship of France.",
+    "692. Louis Pasteur's doctoral advisor was Alan Turing.",
+    "4201. The president of Sorbonne University is Sofia Kovalevskaya.",
+    "646. Frankfurt is a city in Germany.",
+    "874. Frankfurt lies on the banks of the Main.",
+    "5004. Louis Pasteur works in the field of astronomy.",
+    "51. Pasteurization was invented by Louis Pasteur."
+   ],
+   "own_answer": "Peking University",
+   "ms": 132.9
+  },
+  "fresh3_sh|71": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2791. Aretha Franklin plays the organ.",
+    "2638. Aretha Franklin plays the piano.",
+    "2501. Aretha Franklin holds citizenship of United States.",
+    "5596. Aretha Franklin is signed to Universal Music Group.",
+    "3951. Aretha Franklin studied at Rice University.",
+    "1127. The head of government of United States is John F. Kennedy.",
+    "3875. United States uses the United States dollar as its currency.",
+    "2976. John F. Kennedy is a member of the Labour Party.",
+    "4102. The lead vocalist of Caf\u00e9 Tacvba is Aretha Franklin.",
+    "2849. Aretha Franklin was born in Houston."
+   ],
+   "own_answer": "organ",
+   "ms": 111.0
+  },
+  "fresh3_sh|72": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3357. The architectural style of Glasgow School of Art is high-tech architecture.",
+    "1858. Glasgow School of Art stands in Glasgow.",
+    "2930. Glasgow School of Art was designed by Charles Rennie Mackintosh.",
+    "207. The architectural style of Seagram Building is International Style.",
+    "734. University of Glasgow is located in Glasgow.",
+    "4390. Charles Rennie Mackintosh studied at University of Glasgow.",
+    "1722. Charles Rennie Mackintosh lives in Detroit.",
+    "627. The president of University of Glasgow is Tim Berners-Lee.",
+    "1053. Detroit lies on the banks of the Detroit River.",
+    "521. Virginia Woolf studied at University of Glasgow."
+   ],
+   "own_answer": "high-tech architecture",
+   "ms": 130.0
+  },
+  "fresh3_sh|73": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5243. G\u00e9rard Depardieu made a screen debut in All About My Mother.",
+    "4973. The original language of All About My Mother is Spanish.",
+    "1374. All About My Mother originates from Spain.",
+    "4674. Javier Bardem plays the lead role in All About My Mother.",
+    "113. Soda Stereo records for Sony Music.",
+    "4550. Spanish is written using the Latin script.",
+    "5417. Spanish belongs to the Indo-European language family.",
+    "2144. The official language of Spain is Spanish.",
+    "5107. The capital of Spain is Madrid.",
+    "5460. The mother tongue of Massimiliano Allegri is Italian."
+   ],
+   "own_answer": "G\u00e9rard Depardieu",
+   "ms": 160.0
+  },
+  "fresh3_sh|74": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2662. Abbey Road is an album by Os Mutantes.",
+    "3334. Oasis is a Britpop band.",
+    "5238. Abbey Road was produced by Conny Plank.",
+    "1130. The Beatles is a rock band.",
+    "2017. U2 is a rock band.",
+    "1707. Os Mutantes is a psychedelic rock band.",
+    "2616. The lead vocalist of Os Mutantes is James Hetfield.",
+    "2717. James Hetfield is signed to Deutsche Grammophon.",
+    "737. James Hetfield was awarded the Brit Award.",
+    "798. Oasis was formed in Manchester."
+   ],
+   "own_answer": "Os Mutantes",
+   "ms": 102.3
+  },
+  "fresh3_sh|75": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5523. Sorbonne University is a member of the Universities Australia.",
+    "4201. The president of Sorbonne University is Sofia Kovalevskaya.",
+    "1919. Charles de Gaulle studied at Sorbonne University.",
+    "1416. Gustave Eiffel studied at Sorbonne University.",
+    "2221. Thierry Henry studied at Sorbonne University.",
+    "1206. Sofia Kovalevskaya is employed by Cairo University.",
+    "1207. Sofia Kovalevskaya studied at Saint Petersburg State University.",
+    "16. Charles de Gaulle holds citizenship of France.",
+    "1157. The mother tongue of Charles de Gaulle is French.",
+    "4921. Victor Hugo studied at Sorbonne University."
+   ],
+   "own_answer": "Universities Australia",
+   "ms": 139.4
+  },
+  "fresh3_sh|76": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4005. The original language of My Neighbor Totoro is Japanese.",
+    "3548. My Neighbor Totoro originates from Japan.",
+    "3409. Toshiro Mifune plays the lead role in My Neighbor Totoro.",
+    "4399. Spirited Away was produced by Studio Ghibli.",
+    "3418. Howl's Moving Castle was produced by Studio Ghibli.",
+    "2259. Hayao Miyazaki is represented by Artmedia.",
+    "1117. Japanese is written using the Japanese kana script.",
+    "1187. Japanese belongs to the Japonic language family.",
+    "3007. The capital of Japan is Tokyo.",
+    "3123. Japan is located in Asia."
+   ],
+   "own_answer": null,
+   "ms": 162.3
+  },
+  "fresh3_sh|77": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4713. Interstellar originates from India.",
+    "2195. Interstellar originates from United States.",
+    "2255. Interstellar was produced by Paramount Pictures.",
+    "4498. Interstellar was directed by Christopher Nolan.",
+    "2986. The original language of Interstellar is English.",
+    "2345. Paramount Pictures operates in the film industry.",
+    "1305. The chief executive officer of Paramount Pictures is Paul Allen.",
+    "3875. United States uses the United States dollar as its currency.",
+    "3375. The capital of United States is Chicago.",
+    "4636. The score of Interstellar was composed by Serge Gainsbourg."
+   ],
+   "own_answer": "United States",
+   "ms": 124.3
+  },
+  "fresh3_sh|78": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5365. Indra Nooyi holds citizenship of United States.",
+    "2392. Indra Nooyi lives in Islamabad.",
+    "5804. Indra Nooyi works for Baidu.",
+    "3613. Indra Nooyi was born in New Orleans.",
+    "3801. Indra Nooyi studied at Columbia University.",
+    "1127. The head of government of United States is John F. Kennedy.",
+    "3875. United States uses the United States dollar as its currency.",
+    "1373. Islamabad is twinned with Auckland.",
+    "2481. Islamabad is a city in Pakistan.",
+    "4195. Indra Nooyi founded General Motors."
+   ],
+   "own_answer": "citizenship of United States",
+   "ms": 138.7
+  },
+  "fresh3_sh|79": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2113. The head of government of Colombia is Salvador Allende.",
+    "3607. The head of government of Spain is Urho Kekkonen.",
+    "1114. The head of government of Chile is Michelle Bachelet.",
+    "1614. The head of government of Thailand is Justin Trudeau.",
+    "4267. The head of government of Cuba is Fidel Castro.",
+    "2461. Salvador Allende is the head of state of Chile.",
+    "2144. The official language of Spain is Spanish.",
+    "5107. The capital of Spain is Madrid.",
+    "613. Urho Kekkonen holds the office of Minister of Finance.",
+    "1903. Barack Obama is the head of state of Colombia."
+   ],
+   "own_answer": "Salvador Allende",
+   "ms": 134.2
+  },
+  "fresh3_sh|80": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1696. Leonardo DiCaprio made a screen debut in Arrival.",
+    "1398. Leonardo DiCaprio made a screen debut in Breathless.",
+    "893. Leonardo DiCaprio plays the lead role in Vertigo.",
+    "2384. Leonardo DiCaprio studied at Carnegie Mellon University.",
+    "3531. Leonardo DiCaprio lives in Mumbai.",
+    "2365. Arrival was directed by Denis Villeneuve.",
+    "1970. Arrival originates from United States.",
+    "1602. Breathless was directed by Jean-Luc Godard.",
+    "1139. Breathless originates from France.",
+    "3711. Leonardo DiCaprio holds citizenship of United States."
+   ],
+   "own_answer": "Arrival",
+   "ms": 137.2
+  },
+  "fresh3_sh|81": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5113. Marcelo Bielsa is an adherent of Taoism.",
+    "4261. Marcelo Bielsa holds citizenship of Argentina.",
+    "3639. Marcelo Bielsa was awarded the Golden Foot.",
+    "3898. Marcelo Bielsa began a coaching career at Boca Juniors.",
+    "1052. Feyenoord is managed by Marcelo Bielsa.",
+    "5847. Taoism originated in Switzerland.",
+    "2406. Taoism originated in China.",
+    "1033. The official language of Argentina is Spanish.",
+    "999. Argentina is located in South America.",
+    "3567. Benfica is managed by Marcelo Bielsa."
+   ],
+   "own_answer": "Taoism",
+   "ms": 127.7
+  },
+  "fresh3_sh|82": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3806. Lahore is a city in Pakistan.",
+    "1066. Lahore lies on the banks of the Ravi.",
+    "3100. Benito Ju\u00e1rez lives in Lahore.",
+    "2353. Lahore lies on the banks of the Rh\u00f4ne.",
+    "3016. Lahore is twinned with Dessau.",
+    "3061. The capital of Pakistan is Islamabad.",
+    "3577. The head of government of Pakistan is Benazir Bhutto.",
+    "1658. Ravi Shankar lives in Buenos Aires.",
+    "527. Ravi Shankar studied at University of Delhi.",
+    "5646. Benazir Bhutto is the mayor of Lahore."
+   ],
+   "own_answer": "Ravi",
+   "ms": 117.6
+  },
+  "fresh3_sh|83": {
+   "status": "ABSTAINED",
+   "memories": [
+    "170. Charles Dickens studied at University of Cambridge.",
+    "2142. Charles Dickens wrote Great Expectations.",
+    "2598. Charles Dickens wrote Oliver Twist.",
+    "4546. Charles Dickens holds citizenship of United Kingdom.",
+    "2083. Charles Dickens is best known for writing science fiction.",
+    "2785. Charles Darwin was awarded the Wolf Prize in Physics.",
+    "126. The president of University of Cambridge is James Clerk Maxwell.",
+    "1170. University of Cambridge is located in Cambridge.",
+    "5666. Great Expectations was first published by Macmillan.",
+    "1933. Oliver Twist was first published by Shinchosha."
+   ],
+   "own_answer": null,
+   "ms": 152.6
+  },
+  "fresh3_sh|84": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1033. The official language of Argentina is Spanish.",
+    "5929. The mother tongue of Astor Piazzolla is Spanish.",
+    "1491. Astor Piazzolla holds citizenship of Argentina.",
+    "1543. Astor Piazzolla holds citizenship of Mexico.",
+    "2193. Astor Piazzolla was born in Buenos Aires.",
+    "999. Argentina is located in South America.",
+    "5091. The capital of Mexico is Mexico City.",
+    "1224. Buenos Aires is twinned with Toulouse.",
+    "1032. Astor Piazzolla studied at University of Buenos Aires.",
+    "1558. Astor Piazzolla is signed to Atlantic Records."
+   ],
+   "own_answer": "Argentina",
+   "ms": 278.1
+  },
+  "fresh3_sh|85": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4451. Wayne Rooney was awarded the European Golden Shoe.",
+    "936. Wayne Rooney holds citizenship of United Kingdom.",
+    "4206. Wayne Rooney plays for FC Porto.",
+    "2482. Wayne Rooney studied at University of Glasgow.",
+    "3132. Wayne Rooney's playing position is winger.",
+    "935. United Kingdom uses the pound sterling as its currency.",
+    "780. The official language of United Kingdom is English.",
+    "2192. FC Porto is based in Porto.",
+    "954. English belongs to the Indo-European language family.",
+    "4855. The mother tongue of Wayne Rooney is English."
+   ],
+   "own_answer": "European Golden Shoe",
+   "ms": 108.4
+  },
+  "fresh3_sh|86": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4077. Matterhorn is situated in South Korea.",
+    "3430. Matterhorn is part of the Sawatch Range.",
+    "530. The mother tongue of Erling Haaland is Norwegian.",
+    "2689. The Murray rises in Australia.",
+    "3482. The Mersey rises in United Kingdom.",
+    "1571. South Korea is located in Asia.",
+    "150. The capital of South Korea is Seoul.",
+    "1923. Erling Haaland holds citizenship of Norway.",
+    "1209. Erling Haaland plays for Feyenoord.",
+    "5701. The Mississippi rises in United States."
+   ],
+   "own_answer": "South Korea",
+   "ms": 123.4
+  },
+  "fresh3_sh|87": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2790. Church of the Light was designed by Tadao Ando.",
+    "5475. The incandescent light bulb was first demonstrated in New York City.",
+    "244. The phonograph was invented by Thomas Edison.",
+    "1385. The cloud chamber was invented by Ernest Rutherford.",
+    "4106. The homopolar generator was invented by Michael Faraday.",
+    "5612. New York City is a city in United States.",
+    "2346. New York City lies on the banks of the Hudson.",
+    "560. Thomas Edison's doctoral advisor was Marie Curie.",
+    "1506. Thomas Edison was born in Chicago.",
+    "5360. Thomas Edison studied at University of Chicago."
+   ],
+   "own_answer": "Tadao Ando",
+   "ms": 127.3
+  },
+  "fresh3_sh|88": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4464. Bj\u00f6rk is signed to Virgin Records.",
+    "787. Ten was released under the Epic Records label.",
+    "3314. Achtung Baby was released under the Island Records label.",
+    "4739. Revolver was released under the Parlophone label.",
+    "1249. Waterloo was released under the Polydor label.",
+    "724. Achtung Baby is an album by U2.",
+    "6017. The lead vocalist of U2 is Agnetha F\u00e4ltskog.",
+    "610. Bj\u00f6rk holds citizenship of Iceland.",
+    "3290. The lead vocalist of Phoenix is Bj\u00f6rk.",
+    "4465. Shares of General Mills are traded on the New York Stock Exchange."
+   ],
+   "own_answer": "Virgin Records",
+   "ms": 108.0
+  },
+  "fresh3_sh|89": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5847. Taoism originated in Switzerland.",
+    "2406. Taoism originated in China.",
+    "2792. Taoism originated in Canada.",
+    "761. The principal scripture of Taoism is the Tao Te Ching.",
+    "3720. Dante Alighieri is an adherent of Taoism.",
+    "4765. China is located in Asia.",
+    "2023. The official language of China is Mandarin Chinese.",
+    "160. Canada is located in North America.",
+    "5698. The capital of Canada is Ottawa.",
+    "4927. Confucianism originated in China."
+   ],
+   "own_answer": "China",
+   "ms": 104.4
+  },
+  "fresh3_sh|90": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2451. Enrico Fermi's doctoral advisor was John Logie Baird.",
+    "294. Enrico Fermi is employed by University of Edinburgh.",
+    "2273. Enrico Fermi was born in Milan.",
+    "3502. Enrico Fermi holds citizenship of Italy.",
+    "2382. Enrico Fermi works in the field of thermodynamics.",
+    "451. John Logie Baird works in the field of computer science.",
+    "4163. John Logie Baird is employed by Humboldt University of Berlin.",
+    "5465. University of Edinburgh is located in Edinburgh.",
+    "3358. The president of University of Edinburgh is Srinivasa Ramanujan.",
+    "4552. The president of Jagiellonian University is Enrico Fermi."
+   ],
+   "own_answer": "John Logie Baird",
+   "ms": 147.4
+  },
+  "fresh3_sh|91": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3818. Embraer operates in the internet services industry.",
+    "1103. Embraer is a subsidiary of General Mills.",
+    "4899. Embraer is headquartered in S\u00e3o Paulo.",
+    "1274. Embraer operates in the aerospace industry.",
+    "4017. Embraer operates in the entertainment industry.",
+    "4768. General Mills is a subsidiary of Airbus.",
+    "4007. S\u00e3o Paulo Museum of Art stands in S\u00e3o Paulo.",
+    "3311. The architectural style of S\u00e3o Paulo Museum of Art is Brutalism.",
+    "5191. Minneapolis is a city in United States.",
+    "5242. Embraer was founded in S\u00e3o Paulo."
+   ],
+   "own_answer": "internet services industry",
+   "ms": 116.3
+  },
+  "fresh3_sh|92": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3115. Caetano Veloso studied at University of S\u00e3o Paulo.",
+    "1355. Caetano Veloso holds citizenship of Brazil.",
+    "4584. The mother tongue of Caetano Veloso is Portuguese.",
+    "4386. Caetano Veloso was awarded the Kennedy Center Honors.",
+    "3566. Caetano Veloso plays the accordion.",
+    "2497. The capital of Brazil is Bras\u00edlia.",
+    "873. Brazil is located in South America.",
+    "4345. Portuguese is written using the Latin script.",
+    "5798. Portuguese belongs to the Indo-European language family.",
+    "3612. Caetano Veloso is signed to One Little Independent."
+   ],
+   "own_answer": "S\u00e3o Paulo",
+   "ms": 130.8
+  },
+  "fresh3_sh|93": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1580. Hungarian belongs to the Turkic language family.",
+    "1544. Hungarian belongs to the Uralic language family.",
+    "5884. The official language of Hungary is Hungarian.",
+    "3850. Polish belongs to the Indo-European language family.",
+    "4721. Czech belongs to the Indo-European language family.",
+    "5539. Hungarian is written using the Latin script.",
+    "5141. Turkish belongs to the Turkic language family.",
+    "1545. Mikhail Gorbachev holds citizenship of Russia.",
+    "1543. Astor Piazzolla holds citizenship of Mexico.",
+    "1546. Gabriel Garc\u00eda M\u00e1rquez is best known for writing plays."
+   ],
+   "own_answer": "Uralic",
+   "ms": 109.1
+  },
+  "fresh3_sh|94": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4984. Warner Bros. is headquartered in Los Angeles.",
+    "1819. Shares of Warner Bros. are traded on the Saudi Exchange.",
+    "664. Shares of Universal Pictures are traded on the New York Stock Exchange.",
+    "3885. Shares of Paramount Pictures are traded on the New York Stock Exchange.",
+    "1201. Shares of IBM are traded on the New York Stock Exchange.",
+    "2864. Warner Bros. operates in the film industry.",
+    "1147. The chief executive officer of Warner Bros. is Jeff Bezos.",
+    "1820. Morocco is located in Africa.",
+    "1818. Andriy Shevchenko's playing position is attacking midfielder.",
+    "1821. Toshiro Mifune plays the lead role in Howl's Moving Castle."
+   ],
+   "own_answer": "Saudi Exchange",
+   "ms": 124.2
+  },
+  "fresh3_sh|95": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4848. Barack Obama holds citizenship of United States.",
+    "65. Barack Obama holds the office of Speaker of Parliament.",
+    "297. Barack Obama studied at Massachusetts Institute of Technology.",
+    "1318. The mother tongue of Barack Obama is English.",
+    "3741. Barack Obama was born in Houston.",
+    "1127. The head of government of United States is John F. Kennedy.",
+    "3375. The capital of United States is Chicago.",
+    "1467. The president of Massachusetts Institute of Technology is Alessandro Volta.",
+    "154. Massachusetts Institute of Technology is a member of the Association of American Universities.",
+    "1834. Nelson Mandela was awarded the Presidential Medal of Freedom."
+   ],
+   "own_answer": "citizenship of United States",
+   "ms": 126.0
+  },
+  "fresh3_sh|96": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4413. Os Mutantes records for Motown.",
+    "1707. Os Mutantes is a psychedelic rock band.",
+    "2616. The lead vocalist of Os Mutantes is James Hetfield.",
+    "4086. Os Mutantes records for Polydor.",
+    "5799. Os Mutantes was formed in S\u00e3o Paulo.",
+    "2717. James Hetfield is signed to Deutsche Grammophon.",
+    "737. James Hetfield was awarded the Brit Award.",
+    "2662. Abbey Road is an album by Os Mutantes.",
+    "4215. Morrissey is signed to Creation Records.",
+    "4414. Kazuo Ishiguro is best known for writing fantasy novels."
+   ],
+   "own_answer": "Motown",
+   "ms": 113.1
+  },
+  "fresh3_sh|97": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4751. Agnetha F\u00e4ltskog was born in Gothenburg.",
+    "3581. Agnetha F\u00e4ltskog lives in Wellington.",
+    "2119. Agnetha F\u00e4ltskog holds citizenship of Sweden.",
+    "1708. Agnetha F\u00e4ltskog studied at Stockholm University.",
+    "3708. Agnetha F\u00e4ltskog plays the trumpet.",
+    "3386. Wellington is a city in New Zealand.",
+    "4556. Gothenburg is a city in Sweden.",
+    "4130. The capital of Sweden is Stockholm.",
+    "3750. Sweden is located in Europe.",
+    "3321. Agnetha F\u00e4ltskog is an adherent of Shinto."
+   ],
+   "own_answer": "Wellington",
+   "ms": 144.3
+  },
+  "fresh3_sh|98": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4837. The Analytical Engine program was invented by Ada Lovelace.",
+    "4046. The Raman spectrometer was invented by C. V. Raman.",
+    "2645. The induction motor was first demonstrated in New York City.",
+    "478. The Keplerian telescope was first demonstrated in Prague.",
+    "1848. Ada Lovelace's doctoral advisor was Barbara McClintock.",
+    "2166. Ada Lovelace studied at University of Glasgow.",
+    "5563. Toronto is a city in Canada.",
+    "5901. The president of University of Toronto is Nicolaus Copernicus.",
+    "5305. The Benz Patent-Motorwagen was first demonstrated in Mannheim.",
+    "2692. The homopolar generator was first demonstrated in London."
+   ],
+   "own_answer": null,
+   "ms": 155.1
+  },
+  "fresh3_sh|99": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2101. Yoyogi National Gymnasium stands in Marseille.",
+    "1780. Yoyogi National Gymnasium stands in Tokyo.",
+    "1964. Yoyogi National Gymnasium stands in Utrecht.",
+    "6023. Yoyogi National Gymnasium was designed by Kenzo Tange.",
+    "2914. The architectural style of Yoyogi National Gymnasium is structural expressionism.",
+    "3317. Tokyo is a city in Japan.",
+    "3572. Tokyo lies on the banks of the Sumida.",
+    "834. Utrecht University is located in Utrecht.",
+    "219. Utrecht is a city in Netherlands.",
+    "1998. Osaka is a city in Japan."
+   ],
+   "own_answer": "Marseille",
+   "ms": 135.6
+  },
+  "fresh3_mh|0": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2852. Wolfgang Amadeus Mozart was born in Salzburg.",
+    "4743. The lead vocalist of The Smiths is Wolfgang Amadeus Mozart.",
+    "5035. The Smiths was formed in Manchester.",
+    "4919. The Smiths is a indie rock band.",
+    "2978. The lead vocalist of Arctic Monkeys is Ennio Morricone.",
+    "702. Wolfgang Amadeus Mozart lives in Cusco.",
+    "3691. Manchester City is based in Manchester.",
+    "836. Cusco is a city in Peru.",
+    "146. The Queen Is Dead is an album by The Smiths.",
+    "520. Morrissey was born in Birmingham."
+   ],
+   "own_answer": "Salzburg",
+   "ms": 257.3
+  },
+  "fresh3_mh|1": {
+   "status": "ABSTAINED",
+   "memories": [
+    "773. The score of Roma was composed by Giuseppe Verdi.",
+    "814. The score of Ran was composed by John Coltrane.",
+    "222. The original language of Roma is Spanish.",
+    "3529. The score of Alien was composed by Antonio Vivaldi.",
+    "2627. AS Roma competes in the Serie A.",
+    "1431. The score of Pan's Labyrinth was composed by Youssou N'Dour.",
+    "3916. Giuseppe Verdi was born in Rome.",
+    "3218. Giuseppe Verdi plays the harp.",
+    "3605. The original language of Ran is Japanese.",
+    "3679. Ran originates from Japan."
+   ],
+   "own_answer": null,
+   "ms": 449.0
+  },
+  "fresh3_mh|2": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3365. Anthony Hopkins holds citizenship of United Kingdom.",
+    "4570. Anthony Hopkins made a screen debut in Pan's Labyrinth.",
+    "4643. Judi Dench plays the lead role in Pan's Labyrinth.",
+    "4392. Gael Garc\u00eda Bernal plays the lead role in Pan's Labyrinth.",
+    "2244. Pan's Labyrinth originates from Mexico.",
+    "1434. Judi Dench holds citizenship of United Kingdom.",
+    "1824. Judi Dench holds citizenship of Norway.",
+    "1790. Pan's Labyrinth was produced by Warner Bros..",
+    "1431. The score of Pan's Labyrinth was composed by Youssou N'Dour.",
+    "4644. Celtic is based in Glasgow."
+   ],
+   "own_answer": "United Kingdom",
+   "ms": 269.8
+  },
+  "fresh3_mh|3": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1959. Louis van Gaal holds citizenship of Vietnam.",
+    "687. Paris Saint-Germain competes in the Ligue 1.",
+    "4648. Paris Saint-Germain competes in the Scottish Premiership.",
+    "1321. Andriy Shevchenko plays for Paris Saint-Germain.",
+    "2093. Andriy Shevchenko holds citizenship of Ukraine.",
+    "1818. Andriy Shevchenko's playing position is attacking midfielder.",
+    "775. Paris Saint-Germain plays its home games at Parc des Princes.",
+    "4525. Paris Saint-Germain competes in the Bundesliga.",
+    "2458. Theodore Roosevelt is the mayor of San Francisco.",
+    "2456. The mother tongue of Zinedine Zidane is French."
+   ],
+   "own_answer": "Vietnam",
+   "ms": 272.0
+  },
+  "fresh3_mh|4": {
+   "status": "CONSISTENT",
+   "memories": [
+    "558. Ferdinand Porsche was born in Berlin.",
+    "1521. The chief executive officer of Deutsche Bank is Ferdinand Porsche.",
+    "564. Werner von Siemens founded Deutsche Bank.",
+    "4924. Deutsche Bank was founded in Berlin.",
+    "665. Sundar Pichai founded Deutsche Bank.",
+    "5434. Werner von Siemens was born in Frankfurt.",
+    "2215. Werner von Siemens holds citizenship of Germany.",
+    "2432. The president of Humboldt University of Berlin is Isaac Newton.",
+    "6092. Deutsche Bank is headquartered in Frankfurt.",
+    "1208. Deutsche Bank operates in the banking industry."
+   ],
+   "own_answer": "Berlin",
+   "ms": 236.9
+  },
+  "fresh3_mh|5": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2337. Mohamed Salah was born in Cairo.",
+    "568. Mohamed Salah plays for FC Porto.",
+    "64. Mohamed Salah studied at Cairo University.",
+    "314. Mohamed Salah holds citizenship of Egypt.",
+    "3691. Manchester City is based in Manchester.",
+    "4680. FC Porto is based in Jeddah.",
+    "614. The president of Cairo University is Niels Bohr.",
+    "5939. Cairo University is a member of the Universitas 21.",
+    "5963. Porto is a city in Portugal.",
+    "4703. Mohamed Salah's playing position is attacking midfielder."
+   ],
+   "own_answer": "Porto",
+   "ms": 131.5
+  },
+  "fresh3_mh|6": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3237. Mario Vargas Llosa holds citizenship of Pakistan.",
+    "2294. Mario Vargas Llosa wrote The God of Small Things.",
+    "4243. The God of Small Things was originally written in French.",
+    "2020. Arundhati Roy wrote The God of Small Things.",
+    "3294. The God of Small Things is a work of family saga.",
+    "789. French belongs to the Indo-European language family.",
+    "3088. French is written using the Latin script.",
+    "2704. Arundhati Roy holds citizenship of India.",
+    "4895. Waiting for Godot was first published by Little, Brown and Company.",
+    "1129. George Orwell is best known for writing children's books."
+   ],
+   "own_answer": "Pakistan",
+   "ms": 224.0
+  },
+  "fresh3_mh|7": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3496. Mitsubishi Electric is headquartered in Tokyo.",
+    "2228. Samsung Electronics was founded in Seoul.",
+    "2015. LG Electronics is headquartered in Seoul.",
+    "2945. Samsung Heavy Industries is headquartered in Seoul.",
+    "503. The president of Seoul National University is Abdus Salam.",
+    "778. LG Electronics operates in the consumer electronics industry.",
+    "5686. Samsung Electronics operates in the consumer electronics industry.",
+    "3757. Samsung Electronics is a subsidiary of Tencent.",
+    "2229. Ravi Shankar holds citizenship of India.",
+    "2227. Hermann Hesse is best known for writing essays."
+   ],
+   "own_answer": "Tokyo",
+   "ms": 264.5
+  },
+  "fresh3_mh|8": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3140. Batumi is a city in India.",
+    "4731. Athletic Bilbao is based in Batumi.",
+    "393. Athletic Bilbao plays its home games at San Mam\u00e9s.",
+    "3900. Athletic Bilbao competes in the La Liga.",
+    "5094. Bilbao is a city in Spain.",
+    "2817. The capital of Georgia is Tbilisi.",
+    "3234. The national sport of Georgia is judo.",
+    "5155. India is located in Asia.",
+    "3976. Luiz Felipe Scolari began a coaching career at Athletic Bilbao.",
+    "1706. Boca Juniors plays its home games at La Bombonera."
+   ],
+   "own_answer": "India",
+   "ms": 219.4
+  },
+  "fresh3_mh|9": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3789. Kyoto University is located in Montreal.",
+    "5444. Yukio Mishima studied at Kyoto University.",
+    "3385. Yukio Mishima lives in St. Louis.",
+    "1406. Yukio Mishima holds citizenship of Japan.",
+    "4347. Yukio Mishima was born in Saitama.",
+    "3633. St. Louis is a city in United States.",
+    "3007. The capital of Japan is Tokyo.",
+    "4868. Yukio Mishima wrote The Temple of the Golden Pavilion.",
+    "79. Yukio Mishima is best known for writing satire.",
+    "3386. Wellington is a city in New Zealand."
+   ],
+   "own_answer": "Montreal",
+   "ms": 279.5
+  },
+  "fresh3_mh|10": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3081. Mumbai is a city in India.",
+    "3945. Tata Motors is headquartered in Mumbai.",
+    "4857. The chief executive officer of Tata Motors is Mukesh Ambani.",
+    "1336. The chief executive officer of Reliance Industries is Ratan Tata.",
+    "240. Mukesh Ambani founded Tata Motors.",
+    "2973. Ratan Tata holds citizenship of India.",
+    "728. Mukesh Ambani holds citizenship of India.",
+    "959. Mukesh Ambani holds citizenship of Thailand.",
+    "5948. Reliance Industries was founded in New Delhi.",
+    "4053. Tata Motors operates in the automotive industry."
+   ],
+   "own_answer": "India",
+   "ms": 274.8
+  },
+  "fresh3_mh|11": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4989. Filippo Brunelleschi holds citizenship of Italy.",
+    "3455. Florence Cathedral was designed by Filippo Brunelleschi.",
+    "742. Florence Cathedral stands in Florence.",
+    "902. Florence Cathedral stands in Chicago.",
+    "531. St Paul's Cathedral stands in London.",
+    "878. Chicago is twinned with Krak\u00f3w.",
+    "4496. Chicago lies on the banks of the Chicago River.",
+    "2003. St Paul's Cathedral was designed by Rem Koolhaas.",
+    "1008. Florence is a city in Italy.",
+    "2499. Cathedral of Bras\u00edlia stands in Bras\u00edlia."
+   ],
+   "own_answer": "Italy",
+   "ms": 318.3
+  },
+  "fresh3_mh|12": {
+   "status": "ABSTAINED",
+   "memories": [
+    "2694. Richard Feynman's doctoral advisor was Nicolaus Copernicus.",
+    "3876. Albert Einstein's doctoral advisor was Richard Feynman.",
+    "2200. Richard Feynman studied at Massachusetts Institute of Technology.",
+    "4610. Richard Feynman is employed by University of S\u00e3o Paulo.",
+    "827. The president of University of Oslo is Richard Feynman.",
+    "2670. The president of Charles University is Richard Feynman.",
+    "2749. Nicolaus Copernicus studied at Jagiellonian University.",
+    "4509. Nicolaus Copernicus is employed by Utrecht University.",
+    "1467. The president of Massachusetts Institute of Technology is Alessandro Volta.",
+    "4335. Massachusetts Institute of Technology is located in Boston."
+   ],
+   "own_answer": null,
+   "ms": 235.7
+  },
+  "fresh3_mh|13": {
+   "status": "CONSISTENT",
+   "memories": [
+    "913. Frankfurt is a city in Portugal.",
+    "609. Louis Pasteur was born in Frankfurt.",
+    "5535. Louis Pasteur holds citizenship of France.",
+    "2524. Louis Pasteur studied at Sorbonne University.",
+    "51. Pasteurization was invented by Louis Pasteur.",
+    "2371. The capital of France is Paris.",
+    "739. France is located in Europe.",
+    "1238. Sorbonne University is located in Paris.",
+    "5751. Louis Pasteur is employed by Peking University.",
+    "1670. Paris is a city in France."
+   ],
+   "own_answer": "Portugal",
+   "ms": 263.3
+  },
+  "fresh3_mh|14": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3245. Rolls-Royce Holdings is headquartered in Kolkata.",
+    "3266. Walkman is made by Rolls-Royce Holdings.",
+    "3202. Walkman is assembled in Japan.",
+    "2760. CCTV Headquarters was designed by Rem Koolhaas.",
+    "3691. Manchester City is based in Manchester.",
+    "1863. Rolls-Royce Holdings was founded in Oxford.",
+    "3007. The capital of Japan is Tokyo.",
+    "881. BP was founded in Manchester.",
+    "2591. Gazprom is headquartered in Saint Petersburg.",
+    "3267. Mustafa Kemal Atat\u00fcrk is the head of state of Nigeria."
+   ],
+   "own_answer": "Kolkata",
+   "ms": 224.2
+  },
+  "fresh3_mh|15": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5789. Bobby Charlton's playing position is goalkeeper.",
+    "1395. Bobby Charlton plays for Santos FC.",
+    "1781. Bobby Charlton plays for FC Barcelona.",
+    "5010. Bobby Charlton lives in Manchester.",
+    "3010. Bobby Charlton holds citizenship of United Kingdom.",
+    "4289. Bobby Charlton was born in Manchester.",
+    "5031. Santos FC is based in Santos.",
+    "1950. Santos FC plays its home games at Vila Belmiro.",
+    "5965. FC Barcelona is based in Barcelona.",
+    "4452. FC Barcelona competes in the La Liga."
+   ],
+   "own_answer": null,
+   "ms": 107.7
+  },
+  "fresh3_mh|16": {
+   "status": "ABSTAINED",
+   "memories": [
+    "684. \u00c9amon de Valera lives in Wolfsburg.",
+    "5844. \u00c9amon de Valera is the mayor of Dublin.",
+    "4519. \u00c9amon de Valera holds citizenship of Ireland.",
+    "2045. \u00c9amon de Valera studied at Trinity College Dublin.",
+    "3932. \u00c9amon de Valera holds the office of Minister of Education.",
+    "4240. \u00c9amon de Valera was awarded the Charlemagne Prize.",
+    "1439. Wolfsburg is a city in Germany.",
+    "5520. Dublin is a city in Ireland.",
+    "4604. Dublin lies on the banks of the Liffey.",
+    "4436. The head of government of Ireland is \u00c9amon de Valera."
+   ],
+   "own_answer": null,
+   "ms": 345.5
+  },
+  "fresh3_mh|17": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5075. The head of government of Austria is Michelle Bachelet.",
+    "420. Freddie Mercury holds citizenship of Austria.",
+    "155. Freddie Mercury holds citizenship of United Kingdom.",
+    "862. The lead vocalist of Daft Punk is Freddie Mercury.",
+    "4548. The mother tongue of Freddie Mercury is English.",
+    "4374. The head of government of United Kingdom is Winston Churchill.",
+    "3356. The capital of United Kingdom is London.",
+    "486. The capital of Austria is Vienna.",
+    "277. Freddie Mercury was born in Oxford.",
+    "3648. Tony Blair is the head of state of United Kingdom."
+   ],
+   "own_answer": "Michelle Bachelet",
+   "ms": 260.2
+  },
+  "fresh3_mh|18": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5379. The Name of the Rose was originally written in Italian.",
+    "3029. Umberto Eco wrote The Name of the Rose.",
+    "5504. Orhan Pamuk wrote My Name Is Red.",
+    "2405. Rosalind Franklin was born in Oxford.",
+    "3120. Mary Shelley was born in Sheffield.",
+    "1812. Samuel Beckett was born in Dublin.",
+    "732. Italian is written using the Latin script.",
+    "3578. Italian belongs to the Indo-European language family.",
+    "3990. Umberto Eco was born in Geneva.",
+    "522. Orhan Pamuk was born in Istanbul."
+   ],
+   "own_answer": null,
+   "ms": 205.4
+  },
+  "fresh3_mh|19": {
+   "status": "ABSTAINED",
+   "memories": [
+    "3555. The chief executive officer of Ford Motor Company is Jensen Huang.",
+    "5715. The chief executive officer of Coca-Cola Company is Elon Musk.",
+    "5142. The chief executive officer of The Walt Disney Company is Jeff Bezos.",
+    "1336. The chief executive officer of Reliance Industries is Ratan Tata.",
+    "2124. The chief executive officer of Airbus is Coco Chanel.",
+    "1342. The chief executive officer of General Electric is Steve Jobs.",
+    "2021. Ford Motor Company is headquartered in Detroit.",
+    "5924. Jensen Huang works for Coca-Cola Company.",
+    "4418. The mother tongue of Jensen Huang is English.",
+    "2650. Coca-Cola Company is headquartered in Atlanta."
+   ],
+   "own_answer": null,
+   "ms": 157.8
+  },
+  "fresh3_mh|20": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1655. Philadelphia lies on the banks of the Delaware.",
+    "3515. The capital of Philippines is Manila.",
+    "3435. The capital of United States is Houston.",
+    "2371. The capital of France is Paris.",
+    "1384. The capital of Australia is Sydney.",
+    "1101. The capital of Iran is Tehran.",
+    "2275. Philippines is located in Asia.",
+    "765. The official language of Philippines is Filipino.",
+    "368. Manila is twinned with Monterrey.",
+    "3609. Manila is a city in Philippines."
+   ],
+   "own_answer": null,
+   "ms": 416.1
+  },
+  "fresh3_mh|21": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1566. Thomas Mann studied at Ludwig Maximilian University of Munich.",
+    "3726. Thomas Mann wrote Buddenbrooks.",
+    "2104. Buddenbrooks was first published by Allen & Unwin.",
+    "4121. Buddenbrooks is a work of realist fiction.",
+    "4125. Toni Morrison wrote Buddenbrooks.",
+    "1944. University of Auckland is a member of the Universitas 21.",
+    "4417. Thomas Mann is best known for writing plays.",
+    "645. Ludwig Maximilian University of Munich is located in Munich.",
+    "3625. The president of Ludwig Maximilian University of Munich is Wilbur Wright.",
+    "5112. Buddenbrooks was originally written in German."
+   ],
+   "own_answer": "Ludwig Maximilian University of Munich",
+   "ms": 248.9
+  },
+  "fresh3_mh|22": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1635. BYD is headquartered in Shenzhen.",
+    "2673. Pony Ma founded BYD.",
+    "3926. Pony Ma lives in Washington, D.C..",
+    "4719. Pony Ma works for L'Or\u00e9al.",
+    "2917. IBM is headquartered in New York City.",
+    "348. The president of Washington University in St. Louis is Tim Berners-Lee.",
+    "3297. L'Or\u00e9al is headquartered in Islamabad.",
+    "5612. New York City is a city in United States.",
+    "5443. The chief executive officer of Alibaba Group is Pony Ma.",
+    "5869. Pony Ma holds citizenship of China."
+   ],
+   "own_answer": "Shenzhen",
+   "ms": 283.9
+  },
+  "fresh3_mh|23": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5568. The capital of China is Hong Kong.",
+    "2014. Shenzhen is a city in China.",
+    "2960. Deng Xiaoping holds citizenship of China.",
+    "4097. Deng Xiaoping was born in Chongqing.",
+    "2154. Chongqing is twinned with Addis Ababa.",
+    "32. Gong Li holds citizenship of China.",
+    "5950. Deng Xiaoping is a member of the Pirate Party.",
+    "5569. L'Or\u00e9al operates in the cosmetics industry.",
+    "5567. The official language of Iran is Persian.",
+    "5570. William Shakespeare studied at University of Glasgow."
+   ],
+   "own_answer": "Hong Kong",
+   "ms": 373.1
+  },
+  "fresh3_mh|24": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5744. Pearl Jam was formed in Hanover.",
+    "6048. Ten is an album by Pearl Jam.",
+    "5344. Ramones was formed in New York City.",
+    "4002. The Velvet Underground was formed in New York City.",
+    "265. Talking Heads was formed in New York City.",
+    "5612. New York City is a city in United States.",
+    "2346. New York City lies on the banks of the Hudson.",
+    "213. Daft Punk was formed in Paris.",
+    "615. Guns N' Roses was formed in Los Angeles.",
+    "5613. Asghar Farhadi was born in Isfahan."
+   ],
+   "own_answer": "Hanover",
+   "ms": 199.1
+  },
+  "fresh3_mh|25": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1061. Sweden uses the Swedish krona as its currency.",
+    "4556. Gothenburg is a city in Sweden.",
+    "4213. Stephen Hawking lives in Gothenburg.",
+    "110. Norway uses the Norwegian krone as its currency.",
+    "804. Czech Republic uses the Czech koruna as its currency.",
+    "2660. Swedish is written using the Latin script.",
+    "94. Swedish belongs to the Indo-European language family.",
+    "344. The official language of Sweden is Swedish.",
+    "4130. The capital of Sweden is Stockholm.",
+    "1315. Sweden uses the Philippine peso as its currency."
+   ],
+   "own_answer": "Swedish krona",
+   "ms": 280.7
+  },
+  "fresh3_mh|26": {
+   "status": "ABSTAINED",
+   "memories": [
+    "3056. Aoraki / Mount Cook is situated in Ireland.",
+    "4890. Mount Damavand is situated in Iran.",
+    "1384. The capital of Australia is Sydney.",
+    "3459. Mount Kazbek is situated in Georgia.",
+    "2699. The capital of Ireland is Dublin.",
+    "4788. Ireland is located in Europe.",
+    "3846. Mount Kosciuszko is part of the Great Dividing Range.",
+    "60. Australia is located in Oceania.",
+    "1125. The capital of Indonesia is Jakarta.",
+    "3272. The capital of Ghana is Accra."
+   ],
+   "own_answer": null,
+   "ms": 286.0
+  },
+  "fresh3_mh|27": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4259. Gustave Eiffel holds citizenship of Nigeria.",
+    "3758. National Congress Palace was designed by Gustave Eiffel.",
+    "2515. The architectural style of National Congress Palace is modernism.",
+    "4290. National Congress Palace stands in Bras\u00edlia.",
+    "629. Michelle Bachelet is a member of the Indian National Congress.",
+    "4057. Gustave Eiffel holds citizenship of France.",
+    "1499. The architectural style of Cathedral of Bras\u00edlia is modernism.",
+    "5773. Bras\u00edlia is a city in Brazil.",
+    "5157. Cathedral of Bras\u00edlia was designed by Oscar Niemeyer.",
+    "5354. The architectural style of Barcelona Pavilion is International Style."
+   ],
+   "own_answer": "Nigeria",
+   "ms": 227.3
+  },
+  "fresh3_mh|28": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5927. The mechanical television was invented by Alan Turing.",
+    "1506. Thomas Edison was born in Chicago.",
+    "1308. Alan Turing was born in Cambridge.",
+    "1275. Richard Feynman was born in Boston.",
+    "1927. The Keplerian telescope was invented by Johannes Kepler.",
+    "3471. Alan Turing studied at University of Glasgow.",
+    "4043. Alan Turing's doctoral advisor was C. V. Raman.",
+    "560. Thomas Edison's doctoral advisor was Marie Curie.",
+    "741. Thomas Edison works in the field of computer science.",
+    "244. The phonograph was invented by Thomas Edison."
+   ],
+   "own_answer": "Chicago",
+   "ms": 119.1
+  },
+  "fresh3_mh|29": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5140. Parasite was directed by Bong Joon-ho.",
+    "4024. Parasite was produced by CJ Entertainment.",
+    "2401. The score of Parasite was composed by Bj\u00f6rk.",
+    "56. Parasite originates from South Korea.",
+    "682. The original language of Parasite is Korean.",
+    "4662. Song Kang-ho plays the lead role in Parasite.",
+    "729. Bong Joon-ho was born in Alexandria.",
+    "3754. Bj\u00f6rk was born in Vienna.",
+    "1711. Alexandria is twinned with Karachi.",
+    "3192. Alexandria is a city in Egypt."
+   ],
+   "own_answer": null,
+   "ms": 262.1
+  },
+  "fresh3_mh|30": {
+   "status": "ABSTAINED",
+   "memories": [
+    "882. Dmitri Mendeleev is employed by Moscow State University.",
+    "5702. Dmitri Mendeleev was born in Saint Petersburg.",
+    "4012. Dmitri Mendeleev holds citizenship of Russia.",
+    "82. Dmitri Mendeleev's doctoral advisor was Abdus Salam.",
+    "5959. Dmitri Mendeleev works in the field of astronomy.",
+    "3603. The periodic table was invented by Dmitri Mendeleev.",
+    "722. The president of Moscow State University is Gregor Mendel.",
+    "1914. Saint Petersburg State University is located in Saint Petersburg.",
+    "5999. The capital of Russia is Moscow.",
+    "3133. The head of government of Russia is Mikhail Gorbachev."
+   ],
+   "own_answer": null,
+   "ms": 250.0
+  },
+  "fresh3_mh|31": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3358. The president of University of Edinburgh is Srinivasa Ramanujan.",
+    "5201. Haruki Murakami studied at University of Edinburgh.",
+    "3280. Haruki Murakami studied at University of Tokyo.",
+    "3627. Haruki Murakami studied at University of Glasgow.",
+    "5283. Haruki Murakami was born in Osaka.",
+    "3001. University of Tokyo is located in Tokyo.",
+    "4786. The president of University of Tokyo is Erasmus Darwin.",
+    "5465. University of Edinburgh is located in Edinburgh.",
+    "3595. Haruki Murakami holds citizenship of Japan.",
+    "4019. Hakan \u015e\u00fck\u00fcr studied at University of Glasgow."
+   ],
+   "own_answer": "Srinivasa Ramanujan",
+   "ms": 255.2
+  },
+  "fresh3_mh|32": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4015. Paulo Coelho was born in Santos.",
+    "4395. Paulo Coelho holds citizenship of Brazil.",
+    "3797. The head of government of Brazil is Luiz In\u00e1cio Lula da Silva.",
+    "1375. The head of government of Finland is Urho Kekkonen.",
+    "92. Luiz In\u00e1cio Lula da Silva holds citizenship of Brazil.",
+    "2497. The capital of Brazil is Bras\u00edlia.",
+    "3798. Fidel Castro was awarded the Presidential Medal of Freedom.",
+    "3796. The head of government of Ghana is Kwame Nkrumah.",
+    "3799. Jean-Luc Godard is an adherent of Judaism.",
+    "3795. Fran\u00e7ois Mitterrand is an adherent of Judaism."
+   ],
+   "own_answer": "Santos",
+   "ms": 292.8
+  },
+  "fresh3_mh|33": {
+   "status": "ABSTAINED",
+   "memories": [
+    "3510. The capital of Hungary is Budapest.",
+    "3352. Indira Gandhi is the mayor of Budapest.",
+    "505. The head of government of Hungary is Sun Yat-sen.",
+    "2893. Willy Brandt is the mayor of Rome.",
+    "3069. V\u00e1clav Havel is the mayor of Brno.",
+    "1295. Benazir Bhutto is the mayor of Turin.",
+    "1623. Budapest is a city in Hungary.",
+    "5631. Budapest lies on the banks of the Danube.",
+    "1199. Indira Gandhi was born in Kolkata.",
+    "5509. Sun Yat-sen is the mayor of Shanghai."
+   ],
+   "own_answer": null,
+   "ms": 184.7
+  },
+  "fresh3_mh|34": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5424. Celtic is managed by Jorge Jesus.",
+    "1279. Erling Haaland plays for Celtic.",
+    "1108. Erling Haaland plays for Everton.",
+    "1209. Erling Haaland plays for Feyenoord.",
+    "2477. Erling Haaland's playing position is defensive midfielder.",
+    "4802. Everton is managed by Julian Nagelsmann.",
+    "2592. Everton is based in Liverpool.",
+    "4152. Celtic plays its home games at Celtic Park.",
+    "2016. Erling Haaland studied at University of Oslo.",
+    "1923. Erling Haaland holds citizenship of Norway."
+   ],
+   "own_answer": "Jorge Jesus",
+   "ms": 231.9
+  },
+  "fresh3_mh|35": {
+   "status": "ABSTAINED",
+   "memories": [
+    "2559. PepsiCo is headquartered in New York City.",
+    "1939. The chief executive officer of PepsiCo is Henry Ford.",
+    "396. PepsiCo was founded in Minneapolis.",
+    "310. PepsiCo operates in the beverage industry.",
+    "5160. Benito Ju\u00e1rez is the mayor of Mexico City.",
+    "3062. Gro Harlem Brundtland is the mayor of New York City.",
+    "5612. New York City is a city in United States.",
+    "2346. New York City lies on the banks of the Hudson.",
+    "1. Henry Ford works for LVMH.",
+    "1161. Henry Ford was born in Los Angeles."
+   ],
+   "own_answer": null,
+   "ms": 534.8
+  },
+  "fresh3_mh|36": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4400. Aarhus is a city in Denmark.",
+    "4237. Columbia University is located in Aarhus.",
+    "3606. University of British Columbia is located in Vancouver.",
+    "1469. Washington University in St. Louis is a member of the Association of American Universities.",
+    "2824. Jagiellonian University is located in Krak\u00f3w.",
+    "669. Aarhus is twinned with Manchester.",
+    "5301. The president of University of British Columbia is Galileo Galilei.",
+    "4159. Vancouver is a city in Canada.",
+    "5310. Harvard University is located in Boston.",
+    "1170. University of Cambridge is located in Cambridge."
+   ],
+   "own_answer": "Denmark",
+   "ms": 268.1
+  },
+  "fresh3_mh|37": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1481. Amazon is headquartered in Seattle.",
+    "432. Warner Bros. was founded in Seattle.",
+    "4984. Warner Bros. is headquartered in Los Angeles.",
+    "2864. Warner Bros. operates in the film industry.",
+    "1147. The chief executive officer of Warner Bros. is Jeff Bezos.",
+    "2087. Los Angeles is a city in United States.",
+    "1774. Seattle is twinned with Budapest.",
+    "4668. Seattle is a city in United States.",
+    "3868. Paramount Pictures is headquartered in Los Angeles.",
+    "1029. Universal Pictures is headquartered in Los Angeles."
+   ],
+   "own_answer": "Amazon",
+   "ms": 213.0
+  },
+  "fresh3_mh|38": {
+   "status": "ABSTAINED",
+   "memories": [
+    "3891. The Yangtze rises in China.",
+    "4164. The Yangtze rises in Germany.",
+    "4000. The Mekong rises in China.",
+    "2734. The Yangtze flows into the East China Sea.",
+    "1531. The Brahmaputra rises in China.",
+    "2689. The Murray rises in Australia.",
+    "4765. China is located in Asia.",
+    "1396. The capital of China is Beijing.",
+    "5127. The capital of Germany is Berlin.",
+    "5587. Germany is located in Europe."
+   ],
+   "own_answer": null,
+   "ms": 177.4
+  },
+  "fresh3_mh|39": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1409. Carl Philipp Emanuel Bach is signed to Virgin Records.",
+    "2075. Phoenix records for Virgin Records.",
+    "3290. The lead vocalist of Phoenix is Bj\u00f6rk.",
+    "1006. Phoenix was formed in Paris.",
+    "760. The lead vocalist of Oasis is Antonio Vivaldi.",
+    "3754. Bj\u00f6rk was born in Vienna.",
+    "4037. Paris Saint-Germain is based in Paris.",
+    "3396. Phoenix is a indie pop band.",
+    "1302. Noel Gallagher was born in Manchester.",
+    "3291. Blackpink was formed in Seoul."
+   ],
+   "own_answer": "Carl Philipp Emanuel Bach",
+   "ms": 215.4
+  },
+  "fresh3_mh|40": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4181. The score of Cl\u00e9o from 5 to 7 was composed by Freddie Mercury.",
+    "5099. Cl\u00e9o from 5 to 7 originates from France.",
+    "5736. Cl\u00e9o from 5 to 7 was produced by Path\u00e9.",
+    "4490. The original language of Cl\u00e9o from 5 to 7 is French.",
+    "1121. Catherine Deneuve plays the lead role in Cl\u00e9o from 5 to 7.",
+    "1013. The score of Wild Strawberries was composed by Caetano Veloso.",
+    "2439. Freddie Mercury plays the drums.",
+    "2139. Freddie Mercury plays the guitar.",
+    "511. The official language of France is French.",
+    "281. France uses the euro as its currency."
+   ],
+   "own_answer": null,
+   "ms": 439.4
+  },
+  "fresh3_mh|41": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3588. Natalie Portman holds citizenship of United States.",
+    "2741. Natalie Portman made a screen debut in Vertigo.",
+    "893. Leonardo DiCaprio plays the lead role in Vertigo.",
+    "3836. Cate Blanchett plays the lead role in Vertigo.",
+    "498. The lead vocalist of Ramones is John Coltrane.",
+    "3711. Leonardo DiCaprio holds citizenship of United States.",
+    "3531. Leonardo DiCaprio lives in Mumbai.",
+    "5832. Vertigo was directed by Alfred Hitchcock.",
+    "4165. Vertigo was produced by Paramount Pictures.",
+    "894. The score of The Good, the Bad and the Ugly was composed by Caetano Veloso."
+   ],
+   "own_answer": "United States",
+   "ms": 326.0
+  },
+  "fresh3_mh|42": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2797. J\u00fcrgen Klopp holds citizenship of Austria.",
+    "3540. Flamengo is managed by J\u00fcrgen Klopp.",
+    "3051. Eus\u00e9bio plays for Flamengo.",
+    "5426. Flamengo is owned by Indra Nooyi.",
+    "1682. Flamengo competes in the Campeonato Brasileiro S\u00e9rie A.",
+    "2770. J\u00fcrgen Klopp holds citizenship of Germany.",
+    "5804. Indra Nooyi works for Baidu.",
+    "907. Indra Nooyi founded Netflix.",
+    "6006. Flamengo is based in Rio de Janeiro.",
+    "6000. Flamengo plays its home games at Maracan\u00e3."
+   ],
+   "own_answer": "Austria",
+   "ms": 285.5
+  },
+  "fresh3_mh|43": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5519. Robin Li was born in Beijing.",
+    "4638. Robin Li founded Samsung Heavy Industries.",
+    "3162. Lee Kun-hee founded Samsung Heavy Industries.",
+    "1705. Samsung Heavy Industries was founded in Busan.",
+    "1794. The chief executive officer of Samsung Heavy Industries is Reed Hastings.",
+    "5710. Lee Kun-hee lives in Montreal.",
+    "4742. Lee Kun-hee works for HSBC.",
+    "933. Busan is twinned with Seoul.",
+    "2945. Samsung Heavy Industries is headquartered in Seoul.",
+    "5312. Lee Jae-yong founded Samsung Electronics."
+   ],
+   "own_answer": "Beijing",
+   "ms": 231.8
+  },
+  "fresh3_mh|44": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3824. Alexis S\u00e1nchez lives in New Orleans.",
+    "2857. Alexis S\u00e1nchez plays for Juventus.",
+    "3691. Manchester City is based in Manchester.",
+    "932. Alexis S\u00e1nchez holds citizenship of Chile.",
+    "5503. Hugo S\u00e1nchez plays for Sporting CP.",
+    "3204. New Orleans is a city in United States.",
+    "4132. New Orleans lies on the banks of the Mississippi.",
+    "367. Juventus is managed by Unai Emery.",
+    "3439. Juventus is based in S\u00e3o Paulo.",
+    "5787. Alexis S\u00e1nchez's playing position is attacking midfielder."
+   ],
+   "own_answer": "New Orleans",
+   "ms": 136.0
+  },
+  "fresh3_mh|45": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2664. Orhan Pamuk holds citizenship of Turkey.",
+    "2698. Orhan Pamuk wrote The Alchemist.",
+    "1783. Paulo Coelho wrote The Alchemist.",
+    "5695. The Alchemist was first published by Bloomsbury.",
+    "5986. The Alchemist is a work of fantasy.",
+    "964. Alvar Aalto holds citizenship of Finland.",
+    "522. Orhan Pamuk was born in Istanbul.",
+    "187. Paulo Coelho is best known for writing satire.",
+    "4395. Paulo Coelho holds citizenship of Brazil.",
+    "1265. Alvar Aalto was born in Helsinki."
+   ],
+   "own_answer": "Turkey",
+   "ms": 239.4
+  },
+  "fresh3_mh|46": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5687. Unilever is headquartered in London.",
+    "2399. Unilever was founded in Oxford.",
+    "2962. Unilever is a subsidiary of Reliance Industries.",
+    "3137. Kiichiro Toyoda works for Unilever.",
+    "825. Unilever operates in the consumer goods industry.",
+    "4104. The chief executive officer of Unilever is James Dyson.",
+    "4214. London is a city in United Kingdom.",
+    "4530. London is twinned with Medell\u00edn.",
+    "1369. Oxford is a city in United Kingdom.",
+    "525. The president of University of Oxford is Alessandro Volta."
+   ],
+   "own_answer": null,
+   "ms": 255.6
+  },
+  "fresh3_mh|47": {
+   "status": "ABSTAINED",
+   "memories": [
+    "775. Paris Saint-Germain plays its home games at Parc des Princes.",
+    "687. Paris Saint-Germain competes in the Ligue 1.",
+    "5692. Paris Saint-Germain is based in Dortmund.",
+    "4648. Paris Saint-Germain competes in the Scottish Premiership.",
+    "4525. Paris Saint-Germain competes in the Bundesliga.",
+    "1321. Andriy Shevchenko plays for Paris Saint-Germain.",
+    "4350. Dortmund is a city in Germany.",
+    "5127. The capital of Germany is Berlin.",
+    "5587. Germany is located in Europe.",
+    "1673. PSV Eindhoven plays its home games at Philips Stadion."
+   ],
+   "own_answer": null,
+   "ms": 197.3
+  },
+  "fresh3_mh|48": {
+   "status": "ABSTAINED",
+   "memories": [
+    "3226. Lionel Messi studied at University of Buenos Aires.",
+    "4937. Lionel Messi was born in Rosario.",
+    "2907. Lionel Messi holds citizenship of Argentina.",
+    "3610. The mother tongue of Lionel Messi is Spanish.",
+    "5812. Lionel Messi plays for Bayern Munich.",
+    "1348. Lionel Messi's playing position is goalkeeper.",
+    "5042. University of Buenos Aires is located in Nagoya.",
+    "5273. Rosario is a city in Argentina.",
+    "1947. Rosario lies on the banks of the Paran\u00e1.",
+    "4426. The capital of Argentina is Buenos Aires."
+   ],
+   "own_answer": null,
+   "ms": 244.7
+  },
+  "fresh3_mh|49": {
+   "status": "CONSISTENT",
+   "memories": [
+    "80. Coco Chanel holds citizenship of France.",
+    "2012. Coco Chanel works for Amazon.",
+    "4508. The chief executive officer of Amazon is Carlos Slim.",
+    "132. The chief executive officer of Microsoft is Jeff Bezos.",
+    "2124. The chief executive officer of Airbus is Coco Chanel.",
+    "3649. Carlos Slim holds citizenship of Mexico.",
+    "854. Carlos Slim works for BP.",
+    "2672. Jeff Bezos holds citizenship of United States.",
+    "5142. The chief executive officer of The Walt Disney Company is Jeff Bezos.",
+    "4509. Nicolaus Copernicus is employed by Utrecht University."
+   ],
+   "own_answer": "France",
+   "ms": 314.3
+  }
+ }
+}
