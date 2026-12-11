@@ -699,13 +699,19 @@ class RecallEngine:
         cfg = settings.get("recall.split", {}) or {}
         if checker is None or not sp.enabled(cfg):
             return None
-        first = sp.phrase(question, cfg)
-        if first is None:
+        first = sp.split(question, cfg)
+        if first[0] is None:
             return None
         per_name, width, max_steps = int(cfg.get("per_name", 12)), int(cfg.get("beams", 2)), int(cfg.get("steps", 3))
         pool, step_t = int(cfg.get("pool", 500)), float(cfg.get("step_threshold", 0.0))
         t = float(cfg["threshold"]) if cfg.get("threshold") is not None else threshold
-        forms = ["What is %s?"] + (["Who is %s?"] if cfg.get("who", False) else [])
+
+        def forms(ph, person):
+            """How a step is asked: "Who is ...?" when the model says the phrase is a person (who: model)."""
+            mode = cfg.get("who", "model")
+            if mode == "model":
+                return [("Who is %s?" if person else "What is %s?") % ph]
+            return ["What is %s?" % ph] + (["Who is %s?" % ph] if mode is True or mode == "both" else [])
         guard = bool((settings.get("recall.supersede", {}) or {}).get("value_guard", True))
         fresh = {}
 
@@ -754,7 +760,7 @@ class RecallEngine:
         beams, done = [(question, first, [], [], ())], []     # question now, its phrase, path, margins, names so far
         for step in range(max_steps + 1):
             nxt = []
-            for cur, ph, path, margins, carried in beams:
+            for cur, (ph, person), path, margins, carried in beams:
                 if ph is None:
                     found = read([cur], cur, carried)
                     for margin, answer, m in (found or [])[:1]:
@@ -763,20 +769,20 @@ class RecallEngine:
                     continue
                 if step == max_steps:
                     continue
-                found = read([f % ph for f in forms], ph, carried)
+                found = read(forms(ph, person), ph, carried)
                 if found is None and step == 0:
                     return None   # the names have no stated facts (a chat, or lower case): leave the question alone
                 for margin, answer, m in (found or [])[:width]:
                     if margin < step_t or any(m["id"] == x["id"] for x in path):
                         continue
                     after = cur.replace(ph, answer, 1)
-                    nxt.append((after, sp.phrase(after, cfg), path + [m], margins + [margin], (sp.as_name(answer),)))
+                    nxt.append((after, sp.split(after, cfg), path + [m], margins + [margin], (sp.as_name(answer),)))
             beams = nxt
             if not beams:
                 break
         if not done:
             return {"answer": None, "path": []}
-        rank = {"min": min, "sum": sum, "final": lambda ms: ms[-1]}[cfg.get("score", "min")]
+        rank = {"min": min, "sum": sum, "final": lambda ms: ms[-1]}[cfg.get("score", "sum")]
         margins, answer, path = max(done, key=lambda d: rank(d[0]))
         return {"answer": {"text": answer, "margin": round(margins[-1], 3)}, "path": path[::-1],
                 "steps": [round(x, 3) for x in margins]}

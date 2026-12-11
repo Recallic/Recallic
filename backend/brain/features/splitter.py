@@ -47,10 +47,12 @@ def _load(d):
                     super().__init__()
                     self.enc = AutoModel.from_pretrained(meta["base"])
                     self.head = nn.Linear(self.enc.config.hidden_size, 2)
+                    if meta.get("who"):
+                        self.who = nn.Linear(self.enc.config.hidden_size, 1)
 
                 def forward(self, input_ids, attention_mask):
                     h = self.enc(input_ids=input_ids, attention_mask=attention_mask).last_hidden_state
-                    return self.head(h)
+                    return self.head(h), (self.who(h[:, 0]) if meta.get("who") else None)
 
             net = Net()
             net.load_state_dict(torch.load(d / "splitter.pt", map_location="cpu"))
@@ -61,13 +63,19 @@ def _load(d):
 
 def phrase(question, cfg):
     """The innermost nested phrase of the question as written, or None for a one-step question."""
+    return split(question, cfg)[0]
+
+
+def split(question, cfg):
+    """(the innermost nested phrase or None, whether it stands for a person: None when the model does not say)."""
     import torch
     tok, net, meta = _load(model_dir(cfg))
     enc = tok(question, truncation=True, max_length=int(meta.get("max_len", 64)), return_offsets_mapping=True,
               return_tensors="pt")
     off = enc["offset_mapping"][0].tolist()
     with _lock, torch.no_grad():
-        logits = net(enc["input_ids"], enc["attention_mask"])[0]
+        logits, who = net(enc["input_ids"], enc["attention_mask"])
+    logits, who = logits[0], (bool(who[0, 0] > 0) if who is not None else None)
     sl, el = logits[:, 0].tolist(), logits[:, 1].tolist()
     best, at, n = -1e9, None, len(off)
     for i in range(1, n):
@@ -77,14 +85,14 @@ def phrase(question, cfg):
             if off[j][1] and sl[i] + el[j] > best:
                 best, at = sl[i] + el[j], (off[i][0], off[j][1])
     if at is None or best - (sl[0] + el[0]) <= float((cfg or {}).get("margin", 0.0)):
-        return None
+        return None, None
     a, b = at
     while a > 0 and question[a - 1].isalnum():       # whole words; never pull in a following 's
         a -= 1
     while b < len(question) and question[b].isalnum():
         b += 1
     out = question[a:b].strip()
-    return out if out and out != question.strip(" ?.") else None
+    return (out, who) if out and out != question.strip(" ?.") else (None, None)
 
 
 def as_name(answer):

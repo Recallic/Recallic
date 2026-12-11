@@ -25,11 +25,12 @@ class Splitter(nn.Module):
         super().__init__()
         self.enc = AutoModel.from_pretrained(base)
         self.head = nn.Linear(self.enc.config.hidden_size, 2)
+        self.who = nn.Linear(self.enc.config.hidden_size, 1)     # is the marked phrase a person?
 
     def forward(self, input_ids, attention_mask):
         h = self.enc(input_ids=input_ids, attention_mask=attention_mask).last_hidden_state
         logits = self.head(h).masked_fill(~attention_mask.bool().unsqueeze(-1), -1e4)
-        return logits[..., 0], logits[..., 1]
+        return logits[..., 0], logits[..., 1], self.who(h[:, 0]).squeeze(-1)
 
 
 def rows(path):
@@ -91,10 +92,10 @@ def predict(model, tok, data, dev, margin=0.0, bs=128):
     for k in range(0, len(data), bs):
         batch = data[k:k + bs]
         enc, _, _ = encode(tok, batch, labels=False)
-        sl, el = model(enc["input_ids"].to(dev), enc["attention_mask"].to(dev))
-        sl, el = sl.cpu().tolist(), el.cpu().tolist()
+        sl, el, wl = model(enc["input_ids"].to(dev), enc["attention_mask"].to(dev))
+        sl, el, wl = sl.cpu().tolist(), el.cpu().tolist(), wl.cpu().tolist()
         for i, r in enumerate(batch):
-            out.append(decode(r["q"], enc["offset_mapping"][i].tolist(), sl[i], el[i], margin))
+            out.append(decode(r["q"], enc["offset_mapping"][i].tolist(), sl[i], el[i], margin) + (wl[i] > 0,))
     return out
 
 
@@ -104,8 +105,10 @@ def report(name, data, preds):
     hit = sum(p[0] == (r["start"], r["end"]) for r, p in with_p)
     missed = sum(p[0] is None for r, p in with_p)
     false = sum(p[0] is not None for r, p in none)
+    typed = [(r, p) for r, p in with_p if "who" in r and p[0] is not None]
     res = {"file": name, "n": len(data), "with_phrase": len(with_p), "exact": hit, "missed": missed,
-           "other_phrase": len(with_p) - hit - missed, "no_phrase": len(none), "false_phrase": false}
+           "other_phrase": len(with_p) - hit - missed, "no_phrase": len(none), "false_phrase": false,
+           "who_what_right": sum(bool(r["who"]) == p[2] for r, p in typed), "who_what_of": len(typed)}
     print(json.dumps(res), flush=True)
     return res
 
@@ -137,14 +140,18 @@ def main():
         steps = a.epochs * (len(train) // a.bs)
         sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=a.lr, total_steps=steps, pct_start=0.1,
                                                     anneal_strategy="linear")
-        ce, n = nn.CrossEntropyLoss(), 0
+        ce, bce, n = nn.CrossEntropyLoss(), nn.BCEWithLogitsLoss(), 0
         for ep in range(a.epochs):
             model.train()
             random.shuffle(train)
             for k in range(0, len(train) - a.bs + 1, a.bs):
                 enc, s, e = encode(tok, train[k:k + a.bs])
-                sl, el = model(enc["input_ids"].to(dev), enc["attention_mask"].to(dev))
+                sl, el, wl = model(enc["input_ids"].to(dev), enc["attention_mask"].to(dev))
                 loss = ce(sl, s.to(dev)) + ce(el, e.to(dev))
+                has = (s > 0).to(dev)
+                if has.any():
+                    who = torch.tensor([float(r.get("who", 0)) for r in train[k:k + a.bs]], device=dev)
+                    loss = loss + bce(wl[has], who[has])
                 opt.zero_grad()
                 loss.backward()
                 nn.utils.clip_grad_norm_(model.parameters(), 1.0)
@@ -154,7 +161,7 @@ def main():
                 if n % 100 == 0:
                     print(f"epoch {ep + 1} step {n}/{steps} loss {loss.item():.4f}", flush=True)
         torch.save(model.state_dict(), out / "splitter.pt")
-        json.dump({"base": a.base, "max_len": MAX_LEN, "max_span": MAX_SPAN}, open(out / "splitter.json", "w"))
+        json.dump({"base": a.base, "max_len": MAX_LEN, "max_span": MAX_SPAN, "who": True}, open(out / "splitter.json", "w"))
         files = [str(pathlib.Path(a.data) / f) for f in ("val_seen.jsonl", "val_unseen.jsonl")]
     results = []
     for f in files:

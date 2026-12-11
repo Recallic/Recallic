@@ -12,8 +12,8 @@ So the label is a span of the question, or no span. The model never writes text.
     python training/splitter/generate.py OUT_DIR [N_TRAIN]
 
 Writes OUT_DIR/train.jsonl, val_seen.jsonl (same wordings, other names) and val_unseen.jsonl (relations and names the
-training file never shows). Each line: {"q", "start", "end", "span", "depth", "kind"}; start = end = -1 when there is
-no span. Everything is made up here (no benchmark question, no LLM); names are a mix of real-looking and invented
+training file never shows). Each line: {"q", "start", "end", "span", "who", "depth", "kind"}; start = end = -1 when there
+is no span; who = 1 when the phrase stands for a person. Everything is made up here (no benchmark question, no LLM); names are a mix of real-looking and invented
 ones, and many contain "of", "the", "who", "where" or "'s" so that a name is never mistaken for a nested phrase.
 """
 import json
@@ -711,14 +711,15 @@ def example(rng, names, rels, depth):
     if not c:
         return None
     start, keys = c
-    x, kind, first = names.of(start), "name", None
+    x, kind, first, who = names.of(start), "name", None, 0
     for k in keys[:-1]:
         opts = [t for t in REL[k]["np"] if allowed(t, kind)]
         if not opts:
             return None
         t = rng.choice(opts)
         x, kind = fill(t, x), np_kind(t)
-        first = first or x                      # the innermost phrase: the first one wrapped around the name
+        if first is None:                       # the innermost phrase: the first one wrapped around the name
+            first, who = x, int(REL[k]["o"] == "person")
     last = keys[-1]
     if rng.random() < 0.35:
         opts = [t for t in REL[last]["np"] if allowed(t, kind)]
@@ -735,14 +736,63 @@ def example(rng, names, rels, depth):
     if first and q.lower().startswith(first.lower()):
         first = q[:len(first)]                  # the phrase opens the question, so it took the capital
     q, first = style(rng, q, first)
-    row = {"q": q, "start": -1, "end": -1, "span": None, "depth": depth, "kind": "chain"}
-    if first:
-        if q.count(first) != 1:
+    return labelled(q, first, who, depth, "chain")
+
+
+def labelled(q, span, who, depth, kind):
+    """A row; "who" says whether the marked phrase stands for a person (the lookup asks "Who is ...?")."""
+    row = {"q": q, "start": -1, "end": -1, "span": None, "who": 0, "depth": depth, "kind": kind}
+    if span:
+        if q.count(span) != 1:
             return None
-        row["start"] = q.index(first)
-        row["end"] = row["start"] + len(first)
-        row["span"] = first
+        row["start"] = q.index(span)
+        row["end"] = row["start"] + len(span)
+        row["span"], row["who"] = span, who
     return row
+
+
+def typo(rng, text):
+    """One slip of the keyboard in a longer word: two letters swapped, one dropped or one doubled."""
+    words = text.split(" ")
+    idx = [i for i, w in enumerate(words) if len(w) >= 5 and w.isalpha()]
+    if not idx:
+        return text
+    i = rng.choice(idx)
+    w, k = words[i], rng.randrange(1, len(words[i]) - 2)
+    words[i] = rng.choice([w[:k] + w[k + 1] + w[k] + w[k + 2:], w[:k] + w[k + 1:], w[:k] + w[k] + w[k:]])
+    return " ".join(words)
+
+
+PAIR = {  # two things in one question; the first nested phrase from the left is looked up first
+    "person": ["Who is older, {a} or {b}?", "Do {a} and {b} work at the same company?", "Are {a} and {b} related?",
+               "Did {a} and {b} ever meet?", "Is {a} taller than {b}?", "Do {a} and {b} live in the same city?",
+               "Who joined first, {a} or {b}?", "Have {a} and {b} worked together?", "Does {a} know {b}?",
+               "Who earns more, {a} or {b}?"],
+    "city": ["Which is bigger, {a} or {b}?", "Is {a} closer than {b}?", "Are {a} and {b} in the same country?",
+             "How far is {a} from {b}?", "Is it colder in {a} or in {b}?"],
+    "company": ["Which is bigger, {a} or {b}?", "Did {a} buy {b}?", "Are {a} and {b} competitors?",
+                "Is {a} older than {b}?", "Which was founded first, {a} or {b}?"],
+}
+
+
+def pair(rng, names, rels):
+    """"Who is older, Dana's manager or the CEO of Acme?": mark the leftmost nested phrase."""
+    t = rng.choice(list(PAIR))
+    into = [k for k in rels if REL[k]["o"] == t]
+    sides = []
+    for _ in range(2):
+        if rng.random() < 0.6:
+            k = rng.choice(into)
+            sides.append((fill(rng.choice([n for n in REL[k]["np"] if allowed(n, "name")]), names.of(k[0])), True))
+        else:
+            sides.append((names.of(t), False))
+    (a, a_np), (b, b_np) = sides
+    if a == b:
+        return None
+    q = rng.choice(PAIR[t]).format(a=a, b=b)
+    span = a if a_np else b if b_np else None
+    q, span = style(rng, q, span)
+    return labelled(q, span, int(t == "person"), 2 if span else 1, "pair")
 
 
 def chat(rng, names):
@@ -752,17 +802,29 @@ def chat(rng, names):
                  city2=names.of("city"), co=names.of("company"), co2=names.of("company"), day=rng.choice(DAY),
                  film=names.of("film"))
     q, _ = style(rng, q, None)
-    return {"q": q, "start": -1, "end": -1, "span": None, "depth": 1, "kind": "chat"}
+    return {"q": q, "start": -1, "end": -1, "span": None, "who": 0, "depth": 1, "kind": "chat"}
 
 
 def make(rng, names, rels, n, chat_share=0.08):
     out, seen = [], set()
     while len(out) < n:
-        if rng.random() < chat_share:
+        r = rng.random()
+        if r < chat_share:
             row = chat(rng, names)
+        elif r < chat_share + 0.05:
+            row = pair(rng, names, rels)
         else:
             depth = rng.choices([1, 2, 3, 4], [40, 35, 18, 7])[0]
             row = example(rng, names, rels, depth)
+        if row and rng.random() < 0.06:          # a typo somewhere: before, inside or after the phrase
+            if row["span"]:
+                a, b, c = row["q"][:row["start"]], row["span"], row["q"][row["end"]:]
+                part = rng.randrange(3)
+                a, b, c = (typo(rng, a) if part == 0 else a, typo(rng, b) if part == 1 else b,
+                           typo(rng, c) if part == 2 else c)
+                row = labelled(a + b + c, b, row["who"], row["depth"], row["kind"])
+            else:
+                row["q"] = typo(rng, row["q"])
         if row and row["q"] not in seen:
             seen.add(row["q"])
             out.append(row)

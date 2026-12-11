@@ -459,10 +459,11 @@ recall:
     pool: 500            # keyword-search pool per name
     step_threshold: 0.0  # reader margin a step's answer must reach
     threshold: 0.0       # reader margin the final answer must reach
-    who: false           # also ask each step as "Who is ...?"
+    who: model           # a step is asked "Who is ...?" when the model says the phrase is a person; false = always
+                         # "What is ...?"; both = ask both ways and keep the surer answer
     loose: true          # among a name's facts, recall.supersede's loose rule picks the current value
     same_sentence: true  # and so does the same sentence with one name or number changed (later one is current)
-    score: min           # which chain wins: weakest step (min), sum, or final
+    score: sum           # which chain wins: the reader's margins added up (sum), the weakest step (min), or final
   multi_hop:
     enabled: true
     seeds: 3
