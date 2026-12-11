@@ -1,0 +1,3752 @@
+{
+ "fresh5_mh|0": {
+  "q": "What is the country where the league in which the Los Angeles Lakers competes is organised?",
+  "gold": [
+   "Spain"
+  ],
+  "single": "Spain",
+  "single_result": "correct",
+  "stepwise": "Spain",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "In which league does the Los Angeles Lakers compete?",
+    "own_answer": "Big Bash League",
+    "memories": [
+     "5483. The Los Angeles Lakers competes in the Big Bash League.",
+     "296. The Los Angeles Lakers was established in 1964.",
+     "2755. The home city of the Los Angeles Lakers is Venice."
+    ]
+   },
+   {
+    "recall": "In which country is the Big Bash League organised?",
+    "own_answer": "Spain",
+    "memories": [
+     "3855. The Big Bash League is organised in Spain.",
+     "25. The Big Bash League was founded in the year 2015.",
+     "1273. The title sponsor of the Big Bash League is BMW."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|1": {
+  "q": "Who is the president of the university where Frida Kahlo was educated?",
+  "gold": [
+   "Sofia Coppola"
+  ],
+  "single": "Sofia Coppola",
+  "single_result": "correct",
+  "stepwise": "Sofia Coppola",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Where was Frida Kahlo educated?",
+    "own_answer": "Kampala",
+    "memories": [
+     "1897. Reykjav\u00edk is where Frida Kahlo lives.",
+     "1727. Kampala is the city where Frida Kahlo was born.",
+     "4075. The year of birth of Frida Kahlo is 1943."
+    ]
+   },
+   {
+    "recall": "Who is the president of The Australian National University?",
+    "own_answer": "Sofia Coppola",
+    "memories": [
+     "5895. The president of the Australian National University is Sofia Coppola.",
+     "46. The founder of the Australian National University was Fyodor Dostoevsky.",
+     "5395. The National Autonomous University of Mexico was founded by Keanu Reeves."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|2": {
+  "q": "Who is the person who serves as mayor of the birthplace of Mark Twain?",
+  "gold": [
+   "Claude Monet"
+  ],
+  "single": "Based on the provided Knowledge Pool, what is the birthplace of Mark Twain is Kyoto (Memory 1, serial 4350), and the founder of Kyoto University was Lise Meitner (Memory 7, serial 496). However, the",
+  "single_result": "wrong",
+  "stepwise": "Gustave Eiffel",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "Where was Mark Twain born?",
+    "own_answer": "Kyoto",
+    "memories": [
+     "4350. The birthplace of Mark Twain is Kyoto.",
+     "2386. Mark Twain lives in Tbilisi.",
+     "1553. The country of citizenship of Mark Twain is Bulgaria."
+    ]
+   },
+   {
+    "recall": "Who is the mayor of Kyoto?",
+    "own_answer": "Gustave Eiffel",
+    "memories": [
+     "2185. Claude Monet serves as mayor of Kyoto.",
+     "1470. Sachin Tendulkar serves as mayor of Kyoto.",
+     "1475. Gustave Eiffel serves as mayor of Kyoto."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|3": {
+  "q": "Which company owns the studio that produced the film The Shining?",
+  "gold": [
+   "Volkswagen"
+  ],
+  "single": "General Dynamics",
+  "single_result": "wrong",
+  "stepwise": "Volkswagen",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who produced the film The Shining?",
+    "own_answer": "General Dynamics",
+    "memories": [
+     "3381. The director of the film The Shining is I. M. Pei.",
+     "1343. The production company of the film The Shining is General Dynamics.",
+     "4780. The film The Shining was filmed in Jeddah."
+    ]
+   },
+   {
+    "recall": "Which company owns General Dynamics?",
+    "own_answer": "Volkswagen",
+    "memories": [
+     "3284. Volkswagen owns General Dynamics as a subsidiary.",
+     "1865. The production company of the film Forrest Gump is General Dynamics.",
+     "1343. The production company of the film The Shining is General Dynamics."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|4": {
+  "q": "What language is spoken officially in the country of citizenship of Steven Spielberg?",
+  "gold": [
+   "Romanian"
+  ],
+  "single": "Cantonese",
+  "single_result": "wrong",
+  "stepwise": "Romanian",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What is the country of citizenship of Steven Spielberg?",
+    "own_answer": "Kenya",
+    "memories": [
+     "4697. Steven Spielberg lives in Vienna.",
+     "2797. Steven Spielberg is a citizen of Kenya.",
+     "2950. Steven Spielberg was born in Busan."
+    ]
+   },
+   {
+    "recall": "What language is spoken officially in Kenya?",
+    "own_answer": "Romanian",
+    "memories": [
+     "4685. Romanian is the official language of Kenya.",
+     "156. In Uganda, the official language is Czech.",
+     "544. The official language of South Africa is Swahili."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|5": {
+  "q": "Who heads \u00c9cole Polytechnique's founder's alma mater?",
+  "gold": [
+   "Bj\u00f6rk"
+  ],
+  "single": "LeBron James",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "Who founded \u00c9cole Polytechnique?",
+    "own_answer": "Chinua Achebe",
+    "memories": [
+     "1498. The founder of \u00c9cole Polytechnique was Chinua Achebe.",
+     "583. Andy Warhol was educated at \u00c9cole Polytechnique.",
+     "152. Homi J. Bhabha serves as president of \u00c9cole Polytechnique."
+    ]
+   },
+   {
+    "recall": "Where was Chinua Achebe educated?",
+    "own_answer": "Oslo",
+    "memories": [
+     "1363. The country of citizenship of Chinua Achebe is Belgium.",
+     "820. Chinua Achebe was born in Oslo.",
+     "5504. The year of birth of Chinua Achebe is 1911."
+    ]
+   },
+   {
+    "recall": "Who is educated at Oslo?",
+    "own_answer": null,
+    "memories": [
+     "3288. Oslo is a city in Kenya.",
+     "820. Chinua Achebe was born in Oslo.",
+     "5234. Oslo is the city where Katherine Johnson was born."
+    ]
+   },
+   {
+    "recall": "What is the alma mater of Chinua Achebe?",
+    "own_answer": "Oslo",
+    "memories": [
+     "4329. Chinua Achebe's place of residence is Cologne.",
+     "820. Chinua Achebe was born in Oslo.",
+     "1363. The country of citizenship of Chinua Achebe is Belgium."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|6": {
+  "q": "What is the alma mater of Renzo Piano's employer's chief executive?",
+  "gold": [
+   "Cairo University"
+  ],
+  "single": "To answer the question, we first need to identify Renzo Piano's employer(s) and their chief executive based on the knowledge pool, resolving conflicts by using the newest facts",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "Who is Renzo Piano's employer?",
+    "own_answer": "IKEA",
+    "memories": [
+     "4302. The employer of Renzo Piano is IKEA.",
+     "3295. Renzo Piano's place of residence is Melbourne.",
+     "2571. The employer of Mario Puzo is Lufthansa."
+    ]
+   },
+   {
+    "recall": "Who is the chief executive of IKEA?",
+    "own_answer": "Margaret Mitchell",
+    "memories": [
+     "1398. Margaret Mitchell is the CEO of IKEA.",
+     "1266. Akio Morita is the CEO of IKEA.",
+     "1384. Greta Gerwig is the CEO of IKEA."
+    ]
+   },
+   {
+    "recall": "What is the alma mater of Margaret Mitchell?",
+    "own_answer": "Cairo University",
+    "memories": [
+     "1484. Copenhagen is where Margaret Mitchell lives.",
+     "513. The founder of Cairo University was Margaret Mitchell.",
+     "3526. Margaret Mitchell works for ByteDance."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|7": {
+  "q": "Where does the river that flows through Johannesburg have its source?",
+  "gold": [
+   "Brazil"
+  ],
+  "single": "Based on the provided Knowledge Pool, the main river of Johannesburg is the Tigris. However, there is no information in the pool about the source of the Tigris.",
+  "single_result": "wrong",
+  "stepwise": "India",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "What river flows through Johannesburg?",
+    "own_answer": "Tigris",
+    "memories": [
+     "5185. The main river of Johannesburg is the Tigris.",
+     "21. The Mississippi River flows through Munich.",
+     "3000. The Congo River flows through Cape Town."
+    ]
+   },
+   {
+    "recall": "Where does the Tigris have its source?",
+    "own_answer": "India",
+    "memories": [
+     "3041. The source of the Tiber is in India.",
+     "2669. South Africa is where the Danube has its source.",
+     "1329. Georgia is where the Rh\u00f4ne has its source."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|8": {
+  "q": "What is the national sport of the country where the league Celtic plays in is organised?",
+  "gold": [
+   "volleyball"
+  ],
+  "single": "Answer: handball",
+  "single_result": "wrong",
+  "stepwise": "table tennis",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "Which country is the league that Celtic plays in organised in?",
+    "own_answer": "Pakistan Super League",
+    "memories": [
+     "3873. The Pakistan Super League is the league in which Celtic plays.",
+     "2845. The National Football League is organised in Spain.",
+     "5915. The Scottish Premiership is the league in which Chelsea plays."
+    ]
+   },
+   {
+    "recall": "What is the national sport of Pakistan?",
+    "own_answer": "table tennis",
+    "memories": [
+     "4092. The sport played in the Pakistan Super League is table tennis.",
+     "3876. The national sport of Tanzania is badminton.",
+     "3771. Cricket is the national sport of North Korea."
+    ]
+   },
+   {
+    "recall": "What is the national sport of Pakistan?",
+    "own_answer": "table tennis",
+    "memories": [
+     "4092. The sport played in the Pakistan Super League is table tennis.",
+     "3876. The national sport of Tanzania is badminton.",
+     "3771. Cricket is the national sport of North Korea."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|9": {
+  "q": "At which university was the lead singer of Kraftwerk educated?",
+  "gold": [
+   "University of Tokyo"
+  ],
+  "single": "Based on the provided Knowledge Pool, the lead singer of Led Zeppelin is Steven Spielberg, and Steven Spielberg is a graduate of the University of Zurich. However, since the question asks about",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "Who is the lead singer of Kraftwerk?",
+    "own_answer": null,
+    "memories": [
+     "1590. The lead singer of The Who is Alex Ferguson.",
+     "1521. The lead singer of Led Zeppelin is Steven Spielberg.",
+     "2097. The lead singer of The Smiths is Ronaldo Naz\u00e1rio."
+    ]
+   },
+   {
+    "recall": "Who is the lead singer of Kraftwerk?",
+    "own_answer": null,
+    "memories": [
+     "1590. The lead singer of The Who is Alex Ferguson.",
+     "1521. The lead singer of Led Zeppelin is Steven Spielberg.",
+     "2097. The lead singer of The Smiths is Ronaldo Naz\u00e1rio."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|10": {
+  "q": "In what year was the currency of the country of citizenship of C. V. Raman first issued?",
+  "gold": [
+   "1998"
+  ],
+  "single": "Based on the provided Knowledge Pool, C. V. Raman's place of residence is Taipei (Memory 3). Taipei is the capital city of Greece (Memory 9).",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "What is the country of citizenship of C. V. Raman?",
+    "own_answer": "Uganda",
+    "memories": [
+     "4065. C. V. Raman's place of residence is Taipei.",
+     "3399. C. V. Raman is a citizen of Uganda.",
+     "3944. C. V. Raman was educated at Jagiellonian University."
+    ]
+   },
+   {
+    "recall": "What is the currency of Uganda?",
+    "own_answer": "Swedish krona",
+    "memories": [
+     "4245. The Swedish krona is the official currency of Uganda.",
+     "4843. The Chinese yuan is the official currency of Canada.",
+     "156. In Uganda, the official language is Czech."
+    ]
+   },
+   {
+    "recall": "In what year was the Swedish krona first issued?",
+    "own_answer": null,
+    "memories": [
+     "4245. The Swedish krona is the official currency of Uganda.",
+     "284. The Israeli new shekel was first issued in the year 1749.",
+     "3950. The Polish z\u0142oty was first issued in the year 1970."
+    ]
+   },
+   {
+    "recall": "In what year was the Swedish krona first issued?",
+    "own_answer": null,
+    "memories": [
+     "4245. The Swedish krona is the official currency of Uganda.",
+     "284. The Israeli new shekel was first issued in the year 1749.",
+     "3950. The Polish z\u0142oty was first issued in the year 1970."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|11": {
+  "q": "Who is the head of state of the country the Big Bash League is based in?",
+  "gold": [
+   "Mark Zuckerberg"
+  ],
+  "single": "Mark Zuckerberg",
+  "single_result": "correct",
+  "stepwise": "Mark Zuckerberg",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What country is the Big Bash League based in?",
+    "own_answer": "Spain",
+    "memories": [
+     "3855. The Big Bash League is organised in Spain.",
+     "1273. The title sponsor of the Big Bash League is BMW.",
+     "25. The Big Bash League was founded in the year 2015."
+    ]
+   },
+   {
+    "recall": "Who is the head of state of Spain?",
+    "own_answer": "Mark Zuckerberg",
+    "memories": [
+     "3375. Spain is led by head of state Mark Zuckerberg.",
+     "3370. The head of state of Brazil is Ludwig van Beethoven.",
+     "277. The head of state of Serbia is Richard Branson."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|12": {
+  "q": "What is the headquarters city of the title sponsor of the Argentine Primera Divisi\u00f3n?",
+  "gold": [
+   "Zagreb"
+  ],
+  "single": "Based on the provided Knowledge Pool, Alibaba is the title sponsor of the Argentine Primera Divisi\u00f3n. (Note: The provided knowledge pool mentions that Alibaba is a subsidiary of Toyota, but does",
+  "single_result": "wrong",
+  "stepwise": "Zagreb",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is the title sponsor of the Argentine Primera Divisi\u00f3n?",
+    "own_answer": "Alibaba",
+    "memories": [
+     "4310. The title sponsor of the Argentine Primera Divisi\u00f3n is Alibaba.",
+     "3136. The title sponsor of La Liga is Meta.",
+     "81. AC Milan competes in the Argentine Primera Divisi\u00f3n."
+    ]
+   },
+   {
+    "recall": "What is the headquarters city of Alibaba?",
+    "own_answer": "Zagreb",
+    "memories": [
+     "592. Zagreb is home to the headquarters of Alibaba.",
+     "5117. The headquarters of Tencent are in Kuwait City.",
+     "4270. The headquarters of HSBC are in Guatemala City."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|13": {
+  "q": "Which river flows through the birthplace of the person who serves as mayor of Lima?",
+  "gold": [
+   "Dnieper"
+  ],
+  "single": "Jordan River",
+  "single_result": "wrong",
+  "stepwise": "The Dnieper",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who serves as mayor of Lima?",
+    "own_answer": "Johann Sebastian Bach",
+    "memories": [
+     "1528. Johann Sebastian Bach serves as mayor of Lima.",
+     "2689. Lata Mangeshkar serves as mayor of Venice.",
+     "2710. Abraham Lincoln serves as mayor of Amman."
+    ]
+   },
+   {
+    "recall": "What is the birthplace of Johann Sebastian Bach?",
+    "own_answer": "Vienna",
+    "memories": [
+     "144. The country of citizenship of Johann Sebastian Bach is the Netherlands.",
+     "129. The birthplace of Johann Sebastian Bach is Vienna.",
+     "1295. The native language of Johann Sebastian Bach is Tagalog."
+    ]
+   },
+   {
+    "recall": "Which river flows through Vienna?",
+    "own_answer": "The Dnieper",
+    "memories": [
+     "4936. The Dnieper flows through Vienna.",
+     "21. The Mississippi River flows through Munich.",
+     "1368. The Jordan River flows through Amsterdam."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|14": {
+  "q": "In which country does the river that flows through the city where IKEA is headquartered rise?",
+  "gold": [
+   "Georgia"
+  ],
+  "single": "Based on the provided Knowledge Pool, IKEA is headquartered in Florence. However, there is no mention in the knowledge pool of a river flowing through Florence. \n\nWait, let'",
+  "single_result": "wrong",
+  "stepwise": "South Africa",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "Where is IKEA headquartered?",
+    "own_answer": "Florence",
+    "memories": [
+     "3080. London is home to the headquarters of IKEA.",
+     "2522. Florence is home to the headquarters of IKEA.",
+     "1266. Akio Morita is the CEO of IKEA."
+    ]
+   },
+   {
+    "recall": "Where is the river that flows through Florence?",
+    "own_answer": null,
+    "memories": [
+     "1770. The city of Florence was established in 1756.",
+     "3000. The Congo River flows through Cape Town.",
+     "1373. The Murray River flows through Nagoya."
+    ]
+   },
+   {
+    "recall": "Which river flows through Florence?",
+    "own_answer": "Yellow River",
+    "memories": [
+     "140. The source of the Yellow River is in Germany.",
+     "1449. The Yellow River flows through Kolkata.",
+     "3000. The Congo River flows through Cape Town."
+    ]
+   },
+   {
+    "recall": "Where is the source of the Danube?",
+    "own_answer": "South Africa",
+    "memories": [
+     "2669. South Africa is where the Danube has its source.",
+     "140. The source of the Yellow River is in Germany.",
+     "4864. The source of the Loire is in Ukraine."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|15": {
+  "q": "In what country does the city in which the Centre Pompidou is located lie?",
+  "gold": [
+   "Republic of the Congo"
+  ],
+  "single": "Democratic Republic of the Congo",
+  "single_result": "correct",
+  "stepwise": "Republic of the Congo",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Where is the Centre Pompidou located?",
+    "own_answer": "Lahore",
+    "memories": [
+     "1825. The Centre Pompidou stands in Lahore.",
+     "805. The home ground of Fenerbah\u00e7e is the Centre Pompidou.",
+     "1790. The Centre Pompidou stands in Accra."
+    ]
+   },
+   {
+    "recall": "Where does Lahore lie?",
+    "own_answer": "Vistula",
+    "memories": [
+     "2986. Lahore lies on the Vistula.",
+     "539. The Republic of the Congo is the country where Lahore is located.",
+     "3613. Lahore is where Rem Koolhaas lives."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|16": {
+  "q": "In what country does the city Oprah Winfrey was born in lie?",
+  "gold": [
+   "France"
+  ],
+  "single": "Based on the provided Knowledge Pool, the facts state that Oprah Winfrey lives in Perth (Memory 2), but there is no information in the pool about the city where Oprah Winfrey was",
+  "single_result": "wrong",
+  "stepwise": "Ghana",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "Where was Oprah Winfrey born?",
+    "own_answer": "1916",
+    "memories": [
+     "5302. The native language of Oprah Winfrey is Finnish.",
+     "3497. Oprah Winfrey was born in the year 1916.",
+     "3101. Perth is where Oprah Winfrey lives."
+    ]
+   },
+   {
+    "recall": "Where was the city born in 1916?",
+    "own_answer": null,
+    "memories": [
+     "3143. New York City is the city where Hayao Miyazaki was born.",
+     "1785. Panama City is the city where Peter Jackson was born.",
+     "3497. Oprah Winfrey was born in the year 1916."
+    ]
+   },
+   {
+    "recall": "What city was Oprah Winfrey born in?",
+    "own_answer": "Perth",
+    "memories": [
+     "5906. The mayor of Seoul is Oprah Winfrey.",
+     "3497. Oprah Winfrey was born in the year 1916.",
+     "3101. Perth is where Oprah Winfrey lives."
+    ]
+   },
+   {
+    "recall": "What country is Perth in?",
+    "own_answer": "Ghana",
+    "memories": [
+     "2044. Perth is a city in Ghana.",
+     "4960. The population of Perth is 12,589,000.",
+     "784. Perth lies on the Ob."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|17": {
+  "q": "Who is the mayor of the city in which Bayern Munich's home ground is located?",
+  "gold": [
+   "Ricky Martin"
+  ],
+  "single": "Based on the provided memories, Bayern Munich's home ground is the Allianz Arena (Memory 1), and Perth is the home city of Bayern Munich (Memory 2, which",
+  "single_result": "wrong",
+  "stepwise": "Mary Shelley",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "Where is Bayern Munich's home ground located?",
+    "own_answer": "Allianz Arena",
+    "memories": [
+     "1299. The home ground of Bayern Munich is the Allianz Arena.",
+     "4916. The home ground of Atl\u00e9tico Madrid is Big Ben.",
+     "805. The home ground of Fenerbah\u00e7e is the Centre Pompidou."
+    ]
+   },
+   {
+    "recall": "Who is the mayor of Munich?",
+    "own_answer": "Mary Shelley",
+    "memories": [
+     "1859. The mayor of Munich is Mary Shelley.",
+     "4148. The mayor of Brussels is Steven Spielberg.",
+     "19. The mayor of Turin is Jamsetji Tata."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|18": {
+  "q": "What is the country whose citizenship the CEO of IKEA holds?",
+  "gold": [
+   "Saudi Arabia"
+  ],
+  "single": "Belgium",
+  "single_result": "wrong",
+  "stepwise": "Saudi Arabia",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is the CEO of IKEA?",
+    "own_answer": "Margaret Mitchell",
+    "memories": [
+     "1398. Margaret Mitchell is the CEO of IKEA.",
+     "1266. Akio Morita is the CEO of IKEA.",
+     "1384. Greta Gerwig is the CEO of IKEA."
+    ]
+   },
+   {
+    "recall": "What is the country whose citizenship Margaret Mitchell holds?",
+    "own_answer": "Saudi Arabia",
+    "memories": [
+     "1042. The country of citizenship of Margaret Mitchell is Saudi Arabia.",
+     "5984. Margaret Thatcher holds the citizenship of Qatar.",
+     "3187. Margaret Mitchell was born in Lahore."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|19": {
+  "q": "What sport does the country Olympique Lyonnais' coach is a citizen of have as its national sport?",
+  "gold": [
+   "cycling"
+  ],
+  "single": "Based on the provided Knowledge Pool, Olympique Lyonnais is a basketball team (plays in the National Basketball Association), but based on the location/entity mappings provided, let'",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "Who is the coach of Olympique Lyonnais?",
+    "own_answer": null,
+    "memories": [
+     "5790. Olympique Lyonnais is based in Tokyo.",
+     "1082. Olympique Lyonnais plays in the National Basketball Association.",
+     "5693. The home ground of Olympique Lyonnais is the Lotus Temple."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|20": {
+  "q": "Who founded the company that owns the company that employs Ella Fitzgerald?",
+  "gold": [
+   "Denzel Washington"
+  ],
+  "single": "Woody Allen",
+  "single_result": "wrong",
+  "stepwise": "Louis Armstrong",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "Who employs Ella Fitzgerald?",
+    "own_answer": "Paramount Pictures",
+    "memories": [
+     "3627. Ella Fitzgerald is the CEO of Paramount Pictures.",
+     "1712. The native language of Ella Fitzgerald is Arabic.",
+     "2604. Ella Fitzgerald's place of residence is Riyadh."
+    ]
+   },
+   {
+    "recall": "Who owns Paramount Pictures?",
+    "own_answer": "Louis Armstrong",
+    "memories": [
+     "5496. The founder of Paramount Pictures is Louis Armstrong.",
+     "1510. HarperCollins owns Columbia Pictures as a subsidiary.",
+     "3094. Universal Pictures owns Peugeot as a subsidiary."
+    ]
+   },
+   {
+    "recall": "Who founded Louis Armstrong?",
+    "own_answer": null,
+    "memories": [
+     "4489. Reliance Industries was founded by Louis Armstrong.",
+     "3786. Lance Armstrong founded Nintendo.",
+     "279. The year of birth of Louis Armstrong is 1933."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|21": {
+  "q": "Which currency is used in the country of citizenship of Andy Warhol?",
+  "gold": [
+   "Indonesian rupiah"
+  ],
+  "single": "Based on the provided Knowledge Pool, what is the native language of Andy Warhol? (Note: The newest fact about Andy Warhol's native language or mother tongue takes precedence).",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "What is the country of citizenship of Andy Warhol?",
+    "own_answer": "Croatian",
+    "memories": [
+     "2376. Antwerp is where Andy Warhol lives.",
+     "1300. Andy Warhol is employed by Delta Air Lines.",
+     "1717. Andy Warhol speaks Croatian as a native language."
+    ]
+   },
+   {
+    "recall": "What is the country of citizenship of Andy Warhol?",
+    "own_answer": "Croatian",
+    "memories": [
+     "2376. Antwerp is where Andy Warhol lives.",
+     "1300. Andy Warhol is employed by Delta Air Lines.",
+     "1717. Andy Warhol speaks Croatian as a native language."
+    ]
+   },
+   {
+    "recall": "What is the country of citizenship of Andy Warhol?",
+    "own_answer": "Croatian",
+    "memories": [
+     "2376. Antwerp is where Andy Warhol lives.",
+     "1300. Andy Warhol is employed by Delta Air Lines.",
+     "1717. Andy Warhol speaks Croatian as a native language."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|22": {
+  "q": "Where was the person who runs Nokia educated?",
+  "gold": [
+   "University of Tokyo"
+  ],
+  "single": "University of Zurich",
+  "single_result": "wrong",
+  "stepwise": "\u00c9cole Polytechnique",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "Who runs Nokia?",
+    "own_answer": "Bill Gates",
+    "memories": [
+     "3240. The designer of the Nokia 3310 is Bill Gates.",
+     "3019. Usain Bolt is the CEO of Nokia.",
+     "3626. The headquarters of Nokia are in Ho Chi Minh City."
+    ]
+   },
+   {
+    "recall": "Who is the CEO of Nokia?",
+    "own_answer": "Usain Bolt",
+    "memories": [
+     "3019. Usain Bolt is the CEO of Nokia.",
+     "2333. Amitabh Bachchan founded Nokia.",
+     "3240. The designer of the Nokia 3310 is Bill Gates."
+    ]
+   },
+   {
+    "recall": "Where was Usain Bolt educated?",
+    "own_answer": "The University of Tokyo",
+    "memories": [
+     "5367. The University of Tokyo is the alma mater of Usain Bolt.",
+     "1287. Usain Bolt lives in Los Angeles.",
+     "4985. The birthplace of Usain Bolt is Krak\u00f3w."
+    ]
+   },
+   {
+    "recall": "What is the alma mater of Usain Bolt?",
+    "own_answer": "Los Angeles",
+    "memories": [
+     "1287. Usain Bolt lives in Los Angeles.",
+     "5502. The University of Tokyo is the alma mater of Le Corbusier.",
+     "4985. The birthplace of Usain Bolt is Krak\u00f3w."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|23": {
+  "q": "What river does the city IKEA is based in lie on?",
+  "gold": [
+   "Rh\u00f4ne"
+  ],
+  "single": "Based on the provided Knowledge Pool, IKEA has headquarters in Florence (Memory 5) and London (Memory 10). Since London has a larger serial number (308",
+  "single_result": "wrong",
+  "stepwise": "Danube",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "What city is IKEA based in?",
+    "own_answer": "Florence",
+    "memories": [
+     "3080. London is home to the headquarters of IKEA.",
+     "2522. Florence is home to the headquarters of IKEA.",
+     "2972. IKEA was founded by Isaac Newton."
+    ]
+   },
+   {
+    "recall": "What river does Florence lie on?",
+    "own_answer": "Danube",
+    "memories": [
+     "4429. Florence lies on the Danube.",
+     "121. The main river of Turin is the Congo River.",
+     "1770. The city of Florence was established in 1756."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|24": {
+  "q": "What is the city where the home ground of Fenerbah\u00e7e stands?",
+  "gold": [
+   "Lahore"
+  ],
+  "single": "Paris",
+  "single_result": "wrong",
+  "stepwise": "Sofia",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "What is the home ground of Fenerbah\u00e7e?",
+    "own_answer": "Centre Pompidou",
+    "memories": [
+     "1457. The home city of Fenerbah\u00e7e is Sofia.",
+     "805. The home ground of Fenerbah\u00e7e is the Centre Pompidou.",
+     "4952. The home ground of Galatasaray is Wankhede Stadium."
+    ]
+   },
+   {
+    "recall": "What is the home city of Fenerbah\u00e7e?",
+    "own_answer": "Sofia",
+    "memories": [
+     "1457. The home city of Fenerbah\u00e7e is Sofia.",
+     "805. The home ground of Fenerbah\u00e7e is the Centre Pompidou.",
+     "2766. The home city of Galatasaray is Cape Town."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|25": {
+  "q": "Where is the home ground of SSC Napoli?",
+  "gold": [
+   "Abu Dhabi"
+  ],
+  "single": "Maracan\u00e3 Stadium",
+  "single_result": "wrong",
+  "stepwise": "Maracan\u00e3 Stadium",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "What is the home ground of SSC Napoli?",
+    "own_answer": "Maracan\u00e3 Stadium",
+    "memories": [
+     "4183. SSC Napoli is based in Madrid.",
+     "1746. SSC Napoli plays its home matches at the Maracan\u00e3 Stadium.",
+     "1683. SSC Napoli was founded in the year 1993."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|26": {
+  "q": "Who designed the venue where Inter Miami plays its home matches?",
+  "gold": [
+   "Jack Nicholson"
+  ],
+  "single": "Jack Nicholson",
+  "single_result": "correct",
+  "stepwise": "Jack Nicholson",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Where does Inter Miami play its home matches?",
+    "own_answer": "Heydar Aliyev Center",
+    "memories": [
+     "4516. Inter Miami plays its home matches at the Heydar Aliyev Center.",
+     "4667. Inter Milan plays its home matches at the Willis Tower.",
+     "2889. The home city of Inter Milan is Ankara."
+    ]
+   },
+   {
+    "recall": "Who designed the Heydar Aliyev Center?",
+    "own_answer": "Jack Nicholson",
+    "memories": [
+     "4862. The architect of the Heydar Aliyev Center is Jack Nicholson.",
+     "1391. The Heydar Aliyev Center is located in the city of Dublin.",
+     "5673. Construction of the Heydar Aliyev Center was finished in 1832."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|27": {
+  "q": "What is the place of residence of the founder of the record label of the album Kind of Blue?",
+  "gold": [
+   "Montreal"
+  ],
+  "single": "To answer the question, let's trace the facts based on the rules provided (resolving conflicts by choosing the newest fact with the largest serial number):\n\n1. The record",
+  "single_result": "wrong",
+  "stepwise": "Montreal",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is the record label of the album Kind of Blue?",
+    "own_answer": "Mastercard",
+    "memories": [
+     "2516. The record label of the album Kind of Blue is Mastercard.",
+     "621. The album Kind of Blue was recorded by The Beach Boys.",
+     "2593. The producer of the album Kind of Blue is Simone Biles."
+    ]
+   },
+   {
+    "recall": "Who is the founder of Mastercard?",
+    "own_answer": "Sundar Pichai",
+    "memories": [
+     "4837. Mastercard was founded in the year 1990.",
+     "3111. The founder of Mastercard is Sundar Pichai.",
+     "4186. J. K. Rowling is the CEO of Mastercard."
+    ]
+   },
+   {
+    "recall": "What is the place of residence of Sundar Pichai?",
+    "own_answer": "Montreal",
+    "memories": [
+     "5567. Sundar Pichai holds the citizenship of Ethiopia.",
+     "4154. Sundar Pichai lives in Montreal.",
+     "5399. Munich is the city where Sundar Pichai was born."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|28": {
+  "q": "Which company employs the person who heads the University of Amsterdam?",
+  "gold": [
+   "Infosys"
+  ],
+  "single": "Pixar",
+  "single_result": "wrong",
+  "stepwise": "Infosys",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who heads the University of Amsterdam?",
+    "own_answer": "Satyajit Ray",
+    "memories": [
+     "2201. The president of the University of Amsterdam is Lionel Messi.",
+     "1842. The University of Amsterdam was founded by Satyajit Ray.",
+     "4860. The University of Amsterdam has its main campus in Beirut."
+    ]
+   },
+   {
+    "recall": "Which company employs Lionel Messi?",
+    "own_answer": "Infosys",
+    "memories": [
+     "3940. Lionel Messi is employed by Infosys.",
+     "2603. The founder of Lenovo is Lionel Messi.",
+     "3839. Lionel Messi's place of residence is Jerusalem."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|29": {
+  "q": "In what year was the city Johann Sebastian Bach was born in founded?",
+  "gold": [
+   "1849"
+  ],
+  "single": "1849",
+  "single_result": "correct",
+  "stepwise": "1849",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "In what city was Johann Sebastian Bach born?",
+    "own_answer": "Vienna",
+    "memories": [
+     "5000. Johann Sebastian Bach was born in the year 1937.",
+     "129. The birthplace of Johann Sebastian Bach is Vienna.",
+     "144. The country of citizenship of Johann Sebastian Bach is the Netherlands."
+    ]
+   },
+   {
+    "recall": "In what year was Vienna founded?",
+    "own_answer": "1849",
+    "memories": [
+     "4028. Vienna was founded in the year 1849.",
+     "4820. The University of Vienna was established in 1825.",
+     "3639. Kyiv was founded in the year 1495."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|30": {
+  "q": "What is the population of the city where the venue where the Golden State Warriors plays its home matches stands?",
+  "gold": [
+   "8,271,000",
+   "8271000"
+  ],
+  "single": "Based on the provided memories, the home ground of the Golden State Warriors is the Louvre Pyramid (Memory 2). However, there is no information in the knowledge pool regarding the population",
+  "single_result": "wrong",
+  "stepwise": "8,271,000",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Where do the Golden State Warriors play their home matches?",
+    "own_answer": "Islamabad",
+    "memories": [
+     "5655. Islamabad is the home city of the Golden State Warriors.",
+     "337. The home ground of the Golden State Warriors is the Louvre Pyramid.",
+     "2786. The Golden State Warriors competes in Ligue 1."
+    ]
+   },
+   {
+    "recall": "What is the home ground of the Golden State Warriors?",
+    "own_answer": "Islamabad",
+    "memories": [
+     "5655. Islamabad is the home city of the Golden State Warriors.",
+     "337. The home ground of the Golden State Warriors is the Louvre Pyramid.",
+     "447. The Golden State Warriors was established in 1969."
+    ]
+   },
+   {
+    "recall": "Where is the Louvre Pyramid located?",
+    "own_answer": "Minsk",
+    "memories": [
+     "553. Minsk is where the Louvre Pyramid stands.",
+     "337. The home ground of the Golden State Warriors is the Louvre Pyramid.",
+     "3648. The Louvre Pyramid is owned by Tata Motors."
+    ]
+   },
+   {
+    "recall": "What is the population of Minsk?",
+    "own_answer": "8,271,000",
+    "memories": [
+     "3763. The population of Minsk is 8,271,000.",
+     "5896. The city of Minsk was established in 865.",
+     "1185. Morocco is the country where Minsk is located."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|31": {
+  "q": "What language is the mother tongue of Leiden University's president?",
+  "gold": [
+   "Swedish"
+  ],
+  "single": "Swedish",
+  "single_result": "correct",
+  "stepwise": "Swedish",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is the president of Leiden University?",
+    "own_answer": "Robbie Williams",
+    "memories": [
+     "5999. Leiden University is headed by its president, Robbie Williams.",
+     "4980. The founder of Leiden University was Satyajit Ray.",
+     "711. Leiden University has its main campus in Jeddah."
+    ]
+   },
+   {
+    "recall": "What is the mother tongue of Robbie Williams?",
+    "own_answer": "Swedish",
+    "memories": [
+     "5343. Robbie Williams speaks Swedish as a native language.",
+     "2149. Robbie Williams holds the citizenship of Egypt.",
+     "1562. The employer of Robbie Williams is Starbucks."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|32": {
+  "q": "Which language family does the language that is official in the country where La Liga is organised belong to?",
+  "gold": [
+   "Uralic"
+  ],
+  "single": "Afroasiatic",
+  "single_result": "wrong",
+  "stepwise": "Uralic",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Where is La Liga organised?",
+    "own_answer": "Ghana",
+    "memories": [
+     "5845. La Liga is organised in Ghana.",
+     "2845. The National Football League is organised in Spain.",
+     "1998. La Liga was established in 1883."
+    ]
+   },
+   {
+    "recall": "Which language is official in Ghana?",
+    "own_answer": "Serbian",
+    "memories": [
+     "5219. In Ghana, the official language is Serbian.",
+     "238. Arabic is the official language of Senegal.",
+     "544. The official language of South Africa is Swahili."
+    ]
+   },
+   {
+    "recall": "Which language family does Serbian belong to?",
+    "own_answer": "Uralic",
+    "memories": [
+     "4629. Serbian is a member of the Uralic family of languages.",
+     "4948. Portuguese belongs to the Dravidian language family.",
+     "3314. Spanish belongs to the Austronesian language family."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|33": {
+  "q": "What is the country where the league in which PSV Eindhoven competes is organised?",
+  "gold": [
+   "New Zealand"
+  ],
+  "single": "Pakistan",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "Which league does PSV Eindhoven compete in?",
+    "own_answer": "Pakistan Super League",
+    "memories": [
+     "663. PSV Eindhoven plays in the Pakistan Super League.",
+     "571. The home city of PSV Eindhoven is Panama City.",
+     "5604. The head coach of PSV Eindhoven is Ronaldinho."
+    ]
+   },
+   {
+    "recall": "Which country organizes the Pakistan Super League?",
+    "own_answer": null,
+    "memories": [
+     "663. PSV Eindhoven plays in the Pakistan Super League.",
+     "4092. The sport played in the Pakistan Super League is table tennis.",
+     "4705. The Pakistan Super League is sponsored by Bloomsbury Publishing."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|34": {
+  "q": "Who is the head of state of the country where Steven Spielberg's city of residence is located?",
+  "gold": [
+   "Tu Youyou"
+  ],
+  "single": "To find the answer, we need to trace the steps based on the knowledge pool and resolve any conflicts using the newest facts (larger serial numbers):\n\n1. **Steven Spielberg'",
+  "single_result": "wrong",
+  "stepwise": "Tu Youyou",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Where does Steven Spielberg live?",
+    "own_answer": "Vienna",
+    "memories": [
+     "4697. Steven Spielberg lives in Vienna.",
+     "2950. Steven Spielberg was born in Busan.",
+     "5447. The employer of Steven Spielberg is IKEA."
+    ]
+   },
+   {
+    "recall": "Who is the head of state of Vienna?",
+    "own_answer": null,
+    "memories": [
+     "1309. The head of state of Hungary is Vincent van Gogh.",
+     "3370. The head of state of Brazil is Ludwig van Beethoven.",
+     "4788. The head of state of Romania is Freddie Mercury."
+    ]
+   },
+   {
+    "recall": "What is the country of Vienna?",
+    "own_answer": "Bulgaria",
+    "memories": [
+     "3568. Bulgaria is the country where Vienna is located.",
+     "4247. Austria is a country in Oceania.",
+     "391. Austria is the country where Zagreb is located."
+    ]
+   },
+   {
+    "recall": "Who is the head of state of Bulgaria?",
+    "own_answer": "Tu Youyou",
+    "memories": [
+     "4238. The head of state of Bulgaria is Tu Youyou.",
+     "1309. The head of state of Hungary is Vincent van Gogh.",
+     "277. The head of state of Serbia is Richard Branson."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|35": {
+  "q": "Which city does the Australian National University's president live in?",
+  "gold": [
+   "London"
+  ],
+  "single": "To determine which city the Australian National University's president lives in, we follow these steps based on the provided Knowledge Pool:\n\n1. Find the president of the Australian National University",
+  "single_result": "wrong",
+  "stepwise": "London",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is the president of the Australian National University?",
+    "own_answer": "Sofia Coppola",
+    "memories": [
+     "5895. The president of the Australian National University is Sofia Coppola.",
+     "46. The founder of the Australian National University was Fyodor Dostoevsky.",
+     "5395. The National Autonomous University of Mexico was founded by Keanu Reeves."
+    ]
+   },
+   {
+    "recall": "Where does Sofia Coppola live?",
+    "own_answer": "London",
+    "memories": [
+     "5052. London is where Sofia Coppola lives.",
+     "781. The country of citizenship of Sofia Coppola is Pakistan.",
+     "4399. Sofia Coppola was born in New York City."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|36": {
+  "q": "Who governs Frida Kahlo's city of residence as mayor?",
+  "gold": [
+   "Antoni Gaud\u00ed"
+  ],
+  "single": "Carlo Ancelotti",
+  "single_result": "wrong",
+  "stepwise": "Antoni Gaud\u00ed",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Where did Frida Kahlo live?",
+    "own_answer": "Reykjav\u00edk",
+    "memories": [
+     "2035. Colombo is where Frida Kahlo lives.",
+     "1897. Reykjav\u00edk is where Frida Kahlo lives.",
+     "1727. Kampala is the city where Frida Kahlo was born."
+    ]
+   },
+   {
+    "recall": "Who governs Colombo as mayor?",
+    "own_answer": "Antoni Gaud\u00ed",
+    "memories": [
+     "1981. The mayor of Colombo is Antoni Gaud\u00ed.",
+     "3919. Bangkok is governed by mayor Chris Martin.",
+     "4024. Helsinki is governed by mayor Coco Chanel."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|37": {
+  "q": "What is the official language of the country in which the Tigris has its source?",
+  "gold": [
+   "Bengali"
+  ],
+  "single": "Based on the provided Knowledge Pool, there is no mention of the Tigris in the memories. Could you please provide the relevant memory or ask another question based on the knowledge pool?",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "Where does the Tigris have its source?",
+    "own_answer": "India",
+    "memories": [
+     "3041. The source of the Tiber is in India.",
+     "2669. South Africa is where the Danube has its source.",
+     "1329. Georgia is where the Rh\u00f4ne has its source."
+    ]
+   },
+   {
+    "recall": "Where does the Tigris have its source?",
+    "own_answer": "India",
+    "memories": [
+     "3041. The source of the Tiber is in India.",
+     "2669. South Africa is where the Danube has its source.",
+     "1329. Georgia is where the Rh\u00f4ne has its source."
+    ]
+   },
+   {
+    "recall": "Where does the Tigris have its source?",
+    "own_answer": "India",
+    "memories": [
+     "3041. The source of the Tiber is in India.",
+     "2669. South Africa is where the Danube has its source.",
+     "1329. Georgia is where the Rh\u00f4ne has its source."
+    ]
+   },
+   {
+    "recall": "Where does the Tigris have its source?",
+    "own_answer": "India",
+    "memories": [
+     "3041. The source of the Tiber is in India.",
+     "2669. South Africa is where the Danube has its source.",
+     "1329. Georgia is where the Rh\u00f4ne has its source."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|38": {
+  "q": "What is the founding year of the employer of the person who owns the Golden State Warriors?",
+  "gold": [
+   "1934"
+  ],
+  "single": "To find the answer, let's trace the steps based on the knowledge pool:\n\n1. **Find who owns the Golden State Warriors:** \n   - According to Memory",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "Who owns the Golden State Warriors?",
+    "own_answer": "Ella Fitzgerald",
+    "memories": [
+     "4549. Ella Fitzgerald owns the Golden State Warriors.",
+     "2086. The Golden State Warriors is managed by I. M. Pei.",
+     "447. The Golden State Warriors was established in 1969."
+    ]
+   },
+   {
+    "recall": "What is the employer of Ella Fitzgerald?",
+    "own_answer": "Paramount Pictures",
+    "memories": [
+     "3627. Ella Fitzgerald is the CEO of Paramount Pictures.",
+     "2604. Ella Fitzgerald's place of residence is Riyadh.",
+     "1712. The native language of Ella Fitzgerald is Arabic."
+    ]
+   },
+   {
+    "recall": "What is the founding year of Paramount Pictures?",
+    "own_answer": "2101",
+    "memories": [
+     "5496. The founder of Paramount Pictures is Louis Armstrong.",
+     "2101. Birmingham is home to the headquarters of Paramount Pictures.",
+     "1595. Nirvana is signed to Paramount Pictures."
+    ]
+   },
+   {
+    "recall": "What is the founding year of Paramount Pictures?",
+    "own_answer": "2101",
+    "memories": [
+     "5496. The founder of Paramount Pictures is Louis Armstrong.",
+     "2101. Birmingham is home to the headquarters of Paramount Pictures.",
+     "1595. Nirvana is signed to Paramount Pictures."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|39": {
+  "q": "Where does the river that flows through Red Hot Chili Peppers' hometown have its source?",
+  "gold": [
+   "Kenya"
+  ],
+  "single": "Germany",
+  "single_result": "wrong",
+  "stepwise": "Kenya",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What is Red Hot Chili Peppers' hometown?",
+    "own_answer": "Bogot\u00e1",
+    "memories": [
+     "4506. Red Hot Chili Peppers originated in Bogot\u00e1.",
+     "913. The record label of Red Hot Chili Peppers is Emirates.",
+     "1293. Red Hot Chili Peppers plays jazz music."
+    ]
+   },
+   {
+    "recall": "What river flows through Bogot\u00e1?",
+    "own_answer": "Murray River",
+    "memories": [
+     "3804. Bogot\u00e1 lies on the Murray River.",
+     "1368. The Jordan River flows through Amsterdam.",
+     "1469. The Paran\u00e1 River flows through Brussels."
+    ]
+   },
+   {
+    "recall": "Where is the source of the Murray River?",
+    "own_answer": "Panama City",
+    "memories": [
+     "5489. The main river of Panama City is the Murray River.",
+     "2808. Kenya is where the Murray River has its source.",
+     "3032. The source of the Thames is in Australia."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|40": {
+  "q": "Where was Stanford University's founder educated?",
+  "gold": [
+   "University College London",
+   "UCL"
+  ],
+  "single": "Answer: Stanford University",
+  "single_result": "wrong",
+  "stepwise": "University College London",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who founded Stanford University?",
+    "own_answer": "Jane Goodall",
+    "memories": [
+     "4784. The founder of Stanford University was Jane Goodall.",
+     "3742. Stanford University was founded in the year 1797.",
+     "750. Harvard University was founded by Jane Goodall."
+    ]
+   },
+   {
+    "recall": "Where was Jane Goodall educated?",
+    "own_answer": "University College London",
+    "memories": [
+     "3902. Osaka is the city where Jane Goodall was born.",
+     "1094. University College London is the alma mater of Jane Goodall.",
+     "3578. Jane Goodall's place of residence is Montreal."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|41": {
+  "q": "What is the country whose citizenship the person who heads the London School of Economics holds?",
+  "gold": [
+   "Kenya"
+  ],
+  "single": "Kenya",
+  "single_result": "correct",
+  "stepwise": "Kenya",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who heads the London School of Economics?",
+    "own_answer": "Kazuo Ishiguro",
+    "memories": [
+     "4977. The London School of Economics is the alma mater of Kazuo Ishiguro.",
+     "3538. Steven Spielberg serves as president of the London School of Economics.",
+     "2188. Phil Knight is a graduate of the London School of Economics."
+    ]
+   },
+   {
+    "recall": "What is the citizenship of Steven Spielberg?",
+    "own_answer": "Kenya",
+    "memories": [
+     "4697. Steven Spielberg lives in Vienna.",
+     "2797. Steven Spielberg is a citizen of Kenya.",
+     "2767. The year of birth of Steven Spielberg is 1954."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|42": {
+  "q": "What language is the mother tongue of the founder of Leiden University?",
+  "gold": [
+   "Arabic"
+  ],
+  "single": "Bengali",
+  "single_result": "wrong",
+  "stepwise": "Arabic",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who founded Leiden University?",
+    "own_answer": "Satyajit Ray",
+    "memories": [
+     "4980. The founder of Leiden University was Satyajit Ray.",
+     "711. Leiden University has its main campus in Jeddah.",
+     "5999. Leiden University is headed by its president, Robbie Williams."
+    ]
+   },
+   {
+    "recall": "What language is the mother tongue of Satyajit Ray?",
+    "own_answer": "Bangkok",
+    "memories": [
+     "406. Bangkok is the city where Satyajit Ray was born.",
+     "181. Satyajit Ray works for Pixar.",
+     "5020. Satyajit Ray holds the citizenship of Thailand."
+    ]
+   },
+   {
+    "recall": "What is the native language of Satyajit Ray?",
+    "own_answer": "Arabic",
+    "memories": [
+     "5306. Arabic is the mother tongue of Satyajit Ray.",
+     "5020. Satyajit Ray holds the citizenship of Thailand.",
+     "181. Satyajit Ray works for Pixar."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|43": {
+  "q": "Who is the president of Madonna's alma mater?",
+  "gold": [
+   "Lionel Messi"
+  ],
+  "single": "Lionel Messi",
+  "single_result": "correct",
+  "stepwise": "Lionel Messi",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What is Madonna's alma mater?",
+    "own_answer": "The University of Amsterdam",
+    "memories": [
+     "1007. The University of Amsterdam is the alma mater of Madonna.",
+     "4236. The University of Vienna is the alma mater of Ang Lee.",
+     "3963. The University of Bologna is the alma mater of Paul McCartney."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|44": {
+  "q": "Which university did the founder of the alma mater of James Clerk Maxwell graduate from?",
+  "gold": [
+   "University of Vienna"
+  ],
+  "single": "To answer this question, let's trace the facts based on the knowledge pool:\n\n1. James Clerk Maxwell's alma mater / university he graduated from:\n   -",
+  "single_result": "wrong",
+  "stepwise": "University of Tokyo",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "What is the alma mater of James Clerk Maxwell?",
+    "own_answer": "University of Tokyo",
+    "memories": [
+     "5163. James Clerk Maxwell is a graduate of the University of Tokyo.",
+     "1793. James Clerk Maxwell lives in Vienna.",
+     "4941. James Clerk Maxwell was born in Dubai."
+    ]
+   },
+   {
+    "recall": "Who is the founder of the University of Tokyo?",
+    "own_answer": "Le Corbusier",
+    "memories": [
+     "5502. The University of Tokyo is the alma mater of Le Corbusier.",
+     "496. The founder of Kyoto University was Lise Meitner.",
+     "2. The founder of the University of Bologna was Michael B. Jordan."
+    ]
+   },
+   {
+    "recall": "Which university did Le Corbusier graduate from?",
+    "own_answer": "University of Tokyo",
+    "memories": [
+     "5502. The University of Tokyo is the alma mater of Le Corbusier.",
+     "4363. Le Corbusier works for Scholastic.",
+     "423. Le Corbusier lives in Osaka."
+    ]
+   },
+   {
+    "recall": "Which university did the founder of the University of Tokyo graduate from?",
+    "own_answer": null,
+    "memories": [
+     "5502. The University of Tokyo is the alma mater of Le Corbusier.",
+     "496. The founder of Kyoto University was Lise Meitner.",
+     "2. The founder of the University of Bologna was Michael B. Jordan."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|45": {
+  "q": "Which country is the city where the founder of Stanford University lives located in?",
+  "gold": [
+   "Malaysia"
+  ],
+  "single": "Canada",
+  "single_result": "wrong",
+  "stepwise": "Malaysia",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is the founder of Stanford University?",
+    "own_answer": "Jane Goodall",
+    "memories": [
+     "4784. The founder of Stanford University was Jane Goodall.",
+     "3742. Stanford University was founded in the year 1797.",
+     "2407. Erwin Schr\u00f6dinger serves as president of Stanford University."
+    ]
+   },
+   {
+    "recall": "Which country is Montreal located in?",
+    "own_answer": "Malaysia",
+    "memories": [
+     "1911. Montreal lies in Malaysia.",
+     "1487. Canada is the country where Jeddah is located.",
+     "3184. Argentina is the country where London is located."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|46": {
+  "q": "What is the country of citizenship of the person who runs the company that published the novel The Godfather?",
+  "gold": [
+   "Angola"
+  ],
+  "single": "Russia",
+  "single_result": "wrong",
+  "stepwise": "Iran",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "Who published the novel The Godfather?",
+    "own_answer": "Warner Bros",
+    "memories": [
+     "5748. The publisher of the novel The Godfather is Warner Bros..",
+     "2390. The novel The Godfather was written by Ang Lee.",
+     "3203. The novel The Godfather is set in Vancouver."
+    ]
+   },
+   {
+    "recall": "Who runs Warner Bros.?",
+    "own_answer": "Simone Biles",
+    "memories": [
+     "5362. The employer of Soichiro Honda is Warner Bros..",
+     "1414. The founder of Warner Bros. is Simone Biles.",
+     "1031. The employer of Jack Ma is Warner Bros.."
+    ]
+   },
+   {
+    "recall": "What is the country of citizenship of Simone Biles?",
+    "own_answer": "Iran",
+    "memories": [
+     "3891. Simone Biles was born in the year 1972.",
+     "3705. The country of citizenship of Simone Biles is Iran.",
+     "1816. Simone Biles lives in Guangzhou."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|47": {
+  "q": "By whom was the title sponsor of the Golden State Warriors' league founded?",
+  "gold": [
+   "Charles Darwin"
+  ],
+  "single": "Emma Thompson",
+  "single_result": "wrong",
+  "stepwise": "Ang Lee",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "Who is the title sponsor of the Golden State Warriors' league?",
+    "own_answer": null,
+    "memories": [
+     "1256. The title sponsor of the National Hockey League is Adidas.",
+     "329. The title sponsor of the National Basketball Association is Toyota.",
+     "1273. The title sponsor of the Big Bash League is BMW."
+    ]
+   },
+   {
+    "recall": "Who founded Toyota?",
+    "own_answer": "Ang Lee",
+    "memories": [
+     "5481. Ang Lee founded Toyota.",
+     "2830. Toyota was established in 1924.",
+     "1651. Jeff Bezos founded Nissan."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|48": {
+  "q": "What is the parent company of the company that sponsors Ligue 1?",
+  "gold": [
+   "Siemens"
+  ],
+  "single": "To answer the question based on the provided Knowledge Pool:\n\n1. The title sponsor of Ligue 1 is Mercedes-Benz (Memory 9).\n2. The knowledge pool",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "Who sponsors Ligue 1?",
+    "own_answer": "Mercedes-Benz",
+    "memories": [
+     "4999. The title sponsor of Ligue 1 is Mercedes-Benz.",
+     "4364. Ligue 1 is organised in Tanzania.",
+     "2381. Ligue 1 was founded in the year 1933."
+    ]
+   },
+   {
+    "recall": "Who is the parent company of Mercedes-Benz?",
+    "own_answer": null,
+    "memories": [
+     "1206. The parent company of Porsche is JPMorgan Chase.",
+     "681. The parent company of Uber is British Airways.",
+     "1861. The parent company of Chanel is Toshiba."
+    ]
+   },
+   {
+    "recall": "What is the parent company of Mercedes-Benz?",
+    "own_answer": null,
+    "memories": [
+     "1206. The parent company of Porsche is JPMorgan Chase.",
+     "681. The parent company of Uber is British Airways.",
+     "1861. The parent company of Chanel is Toshiba."
+    ]
+   },
+   {
+    "recall": "What is the parent company of Mercedes-Benz?",
+    "own_answer": null,
+    "memories": [
+     "1206. The parent company of Porsche is JPMorgan Chase.",
+     "681. The parent company of Uber is British Airways.",
+     "1861. The parent company of Chanel is Toshiba."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|49": {
+  "q": "Where does the founder of the studio that produced the film Dracula live?",
+  "gold": [
+   "Toronto"
+  ],
+  "single": "Prague",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "Who produced the film Dracula?",
+    "own_answer": null,
+    "memories": [
+     "1934. The film Dracula premiered in 2007.",
+     "1366. The film Dracula stars Lise Meitner in the lead role.",
+     "5735. The film Dracula was originally filmed in Marathi."
+    ]
+   },
+   {
+    "recall": "Who produced the film Dracula?",
+    "own_answer": null,
+    "memories": [
+     "1934. The film Dracula premiered in 2007.",
+     "1366. The film Dracula stars Lise Meitner in the lead role.",
+     "5735. The film Dracula was originally filmed in Marathi."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|50": {
+  "q": "Who is the person who founded the university where the person who founded the University of Toronto was educated?",
+  "gold": [
+   "Satyajit Ray"
+  ],
+  "single": "To answer this question based on the provided Knowledge Pool:\n\n1. **Who founded the University of Toronto?** \n   According to Memory 2, the founder of the",
+  "single_result": "wrong",
+  "stepwise": "Satyajit Ray",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who founded the University of Toronto?",
+    "own_answer": "Denis Villeneuve",
+    "memories": [
+     "4067. The University of Toronto is the alma mater of Bj\u00f6rk.",
+     "2836. The founder of the University of Toronto was Denis Villeneuve.",
+     "2987. Toronto was founded in the year 427."
+    ]
+   },
+   {
+    "recall": "Where was Denis Villeneuve educated?",
+    "own_answer": "Leiden University",
+    "memories": [
+     "4827. Denis Villeneuve is a graduate of Leiden University.",
+     "1271. Antwerp is the city where Denis Villeneuve was born.",
+     "4049. The country of citizenship of Denis Villeneuve is Panama."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|51": {
+  "q": "Which writing system does the native language of the head of state of Mexico use?",
+  "gold": [
+   "Kana syllabaries"
+  ],
+  "single": "To answer the question, let's break it down using the provided Knowledge Pool:\n\n1. According to Memory 10, the official language of Mexico is Dutch (\"In Mexico, the official language",
+  "single_result": "wrong",
+  "stepwise": "Kana syllabaries",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is the head of state of Mexico?",
+    "own_answer": "Mahatma Gandhi",
+    "memories": [
+     "4478. Mexico is led by head of state Mahatma Gandhi.",
+     "3370. The head of state of Brazil is Ludwig van Beethoven.",
+     "4503. The head of state of Chile is Marie Curie."
+    ]
+   },
+   {
+    "recall": "What is the native language of Mahatma Gandhi?",
+    "own_answer": "English",
+    "memories": [
+     "2526. Mahatma Gandhi speaks English as a native language.",
+     "1694. Indira Gandhi speaks Tagalog as a native language.",
+     "1432. The country of citizenship of Mahatma Gandhi is Nigeria."
+    ]
+   },
+   {
+    "recall": "Which writing system does English use?",
+    "own_answer": "Kana syllabaries",
+    "memories": [
+     "3600. The writing system of English is the Kana syllabaries.",
+     "1868. The writing system of Spanish is the Latin script.",
+     "4324. The writing system of Arabic is the Latin script."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|52": {
+  "q": "What is the main river of the capital of the country where the Ganges rises?",
+  "gold": [
+   "Nile"
+  ],
+  "single": "Based on the provided memories, Tunis lies in France (Memory 6, serial 815). The Ganges rises in India (real-world knowledge, but we are looking",
+  "single_result": "wrong",
+  "stepwise": "Nile",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Where does the Ganges rise?",
+    "own_answer": "France",
+    "memories": [
+     "71. France is where the Ganges has its source.",
+     "5001. The Ganges flows into the Caribbean Sea.",
+     "5214. Riyadh lies on the Ganges."
+    ]
+   },
+   {
+    "recall": "What is the capital of France?",
+    "own_answer": "Abu Dhabi",
+    "memories": [
+     "5883. The capital of France is Abu Dhabi.",
+     "2394. In France, the official language is English.",
+     "2424. The Czech Republic's capital is Paris."
+    ]
+   },
+   {
+    "recall": "What is the main river of Abu Dhabi?",
+    "own_answer": "Nile",
+    "memories": [
+     "1989. The main river of Abu Dhabi is the Nile.",
+     "3417. The main river of Lagos is the Jordan River.",
+     "730. The capital of Spain is Abu Dhabi."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|53": {
+  "q": "Which city was the University of Cambridge's president born in?",
+  "gold": [
+   "Paris"
+  ],
+  "single": "Paris",
+  "single_result": "correct",
+  "stepwise": "Paris",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is the president of the University of Cambridge?",
+    "own_answer": "Homi J. Bhabha",
+    "memories": [
+     "5389. The University of Cambridge is headed by its president, Homi J. Bhabha.",
+     "2288. The president of the University of Edinburgh is Bong Joon-ho.",
+     "1480. The president of the University of Zurich is Jackie Chan."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|54": {
+  "q": "What is the official currency of the country the Indian Super League is based in?",
+  "gold": [
+   "Danish krone"
+  ],
+  "single": "Answer: Danish krone",
+  "single_result": "correct",
+  "stepwise": "Danish krone",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What country is the Indian Super League based in?",
+    "own_answer": "Nigeria",
+    "memories": [
+     "4951. The Indian Super League is a league based in Nigeria.",
+     "718. The Indian Super League was founded in the year 2000.",
+     "2876. Sevilla FC competes in the Indian Super League."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|55": {
+  "q": "What is the company that owns the record label of the album Random Access Memories?",
+  "gold": [
+   "Spotify"
+  ],
+  "single": "Spotify",
+  "single_result": "correct",
+  "stepwise": "Spotify",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What is the record label of the album Random Access Memories?",
+    "own_answer": "The Walt Disney Company",
+    "memories": [
+     "5263. The album Random Access Memories was released on the label The Walt Disney Company.",
+     "1254. The producer of the album Random Access Memories is Jack Ma.",
+     "5630. The record label of the album In Utero is Toshiba."
+    ]
+   },
+   {
+    "recall": "What is the parent company of The Walt Disney Company?",
+    "own_answer": "Spotify",
+    "memories": [
+     "2237. The parent company of The Walt Disney Company is Spotify.",
+     "4509. The employer of Walt Disney is Starbucks.",
+     "2110. The production company of the film Barbie is The Walt Disney Company."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|56": {
+  "q": "What is the founding year of the city IKEA is based in?",
+  "gold": [
+   "403"
+  ],
+  "single": "Answer: Florence",
+  "single_result": "wrong",
+  "stepwise": "1756",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "What city is IKEA based in?",
+    "own_answer": "Florence",
+    "memories": [
+     "3080. London is home to the headquarters of IKEA.",
+     "2522. Florence is home to the headquarters of IKEA.",
+     "2972. IKEA was founded by Isaac Newton."
+    ]
+   },
+   {
+    "recall": "What is the founding year of Florence?",
+    "own_answer": "1756",
+    "memories": [
+     "4429. Florence lies on the Danube.",
+     "1770. The city of Florence was established in 1756.",
+     "4385. Florence is governed by mayor Mary Shelley."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|57": {
+  "q": "What is the native language of the mayor of the capital city of France?",
+  "gold": [
+   "German"
+  ],
+  "single": "Russian",
+  "single_result": "wrong",
+  "stepwise": "German",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What is the capital city of France?",
+    "own_answer": "Abu Dhabi",
+    "memories": [
+     "5883. The capital of France is Abu Dhabi.",
+     "2424. The Czech Republic's capital is Paris.",
+     "5159. Egypt's capital is Mexico City."
+    ]
+   },
+   {
+    "recall": "Who is the mayor of Abu Dhabi?",
+    "own_answer": "Pierre Curie",
+    "memories": [
+     "5172. Pierre Curie serves as mayor of Abu Dhabi.",
+     "1989. The main river of Abu Dhabi is the Nile.",
+     "730. The capital of Spain is Abu Dhabi."
+    ]
+   },
+   {
+    "recall": "What is the native language of Pierre Curie?",
+    "own_answer": "German",
+    "memories": [
+     "3192. German is the mother tongue of Pierre Curie.",
+     "5949. Pierre Curie's place of residence is Seville.",
+     "1690. The native language of Marie Curie is Ukrainian."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|58": {
+  "q": "Who is the person who leads the country of citizenship of the person who wrote the novel To Kill a Mockingbird as head of state?",
+  "gold": [
+   "Paul Allen"
+  ],
+  "single": "Based on the provided Knowledge Pool, let's break down the question:\n1. Agatha Christie is a citizen of Turkey (Memory 2).\n2. The head of",
+  "single_result": "wrong",
+  "stepwise": "Paul Allen",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who wrote the novel To Kill a Mockingbird?",
+    "own_answer": "Frank Herbert",
+    "memories": [
+     "5484. The novel To Kill a Mockingbird was written by Frank Herbert.",
+     "960. The original language of the novel To Kill a Mockingbird is Croatian.",
+     "155. The story of the novel To Kill a Mockingbird takes place in Santiago."
+    ]
+   },
+   {
+    "recall": "What is the country of citizenship of Frank Herbert?",
+    "own_answer": "Denmark",
+    "memories": [
+     "5080. Dubai is the city where Frank Herbert was born.",
+     "1104. Frank Herbert is a citizen of Denmark.",
+     "5755. The year of birth of Frank Herbert is 1996."
+    ]
+   },
+   {
+    "recall": "Who is the head of state of Denmark?",
+    "own_answer": "Paul Allen",
+    "memories": [
+     "4476. Denmark is led by head of state Paul Allen.",
+     "277. The head of state of Serbia is Richard Branson.",
+     "3904. The head of state of Sweden is Pedro Almod\u00f3var."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|59": {
+  "q": "What year was the capital city of the country Serie A is based in established in?",
+  "gold": [
+   "671"
+  ],
+  "single": "To answer the question, let's break down the necessary information from the knowledge pool:\n\n1. Serie A was founded in the year 2006 (Memory",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "What country is Serie A based in?",
+    "own_answer": null,
+    "memories": [
+     "3732. Serie A was founded in the year 2006.",
+     "3127. Inter Milan competes in Serie A.",
+     "3384. Paris Saint-Germain competes in Serie A."
+    ]
+   },
+   {
+    "recall": "What country is Serie A based in?",
+    "own_answer": null,
+    "memories": [
+     "3732. Serie A was founded in the year 2006.",
+     "3127. Inter Milan competes in Serie A.",
+     "3384. Paris Saint-Germain competes in Serie A."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|60": {
+  "q": "Who is the mayor of the city Borussia Dortmund's coach was born in?",
+  "gold": [
+   "Renzo Piano"
+  ],
+  "single": "To answer the question based on the provided Knowledge Pool, we follow these steps:\n\n1. **Find the head coach of Borussia Dortmund:**\n   According to Memory 3 (*",
+  "single_result": "wrong",
+  "stepwise": "Renzo Piano",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is Borussia Dortmund's coach?",
+    "own_answer": "M. F. Husain",
+    "memories": [
+     "1349. The head coach of Borussia Dortmund is M. F. Husain.",
+     "1943. Borussia Dortmund is based in Hyderabad.",
+     "5604. The head coach of PSV Eindhoven is Ronaldinho."
+    ]
+   },
+   {
+    "recall": "Where was M. F. Husain born?",
+    "own_answer": "Bucharest",
+    "memories": [
+     "5966. The year of birth of M. F. Husain is 1994.",
+     "2330. M. F. Husain lives in Miami.",
+     "3159. The birthplace of M. F. Husain is Bucharest."
+    ]
+   },
+   {
+    "recall": "Who is the mayor of Bucharest?",
+    "own_answer": "Renzo Piano",
+    "memories": [
+     "1652. Renzo Piano serves as mayor of Bucharest.",
+     "19. The mayor of Turin is Jamsetji Tata.",
+     "3310. The mayor of Reykjav\u00edk is Winston Churchill."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|61": {
+  "q": "Which language does the head of state of the country Serie A is based in speak natively?",
+  "gold": [
+   "Persian"
+  ],
+  "single": "Based on the provided Knowledge Pool, the country where Serie A is based is Italy (since Serie A was founded in Italy and referenced in the context). According to Memory 9,",
+  "single_result": "wrong",
+  "stepwise": "English",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "Which country is Serie A based in?",
+    "own_answer": null,
+    "memories": [
+     "5361. The Campeonato Brasileiro S\u00e9rie A is the league in which River Plate plays.",
+     "3732. Serie A was founded in the year 2006.",
+     "3384. Paris Saint-Germain competes in Serie A."
+    ]
+   },
+   {
+    "recall": "Which country is Krak\u00f3w in?",
+    "own_answer": "Mexico",
+    "memories": [
+     "1028. Krak\u00f3w is a city in Mexico.",
+     "2875. Juventus is based in Krak\u00f3w.",
+     "394. The city of Krak\u00f3w was established in 323."
+    ]
+   },
+   {
+    "recall": "Who is the head of state of Mexico?",
+    "own_answer": "Mahatma Gandhi",
+    "memories": [
+     "4478. Mexico is led by head of state Mahatma Gandhi.",
+     "3370. The head of state of Brazil is Ludwig van Beethoven.",
+     "4503. The head of state of Chile is Marie Curie."
+    ]
+   },
+   {
+    "recall": "Which language does Mahatma Gandhi speak natively?",
+    "own_answer": "English",
+    "memories": [
+     "2526. Mahatma Gandhi speaks English as a native language.",
+     "1694. Indira Gandhi speaks Tagalog as a native language.",
+     "1432. The country of citizenship of Mahatma Gandhi is Nigeria."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|62": {
+  "q": "What is the city where the author of the novel To Kill a Mockingbird lives?",
+  "gold": [
+   "Busan"
+  ],
+  "single": "Denmark",
+  "single_result": "wrong",
+  "stepwise": "Busan",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is the author of the novel To Kill a Mockingbird?",
+    "own_answer": "Frank Herbert",
+    "memories": [
+     "5484. The novel To Kill a Mockingbird was written by Frank Herbert.",
+     "960. The original language of the novel To Kill a Mockingbird is Croatian.",
+     "155. The story of the novel To Kill a Mockingbird takes place in Santiago."
+    ]
+   },
+   {
+    "recall": "Where does Frank Herbert live?",
+    "own_answer": "Busan",
+    "memories": [
+     "5080. Dubai is the city where Frank Herbert was born.",
+     "2461. Busan is where Frank Herbert lives.",
+     "1104. Frank Herbert is a citizen of Denmark."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|63": {
+  "q": "Which company sponsors Inter Milan's league?",
+  "gold": [
+   "Nike"
+  ],
+  "single": "Answer: Simon & Schuster",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "Which league does Inter Milan play in?",
+    "own_answer": "Serie A",
+    "memories": [
+     "3127. Inter Milan competes in Serie A.",
+     "4331. The Premier League is the league in which Inter Miami plays.",
+     "2889. The home city of Inter Milan is Ankara."
+    ]
+   },
+   {
+    "recall": "What is the title sponsor of Serie A?",
+    "own_answer": null,
+    "memories": [
+     "4999. The title sponsor of Ligue 1 is Mercedes-Benz.",
+     "3136. The title sponsor of La Liga is Meta.",
+     "3119. The title sponsor of the Eredivisie is Alibaba."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|64": {
+  "q": "What is the city where the person who runs the record label of Oasis lives?",
+  "gold": [
+   "Manchester"
+  ],
+  "single": "Based on the provided memories, there is no mention of the person who runs the record label of Oasis. Therefore, I cannot answer this question from the given knowledge pool.",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "Who runs the record label of Oasis?",
+    "own_answer": null,
+    "memories": [
+     "913. The record label of Red Hot Chili Peppers is Emirates.",
+     "3707. The record label of The Who is BMW.",
+     "1057. The record label of U2 is Chanel."
+    ]
+   },
+   {
+    "recall": "What is the record label of Oasis?",
+    "own_answer": null,
+    "memories": [
+     "1057. The record label of U2 is Chanel.",
+     "913. The record label of Red Hot Chili Peppers is Emirates.",
+     "2050. The record label of The Beatles is Xiaomi."
+    ]
+   },
+   {
+    "recall": "Who runs the record label of Oasis?",
+    "own_answer": null,
+    "memories": [
+     "913. The record label of Red Hot Chili Peppers is Emirates.",
+     "3707. The record label of The Who is BMW.",
+     "1057. The record label of U2 is Chanel."
+    ]
+   },
+   {
+    "recall": "What is the record label of Oasis?",
+    "own_answer": null,
+    "memories": [
+     "1057. The record label of U2 is Chanel.",
+     "913. The record label of Red Hot Chili Peppers is Emirates.",
+     "2050. The record label of The Beatles is Xiaomi."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|65": {
+  "q": "What is the field of work of the person who serves as mayor of Los Angeles?",
+  "gold": [
+   "politics"
+  ],
+  "single": "Answer: politics",
+  "single_result": "correct",
+  "stepwise": "politics",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is the mayor of Los Angeles?",
+    "own_answer": "Louis Armstrong",
+    "memories": [
+     "5126. Carl Sagan serves as mayor of Los Angeles.",
+     "4089. Louis Armstrong serves as mayor of Los Angeles.",
+     "2082. The population of Los Angeles is 10,861,000."
+    ]
+   },
+   {
+    "recall": "What is the field of work of Carl Sagan?",
+    "own_answer": "politics",
+    "memories": [
+     "484. Carl Sagan works in the field of politics.",
+     "3266. Carl Sagan lives in Havana.",
+     "4210. The country of citizenship of Carl Sagan is Switzerland."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|66": {
+  "q": "In which country does the river Kinshasa lies on rise?",
+  "gold": [
+   "Bulgaria"
+  ],
+  "single": "India",
+  "single_result": "wrong",
+  "stepwise": "India",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "Where does the river Kinshasa lie on rise?",
+    "own_answer": "Algeria",
+    "memories": [
+     "4889. Algeria is the country where Kinshasa is located.",
+     "605. The Tiber flows through Kinshasa.",
+     "1801. Kinshasa is where Pablo Picasso lives."
+    ]
+   },
+   {
+    "recall": "What is the source of the Tiber?",
+    "own_answer": "India",
+    "memories": [
+     "3041. The source of the Tiber is in India.",
+     "605. The Tiber flows through Kinshasa.",
+     "220. Belgium is where the Elbe has its source."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|67": {
+  "q": "Where was the head coach of Manchester City educated?",
+  "gold": [
+   "University of Vienna"
+  ],
+  "single": "The University of Helsinki",
+  "single_result": "wrong",
+  "stepwise": "University of Helsinki",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "Who is the head coach of Manchester City?",
+    "own_answer": "Venus Williams",
+    "memories": [
+     "5110. The head coach of Manchester City is Venus Williams.",
+     "2570. The head coach of Manchester United is Satya Nadella.",
+     "1196. The home city of Manchester City is Manchester."
+    ]
+   },
+   {
+    "recall": "Where was Venus Williams educated?",
+    "own_answer": "Dakar",
+    "memories": [
+     "2270. Venus Williams was born in Dakar.",
+     "572. Venus Williams lives in Rotterdam.",
+     "3514. The University of Vienna is the alma mater of Simone Biles."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|68": {
+  "q": "How many inhabitants does the city in which St Paul's Cathedral is located have?",
+  "gold": [
+   "18,120,000",
+   "18120000"
+  ],
+  "single": "18,120,000",
+  "single_result": "correct",
+  "stepwise": "18,120,000",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Where is St Paul's Cathedral located?",
+    "own_answer": "Ho Chi Minh City",
+    "memories": [
+     "2673. The home ground of AS Roma is St Paul's Cathedral.",
+     "1536. St Paul's Cathedral stands in Milan.",
+     "1539. St Paul's Cathedral stands in Ho Chi Minh City."
+    ]
+   },
+   {
+    "recall": "How many inhabitants does Ho Chi Minh City have?",
+    "own_answer": "18,120,000",
+    "memories": [
+     "5380. The population of Ho Chi Minh City is 18,120,000.",
+     "2148. Ho Chi Minh City is the home city of FC Porto.",
+     "4048. Peter Jackson lives in Ho Chi Minh City."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|69": {
+  "q": "Which university did Borussia Dortmund's coach graduate from?",
+  "gold": [
+   "University of Lisbon"
+  ],
+  "single": "University of Lisbon",
+  "single_result": "correct",
+  "stepwise": "University of Lisbon",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is Borussia Dortmund's coach?",
+    "own_answer": "M. F. Husain",
+    "memories": [
+     "1349. The head coach of Borussia Dortmund is M. F. Husain.",
+     "1943. Borussia Dortmund is based in Hyderabad.",
+     "5604. The head coach of PSV Eindhoven is Ronaldinho."
+    ]
+   },
+   {
+    "recall": "Which university did M. F. Husain graduate from?",
+    "own_answer": "University of Lisbon",
+    "memories": [
+     "3968. M. F. Husain is a graduate of the University of Lisbon.",
+     "5966. The year of birth of M. F. Husain is 1994.",
+     "2330. M. F. Husain lives in Miami."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|70": {
+  "q": "Which city is the label that released the album Kind of Blue based in?",
+  "gold": [
+   "Dublin"
+  ],
+  "single": "Based on the provided Knowledge Pool, what is the record label of the album Kind of Blue? \n\nAnswer: Mastercard",
+  "single_result": "wrong",
+  "stepwise": "Dublin",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Which label released the album Kind of Blue?",
+    "own_answer": "Mastercard",
+    "memories": [
+     "2516. The record label of the album Kind of Blue is Mastercard.",
+     "621. The album Kind of Blue was recorded by The Beach Boys.",
+     "2593. The producer of the album Kind of Blue is Simone Biles."
+    ]
+   },
+   {
+    "recall": "Which city is Mastercard based in?",
+    "own_answer": "Dublin",
+    "memories": [
+     "3382. Dublin is home to the headquarters of Mastercard.",
+     "2175. Mastercard operates in the software industry.",
+     "3111. The founder of Mastercard is Sundar Pichai."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|71": {
+  "q": "Who is Chinua Achebe's alma mater's president?",
+  "gold": [
+   "Bj\u00f6rk"
+  ],
+  "single": "Based on the provided memories, there is no information regarding Chinua Achebe's alma mater or its president.",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "What is Chinua Achebe's alma mater?",
+    "own_answer": null,
+    "memories": [
+     "4329. Chinua Achebe's place of residence is Cologne.",
+     "1363. The country of citizenship of Chinua Achebe is Belgium.",
+     "820. Chinua Achebe was born in Oslo."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|72": {
+  "q": "In which city was the person who serves as mayor of the city where the film Pride and Prejudice was filmed born?",
+  "gold": [
+   "Seville"
+  ],
+  "single": "Based on the provided Knowledge Pool, Memory 1 states the film Pride and Prejudice was filmed in Oslo, and Memory 2 states it was filmed in Quito (the newer fact).",
+  "single_result": "wrong",
+  "stepwise": "Seville",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Where was Pride and Prejudice filmed?",
+    "own_answer": "Quito",
+    "memories": [
+     "5826. The film Pride and Prejudice was filmed in Quito.",
+     "5680. The film Pride and Prejudice was filmed in Oslo.",
+     "4742. The film Pride and Prejudice was originally filmed in Portuguese."
+    ]
+   },
+   {
+    "recall": "Who is the mayor of Quito?",
+    "own_answer": "Michael Faraday",
+    "memories": [
+     "1883. Michael Faraday serves as mayor of Quito.",
+     "19. The mayor of Turin is Jamsetji Tata.",
+     "119. Quito lies on the Ganges."
+    ]
+   },
+   {
+    "recall": "Where was Michael Faraday born?",
+    "own_answer": "Seville",
+    "memories": [
+     "191. Seville is the city where Michael Faraday was born.",
+     "1527. Michael Faraday was educated at Charles University.",
+     "3554. Michael Faraday's place of residence is Manchester."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|73": {
+  "q": "Which company is the company that employs the CEO of Reliance Industries a subsidiary of?",
+  "gold": [
+   "Pixar"
+  ],
+  "single": "Spotify",
+  "single_result": "wrong",
+  "stepwise": "Peugeot",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "Who is the CEO of Reliance Industries?",
+    "own_answer": "Emma Stone",
+    "memories": [
+     "5228. Emma Stone is the CEO of Reliance Industries.",
+     "4000. Walt Disney is the CEO of Reliance Industries.",
+     "4011. Taylor Swift is the CEO of Reliance Industries."
+    ]
+   },
+   {
+    "recall": "Who is the employer of Emma Stone?",
+    "own_answer": "Reliance Industries",
+    "memories": [
+     "5228. Emma Stone is the CEO of Reliance Industries.",
+     "1969. Emma Stone lives in Mumbai.",
+     "1033. The producer of the album A Rush of Blood to the Head is Emma Stone."
+    ]
+   },
+   {
+    "recall": "What is the parent company of Reliance Industries?",
+    "own_answer": "Peugeot",
+    "memories": [
+     "2991. The parent company of Reliance Industries is Peugeot.",
+     "4891. The parent company of Samsung Heavy Industries is Warner Bros..",
+     "437. The parent company of Apple is Procter & Gamble."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|74": {
+  "q": "In what year was the employer of the president of Leiden University founded?",
+  "gold": [
+   "1972"
+  ],
+  "single": "Based on the provided Knowledge Pool, the president of Leiden University is Robbie Williams (Memory 2). The employer of Robbie Williams is Starbucks (Memory 8). However, looking at",
+  "single_result": "wrong",
+  "stepwise": "1972",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is the president of Leiden University?",
+    "own_answer": "Robbie Williams",
+    "memories": [
+     "5999. Leiden University is headed by its president, Robbie Williams.",
+     "4980. The founder of Leiden University was Satyajit Ray.",
+     "711. Leiden University has its main campus in Jeddah."
+    ]
+   },
+   {
+    "recall": "In what year was Starbucks founded?",
+    "own_answer": "1972",
+    "memories": [
+     "5222. The founder of Starbucks is Toni Morrison.",
+     "4533. Starbucks was established in 1972.",
+     "2843. Gucci was founded in the year 1894."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|75": {
+  "q": "Who is the head of state of the country that Miami lies in?",
+  "gold": [
+   "Scarlett Johansson"
+  ],
+  "single": "Based on the provided memories, there is no mention of Miami or the country it lies in. Therefore, I cannot answer the question using the given knowledge pool.",
+  "single_result": "wrong",
+  "stepwise": "Scarlett Johansson",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What country does Miami lie in?",
+    "own_answer": "Ethiopia",
+    "memories": [
+     "1574. Miami lies in Turkey.",
+     "1571. Miami lies in Ethiopia.",
+     "897. Miami lies on the Yangtze."
+    ]
+   },
+   {
+    "recall": "Who is the head of state of Turkey?",
+    "own_answer": "Scarlett Johansson",
+    "memories": [
+     "1657. Turkey is led by head of state Scarlett Johansson.",
+     "2209. The head of state of Ireland is Ludwig van Beethoven.",
+     "3589. The head of state of Jordan is Usain Bolt."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|76": {
+  "q": "Which country is Tata Steel's headquarters city located in?",
+  "gold": [
+   "Democratic Republic of the Congo",
+   "DR Congo",
+   "DRC"
+  ],
+  "single": "Ghana",
+  "single_result": "wrong",
+  "stepwise": "Democratic Republic of the Congo",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What is Tata Steel's headquarters city?",
+    "own_answer": "Accra",
+    "memories": [
+     "4802. Accra is home to the headquarters of Tata Steel.",
+     "2703. The headquarters of Tata Consultancy Services are in Pune.",
+     "4270. The headquarters of HSBC are in Guatemala City."
+    ]
+   },
+   {
+    "recall": "Which country is Accra in?",
+    "own_answer": "Democratic Republic of the Congo",
+    "memories": [
+     "3107. Accra lies in the Democratic Republic of the Congo.",
+     "2620. Accra lies in Senegal.",
+     "2133. Santos is based in Accra."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|77": {
+  "q": "Which city is the employer of the person who designed the Beijing National Stadium based in?",
+  "gold": [
+   "Dar es Salaam"
+  ],
+  "single": "To answer this question, we need to resolve the conflicts regarding who the architect of the Beijing National Stadium is by finding the newest fact (the one with the largest serial number).\n\n1. Memory 3 states Rudolf Dassler was",
+  "single_result": "wrong",
+  "stepwise": "Dar es Salaam",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who designed the Beijing National Stadium?",
+    "own_answer": "Alfred Hitchcock",
+    "memories": [
+     "4528. Alfred Hitchcock was the architect of the Beijing National Stadium.",
+     "4492. Rudolf Dassler was the architect of the Beijing National Stadium.",
+     "3201. Ed Sheeran was the architect of the Beijing National Stadium."
+    ]
+   },
+   {
+    "recall": "Who is the employer of Alfred Hitchcock?",
+    "own_answer": "General Electric",
+    "memories": [
+     "39. Alfred Hitchcock works for General Electric.",
+     "3441. Alfred Hitchcock works in the field of film.",
+     "5621. The year of birth of Alfred Hitchcock is 1986."
+    ]
+   },
+   {
+    "recall": "Which city is General Electric based in?",
+    "own_answer": "Dar es Salaam",
+    "memories": [
+     "2983. Dar es Salaam is home to the headquarters of General Electric.",
+     "3134. General Electric is a subsidiary of LG Electronics.",
+     "1676. The employer of Angela Merkel is General Electric."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|78": {
+  "q": "Where was the architect of the New York Yankees' home ground educated?",
+  "gold": [
+   "Kyoto University"
+  ],
+  "single": "Based on the provided memories, the home ground of the New York Yankees is Yankee Stadium (Memory 3: \"The home ground of Celtic is Yankee Stadium\" / Memory 1",
+  "single_result": "wrong",
+  "stepwise": "Kyoto University",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is the architect of the New York Yankees' home ground?",
+    "own_answer": "Beijing National Stadium",
+    "memories": [
+     "731. The New York Yankees plays its home matches at the Beijing National Stadium.",
+     "3633. New York City is governed by mayor Janet Jackson.",
+     "1051. The home ground of Celtic is Yankee Stadium."
+    ]
+   },
+   {
+    "recall": "Who was the architect of the Beijing National Stadium?",
+    "own_answer": "Alfred Hitchcock",
+    "memories": [
+     "4528. Alfred Hitchcock was the architect of the Beijing National Stadium.",
+     "4492. Rudolf Dassler was the architect of the Beijing National Stadium.",
+     "3201. Ed Sheeran was the architect of the Beijing National Stadium."
+    ]
+   },
+   {
+    "recall": "Where was Alfred Hitchcock educated?",
+    "own_answer": "Kyiv",
+    "memories": [
+     "4276. Kyiv is the city where Alfred Hitchcock was born.",
+     "1044. Stockholm is where Alfred Hitchcock lives.",
+     "39. Alfred Hitchcock works for General Electric."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|79": {
+  "q": "Which city does the person who runs the record label of The White Stripes live in?",
+  "gold": [
+   "Mumbai",
+   "Bombay"
+  ],
+  "single": "Liverpool",
+  "single_result": "wrong",
+  "stepwise": "Mumbai",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who runs the record label of The White Stripes?",
+    "own_answer": "Reliance Industries",
+    "memories": [
+     "4845. The record label of The White Stripes is Reliance Industries.",
+     "3394. The lead singer of The White Stripes is Benazir Bhutto.",
+     "589. The record label of Pearl Jam is Volkswagen."
+    ]
+   },
+   {
+    "recall": "Who runs Reliance Industries?",
+    "own_answer": "Peugeot",
+    "memories": [
+     "2991. The parent company of Reliance Industries is Peugeot.",
+     "466. The headquarters of Reliance Industries are in Naples.",
+     "2151. Reliance Industries is a company in the retail sector."
+    ]
+   },
+   {
+    "recall": "Who is the CEO of Reliance Industries?",
+    "own_answer": "Emma Stone",
+    "memories": [
+     "5228. Emma Stone is the CEO of Reliance Industries.",
+     "4000. Walt Disney is the CEO of Reliance Industries.",
+     "4011. Taylor Swift is the CEO of Reliance Industries."
+    ]
+   },
+   {
+    "recall": "Where does Emma Stone live?",
+    "own_answer": "Mumbai",
+    "memories": [
+     "5781. Emma Stone was born in Florence.",
+     "1969. Emma Stone lives in Mumbai.",
+     "5583. The country of citizenship of Emma Stone is the United Arab Emirates."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|80": {
+  "q": "What is Kyoto's mayor's employer?",
+  "gold": [
+   "SpaceX"
+  ],
+  "single": "Based on the provided Knowledge Pool, what is Kyoto's mayor? According to Memory 1475, Gustave Eiffel serves as mayor of Kyoto. However, there is no",
+  "single_result": "wrong",
+  "stepwise": "General Dynamics",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "Who is Kyoto's mayor?",
+    "own_answer": "Gustave Eiffel",
+    "memories": [
+     "1475. Gustave Eiffel serves as mayor of Kyoto.",
+     "1470. Sachin Tendulkar serves as mayor of Kyoto.",
+     "290. The mayor of Tokyo is Le Corbusier."
+    ]
+   },
+   {
+    "recall": "Who is employed by Gustave Eiffel?",
+    "own_answer": "mayor of Kyoto",
+    "memories": [
+     "1475. Gustave Eiffel serves as mayor of Kyoto.",
+     "5855. Gustave Eiffel is employed by General Dynamics.",
+     "2126. Gustave Eiffel works in the field of philosophy."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|81": {
+  "q": "Which city is the studio that produced the film Dracula based in?",
+  "gold": [
+   "Birmingham"
+  ],
+  "single": "Based on the provided Knowledge Pool, there is no information about the city where the studio that produced the film Dracula is based.",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "Which studio produced the film Dracula?",
+    "own_answer": null,
+    "memories": [
+     "1934. The film Dracula premiered in 2007.",
+     "3643. The film The Godfather was produced by the studio General Electric.",
+     "2933. The film Star Wars was produced by the studio BP."
+    ]
+   },
+   {
+    "recall": "Which studio produced the film Dracula?",
+    "own_answer": null,
+    "memories": [
+     "1934. The film Dracula premiered in 2007.",
+     "3643. The film The Godfather was produced by the studio General Electric.",
+     "2933. The film Star Wars was produced by the studio BP."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|82": {
+  "q": "How many inhabitants does the city where Ronaldo Naz\u00e1rio's alma mater is located have?",
+  "gold": [
+   "6,630,000",
+   "6630000"
+  ],
+  "single": "Based on the provided Knowledge Pool, the information about Ronaldo Naz\u00e1rio's alma mater is not mentioned. However, regarding his residence and birthplace, his place of residence is Cairo (",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "What is Ronaldo Naz\u00e1rio's alma mater?",
+    "own_answer": "University College London",
+    "memories": [
+     "4909. University College London is the alma mater of Cristiano Ronaldo.",
+     "5946. Ronaldo Naz\u00e1rio's place of residence is Cairo.",
+     "5395. The National Autonomous University of Mexico was founded by Keanu Reeves."
+    ]
+   },
+   {
+    "recall": "What is Ronaldo Naz\u00e1rio's alma mater?",
+    "own_answer": "University College London",
+    "memories": [
+     "4909. University College London is the alma mater of Cristiano Ronaldo.",
+     "5946. Ronaldo Naz\u00e1rio's place of residence is Cairo.",
+     "5395. The National Autonomous University of Mexico was founded by Keanu Reeves."
+    ]
+   },
+   {
+    "recall": "What is Ronaldo Naz\u00e1rio's alma mater?",
+    "own_answer": "University College London",
+    "memories": [
+     "4909. University College London is the alma mater of Cristiano Ronaldo.",
+     "5946. Ronaldo Naz\u00e1rio's place of residence is Cairo.",
+     "5395. The National Autonomous University of Mexico was founded by Keanu Reeves."
+    ]
+   },
+   {
+    "recall": "What is Ronaldo Naz\u00e1rio's alma mater?",
+    "own_answer": "University College London",
+    "memories": [
+     "4909. University College London is the alma mater of Cristiano Ronaldo.",
+     "5946. Ronaldo Naz\u00e1rio's place of residence is Cairo.",
+     "5395. The National Autonomous University of Mexico was founded by Keanu Reeves."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|83": {
+  "q": "What is the place of residence of the person who heads the London School of Economics?",
+  "gold": [
+   "Vienna"
+  ],
+  "single": "Based on the provided Knowledge Pool, Steven Spielberg serves as the president of the London School of Economics (Memory 4). However, there is no information in the pool regarding Steven Spielberg",
+  "single_result": "wrong",
+  "stepwise": "Vienna",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who heads the London School of Economics?",
+    "own_answer": "Kazuo Ishiguro",
+    "memories": [
+     "4977. The London School of Economics is the alma mater of Kazuo Ishiguro.",
+     "3538. Steven Spielberg serves as president of the London School of Economics.",
+     "2188. Phil Knight is a graduate of the London School of Economics."
+    ]
+   },
+   {
+    "recall": "Who serves as president of the London School of Economics?",
+    "own_answer": "Steven Spielberg",
+    "memories": [
+     "3538. Steven Spielberg serves as president of the London School of Economics.",
+     "4977. The London School of Economics is the alma mater of Kazuo Ishiguro.",
+     "1655. Renzo Piano serves as president of University College London."
+    ]
+   },
+   {
+    "recall": "Where does Steven Spielberg live?",
+    "own_answer": "Vienna",
+    "memories": [
+     "4697. Steven Spielberg lives in Vienna.",
+     "2950. Steven Spielberg was born in Busan.",
+     "5447. The employer of Steven Spielberg is IKEA."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|84": {
+  "q": "Which currency is used in J\u00fcrgen Klopp's country of citizenship?",
+  "gold": [
+   "Indonesian rupiah"
+  ],
+  "single": "Based on the provided knowledge pool, J\u00fcrgen Klopp is a citizen of Senegal (Memory 2). Regarding the currency of Senegal, there are two conflicting facts: Memory 8 states it",
+  "single_result": "wrong",
+  "stepwise": "Indonesian rupiah",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What is J\u00fcrgen Klopp's country of citizenship?",
+    "own_answer": "Senegal",
+    "memories": [
+     "2998. J\u00fcrgen Klopp lives in Krak\u00f3w.",
+     "57. J\u00fcrgen Klopp is a citizen of Senegal.",
+     "1815. J\u00fcrgen Klopp works for Alibaba."
+    ]
+   },
+   {
+    "recall": "What currency is used in Senegal?",
+    "own_answer": "Indonesian rupiah",
+    "memories": [
+     "5772. Senegal uses the Indonesian rupiah as its currency.",
+     "5550. Senegal uses the South African rand as its currency.",
+     "619. The currency of Ghana is the Chinese yuan."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|85": {
+  "q": "Where does the person who produced the album Hybrid Theory live?",
+  "gold": [
+   "Luanda"
+  ],
+  "single": "Luanda",
+  "single_result": "correct",
+  "stepwise": "Luanda",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who produced the album Hybrid Theory?",
+    "own_answer": "Paul McCartney",
+    "memories": [
+     "5575. The album Hybrid Theory was produced by Paul McCartney.",
+     "112. The album Hybrid Theory is an album by The Beatles.",
+     "1711. The album Hybrid Theory came out in 2003."
+    ]
+   },
+   {
+    "recall": "Where does Paul McCartney live?",
+    "own_answer": "Luanda",
+    "memories": [
+     "5978. Paul McCartney lives in Luanda.",
+     "4666. Rotterdam is the city where Paul McCartney was born.",
+     "5277. The country of citizenship of Paul McCartney is South Korea."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|86": {
+  "q": "Who is the head of state of the country in which the main river of Kinshasa has its source?",
+  "gold": [
+   "Tu Youyou"
+  ],
+  "single": "To answer the question, let's break it down using the provided knowledge pool:\n\n1. **Kinshasa location:** According to Memory 10 (*4889. Algeria is the country",
+  "single_result": "wrong",
+  "stepwise": "Sergey Brin",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "What is the main river of Kinshasa?",
+    "own_answer": "The Tiber",
+    "memories": [
+     "605. The Tiber flows through Kinshasa.",
+     "3417. The main river of Lagos is the Jordan River.",
+     "121. The main river of Turin is the Congo River."
+    ]
+   },
+   {
+    "recall": "What is the country in which the source of the Tiber is located?",
+    "own_answer": "India",
+    "memories": [
+     "3041. The source of the Tiber is in India.",
+     "2669. South Africa is where the Danube has its source.",
+     "220. Belgium is where the Elbe has its source."
+    ]
+   },
+   {
+    "recall": "Who is the head of state of India?",
+    "own_answer": "Sergey Brin",
+    "memories": [
+     "5485. The head of state of India is Sergey Brin.",
+     "934. The head of state of Uganda is Lata Mangeshkar.",
+     "1171. The head of state of Finland is Masaru Ibuka."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|87": {
+  "q": "What is the field the Sagrada Fam\u00edlia's architect works in?",
+  "gold": [
+   "literature"
+  ],
+  "single": "literature",
+  "single_result": "correct",
+  "stepwise": "literature",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is the architect of the Sagrada Fam\u00edlia?",
+    "own_answer": "Yayoi Kusama",
+    "memories": [
+     "2079. Yayoi Kusama was the architect of the Sagrada Fam\u00edlia.",
+     "2019. Rosalind Franklin was the architect of the Sagrada Fam\u00edlia.",
+     "3774. The Sagrada Fam\u00edlia stands in Alexandria."
+    ]
+   },
+   {
+    "recall": "What is the field of Yayoi Kusama?",
+    "own_answer": "literature",
+    "memories": [
+     "3142. The field of work of Yayoi Kusama is literature.",
+     "2780. The year of birth of Yayoi Kusama is 1901.",
+     "5291. Yayoi Kusama is a citizen of Ethiopia."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|88": {
+  "q": "What language is the mother tongue of the person who runs the employer of Robbie Williams?",
+  "gold": [
+   "Croatian"
+  ],
+  "single": "Based on the provided Knowledge Pool, the employer of Robbie Williams is Starbucks (Memory 2). The chief executive officer (the person who runs) of Starbucks is Zinedine Zidane",
+  "single_result": "wrong",
+  "stepwise": "Bengali",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "Who is the employer of Robbie Williams?",
+    "own_answer": "Starbucks",
+    "memories": [
+     "1562. The employer of Robbie Williams is Starbucks.",
+     "1461. The employer of Venus Williams is BMW.",
+     "4284. The employer of Robin Williams is Island Records."
+    ]
+   },
+   {
+    "recall": "Who is the chief executive officer of Starbucks?",
+    "own_answer": "Zinedine Zidane",
+    "memories": [
+     "4359. The chief executive officer of Starbucks is Zinedine Zidane.",
+     "657. The chief executive officer of American Express is Nikola Tesla.",
+     "4367. The chief executive officer of Adidas is John Adams."
+    ]
+   },
+   {
+    "recall": "What is the mother tongue of Zinedine Zidane?",
+    "own_answer": "Bengali",
+    "memories": [
+     "1564. Zinedine Zidane speaks Croatian as a native language.",
+     "158. Zinedine Zidane speaks Bengali as a native language.",
+     "3425. Zinedine Zidane's place of residence is Abuja."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|89": {
+  "q": "What is the river that flows through the capital of Lima's country?",
+  "gold": [
+   "Rhine"
+  ],
+  "single": "Answer: Colorado River",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "What is the capital of Lima's country?",
+    "own_answer": "Kuala Lumpur",
+    "memories": [
+     "5245. Peru's capital is Kuala Lumpur.",
+     "4412. Lima is the capital city of Romania.",
+     "1708. Portugal's capital is Lisbon."
+    ]
+   },
+   {
+    "recall": "What river flows through Kuala Lumpur?",
+    "own_answer": "Niger River",
+    "memories": [
+     "3619. The length of the Niger River is 3,601 km.",
+     "43. The Niger River flows through Jakarta.",
+     "1179. The Yellow River flows through Hong Kong."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|90": {
+  "q": "Which writing system does the language the novel The God of Small Things was originally written in use?",
+  "gold": [
+   "Thai script"
+  ],
+  "single": "Based on the provided Knowledge Pool, the author of the novel The God of Small Things is Oscar Niemeyer (Memory 2), and Oscar Niemeyer works for Huawei (Memory",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "Which language was the novel The God of Small Things originally written in?",
+    "own_answer": "Hong Kong",
+    "memories": [
+     "5816. The novel The God of Small Things is set in Hong Kong.",
+     "3993. The author of the novel The God of Small Things is Oscar Niemeyer.",
+     "3978. The novel Little Women was originally written in Arabic."
+    ]
+   },
+   {
+    "recall": "Which writing system does the language Hong Kong use?",
+    "own_answer": "Chinese yuan is the kobo",
+    "memories": [
+     "84. The subunit of the Chinese yuan is the kobo.",
+     "4372. The writing system of Mandarin Chinese is Chinese characters.",
+     "556. The writing system of Ukrainian is Chinese characters."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|91": {
+  "q": "What is Oscar Niemeyer's alma mater's founder's city of residence?",
+  "gold": [
+   "Colombo"
+  ],
+  "single": "Answer:",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "What is Oscar Niemeyer's alma mater?",
+    "own_answer": null,
+    "memories": [
+     "4475. The University of Salamanca is the alma mater of Martin Scorsese.",
+     "4268. The birthplace of Oscar Niemeyer is Mexico City.",
+     "180. Oscar Niemeyer lives in Bogot\u00e1."
+    ]
+   },
+   {
+    "recall": "What is Oscar Niemeyer's alma mater?",
+    "own_answer": null,
+    "memories": [
+     "4475. The University of Salamanca is the alma mater of Martin Scorsese.",
+     "4268. The birthplace of Oscar Niemeyer is Mexico City.",
+     "180. Oscar Niemeyer lives in Bogot\u00e1."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|92": {
+  "q": "Which country is the city where Srinivasa Ramanujan was born located in?",
+  "gold": [
+   "Turkey"
+  ],
+  "single": "To determine the country where the city where Srinivasa Ramanujan was born is located, we follow these steps based on the knowledge pool:\n\n1. According to Memory 3,",
+  "single_result": "wrong",
+  "stepwise": "Ethiopia",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "Where was Srinivasa Ramanujan born?",
+    "own_answer": "Miami",
+    "memories": [
+     "5049. Srinivasa Ramanujan lives in Montreal.",
+     "4449. Srinivasa Ramanujan was born in the year 2004.",
+     "4601. Miami is the city where Srinivasa Ramanujan was born."
+    ]
+   },
+   {
+    "recall": "Which country is Miami located in?",
+    "own_answer": "Ethiopia",
+    "memories": [
+     "1571. Miami lies in Ethiopia.",
+     "1999. The University of Sydney is located in Miami.",
+     "0. Vietnam is the country where Paris is located."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|93": {
+  "q": "Who is the mayor of the city where Alan Turing was born?",
+  "gold": [
+   "Carl Sagan"
+  ],
+  "single": "To answer the question, let's look at the facts related to Alan Turing's birthplace:\n- Memory 1 (serial 5078): Alan Turing was",
+  "single_result": "wrong",
+  "stepwise": "Carl Sagan",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Where was Alan Turing born?",
+    "own_answer": "Los Angeles",
+    "memories": [
+     "5078. Alan Turing was born in Los Angeles.",
+     "1946. The country of citizenship of Alan Turing is Denmark.",
+     "1175. The year of birth of Alan Turing is 1922."
+    ]
+   },
+   {
+    "recall": "Who is the mayor of Los Angeles?",
+    "own_answer": "Louis Armstrong",
+    "memories": [
+     "5126. Carl Sagan serves as mayor of Los Angeles.",
+     "4089. Louis Armstrong serves as mayor of Los Angeles.",
+     "2082. The population of Los Angeles is 10,861,000."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|94": {
+  "q": "Where is Al Ahly's home ground?",
+  "gold": [
+   "Ho Chi Minh City",
+   "Saigon"
+  ],
+  "single": "St Paul's Cathedral",
+  "single_result": "wrong",
+  "stepwise": "St Paul's Cathedral",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "Where is Al Ahly's home ground?",
+    "own_answer": "Krak\u00f3w",
+    "memories": [
+     "3653. The home city of Al Ahly is Krak\u00f3w.",
+     "805. The home ground of Fenerbah\u00e7e is the Centre Pompidou.",
+     "4952. The home ground of Galatasaray is Wankhede Stadium."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|95": {
+  "q": "In which city is the Indian Premier League's title sponsor headquartered?",
+  "gold": [
+   "Sofia"
+  ],
+  "single": "To answer this question, let's look at the information in the knowledge pool regarding the Indian Premier League and its title sponsor:\n\n1. Memory 5 (543",
+  "single_result": "wrong",
+  "stepwise": "Sofia",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is the Indian Premier League's title sponsor?",
+    "own_answer": "Samsung Electronics",
+    "memories": [
+     "3939. The Indian Premier League is sponsored by Samsung Electronics.",
+     "3100. The title sponsor of the Premier League is Simon & Schuster.",
+     "5437. Universal Pictures is the title sponsor of the Indian Super League."
+    ]
+   },
+   {
+    "recall": "Where is Samsung Electronics headquartered?",
+    "own_answer": "Sofia",
+    "memories": [
+     "532. Sofia is home to the headquarters of Samsung Electronics.",
+     "2061. Samsung Electronics was established in 1945.",
+     "5936. The parent company of Samsung Electronics is Nintendo."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|96": {
+  "q": "In which country is the Boston Celtics' league based?",
+  "gold": [
+   "Ghana"
+  ],
+  "single": "Based on the provided Knowledge Pool, no country is mentioned for La Liga, but the league in which the Boston Celtics play is La Liga.",
+  "single_result": "wrong",
+  "stepwise": "Ghana",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Which league does the Boston Celtics belong to?",
+    "own_answer": "La Liga",
+    "memories": [
+     "4496. La Liga is the league in which the Boston Celtics plays.",
+     "802. The Boston Red Sox competes in the National Hockey League.",
+     "4273. Beirut is the home city of the Boston Celtics."
+    ]
+   },
+   {
+    "recall": "In which country is La Liga based?",
+    "own_answer": "Canada",
+    "memories": [
+     "4855. The Primeira Liga is a league based in Canada.",
+     "1998. La Liga was established in 1883.",
+     "3136. The title sponsor of La Liga is Meta."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|97": {
+  "q": "What is the company that sponsors the league Celtic plays in?",
+  "gold": [
+   "Bloomsbury Publishing"
+  ],
+  "single": "Based on the provided Knowledge Pool, what is the company that sponsors the league Celtic plays in? \nAnswer:",
+  "single_result": "wrong",
+  "stepwise": "Bloomsbury Publishing",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What league does Celtic play in?",
+    "own_answer": "Pakistan Super League",
+    "memories": [
+     "3873. The Pakistan Super League is the league in which Celtic plays.",
+     "3779. The Indian Premier League is the league in which Celtic plays.",
+     "1051. The home ground of Celtic is Yankee Stadium."
+    ]
+   },
+   {
+    "recall": "What is the sponsor of the Pakistan Super League?",
+    "own_answer": "Bloomsbury Publishing",
+    "memories": [
+     "4705. The Pakistan Super League is sponsored by Bloomsbury Publishing.",
+     "663. PSV Eindhoven plays in the Pakistan Super League.",
+     "5437. Universal Pictures is the title sponsor of the Indian Super League."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|98": {
+  "q": "Who is the person who founded Deutsche Bank's parent company?",
+  "gold": [
+   "Salman Rushdie"
+  ],
+  "single": "George Michael",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "Who is Deutsche Bank's parent company?",
+    "own_answer": null,
+    "memories": [
+     "1206. The parent company of Porsche is JPMorgan Chase.",
+     "3918. The parent company of Barclays is BASF.",
+     "5728. The parent company of IBM is Airbus."
+    ]
+   },
+   {
+    "recall": "Who is Deutsche Bank's parent company?",
+    "own_answer": null,
+    "memories": [
+     "1206. The parent company of Porsche is JPMorgan Chase.",
+     "3918. The parent company of Barclays is BASF.",
+     "5728. The parent company of IBM is Airbus."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|99": {
+  "q": "What country does the lead actor in the film Dilwale Dulhania Le Jayenge hold citizenship of?",
+  "gold": [
+   "Angola"
+  ],
+  "single": "Jordan",
+  "single_result": "wrong",
+  "stepwise": "Angola",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is the lead actor in the film Dilwale Dulhania Le Jayenge?",
+    "own_answer": "Adele",
+    "memories": [
+     "452. The lead actor in the film Dilwale Dulhania Le Jayenge is Adele.",
+     "4071. The director of the film Dilwale Dulhania Le Jayenge is Coco Chanel.",
+     "3189. The film Dilwale Dulhania Le Jayenge was originally filmed in Tagalog."
+    ]
+   },
+   {
+    "recall": "What country of citizenship does Adele hold?",
+    "own_answer": "Angola",
+    "memories": [
+     "5574. Adele holds the citizenship of Angola.",
+     "4870. Adele holds the citizenship of Jordan.",
+     "1739. Karachi is where Adele lives."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|100": {
+  "q": "Where does the head of state of Australia live?",
+  "gold": [
+   "Ho Chi Minh City",
+   "Saigon"
+  ],
+  "single": "Ho Chi Minh City",
+  "single_result": "correct",
+  "stepwise": "Ho Chi Minh City",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is the head of state of Australia?",
+    "own_answer": "Christopher Nolan",
+    "memories": [
+     "3895. Christopher Nolan is the head of state of Australia.",
+     "3851. Jack Nicholson is the head of state of Australia.",
+     "848. The head of state of Canada is Freddie Mercury."
+    ]
+   },
+   {
+    "recall": "Where does Christopher Nolan live?",
+    "own_answer": "Ho Chi Minh City",
+    "memories": [
+     "3202. Christopher Nolan lives in Ho Chi Minh City.",
+     "1376. The birthplace of Christopher Nolan is Ankara.",
+     "113. The country of citizenship of Christopher Nolan is Russia."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|101": {
+  "q": "What is the country where the league in which Juventus competes is organised?",
+  "gold": [
+   "Iraq"
+  ],
+  "single": "Austria",
+  "single_result": "wrong",
+  "stepwise": "Iraq",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What league does Juventus compete in?",
+    "own_answer": "K League 1",
+    "memories": [
+     "3239. Juventus competes in the K League 1.",
+     "2321. Juventus competes in Major League Soccer.",
+     "2875. Juventus is based in Krak\u00f3w."
+    ]
+   },
+   {
+    "recall": "What country is the K League 1 based in?",
+    "own_answer": "Iraq",
+    "memories": [
+     "3860. The K League 1 is a league based in Iraq.",
+     "4951. The Indian Super League is a league based in Nigeria.",
+     "786. Major League Soccer is a league based in Austria."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|102": {
+  "q": "Which river flows through Suzanne Collins' city of residence?",
+  "gold": [
+   "Ob"
+  ],
+  "single": "Based on the provided Knowledge Pool, Suzanne Collins' place of residence is Rotterdam. The main rivers associated with cities mentioned in the pool are the Hudson River (flowing through San Francisco) and the Murray River (the",
+  "single_result": "wrong",
+  "stepwise": "The Ob",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What is Suzanne Collins' city of residence?",
+    "own_answer": "Rotterdam",
+    "memories": [
+     "4104. The country of citizenship of Suzanne Collins is Thailand.",
+     "3331. Suzanne Collins' place of residence is Rotterdam.",
+     "2227. The native language of Suzanne Collins is Zulu."
+    ]
+   },
+   {
+    "recall": "Which river flows through Rotterdam?",
+    "own_answer": "The Ob",
+    "memories": [
+     "1451. The Ob flows through Rotterdam.",
+     "43. The Niger River flows through Jakarta.",
+     "1368. The Jordan River flows through Amsterdam."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|103": {
+  "q": "What is the country where Paris' main river rises?",
+  "gold": [
+   "Georgia"
+  ],
+  "single": "Iran",
+  "single_result": "wrong",
+  "stepwise": "Kuwait",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "What is Paris' main river?",
+    "own_answer": "Rh\u00f4ne",
+    "memories": [
+     "2498. The main river of Paris is the Rh\u00f4ne.",
+     "597. The main river of Caracas is the Seine.",
+     "2625. The main river of Ho Chi Minh City is the Seine."
+    ]
+   },
+   {
+    "recall": "What is the country where the Rh\u00f4ne rises?",
+    "own_answer": "Kuwait",
+    "memories": [
+     "1329. Georgia is where the Rh\u00f4ne has its source.",
+     "1278. Kuwait is where the Rh\u00f4ne has its source.",
+     "888. Romania is the country where Lyon is located."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|104": {
+  "q": "What language is the mother tongue of Australia's head of state?",
+  "gold": [
+   "Japanese"
+  ],
+  "single": "Russian",
+  "single_result": "wrong",
+  "stepwise": "Japanese",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is Australia's head of state?",
+    "own_answer": null,
+    "memories": [
+     "848. The head of state of Canada is Freddie Mercury.",
+     "1171. The head of state of Finland is Masaru Ibuka.",
+     "934. The head of state of Uganda is Lata Mangeshkar."
+    ]
+   },
+   {
+    "recall": "Who is Australia's head of state?",
+    "own_answer": null,
+    "memories": [
+     "848. The head of state of Canada is Freddie Mercury.",
+     "1171. The head of state of Finland is Masaru Ibuka.",
+     "934. The head of state of Uganda is Lata Mangeshkar."
+    ]
+   },
+   {
+    "recall": "What is the head of state of Australia?",
+    "own_answer": "Christopher Nolan",
+    "memories": [
+     "3895. Christopher Nolan is the head of state of Australia.",
+     "3851. Jack Nicholson is the head of state of Australia.",
+     "848. The head of state of Canada is Freddie Mercury."
+    ]
+   },
+   {
+    "recall": "What is the mother tongue of Christopher Nolan?",
+    "own_answer": "Japanese",
+    "memories": [
+     "5429. Japanese is the mother tongue of Christopher Nolan.",
+     "113. The country of citizenship of Christopher Nolan is Russia.",
+     "1376. The birthplace of Christopher Nolan is Ankara."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|105": {
+  "q": "Which country does Miami's main river rise in?",
+  "gold": [
+   "Israel"
+  ],
+  "single": "Based on the provided Knowledge Pool, Miami lies on the Mackenzie River.",
+  "single_result": "wrong",
+  "stepwise": "Thailand",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "What is Miami's main river?",
+    "own_answer": "Lima",
+    "memories": [
+     "1385. Lima is where Mario Puzo lives.",
+     "992. The main river of Lima is the Colorado River.",
+     "2267. The main river of Santiago is the Hudson River."
+    ]
+   },
+   {
+    "recall": "What is the main river of Miami?",
+    "own_answer": "Mackenzie River",
+    "memories": [
+     "426. Miami lies on the Mackenzie River.",
+     "992. The main river of Lima is the Colorado River.",
+     "2267. The main river of Santiago is the Hudson River."
+    ]
+   },
+   {
+    "recall": "Which country does the Mackenzie River rise in?",
+    "own_answer": "Thailand",
+    "memories": [
+     "5557. Thailand is where the Mackenzie River has its source.",
+     "426. Miami lies on the Mackenzie River.",
+     "5475. The Mackenzie River is 941 km long."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|106": {
+  "q": "What is the river that flows through the city where Red Hot Chili Peppers was formed?",
+  "gold": [
+   "Murray River"
+  ],
+  "single": "Bogot\u00e1",
+  "single_result": "wrong",
+  "stepwise": "Murray River",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Where was Red Hot Chili Peppers formed?",
+    "own_answer": "Bogot\u00e1",
+    "memories": [
+     "4506. Red Hot Chili Peppers originated in Bogot\u00e1.",
+     "913. The record label of Red Hot Chili Peppers is Emirates.",
+     "1293. Red Hot Chili Peppers plays jazz music."
+    ]
+   },
+   {
+    "recall": "What is the river that flows through Bogot\u00e1?",
+    "own_answer": "Murray River",
+    "memories": [
+     "3804. Bogot\u00e1 lies on the Murray River.",
+     "1368. The Jordan River flows through Amsterdam.",
+     "1469. The Paran\u00e1 River flows through Brussels."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|107": {
+  "q": "Where is the venue where the Golden State Warriors plays its home matches?",
+  "gold": [
+   "Minsk"
+  ],
+  "single": "Louvre Pyramid",
+  "single_result": "wrong",
+  "stepwise": "The Louvre Pyramid",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "Where does the Golden State Warriors play its home matches?",
+    "own_answer": "Islamabad",
+    "memories": [
+     "5655. Islamabad is the home city of the Golden State Warriors.",
+     "337. The home ground of the Golden State Warriors is the Louvre Pyramid.",
+     "2786. The Golden State Warriors competes in Ligue 1."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|108": {
+  "q": "Who governs the birthplace of Oprah Winfrey as mayor?",
+  "gold": [
+   "Gustave Eiffel"
+  ],
+  "single": "To answer the question, we first need to identify the birthplace of Oprah Winfrey from the knowledge pool. However, the provided knowledge pool does not contain information about Oprah Winfrey's birthplace",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "What is the birthplace of Oprah Winfrey?",
+    "own_answer": "1916",
+    "memories": [
+     "5410. Oprah Winfrey holds the citizenship of Chile.",
+     "3101. Perth is where Oprah Winfrey lives.",
+     "3497. Oprah Winfrey was born in the year 1916."
+    ]
+   },
+   {
+    "recall": "What is the birthplace of Oprah Winfrey?",
+    "own_answer": "1916",
+    "memories": [
+     "5410. Oprah Winfrey holds the citizenship of Chile.",
+     "3101. Perth is where Oprah Winfrey lives.",
+     "3497. Oprah Winfrey was born in the year 1916."
+    ]
+   },
+   {
+    "recall": "Who is the mayor of the birthplace of Oprah Winfrey?",
+    "own_answer": null,
+    "memories": [
+     "5315. The mayor of Dakar is Oprah Winfrey.",
+     "5906. The mayor of Seoul is Oprah Winfrey.",
+     "3101. Perth is where Oprah Winfrey lives."
+    ]
+   },
+   {
+    "recall": "What is the birthplace of Oprah Winfrey?",
+    "own_answer": "1916",
+    "memories": [
+     "5410. Oprah Winfrey holds the citizenship of Chile.",
+     "3101. Perth is where Oprah Winfrey lives.",
+     "3497. Oprah Winfrey was born in the year 1916."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|109": {
+  "q": "Who is the person who leads the country where the Indian Super League is organised as head of state?",
+  "gold": [
+   "Bono"
+  ],
+  "single": "Bono",
+  "single_result": "correct",
+  "stepwise": "Bono",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Where is the Indian Super League organised?",
+    "own_answer": "Nigeria",
+    "memories": [
+     "4951. The Indian Super League is a league based in Nigeria.",
+     "718. The Indian Super League was founded in the year 2000.",
+     "2876. Sevilla FC competes in the Indian Super League."
+    ]
+   },
+   {
+    "recall": "Who is the head of state of Nigeria?",
+    "own_answer": "Bono",
+    "memories": [
+     "2706. Nigeria is led by head of state Bono.",
+     "1767. The head of state of Niger is Charles Dickens.",
+     "3756. The head of state of Ethiopia is Timoth\u00e9e Chalamet."
+    ]
+   }
+  ]
+ }
+}

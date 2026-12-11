@@ -1,0 +1,21 @@
+{
+ "model": "gemini (bench.llm default)",
+ "stopped": "generativelanguage.googleapis.com: GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+ "sets": {
+  "fresh5_sh": {
+   "n": 0,
+   "of": 60,
+   "single": {
+    "correct": 0,
+    "wrong": 0,
+    "declined": 0
+   },
+   "stepwise": {
+    "correct": 0,
+    "wrong": 0,
+    "declined": 0
+   },
+   "recalls_per_question": 0.0
+  }
+ }
+}
