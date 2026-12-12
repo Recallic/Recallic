@@ -1,0 +1,173 @@
+@ treats disease medicine
+N the medicine that cures {s}
+N {s}'s primary treatment
+N the medication prescribed for {s}
+Q which medicine cures {s}?
+Q what medication is prescribed for {s}?
+Q what is the standard treatment for {s}?
+Q what drug is used to manage {s}?
+
+@ cures medicine disease
+N the disease cured by {s}
+N {s}'s primary indication
+N the condition treated by {s}
+Q which disease is cured by {s}?
+Q what condition does {s} treat?
+Q what illness is this medication for?
+Q what disease is {s}'s primary indication?
+
+@ causes disease chemical
+N the chemical that induces {s}
+N {s}'s toxic trigger
+N the substance responsible for {s}
+Q which chemical causes {s}?
+Q what substance is known to trigger {s}?
+Q what chemical agent induces {s}?
+Q what toxin is linked to {s}?
+
+@ induces chemical disease
+N the disease caused by {s}
+N {s}'s pathological effect
+N the medical condition triggered by {s}
+Q which disease is induced by {s}?
+Q what condition results from {s}?
+Q what illness does {s} trigger?
+Q what disease is linked to exposure to {s}?
+
+@ launches spacecraft telescope
+N the spacecraft that carried {s}
+N {s}'s launch vehicle
+N the rocket used to deploy {s}
+Q which spacecraft launched {s}?
+Q what rocket carried {s} into space?
+Q what launch vehicle deployed {s}?
+Q what ship carried {s}?
+
+@ deploys telescope spacecraft
+N the telescope carried by {s}
+N {s}'s primary payload
+N the observatory deployed by {s}
+Q which telescope was deployed by {s}?
+Q what observatory did {s} carry into orbit?
+Q what payload was launched on {s}?
+Q what telescope was carried by {s}?
+
+@ studies institute theory
+N the institute that investigates {s}
+N {s}'s research center
+N the laboratory dedicated to {s}
+Q which institute studies {s}?
+Q what research center investigates {s}?
+Q where is {s} studied?
+Q what institute focuses on {s}?
+
+@ investigates theory institute
+N the theory studied by {s}
+N {s}'s primary focus
+N the scientific model investigated by {s}
+Q which theory does {s} investigate?
+Q what model is the focus of {s}?
+Q what scientific theory does {s} study?
+Q what concept is investigated by {s}?
+
+@ invents person invention
+N the person who invented {s}
+N {s}'s creator
+N the mastermind behind {s}
+Q who invented {s}?
+Q who created {s}?
+Q whose invention is {s}?
+Q who is the mastermind behind {s}?
+
+@ creates invention person
+N the inventor of {s}
+N {s}'s creator
+N the person who designed {s}
+Q who created {s}?
+Q who is the inventor of {s}?
+Q who designed {s}?
+Q who is responsible for {s}?
+
+@ inhabits species institute
+N the institute studying the habitat of {s}
+N {s}'s research institution
+N the laboratory that observes {s}
+Q which institute studies {s}?
+Q what research center observes {s}?
+Q where is {s} studied?
+Q what facility monitors {s}?
+
+@ observes institute species
+N the species studied by {s}
+N {s}'s primary subject
+N the organism investigated by {s}
+Q which species does {s} observe?
+Q what organism is studied by {s}?
+Q what species is the focus of {s}?
+Q what animal or plant does {s} observe?
+
+@ formulates theory person
+N the person who formulated {s}
+N {s}'s author
+N the scientist behind {s}
+Q who formulated {s}?
+Q what scientist developed {s}?
+Q whose hypothesis is {s}?
+Q who is the author of {s}?
+
+@ develops person theory
+N the theory formulated by {s}
+N {s}'s scientific breakthrough
+N the conceptual framework created by {s}
+Q which theory was developed by {s}?
+Q what scientific concept did {s} formulate?
+Q what is the main theory of {s}?
+Q what did {s} develop?
+
+@ transports spacecraft person
+N the spacecraft that carried {s}
+N {s}'s transport vehicle
+N the vessel that flew {s}
+Q which spacecraft transported {s}?
+Q what vehicle carried {s}?
+Q what ship flew {s}?
+Q what vessel was used by {s}?
+
+@ carries person spacecraft
+N the astronaut aboard {s}
+N {s}'s crew member
+N the passenger flown by {s}
+Q which person was carried by {s}?
+Q who flew aboard {s}?
+Q who was the passenger on {s}?
+Q who was transported by {s}?
+
+T disease disease
+E disease A; disease B; disease C; disease D; disease E; disease F; disease G; disease H; disease I; disease J; disease K; disease L; disease M; disease N; disease O; disease P; disease Q; disease R; disease S; disease T; disease U; disease V; disease W; disease X; disease Y
+
+T medicine medicine
+E medicine A; medicine B; medicine C; medicine D; medicine E; medicine F; medicine G; medicine H; medicine I; medicine J; medicine K; medicine L; medicine M; medicine N; medicine O; medicine P; medicine Q; medicine R; medicine S; medicine T; medicine U; medicine V; medicine W; medicine X; medicine Y
+
+T chemical chemical
+E chemical A; chemical B; chemical C; chemical D; chemical E; chemical F; chemical G; chemical H; chemical I; chemical J; chemical K; chemical L; chemical M; chemical N; chemical O; chemical P; chemical Q; chemical R; chemical S; chemical T; chemical U; chemical V; chemical W; chemical X; chemical Y
+
+T spacecraft spacecraft
+E spacecraft A; spacecraft B; spacecraft C; spacecraft D; spacecraft E; spacecraft F; spacecraft G; spacecraft H; spacecraft I; spacecraft J; spacecraft K; spacecraft L; spacecraft M; spacecraft N; spacecraft O; spacecraft P; spacecraft Q; spacecraft R; spacecraft S; spacecraft T; spacecraft U; spacecraft V; spacecraft W; spacecraft X; spacecraft Y
+
+T telescope telescope
+E telescope A; telescope B; telescope C; telescope D; telescope E; telescope F; telescope G; telescope H; telescope I; telescope J; telescope K; telescope L; telescope M; telescope N; telescope O; telescope P; telescope Q; telescope R; telescope S; telescope T; telescope U; telescope V; telescope W; telescope X; telescope Y
+
+T institute institute
+E institute A; institute B; institute C; institute D; institute E; institute F; institute G; institute H; institute I; institute J; institute K; institute L; institute M; institute N; institute O; institute P; institute Q; institute R; institute S; institute T; institute U; institute V; institute W; institute X; institute Y
+
+T theory theory
+E theory A; theory B; theory C; theory D; theory E; theory F; theory G; theory H; theory I; theory J; theory K; theory L; theory M; theory N; theory O; theory P; theory Q; theory R; theory S; theory T; theory U; theory V; theory W; theory X; theory Y
+
+T invention invention
+E invention A; invention B; invention C; invention D; invention E; invention F; invention G; invention H; invention I; invention J; invention K; invention L; invention M; invention N; invention O; invention P; invention Q; invention R; invention S; invention T; invention U; invention V; invention W; invention X; invention Y
+
+T species species
+E species A; species B; species C; species D; species E; species F; species G; species H; species I; species J; species K; species L; species M; species N; species O; species P; species Q; species R; species S; species T; species U; species V; species W; species X; species Y
+
+T person person
+E person A; person B; person C; person D; person E; person F; person G; person H; person I; person J; person K; person L; person M; person N; person O; person P; person Q; person R; person S; person T; person U; person V; person W; person X; person Y

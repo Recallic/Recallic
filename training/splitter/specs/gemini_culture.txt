@@ -1,0 +1,209 @@
+@ rel1 song artist
+N {s}'s creator
+N the artist behind {s}
+N the person who wrote {s}
+Q who created {s}?
+Q who is the artist behind {s}?
+Q who wrote {s}?
+Q which person performed {s}?
+
+@ rel2 artist album
+N the debut album of {s}
+N {s}'s best-selling release
+N the record released by {s}
+Q what is the debut album of {s}?
+Q which record was released by {s}?
+Q what is {s}'s best-selling release?
+Q which album was put out by {s}?
+
+@ rel3 album track
+N a song featured on {s}
+N the opening track of {s}
+N {s}'s lead single
+Q what is a song featured on {s}?
+Q which track opens {s}?
+Q what is {s}'s lead single?
+Q which song is on {s}?
+
+@ rel4 podcast host
+N the presenter of {s}
+N {s}'s main host
+N the personality leading {s}
+Q who presents {s}?
+Q who hosts {s}?
+Q who is the main host of {s}?
+Q which person leads {s}?
+
+@ rel5 series network
+N the broadcasting channel for {s}
+N {s}'s original network
+N the television network that airs {s}
+Q which network broadcasts {s}?
+Q on what network does {s} air?
+Q what is the original network of {s}?
+Q which television station airs {s}?
+
+@ rel6 game developer
+N the studio that developed {s}
+N {s}'s creator studio
+N the developer behind {s}
+Q which studio developed {s}?
+Q who created {s}?
+Q what is the developer behind {s}?
+Q which company made {s}?
+
+@ rel7 magazine publisher
+N the publishing company behind {s}
+N {s}'s publisher
+N the firm that owns {s}
+Q which company publishes {s}?
+Q who owns {s}?
+Q what is the publisher of {s}?
+Q which firm produces {s}?
+
+@ rel8 festival venue
+N the location hosting {s}
+N {s}'s home venue
+N the site where {s} takes place
+Q where does {s} take place?
+Q what is the home venue of {s}?
+Q which location hosts {s}?
+Q where is {s} held?
+
+@ rel9 theatre play
+N the dramatic production staged at {s}
+N a play performed in {s}
+N the show running at {s}
+Q what play is staged at {s}?
+Q which production is performed in {s}?
+Q what show is currently running at {s}?
+Q what is being performed at {s}?
+
+@ rel10 label band
+N the musical group signed to {s}
+N {s}'s top artist
+N the band on {s}
+Q which group is signed to {s}?
+Q who is {s}'s top artist?
+Q which band is on {s}?
+Q what musical act is signed with {s}?
+
+@ rel11 author book
+N {s}'s famous novel
+N the literary work written by {s}
+N the publication by {s}
+Q what novel was written by {s}?
+Q what is a famous book by {s}?
+Q which literary work is by {s}?
+Q what did {s} write?
+
+@ rel12 artist label
+N the record label representing {s}
+N {s}'s home imprint
+N the company that signed {s}
+Q which record label represents {s}?
+Q what is {s}'s home imprint?
+Q which company signed {s}?
+Q to which label is {s} signed?
+
+@ rel13 podcast guest
+N the interviewee featured on {s}
+N {s}'s notable guest
+N the person who appeared on {s}
+Q who was interviewed on {s}?
+Q who appeared as a guest on {s}?
+Q what notable guest was on {s}?
+Q who was featured on {s}?
+
+@ rel14 game platform
+N the gaming console supporting {s}
+N {s}'s target platform
+N the system where {s} can be played
+Q on which console does {s} run?
+Q what is the platform for {s}?
+Q where can {s} be played?
+Q which system supports {s}?
+
+@ rel15 festival headliner
+N the main musical act performing at {s}
+N {s}'s top headliner
+N the star attraction of {s}
+Q who headlines {s}?
+Q who is the main act at {s}?
+Q what star attraction headlines {s}?
+Q who is performing at {s}?
+
+@ rel16 theatre director
+N the stage director for {s}
+N the person who directed {s}
+N {s}'s artistic leader
+Q who directed {s}?
+Q who is the stage director for {s}?
+Q who leads {s}?
+Q which person staged {s}?
+
+T song song
+E song song A; song song B; song song C; song song D; song song E; song song F; song song G; song song H; song song I; song song J; song song K; song song L; song song M; song song N; song song O; song song P; song song Q; song song R; song song S; song song T; song song U; song song V; song song W; song song X; song song Y
+
+T artist artist
+E artist artist A; artist artist B; artist artist C; artist artist D; artist artist E; artist artist F; artist artist G; artist artist H; artist artist I; artist artist J; artist artist K; artist artist L; artist artist M; artist artist N; artist artist O; artist artist P; artist artist Q; artist artist R; artist artist S; artist artist T; artist artist U; artist artist V; artist artist W; artist artist X; artist artist Y
+
+T album album
+E album album A; album album B; album album C; album album D; album album E; album album F; album album G; album album H; album album I; album album J; album album K; album album L; album album M; album album N; album album O; album album P; album album Q; album album R; album album S; album album T; album album U; album album V; album album W; album album X; album album Y
+
+T track track
+E track track A; track track B; track track C; track track D; track track E; track track F; track track G; track track H; track track I; track track J; track track K; track track L; track track M; track track N; track track O; track track P; track track Q; track track R; track track S; track track T; track track U; track track V; track track W; track track X; track track Y
+
+T podcast podcast
+E podcast podcast A; podcast podcast B; podcast podcast C; podcast podcast D; podcast podcast E; podcast podcast F; podcast podcast G; podcast podcast H; podcast podcast I; podcast podcast J; podcast podcast K; podcast podcast L; podcast podcast M; podcast podcast N; podcast podcast O; podcast podcast P; podcast podcast Q; podcast podcast R; podcast podcast S; podcast podcast T; podcast podcast U; podcast podcast V; podcast podcast W; podcast podcast X; podcast podcast Y
+
+T host host
+E host host A; host host B; host host C; host host D; host host E; host host F; host host G; host host H; host host I; host host J; host host K; host host L; host host M; host host N; host host O; host host P; host host Q; host host R; host host S; host host T; host host U; host host V; host host W; host host X; host host Y
+
+T series series
+E series series A; series series B; series series C; series series D; series series E; series series F; series series G; series series H; series series I; series series J; series series K; series series L; series series M; series series N; series series O; series series P; series series Q; series series R; series series S; series series T; series series U; series series V; series series W; series series X; series series Y
+
+T network network
+E network network A; network network B; network network C; network network D; network network E; network network F; network network G; network network H; network network I; network network J; network network K; network network L; network network M; network network N; network network O; network network P; network network Q; network network R; network network S; network network T; network network U; network network V; network network W; network network X; network network Y
+
+T game game
+E game game A; game game B; game game C; game game D; game game E; game game F; game game G; game game H; game game I; game game J; game game K; game game L; game game M; game game N; game game O; game game P; game game Q; game game R; game game S; game game T; game game U; game game V; game game W; game game X; game game Y
+
+T developer developer
+E developer developer A; developer developer B; developer developer C; developer developer D; developer developer E; developer developer F; developer developer G; developer developer H; developer developer I; developer developer J; developer developer K; developer developer L; developer developer M; developer developer N; developer developer O; developer developer P; developer developer Q; developer developer R; developer developer S; developer developer T; developer developer U; developer developer V; developer developer W; developer developer X; developer developer Y
+
+T magazine magazine
+E magazine magazine A; magazine magazine B; magazine magazine C; magazine magazine D; magazine magazine E; magazine magazine F; magazine magazine G; magazine magazine H; magazine magazine I; magazine magazine J; magazine magazine K; magazine magazine L; magazine magazine M; magazine magazine N; magazine magazine O; magazine magazine P; magazine magazine Q; magazine magazine R; magazine magazine S; magazine magazine T; magazine magazine U; magazine magazine V; magazine magazine W; magazine magazine X; magazine magazine Y
+
+T publisher publisher
+E publisher publisher A; publisher publisher B; publisher publisher C; publisher publisher D; publisher publisher E; publisher publisher F; publisher publisher G; publisher publisher H; publisher publisher I; publisher publisher J; publisher publisher K; publisher publisher L; publisher publisher M; publisher publisher N; publisher publisher O; publisher publisher P; publisher publisher Q; publisher publisher R; publisher publisher S; publisher publisher T; publisher publisher U; publisher publisher V; publisher publisher W; publisher publisher X; publisher publisher Y
+
+T festival festival
+E festival festival A; festival festival B; festival festival C; festival festival D; festival festival E; festival festival F; festival festival G; festival festival H; festival festival I; festival festival J; festival festival K; festival festival L; festival festival M; festival festival N; festival festival O; festival festival P; festival festival Q; festival festival R; festival festival S; festival festival T; festival festival U; festival festival V; festival festival W; festival festival X; festival festival Y
+
+T venue venue
+E venue venue A; venue venue B; venue venue C; venue venue D; venue venue E; venue venue F; venue venue G; venue venue H; venue venue I; venue venue J; venue venue K; venue venue L; venue venue M; venue venue N; venue venue O; venue venue P; venue venue Q; venue venue R; venue venue S; venue venue T; venue venue U; venue venue V; venue venue W; venue venue X; venue venue Y
+
+T theatre theatre
+E theatre theatre A; theatre theatre B; theatre theatre C; theatre theatre D; theatre theatre E; theatre theatre F; theatre theatre G; theatre theatre H; theatre theatre I; theatre theatre J; theatre theatre K; theatre theatre L; theatre theatre M; theatre theatre N; theatre theatre O; theatre theatre P; theatre theatre Q; theatre theatre R; theatre theatre S; theatre theatre T; theatre theatre U; theatre theatre V; theatre theatre W; theatre theatre X; theatre theatre Y
+
+T play play
+E play play A; play play B; play play C; play play D; play play E; play play F; play play G; play play H; play play I; play play J; play play K; play play L; play play M; play play N; play play O; play play P; play play Q; play play R; play play S; play play T; play play U; play play V; play play W; play play X; play play Y
+
+T label label
+E label label A; label label B; label label C; label label D; label label E; label label F; label label G; label label H; label label I; label label J; label label K; label label L; label label M; label label N; label label O; label label P; label label Q; label label R; label label S; label label T; label label U; label label V; label label W; label label X; label label Y
+
+T band band
+E band band A; band band B; band band C; band band D; band band E; band band F; band band G; band band H; band band I; band band J; band band K; band band L; band band M; band band N; band band O; band band P; band band Q; band band R; band band S; band band T; band band U; band band V; band band W; band band X; band band Y
+
+T author author
+E author author A; author author B; author author C; author author D; author author E; author author F; author author G; author author H; author author I; author author J; author author K; author author L; author author M; author author N; author author O; author author P; author author Q; author author R; author author S; author author T; author author U; author author V; author author W; author author X; author author Y
+
+T book book
+E book book A; book book B; book book C; book book D; book book E; book book F; book book G; book book H; book book I; book book J; book book K; book book L; book book M; book book N; book book O; book book P; book book Q; book book R; book book S; book book T; book book U; book book V; book book W; book book X; book book Y
+
+T platform platform
+E platform platform A; platform platform B; platform platform C; platform platform D; platform platform E; platform platform F; platform platform G; platform platform H; platform platform I; platform platform J; platform platform K; platform platform L; platform platform M; platform platform N; platform platform O; platform platform P; platform platform Q; platform platform R; platform platform S; platform platform T; platform platform U; platform platform V; platform platform W; platform platform X; platform platform Y
+
+T director director
+E director director A; director director B; director director C; director director D; director director E; director director F; director director G; director director H; director director I; director director J; director director K; director director L; director director M; director director N; director director O; director director P; director director Q; director director R; director director S; director director T; director director U; director director V; director director W; director director X; director director Y

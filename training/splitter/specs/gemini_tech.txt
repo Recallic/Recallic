@@ -1,0 +1,173 @@
+@ rel1 programminglanguage operating system
+N the operating system written in {s}
+N the OS built using {s}
+N {s}'s primary operating system
+Q which operating system is written in {s}?
+Q what OS was built using {s}?
+Q which operating system uses {s}?
+Q what is {s}?
+
+@ rel2 operating system chip
+N the chip compatible with {s}
+N the processor running {s}
+N {s}'s target processor
+Q which chip is compatible with {s}?
+Q what processor runs {s}?
+Q which processor is supported by {s}?
+Q what hardware does {s} run on?
+
+@ rel3 chip datacenter
+N the datacenter powered by {s}
+N the server facility containing {s}
+N {s}'s host facility
+Q which datacenter is powered by {s}?
+Q what server facility contains {s}?
+Q where is {s} deployed?
+Q which facility uses {s}?
+
+@ rel4 datacenter company
+N the company operating {s}
+N the firm running {s}
+N {s}'s owner
+Q which company operates {s}?
+Q what firm runs {s}?
+Q who owns {s}?
+Q which enterprise manages {s}?
+
+@ rel5 company developer
+N the developer employed by {s}
+N the programmer working for {s}
+N {s}'s employee
+Q which developer is employed by {s}?
+Q what programmer works for {s}?
+Q who works at {s}?
+Q which coder is hired by {s}?
+
+@ rel6 developer phone
+N the phone designed by {s}
+N the mobile device built by {s}
+N {s}'s creation
+Q which phone was designed by {s}?
+Q what mobile device was built by {s}?
+Q what did {s} create?
+Q which smartphone was engineered by {s}?
+
+@ rel7 phone app
+N the app running on {s}
+N the mobile application installed on {s}
+N {s}'s software
+Q which app runs on {s}?
+Q what mobile application is installed on {s}?
+Q what software is on {s}?
+Q which program is compatible with {s}?
+
+@ rel8 app website
+N the website associated with {s}
+N the web portal for {s}
+N {s}'s online home
+Q which website is associated with {s}?
+Q what web portal is for {s}?
+Q where can users find {s} online?
+Q what URL belongs to {s}?
+
+@ rel9 website openstandard
+N the open standard implemented by {s}
+N the protocol used by {s}
+N {s}'s specification
+Q which open standard is implemented by {s}?
+Q what protocol is used by {s}?
+Q what standard does {s} follow?
+Q which specification does {s} comply with?
+
+@ rel10 openstandard programminglanguage
+N the programming language based on {s}
+N the coding system derived from {s}
+N {s}'s implementation
+Q which programming language is based on {s}?
+Q what coding system is derived from {s}?
+Q what language implements {s}?
+Q which syntax is derived from {s}?
+
+@ rel11 programminglanguage robot
+N the robot controlled by {s}
+N the machine programmed in {s}
+N {s}'s automaton
+Q which robot is controlled by {s}?
+Q what machine is programmed in {s}?
+Q what automaton runs on {s}?
+Q which robot uses {s}?
+
+@ rel12 robot chip
+N the chip embedded in {s}
+N the processor powering {s}
+N {s}'s brain
+Q which chip is embedded in {s}?
+Q what processor powers {s}?
+Q what CPU is inside {s}?
+Q which microchip drives {s}?
+
+@ rel13 chip operating system
+N the operating system supported by {s}
+N the OS designed for {s}
+N {s}'s platform
+Q which operating system is supported by {s}?
+Q what OS is designed for {s}?
+Q what platform does {s} run?
+Q which system software targets {s}?
+
+@ rel14 operating system app
+N the app built for {s}
+N the software running on {s}
+N {s}'s native application
+Q which app was built for {s}?
+Q what software runs on {s}?
+Q what program is designed for {s}?
+Q which utility is built for {s}?
+
+@ rel15 app developer
+N the developer of {s}
+N the programmer who created {s}
+N {s}'s creator
+Q which developer made {s}?
+Q what programmer created {s}?
+Q who coded {s}?
+Q which creator built {s}?
+
+@ rel16 developer company
+N the company founded by {s}
+N the firm started by {s}
+N {s}'s enterprise
+Q which company was founded by {s}?
+Q what firm was started by {s}?
+Q who established {s}?
+Q which enterprise was created by {s}?
+
+T programminglanguage language
+E programminglanguage Rust; Python; Go; TypeScript; Kotlin; Swift; Ruby; CSharp; Scala; Haskell; Elixir; Lua; Perl; Dart; Rlang; Julia; Clojure; Nim; Zig; OCaml; Fortran; Cobol; Assembly; Scratch; Matlab
+
+T operatingsystem system
+E operatingsystem ApexOS; NovaCore; ZenithOS; PrismUnix; StellarLinux; HorizonKernel; VectorOS; PulseFreeBSD; EchoSystem; NimbusOS; QuantumCore; SolarUnix; TerraLinux; VortexOS; FluxKernel; OrionOS; TitanSystem; HelixUnix; AuraLinux; CoreOS; ApexKernel; ZenithUnix; PrismOS; StellarCore; NovaLinux
+
+T chip processor
+E chip SiliconX; NovaCPU; QuantumCore; ApexSilicon; TitanProcessor; ZenithChip; StellarSoC; HelixProcessor; PrismSilicon; VortexCPU; OmegaChip; PhotonSoC; CyberSilicon; QuantumProcessor; NovaSilicon; ApexCPU; TitanSoC; ZenithProcessor; StellarSilicon; HelixChip; PrismProcessor; VortexSoC; OmegaSilicon; PhotonCPU; CyberSoC
+
+T datacenter facility
+E datacenter NodeNexus; DataHaven; CyberVault; CoreCluster; GridSphere; CloudVault; BitDepot; ServerHangar; NetVault; DataBunker; FiberVault; LogicDepot; CyberHangar; ByteCluster; WebSphere; HostDepot; GridVault; NodeCluster; DataSphere; CloudHangar; BitVault; ServerDepot; NetCluster; LogicVault; CyberDepot
+
+T company firm
+E company ApexTech; NovaCorp; QuantumInc; ZenithSystems; StellarIndustries; HelixCorp; PrismTech; VortexInc; OmegaSystems; PhotonIndustries; CyberTech; TitanCorp; ApexInc; NovaSystems; QuantumIndustries; ZenithCorp; StellarTech; HelixInc; PrismSystems; VortexIndustries; OmegaTech; PhotonCorp; CyberInc; TitanSystems; ApexIndustries
+
+T developer programmer
+E developer AlexChen; SamTaylor; JordanLee; MorganSmith; TaylorDavis; CaseyWilson; RileyBrown; JamieJones; AveryMiller; DakotaDavis; QuinnMoore; SkylerTaylor; PatAnderson; ReeseThomas; CameronJackson; JesseWhite; LoganHarris; ChrisMartin; RobinClark; TerryLewis; ShannonWalker; LeslieHall; DanaAllen; KerryYoung; AdrianKing
+
+T phone device
+E phone ApexPhone; NovaMobile; QuantumPhone; ZenithDevice; StellarMobile; HelixPhone; PrismDevice; VortexMobile; OmegaPhone; PhotonDevice; CyberMobile; TitanPhone; ApexDevice; NovaPhone; QuantumMobile; ZenithPhone; StellarDevice; HelixMobile; PrismPhone; VortexDevice; OmegaMobile; PhotonPhone; CyberDevice; TitanMobile; ApexMobile
+
+T app application
+E app ApexApp; NovaTool; QuantumPad; ZenithChat; StellarMail; HelixSync; PrismDoc; VortexEdit; OmegaNotes; PhotonScan; CyberPlay; TitanDrive; ApexNav; NovaFit; QuantumRead; ZenithCast; StellarCalc; HelixMap; PrismShop; VortexGame; OmegaView; PhotonTask; CyberCall; TitanDraw; ApexStream
+
+T website portal
+E website ApexWeb; NovaPortal; QuantumSite; ZenithNet; StellarWeb; HelixPortal; PrismSite; VortexNet; OmegaWeb; PhotonPortal; CyberSite; TitanNet; ApexPortal; NovaSite; QuantumNet; ZenithWeb; StellarPortal; HelixSite; PrismNet; VortexWeb; OmegaPortal; CyberSite; TitanWeb; ApexNet; NovaWeb
+
+T openstandard standard
+E openstandard OpenSync; NetProtocol; FreeGraph; WebStandard; DataSpec; CoreFormat; OpenQuery; NetStandard; FreeProtocol; WebSpec; DataFormat; CoreStandard; OpenQuerySpec; NetGraph; FreeStandard; WebProtocol; DataSpecX; CoreGraph; OpenFormat; NetSpec; FreeGraphX; WebQuery; DataStandard; CoreProtocol; OpenSpec

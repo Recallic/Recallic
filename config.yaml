@@ -470,6 +470,10 @@ recall:
     loose: true          # among a name's facts, recall.supersede's loose rule picks the current value
     same_sentence: true  # and so does the same sentence with one name or number changed (later one is current)
     score: sum           # which chain wins: the reader's margins added up (sum), the weakest step (min), or final
+    lead_sentence: true  # "Start with X's coach. Which club did that person play for?": once the opening sentence is
+                         # answered it is dropped and the answer takes the place of "that person"
+    whole_question: true # a marked phrase that is all the question asks ("Which team is the biggest rival of X?")
+                         # is one step: the usual answer stands
   multi_hop:
     enabled: true
     seeds: 3

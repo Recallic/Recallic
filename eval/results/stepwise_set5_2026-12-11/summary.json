@@ -2,20 +2,20 @@
  "model": "gemini (bench.llm default)",
  "stopped": null,
  "sets": {
-  "fresh5_mh": {
-   "n": 120,
-   "of": 120,
+  "fresh5_sh": {
+   "n": 60,
+   "of": 60,
    "single": {
-    "correct": 23,
-    "wrong": 97,
+    "correct": 36,
+    "wrong": 24,
     "declined": 0
    },
    "stepwise": {
-    "correct": 69,
-    "wrong": 27,
-    "declined": 24
+    "correct": 49,
+    "wrong": 6,
+    "declined": 5
    },
-   "recalls_per_question": 2.41
+   "recalls_per_question": 1.07
   }
  }
 }

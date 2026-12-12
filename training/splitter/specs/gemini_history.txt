@@ -1,0 +1,160 @@
+@ founded_dynasty person dynasty
+N the dynasty founded by {s}
+N {s}'s royal house
+N the imperial line established by {s}
+Q Which dynasty was founded by {s}?
+Q What royal house did {s} establish?
+Q Which imperial line traces its origins to {s}?
+Q What dynasty's creation is attributed to {s}?
+
+@ emperor_dynasty dynasty person
+N the founder of {s}
+N the monarch who established {s}
+N {s}'s first ruler
+Q Who founded {s}?
+Q Which ruler established {s}?
+Q Who was the first monarch of {s}?
+Q Which historical figure is credited with creating {s}?
+
+@ empire_monarch empire person
+N the emperor who ruled {s}
+N {s}'s supreme sovereign
+N the supreme ruler of {s}
+Q Who ruled {s}?
+Q Which monarch presided over {s}?
+Q Who was the supreme sovereign of {s}?
+Q Which ruler held ultimate power in {s}?
+
+@ monarch_empire person empire
+N the empire ruled by {s}
+N {s}'s imperial realm
+N the vast domain governed by {s}
+Q Which empire was ruled by {s}?
+Q What imperial realm belonged to {s}?
+Q Which territory was governed by {s}?
+Q What empire did {s} rule over?
+
+@ explorer_ship explorer ship
+N the vessel commanded by {s}
+N {s}'s flagship
+N the ship sailed by {s}
+Q Which ship was commanded by {s}?
+Q What vessel did {s} sail on his voyage?
+Q What was the name of {s}'s flagship?
+Q Which watercraft is associated with the explorations of {s}?
+
+@ ship_explorer ship explorer
+N the captain of {s}
+N {s}'s commander
+N the navigator who sailed {s}
+Q Who captained {s}?
+Q Which explorer commanded {s}?
+Q Who served as the navigator of {s}?
+Q What explorer is most famous for sailing {s}?
+
+@ battle_location battle monument
+N the landmark commemorating {s}
+N {s}'s memorial site
+N the site where {s} took place
+Q Which monument commemorates {s}?
+Q Where is the memorial site for {s}?
+Q What landmark marks the location of {s}?
+Q Which historic structure stands at the site of {s}?
+
+@ monument_battle monument battle
+N the engagement commemorated by {s}
+N {s}'s memorialized conflict
+N the historic battle honored by {s}
+Q Which battle is commemorated by {s}?
+Q What historic conflict does {s} honor?
+Q Which military engagement is memorialized by {s}?
+Q What battle does {s} pay tribute to?
+
+@ treaty_war treaty battle
+N the military conflict ended by {s}
+N {s}'s concluding settlement
+N the war brought to a close by {s}
+Q Which conflict was ended by {s}?
+Q What war did {s} bring to a close?
+Q Which military struggle was resolved by {s}?
+Q What conflict was settled by {s}?
+
+@ battle_treaty battle treaty
+N the peace agreement that concluded {s}
+N {s}'s concluding treaty
+N the pact that brought an end to {s}
+Q Which treaty concluded {s}?
+Q What peace agreement brought an end to {s}?
+Q Which pact was signed to resolve {s}?
+Q What treaty resolved {s}?
+
+@ religion_founder religion person
+N the prophet who founded {s}
+N {s}'s spiritual leader
+N the creator of {s}
+Q Who founded {s}?
+Q Which spiritual leader established {s}?
+Q Who is considered the prophet of {s}?
+Q What historical figure created {s}?
+
+@ founder_religion person religion
+N the faith established by {s}
+N {s}'s spiritual movement
+N the religion founded by {s}
+Q Which faith was established by {s}?
+Q What spiritual movement did {s} start?
+Q Which religion was founded by {s}?
+Q What belief system traces its roots to {s}?
+
+@ revolution_monarch revolution person
+N the monarch overthrown by {s}
+N {s}'s royal target
+N the ruler deposed during {s}
+Q Which monarch was overthrown by {s}?
+Q What ruler was deposed during {s}?
+Q Which sovereign lost power in {s}?
+Q Who was the royal target of {s}?
+
+@ monarch_revolution person revolution
+N the uprising led against {s}
+N {s}'s overthrow movement
+N the revolution that deposed {s}
+Q Which revolution overthrew {s}?
+Q What uprising was directed against {s}?
+Q Which revolt resulted in the deposition of {s}?
+Q What revolution deposed {s}?
+
+@ monument_monarch monument person
+N the ruler honored by {s}
+N {s}'s memorial subject
+N the historical monarch commemorated by {s}
+Q Which monarch is honored by {s}?
+Q Who is commemorated by {s}?
+Q What historical figure is the subject of {s}?
+Q Which sovereign does {s} pay tribute to?
+
+@ monarch_monument person monument
+N the memorial dedicated to {s}
+N {s}'s tribute structure
+N the monument built for {s}
+Q Which monument is dedicated to {s}?
+Q What structure pays tribute to {s}?
+Q Which landmark was built to honor {s}?
+Q What memorial honors {s}?
+
+T person person
+E person; ruler; sovereign; monarch; leader; emperor; king; queen; captain; commander; navigator; explorer; prophet; figure; individual; statesman; general; admiral; conqueror; reformer; vizier; sultan; pharaoh; chieftain; lord
+T dynasty dynasty
+E dynasty; house; lineage; family; clan; realm; empire; dominion; sultanate; caliphate; kingdom; principality; state; union; commonwealth; confederacy; regime; administration; epoch; era; epoch; cycle; dynasty; line; order
+T empire empire
+E empire; realm; dominion; imperium; hegemony; commonwealth; superstate; realm; confederation; federation; expanse; territory; sphere; kingdom; domain; super-realm; imperial state; global power; superpower; zone; tract; expanse; jurisdiction; crown; realm
+T ship ship
+E ship; vessel; boat; craft; galleon; caravel; frigate; flagship; bark; cutter; sloop; brigantine; corvette; pinnace; carrack; ketch; schooner; clipper; dreadnought; galley; skiff; raft; cruiser; barge; yawl
+T monument monument
+E monument; memorial; landmark; statue; pillar; obelisk; arch; shrine; temple; mausoleum; cenotaph; monolith; column; tower; marker; structure; edifice; tomb; plaque; shrine; bastion; trophy; sculpture; shrine; pillar
+T battle battle
+E battle; conflict; engagement; clash; skirmish; siege; war; campaign; struggle; action; confrontation; crusade; onslaught; blitz; sortie; combat; duel; defense; offensive; clash; affair; dispute; encounter; resistance; routing
+T treaty treaty
+E treaty; pact; accord; agreement; settlement; convention; alliance; covenant; truce; armistice; concordat; protocol; deal; compact; entente; bond; charter; indenture; treaty; lease; accord; decree; bargain; reconciliation; terms
+T religion religion
+E religion; faith; creed; belief system; doctrine; denomination; church; cult; tradition; ideology; sect; path; way; philosophy; movement; theology; revelation; school; dogma; gospel; spiritualism; order; fellowship; mystery; covenant

@@ -1,0 +1,173 @@
+@ rel_1 startup investor
+N {s}'s primary backer
+N the venture capital firm funding {s}
+N the investor backing {s}
+Q Which venture capital firm is funding {s}?
+Q Who is the primary backer of {s}?
+Q Which investor is backing {s}?
+Q Who provides capital to {s}?
+
+@ rel_2 investor bank
+N {s}'s principal lender
+N the financial institution partnered with {s}
+N the bank backing {s}
+Q Which financial institution is partnered with {s}?
+Q Who acts as the principal lender for {s}?
+Q Which bank backs {s}?
+Q What bank does {s} work with?
+
+@ rel_3 bank brand
+N the corporate client associated with {s}
+N the brand banked by {s}
+N {s}'s major client
+Q Which corporate client is associated with {s}?
+Q What brand is banked by {s}?
+Q Which brand relies on {s}?
+Q Who is a major client of {s}?
+
+@ rel_4 brand factory
+N the manufacturing plant producing goods for {s}
+N {s}'s primary supplier factory
+N the factory producing for {s}
+Q Which manufacturing plant produces goods for {s}?
+Q What factory serves as the primary supplier for {s}?
+Q Where are the products of {s} made?
+Q Which factory builds items for {s}?
+
+@ rel_5 factory product
+N the commodity manufactured by {s}
+N {s}'s main output
+N the product created by {s}
+Q What commodity is manufactured by {s}?
+Q What is the main output of {s}?
+Q Which product is created by {s}?
+Q What does {s} produce?
+
+@ rel_6 product exchange
+N the trading platform listing {s}
+N {s}'s marketplace ticker
+N the stock exchange featuring {s}
+Q Which trading platform lists {s}?
+Q What stock exchange features {s}?
+Q Where is {s} traded?
+Q On what exchange can you find {s}?
+
+@ rel_7 exchange lawfirm
+N the legal counsel representing {s}
+N {s}'s regulatory law firm
+N the law firm advising {s}
+Q Which legal counsel represents {s}?
+Q What law firm advises {s}?
+Q Who acts as regulatory counsel for {s}?
+Q Which firm handles legal matters for {s}?
+
+@ rel_8 lawfirm startup
+N the corporate client defended by {s}
+N {s}'s startup client
+N the new enterprise represented by {s}
+Q Which corporate client is defended by {s}?
+Q What startup does {s} represent?
+Q Who is the client advised by {s}?
+Q Which new enterprise is a client of {s}?
+
+@ rel_9 startup brand
+N the trademark registered by {s}
+N {s}'s flagship brand
+N the consumer label owned by {s}
+Q What trademark has been registered by {s}?
+Q What is the flagship brand of {s}?
+Q Which consumer label is owned by {s}?
+Q What brand does {s} sell under?
+
+@ rel_10 brand shippingline
+N the freight carrier transporting {s}
+N {s}'s logistics partner
+N the shipping line delivering {s}
+Q Which freight carrier transports {s}?
+Q What logistics partner delivers {s}?
+Q Which shipping line moves goods for {s}?
+Q Who handles cargo for {s}?
+
+@ rel_11 shippingline mine
+N the resource extraction site served by {s}
+N {s}'s main mineral source
+N the mine supplied by {s}
+Q Which resource extraction site is served by {s}?
+Q What is the main mineral source for {s}?
+Q Which mine relies on {s} for transport?
+Q Where does {s} pick up raw materials?
+
+@ rel_12 mine bank
+N the financial institution financing {s}
+N {s}'s creditor bank
+N the bank backing {s}
+Q Which financial institution finances {s}?
+Q What bank acts as creditor for {s}?
+Q Who provides loans to {s}?
+Q Which bank funds {s}?
+
+@ rel_13 bank startup
+N the emerging enterprise receiving loans from {s}
+N {s}'s fintech borrower
+N the startup financed by {s}
+Q Which emerging enterprise receives loans from {s}?
+Q What startup borrows money from {s}?
+Q Who is the fintech borrower of {s}?
+Q Which company is financed by {s}?
+
+@ rel_14 startup factory
+N the production facility acquired by {s}
+N {s}'s manufacturing arm
+N the factory owned by {s}
+Q Which production facility was acquired by {s}?
+Q What manufacturing arm does {s} operate?
+Q Which factory is owned by {s}?
+Q Where does {s} manufacture its hardware?
+
+@ rel_15 factory mine
+N the raw material source utilized by {s}
+N {s}'s ore supplier mine
+N the mine providing inputs to {s}
+Q Which raw material source is utilized by {s}?
+Q What ore supplier provides inputs to {s}?
+Q Which mine sends materials to {s}?
+Q Where does {s} get its raw ore?
+
+@ rel_16 mine shippingline
+N the logistics provider hauling output for {s}
+N {s}'s bulk carrier
+N the shipping line contracted by {s}
+Q Which logistics provider hauls output for {s}?
+Q What bulk carrier is used by {s}?
+Q Which shipping line is contracted by {s}?
+Q Who moves freight for {s}?
+
+T startup start-up
+E startup Apex Robotics; Nova Health; Quantum Leap; Echo Audio; Titan Mobility; Vertex Security; Lumina AI; Zenith Energy; Horizon Fleet; Pulse Bio; Catalyst Cloud; Nexus Dynamics; Fusion Pay; Orbit Space; BioGenix Labs; Vibe Media; Apex Logistics; Neon Grid; Silver Screen Tech; EcoSphere; Alpha Freight; Beta Quantum; Delta Works; Omega Systems; Prime Code
+
+T investor investor
+E investor Silver Peak Capital; Vanguard Ventures; Horizon Seed Fund; Apex Angels; Apex Ventures; Blue Ocean Capital; Meridian Funds; Redstone Equity; Summit Partners; Frontier Investments; Genesis Seed; Titan Capital; Velocity Ventures; Orion Seed Fund; Alpha Capital Partners; Beta Ventures; Delta Equity Group; Omega Investments; Prime Ventures; Zenith Capital; Quantum Fund; Echo Ventures; Pulse Equity; Nexus Capital; Vertex Partners
+
+T bank bank
+E bank First Meridian Bank; Global Trust Bank; Apex Commercial Bank; Sterling National Bank; Commonwealth Bank; Oceanic Bank; Pacific Trust; Continental Bank; United Mercantile Bank; Sovereign Bank; Beacon Financial; Gateway Bank; Cornerstone Bank; Heritage Bank; Vanguard Bank; Liberty National; Atlas Bank; Summit Bank; Meridian Bank; Horizon Bank; Pioneer Bank; Regency Bank; Sentinel Bank; Trustmark Bank; Zenith Bank
+
+T brand brand
+E brand NovaWear; Echo Sound; Titan Goods; Lumina Home; Zenith Style; Apex Fuel; Pulse Apparel; Nexus Brew; BioPure; Velocity Refresh; Orbit Snacks; Catalyst Gear; Alpha Fresh; Beta Bites; Delta Wear; Omega Shine; Prime Blend; Silver Shield; EcoClean; Frostline; Sunburst; TerraCraft; UrbanEdge; VibeDrink; WaveStyle
+
+T factory factory
+E factory Shenzhen Precision Works; Ruhr Manufacturing; Texas Assembly Plant; Osaka Component Hub; Milan Textiles; Detroit Foundry; Seoul Electronics Plant; Monterrey Fabrication; Birmingham Steel Works; Warsaw Industrial Park; Munich Machining; Qingdao Assembly; Manchester Works; Turin Engineering; Lyon Production Center; Kyoto Micro-devices; Antwerp Logistics Hub; Bilbao Smelting; Queretaro Plant; Gothenburg Industrial; Helsinki Foundry; Vienna Works; Valencia Assembly; Porto Manufacturing; Dublin Fabrication
+
+T product product
+E product NovaCore X1; EchoBass Pro; TitanHydra 5; LuminaGlow; ZenithPulse; ApexShield; PulseWatch; NexusPad; BioCleanse Ultra; VelocityDrill; OrbitCam; CatalystFilter; AlphaJet 9; BetaRouter; DeltaScope; OmegaPump; PrimeGen; SilverBolt; EcoTherm; FrostGuard; SunTrace; TerraDrill; UrbanLift; VibeSpeaker; WaveDrive
+
+T exchange exchange
+E exchange New York Stock Exchange; London Stock Exchange; Tokyo Stock Exchange; Euronext Paris; Frankfurt Stock Exchange; Hong Kong Stock Exchange; Shanghai Stock Exchange; Toronto Stock Exchange; Australian Securities Exchange; Bombay Stock Exchange; Singapore Exchange; B3 Brazil; SIX Swiss Exchange; Korea Exchange; Johannesburg Stock Exchange; Nasdaq; Madrid Stock Exchange; Milan Stock Exchange; Taiwan Stock Exchange; Borsa Istanbul; Vienna Stock Exchange; Warsaw Stock Exchange; Tel Aviv Stock Exchange; Jakarta Stock Exchange; Kuala Lumpur Stock Exchange
+
+T lawfirm law firm
+E lawfirm Sterling & Partners; Apex Legal Counsel; Meridian Advocates; Vanguard Law Group; Zenith Attorneys; Horizon Legal; Pioneer Counsel; Atlas Law; Sentinel Legal Partners; Cornerstone Advocates; Beacon Law Firm; Continental Legal; Pacific Legal Group; United Counsel; Sovereign Law; Heritage Attorneys; Liberty Legal; Gateway Law Group; Trustmark Advocates; Regency Legal; Genesis Attorneys; Velocity Law; Orion Legal Group; Alpha Law Partners; Delta Legal
+
+T shippingline shipping line
+E shippingline Oceanic Bulk Carriers; Global Freight Lines; Pacific Marine; Atlantic Transit; Northern Navigators; Meridian Seaways; Apex Shipping; Horizon Maritime; Zenith Logistics; Vanguard Cargo; Continental Seaways; United Transport; Sovereign Freight; Heritage Marine; Liberty Shipping; Atlas Navigators; Sentinel Transit; Cornerstone Seaways; Beacon Maritime; Gateway Cargo; Trustmark Shipping; Regency Marine; Genesis Freight; Velocity Navigators; Orion Seaways
+
+T mine mine
+E mine Iron Ridge Mine; Copper Creek Extraction; Golden Valley Pit; Silver Mountain Ore; Platinum Crest Mine; Titan Deep Mine; Horizon Mineral Site; Apex Ore Works; Zenith Extraction; Vanguard Mine; Continental Pit; United Mineral; Sovereign Ore; Heritage Mine; Liberty Extraction; Atlas Pit; Sentinel Mineral; Cornerstone Mine; Beacon Extraction; Gateway Pit; Trustmark Ore; Regency Mine; Genesis Extraction; Velocity Pit; Orion Mineral

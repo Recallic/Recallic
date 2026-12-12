@@ -1,0 +1,191 @@
+@ r1 chef restaurant
+N {s}'s restaurant
+N the restaurant operated by {s}
+N the establishment belonging to {s}
+Q which restaurant is run by {s}?
+Q what is the name of the restaurant owned by {s}?
+Q where does {s} cook professionally?
+Q which venue is {s} associated with?
+
+@ r2 restaurant chef
+N the head chef of {s}
+N {s}'s executive chef
+N the culinary mastermind behind {s}
+Q who is the head chef at {s}?
+Q which culinary artist leads the kitchen at {s}?
+Q who designs the menu for {s}?
+Q who directs the kitchen at {s}?
+
+@ r3 chef dish
+N {s}'s signature dish
+N the masterpiece created by {s}
+N the most famous creation of {s}
+Q what is the signature dish of {s}?
+Q which famous creation is {s} known for?
+Q what recipe did {s} invent?
+Q what food is {s} most famous for?
+
+@ r4 dish ingredient
+N the core ingredient of {s}
+N {s}'s primary component
+N the foodstuff used in {s}
+Q what is the main ingredient in {s}?
+Q which raw component makes up {s}?
+Q what food item is essential for {s}?
+Q what goes into {s}?
+
+@ r5 ingredient market
+N the market where {s} is sold
+N {s}'s source market
+N the bazaar supplying {s}
+Q where can you buy {s}?
+Q which market sells {s}?
+Q at what type of market do you find {s}?
+Q where is {s} typically sourced?
+
+@ r6 market city
+N the city where {s} is located
+N {s}'s home city
+N the municipality hosting {s}
+Q in which city is {s} found?
+Q where is {s} located?
+Q which city hosts {s}?
+Q what city is home to {s}?
+
+@ r7 chef cuisine
+N the cuisine specialized in by {s}
+N {s}'s culinary tradition
+N the food style of {s}
+Q what cuisine does {s} specialize in?
+Q which culinary tradition does {s} practice?
+Q what style of food does {s} cook?
+Q what tradition is {s} trained in?
+
+@ r8 restaurant cuisine
+N the cuisine served at {s}
+N {s}'s culinary category
+N the food style offered by {s}
+Q what type of cuisine is served at {s}?
+Q what kind of food does {s} offer?
+Q which culinary tradition defines {s}?
+Q what is the cuisine of {s} ?
+
+@ r9 wine vineyard
+N the vineyard that produces {s}
+N {s}'s origin vineyard
+N the estate where {s} is grown
+Q which vineyard produces {s}?
+Q from what estate does {s} come?
+Q where is {s} bottled?
+Q what vineyard makes {s}?
+
+@ r10 vineyard region
+N the region where {s} is situated
+N {s}'s geographical region
+N the wine region of {s}
+Q in which region is {s} located?
+Q what region is {s} in?
+Q where is {s} situated?
+Q which wine region contains {s}?
+
+@ r11 brewery beer
+N {s}'s flagship beer
+N the brew produced by {s}
+N the beverage crafted by {s}
+Q what is the flagship beer of {s}?
+Q which brew is made by {s}?
+Q what does {s} ferment?
+Q what is the signature beer from {s}?
+
+@ r12 dish wine
+N the wine that pairs with {s}
+N {s}'s ideal wine pairing
+N the beverage matching {s}
+Q what wine goes best with {s}?
+Q which wine pairs well with {s}?
+Q what beverage should you drink with {s}?
+Q what wine complements {s}?
+
+@ r13 chef cookbook
+N the cookbook written by {s}
+N {s}'s published recipe book
+N the culinary manual authored by {s}
+Q what cookbook was written by {s}?
+Q which recipe book did {s} publish?
+Q what guide to cooking did {s} write?
+Q what book is authored by {s}?
+
+@ r14 cafe coffee
+N {s}'s signature coffee blend
+N the roast served at {s}
+N the brew offered by {s}
+Q what coffee do they serve at {s}?
+Q which roast is featured at {s}?
+Q what is the signature drink of {s}?
+Q what brew does {s} pour?
+
+@ r15 market vendor
+N a vendor operating at {s}
+N {s}'s stallholder
+N the merchant stationed at {s}
+Q who has a stall at {s}?
+Q which merchant sells goods at {s}?
+Q who is a vendor at {s}?
+Q who operates a stand at {s}?
+
+@ r16 cuisine ingredient
+N a staple ingredient of {s}
+N {s}'s signature component
+N the food item foundational to {s}
+Q what is a staple ingredient in {s}?
+Q which component is essential to {s}?
+Q what food defines {s}?
+Q what is commonly used in {s}?
+
+T chef chef
+E chef Pierre Dupont; Chef Marco Rossi; Chef Yuki Tanaka; Chef Amara Diallo; Chef Liam O'Connor; Chef Sofia Chen; Chef Mateo Fernandez; Chef Ingrid Lindqvist; Chef Tariq Al-Mansoor; Chef Chloe Vane; Chef Heinrich Schmidt; Chef Giovanni Moretti; Chef Fatima Zahra; Chef Kenji Sato; Chef Elena Rostova; Chef Jean-Luc Picard; Chef Nora Ephron; Chef Bruno Mars; Chef Anton Ego; Chef Gordon Ramsay; Chef Jamie Oliver; Chef Anthony Bourdain; Chef Julia Child; Chef Thomas Keller; Chef Alice Waters
+
+T restaurant restaurant
+E restaurant Le Bernardin; restaurant Osteria Francescana; restaurant Noma; restaurant El Celler de Can Roca; restaurant Eleven Madison Park; restaurant Gaggan; restaurant Central; restaurant Mirazur; restaurant Arpège; restaurant Mugaritz; restaurant Steirereck; restaurant Den; restaurant Asador Etxebarri; restaurant Maido; restaurant Pujol; restaurant L'Arpège; restaurant Alinea; restaurant Per Se; restaurant Blue Hill; restaurant Tartine; restaurant Balthazar; restaurant Momofuku Ko; restaurant The French Laundry; restaurant L'Ambroisie; restaurant Le Gavroche
+
+T dish dish
+E dish Coq au Vin; dish Bouillabaisse; dish Beef Bourguignon; dish Ratatouille; dish Tarte Tatin; dish Cassoulet; dish Salade Niçoise; dish Vichyssoise; dish Quiche Lorraine; dish Croque Monsieur; dish Soupe à l'Oignon; dish Poulet de Bresse; dish Escargots de Bourgogne; dish Steak Frites; dish Crème Brûlée; dish Profiteroles; dish Madeleine; dish Foie Gras; dish Confit de Canard; dish Tartare de Boeuf; dish Sole Meunière; dish Blanquette de Veau; dish Pot-au-Feu; dish Gougères; dish Gratin Dauphinois
+
+T ingredient ingredient
+E ingredient truffle; ingredient saffron; ingredient foie gras; ingredient shallot; ingredient tarragon; ingredient chervil; ingredient fleur de sel; ingredient duck fat; ingredient puff pastry; ingredient gruyere; ingredient brioche; ingredient creme fraiche; ingredient dijons mustard; ingredient capers; ingredient anchovy; ingredient porcini; ingredient pancetta; ingredient fennel; ingredient sumac; ingredient lemongrass; ingredient cardamom; ingredient star anise; ingredient galangal; ingredient miso; ingredient nori
+
+T market market
+E market La Boqueria; market Borough Market; market Tsukiji Outer Market; market Pike Place Market; market Grand Bazaar; market Mercat de Sant Josep; market Marché d'Aligre; market Campo de' Fiori; market St. Lawrence Market; market Queen Victoria Market; market La Merced; market Central Market; market Oranienburger Markt; market Borough Yards; market Camden Market; market Portobello Road Market; market Smithfield Market; market Billingsgate Market; market Tsukiji Market; market Nishiki Market; market Marché Bastille; market Boqueria Market; market San Miguel Market; market Pike Place; market St. George Market
+
+T city city
+E city Paris; city Lyon; city Bordeaux; city Marseille; city Nice; city Toulouse; city Nantes; city Strasbourg; city Montpellier; city Bordeaux; city Lille; city Rennes; city Reims; city Saint-Étienne; city Toulon; city Le Havre; city Grenoble; city Dijon; city Angers; city Nîmes; city Villeurbanne; city Saint-Denis; city Aix-en-Provence; city Clermont-Ferrand; city Brest
+
+T cuisine cuisine
+E cuisine French; cuisine Italian; cuisine Japanese; cuisine Mexican; cuisine Thai; cuisine Indian; cuisine Chinese; cuisine Spanish; cuisine Greek; cuisine Vietnamese; cuisine Lebanese; cuisine Ethiopian; cuisine Turkish; cuisine Korean; cuisine Moroccan; cuisine Brazilian; cuisine Peruvian; cuisine German; cuisine Russian; cuisine Caribbean; cuisine Argentinian; cuisine Indonesian; cuisine Iranian; cuisine Portuguese; cuisine Filipino
+
+T wine wine
+E wine Chablis; wine Bordeaux Red; wine Champagne; wine Pinot Noir; wine Chardonnay; wine Sauvignon Blanc; wine Merlot; wine Syrah; wine Cabernet Sauvignon; wine Riesling; wine Prosecco; wine Chianti; wine Barolo; wine Malbec; wine Zinfandel; wine Beaujolais; wine Sancerre; wine Sauternes; wine Port; wine Sherry; wine Viognier; wine Grenache; wine Tempranillo; wine Sangiovese; wine Barbera
+
+T vineyard vineyard
+E vineyard Château Margaux; vineyard Domaine de la Romanée-Conti; vineyard Château Latour; vineyard Château Lafite Rothschild; vineyard Château Haut-Brion; vineyard Château Mouton Rothschild; vineyard Screaming Eagle; vineyard Penfolds Grange; vineyard Antinori; vineyard Vega Sicilia; vineyard Cloudy Bay; vineyard Louis Latour; vineyard Dom Pérignon; vineyard Moët & Chandon; vineyard Veuve Clicquot; vineyard Bollinger; vineyard Krug; vineyard Opus One; vineyard Catena Zapata; vineyard Concha y Toro; vineyard Yalumba; vineyard Cloudy Bay; vineyard Joseph Drouhin; vineyard E. Guigal; vineyard Penfolds
+
+T region region
+E region Burgundy; region Bordeaux; region Champagne; region Rhône Valley; region Loire Valley; region Alsace; region Provence; region Languedoc; region Beaujolais; region Cognac; region Armagnac; region Jura; region Savoie; region Corsica; region Roussillon; region Cahors; region Madiran; region Bandol; region Jurançon; region Monbazillac; region Meursault; region Pomerol; region St. Emilion; region Sauternes; region Chablis
+
+T brewery brewery
+E brewery Brasserie de Saint-Omer; brewery Brasserie Kronenbourg; brewery Les Brasseurs de Gayant; brewery Brasserie Fischer; brewery Brasserie de Schiltigheim; brewery La Chouffe; brewery Chimay; brewery Duvel; brewery Orval; brewery Westvleteren; brewery Rochefort; brewery Stella Artois; brewery Leffe; brewery Hoegaarden; brewery Paulaner; brewery Guinness; brewery Heineken; brewery Pilsner Urquell; brewery Budweiser; brewery Corona; brewery Sierra Nevada; brewery Anchor Brewing; brewery Stone Brewing; brewery Bell's Brewery; brewery Dogfish Head
+
+T beer beer
+E beer Bière de Garde; beer Saison; beer Triple; beer Dubbel; beer Blonde Ale; beer Witbier; beer Stout; beer Porter; beer IPA; beer Pale Ale; beer Pilsner; beer Lager; beer Bock; beer Kölsch; beer Gose; beer Berliner Weisse; beer Lambic; beer Gueuze; beer Framboise; beer Kriek; beer Amber Ale; beer Brown Ale; beer Porter; beer Schwarzbier; beer Helles
+
+T cookbook cookbook
+E cookbook Mastering the Art of French Cooking; cookbook The French Laundry Cookbook; cookbook Simple French Food; cookbook Larousse Gastronomique; cookbook Les Diners Grand Vatel; cookbook Le Guide Culinaire; cookbook Patisserie at Home; cookbook The Escoffier Cookbook; cookbook French Country Cooking; cookbook My Paris Kitchen; cookbook Baking with Julia; cookbook It All Begins with Bread; cookbook Appetizers and Desserts; cookbook Soups and Stews of France; cookbook Regional French Cooking; cookbook The Art of Cookery; cookbook Modernist Cuisine; cookbook The Flavor Bible; cookbook Salt Fat Acid Heat; cookbook On Food and Cooking; cookbook The Joy of Cooking; cookbook How to Cook Everything; cookbook The Silver Spoon; cookbook Essentials of Classic Italian Cooking; cookbook Nose Tail Eating
+
+T cafe cafe
+E cafe Café de Flore; cafe Les Deux Magots; cafe Café Procope; cafe Café de la Paix; cafe Café de l'Ambre; cafe Blue Bottle Coffee; cafe Stumptown Coffee Roasters; cafe Intelligentsia Coffee; cafe Counter Culture Coffee; cafe Verve Coffee Roasters; cafe La Colombe Coffee Roasters; cafe Philz Coffee; cafe Peet's Coffee; cafe Starbucks; cafe Toby's Estate; cafe Monmouth Coffee; cafe Caffe Trieste; cafe Café Central; cafe Café Griensteidl; cafe Café Sacher; cafe Café Sperl; cafe Café Hawelka; cafe Café Landtmann; cafe Demel; cafe Café Imperial
+
+T coffee coffee
+E coffee Espresso; coffee Cappuccino; coffee Latte; coffee Macchiato; coffee Americano; coffee Mocha; coffee Flat White; coffee Cortado; coffee Ristretto; coffee Affogato; coffee Cold Brew; coffee French Press; coffee Pour Over; coffee Drip Coffee; coffee Turkish Coffee; coffee Irish Coffee; coffee Café au Lait; coffee Vienna Coffee; coffee Red Eye; coffee Black Eye; coffee Iced Coffee; coffee Nitro Cold Brew; coffee Cà Phê Sữa Đá; coffee Café Cubano; coffee Cortadito
+
+T vendor vendor
+E vendor Fromagerie Dubois; Boucherie Boucher; Boulangerie Artisanale; Pâtisserie Le Bon; Poissonnerie de la Mer; Primeur Bio; Épicerie Fine; Torréfacteur Local; Traiteur de Paris; Marchand de Vins; Ferme de Gally; Miel et Sarrasin; Saveurs du Terroir; Les Jardins Verts; Charcuterie Moderne; Confiserie Royale; Chocolaterie du Coin; Torréfaction Parisienne; Fromager Affineur; Le Verger du Roi; Boulangerie de la Tour; Pâtisserie Moderne; Boucherie du Marche; Poissonnerie Centrale; Primeur du Village

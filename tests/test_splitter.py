@@ -53,3 +53,32 @@ def test_names_in_a_phrase():
 def test_answer_as_the_next_name():
     assert sp.as_name("The Tiber.") == "Tiber"
     assert sp.as_name("Big Bash League") == "Big Bash League"
+
+
+def test_opening_sentence_is_folded_into_the_question():
+    q = "Start with the head coach of Arsenal. Which university gave that person an honorary doctorate?"
+    assert sp.substitute(q, "the head coach of Arsenal", "Mikel Arteta") == \
+        "Which university gave Mikel Arteta an honorary doctorate?"
+    # the reference that repeats the phrase's noun is the one replaced, not a relative "that"
+    q = ("Let's look at the company that first published The Kite Runner. Which country contains the city that "
+         "hosts the headquarters of that company?")
+    assert sp.substitute(q, "the company that first published The Kite Runner", "Penguin") == \
+        "Which country contains the city that hosts the headquarters of Penguin?"
+    assert sp.substitute("Consider the city where Dune is set. What is that city's signature dish?",
+                         "the city where Dune is set", "Oslo") == "What is Oslo's signature dish?"
+    # a phrase inside a longer opening sentence is only replaced
+    q = "Consider the largest employer in the city where haggis was invented. Which team does that company sponsor?"
+    assert sp.substitute(q, "the city where haggis was invented", "Leeds") == \
+        "Consider the largest employer in Leeds. Which team does that company sponsor?"
+    assert sp.substitute("Who is the mentor of Acme's chief executive?", "Acme's chief executive", "Jo Bo") == \
+        "Who is the mentor of Jo Bo?"
+
+
+def test_phrase_that_is_the_whole_question_is_one_step():
+    assert sp.whole_question("Tell me, which team is the fiercest rival of Rangers FC?",
+                             "the fiercest rival of Rangers FC")
+    assert sp.whole_question("What is the largest city in Luxembourg?", "the largest city in Luxembourg")
+    assert not sp.whole_question("What is the mother tongue of the pioneer of heavy metal?",
+                                 "the pioneer of heavy metal")
+    assert not sp.whole_question("In which city is the home ground of the fiercest rival of Rangers FC?",
+                                 "the fiercest rival of Rangers FC")

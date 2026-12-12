@@ -1,0 +1,173 @@
+@ rel1 island province
+N the province containing {s}
+N {s}'s home province
+N the region enclosing {s}
+Q Which province contains {s}?
+Q What province is {s} located in?
+Q In which province can {s} be found?
+Q Where is {s} situated?
+
+@ rel2 province capital
+N the capital of {s}
+N {s}'s capital city
+N the administrative center of {s}
+Q What is the capital of {s}?
+Q Which city serves as the capital of {s}?
+Q What is the main city of {s}?
+Q Which city is the capital of {s}?
+
+@ rel3 capital airport
+N the airport serving {s}
+N {s}'s primary airport
+N the main aviation hub of {s}
+Q Which airport serves {s}?
+Q What is the main airport in {s}?
+Q What airport is located in {s}?
+Q Which airport handles flights for {s}?
+
+@ rel4 airport province
+N the province where {s} is situated
+N {s}'s host province
+N the region containing {s}
+Q In which province is {s} located?
+Q What province is home to {s}?
+Q Where is {s} situated?
+Q Which province contains {s}?
+
+@ rel5 province park
+N a national park in {s}
+N {s}'s premier national park
+N the protected reserve located in {s}
+Q Which national park is located in {s}?
+Q What national parks can be found in {s}?
+Q Which protected area is in {s}?
+Q Where is the national park associated with {s}?
+
+@ rel6 park lake
+N the lake inside {s}
+N {s}'s central lake
+N the body of water located within {s}
+Q Which lake is located in {s}?
+Q What lake can be found inside {s}?
+Q Which body of water is inside {s}?
+Q Where is the lake in {s}?
+
+@ rel7 lake bridge
+N the bridge crossing {s}
+N {s}'s spanning bridge
+N the viaduct built over {s}
+Q Which bridge crosses {s}?
+Q What bridge spans {s}?
+Q What bridge goes over {s}?
+Q Which bridge is built across {s}?
+
+@ rel8 bridge railway
+N the railway station near {s}
+N {s}'s closest railway station
+N the transit hub adjacent to {s}
+Q Which railway station is near {s}?
+Q What railway station serves the area by {s}?
+Q Which station is closest to {s}?
+Q What transit stop is next to {s}?
+
+@ rel9 railway station stadium
+N the stadium near {s}
+N {s}'s nearest sports venue
+N the arena located close to {s}
+Q Which stadium is near {s}?
+Q What stadium is adjacent to {s}?
+Q Which sports arena is close to {s}?
+Q What venue is near {s}?
+
+@ rel10 stadium capital
+N the capital city where {s} is built
+N {s}'s home capital
+N the metropolis hosting {s}
+Q In which capital city is {s} located?
+Q What capital city is home to {s}?
+Q Which capital hosts {s}?
+Q Where is {s} situated?
+
+@ rel11 capital harbour
+N the harbour of {s}
+N {s}'s main port
+N the maritime terminal serving {s}
+Q Which harbour serves {s}?
+Q What port is located in {s}?
+Q What harbour belongs to {s}?
+Q Where is the main port of {s}?
+
+@ rel12 harbour island
+N the island sheltering {s}
+N {s}'s protective island
+N the offshore landmass near {s}
+Q Which island shelters {s}?
+Q What island is located near {s}?
+Q What landmass protects {s}?
+Q Which island is {s} built on?
+
+@ rel13 island lake
+N the lake surrounding {s}
+N {s}'s surrounding water body
+N the aquatic basin enclosing {s}
+Q Which lake surrounds {s}?
+Q What lake encloses {s}?
+Q What body of water surrounds {s}?
+Q Which lake is {s} situated in?
+
+@ rel14 lake island
+N the island located in {s}
+N {s}'s central island
+N the landmass sitting inside {s}
+Q Which island is located in {s}?
+Q What island sits in {s}?
+Q What landmass can be found inside {s}?
+Q Where is the island in {s}?
+
+@ rel15 island bridge
+N the bridge connecting {s}
+N {s}'s connecting bridge
+N the span linking to {s}
+Q Which bridge connects {s}?
+Q What bridge links to {s}?
+Q What bridge provides access to {s}?
+Q Which bridge goes to {s}?
+
+@ rel16 bridge province
+N the province crossed by {s}
+N {s}'s traversed province
+N the region spanned by {s}
+Q Which province is crossed by {s}?
+Q What province does {s} span?
+Q In which province is {s} built?
+Q What province is traversed by {s}?
+
+T island island
+E Isle of Mist; Emerald Cay; Silver Atoll; Coral Key; Blue Lagoon Island; Whispering Isle; Shadow Rock; Sunken Reef; Golden Shoal; Pelican Cay; Serpent Island; Dragon Atoll; Moonlit Key; Stormy Rock; Foggy Isle; Clearwater Cay; Amber Atoll; Sapphire Isle; Crimson Key; Phantom Island; Anchor Rock; Horizon Key; Beacon Island; Mariner Atoll; Tempest Isle
+
+T province province
+E Nova Terra; Westumbria; Northmarch; Southland; East Riding; Central District; Grand Duchy; High Valley; Lowlands; Red Ridge; Blue Province; Green Valley; Golden Shire; Silver Territory; Iron Province; Copper District; Tin Shire; Lead Territory; Bronze Province; Steel Valley; Brass District; Nickel Shire; Zinc Territory; Tin Province; Amber Valley
+
+T capital capital
+E New Geneva; Port Victoria; Alexandria Prime; Capital City; Central Metropolis; Metropolis Central; Royal Town; Crown City; Apex City; First Settlement; Old Town; Grand Capital; North City; South Capital; East Metropolis; West Metropolis; Central City; Nova Capital; Grand Metropolis; Prime City; Star City; Sun City; Moon City; Sky Capital; Earth City
+
+T airport airport
+E International Gateway; Central Airfield; Metropolitan Airport; Skyport Hub; Global Terminal; Municipal Airfield; Coastal Airport; Inland Airfield; Mountain Terminal; Valley Airport; Desert Airfield; Forest Terminal; Island Airport; Capital Airfield; Grand Terminal; North Airport; South Airfield; East Terminal; West Airport; Central Airfield; Metro Terminal; Aero Hub; Sky Airfield; Cloud Terminal; Horizon Airport
+
+T park national park
+E Grand Wilderness; Emerald Forest; Silver Mountain Reserve; Whispering Woods; Shadow Valley; Sunken Canyon; Golden Plains; Pelican Sanctuary; Serpent Reserve; Dragon Peaks; Moonlit Forest; Stormy Canyon; Foggy Plains; Clearwater Sanctuary; Amber Reserve; Sapphire Peaks; Crimson Forest; Phantom Canyon; Anchor Plains; Horizon Sanctuary; Beacon Reserve; Mariner Peaks; Tempest Forest; Apex Canyon; Crown Plains
+
+T lake lake
+E Mirror Lake; Crystal Tarn; Deep Water; Blue Lagoon; Silver Basin; Golden Lake; Serpent Water; Dragon Tarn; Moonlit Basin; Stormy Lake; Foggy Water; Clearwater Tarn; Amber Basin; Sapphire Lake; Crimson Water; Phantom Tarn; Anchor Basin; Horizon Lake; Beacon Water; Mariner Tarn; Tempest Basin; Apex Lake; Crown Water; Silver Tarn; Emerald Basin
+
+T bridge bridge
+E Grand Arch; Silver Span; Golden Viaduct; Iron Bridge; Copper Crossing; Steel Bridge; Brass Span; Nickel Viaduct; Zinc Bridge; Bronze Crossing; Stone Arch; Brick Span; Wood Viaduct; Glass Bridge; Suspension Span; Cantilever Bridge; Beam Crossing; Arch Viaduct; Cable Bridge; Truss Span; Girder Bridge; Tie Arch; Box Crossing; Pi Viaduct; Cable Span
+
+T railway station railway station
+E Central Station; North Terminal; South Depot; East Junction; West Station; Grand Terminal; Metro Depot; City Junction; Union Station; Central Terminal; North Depot; South Junction; East Station; West Terminal; Grand Depot; Metro Junction; City Station; Union Terminal; Central Depot; North Junction; South Station; West Terminal; Grand Junction; Metro Station; City Depot
+
+T stadium stadium
+E Grand Arena; National Stadium; City Stadium; Metropolitan Arena; Central Stadium; Royal Arena; Crown Stadium; Apex Arena; Star Stadium; Sun Arena; Moon Stadium; Sky Arena; Earth Stadium; Nova Arena; Grand Stadium; North Arena; South Stadium; East Arena; West Stadium; Central Arena; Metro Stadium; Global Arena; Universal Stadium; Prime Arena; Elite Stadium
+
+T harbour harbour
+E Deep Harbour; Safe Port; Grand Bay; Blue Haven; Silver Harbour; Golden Port; Iron Bay; Copper Haven; Steel Harbour; Brass Port; Nickel Bay; Zinc Haven; Bronze Harbour; Stone Port; Open Bay; Safe Haven; North Harbour; South Port; East Bay; West Haven; Central Harbour; Metro Port; Global Bay; Universal Haven; Prime Harbour

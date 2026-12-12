@@ -1,0 +1,167 @@
+@ manager employee
+N {s}'s manager
+N the manager of {s}
+N the supervisor who oversees {s}
+Q Who is {s}'s manager?
+Q Who does {s} report to?
+Q Which supervisor oversees {s}?
+Q What is the name of the manager of {s}?
+
+@ employee project
+N {s}'s current project
+N the project assigned to {s}
+N the initiative that {s} is working on
+Q Which project is {s} working on?
+Q What is the assignment of {s}?
+Q Which initiative has been given to {s}?
+Q What is {s} currently working on?
+
+@ project software
+N {s}'s required software
+N the software used by {s}
+N the application relied on by {s}
+Q Which software is utilized in {s}?
+Q What application does {s} depend on?
+Q Which tool is required for {s}?
+Q What software is {s} built with?
+
+@ vendor software
+N {s}'s software product
+N the software supplied by {s}
+N the application that {s} sells
+Q Which software does {s} provide?
+Q What product is sold by {s}?
+Q Which application was developed by vendor {s}?
+Q What software is offered by {s}?
+
+@ client contract
+N {s}'s active contract
+N the contract signed by {s}
+N the legal agreement binding {s}
+Q Which contract was signed by {s}?
+Q What agreement is held by {s}?
+Q Which document governs {s}?
+Q What contract is associated with {s}?
+
+@ office employee
+N the office where {s} works
+N the workplace of {s}
+N the building that {s} reports to
+Q Where does {s} work?
+Q In which office is {s} located?
+Q What is the workplace of {s}?
+Q Which building does {s} report to?
+
+@ manager team
+N {s}'s team
+N the team led by {s}
+N the group managed by {s}
+Q Which team does {s} lead?
+Q What group is managed by {s}?
+Q Who works under the supervision of {s}?
+Q Which team reports to {s}?
+
+@ employee team
+N the team of {s}
+N the group that {s} belongs to
+N the unit where {s} is a member
+Q Which team is {s} a member of?
+Q What group does {s} belong to?
+Q In which unit does {s} work?
+Q What team includes {s}?
+
+@ company vendor
+N {s}'s primary vendor
+N the vendor supplying {s}
+N the supplier that {s} partners with
+Q Which vendor supplies {s}?
+Q What supplier does {s} partner with?
+Q Who provides goods to {s}?
+Q Which vendor has a contract with {s}?
+
+@ company client
+N {s}'s key client
+N the client served by {s}
+N the customer that {s} does business with
+Q Which client does {s} serve?
+Q What customer does business with {s}?
+Q Who purchases services from {s}?
+Q Which client is partnered with {s}?
+
+@ company office
+N {s}'s headquarters office
+N the office belonging to {s}
+N the corporate building of {s}
+Q Where is the headquarters of {s}?
+Q Which office belongs to {s}?
+Q What is the primary location of {s}?
+Q Where is {s} based?
+
+@ employee software
+N {s}'s favorite software
+N the software preferred by {s}
+N the tool that {s} uses daily
+Q Which software does {s} use daily?
+Q What tool is preferred by {s}?
+Q Which application does {s} like best?
+Q What software is opened by {s}?
+
+@ project vendor
+N {s}'s external vendor
+N the vendor hired for {s}
+N the supplier supporting {s}
+Q Which vendor supports {s}?
+Q What supplier was hired for {s}?
+Q Who provides services for {s}?
+Q Which vendor is contracted by {s}?
+
+@ vendor contract
+N {s}'s vendor contract
+N the contract issued by {s}
+N the agreement signed with {s}
+Q Which contract was issued by {s}?
+Q What agreement was signed with {s}?
+Q What legal document belongs to {s}?
+Q Which contract specifies {s}?
+
+@ team project
+N {s}'s assigned project
+N the project undertaken by {s}
+N the task force of {s}
+Q Which project is undertaken by {s}?
+Q What task force is assigned to {s}?
+Q What is the main project of {s}?
+Q Which initiative is managed by {s}?
+
+@ client contract
+N {s}'s signed contract
+N the contract belonging to {s}
+N the deal secured by {s}
+Q Which contract was secured by {s}?
+Q What is the signed agreement of {s}?
+Q Which deal belongs to {s}?
+Q What contract is held by {s}?
+
+T employee person
+E Alice Smith; Bob Jones; Charlie Brown; Diana Prince; Evan Wright; Fiona Gallagher; George Clark; Hannah Abbott; Ian Malcolm; Julia Roberts; Kevin Bacon; Laura Croft; Michael Scott; Nicole Kidman; Oscar Wilde; Peter Parker; Quinn Fabray; Rachel Green; Steve Rogers; Tina Fey; Uma Thurman; Victor Vance; Wendy Darling; Xavier Woods; Yara Shahidi
+
+T manager person
+E Arthur Pendelton; Beatrice Hall; Christopher Nolan; Danielle Rousseau; Edward Cullen; Florence Pugh; Gregory House; Helen Mirren; Isaac Newton; Jessica Pearson; Kenneth Parcell; Lillian Brooks; Marcus Brody; Natalie Portman; Owen Hunt; Penelope Cruz; Quentin Tarantino; Richard Hendricks; Samantha Jones; Thomas Shelby; Ursula Buffay; Vincent Vega; Wanda Maximoff; Xander Cage; Yvonne Strahovski
+
+T project initiative
+E Project Alpha; Project Orion; Operation Titan; Phoenix Initiative; Delta Workflow; Nebula Upgrade; Horizon Migration; Gemini Redesign; Titan Launch; Catalyst Program; Summit Platform; Eclipse System; Vanguard Pipeline; Atlas Integration; Beacon Rollout; Cobalt Stream; Dynamo Engine; Echo Portal; Frontier Hub; Genesis Protocol; Helios Service; Inferno Framework; Janus Module; Kraken Toolkit; Lunar Dashboard
+
+T software tool
+E Jira; Slack; Salesforce; Workday; Tableau; Confluence; Zoom; GitHub; Notion; Figma; Photoshop; Excel; Outlook; Jenkins; Datadog; Snowflake; Docker; Kubernetes; Terraform; ServiceNow; Zendesk; Intercom; HubSpot; Mailchimp; Asana
+
+T vendor supplier
+E TechCorp Solutions; Apex Hardware; CloudNine Services; Global Logistics; Prime Security; Alpha Catering; Beta Cleaning; Delta Consulting; Omega Networks; Zenith Supplies; Apex Media; Nexus Partners; Pinnacle Group; Stellar Logistics; Vertex Systems; Kinetic Vendors; Pioneer Services; Quantum Supply; Rapid Courier; Sigma Facilities; Titan Vendors; Union Supplies; Visionary Tech; Wise Partners; Zenith Logistics
+
+T contract agreement
+E Master Services Agreement; Statement of Work 01; Vendor NDA; Consulting Agreement; Software License; Maintenance Contract; Lease Agreement; Partnership Pact; Support SLA; Retainer Contract; Distribution Accord; Employment Deal; Subcontractor Agreement; Commercial Lease; Joint Venture Pact; Licensing Deal; Service Level Pact; Confidentiality Deed; Supply Agreement; Framework Accord; Interim Contract; Agency Agreement; Brokerage Pact; Settlement Deed; Renewal Agreement
+
+T office location
+E New York Headquarters; London Branch; Tokyo Office; Berlin Studio; Sydney Hub; San Francisco Center; Toronto Office; Singapore Branch; Paris Studio; Chicago Hub; Austin Center; Boston Office; Seattle Branch; Denver Studio; Atlanta Hub; Austin Center; Dublin Office; Zurich Branch; Seoul Studio; Mumbai Hub; Melbourne Center; Vienna Office; Warsaw Branch; Lisbon Studio; Hong Kong Hub
+
+T company enterprise
+E Acme Corporation; Globex Industries; Initech LLC; Umbrella Corp; Stark Enterprises; Wayne Enterprises; Cyberdyne Systems; Massive Dynamic; Hooli Inc; Pied Piper; Dunder Mifflin; Sterling Cooper; Wonka Industries; Oceanic Airlines; Aperture Science; Black Mesa; Omni Consumer Products; Tyrell Corporation; Nakatomi Trading; Buy More; Vandelay Industries; Strarkad Systems; Gramercy Steel; Meridian Holdings; Apex Global

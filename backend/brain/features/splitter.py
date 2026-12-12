@@ -119,7 +119,7 @@ def substitute(question, ph, answer):
     if at < 0:
         return question
     lead, rest = question[:at], question[at + len(ph):]
-    m = re.match(r"^\s*\.\s+(\S.*)$", rest, flags=re.S)
+    m = re.match(r"^\s*[.?:]\s+(\S.*)$", rest, flags=re.S)
     if m and len(lead.split()) <= 6 and not re.search(r"\b(?:the|of)\b|[.?!]", lead):
         refs = list(_THAT.finditer(m.group(1)))
         if refs:

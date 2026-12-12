@@ -4258,5 +4258,1097 @@
     ]
    }
   ]
+ },
+ "fresh5_sh|10": {
+  "q": "What is the parent company of Heineken?",
+  "gold": [
+   "Island Records"
+  ],
+  "single": "Island Records",
+  "single_result": "correct",
+  "stepwise": "Island Records",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who owns Heineken?",
+    "own_answer": "Island Records",
+    "memories": [
+     "5997. Heineken is a subsidiary of Island Records.",
+     "3845. The chief executive officer of Heineken is Abraham Lincoln.",
+     "1884. Heineken owns Parlophone as a subsidiary."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|11": {
+  "q": "At which ground does River Plate play its home matches?",
+  "gold": [
+   "Chrysler Building"
+  ],
+  "single": "Chrysler Building",
+  "single_result": "correct",
+  "stepwise": "Chrysler Building",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "At which ground does River Plate play its home matches?",
+    "own_answer": "Chrysler Building",
+    "memories": [
+     "479. The home ground of River Plate is the Chrysler Building.",
+     "1051. The home ground of Celtic is Yankee Stadium.",
+     "3792. The home ground of the Kolkata Knight Riders is the Gateway of India."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|12": {
+  "q": "Which publisher was the novel Pride and Prejudice published by?",
+  "gold": [
+   "Air India"
+  ],
+  "single": "Meta",
+  "single_result": "wrong",
+  "stepwise": "Air India",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Which publisher was Pride and Prejudice published by?",
+    "own_answer": "Air India",
+    "memories": [
+     "5331. The novel Pride and Prejudice was published by Air India.",
+     "4256. The novel Pride and Prejudice was published by Meta.",
+     "5664. The novel Pride and Prejudice was first published in 1867."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|13": {
+  "q": "Which country does the city of Doha belong to?",
+  "gold": [
+   "Austria"
+  ],
+  "single": "Greece",
+  "single_result": "wrong",
+  "stepwise": "Austria",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Which country does Doha belong to?",
+    "own_answer": "Serbia",
+    "memories": [
+     "4968. Doha lies in Austria.",
+     "4572. Doha lies in Greece.",
+     "4518. Doha lies in Serbia."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|14": {
+  "q": "What is the original language of the novel My Name Is Red?",
+  "gold": [
+   "Portuguese"
+  ],
+  "single": "Answer: Inditex",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "Who is the author of the novel My Name Is Red?",
+    "own_answer": null,
+    "memories": [
+     "3576. The novel My Name Is Red was published by Inditex.",
+     "2020. The author of the novel Anna Karenina is Katherine Johnson.",
+     "2722. The author of the novel Beloved is Hillary Clinton."
+    ]
+   },
+   {
+    "recall": "What is the author of the novel My Name Is Red?",
+    "own_answer": null,
+    "memories": [
+     "3576. The novel My Name Is Red was published by Inditex.",
+     "2020. The author of the novel Anna Karenina is Katherine Johnson.",
+     "2722. The author of the novel Beloved is Hillary Clinton."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|15": {
+  "q": "What is Thailand's currency?",
+  "gold": [
+   "Australian dollar"
+  ],
+  "single": "I am sorry, but there is no information about Thailand's currency in the provided Knowledge Pool.",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "What is Thailand's currency?",
+    "own_answer": null,
+    "memories": [
+     "5393. The Australian dollar is the official currency of Lebanon.",
+     "2433. The Egyptian pound is the official currency of Kuwait.",
+     "2451. The Argentine peso is the official currency of Serbia."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|16": {
+  "q": "Who is the head of state of North Korea?",
+  "gold": [
+   "Katherine Johnson"
+  ],
+  "single": "Katherine Johnson",
+  "single_result": "correct",
+  "stepwise": "Katherine Johnson",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is the head of state of North Korea?",
+    "own_answer": "Katherine Johnson",
+    "memories": [
+     "5309. North Korea is led by head of state Katherine Johnson.",
+     "1555. The head of state of South Korea is George Orwell.",
+     "2745. The head of state of Kuwait is Michael Crichton."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|17": {
+  "q": "Which city is the capital of Portugal?",
+  "gold": [
+   "Lisbon"
+  ],
+  "single": "Lisbon",
+  "single_result": "correct",
+  "stepwise": "Lisbon",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What is the capital of Portugal?",
+    "own_answer": "Lisbon",
+    "memories": [
+     "1708. Portugal's capital is Lisbon.",
+     "730. The capital of Spain is Abu Dhabi.",
+     "1168. Portugal is a country in Europe."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|18": {
+  "q": "What is the length of the Rhine?",
+  "gold": [
+   "5,299 km",
+   "5299 km",
+   "5,299 kilometres"
+  ],
+  "single": "5,299 km",
+  "single_result": "correct",
+  "stepwise": "5,299 km",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What is the length of the Rhine?",
+    "own_answer": "5,299 km",
+    "memories": [
+     "1519. The length of the Rhine is 5,299 km.",
+     "514. The length of the Yenisei is 4,152 km.",
+     "3688. The length of the Seine is 5,111 km."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|19": {
+  "q": "What river does San Francisco lie on?",
+  "gold": [
+   "Godavari"
+  ],
+  "single": "Answer: Hudson River",
+  "single_result": "wrong",
+  "stepwise": "Hudson River",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "What river does San Francisco lie on?",
+    "own_answer": "Hudson River",
+    "memories": [
+     "3841. The Godavari flows through San Francisco.",
+     "3836. The Hudson River flows through San Francisco.",
+     "1369. The Colosseum stands in San Francisco."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|20": {
+  "q": "What is the sector 20th Century Studios operates in?",
+  "gold": [
+   "consumer electronics"
+  ],
+  "single": "Based on the provided Knowledge Pool, the sector or operational details provided for 20th Century Studios do not contain information about its sector. However, looking at the pool,",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "What sector does 20th Century Studios operate in?",
+    "own_answer": null,
+    "memories": [
+     "1444. 20th Century Studios owns Metro-Goldwyn-Mayer as a subsidiary.",
+     "3243. 20th Century Studios was founded in the year 1963.",
+     "5638. 20th Century Studios is run by chief executive Nikola Tesla."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|21": {
+  "q": "What is the release year of the iPad?",
+  "gold": [
+   "1984"
+  ],
+  "single": "1984",
+  "single_result": "correct",
+  "stepwise": "1999",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "What is the release year of the iPad?",
+    "own_answer": "1999",
+    "memories": [
+     "4905. The iPad was designed by Fr\u00e9d\u00e9ric Chopin.",
+     "1605. The iPad first went on sale in 1999.",
+     "2503. The iPad first went on sale in 1984."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|22": {
+  "q": "Which label is Blur signed to?",
+  "gold": [
+   "Bosch"
+  ],
+  "single": "Bosch",
+  "single_result": "correct",
+  "stepwise": "Bosch",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Which label is Blur signed to?",
+    "own_answer": "Bosch",
+    "memories": [
+     "4550. Blur is signed to Bosch.",
+     "97. Blur is fronted by Taylor Swift.",
+     "3840. Blur got together in 2009."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|23": {
+  "q": "In what year did the film The Matrix premiere?",
+  "gold": [
+   "1949"
+  ],
+  "single": "Based on the provided memories, there is no information regarding the year the film *The Matrix* premiered.",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "When did the film The Matrix premiere?",
+    "own_answer": "3355",
+    "memories": [
+     "3355. The film The Matrix was originally filmed in Bengali.",
+     "3181. Steve Martin directed the film The Matrix.",
+     "5232. The principal filming location of the film The Matrix is Addis Ababa."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|24": {
+  "q": "What is the sport played in the Egyptian Premier League?",
+  "gold": [
+   "badminton"
+  ],
+  "single": "badminton",
+  "single_result": "correct",
+  "stepwise": "badminton",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What is the Egyptian Premier League?",
+    "own_answer": "badminton",
+    "memories": [
+     "5657. The Egyptian Premier League is organised in Germany.",
+     "4114. The sport played in the Egyptian Premier League is badminton.",
+     "1193. H&M is the title sponsor of the Egyptian Premier League."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|25": {
+  "q": "What country does Kathryn Bigelow hold citizenship of?",
+  "gold": [
+   "Democratic Republic of the Congo",
+   "DR Congo",
+   "DRC"
+  ],
+  "single": "Democratic Republic of the Congo",
+  "single_result": "correct",
+  "stepwise": "Democratic Republic of the Congo",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What country does Kathryn Bigelow hold citizenship of?",
+    "own_answer": "Democratic Republic of the Congo",
+    "memories": [
+     "3207. The birthplace of Kathryn Bigelow is Berlin.",
+     "552. Kathryn Bigelow lives in Buenos Aires.",
+     "2809. Kathryn Bigelow is a citizen of the Democratic Republic of the Congo."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|26": {
+  "q": "Who is the founder of Seoul National University?",
+  "gold": [
+   "George Orwell"
+  ],
+  "single": "George Orwell",
+  "single_result": "correct",
+  "stepwise": "George Orwell",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is the founder of Seoul National University?",
+    "own_answer": "George Orwell",
+    "memories": [
+     "5005. Seoul National University was founded by George Orwell.",
+     "2782. Thomas Hardy serves as president of Seoul National University.",
+     "5217. Seoul National University is the alma mater of Marie Curie."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|27": {
+  "q": "Who is the producer of the album The Velvet Underground & Nico?",
+  "gold": [
+   "Wolfgang Amadeus Mozart"
+  ],
+  "single": "Wolfgang Amadeus Mozart",
+  "single_result": "correct",
+  "stepwise": "Wolfgang Amadeus Mozart",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is the producer of The Velvet Underground & Nico?",
+    "own_answer": "Wolfgang Amadeus Mozart",
+    "memories": [
+     "3677. The album The Velvet Underground & Nico was produced by Wolfgang Amadeus Mozart.",
+     "2137. The album The Velvet Underground & Nico came out in 2004.",
+     "1394. The record label of the album The Velvet Underground & Nico is Paramount Pictures."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|28": {
+  "q": "What is the official language of Malaysia?",
+  "gold": [
+   "Persian"
+  ],
+  "single": "Answer: Persian",
+  "single_result": "correct",
+  "stepwise": "Persian",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What is the official language of Malaysia?",
+    "own_answer": "Persian",
+    "memories": [
+     "4045. The official language of Malaysia is Persian.",
+     "4243. In India, the official language is Malay.",
+     "3112. In Bangladesh, the official language is Spanish."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|29": {
+  "q": "What is the continent where Spain is located?",
+  "gold": [
+   "Europe"
+  ],
+  "single": "Based on the provided Knowledge Pool, there is no mention of Spain in the memorized facts.",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "What is the continent where Spain is located?",
+    "own_answer": null,
+    "memories": [
+     "197. Poland is located on the continent of Europe.",
+     "356. Tunisia is located on the continent of Europe.",
+     "2339. Canada is located on the continent of Europe."
+    ]
+   },
+   {
+    "recall": "What is the continent where Spain is located?",
+    "own_answer": null,
+    "memories": [
+     "197. Poland is located on the continent of Europe.",
+     "356. Tunisia is located on the continent of Europe.",
+     "2339. Canada is located on the continent of Europe."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|30": {
+  "q": "How many inhabitants does Bengaluru have?",
+  "gold": [
+   "16,592,000",
+   "16592000"
+  ],
+  "single": "19,516,000",
+  "single_result": "wrong",
+  "stepwise": "19,516,000",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "How many inhabitants does Bengaluru have?",
+    "own_answer": "16,592,000",
+    "memories": [
+     "4479. 16,592,000 people live in Bengaluru.",
+     "4471. 19,516,000 people live in Bengaluru.",
+     "1338. The city of Bengaluru was established in 976."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|31": {
+  "q": "What league is AC Milan part of?",
+  "gold": [
+   "Argentine Primera Divisi\u00f3n"
+  ],
+  "single": "Big Bash League",
+  "single_result": "wrong",
+  "stepwise": "Argentine Primera Divisi\u00f3n",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What league is AC Milan part of?",
+    "own_answer": "Argentine Primera Divisi\u00f3n",
+    "memories": [
+     "81. AC Milan competes in the Argentine Primera Divisi\u00f3n.",
+     "50. AC Milan competes in the Big Bash League.",
+     "3127. Inter Milan competes in Serie A."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|32": {
+  "q": "Where is Wipro headquartered?",
+  "gold": [
+   "Reykjav\u00edk",
+   "Reykjavik"
+  ],
+  "single": "Reykjav\u00edk",
+  "single_result": "correct",
+  "stepwise": "Reykjav\u00edk",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Where is Wipro headquartered?",
+    "own_answer": "Reykjav\u00edk",
+    "memories": [
+     "5081. Wipro is headquartered in Reykjav\u00edk.",
+     "2360. The parent company of Wipro is Mitsubishi Electric.",
+     "2600. The employer of Bono is Wipro."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|33": {
+  "q": "What company is the Toyota Corolla made by?",
+  "gold": [
+   "Nike"
+  ],
+  "single": "British Airways",
+  "single_result": "wrong",
+  "stepwise": "Nike",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who makes the Toyota Corolla?",
+    "own_answer": "British Airways",
+    "memories": [
+     "4772. Nike makes the Toyota Corolla.",
+     "4552. British Airways makes the Toyota Corolla.",
+     "2664. The Toyota Corolla was designed by Orhan Pamuk."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|34": {
+  "q": "What is the Guggenheim Museum Bilbao's location?",
+  "gold": [
+   "Boston"
+  ],
+  "single": "Warsaw",
+  "single_result": "wrong",
+  "stepwise": "Boston",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What is the location of the Guggenheim Museum Bilbao?",
+    "own_answer": "Boston",
+    "memories": [
+     "1238. The Guggenheim Museum Bilbao stands in Boston.",
+     "1222. The Guggenheim Museum Bilbao stands in Warsaw.",
+     "13. The Guggenheim Museum Bilbao was completed in 1864."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|35": {
+  "q": "Which company does Enrico Fermi work for?",
+  "gold": [
+   "Simon & Schuster"
+  ],
+  "single": "Simon & Schuster",
+  "single_result": "correct",
+  "stepwise": "Simon & Schuster",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is Enrico Fermi?",
+    "own_answer": "Simon & Schuster",
+    "memories": [
+     "3671. Enrico Fermi works for Simon & Schuster.",
+     "3580. Enrico Fermi lives in Ankara.",
+     "348. The year of birth of Enrico Fermi is 1912."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|36": {
+  "q": "When was AC/DC formed?",
+  "gold": [
+   "1971"
+  ],
+  "single": "1971",
+  "single_result": "correct",
+  "stepwise": "1971",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "When was AC/DC formed?",
+    "own_answer": "1971",
+    "memories": [
+     "4015. AC/DC was formed in the year 1971.",
+     "1099. AC/DC originated in Houston.",
+     "600. ABBA was formed in Cologne."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|37": {
+  "q": "Who serves as Dakar's mayor?",
+  "gold": [
+   "Oprah Winfrey"
+  ],
+  "single": "Oprah Winfrey",
+  "single_result": "correct",
+  "stepwise": "Oprah Winfrey",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who serves as Dakar's mayor?",
+    "own_answer": "Oprah Winfrey",
+    "memories": [
+     "5315. The mayor of Dakar is Oprah Winfrey.",
+     "1035. Sachin Tendulkar serves as mayor of Zagreb.",
+     "1470. Sachin Tendulkar serves as mayor of Kyoto."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|38": {
+  "q": "What is the university Roy O. Disney graduated from?",
+  "gold": [
+   "University of Sydney"
+  ],
+  "single": "Based on the provided Knowledge Pool, the memories do not state what university Roy O. Disney graduated from. However, Memory 3 states that Walt Disney was educated at Princeton University.",
+  "single_result": "wrong",
+  "stepwise": "Moscow State University",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "What university did Roy O. Disney attend?",
+    "own_answer": "Moscow State University",
+    "memories": [
+     "1076. The founder of Moscow State University was Roy O. Disney.",
+     "5221. Roy O. Disney is a citizen of Ghana.",
+     "1341. Roy O. Disney works for Sony."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|39": {
+  "q": "What is the company that owns Anfield?",
+  "gold": [
+   "SpaceX"
+  ],
+  "single": "SpaceX",
+  "single_result": "correct",
+  "stepwise": "SpaceX",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What company owns Anfield?",
+    "own_answer": "SpaceX",
+    "memories": [
+     "1401. The owner of Anfield is SpaceX.",
+     "1365. Ford Motor Company owns Gucci as a subsidiary.",
+     "1257. Anfield is located in the city of Florence."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|40": {
+  "q": "Who recorded the album OK Computer?",
+  "gold": [
+   "AC/DC"
+  ],
+  "single": "AC/DC",
+  "single_result": "correct",
+  "stepwise": "AC/DC",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who recorded the album OK Computer?",
+    "own_answer": "AC/DC",
+    "memories": [
+     "4643. The album OK Computer is an album by AC/DC.",
+     "3960. The record label of the album OK Computer is Uber.",
+     "3287. The album OK Computer was produced by Est\u00e9e Lauder."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|41": {
+  "q": "Who stars in the lead role of the film Dune?",
+  "gold": [
+   "Audrey Hepburn"
+  ],
+  "single": "Ludwig van Beethoven",
+  "single_result": "wrong",
+  "stepwise": "Audrey Hepburn",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who stars in the lead role of the film Dune?",
+    "own_answer": "Audrey Hepburn",
+    "memories": [
+     "5811. The film Dune stars Audrey Hepburn in the lead role.",
+     "5488. The film Dune stars Ludwig van Beethoven in the lead role.",
+     "2423. The film Alien stars Richard Branson in the lead role."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|42": {
+  "q": "Which body of water does the Volga drain into?",
+  "gold": [
+   "Mediterranean Sea"
+  ],
+  "single": "Persian Gulf",
+  "single_result": "wrong",
+  "stepwise": "Mediterranean Sea",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Which body of water does the Volga drain into?",
+    "own_answer": "Mediterranean Sea",
+    "memories": [
+     "4764. The Volga empties into the Mediterranean Sea.",
+     "1439. The Volga empties into the Persian Gulf.",
+     "1335. The Volga flows through Sofia."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|43": {
+  "q": "Which city was the film Vertigo filmed in?",
+  "gold": [
+   "Abuja"
+  ],
+  "single": "Abuja",
+  "single_result": "correct",
+  "stepwise": "Abuja",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Which city was Vertigo filmed in?",
+    "own_answer": "Abuja",
+    "memories": [
+     "3352. The film Vertigo was filmed in Abuja.",
+     "5955. The production company of the film Vertigo is Universal Pictures.",
+     "128. The principal filming location of the film Dune is Berlin."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|44": {
+  "q": "Who designed the Lamborghini Countach?",
+  "gold": [
+   "Tadao Ando"
+  ],
+  "single": "Lenovo",
+  "single_result": "wrong",
+  "stepwise": "Tadao Ando",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who designed the Lamborghini Countach?",
+    "own_answer": "Tadao Ando",
+    "memories": [
+     "4261. The Lamborghini Countach was designed by Tadao Ando.",
+     "453. The Lamborghini Countach is manufactured by Lenovo.",
+     "393. The Louvre Pyramid was designed by the architect James Clerk Maxwell."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|45": {
+  "q": "In what year was Madrid founded?",
+  "gold": [
+   "488"
+  ],
+  "single": "488",
+  "single_result": "correct",
+  "stepwise": "488",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "When was Madrid founded?",
+    "own_answer": "488",
+    "memories": [
+     "5417. Madrid was founded in the year 488.",
+     "1802. Atl\u00e9tico Madrid was established in 2000.",
+     "5569. Mexico City is the city where Oasis was formed."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|46": {
+  "q": "What is the city Freddie Mercury lives in?",
+  "gold": [
+   "Warsaw"
+  ],
+  "single": "Warsaw",
+  "single_result": "correct",
+  "stepwise": "Warsaw",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Where does Freddie Mercury live?",
+    "own_answer": "Warsaw",
+    "memories": [
+     "5354. Warsaw is where Freddie Mercury lives.",
+     "3005. Freddie Mercury was born in Zagreb.",
+     "5257. Freddie Mercury works for Honda."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|47": {
+  "q": "When was Sony Music founded?",
+  "gold": [
+   "1878"
+  ],
+  "single": "1878",
+  "single_result": "correct",
+  "stepwise": "1878",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "When was Sony Music founded?",
+    "own_answer": "1878",
+    "memories": [
+     "4237. Sony Music was founded in the year 1878.",
+     "78. The founder of Sony Music is Ronaldo Naz\u00e1rio.",
+     "271. Sony was founded in the year 1972."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|48": {
+  "q": "What sport does the Netherlands have as its national sport?",
+  "gold": [
+   "baseball"
+  ],
+  "single": "Kabaddi",
+  "single_result": "wrong",
+  "stepwise": "Baseball",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What is the national sport of the Netherlands?",
+    "own_answer": "Kabaddi",
+    "memories": [
+     "5939. Baseball is the national sport of the Netherlands.",
+     "5928. Kabaddi is the national sport of the Netherlands.",
+     "538. The national sport of Germany is handball."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|49": {
+  "q": "Which city was Steven Spielberg born in?",
+  "gold": [
+   "Busan"
+  ],
+  "single": "Busan",
+  "single_result": "correct",
+  "stepwise": "Busan",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Where was Steven Spielberg born?",
+    "own_answer": "Busan",
+    "memories": [
+     "4697. Steven Spielberg lives in Vienna.",
+     "2950. Steven Spielberg was born in Busan.",
+     "2767. The year of birth of Steven Spielberg is 1954."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|50": {
+  "q": "What is the home city of FC Porto?",
+  "gold": [
+   "Cape Town"
+  ],
+  "single": "Ho Chi Minh City",
+  "single_result": "wrong",
+  "stepwise": "Cape Town",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What is the home city of FC Porto?",
+    "own_answer": "Ho Chi Minh City",
+    "memories": [
+     "2159. Cape Town is the home city of FC Porto.",
+     "2148. Ho Chi Minh City is the home city of FC Porto.",
+     "4858. The home city of FC Barcelona is Marseille."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|51": {
+  "q": "Who serves as chief executive officer of Louis Vuitton?",
+  "gold": [
+   "Frank Lloyd Wright"
+  ],
+  "single": "Frank Lloyd Wright",
+  "single_result": "correct",
+  "stepwise": "Frank Lloyd Wright",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is the chief executive officer of Louis Vuitton?",
+    "own_answer": "Frank Lloyd Wright",
+    "memories": [
+     "3422. Louis Vuitton is run by chief executive Frank Lloyd Wright.",
+     "3099. The chief executive officer of Mercedes-Benz is Adele.",
+     "2169. The founder of Louis Vuitton is Bob Dylan."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|52": {
+  "q": "What is the company that sponsors the Pakistan Super League?",
+  "gold": [
+   "Bloomsbury Publishing"
+  ],
+  "single": "Bloomsbury Publishing",
+  "single_result": "correct",
+  "stepwise": "Bloomsbury Publishing",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What is the sponsor of the Pakistan Super League?",
+    "own_answer": "Bloomsbury Publishing",
+    "memories": [
+     "4705. The Pakistan Super League is sponsored by Bloomsbury Publishing.",
+     "663. PSV Eindhoven plays in the Pakistan Super League.",
+     "5437. Universal Pictures is the title sponsor of the Indian Super League."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|53": {
+  "q": "Who is Chelsea managed by?",
+  "gold": [
+   "Isaac Newton"
+  ],
+  "single": "Masayoshi Son",
+  "single_result": "wrong",
+  "stepwise": "Isaac Newton",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is the manager of Chelsea?",
+    "own_answer": null,
+    "memories": [
+     "2352. The owner of Chelsea is Michelangelo.",
+     "4881. Masayoshi Son coaches Chelsea.",
+     "5618. Isaac Newton coaches Chelsea."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|54": {
+  "q": "What is Sundar Pichai's field of work?",
+  "gold": [
+   "music"
+  ],
+  "single": "Answer: music",
+  "single_result": "correct",
+  "stepwise": "music",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What is Sundar Pichai's field of work?",
+    "own_answer": "music",
+    "memories": [
+     "5998. The field of work of Sundar Pichai is music.",
+     "4154. Sundar Pichai lives in Montreal.",
+     "2562. The Massachusetts Institute of Technology is the alma mater of Sundar Pichai."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|55": {
+  "q": "When was the Colosseum completed?",
+  "gold": [
+   "1918"
+  ],
+  "single": "1918",
+  "single_result": "correct",
+  "stepwise": "1918",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "When was the Colosseum completed?",
+    "own_answer": "1918",
+    "memories": [
+     "2280. The Colosseum was completed in 1918.",
+     "13. The Guggenheim Museum Bilbao was completed in 1864.",
+     "1369. The Colosseum stands in San Francisco."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|56": {
+  "q": "What is Jamsetji Tata's native language?",
+  "gold": [
+   "Russian"
+  ],
+  "single": "Russian",
+  "single_result": "correct",
+  "stepwise": "Russian",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What is Jamsetji Tata's native language?",
+    "own_answer": "Russian",
+    "memories": [
+     "2358. The native language of Jamsetji Tata is Russian.",
+     "5009. Jamsetji Tata's place of residence is Johannesburg.",
+     "614. The native language of Satya Nadella is Bengali."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|57": {
+  "q": "Which country is the EuroLeague organised in?",
+  "gold": [
+   "Niger"
+  ],
+  "single": "Based on the provided memories, there is no mention of which country the EuroLeague is organised in. (The pool only states that the EuroLeague is the league in which SSC Napoli",
+  "single_result": "wrong",
+  "stepwise": "South Korea",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "Which country is the EuroLeague organised in?",
+    "own_answer": null,
+    "memories": [
+     "5453. The EuroLeague is the league in which SSC Napoli plays.",
+     "2112. The title sponsor of the EuroLeague is Mitsubishi Motors.",
+     "2602. The sport played in the EuroLeague is tennis."
+    ]
+   },
+   {
+    "recall": "Which country is SSC Napoli based in?",
+    "own_answer": "Madrid",
+    "memories": [
+     "4183. SSC Napoli is based in Madrid.",
+     "1683. SSC Napoli was founded in the year 1993.",
+     "5453. The EuroLeague is the league in which SSC Napoli plays."
+    ]
+   },
+   {
+    "recall": "Which country is Madrid in?",
+    "own_answer": "South Korea",
+    "memories": [
+     "3209. Madrid is a city in South Korea.",
+     "204. The home city of Real Madrid is Frankfurt.",
+     "2962. Spain is a country in Europe."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|58": {
+  "q": "What year was Carl Sagan born in?",
+  "gold": [
+   "1981"
+  ],
+  "single": "1981",
+  "single_result": "correct",
+  "stepwise": "1981",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What year was Carl Sagan born in?",
+    "own_answer": "1981",
+    "memories": [
+     "5311. The year of birth of Carl Sagan is 1981.",
+     "3120. Zurich is the city where Carl Sagan was born.",
+     "4210. The country of citizenship of Carl Sagan is Switzerland."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|59": {
+  "q": "Which city is Trinity College Dublin located in?",
+  "gold": [
+   "Dakar"
+  ],
+  "single": "Helsinki",
+  "single_result": "wrong",
+  "stepwise": "Dakar",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Which city is Trinity College Dublin located in?",
+    "own_answer": "Dakar",
+    "memories": [
+     "138. Trinity College Dublin has its main campus in Dakar.",
+     "108. Trinity College Dublin has its main campus in Stockholm.",
+     "114. Trinity College Dublin has its main campus in Helsinki."
+    ]
+   }
+  ]
  }
 }

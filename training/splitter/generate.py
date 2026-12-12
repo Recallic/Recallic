@@ -566,7 +566,8 @@ FRAME = {  # around a final noun phrase; {np} keeps its own article
               "Any idea what {np} is?", "What is the name of {np}?", "Name {np}.", "{np}?", "Can you tell me {np}?",
               "I need {np}.", "Remind me of {np}.", "Could you look up {np}?", "I'm looking for {np}."],
 }
-PREFIX = ["Hey, ", "Quick question: ", "One more thing: ", "Also, ", "Sorry, ", "OK so ", "Wait, ", "And ",
+PREFIX = ["Remind me, ", "Tell me, ", "I keep forgetting: ", "One thing I need to check: ", "Do you know ",
+          "Can you tell me ", "Any idea ", "Help me out: ", "Hey, ", "Quick question: ", "One more thing: ", "Also, ", "Sorry, ", "OK so ", "Wait, ", "And ",
           "By the way, ", "Just checking: ", "Remind me, "]
 SUFFIX = [" right now", " these days", " at the moment", " currently", " as of today", " again", " exactly"]
 
@@ -851,6 +852,16 @@ def main():
         # every chain here goes through at least one relation the training file never shows
         "val_unseen": [r for r in make(rng, Names(rng, val_pool), list(REL), 12000, chat_share=0.0)],
     }
+    # questions from the relation spec files (spec_gen.py): set 6's wordings and Gemini's, 15% of relations held out
+    import spec_gen
+    srels, noun, snames = spec_gen.load()
+    out_ids = spec_gen.held_out(srels)
+    keep = {r.id for r in srels} - out_ids
+    n_spec = int(n * 0.75)
+    sets["train"] += spec_gen.Maker(rng, srels, noun, snames, Names(rng, train_pool), False, keep).make(n_spec)
+    rng.shuffle(sets["train"])
+    sets["val_spec_seen"] = spec_gen.Maker(rng, srels, noun, snames, Names(rng, val_pool), True, keep).make(2000)
+    sets["val_spec_unseen"] = spec_gen.Maker(rng, srels, noun, snames, Names(rng, val_pool), True).make(2000, out_ids)
     unseen_np = {fill(t, "\0").split("\0")[0] + "|" + fill(t, "\0").split("\0")[-1]
                  for k in UNSEEN for t in REL[k]["np"] + REL[k]["q"]}
 

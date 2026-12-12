@@ -1,0 +1,176 @@
+@ 1 tournament venue
+N the stadium hosting {s}
+N {s}'s venue
+N the arena of {s}
+Q where is {s} held?
+Q what venue hosts {s}?
+Q which stadium is {s} played in?
+Q where does {s} take place?
+
+@ 2 venue city
+N the city where {s} is located
+N {s}'s home city
+N the municipality hosting {s}
+Q what city is {s} in?
+Q in which city is {s} situated?
+Q where is {s} based?
+Q which city houses {s}?
+
+@ 3 club venue
+N the home stadium of {s}
+N {s}'s home ground
+N the arena where {s} plays
+Q what stadium does {s} play at?
+Q where does {s} play its home matches?
+Q which venue is used by {s}?
+Q what is the home ground of {s}?
+
+@ 4 coach club
+N the club managed by {s}
+N {s}'s team
+N the organization coached by {s}
+Q what team does {s} manage?
+Q which club is {s} the coach of?
+Q who does {s} currently coach?
+Q what is the name of {s}'s club?
+
+@ 5 athlete club
+N {s}'s team
+N the club that {s} plays for
+N the squad representing {s}
+Q what club does {s} play for?
+Q which team is {s} signed to?
+Q who does {s} play for?
+Q what is {s}'s current club?
+
+@ 6 league club
+N {s}'s league
+N the division that {s} competes in
+N the competition featuring {s}
+Q what league does {s} play in?
+Q which division is {s} in?
+Q what competition features {s}?
+Q to which league does {s} belong?
+
+@ 7 sponsor club
+N the sponsor backing {s}
+N {s}'s corporate partner
+N the company supporting {s}
+Q what company sponsors {s}?
+Q who is the main sponsor of {s}?
+Q which brand financially backs {s}?
+Q what is {s}'s sponsor?
+
+@ 8 referee league
+N the competition officiated by {s}
+N {s}'s league
+N the league overseen by {s}
+Q what league does {s} referee in?
+Q which competition does {s} officiate?
+Q in what league does {s} officiate matches?
+Q what is {s}'s officiating league?
+
+@ 9 racing_team sponsor
+N the primary backer of {s}
+N {s}'s title sponsor
+N the corporate partner of {s}
+Q what company sponsors {s}?
+Q who is the main sponsor of {s}?
+Q which brand financially backs {s}?
+Q what is {s}'s sponsor?
+
+@ 10 record athlete
+N the record held by {s}
+N {s}'s milestone achievement
+N the historic mark set by {s}
+Q what record does {s} hold?
+Q which milestone was achieved by {s}?
+Q what historic mark did {s} set?
+Q what is {s}'s career record?
+
+@ 11 league sponsor
+N the corporate partner of {s}
+N {s}'s title sponsor
+N the brand backing {s}
+Q what company sponsors {s}?
+Q who is the main sponsor of {s}?
+Q which brand financially backs {s}?
+Q what is {s}'s sponsor?
+
+@ 12 tournament league
+N the league organizing {s}
+N {s}'s parent competition
+N the governing body's tournament {s}
+Q what league runs {s}?
+Q which league is {s} a part of?
+Q under what league is {s} contested?
+Q what is {s}'s governing league?
+
+@ 13 athlete coach
+N the coach training {s}
+N {s}'s mentor
+N the trainer of {s}
+Q who coaches {s}?
+Q who is the trainer of {s}?
+Q what coach works with {s}?
+Q who is {s}'s coach?
+
+@ 14 referee tournament
+N the competition officiated by {s}
+N {s}'s assigned tournament
+N the championship overseen by {s}
+Q what tournament does {s} referee?
+Q which championship does {s} officiate?
+Q in what event does {s} officiate matches?
+Q what is {s}'s assigned tournament?
+
+@ 15 racing_team driver
+N the driver racing for {s}
+N {s}'s pilot
+N the competitor representing {s}
+Q who drives for {s}?
+Q which driver races for {s}?
+Q what competitor represents {s}?
+Q who is the driver of {s}?
+
+@ 16 club city
+N the city where {s} is based
+N {s}'s hometown
+N the municipality of {s}
+Q what city is {s} based in?
+Q in which city is {s} located?
+Q where is {s} situated?
+Q what is the home city of {s}?
+
+T tournament tournament
+E tournament Copa Del Sol; Apex Masters; Continental Cup; Pacific Open; Atlantic Trophy; Global Showdown; Northern Shield; Southern Classic; Eastern Rumble; Western Clash; Zenith Invitational; Apex Grand Prix; Meridian Cup; Vanguard Open; Genesis Trophy; Horizon Showdown; Vanguard Masters; Phoenix Cup; Summit Series; Titan Open; Eclipse Cup; Crown Championship; Royal Invitational; Vanguard Classic; Omega Trophy
+
+T venue stadium
+E stadium Wembley Arena; Allianz Arena; Nou Camp Stadium; Etihad Ground; Maracana Park; San Siro Dome; Centenary Stadium; Olympic Arena; Riverside Park; National Stadium; Imperial Ground; Central Stadium; Metro Arena; Harbor Stadium; City Park; Royal Dome; Grand Arena; Metro Ground; Peak Stadium; Valley Arena; Summit Park; Coast Stadium; Metro Park; Royal Arena; Elite Ground
+
+T city city
+E city London; Madrid; Tokyo; Sydney; Paris; Rome; Berlin; Toronto; Rio de Janeiro; Buenos Aires; Seoul; Beijing; Cairo; Lagos; Nairobi; Jakarta; Bangkok; Singapore; Zurich; Vienna; Amsterdam; Brussels; Lisbon; Athens; Warsaw
+
+T club club
+E club Real Madrid; Manchester United; Bayern Munich; Juventus FC; AC Milan; Paris Saint-Germain; Barcelona SC; Liverpool FC; Chelsea FC; Arsenal FC; Ajax Amsterdam; Porto FC; Benfica Lisbon; Inter Milan; Borussia Dortmund; Atletico Madrid; Valencia CF; Sevilla FC; Lyon FC; Marseille FC; Celtic FC; Rangers FC; Boca Juniors; River Plate; Flamengo CR
+
+T coach coach
+E coach Pep Guardiola; Carlo Ancelotti; Jurgen Klopp; Zinedine Zidane; Diego Simeone; Antonio Conte; Jose Mourinho; Mikel Arteta; Xavi Hernandez; Julian Nagelsmann; Mauricio Pochettino; Unai Emery; Thomas Tuchel; Erik ten Hag; Simone Inzaghi; Marcelo Bielsa; Massimiliano Allegri; Luciano Spalletti; Hansi Flick; Graham Potter; Roberto De Zerbi; Eddie Howe; Xabi Alonso; Luis Enrique; Gian Piero Gasperini
+
+T athlete athlete
+E athlete Lionel Messi; Cristiano Ronaldo; LeBron James; Serena Williams; Usain Bolt; Michael Jordan; Tom Brady; Roger Federer; Rafael Nadal; Novak Djokovic; Lewis Hamilton; Max Verstappen; Patrick Mahomes; Kylian Mbappe; Erling Haaland; Stephen Curry; Kevin Durant; Shohei Ohtani; Simone Biles; Tiger Woods; Sidney Crosby; Connor McDavid; Aaron Judge; Giannis Antetokounmpo; Luka Doncic
+
+T league league
+N league Premier League; La Liga; Serie A; Bundesliga; Ligue 1; Eredivisie; Primeira Liga; Super Lig; J1 League; MLS; Campeonato Brasileiro; Argentina Primera; Scottish Premiership; Belgian Pro League; Champions League; Europa League; Copa Libertadores; Formula One; ATP Tour; WTA Tour; NFL; NBA; NHL; MLB; PGA Tour
+
+T sponsor company
+E company Emirates; Fly Emirates; Red Bull; Monster Energy; Nike; Adidas; Puma; Santander; Heineken; Mastercard; Visa; Coca-Cola; PepsiCo; Amazon; Microsoft; Apple; Samsung; Qatar Airways; Etihad Airways; Shell; TotalEnergies; BP; Vodafone; AT&T; IBM
+
+T referee referee
+N referee Pierluigi Collina; Howard Webb; Mark Clattenburg; Felix Brych; Bjorn Kuipers; Daniele Orsato; Anthony Taylor; Michael Oliver; Szymon Marciniak; Istvan Kovacs; Cakir Cuneyt; Nicola Rizzoli; Viktor Kassai; Benito Archundia; Horacio Elizondo; Nestor Pitana; Carlos Amarilla; Mario Diaz; Alireza Faghani; Ravshan Irmatov; Malang Diedhiou; Bakary Gassama; Janny Sikazwe; Cesar Ramos; Wilton Sampaio
+
+T racing_team racing_team
+N racing_team Ferrari Racing; Red Bull Racing; Mercedes AMG; McLaren F1; Alpine F1; Aston Martin F1; Williams Racing; Alfa Romeo Racing; Haas F1 Team; AlphaTauri F1; Porsche Motorsport; Audi Sport; BMW Motorsport; Toyota Gazoo; Ford Performance; Honda Racing; Chevrolet Racing; Hyundai Motorsport; Nissan Motorsports; Peugeot Sport; Citroen Racing; Jaguar Racing; Maserati Racing; Lotus F1; Brabham Racing
+
+T record record
+N record Most Career Goals; Fastest 100m Sprint; Most Grand Slam Titles; Longest Unbeaten Run; Most Championship Rings; Highest Batting Average; Most Pole Positions; Most Consecutive Wins; Most Hat Tricks; Most Clean Sheets; Most Points in a Season; Most Assists; Longest Goal Drought; Most MVP Awards; Most All-Star Selections; Most Touchdowns; Most Rebounds; Most Career Wins; Highest Score in a Final; Most Consecutive Home Wins; Least Conceded Goals; Fastest Knockout; Longest Career Span; Most Medals Won; Most Appearances

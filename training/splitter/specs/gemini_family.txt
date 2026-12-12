@@ -1,0 +1,179 @@
+@ r1 person pet
+N {s}'s pet
+N the animal owned by {s}
+N the beloved companion kept by {s}
+Q what pet does {s} have?
+Q which animal is owned by {s}?
+Q what is the name of the creature {s} keeps at home?
+Q which animal does {s} look after?
+
+@ r2 pet breed
+N the breed of {s}
+N {s}'s breed
+N the specific variety of {s}
+Q what breed is {s}?
+Q which variety of animal is {s}?
+Q what kind of breed is {s}?
+Q to which breed does {s} belong?
+
+@ r3 person doctor
+N {s}'s doctor
+N the physician who treats {s}
+N the medical practitioner seen by {s}
+Q who is {s}'s doctor?
+Q which physician does {s} see?
+Q what is the name of the medical practitioner treating {s}?
+Q who provides medical care to {s}?
+
+@ r4 doctor clinic
+N the clinic where {s} practices
+N the medical facility of {s}
+N the office where {s} works
+Q which clinic does {s} work at?
+Q where is the practice of {s} located?
+Q at what medical facility does {s} see patients?
+Q what is the address of the clinic {s} is based in?
+
+@ r5 person car
+N {s}'s car
+N the vehicle driven by {s}
+N the automobile owned by {s}
+Q what car does {s} drive?
+Q which vehicle belongs to {s}?
+Q what is the make and model of the automobile {s} owns?
+Q what vehicle does {s} use for commuting?
+
+@ r6 car mechanic
+N {s}'s mechanic
+N the technician who repairs {s}
+N the garage expert working on {s}
+Q who repairs {s}?
+Q which mechanic fixes {s}?
+Q who is the technician servicing {s}?
+Q what shop maintains {s}?
+
+@ r7 person friend
+N {s}'s friend
+N the companion of {s}
+N the buddy associated with {s}
+Q who is {s}'s friend?
+Q which person is close to {s}?
+Q what friend does {s} hang out with?
+Q who keeps company with {s}?
+
+@ r8 person hobby
+N {s}'s hobby
+N the pastime enjoyed by {s}
+N the favorite activity of {s}
+Q what hobby does {s} enjoy?
+Q which pastime occupies {s}'s free time?
+Q what activity does {s} pursue for fun?
+Q what is the favorite leisure pursuit of {s}?
+
+@ r9 person school
+N {s}'s school
+N the educational institution attended by {s}
+N the academy where {s} studies
+Q which school does {s} attend?
+Q where does {s} go to classes?
+Q what educational institution is {s} enrolled in?
+Q which academy does {s} study at?
+
+@ r10 school city
+N the city where {s} is located
+N the municipality hosting {s}
+N {s}'s city
+Q in which city is {s} situated?
+Q where is {s} based?
+Q what municipality is home to {s}?
+Q which city contains {s}?
+
+@ r11 person landlord
+N {s}'s landlord
+N the property owner renting to {s}
+N the lessor of {s}
+Q who is {s}'s landlord?
+Q which landlord rents property to {s}?
+Q who collects rent from {s}?
+Q who owns the apartment rented by {s}?
+
+@ r12 landlord building
+N the building managed by {s}
+N {s}'s property
+N the real estate portfolio of {s}
+Q which building is managed by {s}?
+Q what property does {s} own?
+Q where is the real estate portfolio belonging to {s}?
+Q which apartment complex is run by {s}?
+
+@ r13 building city
+N the city where {s} is situated
+N {s}'s city
+N the urban center containing {s}
+Q in which city is {s} located?
+Q where can {s} be found?
+Q what city hosts {s}?
+Q which municipality contains {s}?
+
+@ r14 person relative
+N {s}'s relative
+N the family member of {s}
+N the kin related to {s}
+Q who is {s}'s relative?
+Q which family member is related to {s}?
+Q what kin does {s} have?
+Q who is a blood relation of {s}?
+
+@ r15 person trip
+N {s}'s trip
+N the vacation taken by {s}
+N the journey completed by {s}
+Q what trip did {s} take?
+Q where did {s} travel on vacation?
+Q which journey was undertaken by {s}?
+Q what holiday did {s} go on?
+
+@ r16 trip destination
+N the destination visited during {s}
+N the location arrived at on {s}
+N {s}'s destination
+Q where did {s} end up?
+Q what location was visited during {s}?
+Q to which city did {s} travel?
+Q what was the final stop of {s}?
+
+T person person
+E person Alice Smith; Bob Jones; Charlie Brown; Diana Prince; Ethan Hunt; Fiona Gallagher; George Clark; Hannah Abbott; Ian Malcolm; Julia Roberts; Kevin Bacon; Laura Croft; Michael Scott; Nancy Drew; Oscar Wilde; Peter Parker; Quinn Fabray; Rachel Green; Steve Rogers; Tina Fey; Uma Thurman; Victor Vance; Wendy Darling; Xavier Thorpe; Yara Shahidi
+
+T pet animal
+E pet Max; Bella; Charlie; Luna; Cooper; Lucy; Rocky; Daisy; Buddy; Bailey; Oliver; Sadie; Milo; Lola; Archie; Chloe; Teddy; Stella; Tucker; Penny; Bear; Lily; Bentley; Zoe; Jax
+
+T breed breed
+E breed Golden Retriever; German Shepherd; Siamese; Poodle; Bulldog; Beagle; Persian; Boxer; Labrador; Dachshund; Ragdoll; Husky; Chihuahua; Shih Tzu; Maine Coon; Sphynx; Pomeranian; Rottweiler; Doberman; Great Dane; Abyssinian; Akita; Collie; Corgi; Boxer
+
+T doctor doctor
+E doctor Dr. Adams; Dr. Baker; Dr. Carter; Dr. Davis; Dr. Evans; Dr. Foster; Dr. Green; Dr. Harris; Dr. Irwin; Dr. Jones; Dr. Kelly; Dr. Lewis; Dr. Moore; Dr. Nelson; Dr. Owens; Dr. Patel; Dr. Quinn; Dr. Roberts; Dr. Smith; Dr. Taylor; Dr. Urban; Dr. Vance; Dr. Walsh; Dr. Young; Dr. Zane
+
+T clinic clinic
+E clinic City Health Clinic; Oak Tree Medical; Maple Leaf Surgery; Sunshine Pediatrics; Valley Family Practice; Metro Wellness Center; Riverfront Clinic; Beacon Medical Group; Harmony Health; Apex Urgent Care; Summit Physicians; Cedar Park Clinic; Pinecrest Medical; Horizon Health Center; Lakeside Practice; Greenfield Clinic; Eastside Medical; Westend Health; Northside Surgery; Central Clinic; Southbay Medical; Harbor Health; Crestview Practice; Highland Clinic; Brookside Medical
+
+T car car
+E car Toyota Camry; Honda Civic; Ford Mustang; Chevrolet Malibu; Nissan Altima; Subaru Outback; Hyundai Elantra; Kia Optima; Mazda 3; Volkswagen Jetta; BMW 3 Series; Mercedes C-Class; Audi A4; Lexus ES; Volvo S60; Tesla Model 3; Jeep Wrangler; Ram 1500; Ford F-150; Chevrolet Silverado; Hyundai Tucson; Toyota RAV4; Honda CR-V; Subaru Forester; Nissan Rogue
+
+T mechanic mechanic
+E mechanic Ace Auto Repair; Bob's Garage; City Motors; Dependable Mechanics; Expert Auto Shop; Fast Fix Garage; Gearhead Service; Honest John's; Interstate Repair; Joe's Garage; King's Auto; Loyal Mechanics; Master Techs; Nationwide Motors; Precision Auto; Quality Repair; Reliable Rides; Speedy Service; Total Car Care; United Mechanics; Valley Auto; Westside Garage; Xpert Motors; Your Mechanic; Zenith Repair
+
+T hobby activity
+E hobby Painting; Gardening; Hiking; Photography; Cooking; Chess; Cycling; Fishing; Reading; Pottery; Knitting; Woodworking; Yoga; Running; Surfing; Baking; Writing; Gaming; Camping; Birdwatching; Calligraphy; Sculpting; Sailing; Astronomy; Origami
+
+T school school
+E school Oak Creek High; Lincoln Academy; Washington High; Roosevelt School; Jefferson Institute; Kennedy High; Madison Academy; Hamilton School; Franklin Institute; Eisenhower High; Truman Academy; Reagan School; Clinton Institute; Bush High; Obama Academy; Garfield School; Adams Institute; Monroe High; Madison Academy; Jackson School; Polk Institute; Taylor High; Fillmore Academy; Pierce School; Buchanan Institute
+
+T city city
+E city New York; Los Angeles; Chicago; Houston; Phoenix; Philadelphia; San Antonio; San Diego; Dallas; San Jose; Austin; Jacksonville; Fort Worth; Columbus; Charlotte; Indianapolis; San Francisco; Seattle; Denver; Washington; Boston; El Paso; Nashville; Detroit; Oklahoma City
+
+T landlord landlord
+E landlord John Smith; Mary Johnson; Robert Williams; Patricia Brown; Michael Jones; Linda Miller; William Davis; Elizabeth Garcia; David Rodriguez; Barbara Wilson; Richard Martinez; Susan Anderson; Joseph Taylor; Jessica Thomas; Thomas Hernandez; Sarah Moore; Charles Martin; Karen Jackson; Christopher Lee; Nancy Perez; Daniel Thompson; Lisa White; Paul Harris; Betty Sanchez; Mark Clark
+
+T building building
+E building Sunset Apartments; Oakwood Towers; Maple Manor; Grandview Heights; Pine Valley Complex; Riverdale Residences; Cedar Heights; Horizon Towers; Crestview Apartments; Parkside Place; Metro Lofts; City View Flats; Harbor Towers; Bayview Residence; Greenfield Apartments; Willow Creek Complex; Summit Towers; Valley View Flats; Highland Residence; Beacon Apartments; Timberline Lofts; Meadowview Complex; Lakewood Towers; Springdale Residence; Autumn Heights
