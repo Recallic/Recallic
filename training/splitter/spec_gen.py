@@ -93,6 +93,12 @@ class Maker:
             if r < 0.5 or t not in self.names:
                 return self.own.person()
             return self.rng.choice(self.names[t])
+        key = {"movie": "film", "novel": "book", "series": "film", "song": "book", "album": "book",
+               "game": "film", "podcast": "book", "show": "film", "magazine": "book"}.get(t, t)
+        if key in ("film", "book", "band") and r < 0.35:
+            # the tricky real titles, often written "the film X": a title is never a phrase to look up
+            n = self.rng.choice(self.own.real[key])
+            return "the %s %s" % (self.noun.get(t, t), n) if self.rng.random() < 0.4 else n
         if t in self.names and r < 0.7:
             return self.rng.choice(self.names[t])
         if t in self.own.real and r < 0.9:

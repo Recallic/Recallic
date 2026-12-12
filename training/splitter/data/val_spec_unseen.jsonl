@@ -1,7 +1,71 @@
+{"q": "Where is market Campo de' Fiori located?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "First find the animal owned by the creator of Miravant. What breed is that animal?", "start": 31, "end": 54, "span": "the creator of Miravant", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "Remind me, what language implements Caldbelt?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Just checking: which team is the fiercest rival of Corinthians?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "What is the mother tongue of Layla?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Can you tell me look up Lee Nielsen. Which company signed that artist?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Who founded the faith established by Winston Churchill?", "start": 12, "end": 54, "span": "the faith established by Winston Churchill", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "I was reading about Gone Girl's creator. To which label is that artist signed?", "start": 20, "end": 39, "span": "Gone Girl's creator", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "What pet does the last private owner of The Ambassadors have?", "start": 14, "end": 55, "span": "the last private owner of The Ambassadors", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "By the way, picture the city that has the home ground of the Toronto Maple Leafs. Which newspaper is the leading daily in that city?", "start": 20, "end": 80, "span": "the city that has the home ground of the Toronto Maple Leafs", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Here's one about the city where venue venue L is located. What is the first language of the person who serves as mayor of that city?", "start": 17, "end": 56, "span": "the city where venue venue L is located", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "It's about the first language of Lars Berg. In which city is the academy that regulates that language based?", "start": 11, "end": 42, "span": "the first language of Lars Berg", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "which record label represents artist artist x", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "I have a question about the captain of the Kolkata Knight Riders. Which animal does this person look after?", "start": 24, "end": 64, "span": "the captain of the Kolkata Knight Riders", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "You know path? Who founded that religion?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "What is the parent company of the company that owns Corinthians?", "start": 30, "end": 63, "span": "the company that owns Corinthians", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Which group is signed to artist artist D's home imprint?", "start": 25, "end": 55, "span": "artist artist D's home imprint", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Which university gave an honorary doctorate to the spacecraft that carried Thomas Edison's crew member?", "start": 75, "end": 102, "span": "Thomas Edison's crew member", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "I have a question about the division that Vanguard Classic's parent competition competes in. Where is that club situated?", "start": 42, "end": 79, "span": "Vanguard Classic's parent competition", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "Remind me, what research center observes the species studied by institute Y?", "start": 41, "end": 75, "span": "the species studied by institute Y", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "What is the parent company of the company that gave a recording contract to Emberkira's top artist?", "start": 76, "end": 98, "span": "Emberkira's top artist", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "What customer does business with Nikon exactly?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "About the harbour of Caldnor. Which island is that harbour built on?", "start": 6, "end": 28, "span": "the harbour of Caldnor", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "It's about the favourite band of the head of state of South Africa. Who is the lead singer of this band?", "start": 33, "end": 66, "span": "the head of state of South Africa", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "what is the favourite sport of the most celebrated writer in emberzen", "start": 31, "end": 69, "span": "the most celebrated writer in emberzen", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "Which financial institution finances United Mineral?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "What law firm advises the trading platform listing the commodity manufactured by Qingdao Assembly?", "start": 51, "end": 97, "span": "the commodity manufactured by Qingdao Assembly", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "Regarding the beloved companion kept by the person considered the finest player of Tavolumo in history. To which breed does that animal belong?", "start": 40, "end": 102, "span": "the person considered the finest player of Tavolumo in history", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "Here's one about the person to whom the book that is the basis of La Dolce Vita is dedicated. What is that person's native language at the moment?", "start": 36, "end": 79, "span": "the book that is the basis of La Dolce Vita", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "what breed is the beloved companion kept by tessa", "start": 14, "end": 49, "span": "the beloved companion kept by tessa", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "In which city is the home ground of the Kolkata Knight Riders?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Who founded Xylohex?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Who served as the navigator of Umbrakira?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Let's look at the law firm advising Kestyarrow. Where does the new enterprise represented by that law firm manufacture its hardware?", "start": 14, "end": 46, "span": "the law firm advising Kestyarrow", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "help me out: which team is the fiercest rival of the team sopnsored by general mills", "start": 49, "end": 84, "span": "the team sopnsored by general mills", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "and here's one about the creator of the wolf prize. what is the name of the creature that person keeps at home", "start": 21, "end": 50, "span": "the creator of the wolf prize", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "Which company is the company that funds Rivopyx a subsidiary of?", "start": 17, "end": 47, "span": "the company that funds Rivopyx", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Let's look at the monument built for Arjun Mehta. Which monarch is honored by that monument?", "start": 14, "end": 48, "span": "the monument built for Arjun Mehta", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "what car does the person who established the university of oxford drive", "start": 14, "end": 65, "span": "the person who established the university of oxford", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "who is the artist behind song song t?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Where is Atletico Madrid situated?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Take Briodax's fintech borrower. Which bank backs that start-up's primary backer?", "start": 5, "end": 31, "span": "Briodax's fintech borrower", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "which telescope was deployed by the rocket used to deploy spacecraft m?", "start": 32, "end": 70, "span": "the rocket used to deploy spacecraft m", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Which new enterprise is a client of the legal counsel representing the stock exchange featuring FrostGuard?", "start": 67, "end": 106, "span": "the stock exchange featuring FrostGuard", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "Which record label represents the artist behind The Catcher in the Rye?", "start": 30, "end": 70, "span": "the artist behind The Catcher in the Rye", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "What is the twin city of the city where the company supporting Coca-Cola is based?", "start": 40, "end": 72, "span": "the company supporting Coca-Cola", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "Wait, what is the main project of the team supported by Zencald's royal target?", "start": 56, "end": 78, "span": "Zencald's royal target", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "Start with the company that employs Marie Curie. Which phone was designed by the programmer working for this firm?", "start": 11, "end": 47, "span": "the company that employs Marie Curie", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "Where was the recipe for the favourite dish of Lucas Sato first written down?", "start": 25, "end": 57, "span": "the favourite dish of Lucas Sato", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "It's about the official language of Jordan. Which faith was established by the most celebrated writer in that language?", "start": 11, "end": 42, "span": "the official language of Jordan", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "What club does Gace Costa play for?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "What is the language of the articles in the leading daily newspaper in the city where market Central Market is located?", "start": 71, "end": 118, "span": "the city where market Central Market is located", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "Who is the most celebrated writer in the language of the articles in Orinfyn?", "start": 37, "end": 76, "span": "the language of the articles in Orinfyn", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Who purchases services from the owner of Manchester City?", "start": 28, "end": 56, "span": "the owner of Manchester City", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "I have a question about the longest river in Venezuela. In which country does this river have its source?", "start": 24, "end": 54, "span": "the longest river in Venezuela", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "About the most celebrated writer in Arabic. Where did that person's favourite sport originate?", "start": 6, "end": 42, "span": "the most celebrated writer in Arabic", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "OK, the manager of Miraquill and the Quills. What uprising was directed against that person?", "start": 4, "end": 43, "span": "the manager of Miraquill and the Quills", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "let's look at the company velkest signed a recording contract with. who was transported by the chief executive of this firm?", "start": 14, "end": 66, "span": "the company velkest signed a recording contract with", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "just checking: let's look at the most popular sports team in the city where kenya airways has its main hub. who is the fiercest rival of that team", "start": 61, "end": 106, "span": "the city where kenya airways has its main hub", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "What is Alex's current club?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Start with the favourite band of Anders Petrov. Which genre is the music of that band classiified as?", "start": 11, "end": 46, "span": "the favourite band of Anders Petrov", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Start with the country of origin of basketball. What is that country's national airline?", "start": 11, "end": 46, "span": "the country of origin of basketball", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "In which country is the source of the Ganges?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Which recipe book did the culinary mastermind behind the establishment belonging to my neighbour publish?", "start": 53, "end": 96, "span": "the establishment belonging to my neighbour", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "OK, the programming language based on CoreProtocol. What CPU is inside the robot controlled by that language?", "start": 4, "end": 50, "span": "the programming language based on CoreProtocol", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Here's one about the flag carrier of Saudi Arabia. What is the capital of the country where that airline is registered?", "start": 17, "end": 49, "span": "the flag carrier of Saudi Arabia", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Which writer is the most celebrated in the original language of Hamlet?", "start": 39, "end": 70, "span": "the original language of Hamlet", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Which company owns Rolls-Royce?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Let's look at the original language of the book The Count of Monte Cristo. Which writer is the most celebrated in that language?", "start": 14, "end": 73, "span": "the original language of the book The Count of Monte Cristo", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "First find the parent company of Dunder Mifflin. Which team does the company that is the biggest competitor of that firm sponsor", "start": 11, "end": 47, "span": "the parent company of Dunder Mifflin", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Which newspaper is the leading daily in Emberxylo?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "which newspaper is the leading daily in the city that is the setting of the story of love in the time of cholera", "start": 40, "end": 112, "span": "the city that is the setting of the story of love in the time of cholera", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "What is Spain's national airline?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
@@ -34,7 +98,7 @@
 {"q": "Who establsihed the university from which Simon holds an honorary doctorate?", "start": 16, "end": 75, "span": "the university from which Simon holds an honorary doctorate", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Regarding the legal counsel representing B3 Brazil. Which factory is owned by the corporate client defended by that law firm?", "start": 10, "end": 50, "span": "the legal counsel representing B3 Brazil", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "What firm was started by the programmer working for Airbnb?", "start": 25, "end": 58, "span": "the programmer working for Airbnb", "who": 1, "depth": 2, "kind": "spec"}
-{"q": "i was reading about the manager of band band l. which painting does that person admire most?", "start": 20, "end": 46, "span": "the manager of band band l", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "It's about the manager of Bombay Bicycle Club. Which painting does that person admire most?", "start": 11, "end": 45, "span": "the manager of Bombay Bicycle Club", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "Which company owns the employer of the founder of Tunis?", "start": 35, "end": 55, "span": "the founder of Tunis", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "who is the editor-in-chief of china daily as of today", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "In which city is the home ground of the team of Dana Delacroix?", "start": 36, "end": 62, "span": "the team of Dana Delacroix", "who": 0, "depth": 2, "kind": "spec"}
@@ -43,14 +107,15 @@
 {"q": "OK so what telescope was carried by Junoember's launch vehicle?", "start": 36, "end": 62, "span": "Junoember's launch vehicle", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which sport is played by the fiercest rival of Benfica?", "start": 25, "end": 54, "span": "the fiercest rival of Benfica", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which project is undertaken by the team Leonhard Euler supports?", "start": 31, "end": 63, "span": "the team Leonhard Euler supports", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Which animal is owned by the person who composed the score of Home Alone?", "start": 25, "end": 72, "span": "the person who composed the score of Home Alone", "who": 1, "depth": 2, "kind": "spec"}
-{"q": "Consider the country of origin of the favourite sport of Steve Jobs. What is that country's national airline?", "start": 34, "end": 67, "span": "the favourite sport of Steve Jobs", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "Let's look at the person who composed the score of Who Framed Roger Rabbit. What is the name of the creature that person keeps at home?", "start": 14, "end": 74, "span": "the person who composed the score of Who Framed Roger Rabbit", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "One more thing: who is the most celebrated writer in the language in which lectures are given at Yale University right now?", "start": 53, "end": 112, "span": "the language in which lectures are given at Yale University", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "First find the beloved companion kept by the founder of ZenithSystems. To which breed does that animal belong?", "start": 41, "end": 69, "span": "the founder of ZenithSystems", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "look up the most popular sports team in the urban center containing city view flats. what task force is assigned to that team", "start": 40, "end": 83, "span": "the urban center containing city view flats", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Who was the founder of Liverpool FC's hometown?", "start": 23, "end": 46, "span": "Liverpool FC's hometown", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "So, the newspaper statue's memorial subject writes a column for. Who edits that newspaper?", "start": 18, "end": 43, "span": "statue's memorial subject", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "What is the mother tongue of Michelangelo?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Look up the mother tongue of Morgan Rahman. Who is the most celebated writer in this language?", "start": 8, "end": 42, "span": "the mother tongue of Morgan Rahman", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "I have a question about the company that first published The Bell Jar. Which enterprise was created by the programmer working for that firm", "start": 24, "end": 69, "span": "the company that first published The Bell Jar", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "What firm was started by the programmer working for the company that first published the book Gone Girl", "start": 52, "end": 103, "span": "the company that first published the book Gone Girl", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Look up the record held by Quilljuno. Where is that athlete's team situated?", "start": 8, "end": 36, "span": "the record held by Quilljuno", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "What club does Yarroworin's milestone achievement play for?", "start": 15, "end": 49, "span": "Yarroworin's milestone achievement", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "Which bank funds Velocity Pit?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
@@ -82,10 +147,10 @@
 {"q": "What historical figure created the religion founded by the most celebrated writer in Polish?", "start": 55, "end": 91, "span": "the most celebrated writer in Polish", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "In which province is Brick Span built?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Who acts as regultaory counsel for the stock exchange featuring Galaxy S24?", "start": 35, "end": 74, "span": "the stock exchange featuring Galaxy S24", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Who wrote song song T again?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "I was reading about the company operating HostDepot. What programmer works for this firm?", "start": 20, "end": 51, "span": "the company operating HostDepot", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "What province is traversed by Nexatavo?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "Which spiritual leader established mystery as of today?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "also, who created the song half of a yellow sun as of today?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "what is the parent company of the company operating the datacenter powered by helixprocessor?", "start": 52, "end": 92, "span": "the datacenter powered by helixprocessor", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "Take the flag carrier of the country where the Euphrates has its source. Which city is the main hub of that airline?", "start": 25, "end": 71, "span": "the country where the Euphrates has its source", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "What vessel was used by the telescope carried by the rocket used to deploy spacecraft Y?", "start": 49, "end": 87, "span": "the rocket used to deploy spacecraft Y", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "What is the favourite band of the person who made dish Gougères famous?", "start": 30, "end": 70, "span": "the person who made dish Gougères famous", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "What river flows past the city where Porto FC is based?", "start": 22, "end": 54, "span": "the city where Porto FC is based", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "About the resource extraction site served by the freight carrier transporting Lumina Home. Which bank funds that mine?", "start": 45, "end": 89, "span": "the freight carrier transporting Lumina Home", "who": 0, "depth": 3, "kind": "spec"}
@@ -93,7 +158,7 @@
 {"q": "What is the mother tongue of John Maynard Keynes right now?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Who is the most celebrated writer in Yarrowumbra?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "look up the project undertaken by the new york yankees. what software is this initiative built with?", "start": 8, "end": 54, "span": "the project undertaken by the new york yankees", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "So, the company that gave a recording contract to band band H. Which developer is employed by that firm?", "start": 4, "end": 61, "span": "the company that gave a recording contract to band band H", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Which developer is employed by the company that gave a recording contract to the band Bombay Bicycle Club?", "start": 31, "end": 105, "span": "the company that gave a recording contract to the band Bombay Bicycle Club", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which company signed artist artist T", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "what is the leading daily newspaper in tunis?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "What language implements WebStandard?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
@@ -101,12 +166,12 @@
 {"q": "In which province is Galafyn built?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "You know the restaruant operated by the head chef of restaurant Tartine? What type of cuisine is served at that restaurant?", "start": 36, "end": 71, "span": "the head chef of restaurant Tartine", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "What is the twin city of the municipality of the competition featuring the Zumanor League?", "start": 45, "end": 89, "span": "the competition featuring the Zumanor League", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Here's one about the manager of Genesis. Who is that person's doctor?", "start": 17, "end": 39, "span": "the manager of Genesis", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "Here's one about the manager of System of a Down. What is the name of the medical practitioner treating that person?", "start": 17, "end": 48, "span": "the manager of System of a Down", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "First find the municipality of Roger Federer's team. Which museum gets the most visitors in that city?", "start": 31, "end": 51, "span": "Roger Federer's team", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Which client does Galaarbo Studios serve?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Who is Romania's head of state?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Which company first published East of Eden?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "About the person who plays the lead role in Guardians of the Galaxy. Which city hosts the academy that regulates the language that person speaks natively?", "start": 6, "end": 67, "span": "the person who plays the lead role in Guardians of the Galaxy", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "About the person who plays the lead role in Paris, Texas. Which city hosts the academy that regulates the language that person speaks natively?", "start": 6, "end": 56, "span": "the person who plays the lead role in Paris, Texas", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "Here's one about the spacecraft that carried spacecraft Q. Which landmark was built to honor the spouse of that person?", "start": 17, "end": 57, "span": "the spacecraft that carried spacecraft Q", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "Regarding B3 Brazil's regulatory law firm. Which corporate client is defended by that law firm?", "start": 10, "end": 41, "span": "B3 Brazil's regulatory law firm", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "First find the pioneer of Galavel. What is the favourite band of that person?", "start": 11, "end": 33, "span": "the pioneer of Galavel", "who": 1, "depth": 2, "kind": "spec"}
@@ -114,7 +179,7 @@
 {"q": "which theory was developed by madagascar's head of state", "start": 30, "end": 56, "span": "madagascar's head of state", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "ok, the open standard implemented by altovel. which syntax is derived from that standard", "start": 4, "end": 44, "span": "the open standard implemented by altovel", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Start with Mexico. What is this country's national airline?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "Who wrote song song X?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Who wrote The Importance of Being Earnest?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "And which firm handles legal matters for Altolumo?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "What vessel was used by the astronaut aboard the person who serves as mayor of The Hague?", "start": 45, "end": 88, "span": "the person who serves as mayor of The Hague", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "What launch vehicle deployed spacecraft Q?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
@@ -123,8 +188,8 @@
 {"q": "which city has the home ground of my best friend's team?", "start": 34, "end": 55, "span": "my best friend's team", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Consider the person who invented Zane Johnson. What is the favourite band of this invention's creator?", "start": 9, "end": 45, "span": "the person who invented Zane Johnson", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Quick question: who acts as regulatory counsel for Euronext Paris?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "who was the frist publisher of the wind in the willows?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "Which institute studies the organism investigated by the scientific model investigated by theory Q?", "start": 53, "end": 98, "span": "the scientific model investigated by theory Q", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "who was the first publisher of the novel the catcher in the rye", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Any idea what research center observes institute Y's primary subject?", "start": 39, "end": 68, "span": "institute Y's primary subject", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which team is the most popular in the city where Marseille FC is based?", "start": 34, "end": 70, "span": "the city where Marseille FC is based", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "What is Lewis Hamilton's favourite band?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "who is the technician servicing chevrolet silverado", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
@@ -153,8 +218,8 @@
 {"q": "Help me out: here's one about the investor backing Vibe Media. Which financial institution is partnered with this investor?", "start": 30, "end": 61, "span": "the investor backing Vibe Media", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "Which person is the head of state of Côte d'Ivoire?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Sorry, who was transported by Frank Sinatra?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "Who was the first publisher of The Wind in the Willows?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "which company first published book book l", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Who was the first publisher of the book The Catcher in the Rye?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "which company first published half of a yellow sun", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "What firm was started by the developer employed by Stripe", "start": 25, "end": 57, "span": "the developer employed by Stripe", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "What is the leading daily newspaper in the city near which the Rhine reaches the sea?", "start": 39, "end": 84, "span": "the city near which the Rhine reaches the sea", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Who was transported by Layla Nguyen?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
@@ -187,7 +252,6 @@
 {"q": "What mobile device was built by Xiaomi's employee?", "start": 32, "end": 49, "span": "Xiaomi's employee", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "help me out: think about the task force of the team sponsored by cisco. what application does that initiative depend on", "start": 43, "end": 70, "span": "the team sponsored by cisco", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "What is the home city of the competition featuring Briovel's league?", "start": 51, "end": 67, "span": "Briovel's league", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Which financial institution finances United Mineral?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Which writer is the most celebrated in the official language of Ilonexa?", "start": 39, "end": 71, "span": "the official language of Ilonexa", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "which person is the head of state of the country where zumazuma was invented", "start": 37, "end": 76, "span": "the country where zumazuma was invented", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "What is the name of the creature Freddie Mercury keeps at home?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
@@ -224,7 +288,7 @@
 {"q": "Which financial institution finances Atlas Pit?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Consider the legal counsel representing Emberzuma. Which new enterprise is a client of that law firm?", "start": 9, "end": 49, "span": "the legal counsel representing Emberzuma", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Where is Fynmira's primary subject studied?", "start": 9, "end": 34, "span": "Fynmira's primary subject", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "so, the automobile owned by the person who plays the lead role in raiders of the lost ark. who is the technician servicing that car", "start": 28, "end": 89, "span": "the person who plays the lead role in raiders of the lost ark", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "who is the technician servicing the vehicle driven by the person who plays the lead role in everything everywhere all at once", "start": 54, "end": 125, "span": "the person who plays the lead role in everything everywhere all at once", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "In which city is Atletico Madrid located?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Who serves as mayor of market Central Market's home city?", "start": 23, "end": 56, "span": "market Central Market's home city", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "What is the signature dish of the city where River Plate is based as of today?", "start": 30, "end": 65, "span": "the city where River Plate is based", "who": 0, "depth": 2, "kind": "spec"}
@@ -235,7 +299,7 @@
 {"q": "which robot is controlled by dunewren's implementation?", "start": 29, "end": 54, "span": "dunewren's implementation", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "think about the company that owns the fiercest rival of the hanshin tigers. where is the headquarters of that firm?", "start": 34, "end": 74, "span": "the fiercest rival of the hanshin tigers", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Here's one about the national airline of the Federation of Kirapyx. Which city is the main hub of that airline?", "start": 17, "end": 66, "span": "the national airline of the Federation of Kirapyx", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Hey, who flew aboard the manager of Portishead?", "start": 21, "end": 46, "span": "the manager of Portishead", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "Hey, who flew aboard the manager of The Who?", "start": 21, "end": 43, "span": "the manager of The Who", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "What type of cuisine is served at Peter's restaurant?", "start": 34, "end": 52, "span": "Peter's restaurant", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "who acts as the principal lender for galakest's primary backer again", "start": 37, "end": 62, "span": "galakest's primary backer", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "What facility monitors the organism investigated by theory Q's primary focus?", "start": 52, "end": 76, "span": "theory Q's primary focus", "who": 0, "depth": 3, "kind": "spec"}
@@ -257,7 +321,7 @@
 {"q": "i keep forgetting: who purchases servcies from nakatomi trading?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Let's look at the spacecraft that carried Wrengala. Which company gave a recording contract to the band that person likes most?", "start": 14, "end": 50, "span": "the spacecraft that carried Wrengala", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "Who is the manager of Led Zeppelin?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "You know the municipality of the division that Serie A competes in? Which city is that city twinned with?", "start": 29, "end": 66, "span": "the division that Serie A competes in", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "You know the municipality of the division that Ligue 1 competes in? Which city is that city twinned with?", "start": 29, "end": 66, "span": "the division that Ligue 1 competes in", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Here's one about Tavozen's source market. Where is that market located?", "start": 17, "end": 40, "span": "Tavozen's source market", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which newspaper is the leading daily in the city that is home to the alma mater of Aunt Okonkwo?", "start": 65, "end": 95, "span": "the alma mater of Aunt Okonkwo", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "One thing I need to check: so, the person who established Ilojuno College. What breed is that person's pet?", "start": 31, "end": 73, "span": "the person who established Ilojuno College", "who": 1, "depth": 3, "kind": "spec"}
@@ -304,7 +368,7 @@
 {"q": "OK, the span linking to Sunken Reef. Where is the national park associated with the province crossed by that bridge?", "start": 4, "end": 35, "span": "the span linking to Sunken Reef", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Who founded Vikram McAllister's spiritual movement?", "start": 12, "end": 50, "span": "Vikram McAllister's spiritual movement", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Take the restaurant operated by Chef Jean-Luc Picard. What type of cuisine is served at that restaurant", "start": 5, "end": 52, "span": "the restaurant operated by Chef Jean-Luc Picard", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "OK, the longest river in the country that has the source of the River Cam. Near which city does that river reach the sea?", "start": 25, "end": 73, "span": "the country that has the source of the River Cam", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "OK, the longest river in the country that has the source of the St. Lawrence. Near which city does that river reach the sea?", "start": 25, "end": 76, "span": "the country that has the source of the St. Lawrence", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "What is the main city of the region spanned by the bridge crossing Silver Tarn?", "start": 47, "end": 78, "span": "the bridge crossing Silver Tarn", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Regarding the official language of the country where Mirabrio originated. Who is the most celebrated writer in this language?", "start": 35, "end": 72, "span": "the country where Mirabrio originated", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Who is the editor-in-chief of the newspaper that carries the weekly column of Simone de Beauvoir?", "start": 30, "end": 96, "span": "the newspaper that carries the weekly column of Simone de Beauvoir", "who": 0, "depth": 2, "kind": "spec"}
@@ -337,7 +401,7 @@
 {"q": "Tell me, what automaton runs on the coding system derived from Lumojuno", "start": 32, "end": 71, "span": "the coding system derived from Lumojuno", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "What kind of breed is the animal owned by the person who directed Black Panther?", "start": 42, "end": 79, "span": "the person who directed Black Panther", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "Help me out: who is the most celebrated writer in Xylozuma?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "OK, song song H's creator. Which band is on that artist's home imprint?", "start": 4, "end": 25, "span": "song song H's creator", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "What musical act is signed with the company that signed the artist behind The Hitchhiker's Guide to the Galaxy?", "start": 56, "end": 110, "span": "the artist behind The Hitchhiker's Guide to the Galaxy", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "Think about NetStandard's implementation. What automaton runs on that language?", "start": 12, "end": 40, "span": "NetStandard's implementation", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which syntax is derived from the protocol used by TitanDrive's online home?", "start": 50, "end": 74, "span": "TitanDrive's online home", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "First find the fiercest rival of Corinthians. Who is the captain of that team?", "start": 11, "end": 44, "span": "the fiercest rival of Corinthians", "who": 0, "depth": 2, "kind": "spec"}
@@ -346,12 +410,12 @@
 {"q": "Regarding the founder of Cinderhex. What is the first language of this person?", "start": 10, "end": 34, "span": "the founder of Cinderhex", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "what wine complements the national dish of the country where the hooghly has its source these days?", "start": 43, "end": 87, "span": "the country where the hooghly has its source", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "It's about the customer that Deutsche Bank does business with. Which deal belongs to that client?", "start": 11, "end": 61, "span": "the customer that Deutsche Bank does business with", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "What is the favourite dish of the person who composed the score of 2001: A Space Odyssey?", "start": 30, "end": 88, "span": "the person who composed the score of 2001: A Space Odyssey", "who": 1, "depth": 2, "kind": "spec"}
-{"q": "what city is the altojuno premier division's league based in", "start": 13, "end": 51, "span": "the altojuno premier division's league", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Which dish does the composer of the score of the film City of God like to eat above all else?", "start": 16, "end": 65, "span": "the composer of the score of the film City of God", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "Wait, take the country where the Tavoumbra has its source. Which city is the largest in that country?", "start": 11, "end": 57, "span": "the country where the Tavoumbra has its source", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "What is the leading daily newspaper in the city that is home to the museum that holds Nexalumo?", "start": 64, "end": 94, "span": "the museum that holds Nexalumo", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "It's about the team sponsored by Sony Music. What task force is assigned to that team?", "start": 11, "end": 43, "span": "the team sponsored by Sony Music", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "I was reading about the person to whom One Hundred Years of Solitude is dedicated. Which band does that person like most?", "start": 20, "end": 81, "span": "the person to whom One Hundred Years of Solitude is dedicated", "who": 1, "depth": 2, "kind": "spec"}
-{"q": "Who is the manager of the Sex Pistols?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Who is the manager of the band Mumford & Sons?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "What launch vehicle deployed the telescope carried by telescope Q?", "start": 29, "end": 65, "span": "the telescope carried by telescope Q", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "I have a question about the investor backing Nexus Dynamics. Who is a major client of that investor's principal lender?", "start": 24, "end": 59, "span": "the investor backing Nexus Dynamics", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "So, the company that produced Xylo and Dax. Which team is the fiercest rival of the team sponsored by this firm?", "start": 4, "end": 42, "span": "the company that produced Xylo and Dax", "who": 0, "depth": 3, "kind": "spec"}
@@ -364,10 +428,10 @@
 {"q": "Which monument is dedicated to the person who leads Delta Air Lines these days?", "start": 31, "end": 67, "span": "the person who leads Delta Air Lines", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "Remind me, it's about venue venue T's home city. What is the leading daily newspaper in this city?", "start": 22, "end": 47, "span": "venue venue T's home city", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Think about the river that flows past the city where Cathay Pacific has its main hub. In which country does that river have its source?", "start": 38, "end": 84, "span": "the city where Cathay Pacific has its main hub", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Which person performed song song P?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "sorry, look up baidu's key client. what agreement is held by that client", "start": 15, "end": 33, "span": "baidu's key client", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Who is the artist behind The Catcher in the Rye?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "What is the flagship brand of the new enterprise represented by the law firm advising Toronto Stock Exchange?", "start": 64, "end": 108, "span": "the law firm advising Toronto Stock Exchange", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Which explorer commanded brigantine?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "think about the company that first published the wind in the willows. which client is partnered with that firm", "start": 12, "end": 68, "span": "the company that first published the wind in the willows", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "think about the company that first published the man who mistook his wife for a hat. which client is partnered with that firm", "start": 12, "end": 83, "span": "the company that first published the man who mistook his wife for a hat", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "You know the organism investigated by institute E? Where is that species's research institution studied?", "start": 9, "end": 49, "span": "the organism investigated by institute E", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Which company gave a recording contract to the band Rabindranath Tagore likes most?", "start": 43, "end": 82, "span": "the band Rabindranath Tagore likes most", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Who provides goods to the parent company of the firm started by QuinnMoore?", "start": 44, "end": 74, "span": "the firm started by QuinnMoore", "who": 0, "depth": 3, "kind": "spec"}
@@ -465,7 +529,7 @@
 {"q": "What is the leading daily newspaper in Bucharest?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "what is the flag carrier of the country where the harmonica was invented", "start": 28, "end": 72, "span": "the country where the harmonica was invented", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "First find the province containing Norzuma. Which harbour serves the capital of that province?", "start": 11, "end": 42, "span": "the province containing Norzuma", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Which project is undertaken by the team the person who received the dedication of East of Eden supports?", "start": 40, "end": 94, "span": "the person who received the dedication of East of Eden", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "sorry, first find the person to whom the importance of being earnest is dedicated. what task force is assigned to the team that person supports", "start": 18, "end": 81, "span": "the person to whom the importance of being earnest is dedicated", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "First find the project undertaken by the team supported by Sofia Coppola. Who provides services for this initiative?", "start": 37, "end": 72, "span": "the team supported by Sofia Coppola", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Who provides services for the task force of the group managed by Helen Mirren", "start": 44, "end": 77, "span": "the group managed by Helen Mirren", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "About artist artist H's home imprint. Who is that label's top artist?", "start": 6, "end": 36, "span": "artist artist H's home imprint", "who": 0, "depth": 2, "kind": "spec"}
@@ -473,12 +537,12 @@
 {"q": "which person performed song song t", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Which bank funds the mine providing inputs to Galaember currently?", "start": 17, "end": 55, "span": "the mine providing inputs to Galaember", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "And which newspaper is the leading daily in Jacksonville?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "just checking: i have a question about the monument built for the manager of portishead. which monarch is honored by that monument?", "start": 62, "end": 87, "span": "the manager of portishead", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "just checking: i have a question about the monument built for the manager of the who. which monarch is honored by that monument?", "start": 62, "end": 84, "span": "the manager of the who", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "take kia optima. what shop maintains that car", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "What is the main project of the fiercest rival of Shakhtar Donetsk?", "start": 28, "end": 66, "span": "the fiercest rival of Shakhtar Donetsk", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Who was the first publisher of the book that Jurassic Park is based on?", "start": 31, "end": 70, "span": "the book that Jurassic Park is based on", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "What is the busiest airline at the airport of the city that hosts the academy that regulates the first language of Vikram Delacroix?", "start": 93, "end": 131, "span": "the first language of Vikram Delacroix", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Who was the first publisher of The Bell Jar?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "who was the first publisher of the catcher in the rye?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Which team is the fiercest rival of Tottenham Hotspur?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Whch phone was designed by the programmer working for Gramercy Steel?", "start": 27, "end": 68, "span": "the programmer working for Gramercy Steel", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "look up mariner atoll's surrounding water body. what province is traversed by the viaduct built over this lake", "start": 8, "end": 46, "span": "mariner atoll's surrounding water body", "who": 0, "depth": 3, "kind": "spec"}
@@ -521,17 +585,17 @@
 {"q": "Which financial institution finances the raw material source utilized by the manufacturing plant producing gooods for Nexus Brew?", "start": 73, "end": 128, "span": "the manufacturing plant producing gooods for Nexus Brew", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Take the bridge crossing Dragon Atoll's surrounding water body. What province does that bridge span?", "start": 25, "end": 62, "span": "Dragon Atoll's surrounding water body", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "You know the last private owner of The Son of Man? What structure pays tribute to that person?", "start": 9, "end": 49, "span": "the last private owner of The Son of Man", "who": 1, "depth": 2, "kind": "spec"}
-{"q": "Who is the artist behind song song L?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Who is the artist behind A Tale of Two Cities?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Which writer is the most celebrated in Greek?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "I keep forgetting: who provides services for the project undertaken by the Kolkata Knight Riders", "start": 45, "end": 96, "span": "the project undertaken by the Kolkata Knight Riders", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which variety of animal is Ms. Smith's pet?", "start": 27, "end": 42, "span": "Ms. Smith's pet", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Help me out: which instrument does the editor-in-chief of Cinderumbra play?", "start": 35, "end": 69, "span": "the editor-in-chief of Cinderumbra", "who": 1, "depth": 2, "kind": "spec"}
-{"q": "Who is the manager of band band H?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Who is the manager of The Who?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "One thing I need to check: consider the city that hosts the world governing body of Quillbelt. What is the leading daily newspaper in this city?", "start": 36, "end": 93, "span": "the city that hosts the world governing body of Quillbelt", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "What is the national sport of the country that has the source of the Dnieper?", "start": 30, "end": 76, "span": "the country that has the source of the Dnieper", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which dish does Thabo Tanaka like to eat above all else?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "which developer is employed by titansystems", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "So, the most celebrated writer in the original language of Brave New World. Where does that person go to classes?", "start": 34, "end": 74, "span": "the original language of Brave New World", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "Where does the most celebrated writer in the language in which the book A Tale of Two Cities was originally written go to classes?", "start": 41, "end": 115, "span": "the language in which the book A Tale of Two Cities was originally written", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "What is the country of registration of the national airline of Georgia?", "start": 39, "end": 70, "span": "the national airline of Georgia", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Who is the fiercest rival of the New York Yankees at the moment?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Remind me, what telescope was carried by Hexbrio's launch vehcile", "start": 41, "end": 65, "span": "Hexbrio's launch vehcile", "who": 0, "depth": 2, "kind": "spec"}
@@ -570,23 +634,24 @@
 {"q": "Who manages the musical group signed to Zenquill?", "start": 12, "end": 48, "span": "the musical group signed to Zenquill", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "start with tavonexa's research institution. which institute studies that institute", "start": 11, "end": 42, "span": "tavonexa's research institution", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Also, regarding the market where the foodstuff used in dish Ratatouille is sold. Where is that market located?", "start": 33, "end": 71, "span": "the foodstuff used in dish Ratatouille", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Who is the most celebrated writer in the language in which The Shining was originally written?", "start": 37, "end": 93, "span": "the language in which The Shining was originally written", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Let's look at the original language of the book One Hundred Years of Solitude. Which writer is the most celebrated in that language?", "start": 14, "end": 77, "span": "the original language of the book One Hundred Years of Solitude", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "who was transported by dante alighieri currently", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Which syntax is derived from Arbodune?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Take the capital of Tin Province. Which harbour serves that capital?", "start": 5, "end": 32, "span": "the capital of Tin Province", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "About Arboquill's specification. Which syntax is deried from that standard?", "start": 6, "end": 31, "span": "Arboquill's specification", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which military engagement is memorialized by Freddie Mercury's tribute structure?", "start": 45, "end": 80, "span": "Freddie Mercury's tribute structure", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which venue is Chef Thomas Keller associated with?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "Which mechanic fixes the vehicle driven by the lead actor of Spirited Away?", "start": 43, "end": 74, "span": "the lead actor of Spirited Away", "who": 1, "depth": 3, "kind": "spec"}
-{"q": "which team is the fiercest rival of the unit where noah nkosi is a member", "start": 36, "end": 73, "span": "the unit where noah nkosi is a member", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "which financial institution finances the resource extraction site served by the sihpping line contracted by gateway pit?", "start": 76, "end": 119, "span": "the sihpping line contracted by gateway pit", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Who edits Le Monde?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "Who is a major client of the financial institution financing United Mineral?", "start": 25, "end": 75, "span": "the financial institution financing United Mineral", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "what is the parent company of the company le monde belongs to", "start": 30, "end": 61, "span": "the company le monde belongs to", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Which band does the ruler depoesd during Zumaember like most?", "start": 16, "end": 50, "span": "the ruler depoesd during Zumaember", "who": 1, "depth": 2, "kind": "spec"}
-{"q": "It's about the creator of path. What is the oldest university in the city where that person was born?", "start": 11, "end": 30, "span": "the creator of path", "who": 1, "depth": 3, "kind": "spec"}
-{"q": "Which island is Briotavo's main port built on?", "start": 16, "end": 36, "span": "Briotavo's main port", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "What is the favourite film of the head of state of the country of origin of Kirapyx?", "start": 51, "end": 83, "span": "the country of origin of Kirapyx", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "Regarding the lead actor of the film The Silence of the Lambs. Who is the technician servicing the vehicle driven by that person?", "start": 10, "end": 61, "span": "the lead actor of the film The Silence of the Lambs", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "Who leads the flag carrier of Chile?", "start": 10, "end": 35, "span": "the flag carrier of Chile", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "what is the leading daily newspaper in the city where market campo de' fiori is located?", "start": 39, "end": 87, "span": "the city where market campo de' fiori is located", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Which institute sttudies Caldcinder?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Which dish is the national dish of the country where the longest river in Iceland has its source?", "start": 53, "end": 81, "span": "the longest river in Iceland", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "What province does Iron Bridge span?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "To which breed does the animal owned by invention E's creator belong?", "start": 40, "end": 61, "span": "invention E's creator", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "Start with the faith established by Lucia Nielsen. Which spiritual leader established that religion?", "start": 11, "end": 49, "span": "the faith established by Lucia Nielsen", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "What is the flag carrier of the country of origin of handball?", "start": 28, "end": 61, "span": "the country of origin of handball", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Which program is compatible with the phone designed by Stripe's employee?", "start": 55, "end": 72, "span": "Stripe's employee", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "Which client is partnered with Danone?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "think about the language of instruction at the university that gave an honorary doctorate to king. who is the most celebrated writer in that language?", "start": 43, "end": 97, "span": "the university that gave an honorary doctorate to king", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Who is the biggest competitor of the parent company of developer developer T's enterprise right now?", "start": 55, "end": 89, "span": "developer developer T's enterprise", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "who purchases services from roche?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
@@ -603,11 +668,11 @@
 {"q": "It's about the language of instruction at King's College London. What is the favorite leisure pursuit of the most celebrated writer in that language?", "start": 11, "end": 63, "span": "the language of instruction at King's College London", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "I was reading about the vessel commanded by Katya Petrov. Who served as the navigator of that ship at the moment?", "start": 20, "end": 56, "span": "the vessel commanded by Katya Petrov", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "ok so start with the most celebrated writer in the language in which lectures are given at the university of nairobi. which university gave an honorary doctorate to this person", "start": 47, "end": 116, "span": "the language in which lectures are given at the university of nairobi", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Think about the company that signed the person who wrote song song T. What musical act is signed with that label?", "start": 36, "end": 68, "span": "the person who wrote song song T", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "First find A Tale of Two Cities's creator. Which group is signed to the company that signed that artist?", "start": 11, "end": 41, "span": "A Tale of Two Cities's creator", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "Look up the city that was the starting point of The Caldkiras. By whom was the oldest university in that city established?", "start": 8, "end": 61, "span": "the city that was the starting point of The Caldkiras", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Any idea which newspaper is the leading daily in Tokyo?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "In which city is Quillumbra found?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "What city is the Indian Premier League's league based in?", "start": 13, "end": 47, "span": "the Indian Premier League's league", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "What city is the Ranji Trophy's league based in?", "start": 13, "end": 38, "span": "the Ranji Trophy's league", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "What is the signed agreement of the customer that Danone does business with currently?", "start": 32, "end": 75, "span": "the customer that Danone does business with", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which museum gets the most visitors in the municipality of the division that the Daxxylo League competes in?", "start": 59, "end": 107, "span": "the division that the Daxxylo League competes in", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Who served as the navigator of the vessel commanded by Olivia Petrov?", "start": 31, "end": 68, "span": "the vessel commanded by Olivia Petrov", "who": 0, "depth": 2, "kind": "spec"}
@@ -622,7 +687,7 @@
 {"q": "What landmass protects the maritime terminal serving Crown City?", "start": 23, "end": 63, "span": "the maritime terminal serving Crown City", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "First find the city that hosts the academy that regulates Welsh. What is the leading daily newspaper in that city?", "start": 11, "end": 63, "span": "the city that hosts the academy that regulates Welsh", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "What is the most popular sports team in the city where the flag carrier of Côte d'Ivoire has its main hub right now?", "start": 55, "end": 88, "span": "the flag carrier of Côte d'Ivoire", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Picture the language in which Love in the Time of Cholera was originally written. Which writer is the most celebrated in that language?", "start": 8, "end": 80, "span": "the language in which Love in the Time of Cholera was originally written", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Picture the language in which The Importance of Being Earnest was originally written. Which writer is the most celebrated in that language?", "start": 8, "end": 84, "span": "the language in which The Importance of Being Earnest was originally written", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which film does the prophet who founded path like best?", "start": 16, "end": 44, "span": "the prophet who founded path", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "What is Tessa Abernathy's favourite dish?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Wait, what kind of breed is Dev Haddad's pet?", "start": 28, "end": 44, "span": "Dev Haddad's pet", "who": 0, "depth": 2, "kind": "spec"}
@@ -640,7 +705,7 @@
 {"q": "Start with the most celebrated writer in the language in which lectures are given at Sorbonne University. Which university did that person graduate from?", "start": 41, "end": 104, "span": "the language in which lectures are given at Sorbonne University", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Who is the fiercest rival of Benfica?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Who is the client advised by the law firm advising Orinkest 11's marketplace ticker", "start": 51, "end": 83, "span": "Orinkest 11's marketplace ticker", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "What memorial honors the author of Sophie's Choice?", "start": 21, "end": 50, "span": "the author of Sophie's Choice", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "What memorial honors the author of The Count of Monte Cristo?", "start": 21, "end": 60, "span": "the author of The Count of Monte Cristo", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "Wait, what customer does business with the employer of Alex James?", "start": 39, "end": 65, "span": "the employer of Alex James", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "I keep forgetting: look up the parent company of TitanSystems. Which coder is hired by that firm?", "start": 27, "end": 61, "span": "the parent company of TitanSystems", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "by whom was the university of toronto established?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
@@ -659,7 +724,7 @@
 {"q": "What is the country of citizenship of the person who established the University of Nairobi?", "start": 38, "end": 90, "span": "the person who established the University of Nairobi", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "Who is the editor-in-chief of the leading daily newspaper in Detroit?", "start": 30, "end": 68, "span": "the leading daily newspaper in Detroit", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Look up Carl Jung's tribute structure. What historic conflict does that monument honor?", "start": 8, "end": 37, "span": "Carl Jung's tribute structure", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "which company is the company that gave a recording contract to band band h a subsidiary of?", "start": 17, "end": 74, "span": "the company that gave a recording contract to band band h", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Let's look at the company that gave a recording contract to Bombay Bicycle Club. Which company owns this firm?", "start": 14, "end": 79, "span": "the company that gave a recording contract to Bombay Bicycle Club", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which newspaper is the leading daily in city Nantes?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "I keep forgetting: which city hosts the academy that regulates the language the person who serves as mayor of Stratford-upon-Avon speaks natively?", "start": 76, "end": 129, "span": "the person who serves as mayor of Stratford-upon-Avon", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "Who serves as mayor of the municipality of the club that Tiger Woods plays for?", "start": 43, "end": 78, "span": "the club that Tiger Woods plays for", "who": 0, "depth": 3, "kind": "spec"}
@@ -667,7 +732,8 @@
 {"q": "Wait, which syntax is derived from CoreProtocol?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Consider the person who founded Ho Chi Minh City. Who is the fiercest rival of the team supported by that person?", "start": 9, "end": 48, "span": "the person who founded Ho Chi Minh City", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "Which country is the national airline of Spain registered in?", "start": 17, "end": 46, "span": "the national airline of Spain", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "it's about the manager of the red hot chili peppers. which animal does that person look after?", "start": 11, "end": 51, "span": "the manager of the red hot chili peppers", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "You know the manager of System of a Down? Which animal is owned by that person?", "start": 9, "end": 40, "span": "the manager of System of a Down", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "What coding system is derived from WebStandard?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Let's look at the team that is most popular in Vantalto. In which city is the home ground of that team?", "start": 14, "end": 55, "span": "the team that is most popular in Vantalto", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Hey, where did the founder of Marseille FC's hometown study?", "start": 30, "end": 53, "span": "Marseille FC's hometown", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "What is the favourite dish of the spacecraft that carried telescope I's primary payload?", "start": 58, "end": 87, "span": "telescope I's primary payload", "who": 0, "depth": 3, "kind": "spec"}
@@ -684,13 +750,15 @@
 {"q": "What task force is assigned to the team whose main sponsor is Vodafone?", "start": 31, "end": 70, "span": "the team whose main sponsor is Vodafone", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "In which country is the source of the Ebro?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "OK, the programming language based on Arbojuno. What processor powers this language's automaton?", "start": 4, "end": 46, "span": "the programming language based on Arbojuno", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Think about the team supported by the lead actor of The Wizard of Oz. Which city has the home ground of that team?", "start": 34, "end": 68, "span": "the lead actor of The Wizard of Oz", "who": 1, "depth": 3, "kind": "spec"}
-{"q": "Here's one about the country whose citizenship the author of Angela's Ashes holds. Which person is the head of state of that country?", "start": 47, "end": 75, "span": "the author of Angela's Ashes", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "Think about the team supported by the lead actor of Who Framed Roger Rabbit. Which city has the home ground of that team?", "start": 34, "end": 75, "span": "the lead actor of Who Framed Roger Rabbit", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "Here's one about the country whose citizenship the author of The Hitchhiker's Guide to the Galaxy holds. Which person is the head of state of that country?", "start": 47, "end": 97, "span": "the author of The Hitchhiker's Guide to the Galaxy", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "Which document governs Kiragala?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "What historical figure created the faith established by Alfred Hitchcock?", "start": 31, "end": 72, "span": "the faith established by Alfred Hitchcock", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which initiative is managed by the team that is most popular in the twin city of Indianapolis?", "start": 64, "end": 93, "span": "the twin city of Indianapolis", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Who was transported by Freddie Mercury?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Look up the mine providing inputs to the factory producing for Frostline. Which bank funds that mine?", "start": 37, "end": 72, "span": "the factory producing for Frostline", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "Who is the manager of Bombay Bicycle Club?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Who edits Le Monde?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "which company is levi's a subsidiary of?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "By whom was the Rivoilo Institute of Technology established?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "What is the main project of Manchester City?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
@@ -728,7 +796,7 @@
 {"q": "Who was the passenger on Marco Okonkwo?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "About the telescope carried by the spacecraft that carried spacecraft I. What vessel was used by that spacecraft?", "start": 31, "end": 71, "span": "the spacecraft that carried spacecraft I", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "What is the signed agreement of the client served by Baidu?", "start": 32, "end": 58, "span": "the client served by Baidu", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Here's one about the manager of band band T. Which team has the support of that person as of today?", "start": 17, "end": 43, "span": "the manager of band band T", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "Here's one about the manager of the band Portishead. Which team has the support of that person as of today?", "start": 17, "end": 51, "span": "the manager of the band Portishead", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "Here's one about the project undertaken by the Los Angeles Lakers. Which application was developed by vendor the supplier supporting that initiative these days?", "start": 17, "end": 65, "span": "the project undertaken by the Los Angeles Lakers", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Where does Grace cook professionally?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Which legal counsel represents the stock exchange featuring Cindervel 15?", "start": 31, "end": 72, "span": "the stock exchange featuring Cindervel 15", "who": 0, "depth": 2, "kind": "spec"}
@@ -750,13 +818,13 @@
 {"q": "By the way, where is the academy that regulates the first language of Prof. McAllister based?", "start": 48, "end": 86, "span": "the first language of Prof. McAllister", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Picture the river that flows past Hamburg. Who is the head of state of the country that has the source of that river?", "start": 8, "end": 41, "span": "the river that flows past Hamburg", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "think about the most celebrated writer in the language in which the articles in the hindu are written. what dynasty's creation is attributed to this person?", "start": 42, "end": 101, "span": "the language in which the articles in the hindu are written", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Start with the theory formulated by the manager of band band L. What scientist developed that theory?", "start": 36, "end": 62, "span": "the manager of band band L", "who": 1, "depth": 3, "kind": "spec"}
-{"q": "which writer is the most celebrated in the first language of the person who composed the score of gone with the wind", "start": 61, "end": 116, "span": "the person who composed the score of gone with the wind", "who": 1, "depth": 3, "kind": "spec"}
-{"q": "Who flew aboard the person who leads Altohex?", "start": 16, "end": 44, "span": "the person who leads Altohex", "who": 1, "depth": 2, "kind": "spec"}
-{"q": "What explorer is most famous for sailing the vessel commanded by Pavel?", "start": 41, "end": 70, "span": "the vessel commanded by Pavel", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Help me out: what is the favourite dish of the mayor of the city that hosted the premiere of Chicago?", "start": 56, "end": 100, "span": "the city that hosted the premiere of Chicago", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "which track opens the record released by the person who wrtoe song song p?", "start": 41, "end": 73, "span": "the person who wrtoe song song p", "who": 1, "depth": 3, "kind": "spec"}
-{"q": "Which province is crossed by Nickel Viaduct?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "You know the manager of Bombay Bicycle Club? Who is the author of the theory formulated by this person?", "start": 9, "end": 43, "span": "the manager of Bombay Bicycle Club", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "Who mentored the person who established King's College London as of today?", "start": 13, "end": 61, "span": "the person who established King's College London", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "Which city hosts market Campo de' Fiori?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Which phone was designed by the programmer working for Tata Motors exactly?", "start": 28, "end": 66, "span": "the programmer working for Tata Motors", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "What is the favourite sport of the most celebrated writer in Tamil exactly", "start": 31, "end": 66, "span": "the most celebrated writer in Tamil", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "Which developer is employed by Nikon?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Consider the region spanned by Fynrivo. Which city is the capital of that province?", "start": 9, "end": 38, "span": "the region spanned by Fynrivo", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "In which country is the source of the river on whose banks Kestfyn lies?", "start": 34, "end": 71, "span": "the river on whose banks Kestfyn lies", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Take the person who established the Sorbonne. Which instrument does that person play?", "start": 5, "end": 44, "span": "the person who established the Sorbonne", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "What is the parent company of the firm started by Aiko Castellanos?", "start": 30, "end": 66, "span": "the firm started by Aiko Castellanos", "who": 0, "depth": 2, "kind": "spec"}
@@ -785,7 +853,7 @@
 {"q": "Help me out: who acts as regulatory counsel for the stock exchange featuring the commodity manufactured by Monterrey Fabrication?", "start": 77, "end": 128, "span": "the commodity manufactured by Monterrey Fabrication", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Let's look at Hexilo's royal target. What is the favourite band of that person?", "start": 14, "end": 35, "span": "Hexilo's royal target", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "Quick question: which robot uses the coding system derived from Kestwren?", "start": 33, "end": 72, "span": "the coding system derived from Kestwren", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "What is the leading daily newspaper in the city where Lord's Cricket Ground is situated?", "start": 39, "end": 87, "span": "the city where Lord's Cricket Ground is situated", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "What is the leading daily newspaper in the city where the Bank of England building is situated?", "start": 39, "end": 94, "span": "the city where the Bank of England building is situated", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Also, here's one about Dunevant's regulatory law firm. Who is the client advised by that law firm these days?", "start": 23, "end": 53, "span": "Dunevant's regulatory law firm", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "What is the leading daily newspaper in Taipei?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "where is market central market located", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
@@ -817,7 +885,7 @@
 {"q": "Who collects rent from the creator of Arbolumo currently?", "start": 23, "end": 46, "span": "the creator of Arbolumo", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "Who served as the navigator of Hexzuma", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Which venue is Pavel Nkosi associated with?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "What agreement was signed with the supplier that the first publisher of book book L partners with?", "start": 49, "end": 83, "span": "the first publisher of book book L", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "OK, the first publisher of Half of a Yellow Sun. What agreement was signed with the supplier that that firm partners with?", "start": 4, "end": 47, "span": "the first publisher of Half of a Yellow Sun", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "What type of cuisine is served at the establishment belonging to Wrenvel's executive chef exactly?", "start": 65, "end": 89, "span": "Wrenvel's executive chef", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "Remind me, consider the person who established ETH Zürich. Where did that person travel on vacation?", "start": 20, "end": 57, "span": "the person who established ETH Zürich", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "Who is the Kingdom of Daxgalaia's head of state?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
@@ -860,7 +928,7 @@
 {"q": "Tell me, what is the home city of Porto FC?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Here's one about the team supported by Vikram Haddad. Who is the fiercest rival of that team?", "start": 17, "end": 52, "span": "the team supported by Vikram Haddad", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Tell me, who purchases services from the company Lars Rossi works for?", "start": 37, "end": 69, "span": "the company Lars Rossi works for", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "First find the country that has the source of the River Cam. What is the highest mountain in that country?", "start": 11, "end": 59, "span": "the country that has the source of the River Cam", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "First find the country that has the source of the St. Lawrence. What is the highest mountain in that country?", "start": 11, "end": 62, "span": "the country that has the source of the St. Lawrence", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "which university gave an honorary doctorate to the most celebrated writer in the original language of the vantzuma?", "start": 77, "end": 114, "span": "the original language of the vantzuma", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "What is the busiest airline at the airport of the municipality hosting ingredient lemongrass's source market?", "start": 71, "end": 108, "span": "ingredient lemongrass's source market", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Who is considered the prophet of the faith established by invention E's creator?", "start": 58, "end": 79, "span": "invention E's creator", "who": 1, "depth": 3, "kind": "spec"}
@@ -881,8 +949,7 @@
 {"q": "Consider the sport played by Manchester City. Which animal is owned by the person regarded as the greatest champion in the history of that sport?", "start": 9, "end": 44, "span": "the sport played by Manchester City", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "One thing I need to check: what royal house did the manager of Fyndune establish?", "start": 48, "end": 70, "span": "the manager of Fyndune", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "Who was the founder of the capital of the country that has the source of the Ganges?", "start": 38, "end": 83, "span": "the country that has the source of the Ganges", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Who is the manager of Blackpink?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "Who edits Nordune these days?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Who manages the band Mumford & Sons?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "what is the parent company of the company that employs the chief executive of vortexindustries as of today?", "start": 55, "end": 94, "span": "the chief executive of vortexindustries", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "Who employs the most people in market Portobello Road Market's home city?", "start": 31, "end": 72, "span": "market Portobello Road Market's home city", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "who served as the navigator of ketch?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
@@ -893,7 +960,7 @@
 {"q": "i was reading about the most popular sports team in tokyo. who was transported by the head coach of this team?", "start": 20, "end": 57, "span": "the most popular sports team in tokyo", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Consider the bazaar supplying ingredient duck fat. In which city is that market found?", "start": 9, "end": 49, "span": "the bazaar supplying ingredient duck fat", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which religion was founded by the person who established the University of Auckland?", "start": 30, "end": 83, "span": "the person who established the University of Auckland", "who": 1, "depth": 2, "kind": "spec"}
-{"q": "Who is the technician servicing the automobile owned by the person who wrtoe Sophie's Choice?", "start": 56, "end": 92, "span": "the person who wrtoe Sophie's Choice", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "Who is the technician servicing the automobile owned by the person who wrtoe A Tale of Two Cities?", "start": 56, "end": 97, "span": "the person who wrtoe A Tale of Two Cities", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "What structure pays tribute to Dante Alighieri?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Which band does imperium's supreme sovereign like most?", "start": 16, "end": 44, "span": "imperium's supreme sovereign", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "Who manages the band on the record label representing Dev Berg?", "start": 24, "end": 62, "span": "the record label representing Dev Berg", "who": 0, "depth": 3, "kind": "spec"}
@@ -921,7 +988,7 @@
 {"q": "which dish does frida kahlo like to eat above all else", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Start with the employer of person S. Which coder is hired by that firm?", "start": 11, "end": 35, "span": "the employer of person S", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "In which country is the source of the river Fort Rivobrio lies on?", "start": 34, "end": 65, "span": "the river Fort Rivobrio lies on", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Where is the first publisher of Angela's Ashes headquartered?", "start": 9, "end": 46, "span": "the first publisher of Angela's Ashes", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Where is the first publisher of Gone Girl headquartered?", "start": 9, "end": 41, "span": "the first publisher of Gone Girl", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "I have a question about the investor backing Echo Audio. Which emerging enterprise receives loans from the bank backing that investor at the moment?", "start": 24, "end": 55, "span": "the investor backing Echo Audio", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "You know the bank backing United Mineral? Where are the products of that bank's major client made?", "start": 9, "end": 40, "span": "the bank backing United Mineral", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "who is the editor-in-chief of the leading daily newspaper in the hague?", "start": 30, "end": 70, "span": "the leading daily newspaper in the hague", "who": 0, "depth": 2, "kind": "spec"}
@@ -933,7 +1000,7 @@
 {"q": "Picture the venture capital firm funding Zenith Energy. Who acts as the principal lender for this investor?", "start": 8, "end": 54, "span": "the venture capital firm funding Zenith Energy", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "What structure pays tribute to Isla?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "About the official language of the Netherlands. Who is the most celebrated writer in this language?", "start": 6, "end": 46, "span": "the official language of the Netherlands", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Here's one about the person who wrote song song T. Which company signed that artist?", "start": 17, "end": 49, "span": "the person who wrote song song T", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "Consider the person who wrote The Catcher in the Rye. Which company signed that artist?", "start": 9, "end": 52, "span": "the person who wrote The Catcher in the Rye", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "What launch vehicle deployed telescope M's primary payload?", "start": 29, "end": 58, "span": "telescope M's primary payload", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which newspaper is the leading daily in the city where The Straits Times is published?", "start": 40, "end": 85, "span": "the city where The Straits Times is published", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "I was reading about the editor-in-chief of Dunehex. At what medical facility does the physician who treats that person see patients", "start": 20, "end": 50, "span": "the editor-in-chief of Dunehex", "who": 1, "depth": 3, "kind": "spec"}
@@ -969,7 +1036,7 @@
 {"q": "In which country is the source of the longest river in the Republic of Norvantstan?", "start": 34, "end": 82, "span": "the longest river in the Republic of Norvantstan", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which vendor supplies the company that is the biggest competitor of the parent company of Samsung exactly?", "start": 68, "end": 97, "span": "the parent company of Samsung", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "which vendor is contracted by the project undertaken by the kolkata knight riders", "start": 30, "end": 81, "span": "the project undertaken by the kolkata knight riders", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Who was the first publisher of One Hundred Years of Solitude?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Who was the first publisher of Gone Girl?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Consider the river that flows past Hamburg. In which country is the source of this river?", "start": 9, "end": 42, "span": "the river that flows past Hamburg", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which phone was designed by the developer employed by Dunder Mifflin?", "start": 28, "end": 68, "span": "the developer employed by Dunder Mifflin", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "Which monument is dedicated to the person who leads the busiest airline at the airport of Caldumbra?", "start": 52, "end": 99, "span": "the busiest airline at the airport of Caldumbra", "who": 0, "depth": 3, "kind": "spec"}
@@ -1008,8 +1075,8 @@
 {"q": "Which team is the fiercest rival of the team sponsored by HarperCollins?", "start": 36, "end": 71, "span": "the team sponsored by HarperCollins", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Who flew aboard the supreme ruler of imperium?", "start": 16, "end": 45, "span": "the supreme ruler of imperium", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "What is the home city of the sponsor backing Velpyx?", "start": 25, "end": 51, "span": "the sponsor backing Velpyx", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "About the municipality of the division that Serie A competes in. On the banks of which river does that city lie?", "start": 26, "end": 63, "span": "the division that Serie A competes in", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Which newspaper is the leading daily in the largest city in the country that served as the filming location of 2001: A Space Odyssey?", "start": 60, "end": 132, "span": "the country that served as the filming location of 2001: A Space Odyssey", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "About the municipality of the division that Ligue 1 competes in. On the banks of which river does that city lie?", "start": 26, "end": 63, "span": "the division that Ligue 1 competes in", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "Which newspaper is the leading daily in the largest city in the country that served as the filming location of City of God?", "start": 60, "end": 122, "span": "the country that served as the filming location of City of God", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "What is the favourite dish of the person who established the University of Oxford?", "start": 30, "end": 81, "span": "the person who established the University of Oxford", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "who works at the company that produced a beltgala in winter", "start": 13, "end": 59, "span": "the company that produced a beltgala in winter", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which city hosts the bazaar supplying ingredient miso?", "start": 17, "end": 53, "span": "the bazaar supplying ingredient miso", "who": 0, "depth": 2, "kind": "spec"}
@@ -1031,7 +1098,7 @@
 {"q": "Can you tell me what is the leading daily newspaper in the city that saw the first emergence of flamenco?", "start": 55, "end": 104, "span": "the city that saw the first emergence of flamenco", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "What research center investigates the institute studying the habitat of Fynhex?", "start": 34, "end": 78, "span": "the institute studying the habitat of Fynhex", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "What is the signature dish of the city where market Campo de' Fiori is located?", "start": 30, "end": 78, "span": "the city where market Campo de' Fiori is located", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Here's one about the largest city in the country where Bridget Jones's Diary was filmed. Which newspaper is the leading daily in that city?", "start": 37, "end": 87, "span": "the country where Bridget Jones's Diary was filmed", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "Here's one about the largest city in the country where City of God was filmed. Which newspaper is the leading daily in that city?", "start": 37, "end": 77, "span": "the country where City of God was filmed", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "one more thing: which venue is oscar khan associated with at the moment", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Which spacecraft launched the passenger flown by Shakira?", "start": 26, "end": 56, "span": "the passenger flown by Shakira", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Who edits the newspaper Nelson Mandela writes a column for?", "start": 10, "end": 58, "span": "the newspaper Nelson Mandela writes a column for", "who": 0, "depth": 2, "kind": "spec"}
@@ -1055,7 +1122,7 @@
 {"q": "So, the person who established Tel Aviv University. Who sings lead for the band that person likes most?", "start": 4, "end": 50, "span": "the person who established Tel Aviv University", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "Which writer is the most celebrated in the language in which A Galabelt in Winter was originally written?", "start": 39, "end": 104, "span": "the language in which A Galabelt in Winter was originally written", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which newspaper is the leading daily in the municipality of the division that the Dunekest Premier Division competes in?", "start": 60, "end": 119, "span": "the division that the Dunekest Premier Division competes in", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Who invented the manager of Genesis?", "start": 13, "end": 35, "span": "the manager of Genesis", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "Who invented the manager of System of a Down?", "start": 13, "end": 44, "span": "the manager of System of a Down", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "Which bank backs Nexus Dynamics's primary backer?", "start": 17, "end": 48, "span": "Nexus Dynamics's primary backer", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "Which office belongs to the first publisher of Kira and Mira?", "start": 24, "end": 60, "span": "the first publisher of Kira and Mira", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Think about the largest employer in Tokyo. Which developer is employed by that firm?", "start": 12, "end": 41, "span": "the largest employer in Tokyo", "who": 0, "depth": 2, "kind": "spec"}
@@ -1125,7 +1192,7 @@
 {"q": "Look up Sky Capital's main port. What island is located near that harbour?", "start": 8, "end": 31, "span": "Sky Capital's main port", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "You know the navigator who sailed brigantine? What was the name of that explorer's flagship?", "start": 9, "end": 44, "span": "the navigator who sailed brigantine", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "Who is the most celebrated writer in the language in which lectures are given at the University of Bologna?", "start": 37, "end": 106, "span": "the language in which lectures are given at the University of Bologna", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "It's about the most celebrated writer in the original language of Things Fall Apart. What is the favourite dish of that person?", "start": 41, "end": 83, "span": "the original language of Things Fall Apart", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "Consider the original language of the book The Catcher in the Rye. Which dish does the most celebrated writer in that language like to eat above all else?", "start": 9, "end": 65, "span": "the original language of the book The Catcher in the Rye", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Which band is on the company that signed Ms. Laurent?", "start": 17, "end": 52, "span": "the company that signed Ms. Laurent", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "In which country does the Mekong have its source?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Which team is the most popular in the municipality of the company supporting Beltwren?", "start": 54, "end": 85, "span": "the company supporting Beltwren", "who": 0, "depth": 3, "kind": "spec"}
@@ -1141,7 +1208,7 @@
 {"q": "Sorry, let's look at the memorial dedicated to Auguste Rodin. Who keeps company with the historical monarch commemorated by that monument?", "start": 21, "end": 60, "span": "the memorial dedicated to Auguste Rodin", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Which writer is the most celebrated in the original language of Lumo and Xylo?", "start": 39, "end": 77, "span": "the original language of Lumo and Xylo", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which language does Tariq speak natively?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "consider the country where the river cam has its source. who is the most celebrated writer in the official language of that country?", "start": 9, "end": 55, "span": "the country where the river cam has its source", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "consider the country where the st. lawrence has its source. who is the most celebrated writer in the official language of that country?", "start": 9, "end": 58, "span": "the country where the st. lawrence has its source", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Take the leading daily newspaper in Cape Town. What river flows past the city of publication of that newspaper?", "start": 5, "end": 45, "span": "the leading daily newspaper in Cape Town", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "What is the home city of the club managed by the coach training Max Verstappen?", "start": 45, "end": 78, "span": "the coach training Max Verstappen", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "Remind me, think about the last private owner of The Two Fridas. Which mechanic fixes this person's car?", "start": 23, "end": 63, "span": "the last private owner of The Two Fridas", "who": 1, "depth": 3, "kind": "spec"}
@@ -1167,7 +1234,7 @@
 {"q": "So, the record label representing artist artist D. Who is that label's top artist?", "start": 4, "end": 49, "span": "the record label representing artist artist D", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "In which country does the longgest river in Romania have its source?", "start": 22, "end": 51, "span": "the longgest river in Romania", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Who is conisdered the prophet of gospel?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "What is the favorite leisure pursuit of the head of state of the country that served as the filming location of Roman Holiday again?", "start": 61, "end": 125, "span": "the country that served as the filming location of Roman Holiday", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "What is the favorite leisure pursuit of the head of state of the country that served as the filming location of the film Dawn of the Dead again?", "start": 61, "end": 137, "span": "the country that served as the filming location of the film Dawn of the Dead", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Picture the organism investigated by institute Y. What research center observes that species?", "start": 8, "end": 48, "span": "the organism investigated by institute Y", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Who is the owner of the fiercest rival of AC Milan?", "start": 20, "end": 50, "span": "the fiercest rival of AC Milan", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "What coding system is derived from the protocol used by VortexWeb?", "start": 35, "end": 65, "span": "the protocol used by VortexWeb", "who": 0, "depth": 2, "kind": "spec"}
@@ -1181,8 +1248,7 @@
 {"q": "Take the chancellor of ETH Zürich. What breed is this person's pet?", "start": 5, "end": 33, "span": "the chancellor of ETH Zürich", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "what contract is held by the customer that the parent company of levi's does business with", "start": 43, "end": 71, "span": "the parent company of levi's", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Hey, where is the national park associated with the province crossed by Velember?", "start": 48, "end": 80, "span": "the province crossed by Velember", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "To which label is the person who wrote song song D signed?", "start": 18, "end": 50, "span": "the person who wrote song song D", "who": 1, "depth": 2, "kind": "spec"}
-{"q": "Let's look at the municipality hosting market Campo de' Fiori. What is the leading daily newspaper in that city?", "start": 14, "end": 61, "span": "the municipality hosting market Campo de' Fiori", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Picture the person who wrote the song Half of a Yellow Sun. Which record label represents that artist?", "start": 8, "end": 58, "span": "the person who wrote the song Half of a Yellow Sun", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "Which smartphone was engineered by the developer employed by Sony Music?", "start": 35, "end": 71, "span": "the developer employed by Sony Music", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "Think about Nisha Nkosi's team. What is the most visited museum in the city where that club is based?", "start": 12, "end": 30, "span": "Nisha Nkosi's team", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Remind me, who designed the mastermind behind the manager of Galacald?", "start": 46, "end": 69, "span": "the manager of Galacald", "who": 1, "depth": 3, "kind": "spec"}
@@ -1225,7 +1291,7 @@
 {"q": "What harbour belongs to the administrative center of Steel Valley?", "start": 24, "end": 65, "span": "the administrative center of Steel Valley", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which company siigned artist artist D?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "What software is on the mobile device built by HarperCollins's employee?", "start": 47, "end": 71, "span": "HarperCollins's employee", "who": 1, "depth": 3, "kind": "spec"}
-{"q": "Take Serie A's title sponsor. Where is the sponsor backing that company situated?", "start": 5, "end": 28, "span": "Serie A's title sponsor", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "Take Ligue 1's title sponsor. Where is the sponsor backing that company situated?", "start": 5, "end": 28, "span": "Ligue 1's title sponsor", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "I keep forgetting: what harbour belongs to Southland's capital city?", "start": 43, "end": 67, "span": "Southland's capital city", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Tell me, what is the main project of the New York Yankees?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "First find the prophet who founded Galaarbo. What is that person's favourite book?", "start": 11, "end": 43, "span": "the prophet who founded Galaarbo", "who": 1, "depth": 2, "kind": "spec"}
@@ -1298,7 +1364,7 @@
 {"q": "First find the raw material source utilized by the factory producing for Kirapyx. What bank acts as creditor for that mine?", "start": 47, "end": 80, "span": "the factory producing for Kirapyx", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Start with the favourite band of Layla Mehta. In which city did that band start out?", "start": 11, "end": 44, "span": "the favourite band of Layla Mehta", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "I keep forgetting: about the captain of the fiercest rival of AC Milan. Who makes the car that that person drives?", "start": 40, "end": 70, "span": "the fiercest rival of AC Milan", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "one more thing: what model is the focus of the conceptual framework created by the manager of indian ocean?", "start": 79, "end": 106, "span": "the manager of indian ocean", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "one more thing: what model is the focus of the conceptual framework created by the manager of portishead?", "start": 79, "end": 104, "span": "the manager of portishead", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "Who estabblished the oldest university in the city where the recipe for couscous was first written down?", "start": 42, "end": 103, "span": "the city where the recipe for couscous was first written down", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Picture the supervsor who oversees Xavier Woods. Which city has the home ground of that person's team?", "start": 8, "end": 47, "span": "the supervsor who oversees Xavier Woods", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "What facility monitors institute Y's primary subject?", "start": 23, "end": 52, "span": "institute Y's primary subject", "who": 0, "depth": 2, "kind": "spec"}
@@ -1331,8 +1397,8 @@
 {"q": "About the country where the longest river in Junomira has its source. What is that country's highest mountain?", "start": 24, "end": 53, "span": "the longest river in Junomira", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "let's look at the language in which the articles in china daily are written. who is the most celebrated writer in that language?", "start": 14, "end": 75, "span": "the language in which the articles in china daily are written", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which initiative is managed by Napoli?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "In which city is the competition featuring the Bundesliga located?", "start": 17, "end": 57, "span": "the competition featuring the Bundesliga", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Who created song song P?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "In which city is the competition featuring the Premier League located?", "start": 17, "end": 61, "span": "the competition featuring the Premier League", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Who created the song One Hundred Years of Solitude?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Remind me, which financial institution finances Tavovant?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Remind me, which track opens the debut album of the person who wrote Wrenkira?", "start": 48, "end": 77, "span": "the person who wrote Wrenkira", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "Who is the most celebrated writer in Zumayarrow?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
@@ -1424,7 +1490,7 @@
 {"q": "In which country does the longest river in the Republic of Lumokestland have its source?", "start": 22, "end": 71, "span": "the longest river in the Republic of Lumokestland", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "By the way, it's about the investor backing EcoSphere. What bank does this investor work with?", "start": 23, "end": 53, "span": "the investor backing EcoSphere", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "Take the bank backing Fynjuno. Which corporate client is associated with that bank", "start": 5, "end": 29, "span": "the bank backing Fynjuno", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Which group is signed to the company that signed the person who wrote song song D?", "start": 49, "end": 81, "span": "the person who wrote song song D", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "Start with the record label representing the person who wrote the song The Importance of Being Earnest. Which group is signed to that label?", "start": 41, "end": 102, "span": "the person who wrote the song The Importance of Being Earnest", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "Who was the passenger on the creator of the religion founded by Omar?", "start": 40, "end": 68, "span": "the religion founded by Omar", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Which production facility was acquired by the corporate client defended by the legal counsel representing Euronext Paris?", "start": 75, "end": 120, "span": "the legal counsel representing Euronext Paris", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "What is the parent company of Samsung?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
@@ -1449,7 +1515,7 @@
 {"q": "Who works at Emberyarrow Studios?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Who purchases services from Initech LLC these days?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Start with Marseille FC's hometown. What is the language of instruction at the oldest university in that city?", "start": 11, "end": 34, "span": "Marseille FC's hometown", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Remind me, which song is on the record released by song song P's creator?", "start": 51, "end": 72, "span": "song song P's creator", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "Take the debut album of The Catcher in the Rye's creator. Which track opens this album?", "start": 24, "end": 56, "span": "The Catcher in the Rye's creator", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "Which person performed song song D?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Who is the most celebrated writer in the language of the articles in Kiragala?", "start": 37, "end": 77, "span": "the language of the articles in Kiragala", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Look up the country where Mount Rainier rises. Who is that country's head of state?", "start": 8, "end": 45, "span": "the country where Mount Rainier rises", "who": 0, "depth": 2, "kind": "spec"}
@@ -1512,8 +1578,8 @@
 {"q": "Take the favourite dish of Chloe Fitzgerald. Where is the foodstuff used in that dish typically sourced?", "start": 5, "end": 43, "span": "the favourite dish of Chloe Fitzgerald", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Sorry, which city is the largest in the country that has the source of the longest river in India?", "start": 71, "end": 97, "span": "the longest river in India", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "What is my mum's favourite dish?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "Which writer is the most celebrated in the language in which Norwegian Wood was originally written?", "start": 39, "end": 98, "span": "the language in which Norwegian Wood was originally written", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Do you know in which country is the city where the home ground of Boca Juniors is located?", "start": 32, "end": 81, "span": "the city where the home ground of Boca Juniors is", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Look up the original language of the book Gone Girl. Who is the most celebrated writer in that language?", "start": 8, "end": 51, "span": "the original language of the book Gone Girl", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Can you tell me which brand relies on the financial institution financing the raw material source utilized by Qingdao Assembly?", "start": 74, "end": 126, "span": "the raw material source utilized by Qingdao Assembly", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "In which country is the source of the river that flows past the city where Altokira is located?", "start": 60, "end": 94, "span": "the city where Altokira is located", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Which robot uses the coding system derived from the protocol used by ZenithWeb?", "start": 48, "end": 78, "span": "the protocol used by ZenithWeb", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Remind me, what is the favourte dish of Carl Jung?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
@@ -1529,7 +1595,7 @@
 {"q": "Who is the editor-in-chief of the leading daily newspaper in the municipality hosting Fynzen?", "start": 61, "end": 92, "span": "the municipality hosting Fynzen", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Regarding the squad representing Giannis Antetokounmpo. In which city is that club located?", "start": 10, "end": 54, "span": "the squad representing Giannis Antetokounmpo", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "OK, the head of state of the Kingdom of Emberquillland. Who serves as mayor of the birthplace of that person?", "start": 4, "end": 54, "span": "the head of state of the Kingdom of Emberquillland", "who": 1, "depth": 3, "kind": "spec"}
-{"q": "So, the original language of A Suitabble Boy. Who mentored the most celebrated writer in that language?", "start": 4, "end": 44, "span": "the original language of A Suitabble Boy", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "So, the original language of Half of a Yelllow Sun. Who mentored the most celebrated writer in that language?", "start": 4, "end": 50, "span": "the original language of Half of a Yelllow Sun", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Which writer is the most celebrated in the language of the articles in Al-Ahram?", "start": 39, "end": 79, "span": "the language of the articles in Al-Ahram", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Who is the fiercest rival of the team whose main sponsor is the owner of the Miami Heat?", "start": 60, "end": 87, "span": "the owner of the Miami Heat", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "What rocket carried Mirayarrow into space right now?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
@@ -1548,16 +1614,15 @@
 {"q": "Tell me, which city is the capital of the country where the Beltumbra has its source?", "start": 38, "end": 84, "span": "the country where the Beltumbra has its source", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "What genre does the music of the favourite band of Tina Fey belong to?", "start": 29, "end": 59, "span": "the favourite band of Tina Fey", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Regarding the band Louis Armstrong likes most. Which company did that band sign a recording contract with?", "start": 10, "end": 45, "span": "the band Louis Armstrong likes most", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "which team does the first publisher of book book l sponsor?", "start": 16, "end": 50, "span": "the first publisher of book book l", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Which venue is Omar associated with", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Which team does the first publisher of Half of a Yellow Sun sponsor?", "start": 16, "end": 59, "span": "the first publisher of Half of a Yellow Sun", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Just checking: first find the company that owns the company that funds Nexadax. Who is the founder of this firm?", "start": 48, "end": 78, "span": "the company that funds Nexadax", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Which company owns the fiercest rival of Benfica?", "start": 19, "end": 48, "span": "the fiercest rival of Benfica", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Consider imperial state's supreme sovereign. Which landdmark was built to honor that person?", "start": 9, "end": 43, "span": "imperial state's supreme sovereign", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "about the team whose main sponsor is the company founded by developer developer p. who is the fiercest rival of that team", "start": 37, "end": 81, "span": "the company founded by developer developer p", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "OK, the spacecraft that carried the observatory deployed by telescope E. What is the favourite band of this person?", "start": 32, "end": 71, "span": "the observatory deployed by telescope E", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "What is the leading daily newspaper in Auckland?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "who is the editor-in-chief of the leading daily newspaper in wankhede stadium's city", "start": 61, "end": 84, "span": "wankhede stadium's city", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Which airline is the national airline of the country that has the source of the River Cam?", "start": 41, "end": 89, "span": "the country that has the source of the River Cam", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "who is the editor-in-chief of the leading daily newspaper in the tower of london's city", "start": 61, "end": 87, "span": "the tower of london's city", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "Which airline is the national airline of the country that has the source of the St. Lawrence?", "start": 41, "end": 92, "span": "the country that has the source of the St. Lawrence", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "look up the founder of melbourne. what is the favourite dish of that person", "start": 8, "end": 32, "span": "the founder of melbourne", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "In which country is the source of the Euphrates?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "what automaton runs on the programming language based on the protocol used by velhex?", "start": 57, "end": 84, "span": "the protocol used by velhex", "who": 0, "depth": 3, "kind": "spec"}
@@ -1578,11 +1643,11 @@
 {"q": "About Xavier de la Cruz's pet. What kind of breed is that animal?", "start": 6, "end": 29, "span": "Xavier de la Cruz's pet", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Who is the mastermind behind the head of state of the country that served as the filming location of A Vantxylo in Winter exactly?", "start": 50, "end": 121, "span": "the country that served as the filming location of A Vantxylo in Winter", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "It's aboout the city that has the home ground of Boca Juniors. In which language are lectures given at the oldest university in this city?", "start": 12, "end": 61, "span": "the city that has the home ground of Boca Juniors", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Who created song song D?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "Remind me, what vessel did the navigator who sailed Pyxzuma sail on his voyage?", "start": 27, "end": 59, "span": "the navigator who sailed Pyxzuma", "who": 1, "depth": 2, "kind": "spec"}
-{"q": "What musical act is signed with Victor Smith's home imprint?", "start": 32, "end": 59, "span": "Victor Smith's home imprint", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "What is the country of citizenship of the prophet who founded the faith established by Mei Reddy?", "start": 62, "end": 96, "span": "the faith established by Mei Reddy", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "So, the country that served as the filming location of Braveheart. Who is the head of state of that country?", "start": 4, "end": 65, "span": "the country that served as the filming location of Braveheart", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Who is the artist behind the song The Importance of Being Earnest?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "First find the project undertaken by Manchester City. Which vendor supports that initiative?", "start": 11, "end": 52, "span": "the project undertaken by Manchester City", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "i have a question about the country that invented cindernor. which airline is the national airline of this country", "start": 24, "end": 59, "span": "the country that invented cindernor", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "remind me, in which province is brick span built", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Who is the head of state of the country that served as the filming location of Everything Everywhere All at Once?", "start": 28, "end": 112, "span": "the country that served as the filming location of Everything Everywhere All at Once", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "What supplier was hired for Tottenham Hotspur's assigned project currently?", "start": 28, "end": 64, "span": "Tottenham Hotspur's assigned project", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Any idea which spacecraft transported the astronaut aboard Nina Petrov?", "start": 38, "end": 70, "span": "the astronaut aboard Nina Petrov", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Here's one about the Los Angeles Lakers's assigned project. Who provides services for that initiative?", "start": 17, "end": 58, "span": "the Los Angeles Lakers's assigned project", "who": 0, "depth": 2, "kind": "spec"}
@@ -1653,13 +1718,13 @@
 {"q": "Who flew aboard Niamh?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Which river is the longest in the country that has the source of the Brahmaputra?", "start": 30, "end": 80, "span": "the country that has the source of the Brahmaputra", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which firm handles legal matters for OmegaPump's marketplace ticker exactly?", "start": 37, "end": 67, "span": "OmegaPump's marketplace ticker", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "which vendor supplies the first publisher of neuromancer exactly", "start": 22, "end": 56, "span": "the first publisher of neuromancer", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "which vendor supplies the company that first published the importance of being earnest", "start": 22, "end": 86, "span": "the company that first published the importance of being earnest", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "You know the wine that pairs with Kenji's favourite dish? Where is that wine bottled?", "start": 34, "end": 56, "span": "Kenji's favourite dish", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Here's one about Qingdao Assembly's ore supplier mine. Who provides loans to that mine?", "start": 17, "end": 53, "span": "Qingdao Assembly's ore supplier mine", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which person was carried by Edvard Munch?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Which bank backs Nexxus Dynamics's primary backer currently?", "start": 17, "end": 49, "span": "Nexxus Dynamics's primary backer", "who": 1, "depth": 2, "kind": "spec"}
-{"q": "What is the first language of the person who composed the score of Raiders of the Lost Ark?", "start": 30, "end": 90, "span": "the person who composed the score of Raiders of the Lost Ark", "who": 1, "depth": 2, "kind": "spec"}
-{"q": "first find dunenexa's creator. what is the debut album of that artist", "start": 11, "end": 29, "span": "dunenexa's creator", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "You know the person who composed the score of Everything Everywhere All at Once? What is the first language of that person?", "start": 9, "end": 79, "span": "the person who composed the score of Everything Everywhere All at Once", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "Picture the production facility acquired by Miraumbra. Which financial institution finances that factory's ore supplier mine?", "start": 8, "end": 53, "span": "the production facility acquired by Miraumbra", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Who is the technician servicing the vehicle driven by the person who runs Daxarbo?", "start": 54, "end": 81, "span": "the person who runs Daxarbo", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "what explorer is most famous for sailing the vessel commanded by yara lindqvist exactly", "start": 41, "end": 79, "span": "the vessel commanded by yara lindqvist", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "what is the most visited museum in juventus fc's hometown", "start": 35, "end": 57, "span": "juventus fc's hometown", "who": 0, "depth": 2, "kind": "spec"}
@@ -1683,7 +1748,7 @@
 {"q": "Who is the manager of Norsable?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "About the raw material source utilized by Echo Audio's manufacturing arm. Who provides loans to that mine?", "start": 42, "end": 72, "span": "Echo Audio's manufacturing arm", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Also, who is the editor-in-chief of the Chicago Tribune?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "First find the person who wrote book book H. Which language does that person speak natively?", "start": 11, "end": 43, "span": "the person who wrote book book H", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "First find the person who wrote The Importance of Being Earnest. Which language does that person speak natively?", "start": 11, "end": 63, "span": "the person who wrote The Importance of Being Earnest", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "What launch vehicle deployed Taylor Swift's crew member?", "start": 29, "end": 55, "span": "Taylor Swift's crew member", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which culinary artist leads the kitchen at the restaurant operated by Diego?", "start": 43, "end": 75, "span": "the restaurant operated by Diego", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "What vessel did flagship's commander sail on his voyage?", "start": 16, "end": 36, "span": "flagship's commander", "who": 1, "depth": 2, "kind": "spec"}
@@ -1692,7 +1757,7 @@
 {"q": "What is Peter Dlamini's home imprint?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Picture the country that has the source of the Zumawren River. Who is the national poet of that country?", "start": 8, "end": 61, "span": "the country that has the source of the Zumawren River", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "First find the last private owner of The Sleeping Gypsy. Which spacecraft launched that person's crew member?", "start": 11, "end": 55, "span": "the last private owner of The Sleeping Gypsy", "who": 1, "depth": 3, "kind": "spec"}
-{"q": "Picture the first publisher of the book that is the basis of Ocean's Eleven. Which office belongs to that firm?", "start": 31, "end": 75, "span": "the book that is the basis of Ocean's Eleven", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "First find the first publisher of the book that Dawn of the Dead is based on. What is the primary location of this firm?", "start": 34, "end": 76, "span": "the book that Dawn of the Dead is based on", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Regarding the flag carrier of Saudi Arabia. Whose invention is the person who leads that airline?", "start": 10, "end": 42, "span": "the flag carrier of Saudi Arabia", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "You know North Arena's home capital? What landmass protects that capital's main port?", "start": 9, "end": 35, "span": "North Arena's home capital", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "What does Zumanor ferment?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
@@ -1709,8 +1774,8 @@
 {"q": "Who purchases services from HarperCollins?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Sorry, here's one about the capital of Southland. Which island is the maritime terminal serving this capital built on", "start": 24, "end": 48, "span": "the capital of Southland", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Which writer is the most celebrated in Tamil?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "Which group is signed to the company that signed the artist behind song song P?", "start": 49, "end": 78, "span": "the artist behind song song P", "who": 1, "depth": 3, "kind": "spec"}
-{"q": "Start with the beloved companion kept by Sofia St. James. What kind of breed is this animal?", "start": 11, "end": 56, "span": "the beloved companion kept by Sofia St. James", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Which band is on the company that signed the artist behind the song The Catcher in the Rye?", "start": 41, "end": 90, "span": "the artist behind the song The Catcher in the Rye", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "Sorry, what is the twin city of the municipality of the organization coached by Unai Emery?", "start": 52, "end": 90, "span": "the organization coached by Unai Emery", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Who is the most celebrated writer in the language in which the articles in Vantquill are written?", "start": 37, "end": 96, "span": "the language in which the articles in Vantquill are written", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "By the way, what is the first language of the person who leads Delta Air Lines?", "start": 42, "end": 78, "span": "the person who leads Delta Air Lines", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "Who sings lead for the band the last private owner of The Ambassadors likes most?", "start": 28, "end": 69, "span": "the last private owner of The Ambassadors", "who": 1, "depth": 3, "kind": "spec"}
@@ -1719,7 +1784,7 @@
 {"q": "Who provides loans to the mine providing inputs to Porto Manufacturing?", "start": 22, "end": 70, "span": "the mine providing inputs to Porto Manufacturing", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Tell me, what structure pays tribute to Sophia Loren?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "What is the home city of the club managed by the trainer of Tiger Woods?", "start": 45, "end": 71, "span": "the trainer of Tiger Woods", "who": 1, "depth": 3, "kind": "spec"}
-{"q": "Consider the company that made the car driven by the manager of the Red Hot Chili Peppers. Which company is that firm a subsidiary of?", "start": 49, "end": 89, "span": "the manager of the Red Hot Chili Peppers", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "What is the parent company of the maker of the car the manager of System of a Down drives?", "start": 51, "end": 82, "span": "the manager of System of a Down", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "In which country does the Brahmaputra have its source?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Which city is the place of publication of the leading daily newspaper in Memphis?", "start": 42, "end": 80, "span": "the leading daily newspaper in Memphis", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Look up the programmer working for Xiaomi. Which company is the biggest competitor of the company founded by that developer?", "start": 8, "end": 41, "span": "the programmer working for Xiaomi", "who": 1, "depth": 3, "kind": "spec"}
@@ -1728,14 +1793,14 @@
 {"q": "Look up West Metropolis's main port. Whch island shelters that harbour?", "start": 8, "end": 35, "span": "West Metropolis's main port", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which monument is dedicated to the historical monacrh commemorated by structure exactly?", "start": 31, "end": 79, "span": "the historical monacrh commemorated by structure", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "Who is the editor-in-chief of the leading daily newspaper in the city that hosts the yearly presentation of the Nobel Prize in Chemistry?", "start": 61, "end": 136, "span": "the city that hosts the yearly presentation of the Nobel Prize in Chemistry", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Which city has the home ground of the team that is most popular in the city where the band Indian Ocean started out?", "start": 67, "end": 115, "span": "the city where the band Indian Ocean started out", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "Which city has the home ground of the team that is most popular in the city where the band Portishead started out?", "start": 67, "end": 113, "span": "the city where the band Portishead started out", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Think about Nexus Brew's primary supplier factory. Which bank funds the mine providing inputs to that factory?", "start": 12, "end": 49, "span": "Nexus Brew's primary supplier factory", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Consider the maritime terminal serving Prime City. What landmass protects that harbour?", "start": 9, "end": 49, "span": "the maritime terminal serving Prime City", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which company was founded by the programmer working for VortexInc?", "start": 29, "end": 65, "span": "the programmer working for VortexInc", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "Who was the passsenger on Ruth O'Brien?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "let's look at the person thabo mensah is married to. who is the technician servicing the vehicle driven by that person", "start": 14, "end": 51, "span": "the person thabo mensah is married to", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "regarding nasdaq. who acts as regulatory counsel for that exchange?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "Wait, regarding the journey completed by the manager of The Doors. Where did that trip end up?", "start": 41, "end": 65, "span": "the manager of The Doors", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "Wait, regarding the journey completed by the manager of System of a Down. Where did that trip end up?", "start": 41, "end": 72, "span": "the manager of System of a Down", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "Here's one about ketch's commander. Which ship was commanded by that explorer?", "start": 17, "end": 34, "span": "ketch's commander", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "What brand is banked by Atlas Pit's creditor bank as of today?", "start": 24, "end": 49, "span": "Atlas Pit's creditor bank", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "who collects rent from the prophet who founded tavonor?", "start": 23, "end": 54, "span": "the prophet who founded tavonor", "who": 1, "depth": 2, "kind": "spec"}
@@ -1745,10 +1810,10 @@
 {"q": "Who is the chief executive of the parent company of Baidu?", "start": 30, "end": 57, "span": "the parent company of Baidu", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "I keep forgetting: in which city is the home ground of the Los Anegles Lakers?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "which dish does the head coach of wrenalto city like to eat above all else?", "start": 16, "end": 47, "span": "the head coach of wrenalto city", "who": 1, "depth": 2, "kind": "spec"}
-{"q": "Who is the manager of band band P?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "Which contract was secured by the client served by Tesla?", "start": 30, "end": 56, "span": "the client served by Tesla", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Think about the cusomer that Acme Corp does business with. What contract is held by this client?", "start": 12, "end": 57, "span": "the cusomer that Acme Corp does business with", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "What lake encloses the island sheltering the maritime terminal serving Capital City?", "start": 41, "end": 83, "span": "the maritime terminal serving Capital City", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "Who manages Bombay Bicycle Club?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Who purchases services from TitanSystems?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "First find Nasdaq's regulatory law firm. Which new enterprise is a client of that law firm?", "start": 11, "end": 39, "span": "Nasdaq's regulatory law firm", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Which watercraft is associated with the explorations of Hexdune's commander?", "start": 56, "end": 75, "span": "Hexdune's commander", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "remind me, which dish does leonhard euler like to eat above all else?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "What rocket carried Beltcinder into space?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Which person was carried by Thiago Li?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
@@ -1767,7 +1832,7 @@
 {"q": "Here's one about the city that is home to the Art Institute of Chicago. Where is the leading daily newspaper in this city published", "start": 17, "end": 70, "span": "the city that is home to the Art Institute of Chicago", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Think about Sablecald's startup client. Which venture capital firm is funding that start-up?", "start": 12, "end": 38, "span": "Sablecald's startup client", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Who is the mayor of the city where Sabledax is located?", "start": 20, "end": 54, "span": "the city where Sabledax is located", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "One more thing: who manages the Red Hot Chili Peppers?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "One more thing: who manages the band System of a Down?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "In which city is the home ground of Benfica?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "You know the shipping line delivering Catalyst Gear? Which financial institution finances this shipping line's main mineral source?", "start": 9, "end": 51, "span": "the shipping line delivering Catalyst Gear", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Which team is sponsored by the first publisher of Norwegian Wood?", "start": 27, "end": 64, "span": "the first publisher of Norwegian Wood", "who": 0, "depth": 2, "kind": "spec"}
@@ -1844,7 +1909,7 @@
 {"q": "Take the telescope carried by telescope E. What ship carried that spacecraft", "start": 5, "end": 41, "span": "the telescope carried by telescope E", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "What harbour belongs to the metropolis hosting North Arena?", "start": 24, "end": 58, "span": "the metropolis hosting North Arena", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "What is the favourite dish of Kwame Nguyen?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "Which team does the company that first published The Shining sponsor at the moment?", "start": 16, "end": 60, "span": "the company that first published The Shining", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Consider the first publisher of One Hundred Years of Solitude. Which team does this firm sponsor?", "start": 9, "end": 61, "span": "the first publisher of One Hundred Years of Solitude", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "take nexadax's research institution. who formulated that institute's research center", "start": 5, "end": 35, "span": "nexadax's research institution", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "can you tell me so, the most celebrated writer in greek. who is the mentor of that person", "start": 20, "end": 55, "span": "the most celebrated writer in greek", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "Which writer is the most celebrated in Tavovant?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
@@ -1867,17 +1932,19 @@
 {"q": "Which landmark was built to honor the inventor of Yarrowrivo?", "start": 34, "end": 60, "span": "the inventor of Yarrowrivo", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "I have a question about the capital of Green Valley. What island is located near the harbour of that capital?", "start": 24, "end": 51, "span": "the capital of Green Valley", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Who does Roger Federer play for?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "Who is the technician servicing the vehicle driven by the person who composed the score of Top Gun?", "start": 54, "end": 98, "span": "the person who composed the score of Top Gun", "who": 1, "depth": 3, "kind": "spec"}
-{"q": "Which company is the owner of the team whose main sponsor is the first publisher of book book L?", "start": 61, "end": 95, "span": "the first publisher of book book L", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Which airline is the national airline of the country where All Nippon Airways is registered?", "start": 41, "end": 91, "span": "the country where All Nippon Airways is registered", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Who is the technician servicing the vehicle driven by the person who composed the score of Who Framed Roger Rabbit?", "start": 54, "end": 114, "span": "the person who composed the score of Who Framed Roger Rabbit", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "who is the owner of the team whose main sponsor is the company that first published the book half of a yellow sun", "start": 51, "end": 113, "span": "the company that first published the book half of a yellow sun", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "What is Iceland's national airline?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "It's about the most celebrated writer in the language of the articles in Wrenember. Who is that person's doctor?", "start": 41, "end": 82, "span": "the language of the articles in Wrenember", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Which animal is owned by individual?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "where is the species studied by wrenquill studied", "start": 9, "end": 41, "span": "the species studied by wrenquill", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Start with Rivonor's title sponsor. What city is the company supporting that company based in?", "start": 11, "end": 34, "span": "Rivonor's title sponsor", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Which firm handles legal matters for the stock exchange featuring VibeSpeaker?", "start": 37, "end": 77, "span": "the stock exchange featuring VibeSpeaker", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Which writer is the most celebrated in the original language of The Metamorphosis?", "start": 39, "end": 81, "span": "the original language of The Metamorphosis", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "What is the first language of the vessel that flew telescope M's primary payload?", "start": 51, "end": 80, "span": "telescope M's primary payload", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "What is the main theory of the manager of The Doors?", "start": 27, "end": 51, "span": "the manager of The Doors", "who": 1, "depth": 2, "kind": "spec"}
-{"q": "Which explorer commanded galley?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Who is the most celebrated writer in the language in which the book The Man Who Mistook His Wife for a Hat was originally written?", "start": 37, "end": 129, "span": "the language in which the book The Man Who Mistook His Wife for a Hat was originally written", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "I have a question about the last private owner of Yarrowvant. What is the favourite dish of this person?", "start": 24, "end": 60, "span": "the last private owner of Yarrowvant", "who": 1, "depth": 2, "kind": "spec"}
+{"q": "Which client is partnered with ZenithSystems?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Who works at VortexIndustries?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
+{"q": "Look up the province crossed by Truss Span. Which national park is located in that province?", "start": 8, "end": 42, "span": "the province crossed by Truss Span", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "It's about Mariner Atoll's surrounding water body. In which province is the viaduct built over that lake built?", "start": 11, "end": 49, "span": "Mariner Atoll's surrounding water body", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "ok so where does chef ingrid lindqvist cook professionally again", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "Here's one about the memorial dedicated to Siobhan Okafor. What historical figure is the subject of that monument?", "start": 17, "end": 57, "span": "the memorial dedicated to Siobhan Okafor", "who": 0, "depth": 2, "kind": "spec"}
@@ -1896,10 +1963,10 @@
 {"q": "First find the team Marco Berg supports. Which project is undertaken by this team?", "start": 11, "end": 39, "span": "the team Marco Berg supports", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "I have a question about the band the person who created Briojuno likes most. Where did that band start out?", "start": 33, "end": 64, "span": "the person who created Briojuno", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "In which city is the home ground of the team supported by Tom Brady?", "start": 36, "end": 67, "span": "the team supported by Tom Brady", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "I was reading about the original language of Treasure Island. Which company made the car the most celebrated writer in that language drives?", "start": 20, "end": 60, "span": "the original language of Treasure Island", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Which city was the starting point of the favourite band of the person who made moussaka famous?", "start": 59, "end": 94, "span": "the person who made moussaka famous", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "Which company made the car driven by the most celebrated writer in the language in which the book The Catcher in the Rye was originally written?", "start": 67, "end": 143, "span": "the language in which the book The Catcher in the Rye was originally written", "who": 0, "depth": 3, "kind": "spec"}
+{"q": "Do you know I was reading about the person who made moussaka famous. What is the favoruite band of that person?", "start": 32, "end": 67, "span": "the person who made moussaka famous", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "You know the head chef of restaurant L'Arpège? Which venue is that chef associated with?", "start": 9, "end": 45, "span": "the head chef of restaurant L'Arpège", "who": 1, "depth": 2, "kind": "spec"}
-{"q": "Help me out: what ship carried the astronaut aboard the person who wrote One Hundred Years of Solitude?", "start": 52, "end": 102, "span": "the person who wrote One Hundred Years of Solitude", "who": 1, "depth": 3, "kind": "spec"}
+{"q": "So, the author of the book Gone Girl. Which spacecraft launched the passenger flown by that person?", "start": 4, "end": 36, "span": "the author of the book Gone Girl", "who": 1, "depth": 3, "kind": "spec"}
 {"q": "which dish does the captain of the emberember fc like to eat above all else?", "start": 16, "end": 48, "span": "the captain of the emberember fc", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "What is Japan's national airline?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "what is nelson mandela's favourite band?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
@@ -1911,11 +1978,11 @@
 {"q": "what landmass protects the harbour of the metropolis hosting pyxxylo", "start": 38, "end": 68, "span": "the metropolis hosting pyxxylo", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "What is the leading daily newspaper in the city that hosts the main hub of Kestnexa?", "start": 39, "end": 83, "span": "the city that hosts the main hub of Kestnexa", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Which country contains the city where Nexakira is located?", "start": 23, "end": 57, "span": "the city where Nexakira is located", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Which company first published the book that is the basis of Gladiator?", "start": 30, "end": 69, "span": "the book that is the basis of Gladiator", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Which company first published the book on which The King's Speech is based?", "start": 30, "end": 74, "span": "the book on which The King's Speech is based", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "what is the favourite dish of the lead actor of home alone?", "start": 30, "end": 58, "span": "the lead actor of home alone", "who": 1, "depth": 2, "kind": "spec"}
 {"q": "What rocket carried spacecraft M into space?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
 {"q": "About the river that flows past city Nantes. In which country does that river have its source?", "start": 6, "end": 43, "span": "the river that flows past city Nantes", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "About the company that produced Braveheart. Which developer is employed by that firm?", "start": 6, "end": 42, "span": "the company that produced Braveheart", "who": 0, "depth": 2, "kind": "spec"}
+{"q": "Consider the company that produced Everything Everywhere All at Once. Which coder is hired by that firm?", "start": 9, "end": 68, "span": "the company that produced Everything Everywhere All at Once", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Consider the harbour of the metropolis hosting Coast Stadium. What landmass protects this harbour?", "start": 24, "end": 60, "span": "the metropolis hosting Coast Stadium", "who": 0, "depth": 3, "kind": "spec"}
 {"q": "Where is the club managed by Meera Schmidt situated?", "start": 9, "end": 42, "span": "the club managed by Meera Schmidt", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "by whom was the favourite dish of yara zhang made famous", "start": 12, "end": 44, "span": "the favourite dish of yara zhang", "who": 0, "depth": 2, "kind": "spec"}
@@ -1931,70 +1998,3 @@
 {"q": "Which spiritual leader established Hannah Abbott's spiritual movement?", "start": 35, "end": 69, "span": "Hannah Abbott's spiritual movement", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "First find the favourite dish of Ingrid Sato. What food item is essential for that dish?", "start": 11, "end": 44, "span": "the favourite dish of Ingrid Sato", "who": 0, "depth": 2, "kind": "spec"}
 {"q": "Who provides capital to Continental Legal's startup client?", "start": 24, "end": 58, "span": "Continental Legal's startup client", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "First find the language in which the articles in Hexquill are written. Which writer is the most celebrated in that language?", "start": 11, "end": 69, "span": "the language in which the articles in Hexquill are written", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Tell me, which national park is located in the province crossed by the bridge connecting Sunken Reef?", "start": 67, "end": 100, "span": "the bridge connecting Sunken Reef", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "what musical act is signed with the company that signed the person who wrote song song p?", "start": 56, "end": 88, "span": "the person who wrote song song p", "who": 1, "depth": 3, "kind": "spec"}
-{"q": "Look up the medical practitioner seen by the editor-in-chief of China Daily. Which clinic does this doctor work at?", "start": 41, "end": 75, "span": "the editor-in-chief of China Daily", "who": 1, "depth": 3, "kind": "spec"}
-{"q": "Who is the most celebrated writer in Cinderumbra?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "I have a question about the city that saw the first emergence of hip hop. What is the leading daily newspaper in this city?", "start": 24, "end": 72, "span": "the city that saw the first emergence of hip hop", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Who is the artist behind Emberumbra?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "Here's one about the fiercest rival of Manchester City. In which city is the home ground of that team exactly?", "start": 17, "end": 54, "span": "the fiercest rival of Manchester City", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Look up the region spanned by Dunepyx's connecting bridge. What is the main city of that province?", "start": 30, "end": 57, "span": "Dunepyx's connecting bridge", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Who founded the faith established by Emmy Noether?", "start": 12, "end": 49, "span": "the faith established by Emmy Noether", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "What programmer works for the company that owns Red Bull?", "start": 26, "end": 56, "span": "the company that owns Red Bull", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "One more thing: which city serves as the capital of the province crossed by Cinderlumo's spanning bridge?", "start": 76, "end": 104, "span": "Cinderlumo's spanning bridge", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "what structure pays tribute to xavier thorpe", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "Who is the manager of The Doors?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "Just checking: who wrote song song P?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "who founded nexasable's home city?", "start": 12, "end": 33, "span": "nexasable's home city", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Regarding the competition featuring the Bundesliga. What is the most visited museum in the city where that club is based?", "start": 10, "end": 50, "span": "the competition featuring the Bundesliga", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Who purchases services from the company that is the largest employer in the capital city of Spain?", "start": 72, "end": 97, "span": "the capital city of Spain", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Picture the company that is the biggest competitor of the company that owns VortexInc. Which team does this firm sponsor?", "start": 54, "end": 85, "span": "the company that owns VortexInc", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Which programming language is based on Zumavel?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "let's look at the telescope carried by the spacecraft that carried spacecraft i. what ship flew that spacecraft", "start": 39, "end": 79, "span": "the spacecraft that carried spacecraft i", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "First find the municipality hosting Cinderkira. What is the leading daily newspaper in that city?", "start": 11, "end": 46, "span": "the municipality hosting Cinderkira", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Think about the automobile owned by Martina Navratilova. What shop maintains that car?", "start": 12, "end": 55, "span": "the automobile owned by Martina Navratilova", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "you know the tavozen institute of technology? who established that university", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "Which newspaper is the leading daily in the city near which the Rio Grande reaches the sea", "start": 40, "end": 90, "span": "the city near which the Rio Grande reaches the sea", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "What is the favourite band of Hannah Kim?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "I keep forgetting: which band does Mia McAllister like most?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "Which client does JordanLee's enterprise serve?", "start": 18, "end": 40, "span": "JordanLee's enterprise", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "What city is the sponsor backing Hexquill based in at the moment?", "start": 13, "end": 41, "span": "the sponsor backing Hexquill", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Regarding the first publisher of book book T. What is the parent company of that firm?", "start": 10, "end": 44, "span": "the first publisher of book book T", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Look up the flag carrier of the country whose citizenship Sofia holds. Where is the main hub of this airline?", "start": 28, "end": 69, "span": "the country whose citizenship Sofia holds", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "OK, the university that the alma mater of Rabindranath Tagore runs an exchange programme with. By whom was that university established?", "start": 24, "end": 61, "span": "the alma mater of Rabindranath Tagore", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "In which city is the home ground of the Toronto Maple Leafs?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "what is the main ingredient in the favourite dish of the founder of gramercy steel", "start": 53, "end": 82, "span": "the founder of gramercy steel", "who": 1, "depth": 3, "kind": "spec"}
-{"q": "Which city has the home ground of the Kolkata Knight Riders?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "So, the instrument sovereign plays. Which airline is the national airline of the country that invented that instrument?", "start": 4, "end": 34, "span": "the instrument sovereign plays", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Who established the university where Stanley Kubrick studied?", "start": 16, "end": 60, "span": "the university where Stanley Kubrick studied", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Who invented the historical monarch commemorated by the monument built for Shah Rukh Khan?", "start": 52, "end": 89, "span": "the monument built for Shah Rukh Khan", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "What is the name of the restaurant owned by Finn?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "who established the oldest university in buchanan institute's city?", "start": 41, "end": 66, "span": "buchanan institute's city", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "First find the favourite dish of Victor McAllister. Which family member is related to the person who made that dish famous?", "start": 11, "end": 50, "span": "the favourite dish of Victor McAllister", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "who manages genesis", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "Which tool is required for the New York Yankees's assigned project?", "start": 27, "end": 66, "span": "the New York Yankees's assigned project", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Just checking: about the city that has the home ground of the New York Yankees. In which city can the most visited museum in that city be visited?", "start": 21, "end": 78, "span": "the city that has the home ground of the New York Yankees", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Think about the region spanned by Fynmira's connecting bridge. What national parks can be found in that province?", "start": 34, "end": 61, "span": "Fynmira's connecting bridge", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Sorry, which bank funds the mine providing inputs to Porto Manufacturing?", "start": 24, "end": 72, "span": "the mine providing inputs to Porto Manufacturing", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Look up the city that has the home ground of the most popular sports team in Chiang Mai. What river flows past this city?", "start": 45, "end": 87, "span": "the most popular sports team in Chiang Mai", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "What is the name of the creature Charles Dickens keeps at home?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "Which manufacturing plant produces goods for the corporate client associated with the financial institution financing Velvant?", "start": 82, "end": 125, "span": "the financial institution financing Velvant", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "who is the primary backer of nexus dynamics?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "I keep forgetting: what ship flew the observatory deployed by the rocket used to deploy spacecraft E?", "start": 62, "end": 100, "span": "the rocket used to deploy spacecraft E", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Also, who manages band band X?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "Start with the national poet of Saudi Arabia. Where did the favourite band of that person start out?", "start": 11, "end": 44, "span": "the national poet of Saudi Arabia", "who": 1, "depth": 3, "kind": "spec"}
-{"q": "What is the favourite dish of Xavier McAllister?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "One thing I need to check: here's one about the prize awarded to my flatmate. Which client is partnered with the company that funds that award?", "start": 44, "end": 76, "span": "the prize awarded to my flatmate", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Which writer is the most celebrated in Tavoilo?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "Regarding the head of state of the country that is home to Mount Kosciuszko. Who keeps company with that person?", "start": 31, "end": 75, "span": "the country that is home to Mount Kosciuszko", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "i was reading about artist artist x's home imprint. who is that label's top artist?", "start": 20, "end": 50, "span": "artist artist x's home imprint", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "It's abbout the official language of the Kingdom of Arbopyx. Which writer is the most celebrated in that language?", "start": 12, "end": 59, "span": "the official language of the Kingdom of Arbopyx", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "You know the metropolis hosting Central Arena? Where is the main port of that capital?", "start": 9, "end": 45, "span": "the metropolis hosting Central Arena", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "about the prize awarded to sana davis. what is the parent company of the company that funds that award?", "start": 6, "end": 37, "span": "the prize awarded to sana davis", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "Where is Umbraalto located?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "About the vehicle driven by Wendy Thackeray. What shop maintains that car?", "start": 6, "end": 43, "span": "the vehicle driven by Wendy Thackeray", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "Which client does Vodafone serve", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "spec"}
-{"q": "Which legal counsel represents the trading platform listing OmegaPump?", "start": 31, "end": 69, "span": "the trading platform listing OmegaPump", "who": 0, "depth": 2, "kind": "spec"}
-{"q": "you know the city where the home ground of heart of midlothian is? who employs the most people in the twin city of that city", "start": 9, "end": 65, "span": "the city where the home ground of heart of midlothian is", "who": 0, "depth": 3, "kind": "spec"}
-{"q": "It's about the university that gave an honorary doctorate to Ruth Nguyen. Who established that university?", "start": 11, "end": 72, "span": "the university that gave an honorary doctorate to Ruth Nguyen", "who": 0, "depth": 2, "kind": "spec"}

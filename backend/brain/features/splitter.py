@@ -95,7 +95,7 @@ def split(question, cfg):
     return (out, who) if out and out != question.strip(" ?.") else (None, None)
 
 
-_WH = r"(?:who|whom|what|which|where|when)"
+_WH = r"(?:who|what)"   # not "where": "Where is <phrase>?" asks one thing more about the phrase
 _BE = r"(?:is|are|was|were)"
 _INTRO = re.compile(r"^(?:[^,:?]{0,40}[,:]\s+)?", re.I)   # "Tell me, ", "Quick question: "
 _ONE_STEP = re.compile(r"^(?:%s|(?:which|what)\s+[\w-]+(?:\s+[\w-]+)?)\s+%s\s*\?*$" % (_WH, _BE), re.I)
