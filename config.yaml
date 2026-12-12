@@ -459,7 +459,7 @@ recall:
   # wording resembles set 6's (now in training), so expect less on other wording.
   split:
     enabled: false
-    model: ""            # folder with splitter.pt and splitter.json
+    model: ""            # folder with model.onnx (or splitter.pt) and splitter.json
     margin: 0.0          # how far a phrase must beat "no phrase"
     per_name: 12         # facts read per name, most like the step's question first
     beams: 2             # answers carried forward per step

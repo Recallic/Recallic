@@ -82,3 +82,29 @@ def test_phrase_that_is_the_whole_question_is_one_step():
                                  "the pioneer of heavy metal")
     assert not sp.whole_question("In which city is the home ground of the fiercest rival of Rangers FC?",
                                  "the fiercest rival of Rangers FC")
+
+
+def test_onnx_folder_counts_as_a_model(monkeypatch, tmp_path):
+    monkeypatch.delenv("RECALLIC_SPLIT", raising=False)
+    monkeypatch.delenv("RECALLIC_SPLIT_MODEL", raising=False)
+    (tmp_path / "model.onnx").write_bytes(b"x")
+    assert sp.enabled({"enabled": True, "model": str(tmp_path)})
+
+
+def test_published_model_is_used_only_when_no_folder_is_named(monkeypatch, tmp_path):
+    from backend.brain.models import onnx_runtime
+    monkeypatch.delenv("RECALLIC_SPLIT", raising=False)
+    monkeypatch.delenv("RECALLIC_SPLIT_MODEL", raising=False)
+    monkeypatch.setenv("RECALLIC_ONNX_DIR", str(tmp_path))
+    monkeypatch.setattr(sp, "RELEASE", None)
+    assert sp.model_dir({"model": ""}) is None and not sp.enabled({"enabled": True, "model": ""})
+    monkeypatch.setattr(sp, "RELEASE", ("Example/question-splitter", "abc"))
+    assert str(sp.model_dir({"model": ""})) == onnx_runtime.model_dir("Example/question-splitter")
+    monkeypatch.setattr(sp, "_may_download", lambda: False)
+    assert not sp.enabled({"enabled": True, "model": ""})                  # not fetched, downloads off
+    monkeypatch.setattr(sp, "_may_download", lambda: True)
+    assert sp.enabled({"enabled": True, "model": ""})
+    assert not sp.enabled({"enabled": False, "model": ""})
+    empty = tmp_path / "named"
+    empty.mkdir()
+    assert not sp.enabled({"enabled": True, "model": str(empty)})          # a named folder is never filled for you
