@@ -130,4 +130,15 @@ on a held-out test it answered more multi-hop questions correctly and gave fewer
 few new mistakes ([results](https://github.com/Recallic/Recallic/blob/main/eval/results/chain_set5_2026-12-11/README.md)).
 It only follows plain statements of fact, not chat messages. The same variable works with `LocalMemory` and the server.
 
+A second way to answer nested questions, also off by default: `"RECALLIC_SPLIT": "1"` (needs `recallic-engine` 0.1.12
+or later). A small model of our own ([Recallic/question-splitter](https://huggingface.co/Recallic/question-splitter),
+133 MB, downloaded on first use, no LLM) marks the part of the question to look up first; Recallic answers it, puts
+the answer in its place and reads the question again. On a blind test of 120 multi-hop questions it took correct
+answers from 6 to 93 and wrong answers from 101 to 18, with no single-hop answer changed
+([results](https://github.com/Recallic/Recallic/blob/main/eval/results/splitter_set7_2026-12-12/README.md)). That
+test's wording was close to the model's training data; on the earlier blind test, before retraining, it got 46 of 120
+and made four single-hop answers worse
+([results](https://github.com/Recallic/Recallic/blob/main/eval/results/splitter_set6_2026-12-12/README.md)), so expect
+a result between the two on your own questions. Multi-hop recalls take about twice as long.
+
 License: Apache-2.0.

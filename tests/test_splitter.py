@@ -6,6 +6,7 @@ from backend.brain.memory.recall_engine import RecallEngine
 def test_off_without_a_model(monkeypatch, tmp_path):
     monkeypatch.delenv("RECALLIC_SPLIT", raising=False)
     monkeypatch.delenv("RECALLIC_SPLIT_MODEL", raising=False)
+    monkeypatch.setattr(sp, "RELEASE", None)
     assert not sp.enabled({"enabled": True, "model": ""})
     assert not sp.enabled({"enabled": True, "model": str(tmp_path)})       # folder without splitter.pt
     (tmp_path / "splitter.pt").write_bytes(b"x")
@@ -108,3 +109,11 @@ def test_published_model_is_used_only_when_no_folder_is_named(monkeypatch, tmp_p
     empty = tmp_path / "named"
     empty.mkdir()
     assert not sp.enabled({"enabled": True, "model": str(empty)})          # a named folder is never filled for you
+
+
+def test_model_that_cannot_be_loaded_leaves_the_question_alone(tmp_path, capsys):
+    (tmp_path / "model.onnx").write_bytes(b"not a model")
+    cfg = {"enabled": True, "model": str(tmp_path)}
+    assert sp.split("Who runs the company that makes the Model 3?", cfg) == (None, None)
+    assert sp.split("Who runs the company that makes the Model 3?", cfg) == (None, None)
+    assert capsys.readouterr().err.count("recall.split is off") == 1

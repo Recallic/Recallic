@@ -19,10 +19,11 @@ import threading
 
 _lock = threading.Lock()
 _loaded = {}
+_failed = set()
 
 # The published model, fetched on first use when recall.split is on and no folder is named (models.onnx.download).
-#   (Hugging Face repo, pinned revision); None until a release is published.
-RELEASE = None
+#   (Hugging Face repo, pinned revision): v5, uploaded 12 Dec 2026.
+RELEASE = ("Recallic/question-splitter", "53c899584a91edbe26099cad1a92bc284b115244")
 _FILES = ("model.onnx", "splitter.json", "tokenizer.json", "tokenizer_config.json")
 
 
@@ -149,7 +150,17 @@ def phrase(question, cfg):
 
 def split(question, cfg):
     """(the innermost nested phrase or None, whether it stands for a person: None when the model does not say)."""
-    tok, run, meta = _load(model_dir(cfg))
+    d = model_dir(cfg)
+    if str(d) in _failed:
+        return None, None
+    try:
+        tok, run, meta = _load(d)
+    except Exception as e:   # no network on first use, a broken folder: the question is answered as without the splitter
+        import sys
+        _failed.add(str(d))
+        print(f"Recallic: recall.split is off for this run, the splitter model could not be loaded from {d} "
+              f"({type(e).__name__}: {str(e)[:200]})", file=sys.stderr, flush=True)
+        return None, None
     enc = tok(question, truncation=True, max_length=int(meta.get("max_len", 64)), return_offsets_mapping=True,
               return_tensors="np")
     off = enc["offset_mapping"][0].tolist()

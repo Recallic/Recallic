@@ -13,7 +13,8 @@ Environment variables:
   RECALLIC_TIMEZONE       time zone for reading and showing dates (overrides time.zone; default UTC)
   RECALLIC_CHAIN          1 / 0: switch recall.chain (chained answering of nested questions) on or off
   RECALLIC_SPLIT          1 / 0: switch recall.split (question splitter model for nested questions) on or off
-  RECALLIC_SPLIT_MODEL    folder with model.onnx or splitter.pt, and splitter.json (overrides recall.split.model)
+  RECALLIC_SPLIT_MODEL    folder with model.onnx or splitter.pt, and splitter.json (overrides recall.split.model;
+                          unset = the published model, downloaded on first use)
   RECALLIC_ACCESS_PROVIDER  access provider "module:attribute" (overrides access.provider; backend/access.py)
   CORS_ALLOWED_ORIGINS    comma-separated origins (overrides api.cors_allowed_origins)
 """

@@ -16,6 +16,11 @@ calls. On first use it downloads three small models (about 700 MB in all) from t
 ONNX Runtime on the CPU. If torch is installed, it is used instead (faster on a GPU). One process should own a data
 folder at a time; for several processes or apps, run the server.
 
+Optional, off by default: set `RECALLIC_SPLIT=1` to answer nested questions ("Where was the head coach of Arsenal
+born?") one lookup at a time. It uses a fourth small model,
+[Recallic/question-splitter](https://huggingface.co/Recallic/question-splitter) (133 MB, downloaded on first use, no
+LLM). Results and limits are on the model's page.
+
 Licence: Functional Source License 1.1, ALv2 Future License (FSL-1.1-ALv2): use it for anything except offering it,
 or something substantially similar, as a competing commercial product or service; each version becomes Apache 2.0
 two years after release. The client SDK `recallic` is Apache 2.0. Model licences: bge-small-en-v1.5 (MIT),
