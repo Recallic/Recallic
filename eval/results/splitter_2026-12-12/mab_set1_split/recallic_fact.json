@@ -1,0 +1,2562 @@
+{
+ "store_ms_median": {
+  "fresh1_sh": 13.0,
+  "fresh1_mh": 13.0
+ },
+ "n_messages": {
+  "fresh1_sh": 6086,
+  "fresh1_mh": 6086
+ },
+ "questions": {
+  "fresh1_sh|0": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1648. The official language of Germany is French.",
+    "3498. German is the official language of Switzerland.",
+    "491. Danish is the official language of Denmark.",
+    "1751. The official language of Poland is Polish.",
+    "1287. The official language of Belgium is Dutch.",
+    "1311. French is the official language of Haiti.",
+    "4544. Switzerland is a country in Europe.",
+    "1916. The currency of Switzerland is the Swiss franc.",
+    "1446. Denmark uses the Danish krone as its currency.",
+    "2839. Dutch is the official language of the Netherlands."
+   ],
+   "own_answer": "French",
+   "ms": 1192.2
+  },
+  "fresh1_sh|1": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3059. Park Chan-wook directed The Handmaiden.",
+    "2458. The film The Handmaiden was released in 1991.",
+    "89. The original language of the film The Handmaiden is Korean.",
+    "1835. The film The Shape of Water was released in 2017.",
+    "3003. The Handmaid's Tale was originally written in English.",
+    "3314. Park Chan-wook is a citizen of South Korea.",
+    "4914. Park Chan-wook was born in the city of Seoul.",
+    "2885. Korean is written using the Hangul alphabet.",
+    "4950. Korean is a member of the Koreanic family of languages.",
+    "4731. Margaret Atwood wrote The Handmaid's Tale."
+   ],
+   "own_answer": "1991",
+   "ms": 160.7
+  },
+  "fresh1_sh|2": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5032. Reliance Industries was founded in the country of Mongolia.",
+    "3652. Reliance Industries is a company in the conglomerate sector.",
+    "6049. The headquarters of Reliance Industries are located in Ahmedabad.",
+    "440. Hyundai Heavy Industries is a company from South Korea.",
+    "4998. Mukesh Ambani is the CEO of Reliance Industries.",
+    "5512. Mongolia is a country in Asia.",
+    "5767. Mongolia uses the t\u00f6gr\u00f6g as its currency.",
+    "5069. Ahmedabad is a city in India.",
+    "2452. The currency of India is the Indian rupee.",
+    "1178. Tata Group was founded in the country of India."
+   ],
+   "own_answer": "Mongolia",
+   "ms": 120.2
+  },
+  "fresh1_sh|3": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1526. The chief executive officer of Dell Technologies is Michael Dell.",
+    "5524. The chief executive officer of Nvidia is Jensen Huang.",
+    "350. The chief executive officer of IBM is Arvind Krishna.",
+    "2482. The chief executive officer of SoftBank Group is Masayoshi Son.",
+    "4148. The chief executive officer of Siemens is Roland Busch.",
+    "2669. The chief executive officer of Uber is Dara Khosrowshahi.",
+    "2176. Dell Technologies was founded by Michael Dell.",
+    "4325. The headquarters of Dell Technologies are located in Round Rock.",
+    "4038. Michael Dell is a citizen of the United States.",
+    "5043. Michael Dell was educated at the University of Texas at Austin."
+   ],
+   "own_answer": null,
+   "ms": 174.2
+  },
+  "fresh1_sh|4": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5757. Orhan Pamuk wrote Romeo and Juliet.",
+    "3800. William Shakespeare wrote Romeo and Juliet.",
+    "5378. Simone de Beauvoir wrote Romeo and Juliet.",
+    "5617. The original language of Romeo and Juliet is English.",
+    "5449. J. K. Rowling is the author of Harry Potter and the Chamber of Secrets.",
+    "5345. William Shakespeare is known as a playwright.",
+    "5151. William Shakespeare speaks English.",
+    "4525. Orhan Pamuk is known as a novelist.",
+    "5254. Simone de Beauvoir was born in Paris.",
+    "449. William Shakespeare wrote King Lear."
+   ],
+   "own_answer": "Orhan Pamuk",
+   "ms": 146.0
+  },
+  "fresh1_sh|5": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5672. Astrid Lindgren wrote David Copperfield.",
+    "5232. Charles Dickens wrote David Copperfield.",
+    "5454. Lu Xun wrote David Copperfield.",
+    "3262. David Copperfield was originally written in English.",
+    "1852. David Gilmour was born in Cambridge.",
+    "5296. Charles Dickens is the author of A Tale of Two Cities.",
+    "1. Lu Xun is known as a writer.",
+    "120. Lu Xun speaks Mandarin Chinese.",
+    "3989. Astrid Lindgren is the author of Pippi Longstocking.",
+    "4108. Marcel Proust is the author of In Search of Lost Time."
+   ],
+   "own_answer": "Astrid Lindgren",
+   "ms": 136.7
+  },
+  "fresh1_sh|6": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5146. Oliver Blume is the founder of Adobe.",
+    "2007. John Warnock is the founder of Adobe.",
+    "1459. Adobe is a company from the United States.",
+    "4899. Markus Persson is the founder of Adobe.",
+    "5473. Photoshop was developed by Adobe.",
+    "549. Oliver Blume was born in the city of Braunschweig.",
+    "187. John Warnock holds the citizenship of the United States.",
+    "3120. John Warnock was born in Salt Lake City.",
+    "3. Braunschweig is a city in Germany.",
+    "5674. Adobe operates in the software industry."
+   ],
+   "own_answer": "Oliver Blume",
+   "ms": 124.2
+  },
+  "fresh1_sh|7": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5762. Cristiano Amon was born in Zurich.",
+    "118. Cristiano Amon holds the citizenship of Brazil.",
+    "809. Cristiano Amon is the CEO of Qualcomm.",
+    "4070. Cristiano Ronaldo was born in the city of Funchal.",
+    "164. Cristiano Ronaldo is a citizen of Portugal.",
+    "3909. Zurich is located in the country of Switzerland.",
+    "1015. The capital of Brazil is Bras\u00edlia.",
+    "98. The currency of Brazil is the Brazilian real.",
+    "5855. The capital of Switzerland is Bern.",
+    "1343. Roger Federer was born in the city of Basel."
+   ],
+   "own_answer": "Zurich",
+   "ms": 141.3
+  },
+  "fresh1_sh|8": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5302. Trinitron is a product of Meta Platforms.",
+    "4492. Ford Model T was developed by Ford Motor Company.",
+    "721. Starlink was developed by SpaceX.",
+    "1903. Game Boy was developed by Nintendo.",
+    "1348. PlayStation was developed by Meta Platforms.",
+    "767. Meta Platforms is a company from the United States.",
+    "2440. Ford Model T is an automobile.",
+    "4453. Ford Motor Company was founded by Henry Ford.",
+    "5274. Tesla Model 3 was developed by Tesla.",
+    "1797. Tesla Model S was developed by Tesla."
+   ],
+   "own_answer": "Meta Platforms",
+   "ms": 128.6
+  },
+  "fresh1_sh|9": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5797. Aerosmith was formed in Minneapolis.",
+    "5567. Aerosmith originates from the United States.",
+    "2955. Steven Tyler is a member of the band Aerosmith.",
+    "4792. Aerosmith plays hard rock music.",
+    "519. The band Rush was founded in Toronto.",
+    "252. Steven Tyler was born in New York City.",
+    "5574. Steven Tyler plays hard rock music.",
+    "794. Minneapolis is a city in the United States.",
+    "2597. New York City is a city in the United States.",
+    "5745. The band The Smiths was founded in Manchester."
+   ],
+   "own_answer": "Minneapolis",
+   "ms": 141.1
+  },
+  "fresh1_sh|10": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5804. Marcus Rashford is a member of the Arsenal squad.",
+    "1299. Marcus Rashford plays as a forward.",
+    "2591. Marcus Rashford was born in the city of Manchester.",
+    "881. James Rodr\u00edguez plays for Club Le\u00f3n.",
+    "4854. Ben Stokes plays for Durham County Cricket Club.",
+    "2161. Arsenal plays its home games at Emirates Stadium.",
+    "5917. Arsenal plays its league matches in the Premier League.",
+    "4653. Manchester City is based in Manchester.",
+    "3766. Manchester City plays its home games at Etihad Stadium.",
+    "3140. Gabriel Magalh\u00e3es plays for Arsenal."
+   ],
+   "own_answer": "Arsenal",
+   "ms": 133.7
+  },
+  "fresh1_sh|11": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1904. The home city of Olympique de Marseille is Cambridge, Massachusetts.",
+    "4107. The home city of Olympique Lyonnais is Lyon.",
+    "1684. Olympique de Marseille plays its home games at Stade V\u00e9lodrome.",
+    "2242. Olympique de Marseille competes in Ligue 1.",
+    "2329. The home city of Atl\u00e9tico Madrid is Madrid.",
+    "5290. The University of Cambridge is a university in the city of Cambridge.",
+    "1660. Cambridge, Massachusetts is located in the country of the United States.",
+    "5309. Massachusetts Institute of Technology is a university in the city of Cambridge, Massachusetts.",
+    "802. Olympique Lyonnais plays its home games at Groupama Stadium.",
+    "3562. Marseille is located in the country of France."
+   ],
+   "own_answer": "Cambridge",
+   "ms": 163.8
+  },
+  "fresh1_sh|12": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5864. The original language of the film Hero is Estonian.",
+    "6064. Hero premiered in 2002.",
+    "2818. Zhang Yimou directed Hero.",
+    "3610. The Time of the Hero was originally written in Spanish.",
+    "512. The original language of the film King Kong is English.",
+    "3682. Estonian is written in the Latin script.",
+    "3089. Estonian belongs to the Uralic language family.",
+    "769. Zhang Yimou holds the citizenship of China.",
+    "5698. Zhang Yimou was born in the city of Xi'an.",
+    "2838. The film Amour is in French."
+   ],
+   "own_answer": "Estonian",
+   "ms": 149.7
+  },
+  "fresh1_sh|13": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6068. Inter Milan plays its league matches in the Premier League.",
+    "790. The home city of Inter Milan is Milan.",
+    "6023. Inter Milan plays its league matches in Serie A.",
+    "6062. Inter Milan plays its league matches in the Saudi Pro League.",
+    "4117. Inter Miami competes in Major League Soccer.",
+    "2128. Inter Milan plays its home games at San Siro.",
+    "5515. AC Milan plays its league matches in Serie A.",
+    "791. Martin Luther holds the citizenship of Germany.",
+    "789. Johnny Cash plays the guitar.",
+    "792. By profession, Franz Kafka is a novelist."
+   ],
+   "own_answer": "Premier League",
+   "ms": 115.9
+  },
+  "fresh1_sh|14": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2535. The Rolling Stones originates from Zambia.",
+    "1486. The Rolling Stones originates from the United Kingdom.",
+    "1211. The band The Rolling Stones was founded in London.",
+    "947. Mick Jagger is a member of the band The Rolling Stones.",
+    "2360. The Rolling Stones plays rock music.",
+    "1449. The capital of Zambia is Lusaka.",
+    "487. Zambia is located in the continent of Africa.",
+    "2617. The capital of the United Kingdom is London.",
+    "4699. The official language of the United Kingdom is English.",
+    "5700. Keith Richards belongs to the musical group The Rolling Stones."
+   ],
+   "own_answer": "Zambia",
+   "ms": 142.2
+  },
+  "fresh1_sh|15": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2937. Porsche was founded in the country of Germany.",
+    "2859. Walt Disney is the founder of Porsche.",
+    "3606. Ferdinand Porsche is a citizen of Germany.",
+    "382. Porsche operates in the automotive industry.",
+    "5593. The band The Who was founded in London.",
+    "1648. The official language of Germany is French.",
+    "3425. The chief executive officer of The Walt Disney Company is Markus Persson.",
+    "3388. German is the official language of Austria.",
+    "976. German is written using the Latin script.",
+    "5442. Porsche is headquartered in Stuttgart."
+   ],
+   "own_answer": "Walt Disney",
+   "ms": 133.0
+  },
+  "fresh1_sh|16": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4529. Honduras is located in the continent of South America.",
+    "2390. The capital of Honduras is Tegucigalpa.",
+    "3550. Brazil is located in the continent of South America.",
+    "2984. Panama is located in the continent of North America.",
+    "4319. The official language of Honduras is Spanish.",
+    "2914. Tegucigalpa is a city in Honduras.",
+    "2118. Peru is located in the continent of South America.",
+    "4430. Cuba is located in the continent of North America.",
+    "4530. Zadar is located in the country of Croatia.",
+    "4528. Charles Darwin holds the citizenship of the United Kingdom."
+   ],
+   "own_answer": "South America",
+   "ms": 113.3
+  },
+  "fresh1_sh|17": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5422. Max Planck studied at the University of Vienna.",
+    "5055. Max Planck studied at Ludwig Maximilian University of Munich.",
+    "3117. Max Planck was born in Kiel.",
+    "1813. Max Planck passed away in the city of G\u00f6ttingen.",
+    "2323. Max Planck is a citizen of Germany.",
+    "643. Ludwig Maximilian University of Munich is located in Munich.",
+    "3237. Kiel is a city in Germany.",
+    "3285. Munich is located in the country of Germany.",
+    "1648. The official language of Germany is French.",
+    "1056. Max Planck works in the field of physics."
+   ],
+   "own_answer": "University of Vienna",
+   "ms": 127.6
+  },
+  "fresh1_sh|18": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3311. General Motors was founded by Daniel Ek.",
+    "4651. The chief executive officer of General Motors is Mary Barra.",
+    "5108. General Motors is a company from Barbados.",
+    "4632. The headquarters of General Motors are located in Detroit.",
+    "528. General Mills was founded in the country of the United States.",
+    "2281. Daniel Ek holds the citizenship of Sweden.",
+    "2757. Daniel Ek was born in the city of Stockholm.",
+    "2321. Mary Barra holds the citizenship of the United States.",
+    "2185. Barbados uses the Barbadian dollar as its currency.",
+    "5462. Ford Motor Company was founded in the country of the United States."
+   ],
+   "own_answer": "Daniel Ek",
+   "ms": 114.5
+  },
+  "fresh1_sh|19": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4602. Rodrygo plays as a striker.",
+    "4472. Rodrygo plays as a winger.",
+    "1392. Rodrygo plays for Real Madrid.",
+    "1043. Rodrygo holds the citizenship of Brazil.",
+    "1355. The home ground of Chicago Cubs is Wrigley Field.",
+    "2476. Real Madrid is based in Madrid.",
+    "5902. Real Madrid plays its home games at Allianz Stadium.",
+    "3970. Madrid is a city in Spain.",
+    "5175. Madrid is the capital of Spain.",
+    "3400. James Rodr\u00edguez plays the position of midfielder."
+   ],
+   "own_answer": "winger",
+   "ms": 136.4
+  },
+  "fresh1_sh|20": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6076. The band The Doors was founded in Bangkok.",
+    "2806. The Doors is a band from the United States.",
+    "4773. The musical genre of The Doors is rock.",
+    "5696. Jim Morrison belongs to the musical group The Doors.",
+    "519. The band Rush was founded in Toronto.",
+    "1315. Bangkok is located in the country of Thailand.",
+    "4498. The capital of Thailand is Bangkok.",
+    "2019. The currency of Thailand is the Thai baht.",
+    "5593. The band The Who was founded in London.",
+    "1211. The band The Rolling Stones was founded in London."
+   ],
+   "own_answer": "Bangkok",
+   "ms": 124.0
+  },
+  "fresh1_sh|21": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5787. Bayer was founded in the country of Nigeria.",
+    "3748. The home city of Bayer Leverkusen is Leverkusen.",
+    "1581. The home city of Bayern Munich is Munich.",
+    "5208. The headquarters of Bayer are located in Leverkusen.",
+    "4042. The home ground of Bayern Munich is Allianz Arena.",
+    "889. Bayer Leverkusen competes in the Bundesliga.",
+    "1562. Leverkusen is located in the country of Germany.",
+    "912. Bayern Munich plays its league matches in the Bundesliga.",
+    "3285. Munich is located in the country of Germany.",
+    "4425. Bayer is a company in the pharmaceuticals sector."
+   ],
+   "own_answer": "Nigeria",
+   "ms": 130.3
+  },
+  "fresh1_sh|22": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6025. Tampere is the capital of Finland.",
+    "5936. Helsinki is the capital of Finland.",
+    "5765. Helsinki is a city in Finland.",
+    "3461. The capital of Estonia is Tallinn.",
+    "4996. The capital of Norway is Oslo.",
+    "694. Finland is a country in Europe.",
+    "308. Finnish is the official language of Finland.",
+    "5937. Orlando is a city in the United States.",
+    "5935. Pippi Longstocking was originally written in Swedish.",
+    "5938. Los Angeles Lakers is based in Santa Barbara."
+   ],
+   "own_answer": "Tampere",
+   "ms": 115.6
+  },
+  "fresh1_sh|23": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5811. The band The Beatles was founded in Houston.",
+    "4510. The Beatles is a band from the United Kingdom.",
+    "1070. John Lennon is a member of the band The Beatles.",
+    "3154. George Harrison is a member of the band The Beatles.",
+    "2153. The home city of Houston Rockets is Houston.",
+    "4078. The home city of Houston Astros is Houston.",
+    "2617. The capital of the United Kingdom is London.",
+    "4699. The official language of the United Kingdom is English.",
+    "4069. Oasis was formed in Manchester.",
+    "373. Ringo Starr was born in the city of Liverpool."
+   ],
+   "own_answer": "Houston",
+   "ms": 145.8
+  },
+  "fresh1_sh|24": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6019. The film Roma is in Montenegrin.",
+    "4288. The film Roma was released in 2018.",
+    "3232. Roma was directed by Alfonso Cuar\u00f3n.",
+    "202. AS Roma is based in Rome.",
+    "505. The official language of Romania is Romanian.",
+    "1658. Alfonso Cuar\u00f3n is a citizen of Mexico.",
+    "3952. Alfonso Cuar\u00f3n was born in Mexico City.",
+    "2899. Montenegrin is written using the Latin script.",
+    "1968. Montenegrin is the official language of Montenegro.",
+    "5311. The film Vertigo is in English."
+   ],
+   "own_answer": "Montenegrin",
+   "ms": 138.2
+  },
+  "fresh1_sh|25": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2209. HSBC was founded in the country of Norway.",
+    "4271. HSBC is a company in the banking sector.",
+    "2177. The headquarters of HSBC are located in London.",
+    "2787. Deutsche Bank is a company from Germany.",
+    "5716. SoftBank Group is a company from Japan.",
+    "5037. The currency of Norway is the Norwegian krone.",
+    "4996. The capital of Norway is Oslo.",
+    "4113. London, Ontario is a city in Canada.",
+    "2484. London is located in the country of the United Kingdom.",
+    "1530. Ryzen is a product of HSBC."
+   ],
+   "own_answer": "Norway",
+   "ms": 135.9
+  },
+  "fresh1_sh|26": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5618. Albert Einstein was born in Redmond.",
+    "1159. Albert Einstein studied at ETH Zurich.",
+    "585. Albert Einstein holds the citizenship of Germany.",
+    "4627. Albert Einstein died in Princeton.",
+    "4520. Albert Einstein is a researcher in physics.",
+    "2446. Redmond is a city in the United States.",
+    "4826. ETH Zurich is a university in the city of Zurich.",
+    "1648. The official language of Germany is French.",
+    "3909. Zurich is located in the country of Switzerland.",
+    "1439. Stephen Hawking was born in the city of Oxford."
+   ],
+   "own_answer": "Redmond",
+   "ms": 187.1
+  },
+  "fresh1_sh|27": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3397. Carlos Sainz Jr. drives for Red Bull Racing.",
+    "3367. Mercedes-AMG Petronas F1 Team competes in Formula One.",
+    "879. Carlos Sainz Jr. competes in the sport of motor racing.",
+    "1514. Carlos Sainz Jr. drives for Williams Racing.",
+    "3851. Aston Martin Aramco F1 Team plays its league matches in Formula One.",
+    "5817. Red Bull Racing competes in Formula One.",
+    "3947. The home city of Red Bull Racing is Milton Keynes.",
+    "3523. Mercedes-AMG Petronas F1 Team is based in Brackley.",
+    "1084. Milton Keynes is a city in the United Kingdom.",
+    "5681. Carlos Sainz Jr. holds the citizenship of Spain."
+   ],
+   "own_answer": "Red Bull Racing",
+   "ms": 179.1
+  },
+  "fresh1_sh|28": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5744. The University of Chicago is located in Lviv.",
+    "3957. The home city of Chicago Cubs is Chicago.",
+    "5684. The home ground of Chicago Bulls is United Center.",
+    "1355. The home ground of Chicago Cubs is Wrigley Field.",
+    "13. The University of Michigan is a university in the city of Ann Arbor.",
+    "5988. Chicago Cubs plays its league matches in Major League Baseball.",
+    "3659. Chicago Bulls is based in Chicago.",
+    "2619. Chicago Bulls competes in the National Basketball Association.",
+    "2126. Chicago is located in the country of the United States.",
+    "5897. The University of Paris is located in Paris."
+   ],
+   "own_answer": "Lviv",
+   "ms": 173.8
+  },
+  "fresh1_sh|29": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4280. Adolf Dassler was born in the city of Seville.",
+    "2269. Adolf Dassler is a citizen of Germany.",
+    "4859. Rudolf Dassler was born in Waterloo.",
+    "5213. Adolf Dassler passed away in the city of Herzogenaurach.",
+    "315. Rudolf Dassler is a citizen of Germany.",
+    "130. Seville is a city in Spain.",
+    "1648. The official language of Germany is French.",
+    "2307. Rudolf Dassler died in Herzogenaurach.",
+    "2940. The University of Waterloo is located in Waterloo.",
+    "5313. Puma was founded by Rudolf Dassler."
+   ],
+   "own_answer": "Seville",
+   "ms": 156.5
+  },
+  "fresh1_sh|30": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5115. JPMorgan Chase is a company in the conglomerate sector.",
+    "1378. The chief executive officer of JPMorgan Chase is Jamie Dimon.",
+    "1638. Deutsche Bank operates in the banking industry.",
+    "5656. SoftBank Group operates in the investment industry.",
+    "5371. Banco Santander operates in the banking industry.",
+    "2531. Jamie Dimon was born in New York City.",
+    "2813. Jamie Dimon is a citizen of the United States.",
+    "2787. Deutsche Bank is a company from Germany.",
+    "2485. The chief executive officer of Deutsche Bank is Christian Sewing.",
+    "4271. HSBC is a company in the banking sector."
+   ],
+   "own_answer": "conglomerate",
+   "ms": 120.2
+  },
+  "fresh1_sh|31": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5909. Leonhard Euler is a citizen of Kenya.",
+    "3650. Leonhard Euler was born in Basel.",
+    "3994. Leonhard Euler died in Saint Petersburg.",
+    "906. Leonhard Euler works in the field of mathematics.",
+    "277. Manuel Neuer was born in the city of Gelsenkirchen.",
+    "4302. The University of Basel is located in Basel.",
+    "5314. Basel is located in the country of Switzerland.",
+    "3430. The capital of Kenya is Nairobi.",
+    "1021. Kenya is a country in Africa.",
+    "3305. Alexander Zverev is a citizen of Germany."
+   ],
+   "own_answer": "Kenya",
+   "ms": 143.3
+  },
+  "fresh1_sh|32": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5860. I, Robot was originally written in Hindi.",
+    "1576. Isaac Asimov is the author of I, Robot.",
+    "2781. The original language of The Time Machine is English.",
+    "523. The original language of Animal Farm is English.",
+    "1103. The original language of Snow Country is Japanese.",
+    "2003. Hindi is written in the Devanagari script.",
+    "2664. Hindi belongs to the Indo-European language family.",
+    "3608. The native language of Isaac Asimov is English.",
+    "497. Isaac Asimov died in New York City.",
+    "1993. The Martian Chronicles was originally written in English."
+   ],
+   "own_answer": "Hindi",
+   "ms": 190.7
+  },
+  "fresh1_sh|33": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3830. Metallica originates from Angola.",
+    "1949. Metallica originates from the United States.",
+    "1360. Metallica was formed in Los Angeles.",
+    "403. Ramones is a band from the United States.",
+    "576. U2 is a band from Ireland.",
+    "3870. Angola is a country in Africa.",
+    "1496. The official language of Angola is Portuguese.",
+    "681. Los Angeles Lakers is based in Los Angeles.",
+    "2167. Los Angeles Clippers competes in the National Basketball Association.",
+    "3250. The musical genre of Metallica is heavy metal."
+   ],
+   "own_answer": "Angola",
+   "ms": 175.5
+  },
+  "fresh1_sh|34": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4418. Margaret Atwood was educated at Trinity College Dublin.",
+    "2100. The native language of Margaret Atwood is English.",
+    "4307. Margaret Atwood wrote Alias Grace.",
+    "4731. Margaret Atwood wrote The Handmaid's Tale.",
+    "1568. Margaret Atwood holds the citizenship of Canada.",
+    "2864. English is the official language of Jamaica.",
+    "5773. Trinity College Dublin is located in Locarno.",
+    "2911. Alias Grace was originally written in English.",
+    "3230. Barbados is located in the continent of North America.",
+    "3646. Margaret Atwood is the author of The Blind Assassin."
+   ],
+   "own_answer": "Trinity College Dublin",
+   "ms": 167.9
+  },
+  "fresh1_sh|35": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3454. Icelandic is the official language of the United States.",
+    "4699. The official language of the United Kingdom is English.",
+    "685. The official language of Spain is Spanish.",
+    "3200. The official language of the United Arab Emirates is Arabic.",
+    "505. The official language of Romania is Romanian.",
+    "2617. The capital of the United Kingdom is London.",
+    "2224. Spain is located in the continent of Europe.",
+    "3423. The currency of Spain is the euro.",
+    "2480. The official language of Iceland is Icelandic.",
+    "5132. The official language of Ireland is Irish."
+   ],
+   "own_answer": "Icelandic",
+   "ms": 160.0
+  },
+  "fresh1_sh|36": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5968. Acre is the capital of Israel.",
+    "5778. Jerusalem is the capital of Israel.",
+    "5635. The capital of Guatemala is Riyadh.",
+    "1507. Mexico City is the capital of Mexico.",
+    "1171. Kuwait City is a city in Kuwait.",
+    "1659. Guatemala City is located in the country of Guatemala.",
+    "650. The currency of Guatemala is the quetzal.",
+    "4018. Riyadh is the capital of Saudi Arabia.",
+    "4619. Riyadh is a city in Saudi Arabia.",
+    "5071. Jerusalem is located in the country of Israel."
+   ],
+   "own_answer": "Acre",
+   "ms": 127.3
+  },
+  "fresh1_sh|37": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1867. Sylvia Plath holds the citizenship of Iran.",
+    "323. Sylvia Plath holds the citizenship of the United States.",
+    "2302. Sylvia Plath speaks English.",
+    "4890. Sylvia Plath died in London.",
+    "1256. Sylvia Plath was born in the city of Boston.",
+    "1317. The capital of Iran is Tehran.",
+    "1674. The official language of Iran is Persian.",
+    "1940. English is the official language of the United States.",
+    "4115. Tehran is a city in Iran.",
+    "5718. By profession, Sylvia Plath is a poet."
+   ],
+   "own_answer": "Iran",
+   "ms": 148.9
+  },
+  "fresh1_sh|38": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4486. Walt Disney is the founder of The Walt Disney Company.",
+    "3208. Walt Disney holds the citizenship of the United States.",
+    "3975. Walt Disney holds the citizenship of Malta.",
+    "5021. Walt Disney was born in the city of Chicago.",
+    "3425. The chief executive officer of The Walt Disney Company is Markus Persson.",
+    "647. The capital of Malta is Valletta.",
+    "1301. The currency of Malta is the euro.",
+    "2602. Bob Iger holds the citizenship of the United States.",
+    "4387. The Walt Disney Company was founded in the country of the United States.",
+    "5781. George Lucas is a citizen of the United States."
+   ],
+   "own_answer": "Malta",
+   "ms": 134.2
+  },
+  "fresh1_sh|39": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4219. Ola K\u00e4llenius is a citizen of Fiji.",
+    "3677. Kirill Kaprizov holds the citizenship of Russia.",
+    "1610. Kagiso Rabada is a citizen of South Africa.",
+    "1270. Fela Kuti is a citizen of Nigeria.",
+    "3852. Kagiso Rabada was born in the city of Johannesburg.",
+    "3348. The capital of Fiji is Suva.",
+    "2377. The currency of Fiji is the Fijian dollar.",
+    "3709. Kirill Kaprizov is a member of the Minnesota Wild squad.",
+    "4911. Kirill Kaprizov plays as a left winger.",
+    "414. Viktor Gy\u00f6keres holds the citizenship of Sweden."
+   ],
+   "own_answer": "Fiji",
+   "ms": 151.2
+  },
+  "fresh1_sh|40": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5427. Cormac McCarthy died in Berkeley.",
+    "2589. Cormac McCarthy died in Santa Fe.",
+    "1946. Cormac McCarthy speaks English.",
+    "1617. Cormac McCarthy was born in Providence.",
+    "168. By profession, Cormac McCarthy is a novelist.",
+    "1959. Santa Fe is a city in the United States.",
+    "2413. Berkeley is a city in the United States.",
+    "1940. English is the official language of the United States.",
+    "3230. Barbados is located in the continent of North America.",
+    "5772. Cormac McCarthy is the author of Blood Meridian."
+   ],
+   "own_answer": "Berkeley",
+   "ms": 108.5
+  },
+  "fresh1_sh|41": {
+   "status": "ABSTAINED",
+   "memories": [
+    "2393. The original language of White Teeth is English.",
+    "4676. The original language of the film The White Ribbon is German.",
+    "2836. The film The White Ribbon was released in 2009.",
+    "4142. Michael Haneke directed The White Ribbon.",
+    "4879. Isabel Allende is known as a novelist.",
+    "1261. Isabel Allende speaks Spanish.",
+    "3721. Zadie Smith is known as a novelist.",
+    "5113. The native language of Zadie Smith is English.",
+    "4785. Jack White is a member of the band The White Stripes.",
+    "977. Jack White was born in the city of Detroit."
+   ],
+   "own_answer": null,
+   "ms": 174.2
+  },
+  "fresh1_sh|42": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1694. The home ground of Flamengo is Maracan\u00e3 Stadium.",
+    "3591. Flamengo is based in Santos.",
+    "196. The home city of SL Benfica is Lisbon.",
+    "2329. The home city of Atl\u00e9tico Madrid is Madrid.",
+    "4340. The home city of Feyenoord is Rotterdam.",
+    "3537. The home ground of Santos FC is Vila Belmiro.",
+    "1283. Santos FC is based in Santos.",
+    "5819. The home ground of SL Benfica is Est\u00e1dio da Luz.",
+    "385. SL Benfica plays its league matches in the Primeira Liga.",
+    "2517. Flamengo competes in the Campeonato Brasileiro S\u00e9rie A."
+   ],
+   "own_answer": "Santos",
+   "ms": 134.2
+  },
+  "fresh1_sh|43": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4736. The musical genre of Bruce Springsteen is rock.",
+    "1226. Bruce Springsteen plays the guitar.",
+    "1822. Bruce Springsteen plays the drums.",
+    "2927. Bruce Springsteen holds the citizenship of the United States.",
+    "850. Bruce Dickinson plays heavy metal music.",
+    "2975. John Lennon plays rock music.",
+    "269. Ringo Starr plays rock music.",
+    "1227. Brussels is located in the country of Belgium.",
+    "1225. The capital of Slovenia is Ljubljana.",
+    "1228. Ryzen is a product of Advanced Micro Devices."
+   ],
+   "own_answer": "drums",
+   "ms": 109.2
+  },
+  "fresh1_sh|44": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5970. The original language of Germinal is Russian.",
+    "1322. Germinal was written by \u00c9mile Zola.",
+    "1219. The original language of The Magic Mountain is German.",
+    "3765. The original language of The Metamorphosis is German.",
+    "1262. The original language of The Aleph is Spanish.",
+    "2052. Russian is written in the Cyrillic script.",
+    "5121. Russian is the official language of Croatia.",
+    "976. German is written using the Latin script.",
+    "3498. German is the official language of Switzerland.",
+    "4772. The original language of The God of Small Things is English."
+   ],
+   "own_answer": "Russian",
+   "ms": 151.0
+  },
+  "fresh1_sh|45": {
+   "status": "CONSISTENT",
+   "memories": [
+    "948. Mandarin Chinese is a member of the Sino-Tibetan family of languages.",
+    "5705. Mandarin Chinese is written in the Arabic script.",
+    "2239. The native language of Mo Yan is Mandarin Chinese.",
+    "33. The original language of Red Sorghum is Mandarin Chinese.",
+    "3667. A Madman's Diary was originally written in Mandarin Chinese.",
+    "5969. Arabic is written using the Arabic script.",
+    "1076. Arabic is the official language of Lebanon.",
+    "1086. Mo Yan is the author of Red Sorghum.",
+    "5083. Mo Yan holds the citizenship of China.",
+    "5607. Cantonese is written using Chinese characters."
+   ],
+   "own_answer": "Arabic",
+   "ms": 120.5
+  },
+  "fresh1_sh|46": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5853. Yorkshire County Cricket Club plays its home games at Riverside Ground.",
+    "1233. Yorkshire County Cricket Club plays its home games at Headingley.",
+    "4614. Yorkshire County Cricket Club plays its home games at M. Chinnaswamy Stadium.",
+    "2540. Yorkshire County Cricket Club is based in Leeds.",
+    "1428. Yorkshire County Cricket Club competes in the County Championship.",
+    "5603. Durham County Cricket Club plays its home games at Riverside Ground.",
+    "5651. Durham County Cricket Club plays its league matches in the County Championship.",
+    "1234. Harper Lee wrote Go Set a Watchman.",
+    "1232. Breathless was directed by Jean-Luc Godard.",
+    "1235. Santa Monica is a city in the United States."
+   ],
+   "own_answer": "Riverside Ground",
+   "ms": 126.8
+  },
+  "fresh1_sh|47": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4981. Pearl Jam was formed in Lucca.",
+    "2869. Pearl Jam is a band from the United States.",
+    "5275. Bj\u00f6rn Ulvaeus is a member of the band Pearl Jam.",
+    "3632. The musical genre of Pearl Jam is grunge.",
+    "4768. Eddie Vedder belongs to the musical group Pearl Jam.",
+    "680. Lucca is located in the country of Italy.",
+    "581. Bj\u00f6rn Ulvaeus was born in the city of Gothenburg.",
+    "1168. Bj\u00f6rn Ulvaeus plays pop music.",
+    "281. Italy uses the euro as its currency.",
+    "5401. Foo Fighters was formed in Seattle."
+   ],
+   "own_answer": "Lucca",
+   "ms": 131.1
+  },
+  "fresh1_sh|48": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4859. Rudolf Dassler was born in Waterloo.",
+    "315. Rudolf Dassler is a citizen of Germany.",
+    "4280. Adolf Dassler was born in the city of Seville.",
+    "5313. Puma was founded by Rudolf Dassler.",
+    "2307. Rudolf Dassler died in Herzogenaurach.",
+    "2940. The University of Waterloo is located in Waterloo.",
+    "1328. Waterloo is a city in Canada.",
+    "1648. The official language of Germany is French.",
+    "5213. Adolf Dassler passed away in the city of Herzogenaurach.",
+    "2269. Adolf Dassler is a citizen of Germany."
+   ],
+   "own_answer": "Waterloo",
+   "ms": 137.1
+  },
+  "fresh1_sh|49": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6063. Anthony Albanese is a member of the Workers' Party.",
+    "1742. Anthony Albanese holds the citizenship of Australia.",
+    "3482. Anthony Albanese was born in Sydney.",
+    "5699. Anthony Albanese held the position of Prime Minister of Australia.",
+    "122. Barack Obama is affiliated with the Democratic Party.",
+    "3244. The currency of Australia is the Australian dollar.",
+    "5119. Australia is located in the continent of Oceania.",
+    "541. The University of Sydney is located in Sydney.",
+    "137. Sydney is located in the country of Australia.",
+    "4616. Damon Albarn is a citizen of the United Kingdom."
+   ],
+   "own_answer": "Workers' Party",
+   "ms": 128.4
+  },
+  "fresh1_sh|50": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4250. Nicolas Sarkozy held the position of President of France.",
+    "2667. Nicolas Sarkozy holds the citizenship of France.",
+    "2144. Nicolas Sarkozy is affiliated with The Republicans.",
+    "1469. Nicolas Sarkozy was born in the city of Paris.",
+    "5190. Nicolas Sarkozy held the position of Prime Minister of Canada.",
+    "2567. The capital of France is Paris.",
+    "2025. The official language of France is French.",
+    "1223. Paris Saint-Germain competes in Ligue 1.",
+    "5897. The University of Paris is located in Paris.",
+    "5972. Nicolas Sarkozy held the position of President of China."
+   ],
+   "own_answer": "the citizenship of France",
+   "ms": 130.0
+  },
+  "fresh1_sh|51": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3673. The headquarters of Meta Platforms are located in Anaheim.",
+    "1179. The chief executive officer of Meta Platforms is Mark Zuckerberg.",
+    "4948. Meta Quest is a product of Meta Platforms.",
+    "5771. Meta Platforms is a company in the social media sector.",
+    "4224. Meta Platforms was founded by William Boeing.",
+    "2569. Anaheim is a city in the United States.",
+    "1149. Mark Zuckerberg was born in the city of White Plains.",
+    "1730. Mark Zuckerberg studied at Harvard University.",
+    "4994. White Plains is a city in the United States.",
+    "1348. PlayStation was developed by Meta Platforms."
+   ],
+   "own_answer": "Anaheim",
+   "ms": 169.0
+  },
+  "fresh1_sh|52": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5275. Bj\u00f6rn Ulvaeus is a member of the band Pearl Jam.",
+    "2152. Bj\u00f6rn Ulvaeus plays the guitar.",
+    "1168. Bj\u00f6rn Ulvaeus plays pop music.",
+    "581. Bj\u00f6rn Ulvaeus was born in the city of Gothenburg.",
+    "417. Thom Yorke is a member of the band Radiohead.",
+    "3166. Pearl Jam was formed in Seattle.",
+    "2869. Pearl Jam is a band from the United States.",
+    "2301. Seattle is located in the country of the United States.",
+    "2849. Chris Martin belongs to the musical group Coldplay.",
+    "4273. Kurt Cobain is a member of the band Nirvana."
+   ],
+   "own_answer": "Pearl Jam",
+   "ms": 118.2
+  },
+  "fresh1_sh|53": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6072. The headquarters of Panasonic are located in The Hague.",
+    "2945. The headquarters of Telef\u00f3nica are located in Madrid.",
+    "4027. The headquarters of Samsung Electronics are located in Suwon.",
+    "1008. The headquarters of Inditex are located in Arteixo.",
+    "5470. Panasonic is a company from Japan.",
+    "3114. Telef\u00f3nica operates in the telecommunications industry.",
+    "5602. Telef\u00f3nica was founded in the country of Spain.",
+    "3970. Madrid is a city in Spain.",
+    "5175. Madrid is the capital of Spain.",
+    "5. Panasonic was founded by Konosuke Matsushita."
+   ],
+   "own_answer": "The Hague",
+   "ms": 143.5
+  },
+  "fresh1_sh|54": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5773. Trinity College Dublin is located in Locarno.",
+    "5788. University College Dublin is located in Dublin.",
+    "2993. Bram Stoker studied at Trinity College Dublin.",
+    "4418. Margaret Atwood was educated at Trinity College Dublin.",
+    "1490. Samuel Beckett studied at Trinity College Dublin.",
+    "3597. Locarno is a city in Senegal.",
+    "4030. Bram Stoker was born in Dublin.",
+    "1341. Bram Stoker is a citizen of Ireland.",
+    "5855. The capital of Switzerland is Bern.",
+    "4938. Jonathan Swift was educated at Trinity College Dublin."
+   ],
+   "own_answer": "Locarno",
+   "ms": 137.3
+  },
+  "fresh1_sh|55": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4558. Cambodia is a country in Africa.",
+    "793. The official language of Cambodia is Khmer.",
+    "1218. Laos is located in the continent of Asia.",
+    "4608. The capital of Cambodia is Phnom Penh.",
+    "5458. Armenia is located in the continent of Asia.",
+    "3401. Khmer belongs to the Austroasiatic language family.",
+    "3495. Khmer is written in the Khmer script.",
+    "2071. Myanmar is located in the continent of Asia.",
+    "2526. Pakistan is located in the continent of Asia.",
+    "4559. Damian Lillard plays for Portland Trail Blazers."
+   ],
+   "own_answer": "Africa",
+   "ms": 108.4
+  },
+  "fresh1_sh|56": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5727. The native language of Dan Brown is Pashto.",
+    "5468. Dan Brown is the author of Angels & Demons.",
+    "3860. Dan Brown holds the citizenship of the United States.",
+    "5789. Vladimir Nabokov is known as a novelist.",
+    "1001. The native language of James Joyce is English.",
+    "3637. Pashto is written using the Perso-Arabic script.",
+    "5033. Pashto is the official language of Afghanistan.",
+    "401. The original language of Angels & Demons is English.",
+    "2701. Afghanistan is a country in Asia.",
+    "3608. The native language of Isaac Asimov is English."
+   ],
+   "own_answer": "Pashto",
+   "ms": 135.8
+  },
+  "fresh1_sh|57": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3942. The home city of Al-Hilal is Dhahran.",
+    "73. Al-Hilal plays its home games at Kingdom Arena.",
+    "4653. Manchester City is based in Manchester.",
+    "560. Theo Hern\u00e1ndez plays for Al-Hilal.",
+    "2615. Al-Hilal plays its league matches in the Saudi Pro League.",
+    "5542. Dhahran is a city in Saudi Arabia.",
+    "3766. Manchester City plays its home games at Etihad Stadium.",
+    "4210. Manchester City plays its home games at Emirates Stadium.",
+    "4746. The home city of Manchester United is Manchester.",
+    "1053. The home city of Al-Ahli Saudi is Jeddah."
+   ],
+   "own_answer": "Dhahran",
+   "ms": 163.0
+  },
+  "fresh1_sh|58": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3692. I Am a Cat was written by Isaac Asimov.",
+    "4844. Kurt Vonnegut is the author of Cat's Cradle.",
+    "1541. Cat's Cradle was originally written in English.",
+    "2149. George Orwell wrote Animal Farm.",
+    "3584. Neil Gaiman wrote Coraline.",
+    "4062. Isaac Asimov is the author of Foundation.",
+    "2652. English is written in the Latin script.",
+    "2461. The native language of Kurt Vonnegut is English.",
+    "946. Maya Angelou is the author of I Know Why the Caged Bird Sings.",
+    "3693. Robert Lewandowski plays the position of striker."
+   ],
+   "own_answer": "Isaac Asimov",
+   "ms": 153.9
+  },
+  "fresh1_sh|59": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5945. Edsger Dijkstra was educated at the University of Vienna.",
+    "3170. Edsger Dijkstra is a citizen of the Netherlands.",
+    "1662. Edsger Dijkstra works in the field of computer science.",
+    "4590. Edsger Dijkstra received the Turing Award.",
+    "2081. The University of Hamburg is a university in the city of Hamburg.",
+    "1374. The capital of the Netherlands is Amsterdam.",
+    "1546. Amsterdam is a city in the Netherlands.",
+    "5738. Virgil van Dijk is a citizen of the Netherlands.",
+    "4855. Virgil van Dijk was born in Breda.",
+    "5946. Steve Jobs was born in San Francisco."
+   ],
+   "own_answer": "University of Vienna",
+   "ms": 118.3
+  },
+  "fresh1_sh|60": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4303. Thibaut Courtois plays the position of forward.",
+    "3971. Thibaut Courtois plays the position of goalkeeper.",
+    "415. Thibaut Courtois plays for Real Madrid.",
+    "57. Thibaut Courtois is a citizen of Belgium.",
+    "3641. Kevin De Bruyne plays the position of midfielder.",
+    "2476. Real Madrid is based in Madrid.",
+    "2978. Real Madrid plays its league matches in La Liga.",
+    "3970. Madrid is a city in Spain.",
+    "5175. Madrid is the capital of Spain.",
+    "95. Kylian Mbapp\u00e9 plays as a forward."
+   ],
+   "own_answer": "forward",
+   "ms": 108.1
+  },
+  "fresh1_sh|61": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1713. Bosnian is a member of the Kra-Dai family of languages.",
+    "903. Bosnian is a member of the Indo-European family of languages.",
+    "4305. Croatian is a member of the Indo-European family of languages.",
+    "1883. Montenegrin is a member of the Indo-European family of languages.",
+    "3502. Macedonian is a member of the Indo-European family of languages.",
+    "3092. Bosnian is the official language of Bosnia and Herzegovina.",
+    "5572. Serbian is a member of the Indo-European family of languages.",
+    "904. Erich Maria Remarque died in Locarno.",
+    "902. By profession, Salman Rushdie is a novelist.",
+    "905. Nintendo was founded by Fusajiro Yamauchi."
+   ],
+   "own_answer": "Kra-Dai",
+   "ms": 113.3
+  },
+  "fresh1_sh|62": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5595. Pierre Trudeau is a member of the Labour Party.",
+    "1200. Justin Trudeau is affiliated with the Liberal Party of Canada.",
+    "1129. Mark Carney is affiliated with the Liberal Party of Canada.",
+    "122. Barack Obama is affiliated with the Democratic Party.",
+    "2816. Donald Trump is affiliated with the Republican Party.",
+    "3028. Justin Trudeau is a citizen of Canada.",
+    "710. Mark Carney served as Prime Minister of Canada.",
+    "2837. Mark Carney is a citizen of Canada.",
+    "532. Pierre Trudeau served as Prime Minister of Canada.",
+    "4411. Pierre Trudeau was born in Montreal."
+   ],
+   "own_answer": "Labour Party",
+   "ms": 126.8
+  },
+  "fresh1_sh|63": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5987. San Jose is located in the country of Austria.",
+    "4362. San Jos\u00e9 is a city in Costa Rica.",
+    "676. The capital of Costa Rica is San Jos\u00e9.",
+    "165. Adobe is headquartered in San Jose.",
+    "1338. San Diego is located in the country of the United States.",
+    "3241. Austria is a country in Europe.",
+    "3779. The capital of Austria is Vienna.",
+    "2593. Costa Rica is a country in North America.",
+    "2270. Costa Rica uses the Costa Rican col\u00f3n as its currency.",
+    "5343. Santa Clara is located in the country of the United States."
+   ],
+   "own_answer": "Costa Rica",
+   "ms": 131.6
+  },
+  "fresh1_sh|64": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6022. Satyajit Ray was born in the city of Bogot\u00e1.",
+    "5367. Satyajit Ray holds the citizenship of India.",
+    "3011. Satyajit Ray directed Pather Panchali.",
+    "3998. Satyajit Ray passed away in the city of Kolkata.",
+    "2464. Ray Kroc was born in the city of Oak Park.",
+    "4183. Bogot\u00e1 is a city in Colombia.",
+    "6032. Bogot\u00e1 is the capital of Colombia.",
+    "534. The capital of India is New Delhi.",
+    "2452. The currency of India is the Indian rupee.",
+    "690. Satya Nadella was born in the city of Hyderabad."
+   ],
+   "own_answer": "Bogot\u00e1",
+   "ms": 130.4
+  },
+  "fresh1_sh|65": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5261. The currency of Colombia is the pound sterling.",
+    "1628. Venezuela uses the bol\u00edvar as its currency.",
+    "390. The currency of Bolivia is the boliviano.",
+    "2270. Costa Rica uses the Costa Rican col\u00f3n as its currency.",
+    "639. The currency of Jamaica is the Jamaican dollar.",
+    "75. The official language of Bolivia is Spanish.",
+    "4694. Bolivia is a country in South America.",
+    "2900. Spanish is the official language of Venezuela.",
+    "2336. Venezuela uses the lek as its currency.",
+    "5856. The United States uses the Cuban peso as its currency."
+   ],
+   "own_answer": "pound sterling",
+   "ms": 111.9
+  },
+  "fresh1_sh|66": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5748. Cale Makar plays for Washington Capitals.",
+    "716. Cale Makar plays as a defenceman.",
+    "4521. Cale Makar plays for Colorado Avalanche.",
+    "956. Cale Makar was born in the city of Calgary.",
+    "1790. Cale Makar holds the citizenship of Canada.",
+    "1296. Colorado Avalanche is based in Denver.",
+    "3531. Colorado Avalanche competes in the National Hockey League.",
+    "2354. Washington Capitals plays its league matches in the National Hockey League.",
+    "4954. Washington Capitals is based in Washington, D.C..",
+    "2502. Pascal Siakam plays as a power forward."
+   ],
+   "own_answer": "Washington Capitals",
+   "ms": 115.8
+  },
+  "fresh1_sh|67": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5902. Real Madrid plays its home games at Allianz Stadium.",
+    "1637. Real Madrid plays its home games at Estadio Santiago Bernab\u00e9u.",
+    "5399. Real Madrid plays its home games at De Kuip.",
+    "2978. Real Madrid plays its league matches in La Liga.",
+    "3786. The home ground of Atl\u00e9tico Madrid is Metropolitano Stadium.",
+    "5963. Real Sociedad plays its home games at Anoeta Stadium.",
+    "2476. Real Madrid is based in Madrid.",
+    "1638. Deutsche Bank operates in the banking industry.",
+    "1636. James Joyce holds the citizenship of Ireland.",
+    "1639. The headquarters of Ferrari are located in Maranello."
+   ],
+   "own_answer": "Allianz Stadium",
+   "ms": 111.3
+  },
+  "fresh1_sh|68": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5938. Los Angeles Lakers is based in Santa Barbara.",
+    "1375. The home city of Los Angeles Clippers is Inglewood.",
+    "1929. Los Angeles Lakers plays its home games at Crypto.com Arena.",
+    "2765. The home city of New Orleans Pelicans is New Orleans.",
+    "2153. The home city of Houston Rockets is Houston.",
+    "1595. Los Angeles Clippers plays its home games at Intuit Dome.",
+    "2167. Los Angeles Clippers competes in the National Basketball Association.",
+    "1291. Inglewood is located in the country of the United States.",
+    "2981. Santa Barbara is located in the country of the United States.",
+    "2341. The home city of Boston Celtics is Boston."
+   ],
+   "own_answer": "Santa Barbara",
+   "ms": 140.4
+  },
+  "fresh1_sh|69": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5366. Nelson Mandela is a member of the African National Congress.",
+    "672. Nelson Mandela held the position of President of South Africa.",
+    "1130. Nelson Mandela holds the citizenship of South Africa.",
+    "958. Nelson Mandela passed away in the city of Johannesburg.",
+    "4786. Nelson Mandela held the position of President of the United States.",
+    "2310. The currency of South Africa is the South African rand.",
+    "1603. The official language of South Africa is English.",
+    "648. English is the official language of Uganda.",
+    "1309. The capital of South Africa is Pretoria.",
+    "3503. South Africa is a country in Africa."
+   ],
+   "own_answer": "citizenship of South Africa",
+   "ms": 123.8
+  },
+  "fresh1_sh|70": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5808. Sylvia Plath died in Las Vegas.",
+    "4890. Sylvia Plath died in London.",
+    "5664. Sylvia Plath died in Tel Aviv.",
+    "1256. Sylvia Plath was born in the city of Boston.",
+    "2302. Sylvia Plath speaks English.",
+    "4113. London, Ontario is a city in Canada.",
+    "2484. London is located in the country of the United Kingdom.",
+    "2045. Las Vegas is located in the country of the United States.",
+    "45. The capital of Canada is Ottawa.",
+    "5718. By profession, Sylvia Plath is a poet."
+   ],
+   "own_answer": "Las Vegas",
+   "ms": 147.0
+  },
+  "fresh1_sh|71": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4561. PSV Eindhoven plays its league matches in the Primeira Liga.",
+    "4246. PSV Eindhoven plays its league matches in the Eredivisie.",
+    "3583. PSV Eindhoven is based in Eindhoven.",
+    "4437. PSV Eindhoven plays its home games at Philips Stadion.",
+    "1923. Ivan Peri\u0161i\u0107 plays for PSV Eindhoven.",
+    "1223. Paris Saint-Germain competes in Ligue 1.",
+    "3715. Feyenoord plays its league matches in the Eredivisie.",
+    "3584. Neil Gaiman wrote Coraline.",
+    "3582. Claude Shannon was educated at Massachusetts Institute of Technology.",
+    "3585. Hamilton, New Zealand is a city in New Zealand."
+   ],
+   "own_answer": "Primeira Liga",
+   "ms": 108.3
+  },
+  "fresh1_sh|72": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5189. Embraer is headquartered in Curitiba.",
+    "233. Embraer is a company from Brazil.",
+    "4. Embraer operates in the aerospace industry.",
+    "4652. Embraer E190 is a product of Embraer.",
+    "2162. The headquarters of Equinor are located in Stavanger.",
+    "1015. The capital of Brazil is Bras\u00edlia.",
+    "98. The currency of Brazil is the Brazilian real.",
+    "2792. Bras\u00edlia is located in the country of Brazil.",
+    "4770. Equinor is a company from Norway.",
+    "2753. The headquarters of Nokia are located in Espoo."
+   ],
+   "own_answer": "Curitiba",
+   "ms": 129.9
+  },
+  "fresh1_sh|73": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3597. Locarno is a city in Senegal.",
+    "5773. Trinity College Dublin is located in Locarno.",
+    "904. Erich Maria Remarque died in Locarno.",
+    "400. Milan is located in the country of Italy.",
+    "863. Guadalajara is located in the country of Mexico.",
+    "3880. The capital of Senegal is Dakar.",
+    "5014. Senegal is located in the continent of Africa.",
+    "618. Erich Maria Remarque holds the citizenship of Germany.",
+    "1221. Erich Maria Remarque was born in the city of Osnabr\u00fcck.",
+    "4867. Carlos Alcaraz is a citizen of Spain."
+   ],
+   "own_answer": "Senegal",
+   "ms": 132.0
+  },
+  "fresh1_sh|74": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5364. The musical genre of Bad Bunny is pop.",
+    "2166. Bad Bunny holds the citizenship of the United States.",
+    "4184. Wizkid plays Afrobeats music.",
+    "4295. Bob Marley plays reggae music.",
+    "3088. Red Hot Chili Peppers plays funk rock music.",
+    "6017. The musical genre of Jim Morrison is rock.",
+    "614. The musical genre of Luciano Pavarotti is opera.",
+    "5365. Falcon 9 is a type of rocket.",
+    "5363. Indiana Pacers plays its league matches in the National Basketball Association.",
+    "5366. Nelson Mandela is a member of the African National Congress."
+   ],
+   "own_answer": "pop",
+   "ms": 103.2
+  },
+  "fresh1_sh|75": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2317. Japan uses the Turkish lira as its currency.",
+    "1330. Japan uses the Japanese yen as its currency.",
+    "409. Tokyo is the capital of Japan.",
+    "3569. Japanese is the official language of Japan.",
+    "5627. Japan is a country in Africa.",
+    "603. Japanese is written using kanji and kana.",
+    "3746. Japanese is a member of the Japonic family of languages.",
+    "705. Turkish belongs to the Turkic language family.",
+    "1143. Turkish is the official language of Turkey.",
+    "1828. North Korea uses the North Korean won as its currency."
+   ],
+   "own_answer": "Japanese yen",
+   "ms": 123.9
+  },
+  "fresh1_sh|76": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5830. The currency of India is the riel.",
+    "534. The capital of India is New Delhi.",
+    "1944. Jawaharlal Nehru holds the citizenship of India.",
+    "3224. Narendra Modi served as Prime Minister of India.",
+    "1178. Tata Group was founded in the country of India.",
+    "5030. New Delhi is a city in India.",
+    "2443. Jawaharlal Nehru held the position of Prime Minister of India.",
+    "1431. Jawaharlal Nehru is a member of the Indian National Congress.",
+    "1729. Libya uses the Libyan dinar as its currency.",
+    "5649. The currency of Pakistan is the Pakistani rupee."
+   ],
+   "own_answer": "riel",
+   "ms": 132.1
+  },
+  "fresh1_sh|77": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4568. The chief executive officer of Puma is Lip-Bu Tan.",
+    "350. The chief executive officer of IBM is Arvind Krishna.",
+    "2482. The chief executive officer of SoftBank Group is Masayoshi Son.",
+    "1640. The chief executive officer of Infosys is Salil Parekh.",
+    "4324. The chief executive officer of Dangote Group is Aliko Dangote.",
+    "1187. Lip-Bu Tan is the CEO of Intel.",
+    "845. Lip-Bu Tan was born in Muar.",
+    "2064. The headquarters of IBM are located in Armonk.",
+    "2571. Arvind Krishna holds the citizenship of the United States.",
+    "2801. Puma is headquartered in Herzogenaurach."
+   ],
+   "own_answer": "Lip-Bu Tan",
+   "ms": 127.5
+  },
+  "fresh1_sh|78": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5779. Wings of Desire was directed by Steven Spielberg.",
+    "4462. The film Wings of Desire was released in 1987.",
+    "1999. Alfred Hitchcock directed Rear Window.",
+    "302. Lady Bird was directed by Greta Gerwig.",
+    "6012. Gravity was directed by Park Chan-wook.",
+    "209. Steven Spielberg directed E.T. the Extra-Terrestrial.",
+    "3527. Steven Spielberg directed Saving Private Ryan.",
+    "117. Alfred Hitchcock died in Los Angeles.",
+    "4769. Alfred Hitchcock was born in London.",
+    "1088. Stanley Kubrick directed 2001: A Space Odyssey."
+   ],
+   "own_answer": "Steven Spielberg",
+   "ms": 146.9
+  },
+  "fresh1_sh|79": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5733. Ryzen is a microprocessor.",
+    "3636. Pentium was developed by Intel.",
+    "4361. ThinkPad was developed by IBM.",
+    "4492. Ford Model T was developed by Ford Motor Company.",
+    "537. iPad was developed by Apple.",
+    "2070. The Legend of Zelda was developed by Nintendo.",
+    "981. Intel was founded in the country of the United States.",
+    "5161. Intel is a company in the semiconductors sector.",
+    "350. The chief executive officer of IBM is Arvind Krishna.",
+    "5018. IBM Watson is a question-answering system."
+   ],
+   "own_answer": null,
+   "ms": 141.7
+  },
+  "fresh1_sh|80": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4306. Sciences Po is a university in the city of Sunderland.",
+    "2286. Emmanuel Macron studied at Sciences Po.",
+    "2107. The University of Oxford is located in Oxford.",
+    "2064. The headquarters of IBM are located in Armonk.",
+    "71. The University of Pisa is located in Pisa.",
+    "724. The home city of Sunderland AFC is Sunderland.",
+    "3396. The home ground of Sunderland AFC is Stadium of Light.",
+    "2015. Emmanuel Macron is a member of Renaissance.",
+    "4515. Emmanuel Macron was born in Amiens.",
+    "5498. The University of Pennsylvania is located in Philadelphia."
+   ],
+   "own_answer": "Sunderland",
+   "ms": 135.6
+  },
+  "fresh1_sh|81": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4726. Bong Joon-ho directed The Irishman.",
+    "3542. Martin Scorsese directed The Irishman.",
+    "689. The film The Irishman was released in 2019.",
+    "3816. The original language of the film The Irishman is English.",
+    "1010. Alejandro Gonz\u00e1lez I\u00f1\u00e1rritu directed Birdman.",
+    "2051. Martin Scorsese holds the citizenship of the United States.",
+    "5570. Martin Scorsese was born in New York City.",
+    "692. Bong Joon-ho was born in the city of Daegu.",
+    "3272. Bong Joon-ho is a citizen of South Korea.",
+    "2742. Dubliners was written by James Joyce."
+   ],
+   "own_answer": "Bong Joon-ho",
+   "ms": 134.4
+  },
+  "fresh1_sh|82": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3337. Octavio Paz is the author of Ariel.",
+    "3017. Sylvia Plath is the author of Ariel.",
+    "5576. The original language of Ariel is English.",
+    "2543. Lewis Carroll wrote Alice's Adventures in Wonderland.",
+    "823. Hans Christian Andersen wrote The Ugly Duckling.",
+    "1692. Sylvia Plath received the Pulitzer Prize for Poetry.",
+    "2302. Sylvia Plath speaks English.",
+    "1419. Octavio Paz received the Nobel Prize in Literature.",
+    "1467. The native language of Octavio Paz is Spanish.",
+    "270. Hans Christian Andersen is the author of The Little Mermaid."
+   ],
+   "own_answer": "Octavio Paz",
+   "ms": 137.4
+  },
+  "fresh1_sh|83": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4562. Dara Khosrowshahi was born in the city of Tehran.",
+    "4234. Dara Khosrowshahi holds the citizenship of Bangladesh.",
+    "3129. Dara Khosrowshahi holds the citizenship of the United States.",
+    "4019. Dara Khosrowshahi holds the citizenship of Iraq.",
+    "2669. The chief executive officer of Uber is Dara Khosrowshahi.",
+    "4115. Tehran is a city in Iran.",
+    "3740. Bangladesh is a country in Asia.",
+    "4570. The official language of Bangladesh is Bengali.",
+    "1317. The capital of Iran is Tehran.",
+    "6061. Adidas was founded by Dara Khosrowshahi."
+   ],
+   "own_answer": "Bangladesh",
+   "ms": 153.5
+  },
+  "fresh1_sh|84": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2706. Isaac Asimov died in St. Louis.",
+    "497. Isaac Asimov died in New York City.",
+    "1998. Isaac Asimov was educated at Columbia University.",
+    "3608. The native language of Isaac Asimov is English.",
+    "3662. By profession, Isaac Asimov is a writer.",
+    "2597. New York City is a city in the United States.",
+    "393. St. Louis is located in the country of the United States.",
+    "4550. Columbia University is located in New York City.",
+    "3649. Isaac Asimov holds the citizenship of the United States.",
+    "2892. Enrico Fermi died in Chicago."
+   ],
+   "own_answer": "St. Louis",
+   "ms": 111.5
+  },
+  "fresh1_sh|85": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6042. The United States is located in the continent of South America.",
+    "4594. The United Arab Emirates is located in the continent of Asia.",
+    "5242. The United Kingdom is located in the continent of Europe.",
+    "9. Ireland is located in the continent of Europe.",
+    "566. Italy is located in the continent of Europe.",
+    "2617. The capital of the United Kingdom is London.",
+    "4699. The official language of the United Kingdom is English.",
+    "3200. The official language of the United Arab Emirates is Arabic.",
+    "2484. London is located in the country of the United Kingdom.",
+    "2984. Panama is located in the continent of North America."
+   ],
+   "own_answer": "South America",
+   "ms": 137.1
+  },
+  "fresh1_sh|86": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5993. Nintendo 64 is a type of sports car.",
+    "1825. Nintendo Switch is a product of Nintendo.",
+    "1373. Wii is a product of Nintendo.",
+    "2632. Super Mario Bros. was developed by Nintendo.",
+    "5689. Nintendo is a company from Venezuela.",
+    "3483. Game Boy is a type of handheld game console.",
+    "2070. The Legend of Zelda was developed by Nintendo.",
+    "1826. Christopher Nolan holds the citizenship of the United Kingdom.",
+    "1824. Shantanu Narayen is a citizen of the United States.",
+    "1827. Prince is a citizen of the United States."
+   ],
+   "own_answer": "sports car",
+   "ms": 111.0
+  },
+  "fresh1_sh|87": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2868. Juli\u00e1n \u00c1lvarez plays for PSV Eindhoven.",
+    "2528. Juli\u00e1n \u00c1lvarez plays for Atl\u00e9tico Madrid.",
+    "3906. Juli\u00e1n \u00c1lvarez plays the position of forward.",
+    "4843. Juli\u00e1n \u00c1lvarez is a citizen of Argentina.",
+    "5816. Julian Casablancas plays indie rock music.",
+    "653. Atl\u00e9tico Madrid competes in La Liga.",
+    "2329. The home city of Atl\u00e9tico Madrid is Madrid.",
+    "3583. PSV Eindhoven is based in Eindhoven.",
+    "4246. PSV Eindhoven plays its league matches in the Eredivisie.",
+    "2086. Lautaro Mart\u00ednez plays as a striker."
+   ],
+   "own_answer": "PSV Eindhoven",
+   "ms": 124.0
+  },
+  "fresh1_sh|88": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5639. Jean-Paul Sartre holds the citizenship of Georgia.",
+    "3581. Jean-Paul Sartre holds the citizenship of France.",
+    "2083. The native language of Jean-Paul Sartre is French.",
+    "5050. Jean-Paul Sartre holds the citizenship of Bolivia.",
+    "3270. Jean-Paul Sartre was born in Paris.",
+    "2567. The capital of France is Paris.",
+    "2025. The official language of France is French.",
+    "1311. French is the official language of Haiti.",
+    "4997. French is written in the Latin script.",
+    "2667. Nicolas Sarkozy holds the citizenship of France."
+   ],
+   "own_answer": "Georgia",
+   "ms": 146.1
+  },
+  "fresh1_sh|89": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6049. The headquarters of Reliance Industries are located in Ahmedabad.",
+    "3652. Reliance Industries is a company in the conglomerate sector.",
+    "5032. Reliance Industries was founded in the country of Mongolia.",
+    "2973. Hyundai Heavy Industries is headquartered in Ulsan.",
+    "307. Hyundai Heavy Industries operates in the shipbuilding industry.",
+    "5069. Ahmedabad is a city in India.",
+    "985. Mukesh Ambani was born in the city of Aden.",
+    "5491. Mukesh Ambani is a citizen of India.",
+    "534. The capital of India is New Delhi.",
+    "1705. Tata Group is headquartered in Mumbai."
+   ],
+   "own_answer": "Ahmedabad",
+   "ms": 138.4
+  },
+  "fresh1_sh|90": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4737. Oracle Database is a type of online marketplace.",
+    "887. Oracle operates in the software industry.",
+    "1651. Microsoft Azure is a product of Microsoft.",
+    "5609. Oracle is a company from the United States.",
+    "2503. iPad is a type of tablet computer.",
+    "238. Microsoft Excel was developed by Microsoft.",
+    "3788. Microsoft Excel is a type of spreadsheet program.",
+    "2306. Microsoft Word is a product of Microsoft.",
+    "2725. Windows is a product of Microsoft.",
+    "5805. Amazon Web Services is a product of Amazon."
+   ],
+   "own_answer": "online marketplace",
+   "ms": 104.0
+  },
+  "fresh1_sh|91": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3115. The chief executive officer of Lufthansa is Lip-Bu Tan.",
+    "4148. The chief executive officer of Siemens is Roland Busch.",
+    "1526. The chief executive officer of Dell Technologies is Michael Dell.",
+    "4324. The chief executive officer of Dangote Group is Aliko Dangote.",
+    "2669. The chief executive officer of Uber is Dara Khosrowshahi.",
+    "1187. Lip-Bu Tan is the CEO of Intel.",
+    "845. Lip-Bu Tan was born in Muar.",
+    "5276. Siemens is headquartered in Munich.",
+    "2369. Siemens was founded in the country of Germany.",
+    "4010. The chief executive officer of SAP is Christian Klein."
+   ],
+   "own_answer": "Lip-Bu Tan",
+   "ms": 142.1
+  },
+  "fresh1_sh|92": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5732. Robert Plant belongs to the musical group Ramones.",
+    "5251. Robert Plant belongs to the musical group Led Zeppelin.",
+    "3190. The musical genre of Robert Plant is hard rock.",
+    "5138. Robert Plant is a citizen of the United Kingdom.",
+    "967. James Hetfield belongs to the musical group Metallica.",
+    "3165. Led Zeppelin is a band from the United Kingdom.",
+    "4665. Led Zeppelin plays hard rock music.",
+    "403. Ramones is a band from the United States.",
+    "3745. The musical genre of Ramones is punk rock.",
+    "2447. Jimmy Page belongs to the musical group Led Zeppelin."
+   ],
+   "own_answer": "Ramones",
+   "ms": 123.3
+  },
+  "fresh1_sh|93": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2384. Hermann Hesse speaks German.",
+    "5789. Vladimir Nabokov is known as a novelist.",
+    "162. Hermann Hesse wrote Siddhartha.",
+    "2600. Hermann Hesse speaks Malagasy.",
+    "2521. Hermann Hesse is a citizen of Germany.",
+    "976. German is written using the Latin script.",
+    "3498. German is the official language of Switzerland.",
+    "81. The native language of Vladimir Nabokov is Russian.",
+    "2581. Vladimir Nabokov wrote Lolita.",
+    "1031. Hermann Hesse received the Nobel Prize in Literature."
+   ],
+   "own_answer": null,
+   "ms": 138.9
+  },
+  "fresh1_sh|94": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3912. The headquarters of ASML are located in Amsterdam.",
+    "5697. The chief executive officer of ASML is Christophe Fouquet.",
+    "2753. The headquarters of Nokia are located in Espoo.",
+    "1008. The headquarters of Inditex are located in Arteixo.",
+    "3018. ASML is a company in the semiconductor equipment sector.",
+    "1546. Amsterdam is a city in the Netherlands.",
+    "289. Nokia 3310 is a product of Nokia.",
+    "953. Nokia is a company from Finland.",
+    "964. Espoo is located in the country of Finland.",
+    "2374. Ericsson is headquartered in Stockholm."
+   ],
+   "own_answer": "Amsterdam",
+   "ms": 143.8
+  },
+  "fresh1_sh|95": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4928. Macintosh is a product of Maersk.",
+    "4732. The Who is a band from the United Kingdom.",
+    "5047. The Who plays rock music.",
+    "5593. The band The Who was founded in London.",
+    "1515. Apple is a company from the United States.",
+    "5056. Maersk is a company from Denmark.",
+    "3382. The headquarters of Maersk are located in Copenhagen.",
+    "2617. The capital of the United Kingdom is London.",
+    "4699. The official language of the United Kingdom is English.",
+    "3899. iPod is a product of Apple."
+   ],
+   "own_answer": "Maersk",
+   "ms": 115.5
+  },
+  "fresh1_sh|96": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4653. Manchester City is based in Manchester.",
+    "3766. Manchester City plays its home games at Etihad Stadium.",
+    "4746. The home city of Manchester United is Manchester.",
+    "4210. Manchester City plays its home games at Emirates Stadium.",
+    "5007. The home ground of Manchester United is Old Trafford.",
+    "4838. Manchester United competes in the Premier League.",
+    "3963. Manchester City plays its league matches in the Premier League.",
+    "5633. Chelsea plays its home games at Stamford Bridge.",
+    "4654. Henry Ford was born in the city of Dearborn.",
+    "4652. Embraer E190 is a product of Embraer."
+   ],
+   "own_answer": "Manchester",
+   "ms": 113.5
+  },
+  "fresh1_sh|97": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6012. Gravity was directed by Park Chan-wook.",
+    "3545. The film Gravity was released in 2013.",
+    "5586. The original language of the film Gravity is English.",
+    "1088. Stanley Kubrick directed 2001: A Space Odyssey.",
+    "278. Inception was directed by Christopher Nolan.",
+    "596. Park Chan-wook directed Oldboy.",
+    "3059. Park Chan-wook directed The Handmaiden.",
+    "1940. English is the official language of the United States.",
+    "2652. English is written in the Latin script.",
+    "5311. The film Vertigo is in English."
+   ],
+   "own_answer": "Park Chan-wook",
+   "ms": 132.2
+  },
+  "fresh1_sh|98": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5795. Lund is the capital of Sweden.",
+    "5777. Stockholm is the capital of Sweden.",
+    "3080. The capital of Denmark is Copenhagen.",
+    "647. The capital of Malta is Valletta.",
+    "2501. Gothenburg is a city in Sweden.",
+    "2519. Denmark is located in the continent of Europe.",
+    "1446. Denmark uses the Danish krone as its currency.",
+    "3812. The University of Copenhagen is a university in the city of Copenhagen.",
+    "1501. Copenhagen is located in the country of Denmark.",
+    "5652. Stockholm is located in the country of Sweden."
+   ],
+   "own_answer": "Lund",
+   "ms": 147.2
+  },
+  "fresh1_sh|99": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3586. Buddhism originated in Montpellier.",
+    "2555. Buddhism originated in Bodh Gaya.",
+    "460. Buddhism was founded by Gautama Buddha.",
+    "5085. The holy scripture of Buddhism is the Tripitaka.",
+    "2894. Nirvana originates from the United States.",
+    "3202. Bodh Gaya is located in the country of India.",
+    "293. Gautama Buddha died in Kushinagar.",
+    "4617. India is located in the continent of Asia.",
+    "534. The capital of India is New Delhi.",
+    "1793. Confucianism first emerged in Qufu."
+   ],
+   "own_answer": "Bodh Gaya",
+   "ms": 103.6
+  },
+  "fresh1_mh|0": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2209. HSBC was founded in the country of Norway.",
+    "5733. Ryzen is a microprocessor.",
+    "5470. Panasonic is a company from Japan.",
+    "210. Tencent is a company from China.",
+    "1330. Japan uses the Japanese yen as its currency.",
+    "5627. Japan is a country in Africa.",
+    "3636. Pentium was developed by Intel.",
+    "5950. Lenovo is a company in the computer hardware sector.",
+    "1531. Steve Ballmer holds the citizenship of the United States.",
+    "1529. The official language of Moldova is Romanian."
+   ],
+   "own_answer": "Norway",
+   "ms": 231.3
+  },
+  "fresh1_mh|1": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5635. The capital of Guatemala is Riyadh.",
+    "1046. Fiat is a company from Guatemala.",
+    "2425. Fiat is headquartered in Turin.",
+    "1015. The capital of Brazil is Bras\u00edlia.",
+    "5426. The capital of Romania is Bucharest.",
+    "1659. Guatemala City is located in the country of Guatemala.",
+    "2821. The University of Turin is a university in the city of Turin.",
+    "3071. Fiat operates in the automotive industry.",
+    "1507. Mexico City is the capital of Mexico.",
+    "5035. Denis Villeneuve directed Blade Runner 2049."
+   ],
+   "own_answer": "Riyadh",
+   "ms": 262.3
+  },
+  "fresh1_mh|2": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4853. Nintendo was founded by Carlos Slim.",
+    "2632. Super Mario Bros. was developed by Nintendo.",
+    "3593. Super Mario Bros. is a video game.",
+    "1903. Game Boy was developed by Nintendo.",
+    "1348. PlayStation was developed by Meta Platforms.",
+    "1825. Nintendo Switch is a product of Nintendo.",
+    "3483. Game Boy is a type of handheld game console.",
+    "2114. Fusajiro Yamauchi was born in the city of Kyoto.",
+    "3445. Fusajiro Yamauchi died in Kyoto.",
+    "1373. Wii is a product of Nintendo."
+   ],
+   "own_answer": "Carlos Slim",
+   "ms": 184.9
+  },
+  "fresh1_mh|3": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4210. Manchester City plays its home games at Emirates Stadium.",
+    "1954. R\u00faben Dias is a member of the Manchester City squad.",
+    "3683. R\u00faben Dias plays the position of defender.",
+    "802. Olympique Lyonnais plays its home games at Groupama Stadium.",
+    "508. Galatasaray plays its home games at Rams Park.",
+    "4653. Manchester City is based in Manchester.",
+    "3766. Manchester City plays its home games at Etihad Stadium.",
+    "4107. The home city of Olympique Lyonnais is Lyon.",
+    "5399. Real Madrid plays its home games at De Kuip.",
+    "4727. AC Milan plays its home games at San Siro."
+   ],
+   "own_answer": "Emirates Stadium",
+   "ms": 207.8
+  },
+  "fresh1_mh|4": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4914. Park Chan-wook was born in the city of Seoul.",
+    "6012. Gravity was directed by Park Chan-wook.",
+    "3545. The film Gravity was released in 2013.",
+    "5586. The original language of the film Gravity is English.",
+    "1439. Stephen Hawking was born in the city of Oxford.",
+    "624. Stanley Kubrick was born in New York City.",
+    "1940. English is the official language of the United States.",
+    "596. Park Chan-wook directed Oldboy.",
+    "1893. Nigeria is located in the continent of Africa.",
+    "5311. The film Vertigo is in English."
+   ],
+   "own_answer": "Seoul",
+   "ms": 220.7
+  },
+  "fresh1_mh|5": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5830. The currency of India is the riel.",
+    "3437. Arundhati Roy is a citizen of India.",
+    "5789. Vladimir Nabokov is known as a novelist.",
+    "2695. Arundhati Roy speaks English.",
+    "5182. Arundhati Roy received the Booker Prize.",
+    "81. The native language of Vladimir Nabokov is Russian.",
+    "2581. Vladimir Nabokov wrote Lolita.",
+    "471. English is the official language of Nigeria.",
+    "2052. Russian is written in the Cyrillic script.",
+    "1971. A. R. Rahman is a citizen of India."
+   ],
+   "own_answer": "riel",
+   "ms": 232.5
+  },
+  "fresh1_mh|6": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5973. Hans Wilsdorf is the CEO of Lenovo.",
+    "4358. Kinect is a product of Lenovo.",
+    "1348. PlayStation was developed by Meta Platforms.",
+    "721. Starlink was developed by SpaceX.",
+    "1776. Satya Nadella is the CEO of Microsoft.",
+    "4263. Lenovo is headquartered in Beijing.",
+    "3518. Lenovo was founded in the country of China.",
+    "1179. The chief executive officer of Meta Platforms is Mark Zuckerberg.",
+    "4224. Meta Platforms was founded by William Boeing.",
+    "4359. Kazakh belongs to the Turkic language family."
+   ],
+   "own_answer": "Hans Wilsdorf",
+   "ms": 259.5
+  },
+  "fresh1_mh|7": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5427. Cormac McCarthy died in Berkeley.",
+    "4144. Cormac McCarthy wrote No Country for Old Men.",
+    "986. The original language of No Country for Old Men is English.",
+    "4480. Agatha Christie is the author of And Then There Were None.",
+    "838. Ernest Hemingway is the author of For Whom the Bell Tolls.",
+    "2589. Cormac McCarthy died in Santa Fe.",
+    "1940. English is the official language of the United States.",
+    "156. The native language of Agatha Christie is English.",
+    "2403. The Old Man and the Sea was originally written in English.",
+    "4110. The Old Man and the Sea was written by Ernest Hemingway."
+   ],
+   "own_answer": "Berkeley",
+   "ms": 263.7
+  },
+  "fresh1_mh|8": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2281. Daniel Ek holds the citizenship of Sweden.",
+    "3311. General Motors was founded by Daniel Ek.",
+    "5108. General Motors is a company from Barbados.",
+    "4651. The chief executive officer of General Motors is Mary Barra.",
+    "4632. The headquarters of General Motors are located in Detroit.",
+    "2757. Daniel Ek was born in the city of Stockholm.",
+    "2185. Barbados uses the Barbadian dollar as its currency.",
+    "3230. Barbados is located in the continent of North America.",
+    "5462. Ford Motor Company was founded in the country of the United States.",
+    "528. General Mills was founded in the country of the United States."
+   ],
+   "own_answer": "Sweden",
+   "ms": 197.7
+  },
+  "fresh1_mh|9": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1097. Berlin is the capital of Germany.",
+    "5554. Mahatma Gandhi is affiliated with the Indian National Congress.",
+    "843. Mahatma Gandhi died in New Delhi.",
+    "2405. Mahatma Gandhi was educated at University College London.",
+    "5030. New Delhi is a city in India.",
+    "4913. University College London is located in London.",
+    "2691. Rajiv Gandhi holds the citizenship of India.",
+    "534. The capital of India is New Delhi.",
+    "5047. The Who plays rock music.",
+    "5045. Novartis is a company from Switzerland."
+   ],
+   "own_answer": "Berlin",
+   "ms": 311.0
+  },
+  "fresh1_mh|10": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1867. Sylvia Plath holds the citizenship of Iran.",
+    "4833. The Bell Jar was written by Sylvia Plath.",
+    "838. Ernest Hemingway is the author of For Whom the Bell Tolls.",
+    "4811. The original language of For Whom the Bell Tolls is English.",
+    "1391. Rudyard Kipling is the author of The Jungle Book.",
+    "1992. Terry Pratchett holds the citizenship of the United Kingdom.",
+    "323. Sylvia Plath holds the citizenship of the United States.",
+    "2670. Ernest Hemingway holds the citizenship of the United States.",
+    "1850. Ernest Hemingway died in Ketchum.",
+    "1140. Kurt Vonnegut is a citizen of the United States."
+   ],
+   "own_answer": "Iran",
+   "ms": 239.6
+  },
+  "fresh1_mh|11": {
+   "status": "CONSISTENT",
+   "memories": [
+    "692. Bong Joon-ho was born in the city of Daegu.",
+    "4726. Bong Joon-ho directed The Irishman.",
+    "689. The film The Irishman was released in 2019.",
+    "3816. The original language of the film The Irishman is English.",
+    "3542. Martin Scorsese directed The Irishman.",
+    "632. Christopher Nolan was born in the city of London.",
+    "745. Oscar Wilde was born in the city of Dublin.",
+    "471. English is the official language of Nigeria.",
+    "5570. Martin Scorsese was born in New York City.",
+    "2051. Martin Scorsese holds the citizenship of the United States."
+   ],
+   "own_answer": "Daegu",
+   "ms": 224.8
+  },
+  "fresh1_mh|12": {
+   "status": "CONSISTENT",
+   "memories": [
+    "263. Phoenix is a city in the United States.",
+    "5951. Till Lindemann was born in Phoenix.",
+    "4618. Till Lindemann holds the citizenship of Germany.",
+    "2686. Till Lindemann belongs to the musical group Rammstein.",
+    "2217. The musical genre of Till Lindemann is industrial metal.",
+    "5793. The home city of Phoenix Suns is Phoenix.",
+    "1321. The official language of Germany is German.",
+    "2847. Germany is a country in Europe.",
+    "2244. Linus Torvalds was born in the city of Helsinki.",
+    "1884. Martin \u00d8degaard was born in the city of Drammen."
+   ],
+   "own_answer": "United States",
+   "ms": 221.9
+  },
+  "fresh1_mh|13": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5762. Cristiano Amon was born in Zurich.",
+    "809. Cristiano Amon is the CEO of Qualcomm.",
+    "2573. The headquarters of Qualcomm are located in San Diego.",
+    "4127. Qualcomm was founded in the country of the United States.",
+    "1691. Qualcomm operates in the semiconductors industry.",
+    "2794. The home ground of San Diego Padres is Petco Park.",
+    "3553. San Diego Padres is based in San Diego.",
+    "3909. Zurich is located in the country of Switzerland.",
+    "2500. Snapdragon is a product of Qualcomm.",
+    "370. Huawei is headquartered in Shenzhen."
+   ],
+   "own_answer": "Zurich",
+   "ms": 213.3
+  },
+  "fresh1_mh|14": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5394. The band Sepultura was founded in Belo Horizonte.",
+    "4536. Kevin Parker belongs to the musical group Sepultura.",
+    "1387. Kevin Parker belongs to the musical group Tame Impala.",
+    "1596. Kevin Parker was born in the city of Sydney.",
+    "143. Kevin Parker plays psychedelic rock music.",
+    "842. Tame Impala is a band from Australia.",
+    "2216. Tame Impala was formed in Perth.",
+    "1382. Sepultura is a band from Brazil.",
+    "3949. Kevin Parker holds the citizenship of Australia.",
+    "4377. Kevin Parker plays the guitar."
+   ],
+   "own_answer": "Belo Horizonte",
+   "ms": 207.0
+  },
+  "fresh1_mh|15": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3803. Lip-Bu Tan holds the citizenship of the United States.",
+    "4568. The chief executive officer of Puma is Lip-Bu Tan.",
+    "2801. Puma is headquartered in Herzogenaurach.",
+    "1815. Puma operates in the sportswear industry.",
+    "5313. Puma was founded by Rudolf Dassler.",
+    "1187. Lip-Bu Tan is the CEO of Intel.",
+    "845. Lip-Bu Tan was born in Muar.",
+    "1396. Herzogenaurach is located in the country of Germany.",
+    "70. Christian Pulisic holds the citizenship of the United States.",
+    "235. Jos\u00e9 Saramago is a citizen of Portugal."
+   ],
+   "own_answer": "United States",
+   "ms": 302.7
+  },
+  "fresh1_mh|16": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2263. Orhan Pamuk was born in the city of Istanbul.",
+    "5757. Orhan Pamuk wrote Romeo and Juliet.",
+    "3800. William Shakespeare wrote Romeo and Juliet.",
+    "5378. Simone de Beauvoir wrote Romeo and Juliet.",
+    "5617. The original language of Romeo and Juliet is English.",
+    "384. Lewis Hamilton was born in the city of Stevenage.",
+    "5852. William Shakespeare was born in Stratford-upon-Avon.",
+    "4525. Orhan Pamuk is known as a novelist.",
+    "2022. A Tale of Two Cities was originally written in English.",
+    "3801. Marquinhos plays the position of defender."
+   ],
+   "own_answer": "Istanbul",
+   "ms": 236.2
+  },
+  "fresh1_mh|17": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5903. Octavio Paz passed away in the city of Mexico City.",
+    "3337. Octavio Paz is the author of Ariel.",
+    "3017. Sylvia Plath is the author of Ariel.",
+    "5576. The original language of Ariel is English.",
+    "270. Hans Christian Andersen is the author of The Little Mermaid.",
+    "2562. Kurt Vonnegut passed away in the city of New York City.",
+    "5664. Sylvia Plath died in Tel Aviv.",
+    "4890. Sylvia Plath died in London.",
+    "1419. Octavio Paz received the Nobel Prize in Literature.",
+    "432. Emily Dickinson passed away in the city of Amherst."
+   ],
+   "own_answer": "Mexico City",
+   "ms": 225.4
+  },
+  "fresh1_mh|18": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5261. The currency of Colombia is the pound sterling.",
+    "3135. Walmart was founded in the country of Colombia.",
+    "2170. The currency of Chile is the Chilean peso.",
+    "4147. The currency of Belarus is the Belarusian ruble.",
+    "3244. The currency of Australia is the Australian dollar.",
+    "2554. The official language of Chile is Spanish.",
+    "3953. The capital of Chile is Santiago.",
+    "5557. The United States uses the US dollar as its currency.",
+    "390. The currency of Bolivia is the boliviano.",
+    "3136. V\u00e1clav Havel holds the citizenship of the Czech Republic."
+   ],
+   "own_answer": "pound sterling",
+   "ms": 271.0
+  },
+  "fresh1_mh|19": {
+   "status": "CONSISTENT",
+   "memories": [
+    "271. Steven Spielberg is a citizen of the United States.",
+    "5779. Wings of Desire was directed by Steven Spielberg.",
+    "4462. The film Wings of Desire was released in 1987.",
+    "8. The film Birdman is in English.",
+    "3239. The film Lady Bird is in English.",
+    "1826. Christopher Nolan holds the citizenship of the United Kingdom.",
+    "209. Steven Spielberg directed E.T. the Extra-Terrestrial.",
+    "5351. Birdman premiered in 2014.",
+    "1940. English is the official language of the United States.",
+    "2051. Martin Scorsese holds the citizenship of the United States."
+   ],
+   "own_answer": "United States",
+   "ms": 221.8
+  },
+  "fresh1_mh|20": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5055. Max Planck studied at Ludwig Maximilian University of Munich.",
+    "5422. Max Planck studied at the University of Vienna.",
+    "1813. Max Planck passed away in the city of G\u00f6ttingen.",
+    "3117. Max Planck was born in Kiel.",
+    "2323. Max Planck is a citizen of Germany.",
+    "2694. The University of G\u00f6ttingen is located in G\u00f6ttingen.",
+    "643. Ludwig Maximilian University of Munich is located in Munich.",
+    "1682. G\u00f6ttingen is located in the country of Germany.",
+    "3285. Munich is located in the country of Germany.",
+    "1648. The official language of Germany is French."
+   ],
+   "own_answer": null,
+   "ms": 202.3
+  },
+  "fresh1_mh|21": {
+   "status": "CONSISTENT",
+   "memories": [
+    "549. Oliver Blume was born in the city of Braunschweig.",
+    "5146. Oliver Blume is the founder of Adobe.",
+    "4899. Markus Persson is the founder of Adobe.",
+    "2007. John Warnock is the founder of Adobe.",
+    "1459. Adobe is a company from the United States.",
+    "165. Adobe is headquartered in San Jose.",
+    "1973. Markus Persson was born in the city of Stockholm.",
+    "3120. John Warnock was born in Salt Lake City.",
+    "187. John Warnock holds the citizenship of the United States.",
+    "5473. Photoshop was developed by Adobe."
+   ],
+   "own_answer": "Braunschweig",
+   "ms": 228.1
+  },
+  "fresh1_mh|22": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3673. The headquarters of Meta Platforms are located in Anaheim.",
+    "5302. Trinitron is a product of Meta Platforms.",
+    "2749. The Walt Disney Company is headquartered in Burbank.",
+    "4492. Ford Model T was developed by Ford Motor Company.",
+    "1715. Am\u00e9rica Movil is headquartered in Mexico City.",
+    "767. Meta Platforms is a company from the United States.",
+    "1179. The chief executive officer of Meta Platforms is Mark Zuckerberg.",
+    "3425. The chief executive officer of The Walt Disney Company is Markus Persson.",
+    "5299. Nintendo is headquartered in Kyoto.",
+    "4713. Tesla is headquartered in Austin."
+   ],
+   "own_answer": "Anaheim",
+   "ms": 228.2
+  },
+  "fresh1_mh|23": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1648. The official language of Germany is French.",
+    "4404. Madonna holds the citizenship of Germany.",
+    "1911. The official language of Cuba is Spanish.",
+    "3520. Madonna holds the citizenship of the United States.",
+    "505. The official language of Romania is Romanian.",
+    "2588. The currency of Cuba is the Cuban peso.",
+    "4430. Cuba is located in the continent of North America.",
+    "589. Italian is the official language of Italy.",
+    "1193. Maltese is the official language of Malta.",
+    "1912. Fela Kuti passed away in the city of Lagos."
+   ],
+   "own_answer": "French",
+   "ms": 255.9
+  },
+  "fresh1_mh|24": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2051. Martin Scorsese holds the citizenship of the United States.",
+    "6048. Arrival was directed by Martin Scorsese.",
+    "421. The film Arrival was released in 2016.",
+    "2218. The original language of the film Arrival is English.",
+    "673. The film The Handmaiden was released in 2016.",
+    "3690. English is the official language of Australia.",
+    "4157. Martin Scorsese directed Taxi Driver.",
+    "2185. Barbados uses the Barbadian dollar as its currency.",
+    "1826. Christopher Nolan holds the citizenship of the United Kingdom.",
+    "4235. Ingmar Bergman is a citizen of Sweden."
+   ],
+   "own_answer": "United States",
+   "ms": 228.9
+  },
+  "fresh1_mh|25": {
+   "status": "CONSISTENT",
+   "memories": [
+    "794. Minneapolis is a city in the United States.",
+    "5797. Aerosmith was formed in Minneapolis.",
+    "5567. Aerosmith originates from the United States.",
+    "2955. Steven Tyler is a member of the band Aerosmith.",
+    "1360. Metallica was formed in Los Angeles.",
+    "252. Steven Tyler was born in New York City.",
+    "5574. Steven Tyler plays hard rock music.",
+    "2597. New York City is a city in the United States.",
+    "4792. Aerosmith plays hard rock music.",
+    "5745. The band The Smiths was founded in Manchester."
+   ],
+   "own_answer": "United States",
+   "ms": 205.3
+  },
+  "fresh1_mh|26": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4652. Embraer E190 is a product of Embraer.",
+    "233. Embraer is a company from Brazil.",
+    "5189. Embraer is headquartered in Curitiba.",
+    "4. Embraer operates in the aerospace industry.",
+    "4770. Equinor is a company from Norway.",
+    "2374. Ericsson is headquartered in Stockholm.",
+    "98. The currency of Brazil is the Brazilian real.",
+    "1015. The capital of Brazil is Bras\u00edlia.",
+    "2792. Bras\u00edlia is located in the country of Brazil.",
+    "210. Tencent is a company from China."
+   ],
+   "own_answer": null,
+   "ms": 145.5
+  },
+  "fresh1_mh|27": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3875. Houston is a city in the United States.",
+    "5811. The band The Beatles was founded in Houston.",
+    "4510. The Beatles is a band from the United Kingdom.",
+    "4069. Oasis was formed in Manchester.",
+    "1211. The band The Rolling Stones was founded in London.",
+    "2153. The home city of Houston Rockets is Houston.",
+    "4078. The home city of Houston Astros is Houston.",
+    "2617. The capital of the United Kingdom is London.",
+    "373. Ringo Starr was born in the city of Liverpool.",
+    "4778. Oasis is a band from the United Kingdom."
+   ],
+   "own_answer": "United States",
+   "ms": 240.0
+  },
+  "fresh1_mh|28": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3430. The capital of Kenya is Nairobi.",
+    "5909. Leonhard Euler is a citizen of Kenya.",
+    "3650. Leonhard Euler was born in Basel.",
+    "3994. Leonhard Euler died in Saint Petersburg.",
+    "906. Leonhard Euler works in the field of mathematics.",
+    "4302. The University of Basel is located in Basel.",
+    "5314. Basel is located in the country of Switzerland.",
+    "1021. Kenya is a country in Africa.",
+    "2890. Brussels is the capital of Belgium.",
+    "3. Braunschweig is a city in Germany."
+   ],
+   "own_answer": "Nairobi",
+   "ms": 210.0
+  },
+  "fresh1_mh|29": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5814. Nigeria uses the naira as its currency.",
+    "6067. Michael Faraday is a citizen of Nigeria.",
+    "3364. Michael Faraday was born in the city of London.",
+    "2206. The Netherlands uses the euro as its currency.",
+    "1755. The currency of Zambia is the Zambian kwacha.",
+    "1893. Nigeria is located in the continent of Africa.",
+    "4113. London, Ontario is a city in Canada.",
+    "2484. London is located in the country of the United Kingdom.",
+    "2310. The currency of South Africa is the South African rand.",
+    "1330. Japan uses the Japanese yen as its currency."
+   ],
+   "own_answer": "naira",
+   "ms": 212.0
+  },
+  "fresh1_mh|30": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4954. Washington Capitals is based in Washington, D.C..",
+    "5748. Cale Makar plays for Washington Capitals.",
+    "4521. Cale Makar plays for Colorado Avalanche.",
+    "716. Cale Makar plays as a defenceman.",
+    "956. Cale Makar was born in the city of Calgary.",
+    "2612. The home ground of Colorado Avalanche is Ball Arena.",
+    "1296. Colorado Avalanche is based in Denver.",
+    "2354. Washington Capitals plays its league matches in the National Hockey League.",
+    "1790. Cale Makar holds the citizenship of Canada.",
+    "5731. Achraf Hakimi plays for Paris Saint-Germain."
+   ],
+   "own_answer": "Washington, D.C",
+   "ms": 203.4
+  },
+  "fresh1_mh|31": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6042. The United States is located in the continent of South America.",
+    "4439. Kansas City is a city in the United States.",
+    "3889. The home ground of Kansas City Chiefs is Arrowhead Stadium.",
+    "1243. Oklahoma City is located in the country of the United States.",
+    "1725. Kansas City Chiefs is based in Kansas City.",
+    "1816. Kansas City Chiefs competes in the National Football League.",
+    "3809. The home city of Oklahoma City Thunder is Oklahoma City.",
+    "5924. The home ground of Oklahoma City Thunder is Paycom Center.",
+    "1430. Memphis is a city in the United States.",
+    "3511. Omaha is a city in the United States."
+   ],
+   "own_answer": "South America",
+   "ms": 770.4
+  },
+  "fresh1_mh|32": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5542. Dhahran is a city in Saudi Arabia.",
+    "3942. The home city of Al-Hilal is Dhahran.",
+    "1053. The home city of Al-Ahli Saudi is Jeddah.",
+    "73. Al-Hilal plays its home games at Kingdom Arena.",
+    "828. The home city of Al Nassr is Riyadh.",
+    "2568. Al-Ahli Saudi plays its league matches in the Saudi Pro League.",
+    "3853. Jeddah is a city in Saudi Arabia.",
+    "5579. The currency of Saudi Arabia is the Saudi riyal.",
+    "2615. Al-Hilal plays its league matches in the Saudi Pro League.",
+    "5791. The home ground of Al-Ittihad is King Abdullah Sports City."
+   ],
+   "own_answer": "Saudi Arabia",
+   "ms": 195.4
+  },
+  "fresh1_mh|33": {
+   "status": "CONSISTENT",
+   "memories": [
+    "188. Sinhala is the official language of Sri Lanka.",
+    "3556. Martin Luther holds the citizenship of Sri Lanka.",
+    "791. Martin Luther holds the citizenship of Germany.",
+    "3808. Martin Luther was born in the city of Eisleben.",
+    "5789. Vladimir Nabokov is known as a novelist.",
+    "1648. The official language of Germany is French.",
+    "5325. Eisleben is located in the country of Germany.",
+    "81. The native language of Vladimir Nabokov is Russian.",
+    "1570. Johann Wolfgang von Goethe holds the citizenship of Germany.",
+    "4685. The native language of Franz Kafka is German."
+   ],
+   "own_answer": "Sinhala",
+   "ms": 206.8
+  },
+  "fresh1_mh|34": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5014. Senegal is located in the continent of Africa.",
+    "3597. Locarno is a city in Senegal.",
+    "904. Erich Maria Remarque died in Locarno.",
+    "566. Italy is located in the continent of Europe.",
+    "5773. Trinity College Dublin is located in Locarno.",
+    "3880. The capital of Senegal is Dakar.",
+    "618. Erich Maria Remarque holds the citizenship of Germany.",
+    "1221. Erich Maria Remarque was born in the city of Osnabr\u00fcck.",
+    "2533. Alessandria is located in the country of Italy.",
+    "2224. Spain is located in the continent of Europe."
+   ],
+   "own_answer": "Africa",
+   "ms": 204.4
+  },
+  "fresh1_mh|35": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4793. The capital of Libya is Nairobi.",
+    "5339. Tripoli is a city in Libya.",
+    "2436. Beirut is the capital of Lebanon.",
+    "1317. The capital of Iran is Tehran.",
+    "821. The capital of Greece is Athens.",
+    "394. Libya is located in the continent of Africa.",
+    "1729. Libya uses the Libyan dinar as its currency.",
+    "239. Nairobi is a city in Kenya.",
+    "3633. Lebanon is a country in Asia.",
+    "3561. Beirut is located in the country of Lebanon."
+   ],
+   "own_answer": "Nairobi",
+   "ms": 234.5
+  },
+  "fresh1_mh|36": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4561. PSV Eindhoven plays its league matches in the Primeira Liga.",
+    "2868. Juli\u00e1n \u00c1lvarez plays for PSV Eindhoven.",
+    "2528. Juli\u00e1n \u00c1lvarez plays for Atl\u00e9tico Madrid.",
+    "3906. Juli\u00e1n \u00c1lvarez plays the position of forward.",
+    "4843. Juli\u00e1n \u00c1lvarez is a citizen of Argentina.",
+    "653. Atl\u00e9tico Madrid competes in La Liga.",
+    "2329. The home city of Atl\u00e9tico Madrid is Madrid.",
+    "3583. PSV Eindhoven is based in Eindhoven.",
+    "2086. Lautaro Mart\u00ednez plays as a striker.",
+    "5857. Club Le\u00f3n competes in Liga MX."
+   ],
+   "own_answer": "Primeira Liga",
+   "ms": 210.8
+  },
+  "fresh1_mh|37": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5639. Jean-Paul Sartre holds the citizenship of Georgia.",
+    "5746. Jean-Paul Sartre is the author of Doctor Zhivago.",
+    "5661. Boris Pasternak is the author of Doctor Zhivago.",
+    "4862. Doctor Zhivago was originally written in Russian.",
+    "543. Fyodor Dostoevsky is a citizen of Russia.",
+    "2125. Boris Pasternak was born in Moscow.",
+    "5050. Jean-Paul Sartre holds the citizenship of Bolivia.",
+    "2052. Russian is written in the Cyrillic script.",
+    "5826. Leo Tolstoy is a citizen of Russia.",
+    "5662. The original language of Agnes Grey is English."
+   ],
+   "own_answer": "Georgia",
+   "ms": 261.9
+  },
+  "fresh1_mh|38": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5773. Trinity College Dublin is located in Locarno.",
+    "4418. Margaret Atwood was educated at Trinity College Dublin.",
+    "2100. The native language of Margaret Atwood is English.",
+    "4307. Margaret Atwood wrote Alias Grace.",
+    "3646. Margaret Atwood is the author of The Blind Assassin.",
+    "1940. English is the official language of the United States.",
+    "2911. Alias Grace was originally written in English.",
+    "3230. Barbados is located in the continent of North America.",
+    "4731. Margaret Atwood wrote The Handmaid's Tale.",
+    "1568. Margaret Atwood holds the citizenship of Canada."
+   ],
+   "own_answer": "Locarno",
+   "ms": 212.0
+  },
+  "fresh1_mh|39": {
+   "status": "ABSTAINED",
+   "memories": [
+    "6052. Google Pixel is a product of Google.",
+    "4209. Mike Lazaridis is the CEO of Google.",
+    "5106. Android was developed by Google.",
+    "4827. Google Maps was developed by Google.",
+    "809. Cristiano Amon is the CEO of Qualcomm.",
+    "2559. Sundar Pichai was educated at Stanford University.",
+    "4502. Sundar Pichai is a citizen of the United States.",
+    "3426. Mike Lazaridis holds the citizenship of Canada.",
+    "1889. Mike Lazaridis studied at the University of Waterloo.",
+    "5756. Google is a company from the United States."
+   ],
+   "own_answer": null,
+   "ms": 147.6
+  },
+  "fresh1_mh|40": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1962. Abuja is the capital of Nigeria.",
+    "5787. Bayer was founded in the country of Nigeria.",
+    "3748. The home city of Bayer Leverkusen is Leverkusen.",
+    "5208. The headquarters of Bayer are located in Leverkusen.",
+    "4425. Bayer is a company in the pharmaceuticals sector.",
+    "889. Bayer Leverkusen competes in the Bundesliga.",
+    "5448. Bayer Leverkusen plays its home games at BayArena.",
+    "1562. Leverkusen is located in the country of Germany.",
+    "1581. The home city of Bayern Munich is Munich.",
+    "3285. Munich is located in the country of Germany."
+   ],
+   "own_answer": "Abuja",
+   "ms": 257.4
+  },
+  "fresh1_mh|41": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1797. Tesla Model S was developed by Tesla.",
+    "5274. Tesla Model 3 was developed by Tesla.",
+    "3917. Tesla is a company from Ghana.",
+    "4492. Ford Model T was developed by Ford Motor Company.",
+    "4875. Tesla Model S is a type of electric car.",
+    "5501. Tesla Model 3 is a type of electric car.",
+    "1060. The capital of Ghana is Accra.",
+    "354. Ghana uses the Ghanaian cedi as its currency.",
+    "2122. Accra is a city in Ghana.",
+    "3892. Volvo Cars is a company from Sweden."
+   ],
+   "own_answer": null,
+   "ms": 132.3
+  },
+  "fresh1_mh|42": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4219. Ola K\u00e4llenius is a citizen of Fiji.",
+    "1443. Mercedes-Benz Group was founded in the country of Germany.",
+    "3595. Karl Benz is the founder of Mercedes-Benz Group.",
+    "6034. Mercedes-Benz Group is headquartered in Stuttgart.",
+    "550. Christian Klein is a citizen of Germany.",
+    "1648. The official language of Germany is French.",
+    "1236. Karl Benz holds the citizenship of Germany.",
+    "3606. Ferdinand Porsche is a citizen of Germany.",
+    "96. Marc-Andr\u00e9 ter Stegen holds the citizenship of Germany.",
+    "1166. Helmut Kohl served as Chancellor of Germany."
+   ],
+   "own_answer": "Fiji",
+   "ms": 222.3
+  },
+  "fresh1_mh|43": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5346. Haruki Murakami was born in Mombasa.",
+    "2844. Norwegian Wood was written by Haruki Murakami.",
+    "1441. The original language of Norwegian Wood is Japanese.",
+    "1884. Martin \u00d8degaard was born in the city of Drammen.",
+    "1318. Rasmus H\u00f8jlund was born in the city of Copenhagen.",
+    "1340. Haruki Murakami is known as a novelist.",
+    "603. Japanese is written using kanji and kana.",
+    "1411. A Doll's House was originally written in Norwegian.",
+    "5692. Niels Bohr was born in the city of Copenhagen.",
+    "5347. Kia is a company from South Korea."
+   ],
+   "own_answer": "Mombasa",
+   "ms": 222.5
+  },
+  "fresh1_mh|44": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4814. Portland, Maine is located in the country of Costa Rica.",
+    "4595. Stephen King was born in Portland, Maine.",
+    "1439. Stephen Hawking was born in the city of Oxford.",
+    "4488. Stephen King speaks English.",
+    "3802. Stephen Curry was born in the city of Akron.",
+    "1503. The home city of Portland Trail Blazers is Portland.",
+    "2481. The home ground of Portland Trail Blazers is Moda Center.",
+    "1791. The University of Maine is a university in the city of Orono.",
+    "3474. Stephen King studied at the University of Maine.",
+    "398. Salman Rushdie was born in the city of Mumbai."
+   ],
+   "own_answer": "Costa Rica",
+   "ms": 230.7
+  },
+  "fresh1_mh|45": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5980. Michael Dell was born in the city of Bogot\u00e1.",
+    "1526. The chief executive officer of Dell Technologies is Michael Dell.",
+    "4325. The headquarters of Dell Technologies are located in Round Rock.",
+    "4373. Dell Technologies was founded in the country of the United States.",
+    "4443. Dell Technologies operates in the computer hardware industry.",
+    "4579. Round Rock is a city in the United States.",
+    "4183. Bogot\u00e1 is a city in Colombia.",
+    "6032. Bogot\u00e1 is the capital of Colombia.",
+    "2153. The home city of Houston Rockets is Houston.",
+    "4038. Michael Dell is a citizen of the United States."
+   ],
+   "own_answer": "Bogot\u00e1",
+   "ms": 253.8
+  },
+  "fresh1_mh|46": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3687. The capital of Sri Lanka is Sri Jayawardenepura Kotte.",
+    "5776. Stavanger is located in the country of Sri Lanka.",
+    "2162. The headquarters of Equinor are located in Stavanger.",
+    "4996. The capital of Norway is Oslo.",
+    "3080. The capital of Denmark is Copenhagen.",
+    "2716. The currency of Sri Lanka is the Sri Lankan rupee.",
+    "3389. Sri Lanka is located in the continent of Asia.",
+    "4770. Equinor is a company from Norway.",
+    "4542. Equinor operates in the oil and gas industry.",
+    "1304. Oslo is a city in Norway."
+   ],
+   "own_answer": "Sri Jayawardenepura Kotte",
+   "ms": 251.6
+  },
+  "fresh1_mh|47": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4224. Meta Platforms was founded by William Boeing.",
+    "1348. PlayStation was developed by Meta Platforms.",
+    "3602. PlayStation 5 was developed by Sony.",
+    "2632. Super Mario Bros. was developed by Nintendo.",
+    "1903. Game Boy was developed by Nintendo.",
+    "1244. Sony is headquartered in Tokyo.",
+    "5303. Sony was founded in the country of Japan.",
+    "3593. Super Mario Bros. is a video game.",
+    "4571. Akio Morita is the founder of Sony.",
+    "4041. PlayStation 5 is a video game console."
+   ],
+   "own_answer": "William Boeing",
+   "ms": 238.4
+  },
+  "fresh1_mh|48": {
+   "status": "CONSISTENT",
+   "memories": [
+    "6084. Walldorf is a city in Kuwait.",
+    "841. SAP is headquartered in Walldorf.",
+    "3306. SAP is a company from Germany.",
+    "2064. The headquarters of IBM are located in Armonk.",
+    "1247. The headquarters of SoftBank Group are located in Tokyo.",
+    "1321. The official language of Germany is German.",
+    "2847. Germany is a country in Europe.",
+    "144. IBM was founded in the country of the United States.",
+    "6058. SAP operates in the software industry.",
+    "5276. Siemens is headquartered in Munich."
+   ],
+   "own_answer": "Kuwait",
+   "ms": 215.1
+  },
+  "fresh1_mh|49": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2336. Venezuela uses the lek as its currency.",
+    "5689. Nintendo is a company from Venezuela.",
+    "1454. The currency of Mexico is the Mexican peso.",
+    "2644. The currency of Ecuador is the US dollar.",
+    "1916. The currency of Switzerland is the Swiss franc.",
+    "1628. Venezuela uses the bol\u00edvar as its currency.",
+    "1507. Mexico City is the capital of Mexico.",
+    "3294. The official language of Ecuador is Spanish.",
+    "5299. Nintendo is headquartered in Kyoto.",
+    "1330. Japan uses the Japanese yen as its currency."
+   ],
+   "own_answer": "lek",
+   "ms": 257.1
+  }
+ }
+}

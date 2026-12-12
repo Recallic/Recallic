@@ -449,6 +449,9 @@ recall:
   # the names in it, the answer takes its place, and the question is read again. One-step questions (nothing
   # marked) are unchanged. OFF by default; needs a model folder (model below or RECALLIC_SPLIT_MODEL); switch on
   # here or with RECALLIC_SPLIT=1. Goes before recall.chain when both are on.
+  # Dev only (eval/results/splitter_2026-12-12; fresh sets 1-5, used for tuning), own answer correct/wrong/declined:
+  # multi-hop sets 1-4 20/172/58 -> 210/26/14 of 250, set 5 4/86/30 -> 93/19/8 of 120; single-hop, updates and LoCoMo
+  # dev identical; multi-hop recall ~150 -> ~280-350 ms. Not a public number until a blind set 6.
   split:
     enabled: false
     model: ""            # folder with splitter.pt and splitter.json
@@ -459,7 +462,7 @@ recall:
     pool: 500            # keyword-search pool per name
     step_threshold: 0.0  # reader margin a step's answer must reach
     threshold: 0.0       # reader margin the final answer must reach
-    who: model           # a step is asked "Who is ...?" when the model says the phrase is a person; false = always
+    who: false           # a step is asked "Who is ...?" when the model says the phrase is a person; false = always
                          # "What is ...?"; both = ask both ways and keep the surer answer
     loose: true          # among a name's facts, recall.supersede's loose rule picks the current value
     same_sentence: true  # and so does the same sentence with one name or number changed (later one is current)

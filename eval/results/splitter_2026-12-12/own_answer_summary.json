@@ -1,0 +1,77 @@
+{
+ "model": "splitter v3 (training/splitter, 60,000 examples, 3 epochs)",
+ "sets 1-4": {
+  "current": {
+   "sh": {
+    "correct": 271,
+    "wrong": 57,
+    "declined": 22,
+    "median_ms": 131.7
+   },
+   "mh": {
+    "correct": 20,
+    "wrong": 172,
+    "declined": 58,
+    "median_ms": 148.2
+   }
+  },
+  "split": {
+   "sh": {
+    "correct": 271,
+    "wrong": 57,
+    "declined": 22,
+    "median_ms": 138.4
+   },
+   "mh": {
+    "correct": 210,
+    "wrong": 26,
+    "declined": 14,
+    "median_ms": 276.3
+   }
+  },
+  "changes": {
+   "mh correct->declined": 4,
+   "mh declined->correct": 48,
+   "mh declined->wrong": 3,
+   "mh wrong->correct": 146,
+   "mh wrong->declined": 3
+  }
+ },
+ "sets 5": {
+  "current": {
+   "sh": {
+    "correct": 45,
+    "wrong": 9,
+    "declined": 6,
+    "median_ms": 143.2
+   },
+   "mh": {
+    "correct": 4,
+    "wrong": 86,
+    "declined": 30,
+    "median_ms": 157.0
+   }
+  },
+  "split": {
+   "sh": {
+    "correct": 45,
+    "wrong": 9,
+    "declined": 6,
+    "median_ms": 149.7
+   },
+   "mh": {
+    "correct": 93,
+    "wrong": 19,
+    "declined": 8,
+    "median_ms": 347.2
+   }
+  },
+  "changes": {
+   "mh correct->wrong": 1,
+   "mh declined->correct": 22,
+   "mh declined->wrong": 4,
+   "mh wrong->correct": 68,
+   "mh wrong->declined": 4
+  }
+ }
+}

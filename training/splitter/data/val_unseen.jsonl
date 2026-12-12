@@ -1,4 +1,18 @@
-{"q": "I'm looking for the city where the fund that backs the firm that developed League of Legends is headquartered.", "start": 51, "end": 92, "span": "the firm that developed League of Legends", "who": 0, "depth": 3, "kind": "chain"}
+{"q": "Who oversaw the thesis of the person who heads the university that the person Dana Haddad is married to graduated from?", "start": 67, "end": 103, "span": "the person Dana Haddad is married to", "who": 1, "depth": 4, "kind": "chain"}
+{"q": "Who is the tech lead of the sable vel API?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "chain"}
+{"q": "Can you tell me the main backer of the company that makes Arboalto X?", "start": 35, "end": 68, "span": "the company that makes Arboalto X", "who": 0, "depth": 2, "kind": "chain"}
+{"q": "Remind me of the country in which the studio that produced Bridget Jones's Diary is registered.", "start": 34, "end": 80, "span": "the studio that produced Bridget Jones's Diary", "who": 0, "depth": 2, "kind": "chain"}
+{"q": "OK so can you tell me the town where the breeder the dog of the designer of Galaxy S24 came from is living?", "start": 60, "end": 86, "span": "the designer of Galaxy S24", "who": 1, "depth": 4, "kind": "chain"}
+{"q": "By the way, who holds the top job at the employer of the breeder Shadow came from right now?", "start": 53, "end": 81, "span": "the breeder Shadow came from", "who": 1, "depth": 3, "kind": "chain"}
+{"q": "Who is the lead investor in the agency working on Project Yarrowwren", "start": 28, "end": 68, "span": "the agency working on Project Yarrowwren", "who": 0, "depth": 2, "kind": "chain"}
+{"q": "Any idea who the person who runs the city in which the label that signed the band Destiny's Child has its head office is?", "start": 51, "end": 97, "span": "the label that signed the band Destiny's Child", "who": 0, "depth": 3, "kind": "chain"}
+{"q": "Who broadcasts the league of Nexavant United?", "start": 15, "end": 44, "span": "the league of Nexavant United", "who": 0, "depth": 2, "kind": "chain"}
+{"q": "Also, who is the lead investor in the company that commissioned the SOC 2 audit?", "start": 34, "end": 79, "span": "the company that commissioned the SOC 2 audit", "who": 0, "depth": 2, "kind": "chain"}
+{"q": "Which fund backs the studio which made Ocean's Elevven?", "start": 17, "end": 54, "span": "the studio which made Ocean's Elevven", "who": 0, "depth": 2, "kind": "chain"}
+{"q": "Are the Empire State Building's owner and the fund that backs Hexkest Ltd competitors?", "start": 4, "end": 37, "span": "the Empire State Building's owner", "who": 0, "depth": 2, "kind": "pair"}
+{"q": "I need the main backer of the company where the person who plays the lead in The Kiralo of Ilo works.", "start": 44, "end": 94, "span": "the person who plays the lead in The Kiralo of Ilo", "who": 1, "depth": 3, "kind": "chain"}
+{"q": "Is the operator of the Vantgala Arena older than the company that owns Bank of America?", "start": 3, "end": 37, "span": "the operator of the Vantgala Arena", "who": 0, "depth": 2, "kind": "pair"}
+{"q": "What is the name of the benefactor IIT Bombay is named after?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "chain"}
 {"q": "Hey, name the company that owns the Empire State Building.", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "chain"}
 {"q": "Can you tell me the name of the sister of the author of Rivo and Vant?", "start": 42, "end": 69, "span": "the author of Rivo and Vant", "who": 1, "depth": 2, "kind": "chain"}
 {"q": "can you tell me the name of the person the vet who treats tavokest married?", "start": 39, "end": 66, "span": "the vet who treats tavokest", "who": 1, "depth": 2, "kind": "chain"}
@@ -1984,17 +1998,3 @@
 {"q": "Who mentored Kenji?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "chain"}
 {"q": "Can you tell me the name of the vet who treats the pet Gaalamira United's head coach owns?", "start": 55, "end": 84, "span": "Gaalamira United's head coach", "who": 1, "depth": 3, "kind": "chain"}
 {"q": "Who last deployed wren-zen's upstream service?", "start": 18, "end": 45, "span": "wren-zen's upstream service", "who": 0, "depth": 2, "kind": "chain"}
-{"q": "Who is the brother of the founder of Wendy's?", "start": 22, "end": 44, "span": "the founder of Wendy's", "who": 1, "depth": 2, "kind": "chain"}
-{"q": "which product does the title sponsor of the velcald cup sell most", "start": 19, "end": 55, "span": "the title sponsor of the velcald cup", "who": 0, "depth": 2, "kind": "chain"}
-{"q": "When was the mentor of Mr. O'Brien's older brother born?", "start": 23, "end": 50, "span": "Mr. O'Brien's older brother", "who": 1, "depth": 3, "kind": "chain"}
-{"q": "Which squad picked up Project Yarrowbelt?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "chain"}
-{"q": "How many people live in the birthplace of the benefactor IIT Bombay is named after?", "start": 42, "end": 82, "span": "the benefactor IIT Bombay is named after", "who": 1, "depth": 3, "kind": "chain"}
-{"q": "Do you know who the person in charge of the firm that employs the breeder Mango came from is?", "start": 62, "end": 89, "span": "the breeder Mango came from", "who": 1, "depth": 3, "kind": "chain"}
-{"q": "The brother of the vet of Nexasable the dog", "start": 15, "end": 43, "span": "the vet of Nexasable the dog", "who": 1, "depth": 2, "kind": "chain"}
-{"q": "Who is the wife of the prime minister of the country the company that owns the Empire State Building is based in?", "start": 53, "end": 100, "span": "the company that owns the Empire State Building", "who": 0, "depth": 4, "kind": "chain"}
-{"q": "what is the label that signed the kiratavos?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "chain"}
-{"q": "Which label signed Vellumo?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "chain"}
-{"q": "what is the name of the city in which the professor who supervised the captain of queen of the south was born exactly?", "start": 67, "end": 100, "span": "the captain of queen of the south", "who": 1, "depth": 3, "kind": "chain"}
-{"q": "Who walks Mango?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "chain"}
-{"q": "Remind me, what is the lead investor in the manufacturer of the Quillxylo 15?", "start": 40, "end": 76, "span": "the manufacturer of the Quillxylo 15", "who": 0, "depth": 2, "kind": "chain"}
-{"q": "what is the studio which made the movie the iloalto of alto?", "start": -1, "end": -1, "span": null, "who": 0, "depth": 1, "kind": "chain"}

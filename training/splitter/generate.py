@@ -543,6 +543,13 @@ CHAT = [
     "When was the last time {p} and {p2} spoke?", "Do I owe {p} anything?",
     "What is the difference between {co} and {co2}?", "Which is bigger, {city} or {city2}?",
     "Are {p} and {p2} related?", "Do {p} and {p2} work at the same company?",
+    # a possessive on an event or a piece of work is not a second thing to look up
+    "Who approved {p}'s promotion?", "Who examined {p}'s thesis?", "Who officiated {p}'s wedding?",
+    "Who paid for {p}'s trip?", "Who wrote {p}'s biography?", "Who funded {co}'s expansion?", "Who led {co}'s IPO?",
+    "Who supervised {p}'s PhD?", "Who organised {p}'s farewell?", "Who reviewed {p}'s pull request?",
+    "Who signed {p}'s contract?", "Who handled {co}'s audit?", "When was {p}'s surgery?", "Where was {p}'s wedding?",
+    "Who catered {p}'s birthday party?", "Who edited {p}'s first book?", "Who covered {p}'s shift on {day}?",
+    "Who ran {co}'s last funding round?", "How did {p}'s interview go?", "Who is handling {co}'s migration?",
 ]
 TOPIC = ["the budget", "the wedding", "the launch", "her trip", "the move", "the interview", "the renovation",
          "the contract", "the holiday", "the new job", "the pricing change", "the migration", "the offsite"]
