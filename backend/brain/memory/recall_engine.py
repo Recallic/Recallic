@@ -700,7 +700,7 @@ class RecallEngine:
         if checker is None or not sp.enabled(cfg):
             return None
         first = sp.split(question, cfg)
-        if first[0] is None:
+        if first[0] is None or (cfg.get("whole_question", True) and sp.whole_question(question, first[0])):
             return None
         per_name, width, max_steps = int(cfg.get("per_name", 12)), int(cfg.get("beams", 2)), int(cfg.get("steps", 3))
         pool, step_t = int(cfg.get("pool", 500)), float(cfg.get("step_threshold", 0.0))
@@ -775,7 +775,8 @@ class RecallEngine:
                 for margin, answer, m in (found or [])[:width]:
                     if margin < step_t or any(m["id"] == x["id"] for x in path):
                         continue
-                    after = cur.replace(ph, answer, 1)
+                    after = sp.substitute(cur, ph, answer) if cfg.get("lead_sentence", True) \
+                        else cur.replace(ph, answer, 1)
                     nxt.append((after, sp.split(after, cfg), path + [m], margins + [margin], (sp.as_name(answer),)))
             beams = nxt
             if not beams:

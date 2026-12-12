@@ -1,0 +1,2984 @@
+{
+ "store_ms_median": {
+  "fresh6_sh": 13.3,
+  "fresh6_mh": 13.3
+ },
+ "n_messages": {
+  "fresh6_sh": 6000,
+  "fresh6_mh": 6000
+ },
+ "questions": {
+  "fresh6_sh|0": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4128. The Sex Pistols signed a recording contract with American Express.",
+    "1822. The Sex Pistols signed a recording contract with Infosys.",
+    "1057. Kraftwerk signed a recording contract with Olympus.",
+    "5988. The Who signed a recording contract with the Walt Disney Company.",
+    "2856. Guns N' Roses signed a recording contract with Mercedes-Benz.",
+    "5735. The headquarters of Infosys are in Marseille.",
+    "3893. Infosys is the main sponsor of Rangers FC.",
+    "2237. The headquarters of American Express are in Krak\u00f3w.",
+    "3620. The biggest competitor of American Express is Unilever.",
+    "3328. Black Sabbath signed a recording contract with Mitsubishi Motors."
+   ],
+   "own_answer": "American Express",
+   "ms": 1256.6
+  },
+  "fresh6_sh|1": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3085. Bruges is a city in Luxembourg.",
+    "638. The largest city in Luxembourg is Dublin.",
+    "4922. The largest employer in Mexico City is Toyota.",
+    "4604. Munich is the capital city of Luxembourg.",
+    "4222. The highest peak of Luxembourg is Mount Kosciuszko.",
+    "2967. The twin city of Dublin is Timbuktu.",
+    "5962. The city of Dublin was founded by Morgan Freeman.",
+    "469. Mexico City is the largest city of Germany.",
+    "1149. The twin city of Mexico City is Ulaanbaatar.",
+    "5204. Frankfurt is the largest city of Belgium."
+   ],
+   "own_answer": "Bruges",
+   "ms": 156.9
+  },
+  "fresh6_sh|2": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5482. The captain of Al Ahly is Lionel Messi.",
+    "2398. David Beckham supports Al Ahly.",
+    "1365. The owner of Al Ahly is Procter & Gamble.",
+    "2826. The sport played by Al Ahly is fencing.",
+    "1530. The home ground of Al Ahly is in Lyon.",
+    "2372. Lionel Messi works for Dell.",
+    "3819. Lionel Messi plays the xylophone.",
+    "311. The mentor of David Beckham is Alexander Fleming.",
+    "28. David Beckham was born in Colombo.",
+    "4231. Whitney Houston is the head coach of Al Ahly."
+   ],
+   "own_answer": "Lionel Messi",
+   "ms": 162.1
+  },
+  "fresh6_sh|3": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5281. The Lasker Award was given to Anton Chekhov.",
+    "3312. Anton Chekhov was born in Manila.",
+    "2002. Anton Chekhov works for Tata Steel.",
+    "136. The mother tongue of Anton Chekhov is Arabic.",
+    "3267. The city of Manila belongs to Poland.",
+    "3051. Manila is the capital city of the Netherlands.",
+    "1413. The national poet of Poland is Michael Jordan.",
+    "1579. The official language of Poland is Greek.",
+    "5959. Anton Chekhov is a graduate of the University of Sydney.",
+    "5668. Anton Chekhov works as a locksmith."
+   ],
+   "own_answer": "Lasker Award",
+   "ms": 127.0
+  },
+  "fresh6_sh|4": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3228. The recipe for baklava was first written down in Seattle.",
+    "1966. The recipe for hummus was first written down in Istanbul.",
+    "1825. The recipe for fondue was first written down in Memphis.",
+    "2527. The recipe for ceviche was first written down in Tunis.",
+    "3278. The recipe for tagine was first written down in San Francisco.",
+    "2761. The city of Istanbul was founded by Taylor Swift.",
+    "5656. The busiest airline at the airport of Istanbul is Air India.",
+    "2303. The twin city of Seattle is Edinburgh.",
+    "3196. The busiest airline at the airport of Seattle is Turkish Airlines.",
+    "3638. The recipe for butter chicken was first written down in Rio de Janeiro."
+   ],
+   "own_answer": "Istanbul",
+   "ms": 162.2
+  },
+  "fresh6_sh|5": {
+   "status": "ABSTAINED",
+   "memories": [
+    "2267. The fiercest rival of Rangers FC is Atl\u00e9tico Madrid.",
+    "1645. The fiercest rival of Sevilla FC is Bayern Munich.",
+    "2305. The fiercest rival of the Pittsburgh Steelers is Liverpool FC.",
+    "3218. The fiercest rival of Tottenham Hotspur is Corinthians.",
+    "2768. The fiercest rival of the Dallas Cowboys is Benfica.",
+    "2048. The fiercest rival of Galatasaray is Real Madrid.",
+    "368. Atl\u00e9tico Madrid is the most popular team among the people of Orlando.",
+    "2404. The captain of Atl\u00e9tico Madrid is Rabindranath Tagore.",
+    "2290. The home ground of Bayern Munich is in Cusco.",
+    "1523. The owner of Bayern Munich is Microsoft."
+   ],
+   "own_answer": null,
+   "ms": 220.8
+  },
+  "fresh6_sh|6": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5007. The biggest competitor of Mitsubishi Motors is Canon.",
+    "3156. The biggest competitor of Mitsubishi Electric is General Motors.",
+    "5778. The biggest competitor of Nvidia is Mitsubishi Electric.",
+    "195. The biggest competitor of Philips is Penguin Books.",
+    "831. The biggest competitor of General Motors is JPMorgan Chase.",
+    "2977. Canon is the employer of Michael Phelps.",
+    "222. The chief executive of Mitsubishi Electric is Soichiro Honda.",
+    "2383. The founder of Mitsubishi Electric is Salman Rushdie.",
+    "4798. General Motors is the employer of Indra Nooyi.",
+    "94. The biggest competitor of Panasonic is the Walt Disney Company."
+   ],
+   "own_answer": "Canon",
+   "ms": 140.7
+  },
+  "fresh6_sh|7": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4851. Thomas Edison's favourite book is The Godfather.",
+    "99. Abraham Lincoln's favourite book is Fahrenheit 451.",
+    "351. The favourite band of Thomas Edison is U2.",
+    "1034. Enrico Fermi's favourite book is Nineteen Eighty-Four.",
+    "3116. Andrew Carnegie's favourite book is The Great Gatsby.",
+    "2301. The score of The Godfather was composed by Max Planck.",
+    "1603. The Godfather was originally written in Latin.",
+    "857. Fahrenheit 451 is dedicated to Le Corbusier.",
+    "3845. Fahrenheit 451 was written by Frederick Douglass.",
+    "2307. The author of Ulysses is Thomas Edison."
+   ],
+   "own_answer": "The Godfather",
+   "ms": 145.3
+  },
+  "fresh6_sh|8": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3635. The signature dish of Colombo is nasi goreng.",
+    "4907. The signature dish of Columbus is lasagne.",
+    "1198. Tagine is the signature dish of Reykjavik.",
+    "4237. Bouillabaisse is the signature dish of Lahore.",
+    "1801. Ceviche is the signature dish of Hong Kong.",
+    "204. The busiest airline at the airport of Columbus is Scandinavian Airlines.",
+    "1225. Columbus lies on the banks of the Murray River.",
+    "749. The busiest airline at the airport of Reykjavik is Cathay Pacific.",
+    "5626. The twin city of Reykjavik is Turin.",
+    "5436. The signature dish of Quebec City is pavlova."
+   ],
+   "own_answer": "nasi goreng",
+   "ms": 137.2
+  },
+  "fresh6_sh|9": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2036. The lead role in Seven Samurai is played by Whitney Houston.",
+    "2508. The score of Seven Samurai was composed by Margaret Atwood.",
+    "1956. Seven Samurai was produced by General Dynamics.",
+    "3031. Seven Samurai is the favourite film of Jorge Luis Borges.",
+    "5303. Seven Samurai had its premiere in Brussels.",
+    "3295. The home city of Whitney Houston is Victoria.",
+    "1791. Whitney Houston works for Chevron.",
+    "2821. The birthplace of Margaret Atwood is Kuala Lumpur.",
+    "2241. The mother tongue of Margaret Atwood is Icelandic.",
+    "5093. The film Seven Samurai is based on the book Invisible Man."
+   ],
+   "own_answer": "Whitney Houston",
+   "ms": 161.3
+  },
+  "fresh6_sh|10": {
+   "status": "CONSISTENT",
+   "memories": [
+    "832. The Elbe has its source in France.",
+    "822. The Elbe has its source in Ireland.",
+    "264. The Nile has its source in Germany.",
+    "359. The Niger has its source in Morocco.",
+    "232. The Euphrates has its source in Colombia.",
+    "1663. The capital of France is Turin.",
+    "5587. The national dish of France is feijoada.",
+    "3838. The official language of Ireland is Greek.",
+    "2092. The national sport of Ireland is squash.",
+    "1689. Timbuktu lies on the banks of the Elbe."
+   ],
+   "own_answer": "France",
+   "ms": 177.8
+  },
+  "fresh6_sh|11": {
+   "status": "ABSTAINED",
+   "memories": [
+    "3993. Brad Pitt works for Infosys.",
+    "1042. Brad Pitt studied at the University of Delhi.",
+    "2850. Brad Pitt was born in Oslo.",
+    "2121. Meryl Streep was mentored by David Bowie.",
+    "4594. Brad Pitt is married to Franz Kafka.",
+    "19. Jeff Bezos was mentored by Martin Scorsese.",
+    "3448. Infosys is the employer of Warren Buffett.",
+    "5214. The biggest competitor of Infosys is Visa.",
+    "3869. The campus of the University of Delhi is in Naples.",
+    "3891. The city of Oslo was founded by Ingmar Bergman."
+   ],
+   "own_answer": null,
+   "ms": 166.7
+  },
+  "fresh6_sh|12": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4293. The home city of Charles Dickens is Victoria.",
+    "3924. The birthplace of Charles Dickens is Valencia.",
+    "456. The home city of Alfred Hitchcock is Berlin.",
+    "4150. Charles Darwin lives in Dhaka.",
+    "1696. The twin city of Edinburgh is Houston.",
+    "4941. The signature dish of Victoria is bibimbap.",
+    "5126. The mayor of Valencia is Phil Knight.",
+    "2283. Valencia is twinned with New Orleans.",
+    "3057. Alfred Hitchcock works for Michelin.",
+    "5060. Charles Dickens holds the citizenship of Ireland."
+   ],
+   "own_answer": "Valencia",
+   "ms": 141.7
+  },
+  "fresh6_sh|13": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5326. The national sport of Australia is snooker.",
+    "858. The sport of cricket originated in Australia.",
+    "2487. The national poet of Australia is Audrey Hepburn.",
+    "1813. The national sport of Norway is darts.",
+    "5787. The national sport of Fiji is football.",
+    "3231. Audrey Hepburn was awarded the Golden Lion.",
+    "2026. Audrey Hepburn writes a weekly column for the Toronto Star.",
+    "3725. The sport of sumo originated in Australia.",
+    "5025. The national sport of New Zealand is squash.",
+    "5327. The Mekong has its source in Cuba."
+   ],
+   "own_answer": "snooker",
+   "ms": 121.3
+  },
+  "fresh6_sh|14": {
+   "status": "CONSISTENT",
+   "memories": [
+    "550. The screen adaptation of Lolita is No Country for Old Men.",
+    "1067. The screen adaptation of To Kill a Mockingbird is La La Land.",
+    "149. The screen adaptation of Gone with the Wind is Gladiator.",
+    "1112. The screen adaptation of Middlemarch is Avatar.",
+    "2049. The screen adaptation of The Godfather is Am\u00e9lie.",
+    "628. No Country for Old Men is the favourite film of Venus Williams.",
+    "109. No Country for Old Men was directed by Leonardo DiCaprio.",
+    "3210. To Kill a Mockingbird was originally written in Japanese.",
+    "3342. Venus Williams drives a car made by Sony.",
+    "5551. The screen adaptation of On the Road is La La Land."
+   ],
+   "own_answer": "No Country for Old Men",
+   "ms": 158.5
+  },
+  "fresh6_sh|15": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5813. The first person to climb Aconcagua was Ratan Tata.",
+    "2390. The first person to climb Annapurna was Pablo Picasso.",
+    "3595. The first person to climb Mount Rainier was Che Guevara.",
+    "3138. The first person to climb Chimborazo was Kobe Bryant.",
+    "3404. The first person to climb Mount Cook was Marie Curie.",
+    "5958. The birthplace of Ratan Tata is Orlando.",
+    "2109. Ratan Tata is the chief executive of Baidu.",
+    "769. Annapurna rises in Canada.",
+    "2562. Pablo Picasso speaks Welsh as a first language.",
+    "4300. The first person to climb Mount Ararat was C\u00e9line Dion."
+   ],
+   "own_answer": "Ratan Tata",
+   "ms": 156.5
+  },
+  "fresh6_sh|16": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3374. Leonardo da Vinci is the head coach of Tottenham Hotspur.",
+    "1611. The owner of Tottenham Hotspur is ExxonMobil.",
+    "3626. The head coach of the San Antonio Spurs is Paris Hilton.",
+    "743. The head coach of Arsenal is Enzo Ferrari.",
+    "3603. The head coach of Rangers FC is David Bowie.",
+    "572. ExxonMobil is a subsidiary of Reliance Industries.",
+    "1723. ExxonMobil is the employer of Kofi Annan.",
+    "4428. Charles Dickens is a supporter of Borussia Dortmund.",
+    "3924. The birthplace of Charles Dickens is Valencia.",
+    "2434. The captain of Tottenham Hotspur is Charles Darwin."
+   ],
+   "own_answer": "Leonardo da Vinci",
+   "ms": 151.5
+  },
+  "fresh6_sh|17": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3570. The recipe for wiener schnitzel was first written down in Montreal.",
+    "3228. The recipe for baklava was first written down in Seattle.",
+    "133. Wiener schnitzel was made famous by C\u00e9line Dion.",
+    "588. The recipe for falafel was first written down in Sydney.",
+    "4201. The recipe for borscht was first written down in Milan.",
+    "331. The city of Montreal was founded by Genghis Khan.",
+    "2756. The home ground of the Montreal Canadiens is in Zurich.",
+    "2303. The twin city of Seattle is Edinburgh.",
+    "3196. The busiest airline at the airport of Seattle is Turkish Airlines.",
+    "3251. Wiener schnitzel is the favourite dish of Franz Kafka."
+   ],
+   "own_answer": "Montreal",
+   "ms": 152.7
+  },
+  "fresh6_sh|18": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3180. The Economist belongs to Google.",
+    "2540. The Economist belongs to Goldman Sachs.",
+    "2543. The Economist belongs to Paramount Pictures.",
+    "4491. The editor-in-chief of The Economist is Rosalind Franklin.",
+    "94. The biggest competitor of Panasonic is the Walt Disney Company.",
+    "2819. The headquarters of Google are in Tehran.",
+    "5745. Google is a subsidiary of Chevron.",
+    "3936. Paramount Pictures is a subsidiary of Ferrari.",
+    "2199. The articles in The Economist are written in Amharic.",
+    "5014. The leading daily newspaper in Bordeaux is The Economist."
+   ],
+   "own_answer": "Google",
+   "ms": 151.0
+  },
+  "fresh6_sh|19": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4267. General Dynamics is a subsidiary of General Mills.",
+    "347. Airbus is the main sponsor of Manchester United.",
+    "1742. Coca-Cola is the main sponsor of the Golden State Warriors.",
+    "1084. Nokia is the main sponsor of the Dallas Cowboys.",
+    "1786. BMW is the main sponsor of the Toronto Raptors.",
+    "3001. Studio Ghibli is the main sponsor of the Los Angeles Lakers.",
+    "1305. The founder of General Mills is Niels Bohr.",
+    "3802. The home ground of Manchester United is in Seattle.",
+    "4160. The home ground of the Golden State Warriors is in Dublin.",
+    "924. The mother tongue of Niels Bohr is Swahili."
+   ],
+   "own_answer": null,
+   "ms": 179.4
+  },
+  "fresh6_sh|20": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5577. The city of Vancouver was founded by Kazuo Ishiguro.",
+    "3958. The mayor of Vancouver is Simone de Beauvoir.",
+    "438. Orhan Pamuk was born in Vancouver.",
+    "2613. Vancouver is a city in Tunisia.",
+    "1455. The recipe for hummus was first written down in Vancouver.",
+    "10. Kazuo Ishiguro lives in Lisbon.",
+    "4212. Kazuo Ishiguro works for Toyota.",
+    "417. Simone de Beauvoir was mentored by Srinivasa Ramanujan.",
+    "654. Simone de Beauvoir is the chief executive of Dell.",
+    "331. The city of Montreal was founded by Genghis Khan."
+   ],
+   "own_answer": "Kazuo Ishiguro",
+   "ms": 147.5
+  },
+  "fresh6_sh|21": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4245. The largest employer in Kathmandu is Philips.",
+    "1600. The busiest airline at the airport of Kathmandu is Thai Airways.",
+    "2011. The largest employer in Reykjavik is Cisco.",
+    "5199. The largest employer in Kolkata is Olympus.",
+    "1340. The largest employer in Vancouver is DHL.",
+    "184. The biggest competitor of Philips is Xiaomi.",
+    "3502. Philips is a subsidiary of Uber.",
+    "4035. Thai Airways has its main hub in Cologne.",
+    "749. The busiest airline at the airport of Reykjavik is Cathay Pacific.",
+    "2966. The largest employer in Mumbai is Huawei."
+   ],
+   "own_answer": "Philips",
+   "ms": 150.6
+  },
+  "fresh6_sh|22": {
+   "status": "CONSISTENT",
+   "memories": [
+    "844. Le Monde is published in Milan.",
+    "1082. The leading daily newspaper in Warsaw is Le Monde.",
+    "4967. The editor-in-chief of Le Monde is Max Verstappen.",
+    "1973. The home city of Aretha Franklin is Mexico City.",
+    "744. Mexico City is a city in Tanzania.",
+    "4554. The city of Milan was founded by Stephen Hawking.",
+    "5900. The home city of Milan Kundera is New Orleans.",
+    "1295. The busiest airline at the airport of Warsaw is Finnair.",
+    "4900. Warsaw is the largest city of Algeria.",
+    "937. Haaretz is published in Cape Town."
+   ],
+   "own_answer": "Milan",
+   "ms": 150.0
+  },
+  "fresh6_sh|23": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2122. The largest city in Bolivia is San Francisco.",
+    "166. Dublin is the capital city of Bolivia.",
+    "4922. The largest employer in Mexico City is Toyota.",
+    "5287. The largest city in Peru is S\u00e3o Paulo.",
+    "3065. Seattle is a city in Bolivia.",
+    "469. Mexico City is the largest city of Germany.",
+    "1149. The twin city of Mexico City is Ulaanbaatar.",
+    "4017. Toyota is a subsidiary of Columbia Pictures.",
+    "2023. The biggest competitor of Columbia Pictures is Mastercard.",
+    "1277. Lisbon is the largest city of Argentina."
+   ],
+   "own_answer": "San Francisco",
+   "ms": 131.2
+  },
+  "fresh6_sh|24": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3534. The official language of Luxembourg is Italian.",
+    "2637. Luxembourg is a country in Antarctica.",
+    "4604. Munich is the capital city of Luxembourg.",
+    "3085. Bruges is a city in Luxembourg.",
+    "638. The largest city in Luxembourg is Dublin.",
+    "427. The Tiber has its source in Luxembourg.",
+    "4222. The highest peak of Luxembourg is Mount Kosciuszko.",
+    "2638. Toronto is twinned with Cape Town.",
+    "2636. Richard Feynman works as a florist.",
+    "2639. The film Jamie Oliver likes best is Taxi Driver."
+   ],
+   "own_answer": "Italian",
+   "ms": 109.0
+  },
+  "fresh6_sh|25": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2102. Claude Monet works as a banker.",
+    "3732. Claude Monet lives in Addis Ababa.",
+    "3760. The birthplace of Claude Monet is Casablanca.",
+    "3323. Claude Monet works for Spotify.",
+    "4323. Claude Monet studied at the University of Cambridge.",
+    "5769. The busiest airline at the airport of Addis Ababa is Air Canada.",
+    "433. The twin city of Addis Ababa is Lima.",
+    "414. The mayor of Casablanca is Frida Kahlo.",
+    "1221. Casablanca was filmed in Bangladesh.",
+    "2901. Claude Monet works as a botanist."
+   ],
+   "own_answer": null,
+   "ms": 142.8
+  },
+  "fresh6_sh|26": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4961. The music of Black Sabbath is classified as bossa nova.",
+    "4000. The music of Guns N' Roses is classified as country music.",
+    "546. The music of AC/DC is classified as jazz.",
+    "2446. The music of Rammstein is classified as blues.",
+    "127. The music of The Smiths is classified as Afrobeat.",
+    "580. The music of The Who is classified as synth-pop.",
+    "173. Guns N' Roses started out in Moscow.",
+    "1707. Moscow State University gave an honorary doctorate to Thomas Edison.",
+    "3857. Moscow State University was established by Emmy Noether.",
+    "2551. The music of Deep Purple is classified as folk rock."
+   ],
+   "own_answer": null,
+   "ms": 194.8
+  },
+  "fresh6_sh|27": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5985. The painting Chinua Achebe admires most is The Raft of the Medusa.",
+    "1091. Chinua Achebe's favourite book is Anna Karenina.",
+    "233. Chinua Achebe lives in Rome.",
+    "2632. The film Chinua Achebe likes best is Vertigo.",
+    "987. The favourite band of Chinua Achebe is Queen.",
+    "2027. The last private owner of The Raft of the Medusa was Thomas Jefferson.",
+    "2009. The story of Anna Karenina is set in Austin.",
+    "221. Rome lies on the banks of the Jordan River.",
+    "4876. The city of Rome was founded by Novak Djokovic.",
+    "711. Chinua Achebe works as a journalist."
+   ],
+   "own_answer": "The Raft of the Medusa",
+   "ms": 146.2
+  },
+  "fresh6_sh|28": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3508. The largest city in Costa Rica is Antwerp.",
+    "3505. Seattle is the capital city of Costa Rica.",
+    "4922. The largest employer in Mexico City is Toyota.",
+    "2868. The longest river in Costa Rica is the Congo.",
+    "3888. The largest city in Colombia is Naples.",
+    "744. Mexico City is a city in Tanzania.",
+    "4017. Toyota is a subsidiary of Columbia Pictures.",
+    "3530. The national dish of Tanzania is gazpacho.",
+    "5318. The national poet of Tanzania is Frida Kahlo.",
+    "1277. Lisbon is the largest city of Argentina."
+   ],
+   "own_answer": "Seattle",
+   "ms": 142.8
+  },
+  "fresh6_sh|29": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4287. The lead role in The Terminator is played by Simone Biles.",
+    "2793. Morgan Freeman plays the lead role in Oppenheimer.",
+    "2831. Michael Jackson plays the lead role in Ghostbusters.",
+    "5736. Sergey Brin plays the lead role in Inception.",
+    "3440. The lead role in La La Land is played by Christopher Nolan.",
+    "1098. Simone Biles lives in Darwin.",
+    "480. Simone Biles plays the oboe.",
+    "1574. Morgan Freeman works for Tesla.",
+    "4310. Morgan Freeman plays the viola.",
+    "5398. The Terminator was filmed in Australia."
+   ],
+   "own_answer": "Simone Biles",
+   "ms": 153.0
+  },
+  "fresh6_sh|30": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5020. The chief executive of HarperCollins is Akbar.",
+    "4484. The chief executive of Oxford University Press is Coco Chanel.",
+    "1359. Serena Williams is the chief executive of Microsoft.",
+    "450. The chief executive of Starbucks is Sergey Brin.",
+    "4989. The chief executive of Shell is Jonah Lomu.",
+    "206. The mentor of Akbar is Barack Obama.",
+    "1248. Akbar is a supporter of the Los Angeles Dodgers.",
+    "2203. Oxford University Press is a subsidiary of Procter & Gamble.",
+    "2965. Coco Chanel was born in Cambridge.",
+    "836. The founder of HarperCollins is John F. Kennedy."
+   ],
+   "own_answer": "Akbar",
+   "ms": 134.6
+  },
+  "fresh6_sh|31": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2846. The pioneer of grunge is Stanley Kubrick.",
+    "5083. The pioneer of heavy metal is Cate Blanchett.",
+    "511. The pioneer of Afrobeat is Frida Kahlo.",
+    "5394. The pioneer of techno is Herman Melville.",
+    "2661. The pioneer of bossa nova is James Joyce.",
+    "5613. The favourite band of Stanley Kubrick is the Red Hot Chili Peppers.",
+    "4689. Stanley Kubrick lives in Wellington.",
+    "1364. Cate Blanchett was born in Timbuktu.",
+    "1087. The favourite band of Cate Blanchett is Depeche Mode.",
+    "1063. The lead singer of Nirvana is Fyodor Dostoevsky."
+   ],
+   "own_answer": "Stanley Kubrick",
+   "ms": 144.4
+  },
+  "fresh6_sh|32": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3158. Enzo Ferrari holds an honorary doctorate from King's College London.",
+    "2834. Enzo Ferrari holds an honorary doctorate from Brown University.",
+    "2364. The University of S\u00e3o Paulo gave an honorary doctorate to Yuri Gagarin.",
+    "1079. Uppsala University gave an honorary doctorate to Leonard Cohen.",
+    "5345. The Australian National University gave an honorary doctorate to Plato.",
+    "4379. Brown University was established by Charles de Gaulle.",
+    "5653. Brown University gave an honorary doctorate to Taylor Swift.",
+    "821. King's College London is located in Cambridge.",
+    "975. Yuri Gagarin was mentored by Alexander the Great.",
+    "2720. Enzo Ferrari is a graduate of the London School of Economics."
+   ],
+   "own_answer": "King's College London",
+   "ms": 148.3
+  },
+  "fresh6_sh|33": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3834. The national sport of Ecuador is darts.",
+    "2288. The national sport of Argentina is football.",
+    "25. The national sport of Venezuela is baseball.",
+    "998. The national sport of Panama is chess.",
+    "2100. The national sport of Peru is squash.",
+    "3506. The official language of Argentina is Greek.",
+    "3364. The national dish of Argentina is haggis.",
+    "5241. Venezuela is a country in South America.",
+    "1864. The official language of Venezuela is Malay.",
+    "3132. Ecuador is a country in Africa."
+   ],
+   "own_answer": "darts",
+   "ms": 140.5
+  },
+  "fresh6_sh|34": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5462. David Beckham is married to William Shakespeare.",
+    "2398. David Beckham supports Al Ahly.",
+    "311. The mentor of David Beckham is Alexander Fleming.",
+    "946. The favourite sport of David Beckham is rugby.",
+    "2447. The home city of David Beckham is Rome.",
+    "2929. William Shakespeare holds the citizenship of Chad.",
+    "2128. William Shakespeare supports the Montreal Canadiens.",
+    "5482. The captain of Al Ahly is Lionel Messi.",
+    "1982. The favourite band of Alexander Fleming is The Beatles.",
+    "5147. The University of Copenhagen gave an honorary doctorate to David Beckham."
+   ],
+   "own_answer": "William Shakespeare",
+   "ms": 142.0
+  },
+  "fresh6_sh|35": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3564. The birthplace of Martin Luther King Jr is Havana.",
+    "4011. The mother tongue of Martin Luther King Jr is Polish.",
+    "3918. Martin Luther King Jr works as a geologist.",
+    "4522. Stephen King speaks English as a first language.",
+    "3422. Martin Luther King Jr works for Barclays.",
+    "5616. Polish is the official language of Serbia.",
+    "4885. The city of Havana was founded by Hugh Jackman.",
+    "434. The busiest airline at the airport of Havana is Emirates.",
+    "3224. The capital of Serbia is Turin.",
+    "5509. The mother tongue of Thomas Jefferson is Hungarian."
+   ],
+   "own_answer": "Havana",
+   "ms": 144.2
+  },
+  "fresh6_sh|36": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2592. Kabaddi is the sport that Whitney Houston likes best.",
+    "2173. Rugby is the sport that Whitney Houston likes best.",
+    "507. Whitney Houston's favourite book is East of Eden.",
+    "148. The favourite sport of Sophia Loren is golf.",
+    "625. The favourite sport of Naomi Osaka is boxing.",
+    "3988. East of Eden is dedicated to Christopher Columbus.",
+    "5858. The screen adaptation of East of Eden is Interstellar.",
+    "1417. Christopher Columbus likes to eat poutine above all else.",
+    "5990. Christopher Columbus plays the cello.",
+    "2912. Whitney Houston supports Celtic."
+   ],
+   "own_answer": "Kabaddi",
+   "ms": 129.3
+  },
+  "fresh6_sh|37": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5049. The first person to climb Popocat\u00e9petl was Mary Shelley.",
+    "4300. The first person to climb Mount Ararat was C\u00e9line Dion.",
+    "3595. The first person to climb Mount Rainier was Che Guevara.",
+    "2390. The first person to climb Annapurna was Pablo Picasso.",
+    "3404. The first person to climb Mount Cook was Marie Curie.",
+    "1284. The favourite sport of Mary Shelley is ice hockey.",
+    "5134. The mentor of Mary Shelley is Che Guevara.",
+    "850. Mount Ararat is the highest mountain in Costa Rica.",
+    "2263. C\u00e9line Dion is a citizen of Hungary.",
+    "5867. The first person to climb Ben Nevis was Billie Jean King."
+   ],
+   "own_answer": "Mary Shelley",
+   "ms": 153.7
+  },
+  "fresh6_sh|38": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5627. The book Queen Victoria loves most is Macbeth.",
+    "2789. The film Queen Victoria likes best is Titanic.",
+    "495. Chess is the sport that Queen Victoria likes best.",
+    "2435. Julia Child's favourite book is Mrs Dalloway.",
+    "36. The painting Queen Victoria admires most is The Creation of Adam.",
+    "549. The story of Macbeth is set in Santiago.",
+    "1877. Macbeth is dedicated to Karl Marx.",
+    "2015. Titanic was directed by Stephen King.",
+    "2851. The score of Titanic was composed by Michael Faraday.",
+    "5160. Catherine the Great's favourite book is Middlemarch."
+   ],
+   "own_answer": "Macbeth",
+   "ms": 150.7
+  },
+  "fresh6_sh|39": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5913. The Sakharov Prize was given to Sofia Coppola.",
+    "5341. The Ballon d'Or was given to Sofia Coppola.",
+    "605. Sofia Coppola lives in Shanghai.",
+    "3260. Sofia Coppola holds the citizenship of Chile.",
+    "4138. Columbia University gave an honorary doctorate to Sofia Coppola.",
+    "3478. Shanghai is the capital city of Venezuela.",
+    "4372. The city of Shanghai was founded by Noam Chomsky.",
+    "1291. The head of state of Venezuela is Coco Chanel.",
+    "25. The national sport of Venezuela is baseball.",
+    "4055. The birthplace of Sofia Coppola is New York City."
+   ],
+   "own_answer": "The Sakharov Prize",
+   "ms": 140.0
+  },
+  "fresh6_sh|40": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1122. The editor-in-chief of El Pa\u00eds is Antoni Gaud\u00ed.",
+    "650. El Pa\u00eds belongs to Johnson & Johnson.",
+    "4816. El Pa\u00eds is published in Florence.",
+    "3472. The articles in El Pa\u00eds are written in Tagalog.",
+    "4376. Linus Pauling writes a weekly column for El Pa\u00eds.",
+    "2332. Antoni Gaud\u00ed works for Roche.",
+    "4454. The home city of Antoni Gaud\u00ed is Lima.",
+    "2560. The mayor of Florence is Zaha Hadid.",
+    "4778. Florence Nightingale speaks English as a first language.",
+    "3518. Morgan Freeman writes a weekly column for El Pa\u00eds."
+   ],
+   "own_answer": "Antoni Gaud\u00ed",
+   "ms": 196.8
+  },
+  "fresh6_sh|41": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1784. The Getty Center can be visited in Kolkata.",
+    "1781. The Getty Center can be visited in Bordeaux.",
+    "477. The most visited museum in Lisbon is the Getty Center.",
+    "2488. The Getty Center is run by Babe Ruth.",
+    "453. The twin city of Venice is New York City.",
+    "5153. The signature dish of Bordeaux is falafel.",
+    "416. The city of Kolkata was founded by Benjamin Franklin.",
+    "5039. The busiest airline at the airport of Kolkata is Egyptair.",
+    "1080. The busiest airline at the airport of Lisbon is Cathay Pacific.",
+    "635. The most famous work on display at the Getty Center is Primavera."
+   ],
+   "own_answer": "Kolkata",
+   "ms": 156.5
+  },
+  "fresh6_sh|42": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5957. The airline Bruce Lee flies with most often is Etihad Airways.",
+    "3656. Bruce Lee works for Airbus.",
+    "1521. Bruce Lee's favourite book is Hamlet.",
+    "2247. The airline Brad Pitt flies with most often is Qatar Airways.",
+    "664. Bruce Lee lives in Porto.",
+    "4036. Etihad Airways is registered in Ethiopia.",
+    "1713. Hamlet is dedicated to Mother Teresa.",
+    "4644. The author of Hamlet is Naomi Osaka.",
+    "347. Airbus is the main sponsor of Manchester United.",
+    "2194. Bruce Lee is a citizen of Tanzania."
+   ],
+   "own_answer": "Etihad Airways",
+   "ms": 151.5
+  },
+  "fresh6_sh|43": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4567. The capital of New Zealand is Havana.",
+    "2260. The largest city in New Zealand is Berlin.",
+    "1672. Kuala Lumpur is a city in New Zealand.",
+    "2892. The capital of Thailand is Mexico City.",
+    "453. The twin city of Venice is New York City.",
+    "4885. The city of Havana was founded by Hugh Jackman.",
+    "434. The busiest airline at the airport of Havana is Emirates.",
+    "3585. The city of Berlin was founded by Harriet Tubman.",
+    "2628. The Humboldt University of Berlin is located in Darwin.",
+    "5833. Bangkok is the capital city of Austria."
+   ],
+   "own_answer": "Havana",
+   "ms": 151.3
+  },
+  "fresh6_sh|44": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5920. The home ground of AC Milan is in London.",
+    "5528. The headquarters of Reliance Industries are in Milan.",
+    "2616. The founder of Reliance Industries is Arundhati Roy.",
+    "778. The chief executive of Reliance Industries is Edmund Hillary.",
+    "730. The biggest competitor of Reliance Industries is Nikon.",
+    "4554. The city of Milan was founded by Stephen Hawking.",
+    "5900. The home city of Milan Kundera is New Orleans.",
+    "1586. Arundhati Roy lives in Dublin.",
+    "4809. The home city of Ashoka is Montreal.",
+    "2899. Tata Steel is headquartered in Cairo."
+   ],
+   "own_answer": "London",
+   "ms": 258.9
+  },
+  "fresh6_sh|45": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5291. The chancellor of the University of Copenhagen is Aristotle.",
+    "5772. Lectures at the University of Copenhagen are given in Portuguese.",
+    "415. The chancellor of the University of Cambridge is Napoleon Bonaparte.",
+    "246. The chancellor of McGill University is Jacques Cousteau.",
+    "4028. The chancellor of the University of Chicago is Jamie Oliver.",
+    "1852. Aristotle lives in Helsinki.",
+    "4838. Aristotle is a graduate of Sorbonne University.",
+    "3405. Napoleon Bonaparte is a graduate of Heidelberg University.",
+    "4351. Napoleon Bonaparte was awarded the Kyoto Prize.",
+    "2556. The chancellor of the Hebrew University of Jerusalem is Gustav Klimt."
+   ],
+   "own_answer": "Aristotle",
+   "ms": 151.5
+  },
+  "fresh6_sh|46": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4988. Alan Turing holds the citizenship of Spain.",
+    "2207. Alan Turing lives in Vancouver.",
+    "2861. Alan Turing studied at Carnegie Mellon University.",
+    "1037. Alan Turing supports Ajax.",
+    "986. Alan Turing holds an honorary doctorate from Kyoto University.",
+    "5577. The city of Vancouver was founded by Kazuo Ishiguro.",
+    "3193. Carnegie Mellon University runs an exchange programme with the University of Vienna.",
+    "3375. Carnegie Mellon University was established by Franz Kafka.",
+    "386. The rupiah is the legal tender of Spain.",
+    "3767. Alan Turing is married to Carl Friedrich Gauss."
+   ],
+   "own_answer": "Vancouver",
+   "ms": 141.3
+  },
+  "fresh6_sh|47": {
+   "status": "CONSISTENT",
+   "memories": [
+    "499. The Persistence of Memory hangs in the Tokyo National Museum.",
+    "441. The Persistence of Memory hangs in the Louvre.",
+    "2448. The painting Mo Farah admires most is The Persistence of Memory.",
+    "5803. The painting Coco Chanel admires most is The Persistence of Memory.",
+    "1691. The painting Abraham Lincoln admires most is The Persistence of Memory.",
+    "4979. Mo Farah is a citizen of Morocco.",
+    "2132. Mo Farah was mentored by Thomas Jefferson.",
+    "5809. The highest peak of Morocco is the Eiger.",
+    "5509. The mother tongue of Thomas Jefferson is Hungarian.",
+    "4872. The painting Yuna Kim admires most is The Persistence of Memory."
+   ],
+   "own_answer": "Tokyo National Museum",
+   "ms": 144.4
+  },
+  "fresh6_sh|48": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5962. The city of Dublin was founded by Morgan Freeman.",
+    "1650. Dublin is a city in Madagascar.",
+    "1027. The city of London was founded by Johnny Cash.",
+    "3517. Trinity College Dublin was established by Christopher Columbus.",
+    "2761. The city of Istanbul was founded by Taylor Swift.",
+    "1384. The mentor of Morgan Freeman is Mother Teresa.",
+    "1574. Morgan Freeman works for Tesla.",
+    "1131. The national dish of Madagascar is nasi goreng.",
+    "3398. London is a city in Panama.",
+    "1615. Dublin lies on the banks of the Saint Lawrence River."
+   ],
+   "own_answer": "Morgan Freeman",
+   "ms": 136.7
+  },
+  "fresh6_sh|49": {
+   "status": "CONSISTENT",
+   "memories": [
+    "976. The sport played by Rangers FC is taekwondo.",
+    "146. The sport played by Boca Juniors is taekwondo.",
+    "2495. The fiercest rival of Boca Juniors is the New York Yankees.",
+    "1645. The fiercest rival of Sevilla FC is Bayern Munich.",
+    "2267. The fiercest rival of Rangers FC is Atl\u00e9tico Madrid.",
+    "2963. The home ground of the New York Yankees is in Jakarta.",
+    "3213. The owner of the New York Yankees is Airbnb.",
+    "4811. The fiercest rival of Bayern Munich is Real Madrid.",
+    "4483. The fiercest rival of Real Madrid is Club Am\u00e9rica.",
+    "2496. The author of Mrs Dalloway is Marilyn Monroe."
+   ],
+   "own_answer": "Rangers FC",
+   "ms": 266.8
+  },
+  "fresh6_sh|50": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3999. The national dish of New Zealand is Peking duck.",
+    "2742. The national poet of New Zealand is Elizabeth I.",
+    "31. The national dish of Finland is ratatouille.",
+    "2879. The national dish of the United States is poutine.",
+    "1026. The national dish of the Philippines is poutine.",
+    "5021. Peking duck is the favourite dish of Sheryl Sandberg.",
+    "2828. Elizabeth I speaks Cantonese as a first language.",
+    "685. The city of Prague was founded by Alexander Pushkin.",
+    "935. Prague lies on the banks of the Ganges.",
+    "3038. The national dish of the United Kingdom is coq au vin."
+   ],
+   "own_answer": "Peking duck",
+   "ms": 129.7
+  },
+  "fresh6_sh|51": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4531. Las Meninas hangs in the Uffizi Gallery.",
+    "2482. Las Meninas hangs in the Prado Museum.",
+    "1849. The painting Carl Jung admires most is Las Meninas.",
+    "2676. The last private owner of Las Meninas was Karl Marx.",
+    "3442. The painting Anne Frank admires most is Las Meninas.",
+    "5024. The birthplace of Carl Jung is Bangkok.",
+    "2877. Carl Jung works for Lenovo.",
+    "5916. The twin city of Bangkok is Lyon.",
+    "5167. The city of Bangkok belongs to Chile.",
+    "2596. The most famous work on display at the Munch Museum is Las Meninas."
+   ],
+   "own_answer": "Uffizi Gallery",
+   "ms": 127.9
+  },
+  "fresh6_sh|52": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5071. Edgar Allan Poe is married to Julia Child.",
+    "96. The home city of Edgar Allan Poe is Darwin.",
+    "1470. Edgar Allan Poe plays the lute.",
+    "3257. Edgar Allan Poe's favourite book is Hamlet.",
+    "2689. The birthplace of Edgar Allan Poe is Vienna.",
+    "3221. Julia Child works as a novelist.",
+    "5151. Julia Child works for Mastercard.",
+    "1176. The city of Darwin belongs to the United States.",
+    "1532. Darwin is twinned with Berlin.",
+    "4751. Edgar Allan Poe works as a geologist."
+   ],
+   "own_answer": "Julia Child",
+   "ms": 126.2
+  },
+  "fresh6_sh|53": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5029. The head of state of Bangladesh is Gustav Klimt.",
+    "2032. The head of state of Pakistan is Naomi Osaka.",
+    "1269. The head of state of Mongolia is Niels Bohr.",
+    "4656. The head of state of Switzerland is Viola Davis.",
+    "3602. The head of state of Portugal is Chinua Achebe.",
+    "1694. Gustav Klimt was born in Mumbai.",
+    "4403. The national dish of Pakistan is gumbo.",
+    "4560. The birthplace of Naomi Osaka is Karachi.",
+    "2140. Naomi Osaka is the head coach of Flamengo.",
+    "5063. The head of state of New Zealand is Martin Luther King Jr."
+   ],
+   "own_answer": "Gustav Klimt",
+   "ms": 138.3
+  },
+  "fresh6_sh|54": {
+   "status": "ABSTAINED",
+   "memories": [
+    "2738. The mother tongue of Enrico Fermi is Amharic.",
+    "4367. Enrico Fermi lives in Miami.",
+    "1439. Enrico Fermi works as a sommelier.",
+    "2473. Enrico Fermi plays the tuba.",
+    "1034. Enrico Fermi's favourite book is Nineteen Eighty-Four.",
+    "3977. Enrico Fermi holds the citizenship of Australia.",
+    "5112. The busiest airline at the airport of Miami is Lufthansa.",
+    "4884. The owner of the Miami Heat is Tencent.",
+    "2243. The main hub of Lufthansa is in Havana.",
+    "4664. Lufthansa is led by Billie Jean King."
+   ],
+   "own_answer": null,
+   "ms": 184.0
+  },
+  "fresh6_sh|55": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5724. The genre known as heavy metal first emerged in Copenhagen.",
+    "5083. The pioneer of heavy metal is Cate Blanchett.",
+    "1426. The lead singer of The Who is Jane Austen.",
+    "3453. The score of Full Metal Jacket was composed by Christopher Columbus.",
+    "5619. The favourite band of Garry Kasparov is The Who.",
+    "1317. The mentor of Cate Blanchett is Jane Austen.",
+    "1364. Cate Blanchett was born in Timbuktu.",
+    "2839. The University of Copenhagen was established by Mo Farah.",
+    "5740. The city of Copenhagen was founded by Indra Nooyi.",
+    "2846. The pioneer of grunge is Stanley Kubrick."
+   ],
+   "own_answer": "Cate Blanchett",
+   "ms": 125.8
+  },
+  "fresh6_sh|56": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5949. The leading daily newspaper in Tashkent is The Economist.",
+    "3886. The leading daily newspaper in Timbuktu is The Guardian.",
+    "818. The leading daily newspaper in Tehran is Clar\u00edn.",
+    "157. The leading daily newspaper in Johannesburg is The Daily Telegraph.",
+    "5337. The leading daily newspaper in Tunis is The Daily Telegraph.",
+    "4491. The editor-in-chief of The Economist is Rosalind Franklin.",
+    "2543. The Economist belongs to Paramount Pictures.",
+    "2875. The busiest airline at the airport of Timbuktu is Qatar Airways.",
+    "268. The twin city of Timbuktu is Adelaide.",
+    "4141. The busiest airline at the airport of Tashkent is All Nippon Airways."
+   ],
+   "own_answer": "The Economist",
+   "ms": 161.7
+  },
+  "fresh6_sh|57": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4311. The most celebrated writer in Mandarin is Franz Kafka.",
+    "4034. The most celebrated writer in Japanese is Catherine the Great.",
+    "83. The most celebrated writer in Hebrew is Florence Nightingale.",
+    "1200. The most celebrated writer in Italian is Leonard Cohen.",
+    "3582. The most celebrated writer in Korean is Joan of Arc.",
+    "3493. The mother tongue of Franz Kafka is Persian.",
+    "4219. Franz Kafka was born in Vienna.",
+    "842. Catherine the Great speaks Quechua as a first language.",
+    "1610. The birthplace of Catherine the Great is Beijing.",
+    "5019. The most celebrated writer in Sanskrit is Martin Scorsese."
+   ],
+   "own_answer": "Franz Kafka",
+   "ms": 157.0
+  },
+  "fresh6_sh|58": {
+   "status": "ABSTAINED",
+   "memories": [
+    "587. Henri Matisse was awarded the Kyoto Prize.",
+    "5776. Pablo Picasso was awarded the Booker Prize.",
+    "4351. Napoleon Bonaparte was awarded the Kyoto Prize.",
+    "1887. Cleopatra was awarded the Sakharov Prize.",
+    "226. Nikola Tesla was awarded the Cervantes Prize.",
+    "649. Pen\u00e9lope Cruz was awarded the Nobel Prize in Chemistry.",
+    "2528. Henri Matisse is honoured as the national poet of Venezuela.",
+    "5040. Henri Matisse's favourite book is Macbeth.",
+    "775. Pablo Picasso is a citizen of Kazakhstan.",
+    "2300. Pablo Picasso works as a beekeeper."
+   ],
+   "own_answer": null,
+   "ms": 179.7
+  },
+  "fresh6_sh|59": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3468. J. K. Rowling studied at Duke University.",
+    "3438. J. K. Rowling studied at Peking University.",
+    "2859. J. K. Rowling holds an honorary doctorate from the University of Auckland.",
+    "3660. J. K. Rowling was awarded the Abel Prize.",
+    "4455. J. K. Rowling works for Johnson & Johnson.",
+    "2216. Duke University runs an exchange programme with the University of Oxford.",
+    "5618. Duke University is located in Brussels.",
+    "2304. Peking University gave an honorary doctorate to Theodore Roosevelt.",
+    "4206. The chancellor of Peking University is Theodore Roosevelt.",
+    "1320. The mentor of J. K. Rowling is Naomi Osaka."
+   ],
+   "own_answer": "Duke University",
+   "ms": 154.8
+  },
+  "fresh6_mh|0": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4600. The twin city of Porto is Houston.",
+    "2156. The academy that regulates Korean is based in Houston.",
+    "5407. Korean is the official language of Bulgaria.",
+    "2391. The academy that regulates Quechua is based in Oslo.",
+    "2791. The academy that regulates Mandarin is based in Hong Kong.",
+    "746. Quechua is the official language of Bangladesh.",
+    "4910. The academy that regulates Vietnamese is based in S\u00e3o Paulo.",
+    "5853. The academy that regulates Spanish is based in Los Angeles.",
+    "4601. The twin city of Memphis is Bangalore.",
+    "4599. Edwin Hubble writes a weekly column for Clar\u00edn."
+   ],
+   "own_answer": "Porto",
+   "ms": 397.4
+  },
+  "fresh6_mh|1": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4501. The biggest competitor of Google is Pixar.",
+    "2214. Uber is a subsidiary of Google.",
+    "5435. The Bell Jar was first published by Uber.",
+    "94. The biggest competitor of Panasonic is the Walt Disney Company.",
+    "1879. The biggest competitor of the Walt Disney Company is Sony Music.",
+    "3643. Panasonic is the main sponsor of Juventus.",
+    "3733. The founder of the Walt Disney Company is Eliud Kipchoge.",
+    "4031. The biggest competitor of Nestl\u00e9 is Panasonic.",
+    "5802. The biggest competitor of Amazon is DHL.",
+    "95. The highest peak of Lebanon is K2."
+   ],
+   "own_answer": "Pixar",
+   "ms": 290.5
+  },
+  "fresh6_mh|2": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5341. The Ballon d'Or was given to Sofia Coppola.",
+    "661. The last private owner of Liberty Leading the People was Sofia Coppola.",
+    "3191. The last private owner of The Last Supper was Jawaharlal Nehru.",
+    "2614. The last private owner of The Milkmaid was Freddie Mercury.",
+    "2027. The last private owner of The Raft of the Medusa was Thomas Jefferson.",
+    "605. Sofia Coppola lives in Shanghai.",
+    "4055. The birthplace of Sofia Coppola is New York City.",
+    "5901. The chancellor of Jawaharlal Nehru University is Steven Spielberg.",
+    "2845. The last private owner of The School of Athens was Nikola Tesla.",
+    "1978. The last private owner of the Mona Lisa was Nicole Kidman."
+   ],
+   "own_answer": "The Ballon d'Or",
+   "ms": 312.7
+  },
+  "fresh6_mh|3": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2319. Jurassic Park is the favourite film of Pel\u00e9.",
+    "3377. The Metropolitan Museum of Art is run by Pel\u00e9.",
+    "4394. The Museum of Modern Art is run by Herman Melville.",
+    "2195. The film Nikola Tesla likes best is Apocalypse Now.",
+    "4866. The film Gustav Klimt likes best is Metropolis.",
+    "1908. The favourite band of Pel\u00e9 is Kraftwerk.",
+    "1251. Pel\u00e9 lives in Tehran.",
+    "3040. Herman Melville's favourite book is Siddhartha.",
+    "5437. Metropolis is the favourite film of Michael Faraday.",
+    "276. The Guggenheim Museum is run by Alan Turing."
+   ],
+   "own_answer": "Jurassic Park",
+   "ms": 239.9
+  },
+  "fresh6_mh|4": {
+   "status": "ABSTAINED",
+   "memories": [],
+   "own_answer": null,
+   "ms": 58.0
+  },
+  "fresh6_mh|5": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2352. The mentor of Indra Nooyi is Miles Davis.",
+    "2474. Indra Nooyi is the chief executive of JPMorgan Chase.",
+    "782. The chief executive of Philips is Michael Phelps.",
+    "450. The chief executive of Starbucks is Sergey Brin.",
+    "1359. Serena Williams is the chief executive of Microsoft.",
+    "4305. Indra Nooyi serves as mayor of Denver.",
+    "184. The biggest competitor of Philips is Xiaomi.",
+    "2558. Philips was founded by Max Verstappen.",
+    "5621. JPMorgan Chase is the employer of Louis Armstrong.",
+    "403. The mentor of Haruki Murakami is Michael Phelps."
+   ],
+   "own_answer": "Miles Davis",
+   "ms": 247.2
+  },
+  "fresh6_mh|6": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2142. Georgetown University was established by Michael Phelps.",
+    "5700. Heidelberg University runs an exchange programme with Georgetown University.",
+    "5688. Heidelberg University runs an exchange programme with the University of Edinburgh.",
+    "1555. Tel Aviv University runs an exchange programme with Heidelberg University.",
+    "604. The University of Texas at Austin runs an exchange programme with Heidelberg University.",
+    "1906. Tel Aviv University was established by Cristiano Ronaldo.",
+    "4441. The campus of the University of Texas at Austin is in Boston.",
+    "1594. The busiest airline at the airport of Austin is Swiss International Air Lines.",
+    "5978. The University of Auckland runs an exchange programme with Heidelberg University.",
+    "611. Heidelberg University was established by Andrew Carnegie."
+   ],
+   "own_answer": "Michael Phelps",
+   "ms": 299.9
+  },
+  "fresh6_mh|7": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4712. Charles Darwin is the head of state of Belgium.",
+    "5023. Florence Nightingale is married to Charles Darwin.",
+    "288. The mentor of Confucius is Florence Nightingale.",
+    "5570. The film Confucius likes best is Toy Story.",
+    "1017. The film Mark Zuckerberg likes best is Lawrence of Arabia.",
+    "1429. Toy Story was directed by Margaret Thatcher.",
+    "5571. Deutsche Bank is a subsidiary of Red Bull.",
+    "5569. The Frida Kahlo Museum can be visited in Glasgow.",
+    "5572. Life Is Beautiful had its premiere in Quebec City.",
+    "5568. Leonhard Euler's favourite book is Frankenstein."
+   ],
+   "own_answer": "Belgium",
+   "ms": 961.9
+  },
+  "fresh6_mh|8": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5462. David Beckham is married to William Shakespeare.",
+    "2683. Simone Biles was mentored by David Beckham.",
+    "5298. Simone Biles is married to Satya Nadella.",
+    "1098. Simone Biles lives in Darwin.",
+    "779. Novak Djokovic is married to Toni Morrison.",
+    "4598. The mentor of Satya Nadella is J. K. Rowling.",
+    "1259. Satya Nadella supports FC Barcelona.",
+    "311. The mentor of David Beckham is Alexander Fleming.",
+    "2769. Simone Biles works as a farmer.",
+    "3843. The mentor of Che Guevara is Rafael Nadal."
+   ],
+   "own_answer": "William Shakespeare",
+   "ms": 280.5
+  },
+  "fresh6_mh|9": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2516. Rolls-Royce was founded by Diego Maradona.",
+    "2722. The biggest competitor of Red Bull is Rolls-Royce.",
+    "1840. Dune was produced by Red Bull.",
+    "94. The biggest competitor of Panasonic is the Walt Disney Company.",
+    "1879. The biggest competitor of the Walt Disney Company is Sony Music.",
+    "3643. Panasonic is the main sponsor of Juventus.",
+    "3344. The biggest competitor of IBM is Roche.",
+    "2089. Dune is the favourite film of Bill Gates.",
+    "95. The highest peak of Lebanon is K2.",
+    "93. The book Billie Eilish loves most is The God of Small Things."
+   ],
+   "own_answer": "Diego Maradona",
+   "ms": 362.7
+  },
+  "fresh6_mh|10": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1366. Aristotle holds the citizenship of Algeria.",
+    "5291. The chancellor of the University of Copenhagen is Aristotle.",
+    "5772. Lectures at the University of Copenhagen are given in Portuguese.",
+    "415. The chancellor of the University of Cambridge is Napoleon Bonaparte.",
+    "5910. The chancellor of Jagiellonian University is Tiger Woods.",
+    "1852. Aristotle lives in Helsinki.",
+    "3405. Napoleon Bonaparte is a graduate of Heidelberg University.",
+    "4351. Napoleon Bonaparte was awarded the Kyoto Prize.",
+    "5147. The University of Copenhagen gave an honorary doctorate to David Beckham.",
+    "3203. The University of Copenhagen gave an honorary doctorate to Benjamin Franklin."
+   ],
+   "own_answer": "Algeria",
+   "ms": 318.2
+  },
+  "fresh6_mh|11": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1080. The busiest airline at the airport of Lisbon is Cathay Pacific.",
+    "749. The busiest airline at the airport of Reykjavik is Cathay Pacific.",
+    "3196. The busiest airline at the airport of Seattle is Turkish Airlines.",
+    "204. The busiest airline at the airport of Columbus is Scandinavian Airlines.",
+    "1010. The busiest airline at the airport of Quebec City is Cathay Pacific.",
+    "3362. Cathay Pacific has its main hub in Quebec City.",
+    "4502. Cathay Pacific has its main hub in Chicago.",
+    "2303. The twin city of Seattle is Edinburgh.",
+    "1768. The fiercest rival of the Seattle Seahawks is the Montreal Canadiens.",
+    "3824. The busiest airline at the airport of Frankfurt is Qatar Airways."
+   ],
+   "own_answer": "Lisbon",
+   "ms": 424.2
+  },
+  "fresh6_mh|12": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1286. Marie Curie writes a weekly column for The Times of India.",
+    "3702. Marie Curie is a citizen of Switzerland.",
+    "5979. Chanel is the employer of Marie Curie.",
+    "4332. The mother tongue of Marie Curie is Dutch.",
+    "2812. Marie Curie was born in Stockholm.",
+    "1708. The Turing Award was given to Marie Curie.",
+    "4447. The Times of India is published in Naples.",
+    "2627. The Times of India belongs to Siemens.",
+    "3205. The national poet of Switzerland is Don Bradman.",
+    "4656. The head of state of Switzerland is Viola Davis."
+   ],
+   "own_answer": null,
+   "ms": 173.0
+  },
+  "fresh6_mh|13": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5865. The campus of the Hebrew University of Jerusalem is in San Francisco.",
+    "4314. Kate Winslet is a graduate of the Hebrew University of Jerusalem.",
+    "4857. The mother tongue of Wolfgang Amadeus Mozart is Hebrew.",
+    "2750. The chancellor of Cornell University is Wolfgang Amadeus Mozart.",
+    "2358. The academy that regulates Bengali is based in New York City.",
+    "5030. New York City is twinned with Nairobi.",
+    "4837. The campus of Cornell University is in Frankfurt.",
+    "2791. The academy that regulates Mandarin is based in Hong Kong.",
+    "2751. The national dish of Greece is injera.",
+    "2749. Umberto Eco works as a botanist."
+   ],
+   "own_answer": "San Francisco",
+   "ms": 451.6
+  },
+  "fresh6_mh|14": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1507. The birthplace of Isaac Asimov is Mexico City.",
+    "5419. The most visited museum in Quebec City is the Tate Modern.",
+    "1670. The most famous work on display at the Kunsthistorisches Museum is Las Meninas.",
+    "4055. The birthplace of Sofia Coppola is New York City.",
+    "2723. The painting Genghis Khan admires most is Liberty Leading the People.",
+    "3558. The Kunsthistorisches Museum is run by Beyonc\u00e9.",
+    "843. Isaac Asimov is a citizen of France.",
+    "365. The favourite band of Isaac Asimov is The Velvet Underground.",
+    "744. Mexico City is a city in Tanzania.",
+    "1010. The busiest airline at the airport of Quebec City is Cathay Pacific."
+   ],
+   "own_answer": null,
+   "ms": 403.8
+  },
+  "fresh6_mh|15": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4618. Ed Sheeran is married to Virat Kohli.",
+    "4409. The most celebrated writer in Latin is Ed Sheeran.",
+    "132. The most celebrated writer in Greek is Joan of Arc.",
+    "1200. The most celebrated writer in Italian is Leonard Cohen.",
+    "1206. The most celebrated writer in Polish is Auguste Rodin.",
+    "2276. Joan of Arc supports Chelsea FC.",
+    "3812. Joan of Arc is a citizen of France.",
+    "2085. The mother tongue of Virat Kohli is Urdu.",
+    "3582. The most celebrated writer in Korean is Joan of Arc.",
+    "4311. The most celebrated writer in Mandarin is Franz Kafka."
+   ],
+   "own_answer": "Virat Kohli",
+   "ms": 173.9
+  },
+  "fresh6_mh|16": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3932. The oldest university in Hong Kong is Leiden University.",
+    "1086. The genre known as bossa nova first emerged in Hong Kong.",
+    "4961. The music of Black Sabbath is classified as bossa nova.",
+    "5882. The oldest university in New York City is Cairo University.",
+    "2537. The genre known as blues first emerged in Mexico City.",
+    "5030. New York City is twinned with Nairobi.",
+    "4475. Cairo University was established by Mo Farah.",
+    "334. The oldest university in New Orleans is the University of Nairobi.",
+    "5031. Maersk is headquartered in Almaty.",
+    "5029. The head of state of Bangladesh is Gustav Klimt."
+   ],
+   "own_answer": "Leiden University",
+   "ms": 272.7
+  },
+  "fresh6_mh|17": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3606. The longest river in Algeria is the Rhine.",
+    "1662. The longest river in Finland is the Volga.",
+    "2178. The longest river in India is the Indus.",
+    "4329. The longest river in Peru is the Murray River.",
+    "87. The longest river in the Netherlands is the Tagus.",
+    "1186. The capital of Algeria is Delhi.",
+    "4133. Algeria is a country in Asia.",
+    "31. The national dish of Finland is ratatouille.",
+    "2531. The busiest airline at the airport of Delhi is Ethiopian Airlines.",
+    "5500. The longest river in Denmark is the Indus."
+   ],
+   "own_answer": "Algeria",
+   "ms": 130.4
+  },
+  "fresh6_mh|18": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3750. The city of Melbourne was founded by Venus Williams.",
+    "741. Laksa is the favourite dish of Otto von Bismarck.",
+    "1808. Sushi is the favourite dish of Isaac Newton.",
+    "3251. Wiener schnitzel is the favourite dish of Franz Kafka.",
+    "4278. Venus Williams is married to Franz Kafka.",
+    "1227. The favourite band of Otto von Bismarck is Green Day.",
+    "3174. Otto von Bismarck plays the cello.",
+    "1111. The University of Melbourne was established by Benjamin Franklin.",
+    "3751. The academy that regulates Swahili is based in Dublin.",
+    "3749. The city of Munich was founded by Satyajit Ray."
+   ],
+   "own_answer": "Laksa",
+   "ms": 299.6
+  },
+  "fresh6_mh|19": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5738. The birthplace of Francis Ford Coppola is Almaty.",
+    "965. Amsterdam is twinned with Almaty.",
+    "3850. The oldest university in Amsterdam is Yale University.",
+    "2073. The city of Tashkent was founded by Anthony Hopkins.",
+    "1135. The city of Oxford was founded by Tina Turner.",
+    "4141. The busiest airline at the airport of Tashkent is All Nippon Airways.",
+    "5315. Yale University was established by Akio Morita.",
+    "2761. The city of Istanbul was founded by Taylor Swift.",
+    "2074. Leonardo da Vinci writes a weekly column for The Globe and Mail.",
+    "2072. Amelia Earhart supports Manchester City."
+   ],
+   "own_answer": "Francis Ford Coppola",
+   "ms": 404.9
+  },
+  "fresh6_mh|20": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2584. The home city of Angela Merkel is Manila.",
+    "3232. The head coach of the Hanshin Tigers is Angela Merkel.",
+    "5948. Barack Obama supports the Hanshin Tigers.",
+    "2519. The home city of Barack Obama is Bordeaux.",
+    "482. The head coach of the All Blacks is Oprah Winfrey.",
+    "5153. The signature dish of Bordeaux is falafel.",
+    "4507. The home ground of the All Blacks is in Ulaanbaatar.",
+    "2713. Nelson Mandela supports the Boston Celtics.",
+    "2585. The story of The Brothers Karamazov is set in Almaty.",
+    "2583. The airline Alan Turing flies with most often is Qantas."
+   ],
+   "own_answer": "Manila",
+   "ms": 366.8
+  },
+  "fresh6_mh|21": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4922. The largest employer in Mexico City is Toyota.",
+    "5306. The sport of sailing originated in India.",
+    "1872. The world governing body of sailing is based in Cairo.",
+    "2507. The largest employer in Quebec City is Saudi Aramco.",
+    "1338. The largest city in Australia is Detroit.",
+    "3508. The largest city in Costa Rica is Antwerp.",
+    "744. Mexico City is a city in Tanzania.",
+    "4017. Toyota is a subsidiary of Columbia Pictures.",
+    "4361. The articles in The Times of India are written in Greek.",
+    "674. India is a country in North America."
+   ],
+   "own_answer": null,
+   "ms": 174.2
+  },
+  "fresh6_mh|22": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1618. The shekel is the legal tender of Indonesia.",
+    "2565. Finnair is registered in Indonesia.",
+    "657. The currency used in Finland is the koruna.",
+    "2295. Ryanair is registered in Tunisia.",
+    "585. The currency used in Iceland is the rupee.",
+    "5251. The flag carrier of Indonesia is Air France.",
+    "4107. The official language of Indonesia is Greek.",
+    "31. The national dish of Finland is ratatouille.",
+    "5421. Qatar Airways has its main hub in Las Vegas.",
+    "1759. The currency used in Japan is the rand."
+   ],
+   "own_answer": "The shekel",
+   "ms": 229.9
+  },
+  "fresh6_mh|23": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5460. The signature dish of Memphis is pho.",
+    "5436. The signature dish of Quebec City is pavlova.",
+    "3852. The Palme d'Or was given to Salvador Dal\u00ed.",
+    "274. The signature dish of Dubai is pierogi.",
+    "1010. The busiest airline at the airport of Quebec City is Cathay Pacific.",
+    "1486. The mayor of Quebec City is Babe Ruth.",
+    "3556. Feijoada is the signature dish of Montreal.",
+    "5640. Fondue is the signature dish of Amsterdam.",
+    "5437. Metropolis is the favourite film of Michael Faraday.",
+    "5435. The Bell Jar was first published by Uber."
+   ],
+   "own_answer": "pho",
+   "ms": 242.5
+  },
+  "fresh6_mh|24": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4291. A. R. Rahman's favourite book is Great Expectations.",
+    "320. The mayor of Lagos is A. R. Rahman.",
+    "1091. Chinua Achebe's favourite book is Anna Karenina.",
+    "2384. Malala Yousafzai's favourite book is Robinson Crusoe.",
+    "1019. Indra Nooyi's favourite book is Gulliver's Travels.",
+    "2009. The story of Anna Karenina is set in Austin.",
+    "733. Great Expectations was first published by Gucci.",
+    "5607. Great Expectations is dedicated to Malala Yousafzai.",
+    "5347. Ellen Johnson Sirleaf's favourite book is Invisible Man.",
+    "159. The city of Lagos was founded by Nelson Mandela."
+   ],
+   "own_answer": "Great Expectations",
+   "ms": 245.1
+  },
+  "fresh6_mh|25": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5273. Venezuela is a country in Africa.",
+    "4657. The Yellow River has its source in Venezuela.",
+    "4059. The Saint Lawrence River has its source in Finland.",
+    "264. The Nile has its source in Germany.",
+    "1912. The Zambezi has its source in Iran.",
+    "1864. The official language of Venezuela is Malay.",
+    "31. The national dish of Finland is ratatouille.",
+    "4133. Algeria is a country in Asia.",
+    "297. Italy is a country in Antarctica.",
+    "4658. The oldest university in Riyadh is Cornell University."
+   ],
+   "own_answer": "Africa",
+   "ms": 263.2
+  },
+  "fresh6_mh|26": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5917. The favourite band of Stephen King is Black Sabbath.",
+    "5146. The painting Stephen King admires most is The Creation of Adam.",
+    "5967. The manager of The Cure is Martin Luther King Jr.",
+    "3265. The favourite band of Stephen Hawking is The Beach Boys.",
+    "5619. The favourite band of Garry Kasparov is The Who.",
+    "3665. The favourite band of Anne Frank is The Who.",
+    "4974. The manager of Black Sabbath is Gordon Ramsay.",
+    "4093. The lead singer of Black Sabbath is Rosalind Franklin.",
+    "4736. The Creation of Adam was painted by Mother Teresa.",
+    "2759. The lead singer of The Cure is Werner Heisenberg."
+   ],
+   "own_answer": null,
+   "ms": 186.5
+  },
+  "fresh6_mh|27": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3625. Johnson & Johnson was founded by Babe Ruth.",
+    "3614. Bicycle Thieves was produced by Johnson & Johnson.",
+    "1245. The screen adaptation of The Remains of the Day is Bicycle Thieves.",
+    "1224. The Remains of the Day was first published by Vodafone.",
+    "149. The screen adaptation of Gone with the Wind is Gladiator.",
+    "1571. The director of Bicycle Thieves is Larry Page.",
+    "2721. The founder of Vodafone is J. R. R. Tolkien.",
+    "1994. The film Gladiator is based on the book The Remains of the Day.",
+    "2807. The story of The Remains of the Day is set in Casablanca.",
+    "1246. Interstellar had its premiere in Delhi."
+   ],
+   "own_answer": "Babe Ruth",
+   "ms": 377.1
+  },
+  "fresh6_mh|28": {
+   "status": "ABSTAINED",
+   "memories": [
+    "743. The head coach of Arsenal is Enzo Ferrari.",
+    "644. The head coach of Club Am\u00e9rica is Novak Djokovic.",
+    "3626. The head coach of the San Antonio Spurs is Paris Hilton.",
+    "14. The head coach of the Montreal Canadiens is Yuri Gagarin.",
+    "5058. The head coach of the Pittsburgh Steelers is Tom Brady.",
+    "4166. The head coach of the Los Angeles Lakers is Bruce Lee.",
+    "5496. The owner of Arsenal is McDonald's.",
+    "2318. The fiercest rival of Arsenal is the New England Patriots.",
+    "1499. Enzo Ferrari lives in Dubai.",
+    "534. The mother tongue of Enzo Ferrari is Mandarin."
+   ],
+   "own_answer": null,
+   "ms": 190.4
+  },
+  "fresh6_mh|29": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5. Lectures at McGill University are given in Welsh.",
+    "1200. The most celebrated writer in Italian is Leonard Cohen.",
+    "2984. Lectures at Yale University are given in French.",
+    "5053. Lectures at Rockefeller University are given in Swedish.",
+    "2949. Lectures at Princeton University are given in Zulu.",
+    "669. Welsh is the official language of Romania.",
+    "1698. The mother tongue of Leonard Cohen is Mandarin.",
+    "326. Leonard Cohen is a citizen of Finland.",
+    "4653. The campus of Yale University is in Geneva.",
+    "4449. McGill University was established by Christopher Columbus."
+   ],
+   "own_answer": "Welsh",
+   "ms": 141.6
+  },
+  "fresh6_mh|30": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4652. Orhan Pamuk is considered the finest player of the harp in history.",
+    "177. Satyajit Ray is considered the finest player of the sitar in history.",
+    "345. Henri Matisse is considered the finest player of the guitar in history.",
+    "3734. Emily Dickinson is considered the finest player of the mandolin in history.",
+    "3482. Tim Berners-Lee is considered the finest player of the bassoon in history.",
+    "3901. The home city of Orhan Pamuk is Adelaide.",
+    "381. Orhan Pamuk was born in Rotterdam.",
+    "4282. Henri Matisse was born in Rome.",
+    "1100. Henri Matisse plays the cello.",
+    "1752. The harp was invented in Serbia."
+   ],
+   "own_answer": "4652",
+   "ms": 131.5
+  },
+  "fresh6_mh|31": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5157. The Lasker Award is funded by Boeing.",
+    "5281. The Lasker Award was given to Anton Chekhov.",
+    "2002. Anton Chekhov works for Tata Steel.",
+    "136. The mother tongue of Anton Chekhov is Arabic.",
+    "4918. The Nebula Award was given to Anton Chekhov.",
+    "963. The biggest competitor of Tata Steel is Coca-Cola.",
+    "2899. Tata Steel is headquartered in Cairo.",
+    "4027. Arabic is the official language of Israel.",
+    "5959. Anton Chekhov is a graduate of the University of Sydney.",
+    "5668. Anton Chekhov works as a locksmith."
+   ],
+   "own_answer": "Boeing",
+   "ms": 341.3
+  },
+  "fresh6_mh|32": {
+   "status": "CONSISTENT",
+   "memories": [
+    "750. The favourite band of Elon Musk is Rammstein.",
+    "5047. Ceviche is the favourite dish of Elon Musk.",
+    "1808. Sushi is the favourite dish of Isaac Newton.",
+    "2000. Jollof rice is the favourite dish of Mustafa Kemal Atat\u00fcrk.",
+    "2024. Isaac Newton works for Coca-Cola.",
+    "1373. Isaac Newton supports the Toronto Maple Leafs.",
+    "2446. The music of Rammstein is classified as blues.",
+    "2529. Coca-Cola is headquartered in Quebec City.",
+    "4459. Hummus is the favourite dish of Usain Bolt.",
+    "5048. The favourite sport of Natalie Portman is kabaddi."
+   ],
+   "own_answer": "750",
+   "ms": 120.9
+  },
+  "fresh6_mh|33": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4175. Quentin Tarantino is a graduate of Yale University.",
+    "1125. Aerom\u00e9xico is led by Quentin Tarantino.",
+    "2413. Aerom\u00e9xico is registered in Spain.",
+    "3800. Aerom\u00e9xico is the national airline of the United Kingdom.",
+    "1018. The airline Maria Callas flies with most often is Aerom\u00e9xico.",
+    "386. The rupiah is the legal tender of Spain.",
+    "1127. The home city of Quentin Tarantino is Mexico City.",
+    "138. Quentin Tarantino works for Red Bull.",
+    "5010. The airline Bill Gates flies with most often is Aerom\u00e9xico.",
+    "5819. Dante Alighieri is a frequent flyer with Aeroflot."
+   ],
+   "own_answer": "Yale University",
+   "ms": 278.5
+  },
+  "fresh6_mh|34": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5266. The painting Morgan Freeman admires most is The Hay Wain.",
+    "5962. The city of Dublin was founded by Morgan Freeman.",
+    "638. The largest city in Luxembourg is Dublin.",
+    "2289. The painting Kylian Mbapp\u00e9 admires most is Guernica.",
+    "1849. The painting Carl Jung admires most is Las Meninas.",
+    "3176. Kylian Mbapp\u00e9 lives in Philadelphia.",
+    "4574. Kylian Mbapp\u00e9 is married to Mary Shelley.",
+    "4604. Munich is the capital city of Luxembourg.",
+    "3085. Bruges is a city in Luxembourg.",
+    "5963. The painting Gordon Ramsay admires most is The Scream."
+   ],
+   "own_answer": "The Hay Wain",
+   "ms": 483.9
+  },
+  "fresh6_mh|35": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1480. The cello was invented in Serbia.",
+    "1579. The official language of Poland is Greek.",
+    "3854. The official language of Italy is Hindi.",
+    "3534. The official language of Luxembourg is Italian.",
+    "1160. The official language of Saudi Arabia is Dutch.",
+    "3224. The capital of Serbia is Turin.",
+    "4008. Serbia is a country in Antarctica.",
+    "928. The capital of Poland is Singapore.",
+    "1413. The national poet of Poland is Michael Jordan.",
+    "5616. Polish is the official language of Serbia."
+   ],
+   "own_answer": "Hindi",
+   "ms": 127.6
+  },
+  "fresh6_mh|36": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5081. The Turing Award is presented each year in Reykjavik.",
+    "5419. The most visited museum in Quebec City is the Tate Modern.",
+    "1857. The most visited museum in Rotterdam is the Museum of Modern Art.",
+    "276. The Guggenheim Museum is run by Alan Turing.",
+    "356. The Lasker Award is presented each year in Kyiv.",
+    "5626. The twin city of Reykjavik is Turin.",
+    "3526. The city of Reykjavik was founded by Maria Callas.",
+    "1010. The busiest airline at the airport of Quebec City is Cathay Pacific.",
+    "5436. The signature dish of Quebec City is pavlova.",
+    "2341. The most visited museum in Zurich is the Reina Sof\u00eda Museum."
+   ],
+   "own_answer": "Reykjavik",
+   "ms": 151.6
+  },
+  "fresh6_mh|37": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4508. The sport played by the Hanshin Tigers is cricket.",
+    "5375. The fiercest rival of the Boston Celtics is the Hanshin Tigers.",
+    "2318. The fiercest rival of Arsenal is the New England Patriots.",
+    "1385. The fiercest rival of Celtic is the Chicago Cubs.",
+    "2796. The fiercest rival of the Toronto Raptors is the Kolkata Knight Riders.",
+    "3232. The head coach of the Hanshin Tigers is Angela Merkel.",
+    "3104. The captain of Arsenal is Martina Navratilova.",
+    "5746. Arsenal is the most popular team among the people of Cambridge.",
+    "4811. The fiercest rival of Bayern Munich is Real Madrid.",
+    "1768. The fiercest rival of the Seattle Seahawks is the Montreal Canadiens."
+   ],
+   "own_answer": "cricket",
+   "ms": 237.9
+  },
+  "fresh6_mh|38": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4184. The lead singer of Tame Impala is Peter the Great.",
+    "613. The manager of Tame Impala is Thomas Jefferson.",
+    "1063. The lead singer of Nirvana is Fyodor Dostoevsky.",
+    "4227. The lead singer of Linkin Park is Bruce Lee.",
+    "3452. The lead singer of BTS is Benjamin Franklin.",
+    "4371. The lead singer of Oasis is Hugh Jackman.",
+    "4748. The favourite band of Peter the Great is U2.",
+    "4266. Peter the Great plays the ukulele.",
+    "2127. Thomas Jefferson was mentored by Wole Soyinka.",
+    "5509. The mother tongue of Thomas Jefferson is Hungarian."
+   ],
+   "own_answer": null,
+   "ms": 404.2
+  },
+  "fresh6_mh|39": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1781. The Getty Center can be visited in Bordeaux.",
+    "477. The most visited museum in Lisbon is the Getty Center.",
+    "5419. The most visited museum in Quebec City is the Tate Modern.",
+    "1784. The Getty Center can be visited in Kolkata.",
+    "601. The most visited museum in New Orleans is the British Museum.",
+    "1080. The busiest airline at the airport of Lisbon is Cathay Pacific.",
+    "194. The city of Lisbon was founded by Indra Nooyi.",
+    "5153. The signature dish of Bordeaux is falafel.",
+    "1010. The busiest airline at the airport of Quebec City is Cathay Pacific.",
+    "635. The most famous work on display at the Getty Center is Primavera."
+   ],
+   "own_answer": "Lisbon",
+   "ms": 147.9
+  },
+  "fresh6_mh|40": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3369. Carl Sagan is a graduate of Jawaharlal Nehru University.",
+    "2980. Carl Jung was mentored by Carl Sagan.",
+    "3060. Anthony Hopkins was mentored by Carl Jung.",
+    "187. Carl Jung holds an honorary doctorate from Trinity College Dublin.",
+    "18. Carl Jung speaks German as a first language.",
+    "1859. Carl Sagan holds an honorary doctorate from Imperial College London.",
+    "1581. Anthony Hopkins is a graduate of the University of Michigan.",
+    "2063. The favourite sport of Anthony Hopkins is kabaddi.",
+    "1409. Aristotle was mentored by Richard Feynman.",
+    "3113. Ludwig van Beethoven was mentored by Sachin Tendulkar."
+   ],
+   "own_answer": "Jawaharlal Nehru University",
+   "ms": 279.4
+  },
+  "fresh6_mh|41": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5611. Catherine the Great works for Mitsubishi Motors.",
+    "4034. The most celebrated writer in Japanese is Catherine the Great.",
+    "5201. The author of To Kill a Mockingbird is Nikola Tesla.",
+    "83. The most celebrated writer in Hebrew is Florence Nightingale.",
+    "4821. Sim\u00f3n Bol\u00edvar's favourite book is To Kill a Mockingbird.",
+    "3863. Nikola Tesla works for Visa.",
+    "3756. To Kill a Mockingbird was first published by General Electric.",
+    "5512. The story of To Kill a Mockingbird is set in Edinburgh.",
+    "5612. The guitar was invented in Belgium.",
+    "5610. Usain Bolt lives in Cusco."
+   ],
+   "own_answer": "Mitsubishi Motors",
+   "ms": 347.4
+  },
+  "fresh6_mh|42": {
+   "status": "ABSTAINED",
+   "memories": [],
+   "own_answer": null,
+   "ms": 57.5
+  },
+  "fresh6_mh|43": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1820. The lead singer of AC/DC is Alan Turing.",
+    "57. The lead singer of Joy Division is Aretha Franklin.",
+    "4093. The lead singer of Black Sabbath is Rosalind Franklin.",
+    "3630. The home city of Elvis Presley is Adelaide.",
+    "3495. The lead singer of Metallica is Soichiro Honda.",
+    "4371. The lead singer of Oasis is Hugh Jackman.",
+    "2202. Alan Turing lives in Auckland.",
+    "2207. Alan Turing lives in Vancouver.",
+    "1973. The home city of Aretha Franklin is Mexico City.",
+    "1299. Aretha Franklin is a citizen of Morocco."
+   ],
+   "own_answer": null,
+   "ms": 182.9
+  },
+  "fresh6_mh|44": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2596. The most famous work on display at the Munch Museum is Las Meninas.",
+    "1193. The most famous work on display at the Egyptian Museum is The Last Supper.",
+    "1670. The most famous work on display at the Kunsthistorisches Museum is Las Meninas.",
+    "2118. The most famous work on display at the Victoria and Albert Museum is The Last Supper.",
+    "2219. The most famous work on display at the Hermitage Museum is The Scream.",
+    "3191. The last private owner of The Last Supper was Jawaharlal Nehru.",
+    "2482. Las Meninas hangs in the Prado Museum.",
+    "4531. Las Meninas hangs in the Uffizi Gallery.",
+    "283. Jawaharlal Nehru University is located in Santiago.",
+    "4298. The most visited museum in Lahore is the Tate Modern."
+   ],
+   "own_answer": "Egyptian Museum",
+   "ms": 144.8
+  },
+  "fresh6_mh|45": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5287. The largest city in Peru is S\u00e3o Paulo.",
+    "3569. The flag carrier of Bangladesh is Scandinavian Airlines.",
+    "962. The flag carrier of Norway is Etihad Airways.",
+    "196. The flag carrier of South Korea is Cathay Pacific.",
+    "4167. Bangladesh is a country in Africa.",
+    "5029. The head of state of Bangladesh is Gustav Klimt.",
+    "4258. The flag carrier of New Zealand is Etihad Airways.",
+    "3164. The flag carrier of Australia is American Airlines.",
+    "908. Mark Twain works as a tailor.",
+    "906. The University of Delhi gave an honorary doctorate to A. R. Rahman."
+   ],
+   "own_answer": "S\u00e3o Paulo",
+   "ms": 285.4
+  },
+  "fresh6_mh|46": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2507. The largest employer in Quebec City is Saudi Aramco.",
+    "494. The largest employer in New York City is Pfizer.",
+    "4526. The recipe for haggis was first written down in Marrakesh.",
+    "4922. The largest employer in Mexico City is Toyota.",
+    "3570. The recipe for wiener schnitzel was first written down in Montreal.",
+    "3743. The city of Marrakesh was founded by Mick Jagger.",
+    "4968. The twin city of Marrakesh is Riyadh.",
+    "5030. New York City is twinned with Nairobi.",
+    "2012. The biggest competitor of Pfizer is Lego.",
+    "4466. Tim Cook is a supporter of Manchester City."
+   ],
+   "own_answer": "Pfizer",
+   "ms": 146.2
+  },
+  "fresh6_mh|47": {
+   "status": "ABSTAINED",
+   "memories": [
+    "2840. The fiercest rival of Corinthians is the Green Bay Packers.",
+    "3218. The fiercest rival of Tottenham Hotspur is Corinthians.",
+    "1385. The fiercest rival of Celtic is the Chicago Cubs.",
+    "1645. The fiercest rival of Sevilla FC is Bayern Munich.",
+    "2267. The fiercest rival of Rangers FC is Atl\u00e9tico Madrid.",
+    "2504. The owner of the San Antonio Spurs is the Walt Disney Company.",
+    "1796. The owner of the Green Bay Packers is Puma.",
+    "1611. The owner of Tottenham Hotspur is ExxonMobil.",
+    "2434. The captain of Tottenham Hotspur is Charles Darwin.",
+    "726. The home ground of the Chicago Cubs is in Lisbon."
+   ],
+   "own_answer": null,
+   "ms": 330.2
+  },
+  "fresh6_mh|48": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2537. The genre known as blues first emerged in Mexico City.",
+    "3292. The music of Nirvana is classified as blues.",
+    "2387. The genre known as K-pop first emerged in Jackson.",
+    "783. The genre known as bluegrass first emerged in Miami.",
+    "4338. The genre known as house music first emerged in Tokyo.",
+    "744. Mexico City is a city in Tanzania.",
+    "2264. The city of Jackson was founded by Miguel de Cervantes.",
+    "5064. The twin city of Jackson is Ulaanbaatar.",
+    "2486. The genre known as punk rock first emerged in Seattle.",
+    "5724. The genre known as heavy metal first emerged in Copenhagen."
+   ],
+   "own_answer": "Mexico City",
+   "ms": 266.8
+  },
+  "fresh6_mh|49": {
+   "status": "ABSTAINED",
+   "memories": [
+    "588. The recipe for falafel was first written down in Sydney.",
+    "3228. The recipe for baklava was first written down in Seattle.",
+    "1966. The recipe for hummus was first written down in Istanbul.",
+    "2731. The recipe for dim sum was first written down in Chicago.",
+    "4330. The recipe for injera was first written down in Glasgow.",
+    "4201. The recipe for borscht was first written down in Milan.",
+    "3141. Sydney Pollack's favourite book is Crime and Punishment.",
+    "3252. Sydney Pollack works as a blacksmith.",
+    "2303. The twin city of Seattle is Edinburgh.",
+    "3196. The busiest airline at the airport of Seattle is Turkish Airlines."
+   ],
+   "own_answer": null,
+   "ms": 229.5
+  },
+  "fresh6_mh|50": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4767. Satya Nadella speaks Korean as a first language.",
+    "3739. The founder of the Walt Disney Company is Satya Nadella.",
+    "1639. The Walt Disney Company is the employer of John F. Kennedy.",
+    "836. The founder of HarperCollins is John F. Kennedy.",
+    "5193. The mentor of John F. Kennedy is Eva Per\u00f3n.",
+    "2460. John F. Kennedy speaks Zulu as a first language.",
+    "423. HarperCollins is the employer of Mustafa Kemal Atat\u00fcrk.",
+    "3457. The chief executive of HarperCollins is Denzel Washington.",
+    "4636. Eva Per\u00f3n is a citizen of Bolivia.",
+    "5239. Edmund Hillary speaks Japanese as a first language."
+   ],
+   "own_answer": "Korean",
+   "ms": 363.0
+  },
+  "fresh6_mh|51": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4826. The home city of Ayrton Senna is Kathmandu.",
+    "1537. The editor-in-chief of The Boston Globe is Ayrton Senna.",
+    "2281. The Boston Globe is published in Kyiv.",
+    "1120. The editor-in-chief of The Globe and Mail is Sigmund Freud.",
+    "4345. The leading daily newspaper in Amsterdam is The Boston Globe.",
+    "5515. The city of Kyiv was founded by Richard Feynman.",
+    "5474. The busiest airline at the airport of Kyiv is All Nippon Airways.",
+    "777. The Globe and Mail belongs to McDonald's.",
+    "1297. The leading daily newspaper in Boston is The Times of India.",
+    "5490. Anthony Bourdain writes a weekly column for The Boston Globe."
+   ],
+   "own_answer": "Kathmandu",
+   "ms": 247.8
+  },
+  "fresh6_mh|52": {
+   "status": "CONSISTENT",
+   "memories": [
+    "466. Henri Matisse writes a weekly column for the South China Morning Post.",
+    "345. Henri Matisse is considered the finest player of the guitar in history.",
+    "75. Alan Turing is considered the finest player of the guitar in history.",
+    "612. Akira Kurosawa is considered the finest player of the cello in history.",
+    "5874. Wayne Gretzky is considered the finest player of the ukulele in history.",
+    "1100. Henri Matisse plays the cello.",
+    "4189. Alan Turing writes a weekly column for The Globe and Mail.",
+    "2202. Alan Turing lives in Auckland.",
+    "3155. Jimi Hendrix writes a weekly column for The New York Times.",
+    "3527. Umberto Eco is considered the finest player of the mandolin in history."
+   ],
+   "own_answer": "South China Morning Post",
+   "ms": 172.9
+  },
+  "fresh6_mh|53": {
+   "status": "ABSTAINED",
+   "memories": [],
+   "own_answer": null,
+   "ms": 58.0
+  },
+  "fresh6_mh|54": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4930. Mole poblano is the favourite dish of Arundhati Roy.",
+    "3102. Arundhati Roy is the head of state of Algeria.",
+    "3790. Cusco is a city in Algeria.",
+    "4860. The busiest airline at the airport of Cusco is American Airlines.",
+    "2611. The head of state of Peru is Richard Branson.",
+    "679. American Airlines is registered in Brazil.",
+    "4871. Cusco is the largest city of Iraq.",
+    "3266. Cusco lies on the banks of the Danube.",
+    "4861. Red Bull is the employer of Audrey Hepburn.",
+    "4859. The mother tongue of Nina Simone is Tamil."
+   ],
+   "own_answer": "Mole poblano",
+   "ms": 393.9
+  },
+  "fresh6_mh|55": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1842. The signature dish of Zurich is shawarma.",
+    "4511. The birthplace of Socrates is Zurich.",
+    "3778. The author of The Picture of Dorian Gray is Socrates.",
+    "3688. The Picture of Dorian Gray was first published by Paramount Pictures.",
+    "1837. The story of The Picture of Dorian Gray is set in Tehran.",
+    "5436. The signature dish of Quebec City is pavlova.",
+    "3936. Paramount Pictures is a subsidiary of Ferrari.",
+    "2959. The city of Tehran was founded by Ludwig van Beethoven.",
+    "298. Ernest Shackleton's favourite book is The Picture of Dorian Gray.",
+    "2544. The book Lionel Messi loves most is The Picture of Dorian Gray."
+   ],
+   "own_answer": "shawarma",
+   "ms": 435.7
+  },
+  "fresh6_mh|56": {
+   "status": "CONSISTENT",
+   "memories": [
+    "530. Bucharest is a city in Peru.",
+    "4512. The headquarters of Unilever are in Bucharest.",
+    "5615. Deutsche Bank is a subsidiary of Unilever.",
+    "1892. Some Like It Hot was produced by Deutsche Bank.",
+    "5919. Some Like It Hot had its premiere in Melbourne.",
+    "5977. The headquarters of the Walt Disney Company are in Riyadh.",
+    "1452. The biggest competitor of Deutsche Bank is IKEA.",
+    "942. The lead role in Some Like It Hot is played by Don Bradman.",
+    "753. The film Some Like It Hot is based on the book The Great Gatsby.",
+    "5616. Polish is the official language of Serbia."
+   ],
+   "own_answer": "Peru",
+   "ms": 325.1
+  },
+  "fresh6_mh|57": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1954. The world governing body of badminton is based in Bordeaux.",
+    "1307. The world governing body of tennis is based in Vancouver.",
+    "2228. The world governing body of cycling is based in Venice.",
+    "1872. The world governing body of sailing is based in Cairo.",
+    "2604. The world governing body of sumo is based in Boston.",
+    "3971. The world governing body of cricket is based in Lisbon.",
+    "5153. The signature dish of Bordeaux is falafel.",
+    "5577. The city of Vancouver was founded by Kazuo Ishiguro.",
+    "3071. The city of Venice was founded by Ingvar Kamprad.",
+    "453. The twin city of Venice is New York City."
+   ],
+   "own_answer": null,
+   "ms": 275.8
+  },
+  "fresh6_mh|58": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4180. The pioneer of country music is Victor Hugo.",
+    "4000. The music of Guns N' Roses is classified as country music.",
+    "686. The favourite band of Friedrich Nietzsche is Guns N' Roses.",
+    "5339. The film Friedrich Nietzsche likes best is Black Panther.",
+    "4199. The book Friedrich Nietzsche loves most is Oliver Twist.",
+    "173. Guns N' Roses started out in Moscow.",
+    "3931. Black Panther is the favourite film of Socrates.",
+    "3976. Friedrich Nietzsche speaks Thai as a first language.",
+    "1066. Friedrich Nietzsche works as a sommelier.",
+    "687. The Nobel Prize in Chemistry was given to Simone Biles."
+   ],
+   "own_answer": "Victor Hugo",
+   "ms": 311.5
+  },
+  "fresh6_mh|59": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2878. The mother tongue of Akbar is Russian.",
+    "5020. The chief executive of HarperCollins is Akbar.",
+    "5061. The Nobel Prize in Chemistry is funded by HarperCollins.",
+    "782. The chief executive of Philips is Michael Phelps.",
+    "1178. The Nobel Prize in Chemistry was created by Ernest Hemingway.",
+    "2558. Philips was founded by Max Verstappen.",
+    "184. The biggest competitor of Philips is Xiaomi.",
+    "3015. Charles de Gaulle was awarded the Nobel Prize in Chemistry.",
+    "649. Pen\u00e9lope Cruz was awarded the Nobel Prize in Chemistry.",
+    "2879. The national dish of the United States is poutine."
+   ],
+   "own_answer": "Russian",
+   "ms": 351.6
+  },
+  "fresh6_mh|60": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4854. Thomas Edison speaks German as a first language.",
+    "4851. Thomas Edison's favourite book is The Godfather.",
+    "2888. The painting Thomas Edison admires most is Caf\u00e9 Terrace at Night.",
+    "1775. The book Charles Dickens loves most is Dracula.",
+    "2431. The book Nikola Tesla loves most is Catch-22.",
+    "1603. The Godfather was originally written in Latin.",
+    "1972. Alice's Adventures in Wonderland was originally written in Maori.",
+    "2301. The score of The Godfather was composed by Max Planck.",
+    "2049. The screen adaptation of The Godfather is Am\u00e9lie.",
+    "2307. The author of Ulysses is Thomas Edison."
+   ],
+   "own_answer": "German",
+   "ms": 142.0
+  },
+  "fresh6_mh|61": {
+   "status": "CONSISTENT",
+   "memories": [
+    "832. The Elbe has its source in France.",
+    "1689. Timbuktu lies on the banks of the Elbe.",
+    "4059. The Saint Lawrence River has its source in Finland.",
+    "2875. The busiest airline at the airport of Timbuktu is Qatar Airways.",
+    "264. The Nile has its source in Germany.",
+    "31. The national dish of Finland is ratatouille.",
+    "3839. Qatar Airways is registered in Finland.",
+    "4383. The city of Timbuktu belongs to Qatar.",
+    "3652. Timbuktu is the largest city of South Africa.",
+    "4060. Tiramisu is the favourite dish of Mary Shelley."
+   ],
+   "own_answer": "France",
+   "ms": 232.2
+  },
+  "fresh6_mh|62": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4622. The most famous work on display at the Picasso Museum is The Scream.",
+    "1670. The most famous work on display at the Kunsthistorisches Museum is Las Meninas.",
+    "1193. The most famous work on display at the Egyptian Museum is The Last Supper.",
+    "2219. The most famous work on display at the Hermitage Museum is The Scream.",
+    "4587. The most famous work on display at the Van Gogh Museum is The Ambassadors.",
+    "2596. The most famous work on display at the Munch Museum is Las Meninas.",
+    "2482. Las Meninas hangs in the Prado Museum.",
+    "4531. Las Meninas hangs in the Uffizi Gallery.",
+    "2118. The most famous work on display at the Victoria and Albert Museum is The Last Supper.",
+    "4397. The most famous work on display at the Acropolis Museum is The Milkmaid."
+   ],
+   "own_answer": null,
+   "ms": 280.3
+  },
+  "fresh6_mh|63": {
+   "status": "ABSTAINED",
+   "memories": [
+    "4166. The head coach of the Los Angeles Lakers is Bruce Lee.",
+    "1809. The owner of the Los Angeles Lakers is Costco.",
+    "2693. Katsushika Hokusai is the head coach of the Los Angeles Dodgers.",
+    "3626. The head coach of the San Antonio Spurs is Paris Hilton.",
+    "14. The head coach of the Montreal Canadiens is Yuri Gagarin.",
+    "482. The head coach of the All Blacks is Oprah Winfrey.",
+    "3656. Bruce Lee works for Airbus.",
+    "664. Bruce Lee lives in Porto.",
+    "3925. Costco is the employer of Edgar Allan Poe.",
+    "2570. Katsushika Hokusai is a supporter of the Los Angeles Dodgers."
+   ],
+   "own_answer": null,
+   "ms": 266.2
+  },
+  "fresh6_mh|64": {
+   "status": "CONSISTENT",
+   "memories": [
+    "55. The Hindu is published in Amsterdam.",
+    "453. The twin city of Venice is New York City.",
+    "570. The home city of Mahatma Gandhi is Moscow.",
+    "1814. Kathmandu lies on the banks of the Murray River.",
+    "2652. The twin city of Lyon is New York City.",
+    "2534. The city of Amsterdam was founded by Angelina Jolie.",
+    "2946. The busiest airline at the airport of Amsterdam is Aeroflot.",
+    "217. Mahatma Gandhi is married to George Orwell.",
+    "3685. Mahatma Gandhi studied at the University of Vienna.",
+    "4692. Amsterdam lies on the banks of the Brahmaputra."
+   ],
+   "own_answer": "Amsterdam",
+   "ms": 161.1
+  },
+  "fresh6_mh|65": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5481. The recipe for biryani was first written down in Casablanca.",
+    "3228. The recipe for baklava was first written down in Seattle.",
+    "901. The recipe for sushi was first written down in Perth.",
+    "1285. The recipe for moussaka was first written down in Santiago.",
+    "1966. The recipe for hummus was first written down in Istanbul.",
+    "2303. The twin city of Seattle is Edinburgh.",
+    "3196. The busiest airline at the airport of Seattle is Turkish Airlines.",
+    "1963. The city of Perth was founded by Blaise Pascal.",
+    "4090. The twin city of Perth is Samarkand.",
+    "1696. The twin city of Edinburgh is Houston."
+   ],
+   "own_answer": "Casablanca",
+   "ms": 143.1
+  },
+  "fresh6_mh|66": {
+   "status": "ABSTAINED",
+   "memories": [
+    "3751. The academy that regulates Swahili is based in Dublin.",
+    "2358. The academy that regulates Bengali is based in New York City.",
+    "2648. The academy that regulates Swedish is based in Karachi.",
+    "800. The academy that regulates Basque is based in Hong Kong.",
+    "5519. The academy that regulates Hungarian is based in Cape Town.",
+    "2791. The academy that regulates Mandarin is based in Hong Kong.",
+    "4971. The mayor of Dublin is Michelangelo.",
+    "5030. New York City is twinned with Nairobi.",
+    "3521. Swedish is the official language of Turkey.",
+    "3486. The home city of Katherine Johnson is Kuala Lumpur."
+   ],
+   "own_answer": null,
+   "ms": 403.9
+  },
+  "fresh6_mh|67": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5156. The captain of Chelsea FC is J. K. Rowling.",
+    "558. The owner of Chelsea FC is LVMH.",
+    "2276. Joan of Arc supports Chelsea FC.",
+    "1319. Mary Shelley is a supporter of Chelsea FC.",
+    "415. The chancellor of the University of Cambridge is Napoleon Bonaparte.",
+    "2404. The captain of Atl\u00e9tico Madrid is Rabindranath Tagore.",
+    "4593. J. K. Rowling supports Arsenal.",
+    "1320. The mentor of J. K. Rowling is Naomi Osaka.",
+    "2444. LVMH is the employer of Dolly Parton.",
+    "3812. Joan of Arc is a citizen of France."
+   ],
+   "own_answer": null,
+   "ms": 387.0
+  },
+  "fresh6_mh|68": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3548. The national sport of South Korea is table tennis.",
+    "2936. The sport of table tennis originated in Panama.",
+    "4746. The sport of table tennis originated in Tanzania.",
+    "5289. The national sport of Mongolia is table tennis.",
+    "3510. The sport of table tennis originated in Cuba.",
+    "1471. The national dish of Panama is paella.",
+    "998. The national sport of Panama is chess.",
+    "316. The national dish of South Korea is Peking duck.",
+    "5247. The national poet of South Korea is Tom Cruise.",
+    "5384. The sport played by the Boston Celtics is table tennis."
+   ],
+   "own_answer": "South Korea",
+   "ms": 117.4
+  },
+  "fresh6_mh|69": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2975. The home ground of the Dallas Cowboys is in Prague.",
+    "2849. The most popular sports team in Dallas is Atl\u00e9tico Madrid.",
+    "2267. The fiercest rival of Rangers FC is Atl\u00e9tico Madrid.",
+    "2225. The home ground of Rangers FC is in Darwin.",
+    "1645. The fiercest rival of Sevilla FC is Bayern Munich.",
+    "5812. The home ground of Atl\u00e9tico Madrid is in Miami.",
+    "2404. The captain of Atl\u00e9tico Madrid is Rabindranath Tagore.",
+    "976. The sport played by Rangers FC is taekwondo.",
+    "2305. The fiercest rival of the Pittsburgh Steelers is Liverpool FC.",
+    "2268. The Princess of Asturias Award is funded by DHL."
+   ],
+   "own_answer": "Prague",
+   "ms": 334.7
+  },
+  "fresh6_mh|70": {
+   "status": "CONSISTENT",
+   "memories": [
+    "706. ETH Zurich is located in Bucharest.",
+    "2958. Virat Kohli is a graduate of ETH Zurich.",
+    "2377. Virat Kohli holds an honorary doctorate from Johns Hopkins University.",
+    "997. The University of Chicago is located in Colombo.",
+    "4993. The University of Copenhagen is located in Atlanta.",
+    "5189. Johns Hopkins University gave an honorary doctorate to Venus Williams.",
+    "5559. Johns Hopkins University was established by Pablo Neruda.",
+    "4028. The chancellor of the University of Chicago is Jamie Oliver.",
+    "959. Virat Kohli was born in Tehran.",
+    "5268. Virat Kohli works for Baidu."
+   ],
+   "own_answer": "Bucharest",
+   "ms": 289.8
+  },
+  "fresh6_mh|71": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3642. Peking duck was made famous by Charlie Chaplin.",
+    "3999. The national dish of New Zealand is Peking duck.",
+    "2742. The national poet of New Zealand is Elizabeth I.",
+    "3056. Clam chowder was made famous by John Lennon.",
+    "31. The national dish of Finland is ratatouille.",
+    "2828. Elizabeth I speaks Cantonese as a first language.",
+    "5021. Peking duck is the favourite dish of Sheryl Sandberg.",
+    "4037. John Lennon is a citizen of Italy.",
+    "2879. The national dish of the United States is poutine.",
+    "1026. The national dish of the Philippines is poutine."
+   ],
+   "own_answer": "Charlie Chaplin",
+   "ms": 271.5
+  },
+  "fresh6_mh|72": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2580. The articles in the Chicago Tribune are written in German.",
+    "4852. Julia Child writes a weekly column for the Chicago Tribune.",
+    "2714. Leonardo DiCaprio writes a weekly column for the Chicago Tribune.",
+    "2705. Leonardo DiCaprio writes a weekly column for Frankfurter Allgemeine Zeitung.",
+    "1070. The articles in Frankfurter Allgemeine Zeitung are written in Dutch.",
+    "3583. Frankfurter Allgemeine Zeitung is published in Munich.",
+    "2265. The editor-in-chief of the Chicago Tribune is Simone de Beauvoir.",
+    "1475. The busiest airline at the airport of Munich is Singapore Airlines.",
+    "2074. Leonardo da Vinci writes a weekly column for The Globe and Mail.",
+    "5753. The mother tongue of Leonardo DiCaprio is Polish."
+   ],
+   "own_answer": "German",
+   "ms": 321.1
+  },
+  "fresh6_mh|73": {
+   "status": "ABSTAINED",
+   "memories": [
+    "94. The biggest competitor of Panasonic is the Walt Disney Company.",
+    "1879. The biggest competitor of the Walt Disney Company is Sony Music.",
+    "795. The biggest competitor of Tencent is Nike.",
+    "1589. The biggest competitor of Sony is Red Bull.",
+    "2239. The biggest competitor of Nike is IKEA.",
+    "1452. The biggest competitor of Deutsche Bank is IKEA.",
+    "3643. Panasonic is the main sponsor of Juventus.",
+    "3733. The founder of the Walt Disney Company is Eliud Kipchoge.",
+    "993. Sony Music is a subsidiary of Tencent.",
+    "5120. The founder of Sony Music is Ingvar Kamprad."
+   ],
+   "own_answer": null,
+   "ms": 427.2
+  },
+  "fresh6_mh|74": {
+   "status": "CONSISTENT",
+   "memories": [
+    "750. The favourite band of Elon Musk is Rammstein.",
+    "5659. The mentor of Elon Musk is Max Planck.",
+    "4931. Max Planck was awarded the Prix Goncourt.",
+    "4038. The Prix Goncourt is presented each year in Kuala Lumpur.",
+    "82. The signature dish of Kuala Lumpur is tagine.",
+    "2512. The most popular sports team in Kuala Lumpur is Boca Juniors.",
+    "5660. Paella is the favourite dish of Lionel Messi.",
+    "4534. Gordon Ramsay supports the Chennai Super Kings.",
+    "4932. Auguste Rodin is a supporter of Benfica.",
+    "4930. Mole poblano is the favourite dish of Arundhati Roy."
+   ],
+   "own_answer": "Rammstein",
+   "ms": 531.0
+  },
+  "fresh6_mh|75": {
+   "status": "ABSTAINED",
+   "memories": [
+    "491. The Mekong reaches the sea near Jackson.",
+    "5882. The oldest university in New York City is Cairo University.",
+    "1076. The Danube reaches the sea near Nairobi.",
+    "3932. The oldest university in Hong Kong is Leiden University.",
+    "627. The oldest university in Shanghai is the University of Delhi.",
+    "8. The Niger reaches the sea near Rome.",
+    "5064. The twin city of Jackson is Ulaanbaatar.",
+    "2264. The city of Jackson was founded by Miguel de Cervantes.",
+    "5030. New York City is twinned with Nairobi.",
+    "5982. The campus of Cairo University is in Bucharest."
+   ],
+   "own_answer": null,
+   "ms": 315.0
+  },
+  "fresh6_mh|76": {
+   "status": "ABSTAINED",
+   "memories": [],
+   "own_answer": null,
+   "ms": 58.8
+  },
+  "fresh6_mh|77": {
+   "status": "CONSISTENT",
+   "memories": [
+    "841. The city of Denver was founded by Johann Wolfgang von Goethe.",
+    "3072. The largest employer in Denver is HSBC.",
+    "1664. The city of Dubai was founded by Sergey Brin.",
+    "4372. The city of Shanghai was founded by Noam Chomsky.",
+    "215. The city of Auckland was founded by Genghis Khan.",
+    "2379. Dubai is the capital city of Romania.",
+    "274. The signature dish of Dubai is pierogi.",
+    "5467. The founder of HSBC is Martin Scorsese.",
+    "5968. The headquarters of HSBC are in Lahore.",
+    "1665. The leading daily newspaper in Belgrade is The Hindu."
+   ],
+   "own_answer": "Johann Wolfgang von Goethe",
+   "ms": 334.8
+  },
+  "fresh6_mh|78": {
+   "status": "ABSTAINED",
+   "memories": [
+    "962. The flag carrier of Norway is Etihad Airways.",
+    "3164. The flag carrier of Australia is American Airlines.",
+    "71. The flag carrier of Costa Rica is Japan Airlines.",
+    "196. The flag carrier of South Korea is Cathay Pacific.",
+    "2732. The flag carrier of Greece is Air New Zealand.",
+    "5251. The flag carrier of Indonesia is Air France.",
+    "1813. The national sport of Norway is darts.",
+    "3243. The capital of Norway is San Francisco.",
+    "4036. Etihad Airways is registered in Ethiopia.",
+    "318. The capital of Australia is Belgrade."
+   ],
+   "own_answer": null,
+   "ms": 178.0
+  },
+  "fresh6_mh|79": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2371. Salman Rushdie plays the harpsichord.",
+    "1357. Salman Rushdie is the chief executive of McDonald's.",
+    "105. McDonald's is the employer of Jacques Cousteau.",
+    "782. The chief executive of Philips is Michael Phelps.",
+    "450. The chief executive of Starbucks is Sergey Brin.",
+    "184. The biggest competitor of Philips is Xiaomi.",
+    "2558. Philips was founded by Max Verstappen.",
+    "246. The chancellor of McGill University is Jacques Cousteau.",
+    "5675. Plato is the chief executive of Michelin.",
+    "106. The oldest university in Jackson is the University of Oxford."
+   ],
+   "own_answer": "harpsichord",
+   "ms": 441.7
+  },
+  "fresh6_mh|80": {
+   "status": "CONSISTENT",
+   "memories": [
+    "991. Ursula K. Le Guin is a graduate of the National University of Singapore.",
+    "3815. The Presidential Medal of Freedom was created by Ursula K. Le Guin.",
+    "5903. The Presidential Medal of Freedom is presented each year in Venice.",
+    "1468. John Lennon was awarded the Presidential Medal of Freedom.",
+    "3537. Wayne Gretzky was awarded the Presidential Medal of Freedom.",
+    "489. Frederick Douglass studied at the University of Chicago.",
+    "453. The twin city of Venice is New York City.",
+    "3071. The city of Venice was founded by Ingvar Kamprad.",
+    "1754. George Washington holds an honorary doctorate from Kyoto University.",
+    "4257. Barack Obama holds an honorary doctorate from the University of S\u00e3o Paulo."
+   ],
+   "own_answer": "National University of Singapore",
+   "ms": 342.5
+  },
+  "fresh6_mh|81": {
+   "status": "ABSTAINED",
+   "memories": [],
+   "own_answer": null,
+   "ms": 59.4
+  },
+  "fresh6_mh|82": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4026. Ben Nevis is the highest mountain in Algeria.",
+    "1936. Ben Nevis rises in Australia.",
+    "197. The highest peak of New Zealand is Ben Nevis.",
+    "2288. The national sport of Argentina is football.",
+    "1813. The national sport of Norway is darts.",
+    "2487. The national poet of Australia is Audrey Hepburn.",
+    "318. The capital of Australia is Belgrade.",
+    "2742. The national poet of New Zealand is Elizabeth I.",
+    "5025. The national sport of New Zealand is squash.",
+    "5326. The national sport of Australia is snooker."
+   ],
+   "own_answer": "Algeria",
+   "ms": 137.1
+  },
+  "fresh6_mh|83": {
+   "status": "ABSTAINED",
+   "memories": [
+    "1590. Jacques Cousteau drives a car made by Walmart.",
+    "2776. Jacques Cousteau drives a car made by Nestl\u00e9.",
+    "2680. Jacques Cousteau drives a car made by McDonald's.",
+    "1151. The chief executive of Ford is Phil Knight.",
+    "5343. The chief executive of Mitsubishi Motors is Pedro Almod\u00f3var.",
+    "3930. The chief executive of Rolls-Royce is Antoni Gaud\u00ed.",
+    "4536. The chief executive of Walmart is Alexander Pushkin.",
+    "3710. Walmart is a subsidiary of Universal Pictures.",
+    "819. The chief executive of Nestl\u00e9 is Alexander the Great.",
+    "1970. The headquarters of Nestl\u00e9 are in Timbuktu."
+   ],
+   "own_answer": null,
+   "ms": 299.7
+  },
+  "fresh6_mh|84": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1464. Edvard Munch is a citizen of Austria.",
+    "731. Penguin Books was founded by Edvard Munch.",
+    "195. The biggest competitor of Philips is Penguin Books.",
+    "3777. Oasis signed a recording contract with Philips.",
+    "1879. The biggest competitor of the Walt Disney Company is Sony Music.",
+    "3733. The founder of the Walt Disney Company is Eliud Kipchoge.",
+    "3322. The biggest competitor of Universal Music Group is Ericsson.",
+    "2422. The Beatles signed a recording contract with PepsiCo.",
+    "732. The manager of Blur is Edvard Munch.",
+    "730. The biggest competitor of Reliance Industries is Nikon."
+   ],
+   "own_answer": "citizen of Austria",
+   "ms": 401.9
+  },
+  "fresh6_mh|85": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2177. The twin city of Montevideo is Lahore.",
+    "5038. The academy that regulates Greek is based in Lahore.",
+    "4361. The articles in The Times of India are written in Greek.",
+    "4447. The Times of India is published in Naples.",
+    "4457. The official language of India is English.",
+    "5423. The mayor of Naples is Satyajit Ray.",
+    "1823. Naples is twinned with Perth.",
+    "2627. The Times of India belongs to Siemens.",
+    "3825. The leading daily newspaper in Lahore is The Times of India.",
+    "4362. Sushi was made famous by Bruce Springsteen."
+   ],
+   "own_answer": "Montevideo",
+   "ms": 280.8
+  },
+  "fresh6_mh|86": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5637. The Financial Times is published in Bucharest.",
+    "581. Zaha Hadid writes a weekly column for the Financial Times.",
+    "3220. Zaha Hadid writes a weekly column for Corriere della Sera.",
+    "1321. The mother tongue of Zaha Hadid is Amharic.",
+    "4893. Zaha Hadid was born in Dhaka.",
+    "4445. Corriere della Sera is published in Tehran.",
+    "5027. The city of Bucharest was founded by Rafael Nadal.",
+    "4224. The busiest airline at the airport of Bucharest is American Airlines.",
+    "5552. Zaha Hadid works as a blacksmith.",
+    "2560. The mayor of Florence is Zaha Hadid."
+   ],
+   "own_answer": "Bucharest",
+   "ms": 296.2
+  },
+  "fresh6_mh|87": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3067. Richard Branson's favourite book is Norwegian Wood.",
+    "4218. The director of Taxi Driver is Richard Branson.",
+    "3612. Taxi Driver is the favourite film of Kate Winslet.",
+    "4675. The film Taxi Driver is based on the book Oliver Twist.",
+    "518. The score of Taxi Driver was composed by Tiger Woods.",
+    "5466. Kate Winslet's favourite book is Psycho.",
+    "3956. Kate Winslet supports Ajax.",
+    "921. Oliver Twist was written by Leonhard Euler.",
+    "2484. Isaac Asimov's favourite book is The Kite Runner.",
+    "1941. The film Agatha Christie likes best is Taxi Driver."
+   ],
+   "own_answer": "Norwegian Wood",
+   "ms": 291.7
+  },
+  "fresh6_mh|88": {
+   "status": "CONSISTENT",
+   "memories": [
+    "891. Thomas Edison plays the viola.",
+    "1985. Korean Air has its main hub in Bangalore.",
+    "1474. Korean Air is the national airline of the Netherlands.",
+    "1873. Nadia Com\u0103neci is a frequent flyer with Korean Air.",
+    "2754. The highest peak of the Netherlands is the Matterhorn.",
+    "754. The national sport of the Netherlands is skiing.",
+    "2727. Carl Sagan is a frequent flyer with Korean Air.",
+    "5682. Serena Williams is a frequent flyer with Korean Air.",
+    "892. Lectures at the Massachusetts Institute of Technology are given in Latin.",
+    "890. The longest river in Japan is the Tiber."
+   ],
+   "own_answer": "viola",
+   "ms": 251.9
+  },
+  "fresh6_mh|89": {
+   "status": "CONSISTENT",
+   "memories": [
+    "271. Buenos Aires is the capital city of Senegal.",
+    "5376. The busiest airline at the airport of Buenos Aires is Korean Air.",
+    "5226. The busiest airline at the airport of Florence is Korean Air.",
+    "4816. El Pa\u00eds is published in Florence.",
+    "2870. The busiest airline at the airport of Mexico City is Turkish Airlines.",
+    "1010. The busiest airline at the airport of Quebec City is Cathay Pacific.",
+    "434. The busiest airline at the airport of Havana is Emirates.",
+    "1080. The busiest airline at the airport of Lisbon is Cathay Pacific.",
+    "817. The busiest airline at the airport of Philadelphia is Swiss International Air Lines.",
+    "2871. Ayrton Senna was born in Nashville."
+   ],
+   "own_answer": "Senegal",
+   "ms": 612.2
+  },
+  "fresh6_mh|90": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1068. The favourite band of Nikola Tesla is Green Day.",
+    "2845. The last private owner of The School of Athens was Nikola Tesla.",
+    "1599. The last private owner of The Kiss was Orlando Bloom.",
+    "667. The last private owner of The Night Watch was Bob Marley.",
+    "1978. The last private owner of the Mona Lisa was Nicole Kidman.",
+    "1128. The Kiss was painted by Fr\u00e9d\u00e9ric Chopin.",
+    "2399. The Kiss hangs in the Hermitage Museum.",
+    "1905. The favourite band of Orlando Bloom is Talking Heads.",
+    "4835. The favourite band of Aristotle is the Bee Gees.",
+    "2461. The favourite band of Galileo Galilei is Tame Impala."
+   ],
+   "own_answer": "Green Day",
+   "ms": 329.3
+  },
+  "fresh6_mh|91": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4686. Tina Turner is regarded as the greatest champion in the history of water polo.",
+    "1943. The favourite sport of Mark Twain is water polo.",
+    "160. Jane Austen is regarded as the greatest champion in the history of sailing.",
+    "1328. Frank Sinatra is regarded as the greatest champion in the history of fencing.",
+    "770. Neil Armstrong is regarded as the greatest champion in the history of cycling.",
+    "2525. Aristotle is regarded as the greatest champion in the history of polo.",
+    "784. Jane Austen supports River Plate.",
+    "3270. Jane Austen was awarded the Hugo Award.",
+    "1770. Frank Sinatra works for Montblanc.",
+    "1332. Napoleon Bonaparte is considered the finest player of the theremin in history."
+   ],
+   "own_answer": "Tina Turner",
+   "ms": 279.2
+  },
+  "fresh6_mh|92": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2786. Gustav Klimt writes a weekly column for China Daily.",
+    "1064. Brad Pitt writes a weekly column for Die Zeit.",
+    "3993. Brad Pitt works for Infosys.",
+    "1138. Christopher Nolan writes a weekly column for The Times.",
+    "4136. The home city of Gustav Klimt is Vancouver.",
+    "3893. Infosys is the main sponsor of Rangers FC.",
+    "474. The twin city of Vancouver is Bucharest.",
+    "4938. Brad Pitt works as a farmer.",
+    "1065. The national dish of Israel is couscous.",
+    "1063. The lead singer of Nirvana is Fyodor Dostoevsky."
+   ],
+   "own_answer": "China Daily",
+   "ms": 283.7
+  },
+  "fresh6_mh|93": {
+   "status": "ABSTAINED",
+   "memories": [
+    "743. The head coach of Arsenal is Enzo Ferrari.",
+    "2116. Trinity College Dublin gave an honorary doctorate to Neymar.",
+    "5147. The University of Copenhagen gave an honorary doctorate to David Beckham.",
+    "2054. Duke University gave an honorary doctorate to John Maynard Keynes.",
+    "1079. Uppsala University gave an honorary doctorate to Leonard Cohen.",
+    "5496. The owner of Arsenal is McDonald's.",
+    "2834. Enzo Ferrari holds an honorary doctorate from Brown University.",
+    "3158. Enzo Ferrari holds an honorary doctorate from King's College London.",
+    "162. Trinity College Dublin runs an exchange programme with the University of Vienna.",
+    "3517. Trinity College Dublin was established by Christopher Columbus."
+   ],
+   "own_answer": null,
+   "ms": 219.6
+  },
+  "fresh6_mh|94": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1231. Julia Child supports the Los Angeles Lakers.",
+    "5071. Edgar Allan Poe is married to Julia Child.",
+    "4148. Edgar Allan Poe supports Sevilla FC.",
+    "96. The home city of Edgar Allan Poe is Darwin.",
+    "5987. The favourite sport of Edgar Allan Poe is table tennis.",
+    "1645. The fiercest rival of Sevilla FC is Bayern Munich.",
+    "5151. Julia Child works for Mastercard.",
+    "1176. The city of Darwin belongs to the United States.",
+    "5478. Edgar Allan Poe was awarded the Ballon d'Or.",
+    "4304. Edgar Allan Poe holds an honorary doctorate from the London School of Economics."
+   ],
+   "own_answer": "Los Angeles Lakers",
+   "ms": 236.1
+  },
+  "fresh6_mh|95": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3869. The campus of the University of Delhi is in Naples.",
+    "3659. The twin city of Delhi is Naples.",
+    "360. The Right Livelihood Award is presented each year in Delhi.",
+    "1149. The twin city of Mexico City is Ulaanbaatar.",
+    "268. The twin city of Timbuktu is Adelaide.",
+    "744. Mexico City is a city in Tanzania.",
+    "652. The city of Timbuktu was founded by Julia Roberts.",
+    "5523. Philadelphia is twinned with Delhi.",
+    "2638. Toronto is twinned with Cape Town.",
+    "3660. J. K. Rowling was awarded the Abel Prize."
+   ],
+   "own_answer": "The campus of the University of Delhi",
+   "ms": 322.2
+  },
+  "fresh6_mh|96": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1897. The home city of Le Corbusier is Adelaide.",
+    "3991. The Kyoto Prize is presented each year in Paris.",
+    "4471. The Abel Prize is presented each year in Melbourne.",
+    "5081. The Turing Award is presented each year in Reykjavik.",
+    "356. The Lasker Award is presented each year in Kyiv.",
+    "5119. The signature dish of Adelaide is gazpacho.",
+    "1044. The city of Paris was founded by Pel\u00e9.",
+    "5506. The home ground of Paris Saint-Germain is in Brussels.",
+    "1251. Pel\u00e9 lives in Tehran.",
+    "4781. Le Corbusier is a citizen of Morocco."
+   ],
+   "own_answer": "Adelaide",
+   "ms": 149.3
+  },
+  "fresh6_mh|97": {
+   "status": "CONSISTENT",
+   "memories": [
+    "5007. The biggest competitor of Mitsubishi Motors is Canon.",
+    "5806. The owner of Real Madrid is Mitsubishi Motors.",
+    "1107. The head coach of Real Madrid is Albert Camus.",
+    "94. The biggest competitor of Panasonic is the Walt Disney Company.",
+    "1589. The biggest competitor of Sony is Red Bull.",
+    "2449. Albert Camus supports the Golden State Warriors.",
+    "637. Albert Camus was born in Dubai.",
+    "3643. Panasonic is the main sponsor of Juventus.",
+    "2048. The fiercest rival of Galatasaray is Real Madrid.",
+    "4811. The fiercest rival of Bayern Munich is Real Madrid."
+   ],
+   "own_answer": "Canon",
+   "ms": 252.6
+  },
+  "fresh6_mh|98": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1600. The busiest airline at the airport of Kathmandu is Thai Airways.",
+    "4602. The oldest university in Kathmandu is Princeton University.",
+    "3030. Georgia O'Keeffe is a graduate of Princeton University.",
+    "2870. The busiest airline at the airport of Mexico City is Turkish Airlines.",
+    "1010. The busiest airline at the airport of Quebec City is Cathay Pacific.",
+    "204. The busiest airline at the airport of Columbus is Scandinavian Airlines.",
+    "469. Mexico City is the largest city of Germany.",
+    "4753. The busiest airline at the airport of Cape Town is American Airlines.",
+    "4860. The busiest airline at the airport of Cusco is American Airlines.",
+    "2871. Ayrton Senna was born in Nashville."
+   ],
+   "own_answer": "Thai Airways",
+   "ms": 370.9
+  },
+  "fresh6_mh|99": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1382. The Victoria and Albert Museum is run by Arundhati Roy.",
+    "3014. The most visited museum in Bucharest is the Victoria and Albert Museum.",
+    "3009. The most visited museum in Bucharest is the National Gallery.",
+    "4224. The busiest airline at the airport of Bucharest is American Airlines.",
+    "620. The most visited museum in Bordeaux is the Tokyo National Museum.",
+    "4173. The main hub of American Airlines is in Chicago.",
+    "679. American Airlines is registered in Brazil.",
+    "726. The home ground of the Chicago Cubs is in Lisbon.",
+    "5836. The most visited museum in Budapest is the Louvre.",
+    "2341. The most visited museum in Zurich is the Reina Sof\u00eda Museum."
+   ],
+   "own_answer": "Arundhati Roy",
+   "ms": 233.6
+  },
+  "fresh6_mh|100": {
+   "status": "ABSTAINED",
+   "memories": [
+    "3462. Nirvana signed a recording contract with Nokia.",
+    "5988. The Who signed a recording contract with the Walt Disney Company.",
+    "3728. Nirvana signed a recording contract with Infosys.",
+    "1057. Kraftwerk signed a recording contract with Olympus.",
+    "329. The Rolling Stones signed a recording contract with Ericsson.",
+    "641. BTS signed a recording contract with Nintendo.",
+    "1084. Nokia is the main sponsor of the Dallas Cowboys.",
+    "1815. The biggest competitor of Nokia is H&M.",
+    "580. The music of The Who is classified as synth-pop.",
+    "1426. The lead singer of The Who is Jane Austen."
+   ],
+   "own_answer": null,
+   "ms": 240.5
+  },
+  "fresh6_mh|101": {
+   "status": "ABSTAINED",
+   "memories": [
+    "2943. The busiest airline at the airport of Tunis is KLM.",
+    "2870. The busiest airline at the airport of Mexico City is Turkish Airlines.",
+    "1378. The capital of Tunisia is Austin.",
+    "1010. The busiest airline at the airport of Quebec City is Cathay Pacific.",
+    "114. The busiest airline at the airport of Geneva is Egyptair.",
+    "597. The busiest airline at the airport of Johannesburg is Air Canada.",
+    "2337. KLM is the national airline of Kazakhstan.",
+    "1902. KLM is led by Virginia Woolf.",
+    "469. Mexico City is the largest city of Germany.",
+    "1149. The twin city of Mexico City is Ulaanbaatar."
+   ],
+   "own_answer": null,
+   "ms": 172.4
+  },
+  "fresh6_mh|102": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3692. The story of The Divine Comedy is set in Montevideo.",
+    "1673. The story of Psycho is set in Lima.",
+    "2674. The story of Life of Pi is set in Bucharest.",
+    "3466. The story of The Bell Jar is set in Las Vegas.",
+    "2585. The story of The Brothers Karamazov is set in Almaty.",
+    "1165. The city of Montevideo was founded by Claude Monet.",
+    "3131. Psycho had its premiere in Alexandria.",
+    "1256. Psycho is dedicated to Kurt Cobain.",
+    "3000. The mayor of Lima is Wolfgang Amadeus Mozart.",
+    "2412. The founder of Uber is Dante Alighieri."
+   ],
+   "own_answer": "Montevideo",
+   "ms": 150.7
+  },
+  "fresh6_mh|103": {
+   "status": "ABSTAINED",
+   "memories": [],
+   "own_answer": null,
+   "ms": 56.7
+  },
+  "fresh6_mh|104": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2532. The book Kazuo Ishiguro loves most is War and Peace.",
+    "5577. The city of Vancouver was founded by Kazuo Ishiguro.",
+    "1744. Southwest Airlines has its main hub in Vancouver.",
+    "124. The main hub of Singapore Airlines is in Antwerp.",
+    "4173. The main hub of American Airlines is in Chicago.",
+    "2484. Isaac Asimov's favourite book is The Kite Runner.",
+    "882. Singapore Airlines is the national airline of Portugal.",
+    "2395. American Airlines is the national airline of the Netherlands.",
+    "5223. Southwest Airlines is led by Frank Lloyd Wright.",
+    "4697. The city of Singapore was founded by Franz Kafka."
+   ],
+   "own_answer": "War and Peace",
+   "ms": 349.6
+  },
+  "fresh6_mh|105": {
+   "status": "ABSTAINED",
+   "memories": [],
+   "own_answer": null,
+   "ms": 57.4
+  },
+  "fresh6_mh|106": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4772. The most visited museum in Cape Town is the National Palace Museum.",
+    "937. Haaretz is published in Cape Town.",
+    "1919. The leading daily newspaper in Addis Ababa is Haaretz.",
+    "433. The twin city of Addis Ababa is Lima.",
+    "5769. The busiest airline at the airport of Addis Ababa is Air Canada.",
+    "2389. The most visited museum in Addis Ababa is the Metropolitan Museum of Art.",
+    "3000. The mayor of Lima is Wolfgang Amadeus Mozart.",
+    "2115. The home city of Italo Calvino is Havana.",
+    "4904. The most popular sports team in Addis Ababa is the Yomiuri Giants.",
+    "5032. The largest employer in Addis Ababa is Bayer."
+   ],
+   "own_answer": "National Palace Museum",
+   "ms": 300.7
+  },
+  "fresh6_mh|107": {
+   "status": "CONSISTENT",
+   "memories": [
+    "4858. Sushi is the signature dish of Lisbon.",
+    "133. Wiener schnitzel was made famous by C\u00e9line Dion.",
+    "1001. Lasagne is the favourite dish of Julius Caesar.",
+    "884. Michelangelo lives in Bangalore.",
+    "53. The favourite band of Michelangelo is The Doors.",
+    "2263. C\u00e9line Dion is a citizen of Hungary.",
+    "5476. C\u00e9line Dion was awarded the Pulitzer Prize.",
+    "5645. Bouillabaisse is the favourite dish of Martin Scorsese.",
+    "4859. The mother tongue of Nina Simone is Tamil.",
+    "4857. The mother tongue of Wolfgang Amadeus Mozart is Hebrew."
+   ],
+   "own_answer": "4858",
+   "ms": 132.9
+  },
+  "fresh6_mh|108": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5029. The head of state of Bangladesh is Gustav Klimt.",
+    "1501. Malala Yousafzai drives a car made by Gazprom.",
+    "1909. Jawaharlal Nehru drives a car made by Universal Music Group.",
+    "861. Orhan Pamuk drives a car made by AstraZeneca.",
+    "3992. Otto von Bismarck drives a car made by Baidu.",
+    "346. Zaha Hadid drives a car made by Siemens.",
+    "5218. Gustav Klimt works for McDonald's.",
+    "338. Gustav Klimt drives a car made by Philips.",
+    "4085. Malala Yousafzai lives in Chennai.",
+    "643. Malala Yousafzai is a frequent flyer with United Airlines."
+   ],
+   "own_answer": null,
+   "ms": 289.4
+  },
+  "fresh6_mh|109": {
+   "status": "CONSISTENT",
+   "memories": [
+    "2272. The mother tongue of Bj\u00f6rk is Arabic.",
+    "3525. Arabic is the official language of Turkey.",
+    "2744. The official language of Costa Rica is English.",
+    "2729. The official language of Brazil is Russian.",
+    "5582. The official language of Australia is Yoruba.",
+    "71. The flag carrier of Costa Rica is Japan Airlines.",
+    "4108. Forrest Gump was directed by Ed Sheeran.",
+    "3047. Hungarian is the official language of Georgia.",
+    "219. Qantas is registered in Madagascar.",
+    "217. Mahatma Gandhi is married to George Orwell."
+   ],
+   "own_answer": "The mother tongue",
+   "ms": 267.0
+  },
+  "fresh6_mh|110": {
+   "status": "ABSTAINED",
+   "memories": [],
+   "own_answer": null,
+   "ms": 60.5
+  },
+  "fresh6_mh|111": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3941. The favourite sport of Jacinda Ardern is badminton.",
+    "209. Jacinda Ardern lives in Los Angeles.",
+    "33. Jacinda Ardern is married to Srinivasa Ramanujan.",
+    "1376. Finding Nemo is the favourite film of Jacinda Ardern.",
+    "2988. The favourite band of Jacinda Ardern is Arctic Monkeys.",
+    "3876. The home ground of the Los Angeles Lakers is in Lyon.",
+    "1809. The owner of the Los Angeles Lakers is Costco.",
+    "126. The favourite band of Srinivasa Ramanujan is Green Day.",
+    "1821. Srinivasa Ramanujan holds an honorary doctorate from the University of Helsinki.",
+    "3809. Jacinda Ardern was awarded the Booker Prize."
+   ],
+   "own_answer": "badminton",
+   "ms": 138.9
+  },
+  "fresh6_mh|112": {
+   "status": "ABSTAINED",
+   "memories": [
+    "2224. The story of The Grapes of Wrath is set in Taipei.",
+    "5818. The Grapes of Wrath was first published by Tata Steel.",
+    "5436. The signature dish of Quebec City is pavlova.",
+    "549. The story of Macbeth is set in Santiago.",
+    "171. The story of Heart of Darkness is set in Salzburg.",
+    "607. The story of The Kite Runner is set in S\u00e3o Paulo.",
+    "1121. The city of Taipei was founded by Elon Musk.",
+    "3576. The busiest airline at the airport of Taipei is Kenya Airways.",
+    "2899. Tata Steel is headquartered in Cairo.",
+    "963. The biggest competitor of Tata Steel is Coca-Cola."
+   ],
+   "own_answer": null,
+   "ms": 265.3
+  },
+  "fresh6_mh|113": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1768. The fiercest rival of the Seattle Seahawks is the Montreal Canadiens.",
+    "150. The fiercest rival of the Montreal Canadiens is the All Blacks.",
+    "2318. The fiercest rival of Arsenal is the New England Patriots.",
+    "1385. The fiercest rival of Celtic is the Chicago Cubs.",
+    "2305. The fiercest rival of the Pittsburgh Steelers is Liverpool FC.",
+    "14. The head coach of the Montreal Canadiens is Yuri Gagarin.",
+    "2756. The home ground of the Montreal Canadiens is in Zurich.",
+    "482. The head coach of the All Blacks is Oprah Winfrey.",
+    "4507. The home ground of the All Blacks is in Ulaanbaatar.",
+    "5375. The fiercest rival of the Boston Celtics is the Hanshin Tigers."
+   ],
+   "own_answer": "Montreal Canadiens",
+   "ms": 146.2
+  },
+  "fresh6_mh|114": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1542. The largest employer in Amsterdam is Vodafone.",
+    "4345. The leading daily newspaper in Amsterdam is The Boston Globe.",
+    "494. The largest employer in New York City is Pfizer.",
+    "2507. The largest employer in Quebec City is Saudi Aramco.",
+    "4922. The largest employer in Mexico City is Toyota.",
+    "2281. The Boston Globe is published in Kyiv.",
+    "5030. New York City is twinned with Nairobi.",
+    "2012. The biggest competitor of Pfizer is Lego.",
+    "2898. The largest employer in Philadelphia is Airbus.",
+    "3690. The largest employer in Cape Town is Canon."
+   ],
+   "own_answer": "Vodafone",
+   "ms": 311.9
+  },
+  "fresh6_mh|115": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3104. The captain of Arsenal is Martina Navratilova.",
+    "4593. J. K. Rowling supports Arsenal.",
+    "5156. The captain of Chelsea FC is J. K. Rowling.",
+    "4455. J. K. Rowling works for Johnson & Johnson.",
+    "1320. The mentor of J. K. Rowling is Naomi Osaka.",
+    "558. The owner of Chelsea FC is LVMH.",
+    "3948. The home ground of Chelsea FC is in Dallas.",
+    "1838. The biggest competitor of Johnson & Johnson is BMW.",
+    "3660. J. K. Rowling was awarded the Abel Prize.",
+    "5702. J. K. Rowling works as a watchmaker."
+   ],
+   "own_answer": "Martina Navratilova",
+   "ms": 293.2
+  },
+  "fresh6_mh|116": {
+   "status": "CONSISTENT",
+   "memories": [
+    "1652. The mother tongue of Michael Jackson is Maori.",
+    "5083. The pioneer of heavy metal is Cate Blanchett.",
+    "5724. The genre known as heavy metal first emerged in Copenhagen.",
+    "2738. The mother tongue of Enrico Fermi is Amharic.",
+    "4605. The mother tongue of Kurt Cobain is Polish.",
+    "1792. Cate Blanchett speaks Sanskrit as a first language.",
+    "1364. Cate Blanchett was born in Timbuktu.",
+    "2839. The University of Copenhagen was established by Mo Farah.",
+    "5291. The chancellor of the University of Copenhagen is Aristotle.",
+    "2847. The mother tongue of Nikola Tesla is Icelandic."
+   ],
+   "own_answer": "Maori",
+   "ms": 139.0
+  },
+  "fresh6_mh|117": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3433. Colombo lies on the banks of the Seine.",
+    "997. The University of Chicago is located in Colombo.",
+    "4937. Lectures at the University of Chicago are given in Finnish.",
+    "726. The home ground of the Chicago Cubs is in Lisbon.",
+    "3295. The home city of Whitney Houston is Victoria.",
+    "2479. Finnish is the official language of Ecuador.",
+    "194. The city of Lisbon was founded by Indra Nooyi.",
+    "2215. The oldest university in Chicago is the University of Michigan.",
+    "3285. The campus of the University of Michigan is in Beijing.",
+    "998. The national sport of Panama is chess."
+   ],
+   "own_answer": "Seine",
+   "ms": 272.6
+  },
+  "fresh6_mh|118": {
+   "status": "ABSTAINED",
+   "memories": [
+    "5395. The Princess of Asturias Award was given to Mark Twain.",
+    "29. Sim\u00f3n Bol\u00edvar drives a car made by ExxonMobil.",
+    "1876. Marie Curie drives a car made by Nestl\u00e9.",
+    "1710. Ayrton Senna drives a car made by AstraZeneca.",
+    "520. Shakira was awarded the Princess of Asturias Award.",
+    "671. Golda Meir drives a car made by Mitsubishi Motors.",
+    "1573. Mark Twain is a supporter of Santos FC.",
+    "2709. Mark Twain was mentored by Enzo Ferrari.",
+    "4078. The mentor of Sim\u00f3n Bol\u00edvar is Ravi Shankar.",
+    "4821. Sim\u00f3n Bol\u00edvar's favourite book is To Kill a Mockingbird."
+   ],
+   "own_answer": null,
+   "ms": 255.9
+  },
+  "fresh6_mh|119": {
+   "status": "CONSISTENT",
+   "memories": [
+    "3734. Emily Dickinson is considered the finest player of the mandolin in history.",
+    "612. Akira Kurosawa is considered the finest player of the cello in history.",
+    "3527. Umberto Eco is considered the finest player of the mandolin in history.",
+    "1332. Napoleon Bonaparte is considered the finest player of the theremin in history.",
+    "3482. Tim Berners-Lee is considered the finest player of the bassoon in history.",
+    "1116. Umberto Eco is a supporter of Inter Milan.",
+    "2141. The favourite sport of Umberto Eco is rugby.",
+    "4890. Emily Dickinson is a supporter of the Yomiuri Giants.",
+    "1534. The favourite band of Akira Kurosawa is Maroon 5.",
+    "5874. Wayne Gretzky is considered the finest player of the ukulele in history."
+   ],
+   "own_answer": "Akira Kurosawa",
+   "ms": 149.8
+  }
+ }
+}

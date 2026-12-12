@@ -1,0 +1,683 @@
+# Relation wordings and entity names of fresh set 6 (eval/data/fresh/memoryagentbench/generate6.py), development
+# data since 12 Dec 2026. T type noun | E type names | @ id subject-type object-type | N noun phrase | Q question
+
+T person person
+E person Albert Einstein; Marie Curie; Isaac Newton; Charles Darwin; Nikola Tesla; Galileo Galilei; Stephen Hawking; Ada Lovelace; Alan Turing; Niels Bohr; Richard Feynman; Rosalind Franklin; Louis Pasteur; Carl Sagan; Jane Goodall; Max Planck; Gregor Mendel; Dmitri Mendeleev; Johannes Kepler; Michael Faraday; Srinivasa Ramanujan; Emmy Noether; Enrico Fermi; Werner Heisenberg; Erwin Schrödinger; Thomas Edison; Alexander Fleming; Tim Berners-Lee; Grace Hopper; Katherine Johnson; Linus Pauling; Rachel Carson; Edwin Hubble; Leonhard Euler; Carl Friedrich Gauss; Blaise Pascal; Sigmund Freud; Carl Jung; Noam Chomsky; William Shakespeare; Jane Austen; Charles Dickens; Leo Tolstoy; Fyodor Dostoevsky; Mark Twain; Virginia Woolf; Ernest Hemingway; Gabriel García Márquez; Haruki Murakami; Toni Morrison; George Orwell; Franz Kafka; James Joyce; Agatha Christie; J. K. Rowling; Stephen King; Chinua Achebe; Rabindranath Tagore; Pablo Neruda; Emily Dickinson; Oscar Wilde; Victor Hugo; Jorge Luis Borges; Margaret Atwood; Salman Rushdie; Maya Angelou; Dante Alighieri; Miguel de Cervantes; Johann Wolfgang von Goethe; Arundhati Roy; Kazuo Ishiguro; Umberto Eco; Italo Calvino; Sylvia Plath; J. R. R. Tolkien; Isaac Asimov; Ursula K. Le Guin; Albert Camus; Simone de Beauvoir; Orhan Pamuk; Naguib Mahfouz; Wole Soyinka; Isabel Allende; Milan Kundera; Herman Melville; Edgar Allan Poe; Mary Shelley; Charlotte Brontë; Anton Chekhov; Alexander Pushkin; Wolfgang Amadeus Mozart; Ludwig van Beethoven; Johann Sebastian Bach; Frédéric Chopin; Pyotr Tchaikovsky; Elvis Presley; Bob Dylan; David Bowie; Freddie Mercury; Michael Jackson; Madonna; Beyoncé; Taylor Swift; Adele; Bob Marley; Aretha Franklin; Louis Armstrong; Miles Davis; John Lennon; Paul McCartney; Whitney Houston; Jimi Hendrix; Ella Fitzgerald; Leonard Cohen; Shakira; Rihanna; Ed Sheeran; Lady Gaga; Bruce Springsteen; Stevie Wonder; Nina Simone; Johnny Cash; Dolly Parton; Luciano Pavarotti; Maria Callas; Ravi Shankar; A. R. Rahman; Yo-Yo Ma; Billie Eilish; Kendrick Lamar; Elton John; Mick Jagger; Kurt Cobain; Céline Dion; Frank Sinatra; Tina Turner; Björk; Leonardo da Vinci; Michelangelo; Pablo Picasso; Vincent van Gogh; Claude Monet; Frida Kahlo; Salvador Dalí; Rembrandt; Andy Warhol; Georgia O'Keeffe; Henri Matisse; Gustav Klimt; Johannes Vermeer; Edvard Munch; Diego Rivera; Jackson Pollock; Banksy; Auguste Rodin; Frank Lloyd Wright; Zaha Hadid; Antoni Gaudí; Le Corbusier; Coco Chanel; Paul Cézanne; Katsushika Hokusai; Alfred Hitchcock; Steven Spielberg; Martin Scorsese; Akira Kurosawa; Stanley Kubrick; Quentin Tarantino; Christopher Nolan; Greta Gerwig; Hayao Miyazaki; Charlie Chaplin; Meryl Streep; Marilyn Monroe; Audrey Hepburn; Tom Hanks; Leonardo DiCaprio; Denzel Washington; Cate Blanchett; Robert De Niro; Al Pacino; Morgan Freeman; Shah Rukh Khan; Jackie Chan; Bruce Lee; Penélope Cruz; Sophia Loren; Ingmar Bergman; Federico Fellini; Satyajit Ray; Bong Joon-ho; Pedro Almodóvar; Orson Welles; Francis Ford Coppola; Sofia Coppola; Wes Anderson; Keanu Reeves; Scarlett Johansson; Natalie Portman; Viola Davis; Anthony Hopkins; Judi Dench; Paris Hilton; Sydney Pollack; Orlando Bloom; Emma Watson; Kate Winslet; Brad Pitt; Angelina Jolie; Julia Roberts; Will Smith; Tom Cruise; Nicole Kidman; Hugh Jackman; Lionel Messi; Cristiano Ronaldo; Pelé; Diego Maradona; Serena Williams; Roger Federer; Rafael Nadal; Novak Djokovic; Usain Bolt; Michael Jordan; LeBron James; Muhammad Ali; Michael Phelps; Simone Biles; Tiger Woods; Sachin Tendulkar; Virat Kohli; Lewis Hamilton; Michael Schumacher; Ayrton Senna; Naomi Osaka; Megan Rapinoe; Zinedine Zidane; David Beckham; Kobe Bryant; Tom Brady; Babe Ruth; Jesse Owens; Nadia Comăneci; Martina Navratilova; Billie Jean King; Magnus Carlsen; Garry Kasparov; Eliud Kipchoge; Mo Farah; Kylian Mbappé; Neymar; Wayne Gretzky; Shaquille O'Neal; Venus Williams; Steffi Graf; Max Verstappen; Jonah Lomu; Don Bradman; Yuna Kim; Nelson Mandela; Mahatma Gandhi; Abraham Lincoln; George Washington; Winston Churchill; Queen Victoria; Napoleon Bonaparte; Julius Caesar; Cleopatra; Alexander the Great; Genghis Khan; Martin Luther King Jr; Barack Obama; Angela Merkel; Margaret Thatcher; Indira Gandhi; Jawaharlal Nehru; Franklin D. Roosevelt; John F. Kennedy; Simón Bolívar; Che Guevara; Joan of Arc; Catherine the Great; Elizabeth I; Mustafa Kemal Atatürk; Kofi Annan; Desmond Tutu; Malala Yousafzai; Mother Teresa; Christopher Columbus; Marco Polo; Ferdinand Magellan; Neil Armstrong; Yuri Gagarin; Amelia Earhart; Florence Nightingale; Confucius; Socrates; Plato; Aristotle; Immanuel Kant; Friedrich Nietzsche; Karl Marx; Adam Smith; John Maynard Keynes; Thomas Jefferson; Benjamin Franklin; Theodore Roosevelt; Charles de Gaulle; Otto von Bismarck; Peter the Great; Suleiman the Magnificent; Ashoka; Akbar; Sun Yat-sen; Lee Kuan Yew; Jacinda Ardern; Ellen Johnson Sirleaf; Golda Meir; Eva Perón; Fidel Castro; Harriet Tubman; Rosa Parks; Frederick Douglass; Helen Keller; Anne Frank; Edmund Hillary; Tenzing Norgay; Roald Amundsen; Ernest Shackleton; Jacques Cousteau; David Attenborough; Steve Jobs; Bill Gates; Elon Musk; Jeff Bezos; Warren Buffett; Oprah Winfrey; Henry Ford; Walt Disney; Mark Zuckerberg; Jack Ma; Richard Branson; Ratan Tata; Indra Nooyi; Larry Page; Sergey Brin; Satya Nadella; Tim Cook; Sheryl Sandberg; Akio Morita; Enzo Ferrari; Estée Lauder; Howard Schultz; Phil Knight; Ingvar Kamprad; Andrew Carnegie; John D. Rockefeller; Soichiro Honda; Gordon Ramsay; Julia Child; Anthony Bourdain; Jamie Oliver
+T city city
+E city Paris; London; Tokyo; New York City; Berlin; Rome; Madrid; Moscow; Beijing; Shanghai; Mumbai; Delhi; Cairo; Istanbul; Sydney; Melbourne; Toronto; Vancouver; Los Angeles; Chicago; Houston; San Francisco; Boston; Seattle; Miami; Philadelphia; Mexico City; Buenos Aires; São Paulo; Rio de Janeiro; Lima; Bogotá; Santiago; Havana; Lagos; Nairobi; Johannesburg; Cape Town; Casablanca; Addis Ababa; Accra; Dakar; Dubai; Riyadh; Tehran; Baghdad; Jerusalem; Karachi; Lahore; Dhaka; Kolkata; Bangalore; Chennai; Bangkok; Singapore; Kuala Lumpur; Jakarta; Manila; Hanoi; Seoul; Osaka; Kyoto; Hong Kong; Taipei; Amsterdam; Brussels; Vienna; Zurich; Geneva; Prague; Budapest; Warsaw; Stockholm; Oslo; Copenhagen; Helsinki; Dublin; Edinburgh; Lisbon; Barcelona; Milan; Venice; Florence; Naples; Athens; Munich; Hamburg; Frankfurt; Saint Petersburg; Kyiv; Bucharest; Belgrade; Reykjavik; Montreal; Auckland; Wellington; Perth; Adelaide; Darwin; Victoria; Alexandria; Marrakesh; Tunis; Kathmandu; Colombo; Tashkent; Almaty; Ulaanbaatar; Honolulu; New Orleans; Detroit; Atlanta; Denver; Dallas; Austin; Orlando; Jackson; Columbus; Las Vegas; Nashville; Memphis; Oxford; Cambridge; Manchester; Liverpool; Glasgow; Lyon; Marseille; Bordeaux; Seville; Valencia; Porto; Turin; Kraków; Salzburg; Bruges; Antwerp; Rotterdam; Cologne; Dresden; Quebec City; Cusco; Cartagena; Montevideo; Samarkand; Timbuktu
+T country country
+E country France; Germany; Italy; Spain; Portugal; the United Kingdom; Ireland; the Netherlands; Belgium; Switzerland; Austria; Sweden; Norway; Denmark; Finland; Iceland; Poland; the Czech Republic; Hungary; Greece; Turkey; Russia; Ukraine; Romania; Egypt; Morocco; Nigeria; Kenya; Ethiopia; Ghana; Senegal; South Africa; Tanzania; Chad; Algeria; Saudi Arabia; Iran; Iraq; Israel; Jordan; the United Arab Emirates; India; Pakistan; Bangladesh; Sri Lanka; Nepal; China; Japan; South Korea; Mongolia; Thailand; Vietnam; Malaysia; Indonesia; the Philippines; Australia; New Zealand; Canada; the United States; Mexico; Cuba; Jamaica; Colombia; Venezuela; Peru; Brazil; Argentina; Chile; Uruguay; Bolivia; Ecuador; Georgia; Kazakhstan; Uzbekistan; Qatar; Lebanon; Tunisia; Croatia; Serbia; Bulgaria; Estonia; Luxembourg; Fiji; Madagascar; Costa Rica; Panama
+T company company
+E company Apple; Microsoft; Google; Amazon; Meta; Tesla; IBM; Intel; Nvidia; Samsung; Sony; Toyota; Honda; Nissan; Volkswagen; BMW; Mercedes-Benz; Ford; General Motors; General Electric; General Dynamics; General Mills; Ferrari; Volvo; Hyundai; Tata Motors; Tata Steel; Mitsubishi Motors; Mitsubishi Electric; Siemens; Bosch; Philips; Nokia; Ericsson; Huawei; Alibaba; Tencent; Xiaomi; Lenovo; Panasonic; Canon; Nikon; Nintendo; Netflix; Spotify; Airbnb; Uber; Oracle; Adobe; Cisco; Dell; Coca-Cola; PepsiCo; Nestlé; Unilever; Procter & Gamble; McDonald's; Starbucks; Nike; Adidas; Puma; IKEA; Zara; H&M; LVMH; Gucci; Chanel; Rolex; Lego; Walmart; Costco; Boeing; Airbus; Rolls-Royce; Shell; ExxonMobil; Chevron; Saudi Aramco; Gazprom; Pfizer; Novartis; Roche; Bayer; Johnson & Johnson; AstraZeneca; Goldman Sachs; JPMorgan Chase; HSBC; Barclays; Deutsche Bank; Visa; Mastercard; American Express; the Walt Disney Company; Warner Music Group; Universal Pictures; Paramount Pictures; Columbia Pictures; Pixar; Studio Ghibli; Penguin Books; HarperCollins; Macmillan Publishers; Oxford University Press; Random House; Sony Music; Universal Music Group; Michelin; Heineken; Danone; L'Oréal; Infosys; Reliance Industries; Baidu; SoftBank; Olympus; Montblanc; Red Bull; FedEx; DHL; Maersk; Vodafone
+T university university
+E university Harvard University; Stanford University; the Massachusetts Institute of Technology; Yale University; Princeton University; Columbia University; the University of Chicago; the University of Oxford; the University of Cambridge; Imperial College London; the University of Edinburgh; Sorbonne University; Heidelberg University; the Humboldt University of Berlin; ETH Zurich; the University of Bologna; the University of Salamanca; the University of Tokyo; Kyoto University; Peking University; Tsinghua University; Seoul National University; the National University of Singapore; the University of Delhi; Jawaharlal Nehru University; the University of Cape Town; Cairo University; the University of Nairobi; the University of São Paulo; the University of Buenos Aires; McGill University; the University of Toronto; the University of Melbourne; the University of Sydney; the Australian National University; the University of Auckland; Moscow State University; Charles University; Jagiellonian University; Uppsala University; the University of Copenhagen; the University of Helsinki; Trinity College Dublin; Leiden University; KU Leuven; the University of Vienna; Cornell University; Duke University; Johns Hopkins University; the University of Michigan; the University of California, Berkeley; Carnegie Mellon University; Brown University; Georgetown University; the London School of Economics; King's College London; the University of Texas at Austin; Rockefeller University; the Hebrew University of Jerusalem; Tel Aviv University
+T book book
+E book Pride and Prejudice; War and Peace; Crime and Punishment; Moby-Dick; Ulysses; Don Quixote; One Hundred Years of Solitude; The Great Gatsby; To Kill a Mockingbird; Nineteen Eighty-Four; Brave New World; The Catcher in the Rye; Anna Karenina; Madame Bovary; Les Misérables; Jane Eyre; Wuthering Heights; Great Expectations; Frankenstein; Dracula; The Odyssey; The Divine Comedy; Hamlet; Macbeth; The Hobbit; The Lord of the Rings; Dune; The Godfather; Jaws; Solaris; The Shining; Jurassic Park; Psycho; Fight Club; Doctor Zhivago; Gone with the Wind; Lolita; Beloved; Things Fall Apart; Midnight's Children; The Name of the Rose; The Trial; The Metamorphosis; The Stranger; The Little Prince; Alice's Adventures in Wonderland; The Old Man and the Sea; Catch-22; Slaughterhouse-Five; The Handmaid's Tale; Norwegian Wood; The Kite Runner; Life of Pi; The Alchemist; Siddhartha; The Master and Margarita; Invisible Man; On the Road; Heart of Darkness; A Tale of Two Cities; Robinson Crusoe; Gulliver's Travels; Treasure Island; The Picture of Dorian Gray; Mrs Dalloway; The Sun Also Rises; East of Eden; The Grapes of Wrath; Fahrenheit 451; Foundation; Neuromancer; The Remains of the Day; Never Let Me Go; The God of Small Things; Love in the Time of Cholera; The Brothers Karamazov; Middlemarch; Rebecca; The Bell Jar; Oliver Twist
+T film film
+E film Citizen Kane; Casablanca; Vertigo; Psycho; The Godfather; Jaws; Star Wars; Blade Runner; Alien; The Matrix; Inception; Interstellar; Pulp Fiction; Goodfellas; Taxi Driver; Schindler's List; Forrest Gump; Titanic; Avatar; Gladiator; The Dark Knight; Fight Club; The Shining; Jurassic Park; Dune; Solaris; Doctor Zhivago; Gone with the Wind; Lawrence of Arabia; Seven Samurai; Rashomon; Spirited Away; Parasite; Amélie; Cinema Paradiso; La Dolce Vita; Bicycle Thieves; The Seventh Seal; Metropolis; Chicago; The Sound of Music; Singin' in the Rain; Some Like It Hot; Roman Holiday; Breakfast at Tiffany's; The Wizard of Oz; Toy Story; Finding Nemo; The Lion King; Frozen; Back to the Future; Raiders of the Lost Ark; The Silence of the Lambs; The Shawshank Redemption; The Green Mile; Braveheart; Apocalypse Now; Full Metal Jacket; A Clockwork Orange; 2001: A Space Odyssey; The Big Lebowski; Fargo; No Country for Old Men; There Will Be Blood; La La Land; Whiplash; Mad Max: Fury Road; Black Panther; Oppenheimer; Barbie; Slumdog Millionaire; Lagaan; Crouching Tiger, Hidden Dragon; Oldboy; City of God; Pan's Labyrinth; The Lives of Others; Life Is Beautiful; Rocky; Top Gun; Die Hard; The Terminator; Ghostbusters; Home Alone; Notting Hill; The Truman Show
+T team team
+E team Real Madrid; FC Barcelona; Manchester United; Manchester City; Liverpool FC; Arsenal; Chelsea FC; Tottenham Hotspur; Bayern Munich; Borussia Dortmund; Juventus; AC Milan; Inter Milan; Paris Saint-Germain; Ajax; Benfica; FC Porto; Celtic; Rangers FC; Boca Juniors; River Plate; Flamengo; Santos FC; Corinthians; Galatasaray; Al Ahly; Kaizer Chiefs; the New York Yankees; the Boston Red Sox; the Los Angeles Dodgers; the Chicago Cubs; the Los Angeles Lakers; the Boston Celtics; the Chicago Bulls; the Golden State Warriors; the Miami Heat; the Dallas Cowboys; the New England Patriots; the Green Bay Packers; the Toronto Maple Leafs; the Montreal Canadiens; the Mumbai Indians; the Chennai Super Kings; the Kolkata Knight Riders; the All Blacks; the Springboks; the Yomiuri Giants; the Hanshin Tigers; the Toronto Raptors; the San Antonio Spurs; the Pittsburgh Steelers; the Seattle Seahawks; Atlético Madrid; Sevilla FC; AS Roma; Napoli; Olympique de Marseille; Sporting CP; Club América; Shakhtar Donetsk
+T band band
+E band The Beatles; The Rolling Stones; Led Zeppelin; Pink Floyd; Queen; The Who; Nirvana; Radiohead; U2; Coldplay; ABBA; AC/DC; Metallica; Guns N' Roses; The Doors; Fleetwood Mac; The Beach Boys; the Eagles; Genesis; Oasis; Blur; Pearl Jam; the Red Hot Chili Peppers; Daft Punk; Kraftwerk; BTS; Blackpink; Arctic Monkeys; The Cure; The Clash; the Sex Pistols; Black Sabbath; Deep Purple; Iron Maiden; Rammstein; Linkin Park; Green Day; the Foo Fighters; The Velvet Underground; Talking Heads; The Police; Dire Straits; the Bee Gees; the Spice Girls; Depeche Mode; Joy Division; The Smiths; Tame Impala; Maroon 5; the Buena Vista Social Club
+T museum museum
+E museum the Louvre; the British Museum; the Prado Museum; the Uffizi Gallery; the Rijksmuseum; the Hermitage Museum; the Metropolitan Museum of Art; the Museum of Modern Art; the Tate Modern; the National Gallery; the Musée d'Orsay; the Guggenheim Museum; the Smithsonian Institution; the Van Gogh Museum; the Acropolis Museum; the Egyptian Museum; the Pergamon Museum; the Tokyo National Museum; the National Palace Museum; the Art Institute of Chicago; the Getty Center; the Victoria and Albert Museum; the Reina Sofía Museum; the Centre Pompidou; the Rodin Museum; the Picasso Museum; the Munch Museum; the Kunsthistorisches Museum; the Belvedere Palace; the National Museum of Anthropology; the Natural History Museum; the Frida Kahlo Museum; the Dalí Theatre-Museum
+T painting painting
+E painting the Mona Lisa; The Starry Night; The Last Supper; Guernica; The Scream; Girl with a Pearl Earring; The Night Watch; The Birth of Venus; The Persistence of Memory; Las Meninas; The Kiss; American Gothic; Water Lilies; The Garden of Earthly Delights; The Great Wave off Kanagawa; Liberty Leading the People; The Creation of Adam; Sunflowers; Café Terrace at Night; The Son of Man; Nighthawks; Whistler's Mother; A Sunday Afternoon on the Island of La Grande Jatte; Impression, Sunrise; The Arnolfini Portrait; The School of Athens; Les Demoiselles d'Avignon; The Raft of the Medusa; The Hay Wain; Olympia; Luncheon of the Boating Party; The Two Fridas; Campbell's Soup Cans; The Third of May 1808; Wanderer above the Sea of Fog; The Sleeping Gypsy; The Milkmaid; Bal du moulin de la Galette; Primavera; The Ambassadors
+T sport sport
+E sport football; cricket; tennis; basketball; baseball; rugby; golf; ice hockey; field hockey; volleyball; table tennis; badminton; boxing; judo; karate; fencing; archery; swimming; rowing; cycling; chess; polo; water polo; handball; squash; curling; surfing; snooker; sumo; wrestling; lacrosse; skiing; sailing; darts; kabaddi; taekwondo
+T language language
+E language English; French; Spanish; German; Italian; Portuguese; Russian; Mandarin; Cantonese; Japanese; Korean; Arabic; Hindi; Bengali; Urdu; Tamil; Turkish; Persian; Hebrew; Greek; Latin; Dutch; Swedish; Polish; Swahili; Zulu; Yoruba; Amharic; Thai; Vietnamese; Malay; Tagalog; Hungarian; Finnish; Icelandic; Welsh; Basque; Quechua; Maori; Sanskrit
+T airline airline
+E airline Lufthansa; Air France; British Airways; KLM; Emirates; Qatar Airways; Singapore Airlines; Cathay Pacific; Qantas; Air India; Japan Airlines; All Nippon Airways; Korean Air; Turkish Airlines; Ethiopian Airlines; Delta Air Lines; United Airlines; American Airlines; Air Canada; Aeroméxico; LATAM Airlines; Iberia; Alitalia; Aeroflot; Ryanair; Southwest Airlines; Air New Zealand; Finnair; Swiss International Air Lines; Thai Airways; Egyptair; Kenya Airways; South African Airways; Icelandair; Etihad Airways; Virgin Atlantic; Scandinavian Airlines
+T newspaper newspaper
+E newspaper The New York Times; The Washington Post; The Guardian; The Times; The Daily Telegraph; the Financial Times; The Wall Street Journal; Le Monde; Le Figaro; El País; La Repubblica; Corriere della Sera; Der Spiegel; Die Zeit; Frankfurter Allgemeine Zeitung; The Hindu; The Times of India; the Asahi Shimbun; the Yomiuri Shimbun; China Daily; The Sydney Morning Herald; The Globe and Mail; the Los Angeles Times; the Chicago Tribune; The Boston Globe; The Economist; the South China Morning Post; Al-Ahram; Haaretz; Clarín; The Irish Times; The Straits Times; the Toronto Star
+T mountain mountain
+E mountain Mount Everest; K2; Kangchenjunga; Mont Blanc; the Matterhorn; Mount Kilimanjaro; Mount Fuji; Denali; Aconcagua; Mount Elbrus; Mount Olympus; Mount Etna; Mount Vesuvius; Table Mountain; Mount Kenya; Mount Rainier; Mount Whitney; the Eiger; Ben Nevis; Mount Kosciuszko; Mount Cook; Annapurna; Nanga Parbat; Mount Ararat; Mount Sinai; Popocatépetl; Chimborazo; Mount Logan
+T river river
+E river the Nile; the Amazon; the Danube; the Rhine; the Seine; the Thames; the Volga; the Ganges; the Indus; the Yangtze; the Yellow River; the Mekong; the Mississippi; the Missouri; the Colorado River; the Rio Grande; the Congo; the Niger; the Zambezi; the Euphrates; the Tigris; the Jordan River; the Tagus; the Ebro; the Loire; the Elbe; the Vistula; the Dnieper; the Murray River; the Saint Lawrence River; the Orinoco; the Brahmaputra; the Tiber
+T dish dish
+E dish paella; sushi; ramen; pad thai; pho; goulash; moussaka; risotto; lasagne; ratatouille; coq au vin; fish and chips; haggis; borscht; pierogi; wiener schnitzel; fondue; tagine; couscous; jollof rice; injera; falafel; hummus; shawarma; biryani; butter chicken; masala dosa; kimchi; bibimbap; Peking duck; dim sum; nasi goreng; laksa; ceviche; feijoada; poutine; mole poblano; gumbo; clam chowder; bouillabaisse; tiramisu; pavlova; baklava; gazpacho; carbonara
+T award award
+E award the Nobel Prize in Physics; the Nobel Prize in Literature; the Nobel Peace Prize; the Nobel Prize in Chemistry; the Booker Prize; the Pulitzer Prize; the Fields Medal; the Turing Award; the Abel Prize; the Palme d'Or; the Golden Lion; the Golden Bear; the Ballon d'Or; the Pritzker Prize; the Templeton Prize; the Wolf Prize; the Prix Goncourt; the Cervantes Prize; the Kyoto Prize; the Lasker Award; the Presidential Medal of Freedom; the Order of Merit; the Legion of Honour; the Princess of Asturias Award; the Right Livelihood Award; the Sakharov Prize; the Hugo Award; the Nebula Award
+T occupation occupation
+E occupation a physicist; an architect; a surgeon; a journalist; a carpenter; a pilot; a chef; a lawyer; a teacher; a farmer; a sculptor; a translator; a diplomat; a banker; an engineer; a librarian; a pharmacist; a photographer; a novelist; a violin maker; a beekeeper; a cartographer; a goldsmith; a firefighter; a midwife; a veterinarian; a watchmaker; an astronomer; an economist; a blacksmith; a tailor; a florist; a geologist; an accountant; a locksmith; a shepherd; a lighthouse keeper; a sommelier; a glassblower; a botanist
+T instrument instrument
+E instrument the piano; the violin; the cello; the flute; the trumpet; the saxophone; the clarinet; the oboe; the harp; the guitar; the banjo; the mandolin; the sitar; the tabla; the accordion; the harmonica; the trombone; the tuba; the ukulele; the xylophone; the bassoon; the double bass; the viola; the lute; the harpsichord; the didgeridoo; the koto; the erhu; the oud; the theremin; the French horn
+T currency currency
+E currency the yen; the euro; the pound sterling; the US dollar; the rupee; the peso; the rand; the yuan; the ruble; the dinar; the dirham; the shilling; the franc; the krona; the krone; the zloty; the forint; the baht; the ringgit; the rupiah; the shekel; the naira; the cedi; the birr; the riyal; the koruna
+T genre genre
+E genre jazz; blues; reggae; flamenco; techno; bossa nova; punk rock; hip hop; heavy metal; country music; bluegrass; K-pop; disco; funk; gospel; ska; tango; samba; fado; grunge; synth-pop; trip hop; Afrobeat; salsa; house music; folk rock; psychedelic rock
+T continent continent
+E continent Europe; Asia; Africa; North America; South America; Oceania; Antarctica
+
+@ p_born person city
+Q where was {s} born?
+Q in which city was {s} born?
+Q which city is the birthplace of {s}?
+Q what is {s}'s city of birth?
+N the city where {s} was born
+N the birthplace of {s}
+N {s}'s birthplace
+@ p_lives person city
+Q what is the home city of {s}?
+Q where does {s} live?
+Q in which city does {s} live?
+Q which city does {s} call home?
+N the city where {s} lives
+N the home city of {s}
+@ p_citizen person country
+Q what is the country of citizenship of {s}?
+N the country of citizenship of {s}
+Q which country is {s} a citizen of?
+Q of which country is {s} a citizen?
+Q what country's citizenship does {s} hold?
+N the country of which {s} is a citizen
+N the country whose citizenship {s} holds
+@ p_studied person university
+Q what is the alma mater of {s}?
+N the alma mater of {s}
+Q where did {s} study?
+Q which university did {s} graduate from?
+Q at which university did {s} study?
+N the university where {s} studied
+N the university {s} graduated from
+@ p_employer person company
+Q which company does {s} work for?
+Q what company employs {s}?
+Q who is {s}'s employer?
+N the company {s} works for
+N the employer of {s}
+N the company that employs {s}
+@ p_spouse person person
+Q who is {s} married to?
+Q who is the spouse of {s}?
+Q who is {s}'s spouse?
+N the spouse of {s}
+N the person {s} is married to
+N {s}'s spouse
+@ p_mentor person person
+Q who is the mentor of {s}?
+Q who mentored {s}?
+Q who is {s}'s mentor?
+N the mentor of {s}
+N the person who mentored {s}
+N {s}'s mentor
+@ p_sport person sport
+Q what is the favourite sport of {s}?
+Q which sport does {s} like best?
+Q what is {s}'s favourite sport?
+N the favourite sport of {s}
+N the sport {s} likes best
+N {s}'s favourite sport
+@ p_instrument person instrument
+Q which instrument is played by {s}?
+Q which instrument does {s} play?
+Q what musical instrument does {s} play?
+N the instrument {s} plays
+N the instrument played by {s}
+@ p_language person language
+Q what is the mother tongue of {s}?
+Q what is the first language of {s}?
+Q which language does {s} speak natively?
+Q what is {s}'s native language?
+N the mother tongue of {s}
+N the first language of {s}
+N the language {s} speaks natively
+@ p_occupation person occupation
+Q what does {s} do for a living?
+Q what is the occupation of {s}?
+Q what is {s}'s job?
+@ p_award person award
+Q which award did {s} receive?
+Q what prize was {s} awarded?
+Q which prize was given to {s}?
+N the award {s} received
+N the prize given to {s}
+N the prize awarded to {s}
+@ p_team person team
+Q which team has the support of {s}?
+Q which team does {s} support?
+Q what sports team is {s} a supporter of?
+Q which team is {s} a fan of?
+N the team {s} supports
+N the team supported by {s}
+@ p_book person book
+Q what is the favourite book of {s}?
+Q which book does {s} love most?
+Q what is {s}'s favourite book?
+N the favourite book of {s}
+N the book {s} loves most
+N {s}'s favourite book
+@ p_film person film
+Q what is the favourite film of {s}?
+Q which film does {s} like best?
+Q what is {s}'s favourite film?
+N the favourite film of {s}
+N the film {s} likes best
+@ p_dish person dish
+Q what is the favourite dish of {s}?
+Q which dish does {s} like to eat above all else?
+Q what is {s}'s favourite dish?
+N the favourite dish of {s}
+N {s}'s favourite dish
+@ p_car person company
+Q which company made the car driven by {s}?
+N the company that made the car driven by {s}
+Q which company made the car {s} drives?
+Q who makes the car that {s} drives?
+Q what make of car does {s} drive?
+N the company that made the car {s} drives
+N the maker of the car {s} drives
+@ p_honorary person university
+Q which university gave an honorary doctorate to {s}?
+N the university that gave an honorary doctorate to {s}
+Q which university gave {s} an honorary doctorate?
+Q from which university does {s} hold an honorary doctorate?
+N the university that gave {s} an honorary doctorate
+N the university from which {s} holds an honorary doctorate
+@ p_column person newspaper
+Q which newspaper carries the weekly column of {s}?
+Q which newspaper does {s} write a column for?
+Q for which newspaper does {s} write a weekly column?
+Q what newspaper carries {s}'s weekly column?
+N the newspaper {s} writes a column for
+N the newspaper that carries the weekly column of {s}
+@ p_airline person airline
+Q which airline is the one most often flown by {s}?
+N the airline most often flown by {s}
+Q which airline does {s} fly with most often?
+Q with which airline is {s} a frequent flyer?
+Q what is {s}'s usual airline?
+N the airline {s} flies with most often
+N the airline with which {s} is a frequent flyer
+@ p_band person band
+Q what is the favourite band of {s}?
+Q which band does {s} like most?
+Q what is {s}'s favourite band?
+N the favourite band of {s}
+N the band {s} likes most
+@ p_painting person painting
+Q which painting does {s} admire most?
+Q what painting is most admired by {s}?
+N the painting {s} admires most
+N the painting most admired by {s}
+@ c_country city country
+Q which country contains {s}?
+N the country that contains {s}
+Q in which country is {s} located?
+Q what country does {s} belong to?
+N the country where {s} is located
+N the country that {s} belongs to
+@ c_mayor city person
+Q who is the mayor of {s}?
+Q who serves as mayor of {s}?
+Q who is {s}'s mayor?
+N the mayor of {s}
+N the person who serves as mayor of {s}
+@ c_twin city city
+Q which city is {s} twinned with?
+Q what is the twin city of {s}?
+Q what is {s}'s twin city?
+N the twin city of {s}
+N the city that {s} is twinned with
+@ c_river city river
+N the river that flows past {s}
+Q which river does {s} lie on?
+Q on the banks of which river does {s} lie?
+Q what river flows past {s}?
+N the river {s} lies on
+N the river on whose banks {s} lies
+@ c_employer city company
+Q which company is the largest employer in {s}?
+Q what is the largest employer in {s}?
+Q who employs the most people in {s}?
+N the largest employer in {s}
+N the company that is the largest employer in {s}
+@ c_uni city university
+Q what is the oldest university in {s}?
+Q which university is the oldest in {s}?
+N the oldest university in {s}
+@ c_team city team
+Q what is the most popular sports team in {s}?
+Q which team is the most popular in {s}?
+N the most popular sports team in {s}
+N the team that is most popular in {s}
+@ c_museum city museum
+Q what is the most visited museum in {s}?
+Q which museum gets the most visitors in {s}?
+N the most visited museum in {s}
+N the museum that gets the most visitors in {s}
+@ c_founder city person
+Q who founded {s}?
+Q who was the founder of {s}?
+Q by whom was {s} founded?
+N the founder of {s}
+N the person who founded {s}
+@ c_paper city newspaper
+Q what is the leading daily newspaper in {s}?
+Q which newspaper is the leading daily in {s}?
+N the leading daily newspaper in {s}
+@ c_dish city dish
+Q what is the signature dish of {s}?
+Q which dish is {s} best known for?
+Q what is {s}'s signature dish?
+N the signature dish of {s}
+N the dish {s} is best known for
+@ c_airline city airline
+Q which airline is the busiest at the airport of {s}?
+Q what is the busiest airline at the airport of {s}?
+N the busiest airline at the airport of {s}
+@ n_capital country city
+Q what is the capital of {s}?
+Q which city is the capital of {s}?
+Q which city serves as the capital of {s}?
+Q what is {s}'s capital?
+N the capital of {s}
+N the capital city of {s}
+N {s}'s capital
+@ n_language country language
+Q what is the official language of {s}?
+Q which language is official in {s}?
+Q what language is the official one in {s}?
+N the official language of {s}
+@ n_head country person
+Q who is the head of state of {s}?
+Q which person is the head of state of {s}?
+Q who is {s}'s head of state?
+N the head of state of {s}
+N {s}'s head of state
+@ n_currency country currency
+Q what currency is used in {s}?
+Q which currency is legal tender in {s}?
+Q what is the currency of {s}?
+@ n_sport country sport
+Q what is the national sport of {s}?
+Q which sport is the national sport of {s}?
+Q what is {s}'s national sport?
+N the national sport of {s}
+N {s}'s national sport
+@ n_largest country city
+Q what is the largest city in {s}?
+Q which city is the largest in {s}?
+Q what is {s}'s largest city?
+N the largest city in {s}
+N {s}'s largest city
+@ n_mountain country mountain
+Q what is the highest mountain in {s}?
+Q which mountain is the highest peak of {s}?
+Q what is {s}'s highest mountain?
+N the highest mountain in {s}
+N the highest peak of {s}
+@ n_river country river
+Q what is the longest river in {s}?
+Q which river is the longest in {s}?
+N the longest river in {s}
+@ n_carrier country airline
+Q what is the flag carrier of {s}?
+Q which airline is the national airline of {s}?
+Q what is {s}'s national airline?
+N the flag carrier of {s}
+N the national airline of {s}
+@ n_dish country dish
+Q what is the national dish of {s}?
+Q which dish is the national dish of {s}?
+Q what is {s}'s national dish?
+N the national dish of {s}
+@ n_poet country person
+Q who is the national poet of {s}?
+Q who is honoured as the national poet of {s}?
+N the national poet of {s}
+@ n_continent country continent
+Q on which continent is {s}?
+Q which continent is {s} part of?
+@ co_hq company city
+Q where is {s} headquartered?
+Q in which city is the headquarters of {s}?
+Q which city hosts the headquarters of {s}?
+Q where are {s}'s headquarters?
+N the city where {s} is headquartered
+N the city that hosts the headquarters of {s}
+@ co_ceo company person
+Q who is the chief executive of {s}?
+Q who runs {s} as chief executive?
+Q who is {s}'s chief executive?
+N the chief executive of {s}
+N {s}'s chief executive
+@ co_founder company person
+Q who founded {s}?
+Q who is the founder of {s}?
+Q which person founded {s}?
+N the founder of {s}
+N the person who founded {s}
+@ co_parent company company
+Q which company is {s} a subsidiary of?
+Q what is the parent company of {s}?
+Q which company owns {s}?
+N the parent company of {s}
+N the company that owns {s}
+@ co_sponsor company team
+Q which team is sponsored by {s}?
+Q which team does {s} sponsor?
+Q which sports team has {s} as its main sponsor?
+N the team sponsored by {s}
+N the team whose main sponsor is {s}
+@ co_rival company company
+Q who is the biggest competitor of {s}?
+Q which company is the biggest competitor of {s}?
+Q what is {s}'s biggest competitor?
+N the biggest competitor of {s}
+N the company that is the biggest competitor of {s}
+@ u_city university city
+Q where is {s} located?
+Q in which city is {s}?
+Q in which city is the campus of {s}?
+N the city where {s} is located
+N the city that is home to {s}
+@ u_chancellor university person
+Q who is the chancellor of {s}?
+Q who serves as chancellor of {s}?
+N the chancellor of {s}
+@ u_founder university person
+Q who established {s}?
+Q by whom was {s} established?
+N the person who established {s}
+@ u_language university language
+Q in which language are lectures given at {s}?
+Q what is the language of instruction at {s}?
+N the language of instruction at {s}
+N the language in which lectures are given at {s}
+@ u_partner university university
+Q which university is the exchange partner of {s}?
+Q which university does {s} run an exchange programme with?
+Q with which university does {s} have an exchange programme?
+N the university that {s} runs an exchange programme with
+N the exchange partner of {s}
+@ b_author book person
+Q who wrote {s}?
+Q who is the author of {s}?
+Q which writer is behind {s}?
+N the author of {s}
+N the person who wrote {s}
+@ b_language book language
+Q in which language was {s} originally written?
+Q what was the original language of {s}?
+N the language in which {s} was originally written
+N the original language of {s}
+@ b_publisher book company
+Q which company first published {s}?
+Q who was the first publisher of {s}?
+N the company that first published {s}
+N the first publisher of {s}
+@ b_setting book city
+Q which city is the setting of the story of {s}?
+N the city that is the setting of the story of {s}
+Q in which city is the story of {s} set?
+Q where is the story of {s} set?
+N the city where the story of {s} is set
+@ b_adaptation book film
+Q what is the screen adaptation of {s}?
+Q which film is the screen adaptation of {s}?
+N the screen adaptation of {s}
+N the film adapted from {s}
+@ b_dedication book person
+Q who received the dedication of {s}?
+N the person who received the dedication of {s}
+Q to whom is {s} dedicated?
+Q who is {s} dedicated to?
+N the person to whom {s} is dedicated
+@ f_director film person
+Q who directed {s}?
+Q who is the director of {s}?
+Q which filmmaker directed {s}?
+N the director of {s}
+N the person who directed {s}
+@ f_star film person
+Q who plays the lead role in {s}?
+Q which actor has the lead role in {s}?
+Q who is the star of {s}?
+N the lead actor of {s}
+N the person who plays the lead role in {s}
+@ f_shot film country
+N the country that served as the filming location of {s}
+Q in which country was {s} filmed?
+Q where was {s} filmed?
+Q which country served as the filming location of {s}?
+N the country where {s} was filmed
+@ f_studio film company
+Q which company produced {s}?
+Q what company was the producer of {s}?
+N the company that produced {s}
+@ f_composer film person
+Q who composed the score of {s}?
+Q who wrote the music for {s}?
+N the composer of the score of {s}
+N the person who composed the score of {s}
+@ f_premiere film city
+Q in which city did {s} have its premiere?
+Q where did {s} premiere?
+Q which city hosted the premiere of {s}?
+N the city where {s} had its premiere
+N the city that hosted the premiere of {s}
+@ f_source film book
+Q which book is the basis of {s}?
+N the book that is the basis of {s}
+Q which book is {s} based on?
+Q on which book is {s} based?
+N the book that {s} is based on
+N the book on which {s} is based
+@ t_home team city
+Q which city has the home ground of {s}?
+N the city that has the home ground of {s}
+Q in which city is the home ground of {s}?
+Q where is the home ground of {s}?
+N the city where the home ground of {s} is
+@ t_coach team person
+Q who is the head coach of {s}?
+Q who coaches {s}?
+Q which person is the head coach of {s}?
+N the head coach of {s}
+@ t_captain team person
+Q who is the captain of {s}?
+Q who captains {s}?
+N the captain of {s}
+@ t_owner team company
+Q who is the owner of {s}?
+Q which company is the owner of {s}?
+Q which company owns {s}?
+N the owner of {s}
+N the company that owns {s}
+@ t_sport team sport
+Q which sport is played by {s}?
+Q what sport is {s} known for playing?
+N the sport played by {s}
+@ t_rival team team
+Q who is the fiercest rival of {s}?
+Q which team is the fiercest rival of {s}?
+N the fiercest rival of {s}
+@ bd_city band city
+Q which city was the starting point of {s}?
+N the city that was the starting point of {s}
+Q in which city did {s} start out?
+Q where did {s} start out?
+N the city where {s} started out
+@ bd_singer band person
+Q who is the lead singer of {s}?
+Q who sings lead for {s}?
+Q who fronts {s}?
+N the lead singer of {s}
+@ bd_label band company
+Q which company gave a recording contract to {s}?
+N the company that gave a recording contract to {s}
+Q which company did {s} sign a recording contract with?
+Q with which company did {s} sign a recording contract?
+N the company {s} signed a recording contract with
+@ bd_genre band genre
+Q what is the genre of the music of {s}?
+Q how is the music of {s} classified?
+Q which genre is the music of {s} classified as?
+Q what genre does the music of {s} belong to?
+N the genre of the music of {s}
+N the genre that the music of {s} is classified as
+@ bd_manager band person
+Q who is the manager of {s}?
+Q who manages {s}?
+N the manager of {s}
+@ m_city museum city
+Q which city is home to {s}?
+N the city that is home to {s}
+Q in which city can {s} be visited?
+Q where can {s} be visited?
+N the city where {s} can be visited
+@ m_director museum person
+Q who runs {s}?
+Q by whom is {s} run?
+N the person who runs {s}
+@ m_exhibit museum painting
+Q what is the most famous work on display at {s}?
+Q which painting is the most famous work on display at {s}?
+N the most famous work on display at {s}
+@ pt_painter painting person
+Q who painted {s}?
+Q which artist painted {s}?
+N the person who painted {s}
+N the painter of {s}
+@ pt_museum painting museum
+Q in which museum does {s} hang?
+Q where does {s} hang?
+Q which museum holds {s}?
+N the museum where {s} hangs
+N the museum that holds {s}
+@ pt_owner painting person
+Q who was the last private owner of {s}?
+Q which person last owned {s} privately?
+N the last private owner of {s}
+@ s_origin sport country
+N the country of origin of {s}
+Q in which country did {s} originate?
+Q where did {s} originate?
+Q which country is the birthplace of {s}?
+N the country where {s} originated
+@ s_body sport city
+Q which city hosts the world governing body of {s}?
+N the city that hosts the world governing body of {s}
+Q in which city is the world governing body of {s} based?
+Q where is the world governing body of {s} based?
+N the city where the world governing body of {s} is based
+@ s_champion sport person
+Q who is regarded as the greatest champion in the history of {s}?
+Q who is considered the greatest champion {s} has ever had?
+N the person regarded as the greatest champion in the history of {s}
+@ l_academy language city
+Q which city hosts the academy that regulates {s}?
+N the city that hosts the academy that regulates {s}
+Q in which city is the academy that regulates {s} based?
+Q where is the academy that regulates {s} based?
+N the city where the academy that regulates {s} is based
+@ l_writer language person
+Q who is the most celebrated writer in {s}?
+Q which writer is the most celebrated in {s}?
+N the most celebrated writer in {s}
+@ a_hub airline city
+N the city that hosts the main hub of {s}
+Q where is the main hub of {s}?
+Q in which city does {s} have its main hub?
+Q which city is the main hub of {s}?
+N the city where {s} has its main hub
+N the city that is the main hub of {s}
+@ a_boss airline person
+Q who leads {s}?
+Q by whom is {s} led?
+Q who is in charge of {s}?
+N the person who leads {s}
+@ a_country airline country
+Q what is the country of registration of {s}?
+N the country of registration of {s}
+Q in which country is {s} registered?
+Q which country is {s} registered in?
+N the country where {s} is registered
+@ np_city newspaper city
+Q which city is the place of publication of {s}?
+N the city of publication of {s}
+Q in which city is {s} published?
+Q where is {s} published?
+N the city where {s} is published
+@ np_editor newspaper person
+Q who is the editor-in-chief of {s}?
+Q who edits {s}?
+N the editor-in-chief of {s}
+@ np_owner newspaper company
+Q which company is the proprietor of {s}?
+N the company that is the proprietor of {s}
+Q which company does {s} belong to?
+Q to which company does {s} belong?
+N the company {s} belongs to
+N the company that {s} belongs to
+@ np_language newspaper language
+Q what is the language of the articles in {s}?
+N the language of the articles in {s}
+Q in which language are the articles in {s} written?
+Q what language are the articles in {s} written in?
+N the language in which the articles in {s} are written
+@ mt_country mountain country
+N the country that is home to {s}
+Q in which country does {s} rise?
+Q which country is home to {s}?
+N the country where {s} rises
+@ mt_climber mountain person
+Q who was the first person to climb {s}?
+Q who first climbed {s}?
+N the first person to climb {s}
+@ r_source river country
+N the country that has the source of {s}
+Q in which country does {s} have its source?
+Q in which country is the source of {s}?
+N the country where {s} has its source
+@ r_mouth river city
+Q near which city does {s} reach the sea?
+Q close to which city does {s} reach the sea?
+N the city near which {s} reaches the sea
+@ d_city dish city
+Q which city saw the first written recipe for {s}?
+N the city that saw the first written recipe for {s}
+Q in which city was the recipe for {s} first written down?
+Q where was the recipe for {s} first written down?
+N the city where the recipe for {s} was first written down
+@ d_person dish person
+Q who made {s} famous?
+Q by whom was {s} made famous?
+N the person who made {s} famous
+@ aw_city award city
+Q which city hosts the yearly presentation of {s}?
+N the city that hosts the yearly presentation of {s}
+Q in which city is {s} presented each year?
+Q where is {s} presented each year?
+N the city where {s} is presented each year
+@ aw_creator award person
+Q who created {s}?
+Q by whom was {s} created?
+N the person who created {s}
+N the creator of {s}
+@ aw_funder award company
+Q which company funds {s}?
+Q by which company is {s} funded?
+N the company that funds {s}
+@ i_country instrument country
+Q which country invented {s}?
+N the country that invented {s}
+Q in which country was {s} invented?
+Q where was {s} invented?
+N the country where {s} was invented
+@ i_virtuoso instrument person
+Q who is considered the finest player of {s} in history?
+Q who is thought of as history's finest player of {s}?
+N the person considered the finest player of {s} in history
+@ g_city genre city
+Q which city saw the first emergence of {s}?
+N the city that saw the first emergence of {s}
+Q in which city did {s} first emerge?
+Q where did {s} first emerge?
+N the city where {s} first emerged
+@ g_pioneer genre person
+Q who is the pioneer of {s}?
+Q who pioneered {s}?
+N the pioneer of {s}

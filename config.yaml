@@ -451,7 +451,10 @@ recall:
   # here or with RECALLIC_SPLIT=1. Goes before recall.chain when both are on.
   # Dev only (eval/results/splitter_2026-12-12; fresh sets 1-5, used for tuning), own answer correct/wrong/declined:
   # multi-hop sets 1-4 20/172/58 -> 210/26/14 of 250, set 5 4/86/30 -> 93/19/8 of 120; single-hop, updates and LoCoMo
-  # dev identical; multi-hop recall ~150 -> ~280-350 ms. Not a public number until a blind set 6.
+  # dev identical; multi-hop recall ~150 -> ~280-350 ms.
+  # Blind set 6 (PROTOCOL.md amendment 7, eval/results/splitter_set6_2026-12-12): multi-hop 5/88/27 -> 46/42/32 of 120,
+  # but single-hop 51/4/5 -> 47/6/7 of 60 (one-step questions read as two steps), so by the pre-registered rule it is
+  # NOT released as an opt-in yet (12 Dec).
   split:
     enabled: false
     model: ""            # folder with splitter.pt and splitter.json

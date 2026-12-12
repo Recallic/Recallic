@@ -163,3 +163,34 @@ Set 5, own answer, chain off -> on: multi-hop 4/86/30 -> 18/52/50 of 120 (correc
 45/9/6 -> 44/9/7 of 60. Multi-hop wrong fell, but single-hop dropped by one, so by the rule above `recall.chain` is off
 again. mark_loose and fold_duplicates were on in both arms (not compared here). Details:
 eval/results/chain_set5_2026-12-11/README.md.
+
+## Amendment 7: question splitter, tested on fresh set 6 (2026-12-12, written before set 6 exists)
+
+Fresh set 5 is now development data. `recall.split` (recall_engine._split, features/splitter.py; a 33M-parameter span
+tagger of our own marks the innermost nested phrase, each step is read from the newest stated facts about the names
+in it; no LLM) was built and tuned on dev only (fresh sets 1-5: the training wordings, the step update rule and the
+settings; eval/results/splitter_2026-12-12). Dev, own answer correct/wrong/declined: multi-hop sets 1-4
+20/172/58 -> 210/26/14 of 250, set 5 4/86/30 -> 93/19/8 of 120; single-hop identical. It is off by default.
+
+- **Frozen before the set exists:** repo commit `9ff86c74` (clean tree apart from this amendment), default
+  `recall.split` settings in config.yaml, splitter v3 weights (`splitter.pt` sha256 `f6298c8f2779...ddf7e1c0`).
+  No code, model or setting changes between now and the run.
+- **Data:** `eval/data/fresh/memoryagentbench/set6.json`, written by another separate agent under the same
+  instructions as set 5 (the benchmark's format; told nothing about Recallic's code, rules, the splitter, its training
+  data or results; not allowed to read them or sets 1-5), with entities, relations and question wording of its own.
+  Weighted to multi-hop (two- and three-hop). Not looked at by us before the run beyond counting facts and questions.
+- **Run:** one fact per message, top 10, `eval/memoryagentbench/run_recallic.py` (fact arm), embedder bge-small. Two
+  arms, each run once: current config (`recall.split` off), and the same with `RECALLIC_SPLIT=1` and the v3 weights.
+  Measure: Recallic's own answer (no LLM), correct / wrong / declined, correct = a gold answer contained in it
+  (normalised, as eval/results/chain_set5_2026-12-11/score.py), per hop count; recall median ms. No LLM-answer arm.
+- **Published whichever way it falls**, in eval/results/splitter_set6_2026-12-12. The set 6 figures are the only
+  splitter numbers that may be quoted publicly. `recall.split` is offered as an opt-in only if, on set 6, no
+  single-hop answer gets worse (correct does not drop, wrong does not rise) and multi-hop wrong answers do not rise;
+  otherwise it stays unreleased and the result says why. It stays off by default either way.
+
+### Amendment 7, result (2026-12-12, 14:35 IST)
+
+Set 6, own answer, split off -> on: multi-hop 5/88/27 -> 46/42/32 of 120 (correct/wrong/declined); single-hop
+51/4/5 -> 47/6/7 of 60. Multi-hop wrong fell, but four single-hop answers got worse (2 wrong, 2 declined: one-step
+questions read as two steps), so by the rule above `recall.split` is not offered as an opt-in and stays unreleased.
+Details: eval/results/splitter_set6_2026-12-12/README.md. Set 6 is development data from here on.

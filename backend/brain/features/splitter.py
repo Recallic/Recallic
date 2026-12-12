@@ -95,6 +95,43 @@ def split(question, cfg):
     return (out, who) if out and out != question.strip(" ?.") else (None, None)
 
 
+_WH = r"(?:who|whom|what|which|where|when)"
+_BE = r"(?:is|are|was|were)"
+_INTRO = re.compile(r"^(?:[^,:?]{0,40}[,:]\s+)?", re.I)   # "Tell me, ", "Quick question: "
+_ONE_STEP = re.compile(r"^(?:%s|(?:which|what)\s+[\w-]+(?:\s+[\w-]+)?)\s+%s\s*\?*$" % (_WH, _BE), re.I)
+_THAT = re.compile(r"\b(?:that|this|those|these)\s+([a-z][\w-]*)")
+
+
+def whole_question(question, ph):
+    """True when the marked phrase is all the question asks about ("Which team is the fiercest rival of Rangers
+    FC?"): the phrase's value is the answer, so the question is one step and the usual answer stands."""
+    at = question.find(ph)
+    if at < 0 or question[at + len(ph):].strip(" ?.!"):
+        return False
+    return bool(_ONE_STEP.match(_INTRO.sub("", question[:at].strip(), count=1).strip()))
+
+
+def substitute(question, ph, answer):
+    """The question with the phrase's answer in its place. When the phrase closed an opening sentence that only
+    introduces it ("Start with the head coach of Arsenal. Which university gave that person an honorary
+    doctorate?"), the opening sentence goes and the answer takes the place of "that person"."""
+    at = question.find(ph)
+    if at < 0:
+        return question
+    lead, rest = question[:at], question[at + len(ph):]
+    m = re.match(r"^\s*\.\s+(\S.*)$", rest, flags=re.S)
+    if m and len(lead.split()) <= 6 and not re.search(r"\b(?:the|of)\b|[.?!]", lead):
+        refs = list(_THAT.finditer(m.group(1)))
+        if refs:
+            words = set(norm(ph).split())
+            pick = next((r for r in refs if r.group(1).lower() in words), None) \
+                or next((r for r in refs if r.group(1).lower() in ("person", "one")), None) \
+                or (refs[0] if len(refs) == 1 else refs[-1])
+            tail = m.group(1)
+            return tail[:pick.start()] + answer + tail[pick.end():]
+    return lead + answer + rest
+
+
 def as_name(answer):
     """An answer as the name to look up next: "The Tiber." -> "Tiber"."""
     return re.sub(r"^(?:the|a|an)\s+", "", (answer or "").strip(" .,"), flags=re.I)

@@ -3748,5 +3748,515 @@
     ]
    }
   ]
+ },
+ "fresh5_mh|110": {
+  "q": "What is the founding year of the league Chelsea plays in?",
+  "gold": [
+   "1917"
+  ],
+  "single": "To answer this question, let's look at the facts related to the league in which Chelsea plays:\n- Memory 1: \"The Scottish Premiership is the league in which",
+  "single_result": "wrong",
+  "stepwise": "1917",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What league does Chelsea play in?",
+    "own_answer": "The S\u00fcper Lig",
+    "memories": [
+     "5915. The Scottish Premiership is the league in which Chelsea plays.",
+     "5233. The S\u00fcper Lig is the league in which Chelsea plays.",
+     "1315. Chelsea plays its home matches at the Willis Tower."
+    ]
+   },
+   {
+    "recall": "What is the founding year of the S\u00fcper Lig?",
+    "own_answer": "2000",
+    "memories": [
+     "3130. The Chinese Super League was founded in the year 2004.",
+     "718. The Indian Super League was founded in the year 2000.",
+     "1737. The Kolkata Knight Riders competes in the S\u00fcper Lig."
+    ]
+   },
+   {
+    "recall": "What is the founding year of the Scottish Premiership?",
+    "own_answer": "1917",
+    "memories": [
+     "4347. The Scottish Premiership was established in 1917.",
+     "3540. Real Madrid competes in the Scottish Premiership.",
+     "5915. The Scottish Premiership is the league in which Chelsea plays."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|111": {
+  "q": "Which city does the Royal Enfield Bullet's designer live in?",
+  "gold": [
+   "Taipei"
+  ],
+  "single": "Taipei",
+  "single_result": "correct",
+  "stepwise": "Taipei",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who designed the Royal Enfield Bullet?",
+    "own_answer": "Tadao Ando",
+    "memories": [
+     "5862. The manufacturer of the Royal Enfield Bullet is Xiaomi.",
+     "4776. The Royal Enfield Bullet was designed by Tadao Ando.",
+     "1935. The Royal Enfield Bullet first went on sale in 2000."
+    ]
+   },
+   {
+    "recall": "Which city does Tadao Ando live in?",
+    "own_answer": "Taipei",
+    "memories": [
+     "4988. Tadao Ando's place of residence is Taipei.",
+     "1780. Osaka is the city where Tadao Ando was born.",
+     "404. The year of birth of Tadao Ando is 1946."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|112": {
+  "q": "To which language family does the original language of the novel The God of Small Things belong?",
+  "gold": [
+   "Japonic"
+  ],
+  "single": "Based on the provided Knowledge Pool, the novel *The God of Small Things* is set in Hong Kong (Memory 2). However, there is no mention of its original language",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "What is the original language of the novel The God of Small Things?",
+    "own_answer": "Hong Kong",
+    "memories": [
+     "5816. The novel The God of Small Things is set in Hong Kong.",
+     "3993. The author of the novel The God of Small Things is Oscar Niemeyer.",
+     "4126. The original language of the novel Things Fall Apart is Greek."
+    ]
+   },
+   {
+    "recall": "What is the language family of Hong Kong?",
+    "own_answer": "Koreanic",
+    "memories": [
+     "883. Bengali belongs to the Koreanic language family.",
+     "2577. Vietnamese belongs to the Koreanic language family.",
+     "969. Malay belongs to the Austroasiatic language family."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|113": {
+  "q": "What is the river that flows through the capital of Venezuela?",
+  "gold": [
+   "Rio Grande"
+  ],
+  "single": "Answer: Seine",
+  "single_result": "wrong",
+  "stepwise": "The Rio Grande",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What is the capital of Venezuela?",
+    "own_answer": "Detroit",
+    "memories": [
+     "5167. Venezuela's capital is Detroit.",
+     "1973. Caracas is the capital city of Nigeria.",
+     "3716. Belarus' capital is Caracas."
+    ]
+   },
+   {
+    "recall": "What river flows through Detroit?",
+    "own_answer": "The Rio Grande",
+    "memories": [
+     "3754. The Rio Grande flows through Detroit.",
+     "21. The Mississippi River flows through Munich.",
+     "1368. The Jordan River flows through Amsterdam."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|114": {
+  "q": "What country does the head of state of Mexico hold citizenship of?",
+  "gold": [
+   "Nigeria"
+  ],
+  "single": "Nigeria",
+  "single_result": "correct",
+  "stepwise": "Nigeria",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is the head of state of Mexico?",
+    "own_answer": "Mahatma Gandhi",
+    "memories": [
+     "4478. Mexico is led by head of state Mahatma Gandhi.",
+     "3370. The head of state of Brazil is Ludwig van Beethoven.",
+     "4503. The head of state of Chile is Marie Curie."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|115": {
+  "q": "In which city is the company that owns the Empire State Building headquartered?",
+  "gold": [
+   "Zagreb"
+  ],
+  "single": "Zagreb",
+  "single_result": "correct",
+  "stepwise": "Zagreb",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who owns the Empire State Building?",
+    "own_answer": "Visa",
+    "memories": [
+     "5542. The Empire State Building is owned by Visa.",
+     "2125. The architect of the Empire State Building is Salvador Dal\u00ed.",
+     "1339. Rome is where the Empire State Building stands."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|116": {
+  "q": "Who serves as chief executive officer of the label Oasis is signed to?",
+  "gold": [
+   "Indra Nooyi"
+  ],
+  "single": "Answer: Air India",
+  "single_result": "wrong",
+  "stepwise": "Indra Nooyi",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What label is Oasis signed to?",
+    "own_answer": "Lockheed Martin",
+    "memories": [
+     "2576. Oasis is signed to Lockheed Martin.",
+     "4866. Oasis was formed in the year 1963.",
+     "1057. The record label of U2 is Chanel."
+    ]
+   },
+   {
+    "recall": "Who serves as chief executive officer of Lockheed Martin?",
+    "own_answer": "Indra Nooyi",
+    "memories": [
+     "5933. Lockheed Martin is run by chief executive Indra Nooyi.",
+     "657. The chief executive officer of American Express is Nikola Tesla.",
+     "4640. The chief executive officer of Boeing is Carl Philipp Emanuel Bach."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|117": {
+  "q": "Which genre does the band behind the album Hotel California play?",
+  "gold": [
+   "folk"
+  ],
+  "single": "folk",
+  "single_result": "correct",
+  "stepwise": "folk",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who is the band behind the album Hotel California?",
+    "own_answer": "BTS",
+    "memories": [
+     "5979. The album Hotel California was recorded by BTS.",
+     "2581. The album Hotel California came out in 1994.",
+     "5430. The album Sgt. Pepper's Lonely Hearts Club Band was recorded by BTS."
+    ]
+   },
+   {
+    "recall": "Which genre does the band BTS play?",
+    "own_answer": "folk",
+    "memories": [
+     "502. The musical genre of BTS is folk.",
+     "5430. The album Sgt. Pepper's Lonely Hearts Club Band was recorded by BTS.",
+     "526. The record label of BTS is Columbia Pictures."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|118": {
+  "q": "Who is the mayor of Suzanne Collins' city of residence?",
+  "gold": [
+   "Ricky Martin"
+  ],
+  "single": "Based on the provided Knowledge Pool, what is Suzanne Collins' place of residence? Wait, the question asks: \"Who is the mayor of Suzanne Collins' city of residence?\"",
+  "single_result": "wrong",
+  "stepwise": "Ricky Martin",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What is Suzanne Collins' city of residence?",
+    "own_answer": "Rotterdam",
+    "memories": [
+     "4104. The country of citizenship of Suzanne Collins is Thailand.",
+     "3331. Suzanne Collins' place of residence is Rotterdam.",
+     "2227. The native language of Suzanne Collins is Zulu."
+    ]
+   },
+   {
+    "recall": "Who is the mayor of Rotterdam?",
+    "own_answer": "Ricky Martin",
+    "memories": [
+     "2567. Ricky Martin serves as mayor of Rotterdam.",
+     "1324. The mayor of Antwerp is Brian May.",
+     "2844. The mayor of Caracas is Lee Kuan Yew."
+    ]
+   }
+  ]
+ },
+ "fresh5_mh|119": {
+  "q": "What is the year in which Uganda's currency was first issued?",
+  "gold": [
+   "1998"
+  ],
+  "single": "Based on the provided Knowledge Pool, I do not have information regarding the year Uganda's currency was first issued.",
+  "single_result": "wrong",
+  "stepwise": "unknown",
+  "stepwise_result": "declined",
+  "steps": [
+   {
+    "recall": "What is Uganda's currency?",
+    "own_answer": "Swedish krona",
+    "memories": [
+     "4245. The Swedish krona is the official currency of Uganda.",
+     "4843. The Chinese yuan is the official currency of Canada.",
+     "2752. The currency of Kenya is the Canadian dollar."
+    ]
+   },
+   {
+    "recall": "When was the Swedish krona first issued?",
+    "own_answer": null,
+    "memories": [
+     "4245. The Swedish krona is the official currency of Uganda.",
+     "284. The Israeli new shekel was first issued in the year 1749.",
+     "4109. The South African rand was first issued in the year 1761."
+    ]
+   },
+   {
+    "recall": "When was the Swedish krona first issued?",
+    "own_answer": null,
+    "memories": [
+     "4245. The Swedish krona is the official currency of Uganda.",
+     "284. The Israeli new shekel was first issued in the year 1749.",
+     "4109. The South African rand was first issued in the year 1761."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|0": {
+  "q": "What year did the Polish z\u0142oty come into use?",
+  "gold": [
+   "1970"
+  ],
+  "single": "1970",
+  "single_result": "correct",
+  "stepwise": "1970",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "When did the Polish z\u0142oty come into use?",
+    "own_answer": "1970",
+    "memories": [
+     "3950. The Polish z\u0142oty was first issued in the year 1970.",
+     "1870. Bulgaria uses the Polish z\u0142oty as its currency.",
+     "936. The writing system of Polish is the Hangul alphabet."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|1": {
+  "q": "What is the founding year of AS Roma?",
+  "gold": [
+   "1948"
+  ],
+  "single": "1948",
+  "single_result": "correct",
+  "stepwise": "1948",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "When was AS Roma founded?",
+    "own_answer": "1948",
+    "memories": [
+     "4491. AS Roma was established in 1948.",
+     "2673. The home ground of AS Roma is St Paul's Cathedral.",
+     "68. The head coach of AS Roma is Lise Meitner."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|2": {
+  "q": "Where was R.E.M. formed?",
+  "gold": [
+   "Riyadh"
+  ],
+  "single": "Riyadh",
+  "single_result": "correct",
+  "stepwise": "Milan",
+  "stepwise_result": "wrong",
+  "steps": [
+   {
+    "recall": "Where was R.E.M. formed?",
+    "own_answer": "Milan",
+    "memories": [
+     "5021. R.E.M. originated in Milan.",
+     "5569. Mexico City is the city where Oasis was formed.",
+     "890. Isabel Allende is the lead vocalist of R.E.M.."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|3": {
+  "q": "Who wrote the book Cosmos?",
+  "gold": [
+   "Alan Turing"
+  ],
+  "single": "Liam Hemsworth",
+  "single_result": "wrong",
+  "stepwise": "Alan Turing",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who wrote the book Cosmos?",
+    "own_answer": "Alan Turing",
+    "memories": [
+     "1592. Alan Turing is the author of the book Cosmos.",
+     "1064. The publisher of the book Cosmos is IKEA.",
+     "1577. The book Cosmos was originally written in Malay."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|4": {
+  "q": "Who designed the Petronas Twin Towers Annex?",
+  "gold": [
+   "Andy Warhol"
+  ],
+  "single": "Srinivasa Ramanujan",
+  "single_result": "wrong",
+  "stepwise": "Andy Warhol",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who designed the Petronas Twin Towers Annex?",
+    "own_answer": "Andy Warhol",
+    "memories": [
+     "4307. Andy Warhol was the architect of the Petronas Twin Towers Annex.",
+     "4217. Srinivasa Ramanujan was the architect of the Petronas Twin Towers Annex.",
+     "1235. The Petronas Twin Towers Annex is owned by Universal Pictures."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|5": {
+  "q": "Which language family does Marathi belong to?",
+  "gold": [
+   "Japonic"
+  ],
+  "single": "Indo-European family of languages",
+  "single_result": "wrong",
+  "stepwise": "Japonic",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Which language family does Marathi belong to?",
+    "own_answer": "Japonic",
+    "memories": [
+     "5713. Marathi is a member of the Japonic family of languages.",
+     "5402. Marathi is a member of the Indo-European family of languages.",
+     "883. Bengali belongs to the Koreanic language family."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|6": {
+  "q": "Who owns Inter Milan?",
+  "gold": [
+   "Robbie Williams"
+  ],
+  "single": "Robbie Williams",
+  "single_result": "correct",
+  "stepwise": "Robbie Williams",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who owns Inter Milan?",
+    "own_answer": "Robbie Williams",
+    "memories": [
+     "1282. Inter Milan is owned by Robbie Williams.",
+     "5952. The owner of Inter Miami is Rafael Nadal.",
+     "2889. The home city of Inter Milan is Ankara."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|7": {
+  "q": "What is the writing system of Mandarin Chinese?",
+  "gold": [
+   "Chinese characters"
+  ],
+  "single": "Chinese characters",
+  "single_result": "correct",
+  "stepwise": "Chinese characters",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "What is the writing system of Mandarin Chinese?",
+    "own_answer": "Chinese characters",
+    "memories": [
+     "4372. The writing system of Mandarin Chinese is Chinese characters.",
+     "556. The writing system of Ukrainian is Chinese characters.",
+     "936. The writing system of Polish is the Hangul alphabet."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|8": {
+  "q": "What year was the Scottish Premiership established in?",
+  "gold": [
+   "1917"
+  ],
+  "single": "1917",
+  "single_result": "correct",
+  "stepwise": "1917",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "When was the Scottish Premiership established?",
+    "own_answer": "1917",
+    "memories": [
+     "5915. The Scottish Premiership is the league in which Chelsea plays.",
+     "4347. The Scottish Premiership was established in 1917.",
+     "3540. Real Madrid competes in the Scottish Premiership."
+    ]
+   }
+  ]
+ },
+ "fresh5_sh|9": {
+  "q": "Who serves as Jawaharlal Nehru University's president?",
+  "gold": [
+   "Masaru Ibuka"
+  ],
+  "single": "Masaru Ibuka",
+  "single_result": "correct",
+  "stepwise": "Masaru Ibuka",
+  "stepwise_result": "correct",
+  "steps": [
+   {
+    "recall": "Who serves as Jawaharlal Nehru University's president?",
+    "own_answer": "Masaru Ibuka",
+    "memories": [
+     "5726. Jawaharlal Nehru University is headed by its president, Masaru Ibuka.",
+     "3829. Jawaharlal Nehru serves as president of the University of Vienna.",
+     "1517. The founder of Jawaharlal Nehru University was I. M. Pei."
+    ]
+   }
+  ]
  }
 }
