@@ -1,0 +1,97 @@
+{
+ "sets1-4 mh|off": {
+  "declined": 58,
+  "wrong": 172,
+  "correct": 20
+ },
+ "sets1-4 sh|off": {
+  "correct": 271,
+  "declined": 22,
+  "wrong": 57
+ },
+ "sets1-4 mh|v4": {
+  "correct": 213,
+  "declined": 13,
+  "wrong": 24
+ },
+ "sets1-4 sh|v4": {
+  "correct": 270,
+  "declined": 22,
+  "wrong": 58
+ },
+ "sets1-4 mh|v5": {
+  "correct": 212,
+  "declined": 13,
+  "wrong": 25
+ },
+ "sets1-4 sh|v5": {
+  "correct": 271,
+  "declined": 22,
+  "wrong": 57
+ },
+ "newly wrong mh|v5": {
+  "4": 3,
+  "5": 5,
+  "6": 2
+ },
+ "set5 mh|off": {
+  "wrong": 86,
+  "correct": 4,
+  "declined": 30
+ },
+ "set5 sh|off": {
+  "correct": 45,
+  "wrong": 9,
+  "declined": 6
+ },
+ "set5 mh|v4": {
+  "correct": 93,
+  "wrong": 19,
+  "declined": 8
+ },
+ "set5 sh|v4": {
+  "correct": 45,
+  "wrong": 9,
+  "declined": 6
+ },
+ "set5 mh|v5": {
+  "correct": 93,
+  "wrong": 19,
+  "declined": 8
+ },
+ "set5 sh|v5": {
+  "correct": 45,
+  "wrong": 9,
+  "declined": 6
+ },
+ "set6 mh|off": {
+  "declined": 27,
+  "wrong": 88,
+  "correct": 5
+ },
+ "set6 sh|off": {
+  "correct": 51,
+  "wrong": 4,
+  "declined": 5
+ },
+ "set6 mh|v4": {
+  "correct": 83,
+  "wrong": 21,
+  "declined": 16
+ },
+ "set6 sh|v4": {
+  "correct": 51,
+  "wrong": 4,
+  "declined": 5
+ },
+ "set6 mh|v5": {
+  "correct": 84,
+  "wrong": 21,
+  "declined": 15
+ },
+ "set6 sh|v5": {
+  "correct": 51,
+  "wrong": 4,
+  "declined": 5
+ }
+}

@@ -1,0 +1,6688 @@
+{
+ "off": {
+  "fresh4_mh": {
+   "0": {
+    "q": "Of which country is the head of state of Japan a national?",
+    "gold": [
+     "Iraq"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "1": {
+    "q": "What subject area is the founder of Bloomsbury an expert in?",
+    "gold": [
+     "immunology"
+    ],
+    "answer": "semiconductor industry",
+    "result": "wrong",
+    "chain": null
+   },
+   "2": {
+    "q": "In which city was the designer of Roland TR-808 born?",
+    "gold": [
+     "Stockholm"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "3": {
+    "q": "What language did the lead singer of Sigur Ros grow up speaking?",
+    "gold": [
+     "Zulu"
+    ],
+    "answer": "Zulu",
+    "result": "correct",
+    "chain": null
+   },
+   "4": {
+    "q": "At what company is the president of University of Buenos Aires on the payroll?",
+    "gold": [
+     "Canon"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "5": {
+    "q": "What nationality does the lead singer of The Rolling Stones hold?",
+    "gold": [
+     "United Kingdom",
+     "UK",
+     "Britain"
+    ],
+    "answer": "4382",
+    "result": "wrong",
+    "chain": null
+   },
+   "6": {
+    "q": "What is the profession of the CEO of Universal Pictures?",
+    "gold": [
+     "actor"
+    ],
+    "answer": "chief executive",
+    "result": "wrong",
+    "chain": null
+   },
+   "7": {
+    "q": "Which country is the birthplace of Wong Kar-wai in?",
+    "gold": [
+     "Ukraine"
+    ],
+    "answer": "Taipei",
+    "result": "wrong",
+    "chain": null
+   },
+   "8": {
+    "q": "Who is the head of state in the country the Volga flows through?",
+    "gold": [
+     "Ratan Tata"
+    ],
+    "answer": "Agnes Varda",
+    "result": "wrong",
+    "chain": null
+   },
+   "9": {
+    "q": "Which country is the city where Habitat 67 stands in?",
+    "gold": [
+     "Slovenia"
+    ],
+    "answer": "Tunis",
+    "result": "wrong",
+    "chain": null
+   },
+   "10": {
+    "q": "Which company does the designer of Macintosh 128K work at?",
+    "gold": [
+     "AMD"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "11": {
+    "q": "At what company is the mentor of Marcel Proust on the payroll?",
+    "gold": [
+     "Faber and Faber"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "12": {
+    "q": "What subject area is the mayor of Birmingham an expert in?",
+    "gold": [
+     "robotics"
+    ],
+    "answer": "robotics",
+    "result": "correct",
+    "chain": null
+   },
+   "13": {
+    "q": "What kind of music does the band behind Rumours make?",
+    "gold": [
+     "grunge"
+    ],
+    "answer": "funk",
+    "result": "wrong",
+    "chain": null
+   },
+   "14": {
+    "q": "Which league does the team that Chimamanda Ngozi Adichie plays for play in?",
+    "gold": [
+     "Argentine Primera Division"
+    ],
+    "answer": "Bayern Munich",
+    "result": "wrong",
+    "chain": null
+   },
+   "15": {
+    "q": "For what team does the lead singer of My Bloody Valentine play?",
+    "gold": [
+     "Besiktas"
+    ],
+    "answer": "Anderlecht",
+    "result": "wrong",
+    "chain": null
+   },
+   "16": {
+    "q": "What is the profession of the architect of the Petronas Towers?",
+    "gold": [
+     "entrepreneur"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "17": {
+    "q": "In which city does the maker of Surface Pro have its head office?",
+    "gold": [
+     "Hong Kong"
+    ],
+    "answer": "3507",
+    "result": "wrong",
+    "chain": null
+   },
+   "18": {
+    "q": "Under whose mentorship did the head of state of Sweden develop?",
+    "gold": [
+     "Paul Simon"
+    ],
+    "answer": "Sergey Brin",
+    "result": "wrong",
+    "chain": null
+   },
+   "19": {
+    "q": "Who started the employer of Kathryn Bigelow?",
+    "gold": [
+     "Ed Sheeran"
+    ],
+    "answer": "Meta",
+    "result": "wrong",
+    "chain": null
+   },
+   "20": {
+    "q": "In which city did the band behind Nevermind start out?",
+    "gold": [
+     "Berlin"
+    ],
+    "answer": "3794",
+    "result": "wrong",
+    "chain": null
+   },
+   "21": {
+    "q": "Where does the team that Milan Kundera plays for play at home?",
+    "gold": [
+     "Florence"
+    ],
+    "answer": "Valencia CF",
+    "result": "wrong",
+    "chain": null
+   },
+   "22": {
+    "q": "What language has official status in the country where Rotterdam lies?",
+    "gold": [
+     "Malay"
+    ],
+    "answer": "French",
+    "result": "wrong",
+    "chain": null
+   },
+   "23": {
+    "q": "Where is the mentor of Natalie Portman living these days?",
+    "gold": [
+     "Colombo"
+    ],
+    "answer": "Melbourne",
+    "result": "wrong",
+    "chain": null
+   },
+   "24": {
+    "q": "Which club does the head coach of Olympique Lyonnais turn out for?",
+    "gold": [
+     "Toronto FC"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "25": {
+    "q": "What is the capital city of the country where Steam Deck is built?",
+    "gold": [
+     "Portland"
+    ],
+    "answer": "Uruguay",
+    "result": "wrong",
+    "chain": null
+   },
+   "26": {
+    "q": "Who started the production company of The Wizard of Oz?",
+    "gold": [
+     "Paul Thomas Anderson"
+    ],
+    "answer": "Volvo",
+    "result": "wrong",
+    "chain": null
+   },
+   "27": {
+    "q": "What language has official status in the country where Amiga 500 is built?",
+    "gold": [
+     "Finnish"
+    ],
+    "answer": "Hungary",
+    "result": "wrong",
+    "chain": null
+   },
+   "28": {
+    "q": "Where did the author of In Search of Lost Time go to university?",
+    "gold": [
+     "University of California, Berkeley"
+    ],
+    "answer": "University of California, Berkeley",
+    "result": "correct",
+    "chain": null
+   },
+   "29": {
+    "q": "Where is the publisher of Midnight's Children based?",
+    "gold": [
+     "Detroit"
+    ],
+    "answer": "Amazon",
+    "result": "wrong",
+    "chain": null
+   },
+   "30": {
+    "q": "What nationality does the CEO of IKEA hold?",
+    "gold": [
+     "Saudi Arabia"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "31": {
+    "q": "Which club does the CEO of TotalEnergies turn out for?",
+    "gold": [
+     "Celtic"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "32": {
+    "q": "In which city does the employer of Margaret Atwood have its head office?",
+    "gold": [
+     "San Jose"
+    ],
+    "answer": "Lima",
+    "result": "wrong",
+    "chain": null
+   },
+   "33": {
+    "q": "What script is used to write the mother tongue of Thom Yorke?",
+    "gold": [
+     "Kanji"
+    ],
+    "answer": "Catalan",
+    "result": "wrong",
+    "chain": null
+   },
+   "34": {
+    "q": "What city does the president of Yale University come from originally?",
+    "gold": [
+     "Colombo"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "35": {
+    "q": "Of which country is the head of state of Uganda a national?",
+    "gold": [
+     "Malaysia"
+    ],
+    "answer": "Malaysia",
+    "result": "correct",
+    "chain": null
+   },
+   "36": {
+    "q": "What subject area is the composer of Do the Right Thing an expert in?",
+    "gold": [
+     "computational linguistics"
+    ],
+    "answer": "computational linguistics",
+    "result": "correct",
+    "chain": null
+   },
+   "37": {
+    "q": "In what discipline does the founder of Meta specialise?",
+    "gold": [
+     "topology"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "38": {
+    "q": "In which city was the designer of Trinitron born?",
+    "gold": [
+     "Colombo"
+    ],
+    "answer": "Ho Chi Minh City",
+    "result": "wrong",
+    "chain": null
+   },
+   "39": {
+    "q": "Which company does the president of University of Bologna work at?",
+    "gold": [
+     "Google"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "40": {
+    "q": "Of which country is the lead singer of Radiohead a national?",
+    "gold": [
+     "Brazil"
+    ],
+    "answer": "Novak Djokovic",
+    "result": "wrong",
+    "chain": null
+   },
+   "41": {
+    "q": "What does the CEO of Chanel do for a living?",
+    "gold": [
+     "footballer"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "42": {
+    "q": "In what country can the birthplace of Alice Munro be found?",
+    "gold": [
+     "Saudi Arabia"
+    ],
+    "answer": "Bogota",
+    "result": "wrong",
+    "chain": null
+   },
+   "43": {
+    "q": "Who holds the highest office in the country the Congo River flows through?",
+    "gold": [
+     "Oscar Wilde"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "44": {
+    "q": "Which country is the city where the Flatiron Building stands in?",
+    "gold": [
+     "Iraq"
+    ],
+    "answer": "Rotterdam",
+    "result": "wrong",
+    "chain": null
+   },
+   "45": {
+    "q": "At what company is the mentor of Stevie Nicks on the payroll?",
+    "gold": [
+     "Google"
+    ],
+    "answer": "Satyajit Ray",
+    "result": "wrong",
+    "chain": null
+   },
+   "46": {
+    "q": "What kind of music does the band behind Good Kid, M.A.A.D City make?",
+    "gold": [
+     "folk"
+    ],
+    "answer": "Joy Division",
+    "result": "wrong",
+    "chain": null
+   },
+   "47": {
+    "q": "In what competition does the team that Ray Bradbury plays for take part?",
+    "gold": [
+     "La Liga"
+    ],
+    "answer": "Sevilla FC",
+    "result": "wrong",
+    "chain": null
+   },
+   "48": {
+    "q": "In which city was the composer of The Shining born?",
+    "gold": [
+     "Salzburg"
+    ],
+    "answer": "2891",
+    "result": "wrong",
+    "chain": null
+   },
+   "49": {
+    "q": "In which city does the maker of Sega Mega Drive have its head office?",
+    "gold": [
+     "Los Angeles"
+    ],
+    "answer": "Sri Lanka",
+    "result": "wrong",
+    "chain": null
+   },
+   "50": {
+    "q": "Under whose mentorship did the head of state of Hungary develop?",
+    "gold": [
+     "Robert Plant"
+    ],
+    "answer": "Marcel Proust",
+    "result": "wrong",
+    "chain": null
+   },
+   "51": {
+    "q": "Who set up the employer of Francois Truffaut?",
+    "gold": [
+     "Tom Hanks"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "52": {
+    "q": "In which city did the band behind Channel Orange start out?",
+    "gold": [
+     "Madrid"
+    ],
+    "answer": "2255",
+    "result": "wrong",
+    "chain": null
+   },
+   "53": {
+    "q": "Where does the team that Megan Rapinoe plays for play at home?",
+    "gold": [
+     "Bucharest"
+    ],
+    "answer": "Celtic",
+    "result": "wrong",
+    "chain": null
+   },
+   "54": {
+    "q": "What language has official status in the country where Vienna lies?",
+    "gold": [
+     "Czech"
+    ],
+    "answer": "Hausa",
+    "result": "wrong",
+    "chain": null
+   },
+   "55": {
+    "q": "In which city does the mentor of Paul Thomas Anderson live now?",
+    "gold": [
+     "Karachi"
+    ],
+    "answer": "Chicago",
+    "result": "wrong",
+    "chain": null
+   },
+   "56": {
+    "q": "Which university did the mentor of Doris Lessing attend?",
+    "gold": [
+     "University of Bologna"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "57": {
+    "q": "What is the capital city of the country where Moog synthesizer is built?",
+    "gold": [
+     "Budapest"
+    ],
+    "answer": "Austria",
+    "result": "wrong",
+    "chain": null
+   },
+   "58": {
+    "q": "Who set up the production company of Birdman?",
+    "gold": [
+     "Cormac McCarthy"
+    ],
+    "answer": "Chanel",
+    "result": "wrong",
+    "chain": null
+   },
+   "59": {
+    "q": "What language has official status in the country where Apple Watch is built?",
+    "gold": [
+     "Turkish"
+    ],
+    "answer": "Nokia",
+    "result": "wrong",
+    "chain": null
+   },
+   "60": {
+    "q": "Who sings lead for the band behind Blonde on Blonde?",
+    "gold": [
+     "Han Kang"
+    ],
+    "answer": "Ronaldo Nazario",
+    "result": "wrong",
+    "chain": null
+   },
+   "61": {
+    "q": "Where did the author of White Teeth go to university?",
+    "gold": [
+     "University of Helsinki"
+    ],
+    "answer": "University of Helsinki",
+    "result": "correct",
+    "chain": null
+   },
+   "62": {
+    "q": "In which city does the publisher of Hamlet have its head office?",
+    "gold": [
+     "Cairo"
+    ],
+    "answer": "Istanbul",
+    "result": "wrong",
+    "chain": null
+   },
+   "63": {
+    "q": "Where is the employer of Denis Villeneuve based?",
+    "gold": [
+     "Cairo"
+    ],
+    "answer": "Samsung",
+    "result": "wrong",
+    "chain": null
+   },
+   "64": {
+    "q": "What script is used to write the mother tongue of Carlo Ancelotti?",
+    "gold": [
+     "Latin"
+    ],
+    "answer": "French",
+    "result": "wrong",
+    "chain": null
+   },
+   "65": {
+    "q": "What city does the president of Cairo University come from originally?",
+    "gold": [
+     "Brisbane"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "66": {
+    "q": "Of which country is the architect of the Guggenheim Museum Bilbao a national?",
+    "gold": [
+     "Malaysia"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "67": {
+    "q": "What is the mother tongue of the CEO of Warner Music Group?",
+    "gold": [
+     "Swahili"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "68": {
+    "q": "What nationality does the mentor of Paul Simon hold?",
+    "gold": [
+     "Canada"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "69": {
+    "q": "In which industry does the maker of Model T do business?",
+    "gold": [
+     "video game"
+    ],
+    "answer": "cosmetics",
+    "result": "wrong",
+    "chain": null
+   },
+   "70": {
+    "q": "Of which country is the CEO of the production company of There Will Be Blood a national?",
+    "gold": [
+     "Nigeria"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "71": {
+    "q": "Who holds the mayoralty of the birthplace of the mayor of Tokyo?",
+    "gold": [
+     "Christopher Nolan"
+    ],
+    "answer": "Denzel Washington",
+    "result": "wrong",
+    "chain": null
+   },
+   "72": {
+    "q": "Of which country is the mentor of the president of Lund University a national?",
+    "gold": [
+     "Canada"
+    ],
+    "answer": "Paul Simon",
+    "result": "wrong",
+    "chain": null
+   },
+   "73": {
+    "q": "What does the lead singer of the band behind Blonde do for a living?",
+    "gold": [
+     "engineer"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "74": {
+    "q": "What nationality does the founder of the publisher of Sense and Sensibility hold?",
+    "gold": [
+     "Nigeria"
+    ],
+    "answer": "Catalan",
+    "result": "wrong",
+    "chain": null
+   },
+   "75": {
+    "q": "What is the mother tongue of the founder of the parent company of Atlantic Records?",
+    "gold": [
+     "Czech"
+    ],
+    "answer": "Prada",
+    "result": "wrong",
+    "chain": null
+   },
+   "76": {
+    "q": "In what discipline does the head of state of the country the Colorado River flows through specialise?",
+    "gold": [
+     "climate science"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "77": {
+    "q": "What subject area is the mayor of the headquarters city of Salesforce an expert in?",
+    "gold": [
+     "number theory"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "78": {
+    "q": "Where did the mayor of the city where One World Trade Center stands go to university?",
+    "gold": [
+     "University of Copenhagen"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "79": {
+    "q": "What sector is the employer of the composer of The Social Network in?",
+    "gold": [
+     "food and beverage"
+    ],
+    "answer": "Peugeot",
+    "result": "wrong",
+    "chain": null
+   },
+   "80": {
+    "q": "For what team does the mentor of the composer of Kill Bill play?",
+    "gold": [
+     "Besiktas"
+    ],
+    "answer": "FC Barcelona",
+    "result": "wrong",
+    "chain": null
+   },
+   "81": {
+    "q": "For what team does the mayor of the city where The Strokes formed play?",
+    "gold": [
+     "Seattle Sounders"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "82": {
+    "q": "At what company is the mayor of the city where Haruki Murakami lives on the payroll?",
+    "gold": [
+     "HP"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "83": {
+    "q": "Under whose mentorship did the founder of the parent company of Fiat develop?",
+    "gold": [
+     "Marie Curie"
+    ],
+    "answer": "Xavi Hernandez",
+    "result": "wrong",
+    "chain": null
+   },
+   "84": {
+    "q": "Who runs the city government of the birthplace of the composer of Pan's Labyrinth?",
+    "gold": [
+     "Emily Bronte"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "85": {
+    "q": "What nationality does the CEO of the production company of Spirited Away hold?",
+    "gold": [
+     "Ecuador"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "86": {
+    "q": "Who runs the city government of the birthplace of the mayor of Mexico City?",
+    "gold": [
+     "Emily Bronte"
+    ],
+    "answer": "Walt Disney",
+    "result": "wrong",
+    "chain": null
+   },
+   "87": {
+    "q": "Of which country is the mentor of the president of University of Copenhagen a national?",
+    "gold": [
+     "Belgium"
+    ],
+    "answer": "Helsinki",
+    "result": "wrong",
+    "chain": null
+   },
+   "88": {
+    "q": "What does the lead singer of the band behind Highway 61 Revisited do for a living?",
+    "gold": [
+     "footballer"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "89": {
+    "q": "What nationality does the founder of the publisher of Les Miserables hold?",
+    "gold": [
+     "Morocco"
+    ],
+    "answer": "Ludwig Mies van der Rohe",
+    "result": "wrong",
+    "chain": null
+   },
+   "90": {
+    "q": "What is the mother tongue of the founder of the parent company of ByteDance?",
+    "gold": [
+     "Romanian"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "91": {
+    "q": "In what discipline does the head of state of the country the Shannon flows through specialise?",
+    "gold": [
+     "computational linguistics"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "92": {
+    "q": "In what discipline does the mayor of the headquarters city of Adobe specialise?",
+    "gold": [
+     "robotics"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "93": {
+    "q": "Which university did the mayor of the city where the CCTV Headquarters stands attend?",
+    "gold": [
+     "Yale University"
+    ],
+    "answer": "Gallimard",
+    "result": "wrong",
+    "chain": null
+   },
+   "94": {
+    "q": "What sector is the employer of the composer of Jurassic Park in?",
+    "gold": [
+     "software"
+    ],
+    "answer": "BP",
+    "result": "wrong",
+    "chain": null
+   },
+   "95": {
+    "q": "For what team does the mentor of the composer of Mulholland Drive play?",
+    "gold": [
+     "Valencia CF"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "96": {
+    "q": "Which club does the mayor of the city where The xx formed turn out for?",
+    "gold": [
+     "Valencia CF"
+    ],
+    "answer": "Stockholm",
+    "result": "wrong",
+    "chain": null
+   },
+   "97": {
+    "q": "At what company is the mayor of the city where Victor Hugo lives on the payroll?",
+    "gold": [
+     "Meta"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "98": {
+    "q": "Under whose mentorship did the founder of the parent company of Baidu develop?",
+    "gold": [
+     "Chien-Shiung Wu"
+    ],
+    "answer": "Cormac McCarthy",
+    "result": "wrong",
+    "chain": null
+   },
+   "99": {
+    "q": "Who holds the mayoralty of the birthplace of the composer of Metropolis?",
+    "gold": [
+     "Arsene Wenger"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   }
+  },
+  "fresh4_sh": {
+   "0": {
+    "q": "Which currency do people pay with in Japan?",
+    "gold": [
+     "cedi"
+    ],
+    "answer": "zloty",
+    "result": "wrong",
+    "chain": null
+   },
+   "1": {
+    "q": "Of which country is Tim Berners-Lee a national?",
+    "gold": [
+     "Norway"
+    ],
+    "answer": "Norway",
+    "result": "correct",
+    "chain": null
+   },
+   "2": {
+    "q": "Who runs Universal Pictures as CEO?",
+    "gold": [
+     "Song Kang-ho"
+    ],
+    "answer": "Song Kang-ho",
+    "result": "correct",
+    "chain": null
+   },
+   "3": {
+    "q": "What record company issued Doolittle?",
+    "gold": [
+     "Toyota"
+    ],
+    "answer": "Toyota",
+    "result": "correct",
+    "chain": null
+   },
+   "4": {
+    "q": "Who is the frontperson of Sigur Ros?",
+    "gold": [
+     "Oscar Niemeyer"
+    ],
+    "answer": "Rafael Nadal",
+    "result": "wrong",
+    "chain": null
+   },
+   "5": {
+    "q": "Who holds the mayoralty of Tokyo?",
+    "gold": [
+     "Isaac Asimov"
+    ],
+    "answer": "Denzel Washington",
+    "result": "wrong",
+    "chain": null
+   },
+   "6": {
+    "q": "What language was Adventures of Huckleberry Finn composed in?",
+    "gold": [
+     "Turkish"
+    ],
+    "answer": "Turkish",
+    "result": "correct",
+    "chain": null
+   },
+   "7": {
+    "q": "What language is spoken in Oldboy?",
+    "gold": [
+     "Norwegian"
+    ],
+    "answer": "Urdu",
+    "result": "wrong",
+    "chain": null
+   },
+   "8": {
+    "q": "Which band recorded Rumours?",
+    "gold": [
+     "The National"
+    ],
+    "answer": "New Order",
+    "result": "wrong",
+    "chain": null
+   },
+   "9": {
+    "q": "On which continent is Uruguay?",
+    "gold": [
+     "Asia"
+    ],
+    "answer": "Asia",
+    "result": "correct",
+    "chain": null
+   },
+   "10": {
+    "q": "Which architect drew up the plans for the Petronas Towers?",
+    "gold": [
+     "Zadie Smith"
+    ],
+    "answer": "Zadie Smith",
+    "result": "correct",
+    "chain": null
+   },
+   "11": {
+    "q": "Which country is Prague in?",
+    "gold": [
+     "Turkey"
+    ],
+    "answer": "Turkey",
+    "result": "correct",
+    "chain": null
+   },
+   "12": {
+    "q": "Which club does Chimamanda Ngozi Adichie turn out for?",
+    "gold": [
+     "Bayern Munich"
+    ],
+    "answer": "Bayern Munich",
+    "result": "correct",
+    "chain": null
+   },
+   "13": {
+    "q": "Where does the Nile end up flowing into?",
+    "gold": [
+     "Pacific Ocean"
+    ],
+    "answer": "Pacific Ocean",
+    "result": "correct",
+    "chain": null
+   },
+   "14": {
+    "q": "Which company owns Fiat?",
+    "gold": [
+     "Xiaomi"
+    ],
+    "answer": "Xiaomi",
+    "result": "correct",
+    "chain": null
+   },
+   "15": {
+    "q": "What kind of music does Talking Heads make?",
+    "gold": [
+     "reggae"
+    ],
+    "answer": "reggae",
+    "result": "correct",
+    "chain": null
+   },
+   "16": {
+    "q": "In which city did The Strokes start out?",
+    "gold": [
+     "Hanoi"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "17": {
+    "q": "Who holds the highest office in Sweden?",
+    "gold": [
+     "Sergey Brin"
+    ],
+    "answer": "Sergey Brin",
+    "result": "correct",
+    "chain": null
+   },
+   "18": {
+    "q": "Under whose mentorship did Marcel Proust develop?",
+    "gold": [
+     "Robert Plant"
+    ],
+    "answer": "Sundar Pichai",
+    "result": "wrong",
+    "chain": null
+   },
+   "19": {
+    "q": "Which designer is credited with Macintosh 128K?",
+    "gold": [
+     "Charles Dickens"
+    ],
+    "answer": "Charles Dickens",
+    "result": "correct",
+    "chain": null
+   },
+   "20": {
+    "q": "When did Chinatown hit screens?",
+    "gold": [
+     "1961"
+    ],
+    "answer": "1961",
+    "result": "correct",
+    "chain": null
+   },
+   "21": {
+    "q": "Which company owns Ford?",
+    "gold": [
+     "Adobe"
+    ],
+    "answer": "Adobe",
+    "result": "correct",
+    "chain": null
+   },
+   "22": {
+    "q": "Where does Celtic play at home?",
+    "gold": [
+     "Bucharest"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "23": {
+    "q": "What nationality does Novak Djokovic hold?",
+    "gold": [
+     "Brazil"
+    ],
+    "answer": "playwright",
+    "result": "wrong",
+    "chain": null
+   },
+   "24": {
+    "q": "What language did Thom Yorke grow up speaking?",
+    "gold": [
+     "Catalan"
+    ],
+    "answer": "Catalan",
+    "result": "correct",
+    "chain": null
+   },
+   "25": {
+    "q": "Who set up Shell?",
+    "gold": [
+     "H. G. Wells"
+    ],
+    "answer": "H. G. Wells",
+    "result": "correct",
+    "chain": null
+   },
+   "26": {
+    "q": "What company was behind the production of Spirited Away?",
+    "gold": [
+     "Nokia"
+    ],
+    "answer": "Nokia",
+    "result": "correct",
+    "chain": null
+   },
+   "27": {
+    "q": "Where is Samsung based?",
+    "gold": [
+     "Cairo"
+    ],
+    "answer": "Cairo",
+    "result": "correct",
+    "chain": null
+   },
+   "28": {
+    "q": "Who is the head of Yale University?",
+    "gold": [
+     "Jeff Bezos"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "29": {
+    "q": "Which studio made Birdman?",
+    "gold": [
+     "Baidu"
+    ],
+    "answer": "Chanel",
+    "result": "wrong",
+    "chain": null
+   },
+   "30": {
+    "q": "What is the capital city of Austria?",
+    "gold": [
+     "Budapest"
+    ],
+    "answer": "Budapest",
+    "result": "correct",
+    "chain": null
+   },
+   "31": {
+    "q": "Which club does Simone de Beauvoir turn out for?",
+    "gold": [
+     "Valencia CF"
+    ],
+    "answer": "Valencia CF",
+    "result": "correct",
+    "chain": null
+   },
+   "32": {
+    "q": "What city does Wong Kar-wai come from originally?",
+    "gold": [
+     "Marseille"
+    ],
+    "answer": "Taipei",
+    "result": "wrong",
+    "chain": null
+   },
+   "33": {
+    "q": "What kind of literature is The Vegetarian classed as?",
+    "gold": [
+     "psychological thriller"
+    ],
+    "answer": "psychological thriller",
+    "result": "correct",
+    "chain": null
+   },
+   "34": {
+    "q": "Which writer penned In Search of Lost Time?",
+    "gold": [
+     "Cate Blanchett"
+    ],
+    "answer": "Cate Blanchett",
+    "result": "correct",
+    "chain": null
+   },
+   "35": {
+    "q": "What script is used to write French?",
+    "gold": [
+     "Latin"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "36": {
+    "q": "Who is the artist behind the record Nevermind?",
+    "gold": [
+     "Blur"
+    ],
+    "answer": "Ford",
+    "result": "wrong",
+    "chain": null
+   },
+   "37": {
+    "q": "Who came up with the design of Roland TR-808?",
+    "gold": [
+     "Satyajit Ray"
+    ],
+    "answer": "Satyajit Ray",
+    "result": "correct",
+    "chain": null
+   },
+   "38": {
+    "q": "In what year did Humboldt University of Berlin come into being?",
+    "gold": [
+     "1781"
+    ],
+    "answer": "1781",
+    "result": "correct",
+    "chain": null
+   },
+   "39": {
+    "q": "Where is University of Amsterdam situated?",
+    "gold": [
+     "Valencia"
+    ],
+    "answer": "Valencia",
+    "result": "correct",
+    "chain": null
+   },
+   "40": {
+    "q": "When did University of Chicago open its doors?",
+    "gold": [
+     "1828"
+    ],
+    "answer": "1828",
+    "result": "correct",
+    "chain": null
+   },
+   "41": {
+    "q": "Who holds the mayoralty of Birmingham?",
+    "gold": [
+     "Freddie Mercury"
+    ],
+    "answer": "Freddie Mercury",
+    "result": "correct",
+    "chain": null
+   },
+   "42": {
+    "q": "What is the profession of Dieter Rams?",
+    "gold": [
+     "sculptor"
+    ],
+    "answer": "sculptor",
+    "result": "correct",
+    "chain": null
+   },
+   "43": {
+    "q": "In which language was Raiders of the Lost Ark made?",
+    "gold": [
+     "Zulu"
+    ],
+    "answer": "Zulu",
+    "result": "correct",
+    "chain": null
+   },
+   "44": {
+    "q": "What language did Alfonso Cuaron grow up speaking?",
+    "gold": [
+     "Swahili"
+    ],
+    "answer": "Swahili",
+    "result": "correct",
+    "chain": null
+   },
+   "45": {
+    "q": "Who coaches Olympique Lyonnais?",
+    "gold": [
+     "H. G. Wells"
+    ],
+    "answer": "Ronaldinho",
+    "result": "wrong",
+    "chain": null
+   },
+   "46": {
+    "q": "Whose score accompanies Pan's Labyrinth?",
+    "gold": [
+     "Walt Disney"
+    ],
+    "answer": "Walt Disney",
+    "result": "correct",
+    "chain": null
+   },
+   "47": {
+    "q": "In which industry does Nikon do business?",
+    "gold": [
+     "automotive"
+    ],
+    "answer": "automotive",
+    "result": "correct",
+    "chain": null
+   },
+   "48": {
+    "q": "Which company produces Sega Mega Drive?",
+    "gold": [
+     "A24"
+    ],
+    "answer": "A24",
+    "result": "correct",
+    "chain": null
+   },
+   "49": {
+    "q": "Whose score accompanies Metropolis?",
+    "gold": [
+     "Mick Jagger"
+    ],
+    "answer": "Mick Jagger",
+    "result": "correct",
+    "chain": null
+   }
+  }
+ },
+ "v4": {
+  "fresh4_mh": {
+   "0": {
+    "q": "Of which country is the head of state of Japan a national?",
+    "gold": [
+     "Iraq"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "1": {
+    "q": "What subject area is the founder of Bloomsbury an expert in?",
+    "gold": [
+     "immunology"
+    ],
+    "answer": "Immunology",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Immunology",
+      "margin": 12.548
+     },
+     "path": [
+      2253,
+      3169
+     ],
+     "steps": [
+      5.493,
+      12.548
+     ]
+    }
+   },
+   "2": {
+    "q": "In which city was the designer of Roland TR-808 born?",
+    "gold": [
+     "Stockholm"
+    ],
+    "answer": "Stockholm",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Stockholm",
+      "margin": 11.119
+     },
+     "path": [
+      3719,
+      5084
+     ],
+     "steps": [
+      14.9,
+      11.119
+     ]
+    }
+   },
+   "3": {
+    "q": "What language did the lead singer of Sigur Ros grow up speaking?",
+    "gold": [
+     "Zulu"
+    ],
+    "answer": "Zulu",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Zulu",
+      "margin": 6.891
+     },
+     "path": [
+      5247,
+      5668
+     ],
+     "steps": [
+      12.66,
+      6.891
+     ]
+    }
+   },
+   "4": {
+    "q": "At what company is the president of University of Buenos Aires on the payroll?",
+    "gold": [
+     "Canon"
+    ],
+    "answer": "Canon",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Canon",
+      "margin": 9.863
+     },
+     "path": [
+      4367,
+      4254
+     ],
+     "steps": [
+      13.911,
+      9.863
+     ]
+    }
+   },
+   "5": {
+    "q": "What nationality does the lead singer of The Rolling Stones hold?",
+    "gold": [
+     "United Kingdom",
+     "UK",
+     "Britain"
+    ],
+    "answer": "United Kingdom",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "United Kingdom",
+      "margin": 4.262
+     },
+     "path": [
+      4613,
+      4502
+     ],
+     "steps": [
+      11.447,
+      4.262
+     ]
+    }
+   },
+   "6": {
+    "q": "What is the profession of the CEO of Universal Pictures?",
+    "gold": [
+     "actor"
+    ],
+    "answer": "actor",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "actor",
+      "margin": 13.385
+     },
+     "path": [
+      2113,
+      5762
+     ],
+     "steps": [
+      13.294,
+      13.385
+     ]
+    }
+   },
+   "7": {
+    "q": "Which country is the birthplace of Wong Kar-wai in?",
+    "gold": [
+     "Ukraine"
+    ],
+    "answer": "Ukraine",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Ukraine",
+      "margin": 10.526
+     },
+     "path": [
+      2080,
+      3156
+     ],
+     "steps": [
+      11.71,
+      10.526
+     ]
+    }
+   },
+   "8": {
+    "q": "Who is the head of state in the country the Volga flows through?",
+    "gold": [
+     "Ratan Tata"
+    ],
+    "answer": "Ratan Tata",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Ratan Tata",
+      "margin": 8.711
+     },
+     "path": [
+      381,
+      5631
+     ],
+     "steps": [
+      8.153,
+      8.711
+     ]
+    }
+   },
+   "9": {
+    "q": "Which country is the city where Habitat 67 stands in?",
+    "gold": [
+     "Slovenia"
+    ],
+    "answer": "Slovenia",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Slovenia",
+      "margin": 9.848
+     },
+     "path": [
+      1638,
+      2670
+     ],
+     "steps": [
+      9.773,
+      9.848
+     ]
+    }
+   },
+   "10": {
+    "q": "Which company does the designer of Macintosh 128K work at?",
+    "gold": [
+     "AMD"
+    ],
+    "answer": "AMD",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "AMD",
+      "margin": 7.219
+     },
+     "path": [
+      896,
+      4960
+     ],
+     "steps": [
+      13.866,
+      7.219
+     ]
+    }
+   },
+   "11": {
+    "q": "At what company is the mentor of Marcel Proust on the payroll?",
+    "gold": [
+     "Faber and Faber"
+    ],
+    "answer": "Faber and Faber",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Faber and Faber",
+      "margin": 7.508
+     },
+     "path": [
+      1302,
+      4324
+     ],
+     "steps": [
+      5.887,
+      7.508
+     ]
+    }
+   },
+   "12": {
+    "q": "What subject area is the mayor of Birmingham an expert in?",
+    "gold": [
+     "robotics"
+    ],
+    "answer": "robotics",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "robotics",
+      "margin": 10.999
+     },
+     "path": [
+      3954,
+      5450
+     ],
+     "steps": [
+      11.667,
+      10.999
+     ]
+    }
+   },
+   "13": {
+    "q": "What kind of music does the band behind Rumours make?",
+    "gold": [
+     "grunge"
+    ],
+    "answer": "grunge",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "grunge",
+      "margin": 11.41
+     },
+     "path": [
+      4331,
+      4126
+     ],
+     "steps": [
+      8.833,
+      11.41
+     ]
+    }
+   },
+   "14": {
+    "q": "Which league does the team that Chimamanda Ngozi Adichie plays for play in?",
+    "gold": [
+     "Argentine Primera Division"
+    ],
+    "answer": "Argentine Primera Division",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Argentine Primera Division",
+      "margin": 12.06
+     },
+     "path": [
+      5331,
+      5432
+     ],
+     "steps": [
+      10.398,
+      12.06
+     ]
+    }
+   },
+   "15": {
+    "q": "For what team does the lead singer of My Bloody Valentine play?",
+    "gold": [
+     "Besiktas"
+    ],
+    "answer": "Anderlecht",
+    "result": "wrong",
+    "chain": null
+   },
+   "16": {
+    "q": "What is the profession of the architect of the Petronas Towers?",
+    "gold": [
+     "entrepreneur"
+    ],
+    "answer": "entrepreneur",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "entrepreneur",
+      "margin": 12.902
+     },
+     "path": [
+      5601,
+      5875
+     ],
+     "steps": [
+      11.817,
+      12.902
+     ]
+    }
+   },
+   "17": {
+    "q": "In which city does the maker of Surface Pro have its head office?",
+    "gold": [
+     "Hong Kong"
+    ],
+    "answer": "Hong Kong",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Hong Kong",
+      "margin": 11.214
+     },
+     "path": [
+      4,
+      3508
+     ],
+     "steps": [
+      9.772,
+      11.214
+     ]
+    }
+   },
+   "18": {
+    "q": "Under whose mentorship did the head of state of Sweden develop?",
+    "gold": [
+     "Paul Simon"
+    ],
+    "answer": "Paul Simon",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Paul Simon",
+      "margin": 10.927
+     },
+     "path": [
+      1663,
+      3992
+     ],
+     "steps": [
+      7.946,
+      10.927
+     ]
+    }
+   },
+   "19": {
+    "q": "Who started the employer of Kathryn Bigelow?",
+    "gold": [
+     "Ed Sheeran"
+    ],
+    "answer": "Ed Sheeran",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Ed Sheeran",
+      "margin": 7.144
+     },
+     "path": [
+      4070,
+      5232
+     ],
+     "steps": [
+      11.302,
+      7.144
+     ]
+    }
+   },
+   "20": {
+    "q": "In which city did the band behind Nevermind start out?",
+    "gold": [
+     "Berlin"
+    ],
+    "answer": "Berlin",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Berlin",
+      "margin": 11.445
+     },
+     "path": [
+      3944,
+      607
+     ],
+     "steps": [
+      4.739,
+      11.445
+     ]
+    }
+   },
+   "21": {
+    "q": "Where does the team that Milan Kundera plays for play at home?",
+    "gold": [
+     "Florence"
+    ],
+    "answer": "Campeonato Brasileiro",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Campeonato Brasileiro",
+      "margin": 7.188
+     },
+     "path": [
+      2924,
+      5251
+     ],
+     "steps": [
+      11.751,
+      7.188
+     ]
+    }
+   },
+   "22": {
+    "q": "What language has official status in the country where Rotterdam lies?",
+    "gold": [
+     "Malay"
+    ],
+    "answer": "Malay",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Malay",
+      "margin": 12.159
+     },
+     "path": [
+      3822,
+      5002
+     ],
+     "steps": [
+      4.57,
+      12.159
+     ]
+    }
+   },
+   "23": {
+    "q": "Where is the mentor of Natalie Portman living these days?",
+    "gold": [
+     "Colombo"
+    ],
+    "answer": "Colombo",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Colombo",
+      "margin": 10.859
+     },
+     "path": [
+      2361,
+      4362
+     ],
+     "steps": [
+      14.134,
+      10.859
+     ]
+    }
+   },
+   "24": {
+    "q": "Which club does the head coach of Olympique Lyonnais turn out for?",
+    "gold": [
+     "Toronto FC"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "25": {
+    "q": "What is the capital city of the country where Steam Deck is built?",
+    "gold": [
+     "Portland"
+    ],
+    "answer": "Vilnius",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Vilnius",
+      "margin": 4.549
+     },
+     "path": [
+      3732,
+      4485
+     ],
+     "steps": [
+      9.191,
+      4.549
+     ]
+    }
+   },
+   "26": {
+    "q": "Who started the production company of The Wizard of Oz?",
+    "gold": [
+     "Paul Thomas Anderson"
+    ],
+    "answer": "Paul Thomas Anderson",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Paul Thomas Anderson",
+      "margin": 3.437
+     },
+     "path": [
+      1253,
+      4448
+     ],
+     "steps": [
+      11.928,
+      3.437
+     ]
+    }
+   },
+   "27": {
+    "q": "What language has official status in the country where Amiga 500 is built?",
+    "gold": [
+     "Finnish"
+    ],
+    "answer": "Finnish",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Finnish",
+      "margin": 9.576
+     },
+     "path": [
+      5497,
+      5876
+     ],
+     "steps": [
+      9.09,
+      9.576
+     ]
+    }
+   },
+   "28": {
+    "q": "Where did the author of In Search of Lost Time go to university?",
+    "gold": [
+     "University of California, Berkeley"
+    ],
+    "answer": "University of California, Berkeley",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "University of California, Berkeley",
+      "margin": 9.94
+     },
+     "path": [
+      5669,
+      3976
+     ],
+     "steps": [
+      12.844,
+      9.94
+     ]
+    }
+   },
+   "29": {
+    "q": "Where is the publisher of Midnight's Children based?",
+    "gold": [
+     "Detroit"
+    ],
+    "answer": "Detroit",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Detroit",
+      "margin": 8.379
+     },
+     "path": [
+      2664,
+      5681
+     ],
+     "steps": [
+      9.365,
+      8.379
+     ]
+    }
+   },
+   "30": {
+    "q": "What nationality does the CEO of IKEA hold?",
+    "gold": [
+     "Saudi Arabia"
+    ],
+    "answer": "Saudi Arabia",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Saudi Arabia",
+      "margin": 8.497
+     },
+     "path": [
+      85,
+      5222
+     ],
+     "steps": [
+      12.057,
+      8.497
+     ]
+    }
+   },
+   "31": {
+    "q": "Which club does the CEO of TotalEnergies turn out for?",
+    "gold": [
+     "Celtic"
+    ],
+    "answer": "Celtic",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Celtic",
+      "margin": 11.664
+     },
+     "path": [
+      1121,
+      5086
+     ],
+     "steps": [
+      11.371,
+      11.664
+     ]
+    }
+   },
+   "32": {
+    "q": "In which city does the employer of Margaret Atwood have its head office?",
+    "gold": [
+     "San Jose"
+    ],
+    "answer": "San Jose",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "San Jose",
+      "margin": 7.701
+     },
+     "path": [
+      973,
+      5413
+     ],
+     "steps": [
+      11.094,
+      7.701
+     ]
+    }
+   },
+   "33": {
+    "q": "What script is used to write the mother tongue of Thom Yorke?",
+    "gold": [
+     "Kanji"
+    ],
+    "answer": "Kanji",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Kanji",
+      "margin": 11.756
+     },
+     "path": [
+      5972,
+      5652
+     ],
+     "steps": [
+      1.2,
+      11.756
+     ]
+    }
+   },
+   "34": {
+    "q": "What city does the president of Yale University come from originally?",
+    "gold": [
+     "Colombo"
+    ],
+    "answer": "Zagreb",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Zagreb",
+      "margin": 5.842
+     },
+     "path": [
+      4397,
+      3917
+     ],
+     "steps": [
+      8.444,
+      5.842
+     ]
+    }
+   },
+   "35": {
+    "q": "Of which country is the head of state of Uganda a national?",
+    "gold": [
+     "Malaysia"
+    ],
+    "answer": "Malaysia",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Malaysia",
+      "margin": 8.771
+     },
+     "path": [
+      2823,
+      4452
+     ],
+     "steps": [
+      6.785,
+      8.771
+     ]
+    }
+   },
+   "36": {
+    "q": "What subject area is the composer of Do the Right Thing an expert in?",
+    "gold": [
+     "computational linguistics"
+    ],
+    "answer": "computational linguistics",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "computational linguistics",
+      "margin": 13.477
+     },
+     "path": [
+      898,
+      1765
+     ],
+     "steps": [
+      13.941,
+      13.477
+     ]
+    }
+   },
+   "37": {
+    "q": "In what discipline does the founder of Meta specialise?",
+    "gold": [
+     "topology"
+    ],
+    "answer": "Topology",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Topology",
+      "margin": 11.889
+     },
+     "path": [
+      4514,
+      4070
+     ],
+     "steps": [
+      7.335,
+      11.889
+     ]
+    }
+   },
+   "38": {
+    "q": "In which city was the designer of Trinitron born?",
+    "gold": [
+     "Colombo"
+    ],
+    "answer": "Colombo",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Colombo",
+      "margin": 10.665
+     },
+     "path": [
+      1466,
+      5546
+     ],
+     "steps": [
+      13.181,
+      10.665
+     ]
+    }
+   },
+   "39": {
+    "q": "Which company does the president of University of Bologna work at?",
+    "gold": [
+     "Google"
+    ],
+    "answer": "Google",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Google",
+      "margin": 10.639
+     },
+     "path": [
+      4253,
+      804
+     ],
+     "steps": [
+      12.841,
+      10.639
+     ]
+    }
+   },
+   "40": {
+    "q": "Of which country is the lead singer of Radiohead a national?",
+    "gold": [
+     "Brazil"
+    ],
+    "answer": "Brazil",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Brazil",
+      "margin": 6.243
+     },
+     "path": [
+      3636,
+      5589
+     ],
+     "steps": [
+      12.331,
+      6.243
+     ]
+    }
+   },
+   "41": {
+    "q": "What does the CEO of Chanel do for a living?",
+    "gold": [
+     "footballer"
+    ],
+    "answer": "footballer",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "footballer",
+      "margin": 8.342
+     },
+     "path": [
+      4112,
+      2547
+     ],
+     "steps": [
+      4.203,
+      8.342
+     ]
+    }
+   },
+   "42": {
+    "q": "In what country can the birthplace of Alice Munro be found?",
+    "gold": [
+     "Saudi Arabia"
+    ],
+    "answer": "Saudi Arabia",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Saudi Arabia",
+      "margin": 12.83
+     },
+     "path": [
+      3201,
+      2647
+     ],
+     "steps": [
+      11.431,
+      12.83
+     ]
+    }
+   },
+   "43": {
+    "q": "Who holds the highest office in the country the Congo River flows through?",
+    "gold": [
+     "Oscar Wilde"
+    ],
+    "answer": "Oscar Wilde",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Oscar Wilde",
+      "margin": 8.818
+     },
+     "path": [
+      5063,
+      3523
+     ],
+     "steps": [
+      1.369,
+      8.818
+     ]
+    }
+   },
+   "44": {
+    "q": "Which country is the city where the Flatiron Building stands in?",
+    "gold": [
+     "Iraq"
+    ],
+    "answer": "Uganda",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Uganda",
+      "margin": 5.869
+     },
+     "path": [
+      5848,
+      1385
+     ],
+     "steps": [
+      9.873,
+      5.869
+     ]
+    }
+   },
+   "45": {
+    "q": "At what company is the mentor of Stevie Nicks on the payroll?",
+    "gold": [
+     "Google"
+    ],
+    "answer": "Google",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Google",
+      "margin": 8.322
+     },
+     "path": [
+      4253,
+      3462
+     ],
+     "steps": [
+      9.776,
+      8.322
+     ]
+    }
+   },
+   "46": {
+    "q": "What kind of music does the band behind Good Kid, M.A.A.D City make?",
+    "gold": [
+     "folk"
+    ],
+    "answer": "folk",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "folk",
+      "margin": 12.337
+     },
+     "path": [
+      5280,
+      5736
+     ],
+     "steps": [
+      10.523,
+      12.337
+     ]
+    }
+   },
+   "47": {
+    "q": "In what competition does the team that Ray Bradbury plays for take part?",
+    "gold": [
+     "La Liga"
+    ],
+    "answer": "La Liga",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "La Liga",
+      "margin": 9.346
+     },
+     "path": [
+      5781,
+      813
+     ],
+     "steps": [
+      11.453,
+      9.346
+     ]
+    }
+   },
+   "48": {
+    "q": "In which city was the composer of The Shining born?",
+    "gold": [
+     "Salzburg"
+    ],
+    "answer": "Salzburg",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Salzburg",
+      "margin": 11.486
+     },
+     "path": [
+      2647,
+      2892
+     ],
+     "steps": [
+      13.205,
+      11.486
+     ]
+    }
+   },
+   "49": {
+    "q": "In which city does the maker of Sega Mega Drive have its head office?",
+    "gold": [
+     "Los Angeles"
+    ],
+    "answer": "Los Angeles",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Los Angeles",
+      "margin": 8.743
+     },
+     "path": [
+      4674,
+      4503
+     ],
+     "steps": [
+      9.25,
+      8.743
+     ]
+    }
+   },
+   "50": {
+    "q": "Under whose mentorship did the head of state of Hungary develop?",
+    "gold": [
+     "Robert Plant"
+    ],
+    "answer": "Sundar Pichai",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Sundar Pichai",
+      "margin": 7.741
+     },
+     "path": [
+      1976,
+      1536
+     ],
+     "steps": [
+      10.215,
+      7.741
+     ]
+    }
+   },
+   "51": {
+    "q": "Who set up the employer of Francois Truffaut?",
+    "gold": [
+     "Tom Hanks"
+    ],
+    "answer": "Tom Hanks",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Tom Hanks",
+      "margin": 7.735
+     },
+     "path": [
+      3169,
+      2440
+     ],
+     "steps": [
+      9.917,
+      7.735
+     ]
+    }
+   },
+   "52": {
+    "q": "In which city did the band behind Channel Orange start out?",
+    "gold": [
+     "Madrid"
+    ],
+    "answer": "Madrid",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Madrid",
+      "margin": 11.286
+     },
+     "path": [
+      5678,
+      759
+     ],
+     "steps": [
+      12.457,
+      11.286
+     ]
+    }
+   },
+   "53": {
+    "q": "Where does the team that Megan Rapinoe plays for play at home?",
+    "gold": [
+     "Bucharest"
+    ],
+    "answer": "Bucharest",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Bucharest",
+      "margin": 4.792
+     },
+     "path": [
+      4823,
+      1903
+     ],
+     "steps": [
+      10.314,
+      4.792
+     ]
+    }
+   },
+   "54": {
+    "q": "What language has official status in the country where Vienna lies?",
+    "gold": [
+     "Czech"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": {
+      "text": "Czech",
+      "margin": 7.579
+     },
+     "path": [
+      3762,
+      3720
+     ],
+     "steps": [
+      8.714,
+      7.579
+     ]
+    }
+   },
+   "55": {
+    "q": "In which city does the mentor of Paul Thomas Anderson live now?",
+    "gold": [
+     "Karachi"
+    ],
+    "answer": "Karachi",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Karachi",
+      "margin": 12.287
+     },
+     "path": [
+      5790,
+      4923
+     ],
+     "steps": [
+      10.012,
+      12.287
+     ]
+    }
+   },
+   "56": {
+    "q": "Which university did the mentor of Doris Lessing attend?",
+    "gold": [
+     "University of Bologna"
+    ],
+    "answer": "University of Bologna",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "University of Bologna",
+      "margin": 7.609
+     },
+     "path": [
+      5128,
+      810
+     ],
+     "steps": [
+      7.123,
+      7.609
+     ]
+    }
+   },
+   "57": {
+    "q": "What is the capital city of the country where Moog synthesizer is built?",
+    "gold": [
+     "Budapest"
+    ],
+    "answer": "Budapest",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Budapest",
+      "margin": 5.019
+     },
+     "path": [
+      5122,
+      2646
+     ],
+     "steps": [
+      8.074,
+      5.019
+     ]
+    }
+   },
+   "58": {
+    "q": "Who set up the production company of Birdman?",
+    "gold": [
+     "Cormac McCarthy"
+    ],
+    "answer": "Cormac McCarthy",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Cormac McCarthy",
+      "margin": 11.39
+     },
+     "path": [
+      3066,
+      3695
+     ],
+     "steps": [
+      6.433,
+      11.39
+     ]
+    }
+   },
+   "59": {
+    "q": "What language has official status in the country where Apple Watch is built?",
+    "gold": [
+     "Turkish"
+    ],
+    "answer": "Turkish",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Turkish",
+      "margin": 9.536
+     },
+     "path": [
+      2303,
+      4908
+     ],
+     "steps": [
+      10.012,
+      9.536
+     ]
+    }
+   },
+   "60": {
+    "q": "Who sings lead for the band behind Blonde on Blonde?",
+    "gold": [
+     "Han Kang"
+    ],
+    "answer": "Han Kang",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Han Kang",
+      "margin": 11.768
+     },
+     "path": [
+      4502,
+      1094
+     ],
+     "steps": [
+      12.618,
+      11.768
+     ]
+    }
+   },
+   "61": {
+    "q": "Where did the author of White Teeth go to university?",
+    "gold": [
+     "University of Helsinki"
+    ],
+    "answer": "University of Helsinki",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "University of Helsinki",
+      "margin": 7.779
+     },
+     "path": [
+      2298,
+      4471
+     ],
+     "steps": [
+      11.596,
+      7.779
+     ]
+    }
+   },
+   "62": {
+    "q": "In which city does the publisher of Hamlet have its head office?",
+    "gold": [
+     "Cairo"
+    ],
+    "answer": "Cairo",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Cairo",
+      "margin": 9.847
+     },
+     "path": [
+      3798,
+      996
+     ],
+     "steps": [
+      8.714,
+      9.847
+     ]
+    }
+   },
+   "63": {
+    "q": "Where is the employer of Denis Villeneuve based?",
+    "gold": [
+     "Cairo"
+    ],
+    "answer": "Cairo",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Cairo",
+      "margin": 9.159
+     },
+     "path": [
+      3798,
+      5940
+     ],
+     "steps": [
+      11.424,
+      9.159
+     ]
+    }
+   },
+   "64": {
+    "q": "What script is used to write the mother tongue of Carlo Ancelotti?",
+    "gold": [
+     "Latin"
+    ],
+    "answer": "Latin",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Latin",
+      "margin": 11.631
+     },
+     "path": [
+      4795,
+      4207
+     ],
+     "steps": [
+      3.781,
+      11.631
+     ]
+    }
+   },
+   "65": {
+    "q": "What city does the president of Cairo University come from originally?",
+    "gold": [
+     "Brisbane"
+    ],
+    "answer": "Brisbane",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Brisbane",
+      "margin": 6.186
+     },
+     "path": [
+      5135,
+      4058
+     ],
+     "steps": [
+      12.521,
+      6.186
+     ]
+    }
+   },
+   "66": {
+    "q": "Of which country is the architect of the Guggenheim Museum Bilbao a national?",
+    "gold": [
+     "Malaysia"
+    ],
+    "answer": "Malaysia",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Malaysia",
+      "margin": 8.771
+     },
+     "path": [
+      2823,
+      3679
+     ],
+     "steps": [
+      10.3,
+      8.771
+     ]
+    }
+   },
+   "67": {
+    "q": "What is the mother tongue of the CEO of Warner Music Group?",
+    "gold": [
+     "Swahili"
+    ],
+    "answer": "Swahili",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Swahili",
+      "margin": 8.113
+     },
+     "path": [
+      5282,
+      518
+     ],
+     "steps": [
+      9.599,
+      8.113
+     ]
+    }
+   },
+   "68": {
+    "q": "What nationality does the mentor of Paul Simon hold?",
+    "gold": [
+     "Canada"
+    ],
+    "answer": "Canada",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Canada",
+      "margin": 10.301
+     },
+     "path": [
+      5154,
+      4208
+     ],
+     "steps": [
+      8.659,
+      10.301
+     ]
+    }
+   },
+   "69": {
+    "q": "In which industry does the maker of Model T do business?",
+    "gold": [
+     "video game"
+    ],
+    "answer": "video game",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "video game",
+      "margin": 13.106
+     },
+     "path": [
+      220,
+      5520
+     ],
+     "steps": [
+      13.513,
+      13.106
+     ]
+    }
+   },
+   "70": {
+    "q": "Of which country is the CEO of the production company of There Will Be Blood a national?",
+    "gold": [
+     "Nigeria"
+    ],
+    "answer": "Nigeria",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Nigeria",
+      "margin": 10.604
+     },
+     "path": [
+      300,
+      5762,
+      1192
+     ],
+     "steps": [
+      12.562,
+      13.294,
+      10.604
+     ]
+    }
+   },
+   "71": {
+    "q": "Who holds the mayoralty of the birthplace of the mayor of Tokyo?",
+    "gold": [
+     "Christopher Nolan"
+    ],
+    "answer": "Oscar Niemeyer",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Oscar Niemeyer",
+      "margin": 13.239
+     },
+     "path": [
+      43,
+      3554,
+      5511
+     ],
+     "steps": [
+      12.211,
+      6.132,
+      13.239
+     ]
+    }
+   },
+   "72": {
+    "q": "Of which country is the mentor of the president of Lund University a national?",
+    "gold": [
+     "Canada"
+    ],
+    "answer": "Canada",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Canada",
+      "margin": 10.356
+     },
+     "path": [
+      5154,
+      4208,
+      1424
+     ],
+     "steps": [
+      12.215,
+      8.659,
+      10.356
+     ]
+    }
+   },
+   "73": {
+    "q": "What does the lead singer of the band behind Blonde do for a living?",
+    "gold": [
+     "engineer"
+    ],
+    "answer": "engineer",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "engineer",
+      "margin": 8.903
+     },
+     "path": [
+      3335,
+      1347,
+      5844
+     ],
+     "steps": [
+      9.67,
+      13.678,
+      8.903
+     ]
+    }
+   },
+   "74": {
+    "q": "What nationality does the founder of the publisher of Sense and Sensibility hold?",
+    "gold": [
+     "Nigeria"
+    ],
+    "answer": "Nigeria",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Nigeria",
+      "margin": 8.935
+     },
+     "path": [
+      725,
+      5376,
+      5708
+     ],
+     "steps": [
+      12.73,
+      8.908,
+      8.935
+     ]
+    }
+   },
+   "75": {
+    "q": "What is the mother tongue of the founder of the parent company of Atlantic Records?",
+    "gold": [
+     "Czech"
+    ],
+    "answer": "Czech",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Czech",
+      "margin": 1.725
+     },
+     "path": [
+      2060,
+      4971,
+      4638
+     ],
+     "steps": [
+      9.423,
+      11.48,
+      1.725
+     ]
+    }
+   },
+   "76": {
+    "q": "In what discipline does the head of state of the country the Colorado River flows through specialise?",
+    "gold": [
+     "climate science"
+    ],
+    "answer": "Climate science",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Climate science",
+      "margin": 10.252
+     },
+     "path": [
+      1417,
+      904,
+      3279
+     ],
+     "steps": [
+      5.598,
+      6.103,
+      10.252
+     ]
+    }
+   },
+   "77": {
+    "q": "What subject area is the mayor of the headquarters city of Salesforce an expert in?",
+    "gold": [
+     "number theory"
+    ],
+    "answer": "number theory",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "number theory",
+      "margin": 12.607
+     },
+     "path": [
+      2748,
+      5511,
+      630
+     ],
+     "steps": [
+      5.294,
+      12.211,
+      12.607
+     ]
+    }
+   },
+   "78": {
+    "q": "Where did the mayor of the city where One World Trade Center stands go to university?",
+    "gold": [
+     "University of Copenhagen"
+    ],
+    "answer": "University of Copenhagen",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "University of Copenhagen",
+      "margin": 8.687
+     },
+     "path": [
+      4079,
+      5907,
+      2862
+     ],
+     "steps": [
+      8.75,
+      9.636,
+      8.687
+     ]
+    }
+   },
+   "79": {
+    "q": "What sector is the employer of the composer of The Social Network in?",
+    "gold": [
+     "food and beverage"
+    ],
+    "answer": "food and beverage",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "food and beverage",
+      "margin": 11.04
+     },
+     "path": [
+      144,
+      5413,
+      5193
+     ],
+     "steps": [
+      11.438,
+      11.094,
+      11.04
+     ]
+    }
+   },
+   "80": {
+    "q": "For what team does the mentor of the composer of Kill Bill play?",
+    "gold": [
+     "Besiktas"
+    ],
+    "answer": "Besiktas",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Besiktas",
+      "margin": 12.999
+     },
+     "path": [
+      1053,
+      2394,
+      5869
+     ],
+     "steps": [
+      9.249,
+      10.5,
+      12.999
+     ]
+    }
+   },
+   "81": {
+    "q": "For what team does the mayor of the city where The Strokes formed play?",
+    "gold": [
+     "Seattle Sounders"
+    ],
+    "answer": "Seattle Sounders",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Seattle Sounders",
+      "margin": 12.373
+     },
+     "path": [
+      3525,
+      5622,
+      5824
+     ],
+     "steps": [
+      7.982,
+      11.579,
+      12.373
+     ]
+    }
+   },
+   "82": {
+    "q": "At what company is the mayor of the city where Haruki Murakami lives on the payroll?",
+    "gold": [
+     "HP"
+    ],
+    "answer": "HP",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "HP",
+      "margin": 10.563
+     },
+     "path": [
+      3962,
+      1002,
+      5451
+     ],
+     "steps": [
+      11.51,
+      11.901,
+      10.563
+     ]
+    }
+   },
+   "83": {
+    "q": "Under whose mentorship did the founder of the parent company of Fiat develop?",
+    "gold": [
+     "Marie Curie"
+    ],
+    "answer": "Marie Curie",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Marie Curie",
+      "margin": 10.895
+     },
+     "path": [
+      2434,
+      1320,
+      3773
+     ],
+     "steps": [
+      6.898,
+      8.757,
+      10.895
+     ]
+    }
+   },
+   "84": {
+    "q": "Who runs the city government of the birthplace of the composer of Pan's Labyrinth?",
+    "gold": [
+     "Emily Bronte"
+    ],
+    "answer": "Charlotte Bronte",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Charlotte Bronte",
+      "margin": 7.416
+     },
+     "path": [
+      4469,
+      4665,
+      161,
+      4887
+     ],
+     "steps": [
+      10.977,
+      11.701,
+      4.325,
+      7.416
+     ]
+    }
+   },
+   "85": {
+    "q": "What nationality does the CEO of the production company of Spirited Away hold?",
+    "gold": [
+     "Ecuador"
+    ],
+    "answer": "Ecuador",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Ecuador",
+      "margin": 8.416
+     },
+     "path": [
+      2614,
+      5357,
+      4853
+     ],
+     "steps": [
+      8.507,
+      13.102,
+      8.416
+     ]
+    }
+   },
+   "86": {
+    "q": "Who runs the city government of the birthplace of the mayor of Mexico City?",
+    "gold": [
+     "Emily Bronte"
+    ],
+    "answer": "Charlotte Bronte",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Charlotte Bronte",
+      "margin": 7.416
+     },
+     "path": [
+      4469,
+      4665,
+      161,
+      4532
+     ],
+     "steps": [
+      8.702,
+      11.701,
+      4.325,
+      7.416
+     ]
+    }
+   },
+   "87": {
+    "q": "Of which country is the mentor of the president of University of Copenhagen a national?",
+    "gold": [
+     "Belgium"
+    ],
+    "answer": "Belgium",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Belgium",
+      "margin": 9.962
+     },
+     "path": [
+      3685,
+      4051,
+      1665
+     ],
+     "steps": [
+      5.56,
+      9.608,
+      9.962
+     ]
+    }
+   },
+   "88": {
+    "q": "What does the lead singer of the band behind Highway 61 Revisited do for a living?",
+    "gold": [
+     "footballer"
+    ],
+    "answer": "footballer",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "footballer",
+      "margin": 8.342
+     },
+     "path": [
+      4112,
+      5582,
+      5218
+     ],
+     "steps": [
+      12.324,
+      10.721,
+      8.342
+     ]
+    }
+   },
+   "89": {
+    "q": "What nationality does the founder of the publisher of Les Miserables hold?",
+    "gold": [
+     "Morocco"
+    ],
+    "answer": "Morocco",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Morocco",
+      "margin": 8.908
+     },
+     "path": [
+      2897,
+      5169,
+      3309
+     ],
+     "steps": [
+      8.967,
+      6.247,
+      8.908
+     ]
+    }
+   },
+   "90": {
+    "q": "What is the mother tongue of the founder of the parent company of ByteDance?",
+    "gold": [
+     "Romanian"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "91": {
+    "q": "In what discipline does the head of state of the country the Shannon flows through specialise?",
+    "gold": [
+     "computational linguistics"
+    ],
+    "answer": "computational linguistics",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "computational linguistics",
+      "margin": 13.212
+     },
+     "path": [
+      898,
+      2255,
+      4905
+     ],
+     "steps": [
+      7.344,
+      9.195,
+      13.212
+     ]
+    }
+   },
+   "92": {
+    "q": "In what discipline does the mayor of the headquarters city of Adobe specialise?",
+    "gold": [
+     "robotics"
+    ],
+    "answer": "lawyer",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "lawyer",
+      "margin": 11.326
+     },
+     "path": [
+      4290,
+      5450,
+      3331
+     ],
+     "steps": [
+      7.58,
+      11.667,
+      11.326
+     ]
+    }
+   },
+   "93": {
+    "q": "Which university did the mayor of the city where the CCTV Headquarters stands attend?",
+    "gold": [
+     "Yale University"
+    ],
+    "answer": "Yale University",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Yale University",
+      "margin": 7.846
+     },
+     "path": [
+      4499,
+      682,
+      2880
+     ],
+     "steps": [
+      8.882,
+      11.389,
+      7.846
+     ]
+    }
+   },
+   "94": {
+    "q": "What sector is the employer of the composer of Jurassic Park in?",
+    "gold": [
+     "software"
+    ],
+    "answer": "energy industry",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "energy industry",
+      "margin": 12.019
+     },
+     "path": [
+      2611,
+      5390,
+      2997
+     ],
+     "steps": [
+      11.097,
+      12.293,
+      12.019
+     ]
+    }
+   },
+   "95": {
+    "q": "For what team does the mentor of the composer of Mulholland Drive play?",
+    "gold": [
+     "Valencia CF"
+    ],
+    "answer": "Valencia CF",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Valencia CF",
+      "margin": 13.751
+     },
+     "path": [
+      3451,
+      2928,
+      2963
+     ],
+     "steps": [
+      12.143,
+      12.812,
+      13.751
+     ]
+    }
+   },
+   "96": {
+    "q": "Which club does the mayor of the city where The xx formed turn out for?",
+    "gold": [
+     "Valencia CF"
+    ],
+    "answer": "Valencia CF",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Valencia CF",
+      "margin": 11.666
+     },
+     "path": [
+      3451,
+      2967,
+      330
+     ],
+     "steps": [
+      7.686,
+      14.971,
+      11.666
+     ]
+    }
+   },
+   "97": {
+    "q": "At what company is the mayor of the city where Victor Hugo lives on the payroll?",
+    "gold": [
+     "Meta"
+    ],
+    "answer": "Meta",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Meta",
+      "margin": 9.642
+     },
+     "path": [
+      5232,
+      3664,
+      4813
+     ],
+     "steps": [
+      9.153,
+      13.935,
+      9.642
+     ]
+    }
+   },
+   "98": {
+    "q": "Under whose mentorship did the founder of the parent company of Baidu develop?",
+    "gold": [
+     "Chien-Shiung Wu"
+    ],
+    "answer": "Chien-Shiung Wu",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Chien-Shiung Wu",
+      "margin": 12.884
+     },
+     "path": [
+      4362,
+      231,
+      503
+     ],
+     "steps": [
+      8.25,
+      9.304,
+      12.884
+     ]
+    }
+   },
+   "99": {
+    "q": "Who holds the mayoralty of the birthplace of the composer of Metropolis?",
+    "gold": [
+     "Arsene Wenger"
+    ],
+    "answer": "Arsene Wenger",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Arsene Wenger",
+      "margin": 12.941
+     },
+     "path": [
+      2926,
+      1269,
+      3928
+     ],
+     "steps": [
+      10.654,
+      8.974,
+      12.941
+     ]
+    }
+   }
+  },
+  "fresh4_sh": {
+   "0": {
+    "q": "Which currency do people pay with in Japan?",
+    "gold": [
+     "cedi"
+    ],
+    "answer": "zloty",
+    "result": "wrong",
+    "chain": null
+   },
+   "1": {
+    "q": "Of which country is Tim Berners-Lee a national?",
+    "gold": [
+     "Norway"
+    ],
+    "answer": "Norway",
+    "result": "correct",
+    "chain": null
+   },
+   "2": {
+    "q": "Who runs Universal Pictures as CEO?",
+    "gold": [
+     "Song Kang-ho"
+    ],
+    "answer": "Song Kang-ho",
+    "result": "correct",
+    "chain": null
+   },
+   "3": {
+    "q": "What record company issued Doolittle?",
+    "gold": [
+     "Toyota"
+    ],
+    "answer": "Toyota",
+    "result": "correct",
+    "chain": null
+   },
+   "4": {
+    "q": "Who is the frontperson of Sigur Ros?",
+    "gold": [
+     "Oscar Niemeyer"
+    ],
+    "answer": "Rafael Nadal",
+    "result": "wrong",
+    "chain": null
+   },
+   "5": {
+    "q": "Who holds the mayoralty of Tokyo?",
+    "gold": [
+     "Isaac Asimov"
+    ],
+    "answer": "Denzel Washington",
+    "result": "wrong",
+    "chain": null
+   },
+   "6": {
+    "q": "What language was Adventures of Huckleberry Finn composed in?",
+    "gold": [
+     "Turkish"
+    ],
+    "answer": "Turkish",
+    "result": "correct",
+    "chain": null
+   },
+   "7": {
+    "q": "What language is spoken in Oldboy?",
+    "gold": [
+     "Norwegian"
+    ],
+    "answer": "Urdu",
+    "result": "wrong",
+    "chain": null
+   },
+   "8": {
+    "q": "Which band recorded Rumours?",
+    "gold": [
+     "The National"
+    ],
+    "answer": "New Order",
+    "result": "wrong",
+    "chain": null
+   },
+   "9": {
+    "q": "On which continent is Uruguay?",
+    "gold": [
+     "Asia"
+    ],
+    "answer": "Asia",
+    "result": "correct",
+    "chain": null
+   },
+   "10": {
+    "q": "Which architect drew up the plans for the Petronas Towers?",
+    "gold": [
+     "Zadie Smith"
+    ],
+    "answer": "Zadie Smith",
+    "result": "correct",
+    "chain": null
+   },
+   "11": {
+    "q": "Which country is Prague in?",
+    "gold": [
+     "Turkey"
+    ],
+    "answer": "Turkey",
+    "result": "correct",
+    "chain": null
+   },
+   "12": {
+    "q": "Which club does Chimamanda Ngozi Adichie turn out for?",
+    "gold": [
+     "Bayern Munich"
+    ],
+    "answer": "Bayern Munich",
+    "result": "correct",
+    "chain": null
+   },
+   "13": {
+    "q": "Where does the Nile end up flowing into?",
+    "gold": [
+     "Pacific Ocean"
+    ],
+    "answer": "Pacific Ocean",
+    "result": "correct",
+    "chain": null
+   },
+   "14": {
+    "q": "Which company owns Fiat?",
+    "gold": [
+     "Xiaomi"
+    ],
+    "answer": "Xiaomi",
+    "result": "correct",
+    "chain": null
+   },
+   "15": {
+    "q": "What kind of music does Talking Heads make?",
+    "gold": [
+     "reggae"
+    ],
+    "answer": "reggae",
+    "result": "correct",
+    "chain": null
+   },
+   "16": {
+    "q": "In which city did The Strokes start out?",
+    "gold": [
+     "Hanoi"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "17": {
+    "q": "Who holds the highest office in Sweden?",
+    "gold": [
+     "Sergey Brin"
+    ],
+    "answer": "Sergey Brin",
+    "result": "correct",
+    "chain": null
+   },
+   "18": {
+    "q": "Under whose mentorship did Marcel Proust develop?",
+    "gold": [
+     "Robert Plant"
+    ],
+    "answer": "Sundar Pichai",
+    "result": "wrong",
+    "chain": null
+   },
+   "19": {
+    "q": "Which designer is credited with Macintosh 128K?",
+    "gold": [
+     "Charles Dickens"
+    ],
+    "answer": "Charles Dickens",
+    "result": "correct",
+    "chain": null
+   },
+   "20": {
+    "q": "When did Chinatown hit screens?",
+    "gold": [
+     "1961"
+    ],
+    "answer": "1961",
+    "result": "correct",
+    "chain": null
+   },
+   "21": {
+    "q": "Which company owns Ford?",
+    "gold": [
+     "Adobe"
+    ],
+    "answer": "Adobe",
+    "result": "correct",
+    "chain": null
+   },
+   "22": {
+    "q": "Where does Celtic play at home?",
+    "gold": [
+     "Bucharest"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "23": {
+    "q": "What nationality does Novak Djokovic hold?",
+    "gold": [
+     "Brazil"
+    ],
+    "answer": "playwright",
+    "result": "wrong",
+    "chain": null
+   },
+   "24": {
+    "q": "What language did Thom Yorke grow up speaking?",
+    "gold": [
+     "Catalan"
+    ],
+    "answer": "Catalan",
+    "result": "correct",
+    "chain": null
+   },
+   "25": {
+    "q": "Who set up Shell?",
+    "gold": [
+     "H. G. Wells"
+    ],
+    "answer": "H. G. Wells",
+    "result": "correct",
+    "chain": null
+   },
+   "26": {
+    "q": "What company was behind the production of Spirited Away?",
+    "gold": [
+     "Nokia"
+    ],
+    "answer": "Nokia",
+    "result": "correct",
+    "chain": null
+   },
+   "27": {
+    "q": "Where is Samsung based?",
+    "gold": [
+     "Cairo"
+    ],
+    "answer": "Cairo",
+    "result": "correct",
+    "chain": null
+   },
+   "28": {
+    "q": "Who is the head of Yale University?",
+    "gold": [
+     "Jeff Bezos"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "29": {
+    "q": "Which studio made Birdman?",
+    "gold": [
+     "Baidu"
+    ],
+    "answer": "Chanel",
+    "result": "wrong",
+    "chain": null
+   },
+   "30": {
+    "q": "What is the capital city of Austria?",
+    "gold": [
+     "Budapest"
+    ],
+    "answer": "Budapest",
+    "result": "correct",
+    "chain": null
+   },
+   "31": {
+    "q": "Which club does Simone de Beauvoir turn out for?",
+    "gold": [
+     "Valencia CF"
+    ],
+    "answer": "Valencia CF",
+    "result": "correct",
+    "chain": null
+   },
+   "32": {
+    "q": "What city does Wong Kar-wai come from originally?",
+    "gold": [
+     "Marseille"
+    ],
+    "answer": "Taipei",
+    "result": "wrong",
+    "chain": null
+   },
+   "33": {
+    "q": "What kind of literature is The Vegetarian classed as?",
+    "gold": [
+     "psychological thriller"
+    ],
+    "answer": "psychological thriller",
+    "result": "correct",
+    "chain": null
+   },
+   "34": {
+    "q": "Which writer penned In Search of Lost Time?",
+    "gold": [
+     "Cate Blanchett"
+    ],
+    "answer": "Cate Blanchett",
+    "result": "correct",
+    "chain": null
+   },
+   "35": {
+    "q": "What script is used to write French?",
+    "gold": [
+     "Latin"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "36": {
+    "q": "Who is the artist behind the record Nevermind?",
+    "gold": [
+     "Blur"
+    ],
+    "answer": "Ford",
+    "result": "wrong",
+    "chain": null
+   },
+   "37": {
+    "q": "Who came up with the design of Roland TR-808?",
+    "gold": [
+     "Satyajit Ray"
+    ],
+    "answer": "Satyajit Ray",
+    "result": "correct",
+    "chain": null
+   },
+   "38": {
+    "q": "In what year did Humboldt University of Berlin come into being?",
+    "gold": [
+     "1781"
+    ],
+    "answer": "1781",
+    "result": "correct",
+    "chain": null
+   },
+   "39": {
+    "q": "Where is University of Amsterdam situated?",
+    "gold": [
+     "Valencia"
+    ],
+    "answer": "Valencia",
+    "result": "correct",
+    "chain": null
+   },
+   "40": {
+    "q": "When did University of Chicago open its doors?",
+    "gold": [
+     "1828"
+    ],
+    "answer": "1828",
+    "result": "correct",
+    "chain": null
+   },
+   "41": {
+    "q": "Who holds the mayoralty of Birmingham?",
+    "gold": [
+     "Freddie Mercury"
+    ],
+    "answer": "Freddie Mercury",
+    "result": "correct",
+    "chain": null
+   },
+   "42": {
+    "q": "What is the profession of Dieter Rams?",
+    "gold": [
+     "sculptor"
+    ],
+    "answer": "sculptor",
+    "result": "correct",
+    "chain": null
+   },
+   "43": {
+    "q": "In which language was Raiders of the Lost Ark made?",
+    "gold": [
+     "Zulu"
+    ],
+    "answer": "Zulu",
+    "result": "correct",
+    "chain": null
+   },
+   "44": {
+    "q": "What language did Alfonso Cuaron grow up speaking?",
+    "gold": [
+     "Swahili"
+    ],
+    "answer": "Swahili",
+    "result": "correct",
+    "chain": null
+   },
+   "45": {
+    "q": "Who coaches Olympique Lyonnais?",
+    "gold": [
+     "H. G. Wells"
+    ],
+    "answer": "Ronaldinho",
+    "result": "wrong",
+    "chain": null
+   },
+   "46": {
+    "q": "Whose score accompanies Pan's Labyrinth?",
+    "gold": [
+     "Walt Disney"
+    ],
+    "answer": "Walt Disney",
+    "result": "correct",
+    "chain": null
+   },
+   "47": {
+    "q": "In which industry does Nikon do business?",
+    "gold": [
+     "automotive"
+    ],
+    "answer": "automotive",
+    "result": "correct",
+    "chain": null
+   },
+   "48": {
+    "q": "Which company produces Sega Mega Drive?",
+    "gold": [
+     "A24"
+    ],
+    "answer": "A24",
+    "result": "correct",
+    "chain": null
+   },
+   "49": {
+    "q": "Whose score accompanies Metropolis?",
+    "gold": [
+     "Mick Jagger"
+    ],
+    "answer": "Mick Jagger",
+    "result": "correct",
+    "chain": null
+   }
+  }
+ },
+ "v5": {
+  "fresh4_mh": {
+   "0": {
+    "q": "Of which country is the head of state of Japan a national?",
+    "gold": [
+     "Iraq"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "1": {
+    "q": "What subject area is the founder of Bloomsbury an expert in?",
+    "gold": [
+     "immunology"
+    ],
+    "answer": "Immunology",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Immunology",
+      "margin": 12.548
+     },
+     "path": [
+      2253,
+      3169
+     ],
+     "steps": [
+      5.493,
+      12.548
+     ]
+    }
+   },
+   "2": {
+    "q": "In which city was the designer of Roland TR-808 born?",
+    "gold": [
+     "Stockholm"
+    ],
+    "answer": "Stockholm",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Stockholm",
+      "margin": 11.119
+     },
+     "path": [
+      3719,
+      5084
+     ],
+     "steps": [
+      14.9,
+      11.119
+     ]
+    }
+   },
+   "3": {
+    "q": "What language did the lead singer of Sigur Ros grow up speaking?",
+    "gold": [
+     "Zulu"
+    ],
+    "answer": "Zulu",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Zulu",
+      "margin": 6.891
+     },
+     "path": [
+      5247,
+      5668
+     ],
+     "steps": [
+      12.66,
+      6.891
+     ]
+    }
+   },
+   "4": {
+    "q": "At what company is the president of University of Buenos Aires on the payroll?",
+    "gold": [
+     "Canon"
+    ],
+    "answer": "Canon",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Canon",
+      "margin": 9.863
+     },
+     "path": [
+      4367,
+      4254
+     ],
+     "steps": [
+      13.911,
+      9.863
+     ]
+    }
+   },
+   "5": {
+    "q": "What nationality does the lead singer of The Rolling Stones hold?",
+    "gold": [
+     "United Kingdom",
+     "UK",
+     "Britain"
+    ],
+    "answer": "United Kingdom",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "United Kingdom",
+      "margin": 4.262
+     },
+     "path": [
+      4613,
+      4502
+     ],
+     "steps": [
+      11.447,
+      4.262
+     ]
+    }
+   },
+   "6": {
+    "q": "What is the profession of the CEO of Universal Pictures?",
+    "gold": [
+     "actor"
+    ],
+    "answer": "actor",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "actor",
+      "margin": 13.385
+     },
+     "path": [
+      2113,
+      5762
+     ],
+     "steps": [
+      13.294,
+      13.385
+     ]
+    }
+   },
+   "7": {
+    "q": "Which country is the birthplace of Wong Kar-wai in?",
+    "gold": [
+     "Ukraine"
+    ],
+    "answer": "Ukraine",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Ukraine",
+      "margin": 10.526
+     },
+     "path": [
+      2080,
+      3156
+     ],
+     "steps": [
+      11.71,
+      10.526
+     ]
+    }
+   },
+   "8": {
+    "q": "Who is the head of state in the country the Volga flows through?",
+    "gold": [
+     "Ratan Tata"
+    ],
+    "answer": "Ratan Tata",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Ratan Tata",
+      "margin": 8.711
+     },
+     "path": [
+      381,
+      5631
+     ],
+     "steps": [
+      8.153,
+      8.711
+     ]
+    }
+   },
+   "9": {
+    "q": "Which country is the city where Habitat 67 stands in?",
+    "gold": [
+     "Slovenia"
+    ],
+    "answer": "Tunis",
+    "result": "wrong",
+    "chain": null
+   },
+   "10": {
+    "q": "Which company does the designer of Macintosh 128K work at?",
+    "gold": [
+     "AMD"
+    ],
+    "answer": "AMD",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "AMD",
+      "margin": 7.219
+     },
+     "path": [
+      896,
+      4960
+     ],
+     "steps": [
+      13.866,
+      7.219
+     ]
+    }
+   },
+   "11": {
+    "q": "At what company is the mentor of Marcel Proust on the payroll?",
+    "gold": [
+     "Faber and Faber"
+    ],
+    "answer": "Faber and Faber",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Faber and Faber",
+      "margin": 7.508
+     },
+     "path": [
+      1302,
+      4324
+     ],
+     "steps": [
+      5.887,
+      7.508
+     ]
+    }
+   },
+   "12": {
+    "q": "What subject area is the mayor of Birmingham an expert in?",
+    "gold": [
+     "robotics"
+    ],
+    "answer": "robotics",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "robotics",
+      "margin": 10.999
+     },
+     "path": [
+      3954,
+      5450
+     ],
+     "steps": [
+      11.667,
+      10.999
+     ]
+    }
+   },
+   "13": {
+    "q": "What kind of music does the band behind Rumours make?",
+    "gold": [
+     "grunge"
+    ],
+    "answer": "grunge",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "grunge",
+      "margin": 11.41
+     },
+     "path": [
+      4331,
+      4126
+     ],
+     "steps": [
+      8.833,
+      11.41
+     ]
+    }
+   },
+   "14": {
+    "q": "Which league does the team that Chimamanda Ngozi Adichie plays for play in?",
+    "gold": [
+     "Argentine Primera Division"
+    ],
+    "answer": "Argentine Primera Division",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Argentine Primera Division",
+      "margin": 12.06
+     },
+     "path": [
+      5331,
+      5432
+     ],
+     "steps": [
+      10.398,
+      12.06
+     ]
+    }
+   },
+   "15": {
+    "q": "For what team does the lead singer of My Bloody Valentine play?",
+    "gold": [
+     "Besiktas"
+    ],
+    "answer": "Anderlecht",
+    "result": "wrong",
+    "chain": null
+   },
+   "16": {
+    "q": "What is the profession of the architect of the Petronas Towers?",
+    "gold": [
+     "entrepreneur"
+    ],
+    "answer": "entrepreneur",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "entrepreneur",
+      "margin": 12.902
+     },
+     "path": [
+      5601,
+      5875
+     ],
+     "steps": [
+      11.817,
+      12.902
+     ]
+    }
+   },
+   "17": {
+    "q": "In which city does the maker of Surface Pro have its head office?",
+    "gold": [
+     "Hong Kong"
+    ],
+    "answer": "Hong Kong",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Hong Kong",
+      "margin": 11.214
+     },
+     "path": [
+      4,
+      3508
+     ],
+     "steps": [
+      9.772,
+      11.214
+     ]
+    }
+   },
+   "18": {
+    "q": "Under whose mentorship did the head of state of Sweden develop?",
+    "gold": [
+     "Paul Simon"
+    ],
+    "answer": "Paul Simon",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Paul Simon",
+      "margin": 10.927
+     },
+     "path": [
+      1663,
+      3992
+     ],
+     "steps": [
+      7.946,
+      10.927
+     ]
+    }
+   },
+   "19": {
+    "q": "Who started the employer of Kathryn Bigelow?",
+    "gold": [
+     "Ed Sheeran"
+    ],
+    "answer": "Ed Sheeran",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Ed Sheeran",
+      "margin": 7.144
+     },
+     "path": [
+      4070,
+      5232
+     ],
+     "steps": [
+      11.302,
+      7.144
+     ]
+    }
+   },
+   "20": {
+    "q": "In which city did the band behind Nevermind start out?",
+    "gold": [
+     "Berlin"
+    ],
+    "answer": "Berlin",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Berlin",
+      "margin": 11.445
+     },
+     "path": [
+      3944,
+      607
+     ],
+     "steps": [
+      4.739,
+      11.445
+     ]
+    }
+   },
+   "21": {
+    "q": "Where does the team that Milan Kundera plays for play at home?",
+    "gold": [
+     "Florence"
+    ],
+    "answer": "Campeonato Brasileiro",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Campeonato Brasileiro",
+      "margin": 7.188
+     },
+     "path": [
+      2924,
+      5251
+     ],
+     "steps": [
+      11.751,
+      7.188
+     ]
+    }
+   },
+   "22": {
+    "q": "What language has official status in the country where Rotterdam lies?",
+    "gold": [
+     "Malay"
+    ],
+    "answer": "Malay",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Malay",
+      "margin": 12.159
+     },
+     "path": [
+      3822,
+      5002
+     ],
+     "steps": [
+      4.57,
+      12.159
+     ]
+    }
+   },
+   "23": {
+    "q": "Where is the mentor of Natalie Portman living these days?",
+    "gold": [
+     "Colombo"
+    ],
+    "answer": "Colombo",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Colombo",
+      "margin": 10.859
+     },
+     "path": [
+      2361,
+      4362
+     ],
+     "steps": [
+      14.134,
+      10.859
+     ]
+    }
+   },
+   "24": {
+    "q": "Which club does the head coach of Olympique Lyonnais turn out for?",
+    "gold": [
+     "Toronto FC"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "25": {
+    "q": "What is the capital city of the country where Steam Deck is built?",
+    "gold": [
+     "Portland"
+    ],
+    "answer": "Vilnius",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Vilnius",
+      "margin": 4.549
+     },
+     "path": [
+      3732,
+      4485
+     ],
+     "steps": [
+      9.191,
+      4.549
+     ]
+    }
+   },
+   "26": {
+    "q": "Who started the production company of The Wizard of Oz?",
+    "gold": [
+     "Paul Thomas Anderson"
+    ],
+    "answer": "Paul Thomas Anderson",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Paul Thomas Anderson",
+      "margin": 3.437
+     },
+     "path": [
+      1253,
+      4448
+     ],
+     "steps": [
+      11.928,
+      3.437
+     ]
+    }
+   },
+   "27": {
+    "q": "What language has official status in the country where Amiga 500 is built?",
+    "gold": [
+     "Finnish"
+    ],
+    "answer": "Finnish",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Finnish",
+      "margin": 9.576
+     },
+     "path": [
+      5497,
+      5876
+     ],
+     "steps": [
+      9.09,
+      9.576
+     ]
+    }
+   },
+   "28": {
+    "q": "Where did the author of In Search of Lost Time go to university?",
+    "gold": [
+     "University of California, Berkeley"
+    ],
+    "answer": "University of California, Berkeley",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "University of California, Berkeley",
+      "margin": 9.94
+     },
+     "path": [
+      5669,
+      3976
+     ],
+     "steps": [
+      12.844,
+      9.94
+     ]
+    }
+   },
+   "29": {
+    "q": "Where is the publisher of Midnight's Children based?",
+    "gold": [
+     "Detroit"
+    ],
+    "answer": "Detroit",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Detroit",
+      "margin": 8.379
+     },
+     "path": [
+      2664,
+      5681
+     ],
+     "steps": [
+      9.365,
+      8.379
+     ]
+    }
+   },
+   "30": {
+    "q": "What nationality does the CEO of IKEA hold?",
+    "gold": [
+     "Saudi Arabia"
+    ],
+    "answer": "Saudi Arabia",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Saudi Arabia",
+      "margin": 8.497
+     },
+     "path": [
+      85,
+      5222
+     ],
+     "steps": [
+      12.057,
+      8.497
+     ]
+    }
+   },
+   "31": {
+    "q": "Which club does the CEO of TotalEnergies turn out for?",
+    "gold": [
+     "Celtic"
+    ],
+    "answer": "Celtic",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Celtic",
+      "margin": 11.664
+     },
+     "path": [
+      1121,
+      5086
+     ],
+     "steps": [
+      11.371,
+      11.664
+     ]
+    }
+   },
+   "32": {
+    "q": "In which city does the employer of Margaret Atwood have its head office?",
+    "gold": [
+     "San Jose"
+    ],
+    "answer": "San Jose",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "San Jose",
+      "margin": 7.701
+     },
+     "path": [
+      973,
+      5413
+     ],
+     "steps": [
+      11.094,
+      7.701
+     ]
+    }
+   },
+   "33": {
+    "q": "What script is used to write the mother tongue of Thom Yorke?",
+    "gold": [
+     "Kanji"
+    ],
+    "answer": "Kanji",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Kanji",
+      "margin": 11.756
+     },
+     "path": [
+      5972,
+      5652
+     ],
+     "steps": [
+      1.2,
+      11.756
+     ]
+    }
+   },
+   "34": {
+    "q": "What city does the president of Yale University come from originally?",
+    "gold": [
+     "Colombo"
+    ],
+    "answer": "Zagreb",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Zagreb",
+      "margin": 5.842
+     },
+     "path": [
+      4397,
+      3917
+     ],
+     "steps": [
+      8.444,
+      5.842
+     ]
+    }
+   },
+   "35": {
+    "q": "Of which country is the head of state of Uganda a national?",
+    "gold": [
+     "Malaysia"
+    ],
+    "answer": "Malaysia",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Malaysia",
+      "margin": 8.771
+     },
+     "path": [
+      2823,
+      4452
+     ],
+     "steps": [
+      6.785,
+      8.771
+     ]
+    }
+   },
+   "36": {
+    "q": "What subject area is the composer of Do the Right Thing an expert in?",
+    "gold": [
+     "computational linguistics"
+    ],
+    "answer": "computational linguistics",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "computational linguistics",
+      "margin": 13.477
+     },
+     "path": [
+      898,
+      1765
+     ],
+     "steps": [
+      13.941,
+      13.477
+     ]
+    }
+   },
+   "37": {
+    "q": "In what discipline does the founder of Meta specialise?",
+    "gold": [
+     "topology"
+    ],
+    "answer": "Topology",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Topology",
+      "margin": 11.889
+     },
+     "path": [
+      4514,
+      4070
+     ],
+     "steps": [
+      7.335,
+      11.889
+     ]
+    }
+   },
+   "38": {
+    "q": "In which city was the designer of Trinitron born?",
+    "gold": [
+     "Colombo"
+    ],
+    "answer": "Colombo",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Colombo",
+      "margin": 10.665
+     },
+     "path": [
+      1466,
+      5546
+     ],
+     "steps": [
+      13.181,
+      10.665
+     ]
+    }
+   },
+   "39": {
+    "q": "Which company does the president of University of Bologna work at?",
+    "gold": [
+     "Google"
+    ],
+    "answer": "Google",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Google",
+      "margin": 10.639
+     },
+     "path": [
+      4253,
+      804
+     ],
+     "steps": [
+      12.841,
+      10.639
+     ]
+    }
+   },
+   "40": {
+    "q": "Of which country is the lead singer of Radiohead a national?",
+    "gold": [
+     "Brazil"
+    ],
+    "answer": "Brazil",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Brazil",
+      "margin": 6.243
+     },
+     "path": [
+      3636,
+      5589
+     ],
+     "steps": [
+      12.331,
+      6.243
+     ]
+    }
+   },
+   "41": {
+    "q": "What does the CEO of Chanel do for a living?",
+    "gold": [
+     "footballer"
+    ],
+    "answer": "footballer",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "footballer",
+      "margin": 8.342
+     },
+     "path": [
+      4112,
+      2547
+     ],
+     "steps": [
+      4.203,
+      8.342
+     ]
+    }
+   },
+   "42": {
+    "q": "In what country can the birthplace of Alice Munro be found?",
+    "gold": [
+     "Saudi Arabia"
+    ],
+    "answer": "Saudi Arabia",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Saudi Arabia",
+      "margin": 12.83
+     },
+     "path": [
+      3201,
+      2647
+     ],
+     "steps": [
+      11.431,
+      12.83
+     ]
+    }
+   },
+   "43": {
+    "q": "Who holds the highest office in the country the Congo River flows through?",
+    "gold": [
+     "Oscar Wilde"
+    ],
+    "answer": "Oscar Wilde",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Oscar Wilde",
+      "margin": 8.818
+     },
+     "path": [
+      5063,
+      3523
+     ],
+     "steps": [
+      1.369,
+      8.818
+     ]
+    }
+   },
+   "44": {
+    "q": "Which country is the city where the Flatiron Building stands in?",
+    "gold": [
+     "Iraq"
+    ],
+    "answer": "Rotterdam",
+    "result": "wrong",
+    "chain": null
+   },
+   "45": {
+    "q": "At what company is the mentor of Stevie Nicks on the payroll?",
+    "gold": [
+     "Google"
+    ],
+    "answer": "Google",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Google",
+      "margin": 8.322
+     },
+     "path": [
+      4253,
+      3462
+     ],
+     "steps": [
+      9.776,
+      8.322
+     ]
+    }
+   },
+   "46": {
+    "q": "What kind of music does the band behind Good Kid, M.A.A.D City make?",
+    "gold": [
+     "folk"
+    ],
+    "answer": "folk",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "folk",
+      "margin": 12.337
+     },
+     "path": [
+      5280,
+      5736
+     ],
+     "steps": [
+      10.523,
+      12.337
+     ]
+    }
+   },
+   "47": {
+    "q": "In what competition does the team that Ray Bradbury plays for take part?",
+    "gold": [
+     "La Liga"
+    ],
+    "answer": "La Liga",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "La Liga",
+      "margin": 9.346
+     },
+     "path": [
+      5781,
+      813
+     ],
+     "steps": [
+      11.453,
+      9.346
+     ]
+    }
+   },
+   "48": {
+    "q": "In which city was the composer of The Shining born?",
+    "gold": [
+     "Salzburg"
+    ],
+    "answer": "Salzburg",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Salzburg",
+      "margin": 11.486
+     },
+     "path": [
+      2647,
+      2892
+     ],
+     "steps": [
+      13.205,
+      11.486
+     ]
+    }
+   },
+   "49": {
+    "q": "In which city does the maker of Sega Mega Drive have its head office?",
+    "gold": [
+     "Los Angeles"
+    ],
+    "answer": "Los Angeles",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Los Angeles",
+      "margin": 10.006
+     },
+     "path": [
+      4674,
+      4503
+     ],
+     "steps": [
+      13.73,
+      10.006
+     ]
+    }
+   },
+   "50": {
+    "q": "Under whose mentorship did the head of state of Hungary develop?",
+    "gold": [
+     "Robert Plant"
+    ],
+    "answer": "Sundar Pichai",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Sundar Pichai",
+      "margin": 7.741
+     },
+     "path": [
+      1976,
+      1536
+     ],
+     "steps": [
+      10.215,
+      7.741
+     ]
+    }
+   },
+   "51": {
+    "q": "Who set up the employer of Francois Truffaut?",
+    "gold": [
+     "Tom Hanks"
+    ],
+    "answer": "Tom Hanks",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Tom Hanks",
+      "margin": 7.735
+     },
+     "path": [
+      3169,
+      2440
+     ],
+     "steps": [
+      9.917,
+      7.735
+     ]
+    }
+   },
+   "52": {
+    "q": "In which city did the band behind Channel Orange start out?",
+    "gold": [
+     "Madrid"
+    ],
+    "answer": "Madrid",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Madrid",
+      "margin": 11.286
+     },
+     "path": [
+      5678,
+      759
+     ],
+     "steps": [
+      12.457,
+      11.286
+     ]
+    }
+   },
+   "53": {
+    "q": "Where does the team that Megan Rapinoe plays for play at home?",
+    "gold": [
+     "Bucharest"
+    ],
+    "answer": "Bucharest",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Bucharest",
+      "margin": 4.792
+     },
+     "path": [
+      4823,
+      1903
+     ],
+     "steps": [
+      10.314,
+      4.792
+     ]
+    }
+   },
+   "54": {
+    "q": "What language has official status in the country where Vienna lies?",
+    "gold": [
+     "Czech"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": {
+      "text": "Czech",
+      "margin": 7.579
+     },
+     "path": [
+      3762,
+      3720
+     ],
+     "steps": [
+      8.714,
+      7.579
+     ]
+    }
+   },
+   "55": {
+    "q": "In which city does the mentor of Paul Thomas Anderson live now?",
+    "gold": [
+     "Karachi"
+    ],
+    "answer": "Karachi",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Karachi",
+      "margin": 12.287
+     },
+     "path": [
+      5790,
+      4923
+     ],
+     "steps": [
+      10.012,
+      12.287
+     ]
+    }
+   },
+   "56": {
+    "q": "Which university did the mentor of Doris Lessing attend?",
+    "gold": [
+     "University of Bologna"
+    ],
+    "answer": "University of Bologna",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "University of Bologna",
+      "margin": 7.609
+     },
+     "path": [
+      5128,
+      810
+     ],
+     "steps": [
+      7.123,
+      7.609
+     ]
+    }
+   },
+   "57": {
+    "q": "What is the capital city of the country where Moog synthesizer is built?",
+    "gold": [
+     "Budapest"
+    ],
+    "answer": "Budapest",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Budapest",
+      "margin": 5.019
+     },
+     "path": [
+      5122,
+      2646
+     ],
+     "steps": [
+      8.074,
+      5.019
+     ]
+    }
+   },
+   "58": {
+    "q": "Who set up the production company of Birdman?",
+    "gold": [
+     "Cormac McCarthy"
+    ],
+    "answer": "Cormac McCarthy",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Cormac McCarthy",
+      "margin": 11.39
+     },
+     "path": [
+      3066,
+      3695
+     ],
+     "steps": [
+      6.433,
+      11.39
+     ]
+    }
+   },
+   "59": {
+    "q": "What language has official status in the country where Apple Watch is built?",
+    "gold": [
+     "Turkish"
+    ],
+    "answer": "Turkish",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Turkish",
+      "margin": 9.536
+     },
+     "path": [
+      2303,
+      4908
+     ],
+     "steps": [
+      10.012,
+      9.536
+     ]
+    }
+   },
+   "60": {
+    "q": "Who sings lead for the band behind Blonde on Blonde?",
+    "gold": [
+     "Han Kang"
+    ],
+    "answer": "Han Kang",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Han Kang",
+      "margin": 11.768
+     },
+     "path": [
+      4502,
+      1094
+     ],
+     "steps": [
+      12.618,
+      11.768
+     ]
+    }
+   },
+   "61": {
+    "q": "Where did the author of White Teeth go to university?",
+    "gold": [
+     "University of Helsinki"
+    ],
+    "answer": "University of Helsinki",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "University of Helsinki",
+      "margin": 7.779
+     },
+     "path": [
+      2298,
+      4471
+     ],
+     "steps": [
+      11.596,
+      7.779
+     ]
+    }
+   },
+   "62": {
+    "q": "In which city does the publisher of Hamlet have its head office?",
+    "gold": [
+     "Cairo"
+    ],
+    "answer": "Cairo",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Cairo",
+      "margin": 9.847
+     },
+     "path": [
+      3798,
+      996
+     ],
+     "steps": [
+      8.714,
+      9.847
+     ]
+    }
+   },
+   "63": {
+    "q": "Where is the employer of Denis Villeneuve based?",
+    "gold": [
+     "Cairo"
+    ],
+    "answer": "Cairo",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Cairo",
+      "margin": 9.159
+     },
+     "path": [
+      3798,
+      5940
+     ],
+     "steps": [
+      11.424,
+      9.159
+     ]
+    }
+   },
+   "64": {
+    "q": "What script is used to write the mother tongue of Carlo Ancelotti?",
+    "gold": [
+     "Latin"
+    ],
+    "answer": "Latin",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Latin",
+      "margin": 11.631
+     },
+     "path": [
+      4795,
+      4207
+     ],
+     "steps": [
+      3.781,
+      11.631
+     ]
+    }
+   },
+   "65": {
+    "q": "What city does the president of Cairo University come from originally?",
+    "gold": [
+     "Brisbane"
+    ],
+    "answer": "Brisbane",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Brisbane",
+      "margin": 6.186
+     },
+     "path": [
+      5135,
+      4058
+     ],
+     "steps": [
+      12.521,
+      6.186
+     ]
+    }
+   },
+   "66": {
+    "q": "Of which country is the architect of the Guggenheim Museum Bilbao a national?",
+    "gold": [
+     "Malaysia"
+    ],
+    "answer": "Malaysia",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Malaysia",
+      "margin": 8.771
+     },
+     "path": [
+      2823,
+      3679
+     ],
+     "steps": [
+      10.3,
+      8.771
+     ]
+    }
+   },
+   "67": {
+    "q": "What is the mother tongue of the CEO of Warner Music Group?",
+    "gold": [
+     "Swahili"
+    ],
+    "answer": "Swahili",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Swahili",
+      "margin": 8.113
+     },
+     "path": [
+      5282,
+      518
+     ],
+     "steps": [
+      9.599,
+      8.113
+     ]
+    }
+   },
+   "68": {
+    "q": "What nationality does the mentor of Paul Simon hold?",
+    "gold": [
+     "Canada"
+    ],
+    "answer": "Canada",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Canada",
+      "margin": 10.301
+     },
+     "path": [
+      5154,
+      4208
+     ],
+     "steps": [
+      8.659,
+      10.301
+     ]
+    }
+   },
+   "69": {
+    "q": "In which industry does the maker of Model T do business?",
+    "gold": [
+     "video game"
+    ],
+    "answer": "video game",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "video game",
+      "margin": 13.106
+     },
+     "path": [
+      220,
+      5520
+     ],
+     "steps": [
+      13.513,
+      13.106
+     ]
+    }
+   },
+   "70": {
+    "q": "Of which country is the CEO of the production company of There Will Be Blood a national?",
+    "gold": [
+     "Nigeria"
+    ],
+    "answer": "Nigeria",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Nigeria",
+      "margin": 10.604
+     },
+     "path": [
+      300,
+      5762,
+      1192
+     ],
+     "steps": [
+      12.562,
+      13.294,
+      10.604
+     ]
+    }
+   },
+   "71": {
+    "q": "Who holds the mayoralty of the birthplace of the mayor of Tokyo?",
+    "gold": [
+     "Christopher Nolan"
+    ],
+    "answer": "Oscar Niemeyer",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Oscar Niemeyer",
+      "margin": 13.239
+     },
+     "path": [
+      43,
+      3554,
+      5511
+     ],
+     "steps": [
+      12.211,
+      6.132,
+      13.239
+     ]
+    }
+   },
+   "72": {
+    "q": "Of which country is the mentor of the president of Lund University a national?",
+    "gold": [
+     "Canada"
+    ],
+    "answer": "Canada",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Canada",
+      "margin": 10.356
+     },
+     "path": [
+      5154,
+      4208,
+      1424
+     ],
+     "steps": [
+      12.215,
+      8.659,
+      10.356
+     ]
+    }
+   },
+   "73": {
+    "q": "What does the lead singer of the band behind Blonde do for a living?",
+    "gold": [
+     "engineer"
+    ],
+    "answer": "engineer",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "engineer",
+      "margin": 8.903
+     },
+     "path": [
+      3335,
+      1347,
+      5844
+     ],
+     "steps": [
+      9.67,
+      13.678,
+      8.903
+     ]
+    }
+   },
+   "74": {
+    "q": "What nationality does the founder of the publisher of Sense and Sensibility hold?",
+    "gold": [
+     "Nigeria"
+    ],
+    "answer": "Nigeria",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Nigeria",
+      "margin": 8.935
+     },
+     "path": [
+      725,
+      5376,
+      5708
+     ],
+     "steps": [
+      12.73,
+      8.908,
+      8.935
+     ]
+    }
+   },
+   "75": {
+    "q": "What is the mother tongue of the founder of the parent company of Atlantic Records?",
+    "gold": [
+     "Czech"
+    ],
+    "answer": "Czech",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Czech",
+      "margin": 1.725
+     },
+     "path": [
+      2060,
+      4971,
+      4638
+     ],
+     "steps": [
+      9.423,
+      11.48,
+      1.725
+     ]
+    }
+   },
+   "76": {
+    "q": "In what discipline does the head of state of the country the Colorado River flows through specialise?",
+    "gold": [
+     "climate science"
+    ],
+    "answer": "Climate science",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Climate science",
+      "margin": 10.252
+     },
+     "path": [
+      1417,
+      904,
+      3279
+     ],
+     "steps": [
+      5.598,
+      6.103,
+      10.252
+     ]
+    }
+   },
+   "77": {
+    "q": "What subject area is the mayor of the headquarters city of Salesforce an expert in?",
+    "gold": [
+     "number theory"
+    ],
+    "answer": "number theory",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "number theory",
+      "margin": 12.607
+     },
+     "path": [
+      2748,
+      5511,
+      630
+     ],
+     "steps": [
+      5.294,
+      12.211,
+      12.607
+     ]
+    }
+   },
+   "78": {
+    "q": "Where did the mayor of the city where One World Trade Center stands go to university?",
+    "gold": [
+     "University of Copenhagen"
+    ],
+    "answer": "University of Copenhagen",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "University of Copenhagen",
+      "margin": 8.687
+     },
+     "path": [
+      4079,
+      5907,
+      2862
+     ],
+     "steps": [
+      8.75,
+      9.636,
+      8.687
+     ]
+    }
+   },
+   "79": {
+    "q": "What sector is the employer of the composer of The Social Network in?",
+    "gold": [
+     "food and beverage"
+    ],
+    "answer": "food and beverage",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "food and beverage",
+      "margin": 11.04
+     },
+     "path": [
+      144,
+      5413,
+      5193
+     ],
+     "steps": [
+      11.438,
+      11.094,
+      11.04
+     ]
+    }
+   },
+   "80": {
+    "q": "For what team does the mentor of the composer of Kill Bill play?",
+    "gold": [
+     "Besiktas"
+    ],
+    "answer": "Besiktas",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Besiktas",
+      "margin": 12.999
+     },
+     "path": [
+      1053,
+      2394,
+      5869
+     ],
+     "steps": [
+      9.249,
+      10.5,
+      12.999
+     ]
+    }
+   },
+   "81": {
+    "q": "For what team does the mayor of the city where The Strokes formed play?",
+    "gold": [
+     "Seattle Sounders"
+    ],
+    "answer": "Seattle Sounders",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Seattle Sounders",
+      "margin": 12.373
+     },
+     "path": [
+      3525,
+      5622,
+      5824
+     ],
+     "steps": [
+      7.982,
+      11.579,
+      12.373
+     ]
+    }
+   },
+   "82": {
+    "q": "At what company is the mayor of the city where Haruki Murakami lives on the payroll?",
+    "gold": [
+     "HP"
+    ],
+    "answer": "HP",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "HP",
+      "margin": 10.563
+     },
+     "path": [
+      3962,
+      1002,
+      5451
+     ],
+     "steps": [
+      11.51,
+      11.901,
+      10.563
+     ]
+    }
+   },
+   "83": {
+    "q": "Under whose mentorship did the founder of the parent company of Fiat develop?",
+    "gold": [
+     "Marie Curie"
+    ],
+    "answer": "Marie Curie",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Marie Curie",
+      "margin": 10.895
+     },
+     "path": [
+      2434,
+      1320,
+      3773
+     ],
+     "steps": [
+      6.898,
+      8.757,
+      10.895
+     ]
+    }
+   },
+   "84": {
+    "q": "Who runs the city government of the birthplace of the composer of Pan's Labyrinth?",
+    "gold": [
+     "Emily Bronte"
+    ],
+    "answer": "Charlotte Bronte",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Charlotte Bronte",
+      "margin": 7.416
+     },
+     "path": [
+      4469,
+      4665,
+      161,
+      4887
+     ],
+     "steps": [
+      10.977,
+      11.701,
+      4.325,
+      7.416
+     ]
+    }
+   },
+   "85": {
+    "q": "What nationality does the CEO of the production company of Spirited Away hold?",
+    "gold": [
+     "Ecuador"
+    ],
+    "answer": "Ecuador",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Ecuador",
+      "margin": 8.416
+     },
+     "path": [
+      2614,
+      5357,
+      4853
+     ],
+     "steps": [
+      8.507,
+      13.102,
+      8.416
+     ]
+    }
+   },
+   "86": {
+    "q": "Who runs the city government of the birthplace of the mayor of Mexico City?",
+    "gold": [
+     "Emily Bronte"
+    ],
+    "answer": "Charlotte Bronte",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Charlotte Bronte",
+      "margin": 7.416
+     },
+     "path": [
+      4469,
+      4665,
+      161,
+      4532
+     ],
+     "steps": [
+      8.702,
+      11.701,
+      4.325,
+      7.416
+     ]
+    }
+   },
+   "87": {
+    "q": "Of which country is the mentor of the president of University of Copenhagen a national?",
+    "gold": [
+     "Belgium"
+    ],
+    "answer": "Belgium",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Belgium",
+      "margin": 9.962
+     },
+     "path": [
+      3685,
+      4051,
+      1665
+     ],
+     "steps": [
+      5.56,
+      9.608,
+      9.962
+     ]
+    }
+   },
+   "88": {
+    "q": "What does the lead singer of the band behind Highway 61 Revisited do for a living?",
+    "gold": [
+     "footballer"
+    ],
+    "answer": "footballer",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "footballer",
+      "margin": 8.342
+     },
+     "path": [
+      4112,
+      5582,
+      5218
+     ],
+     "steps": [
+      12.324,
+      10.721,
+      8.342
+     ]
+    }
+   },
+   "89": {
+    "q": "What nationality does the founder of the publisher of Les Miserables hold?",
+    "gold": [
+     "Morocco"
+    ],
+    "answer": "Morocco",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Morocco",
+      "margin": 8.908
+     },
+     "path": [
+      2897,
+      5169,
+      3309
+     ],
+     "steps": [
+      8.967,
+      6.247,
+      8.908
+     ]
+    }
+   },
+   "90": {
+    "q": "What is the mother tongue of the founder of the parent company of ByteDance?",
+    "gold": [
+     "Romanian"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "91": {
+    "q": "In what discipline does the head of state of the country the Shannon flows through specialise?",
+    "gold": [
+     "computational linguistics"
+    ],
+    "answer": "computational linguistics",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "computational linguistics",
+      "margin": 13.212
+     },
+     "path": [
+      898,
+      2255,
+      4905
+     ],
+     "steps": [
+      7.344,
+      9.195,
+      13.212
+     ]
+    }
+   },
+   "92": {
+    "q": "In what discipline does the mayor of the headquarters city of Adobe specialise?",
+    "gold": [
+     "robotics"
+    ],
+    "answer": "lawyer",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "lawyer",
+      "margin": 11.326
+     },
+     "path": [
+      4290,
+      5450,
+      3331
+     ],
+     "steps": [
+      7.58,
+      11.667,
+      11.326
+     ]
+    }
+   },
+   "93": {
+    "q": "Which university did the mayor of the city where the CCTV Headquarters stands attend?",
+    "gold": [
+     "Yale University"
+    ],
+    "answer": "Yale University",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Yale University",
+      "margin": 7.846
+     },
+     "path": [
+      4499,
+      682,
+      2880
+     ],
+     "steps": [
+      8.882,
+      11.389,
+      7.846
+     ]
+    }
+   },
+   "94": {
+    "q": "What sector is the employer of the composer of Jurassic Park in?",
+    "gold": [
+     "software"
+    ],
+    "answer": "energy industry",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "energy industry",
+      "margin": 12.019
+     },
+     "path": [
+      2611,
+      5390,
+      2997
+     ],
+     "steps": [
+      11.097,
+      12.293,
+      12.019
+     ]
+    }
+   },
+   "95": {
+    "q": "For what team does the mentor of the composer of Mulholland Drive play?",
+    "gold": [
+     "Valencia CF"
+    ],
+    "answer": "Valencia CF",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Valencia CF",
+      "margin": 13.751
+     },
+     "path": [
+      3451,
+      2928,
+      2963
+     ],
+     "steps": [
+      12.143,
+      12.812,
+      13.751
+     ]
+    }
+   },
+   "96": {
+    "q": "Which club does the mayor of the city where The xx formed turn out for?",
+    "gold": [
+     "Valencia CF"
+    ],
+    "answer": "Valencia CF",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Valencia CF",
+      "margin": 11.666
+     },
+     "path": [
+      3451,
+      2967,
+      330
+     ],
+     "steps": [
+      7.686,
+      14.971,
+      11.666
+     ]
+    }
+   },
+   "97": {
+    "q": "At what company is the mayor of the city where Victor Hugo lives on the payroll?",
+    "gold": [
+     "Meta"
+    ],
+    "answer": "Meta",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Meta",
+      "margin": 9.642
+     },
+     "path": [
+      5232,
+      3664,
+      4813
+     ],
+     "steps": [
+      9.153,
+      13.935,
+      9.642
+     ]
+    }
+   },
+   "98": {
+    "q": "Under whose mentorship did the founder of the parent company of Baidu develop?",
+    "gold": [
+     "Chien-Shiung Wu"
+    ],
+    "answer": "Chien-Shiung Wu",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Chien-Shiung Wu",
+      "margin": 12.884
+     },
+     "path": [
+      4362,
+      231,
+      503
+     ],
+     "steps": [
+      8.25,
+      9.304,
+      12.884
+     ]
+    }
+   },
+   "99": {
+    "q": "Who holds the mayoralty of the birthplace of the composer of Metropolis?",
+    "gold": [
+     "Arsene Wenger"
+    ],
+    "answer": "Arsene Wenger",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Arsene Wenger",
+      "margin": 12.941
+     },
+     "path": [
+      2926,
+      1269,
+      3928
+     ],
+     "steps": [
+      10.654,
+      8.974,
+      12.941
+     ]
+    }
+   }
+  },
+  "fresh4_sh": {
+   "0": {
+    "q": "Which currency do people pay with in Japan?",
+    "gold": [
+     "cedi"
+    ],
+    "answer": "zloty",
+    "result": "wrong",
+    "chain": null
+   },
+   "1": {
+    "q": "Of which country is Tim Berners-Lee a national?",
+    "gold": [
+     "Norway"
+    ],
+    "answer": "Norway",
+    "result": "correct",
+    "chain": null
+   },
+   "2": {
+    "q": "Who runs Universal Pictures as CEO?",
+    "gold": [
+     "Song Kang-ho"
+    ],
+    "answer": "Song Kang-ho",
+    "result": "correct",
+    "chain": null
+   },
+   "3": {
+    "q": "What record company issued Doolittle?",
+    "gold": [
+     "Toyota"
+    ],
+    "answer": "Toyota",
+    "result": "correct",
+    "chain": null
+   },
+   "4": {
+    "q": "Who is the frontperson of Sigur Ros?",
+    "gold": [
+     "Oscar Niemeyer"
+    ],
+    "answer": "Rafael Nadal",
+    "result": "wrong",
+    "chain": null
+   },
+   "5": {
+    "q": "Who holds the mayoralty of Tokyo?",
+    "gold": [
+     "Isaac Asimov"
+    ],
+    "answer": "Denzel Washington",
+    "result": "wrong",
+    "chain": null
+   },
+   "6": {
+    "q": "What language was Adventures of Huckleberry Finn composed in?",
+    "gold": [
+     "Turkish"
+    ],
+    "answer": "Turkish",
+    "result": "correct",
+    "chain": null
+   },
+   "7": {
+    "q": "What language is spoken in Oldboy?",
+    "gold": [
+     "Norwegian"
+    ],
+    "answer": "Urdu",
+    "result": "wrong",
+    "chain": null
+   },
+   "8": {
+    "q": "Which band recorded Rumours?",
+    "gold": [
+     "The National"
+    ],
+    "answer": "New Order",
+    "result": "wrong",
+    "chain": null
+   },
+   "9": {
+    "q": "On which continent is Uruguay?",
+    "gold": [
+     "Asia"
+    ],
+    "answer": "Asia",
+    "result": "correct",
+    "chain": null
+   },
+   "10": {
+    "q": "Which architect drew up the plans for the Petronas Towers?",
+    "gold": [
+     "Zadie Smith"
+    ],
+    "answer": "Zadie Smith",
+    "result": "correct",
+    "chain": null
+   },
+   "11": {
+    "q": "Which country is Prague in?",
+    "gold": [
+     "Turkey"
+    ],
+    "answer": "Turkey",
+    "result": "correct",
+    "chain": null
+   },
+   "12": {
+    "q": "Which club does Chimamanda Ngozi Adichie turn out for?",
+    "gold": [
+     "Bayern Munich"
+    ],
+    "answer": "Bayern Munich",
+    "result": "correct",
+    "chain": null
+   },
+   "13": {
+    "q": "Where does the Nile end up flowing into?",
+    "gold": [
+     "Pacific Ocean"
+    ],
+    "answer": "Pacific Ocean",
+    "result": "correct",
+    "chain": null
+   },
+   "14": {
+    "q": "Which company owns Fiat?",
+    "gold": [
+     "Xiaomi"
+    ],
+    "answer": "Xiaomi",
+    "result": "correct",
+    "chain": null
+   },
+   "15": {
+    "q": "What kind of music does Talking Heads make?",
+    "gold": [
+     "reggae"
+    ],
+    "answer": "reggae",
+    "result": "correct",
+    "chain": null
+   },
+   "16": {
+    "q": "In which city did The Strokes start out?",
+    "gold": [
+     "Hanoi"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "17": {
+    "q": "Who holds the highest office in Sweden?",
+    "gold": [
+     "Sergey Brin"
+    ],
+    "answer": "Sergey Brin",
+    "result": "correct",
+    "chain": null
+   },
+   "18": {
+    "q": "Under whose mentorship did Marcel Proust develop?",
+    "gold": [
+     "Robert Plant"
+    ],
+    "answer": "Sundar Pichai",
+    "result": "wrong",
+    "chain": null
+   },
+   "19": {
+    "q": "Which designer is credited with Macintosh 128K?",
+    "gold": [
+     "Charles Dickens"
+    ],
+    "answer": "Charles Dickens",
+    "result": "correct",
+    "chain": null
+   },
+   "20": {
+    "q": "When did Chinatown hit screens?",
+    "gold": [
+     "1961"
+    ],
+    "answer": "1961",
+    "result": "correct",
+    "chain": null
+   },
+   "21": {
+    "q": "Which company owns Ford?",
+    "gold": [
+     "Adobe"
+    ],
+    "answer": "Adobe",
+    "result": "correct",
+    "chain": null
+   },
+   "22": {
+    "q": "Where does Celtic play at home?",
+    "gold": [
+     "Bucharest"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "23": {
+    "q": "What nationality does Novak Djokovic hold?",
+    "gold": [
+     "Brazil"
+    ],
+    "answer": "playwright",
+    "result": "wrong",
+    "chain": null
+   },
+   "24": {
+    "q": "What language did Thom Yorke grow up speaking?",
+    "gold": [
+     "Catalan"
+    ],
+    "answer": "Catalan",
+    "result": "correct",
+    "chain": null
+   },
+   "25": {
+    "q": "Who set up Shell?",
+    "gold": [
+     "H. G. Wells"
+    ],
+    "answer": "H. G. Wells",
+    "result": "correct",
+    "chain": null
+   },
+   "26": {
+    "q": "What company was behind the production of Spirited Away?",
+    "gold": [
+     "Nokia"
+    ],
+    "answer": "Nokia",
+    "result": "correct",
+    "chain": null
+   },
+   "27": {
+    "q": "Where is Samsung based?",
+    "gold": [
+     "Cairo"
+    ],
+    "answer": "Cairo",
+    "result": "correct",
+    "chain": null
+   },
+   "28": {
+    "q": "Who is the head of Yale University?",
+    "gold": [
+     "Jeff Bezos"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "29": {
+    "q": "Which studio made Birdman?",
+    "gold": [
+     "Baidu"
+    ],
+    "answer": "Chanel",
+    "result": "wrong",
+    "chain": null
+   },
+   "30": {
+    "q": "What is the capital city of Austria?",
+    "gold": [
+     "Budapest"
+    ],
+    "answer": "Budapest",
+    "result": "correct",
+    "chain": null
+   },
+   "31": {
+    "q": "Which club does Simone de Beauvoir turn out for?",
+    "gold": [
+     "Valencia CF"
+    ],
+    "answer": "Valencia CF",
+    "result": "correct",
+    "chain": null
+   },
+   "32": {
+    "q": "What city does Wong Kar-wai come from originally?",
+    "gold": [
+     "Marseille"
+    ],
+    "answer": "Taipei",
+    "result": "wrong",
+    "chain": null
+   },
+   "33": {
+    "q": "What kind of literature is The Vegetarian classed as?",
+    "gold": [
+     "psychological thriller"
+    ],
+    "answer": "psychological thriller",
+    "result": "correct",
+    "chain": null
+   },
+   "34": {
+    "q": "Which writer penned In Search of Lost Time?",
+    "gold": [
+     "Cate Blanchett"
+    ],
+    "answer": "Cate Blanchett",
+    "result": "correct",
+    "chain": null
+   },
+   "35": {
+    "q": "What script is used to write French?",
+    "gold": [
+     "Latin"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "36": {
+    "q": "Who is the artist behind the record Nevermind?",
+    "gold": [
+     "Blur"
+    ],
+    "answer": "Ford",
+    "result": "wrong",
+    "chain": null
+   },
+   "37": {
+    "q": "Who came up with the design of Roland TR-808?",
+    "gold": [
+     "Satyajit Ray"
+    ],
+    "answer": "Satyajit Ray",
+    "result": "correct",
+    "chain": null
+   },
+   "38": {
+    "q": "In what year did Humboldt University of Berlin come into being?",
+    "gold": [
+     "1781"
+    ],
+    "answer": "1781",
+    "result": "correct",
+    "chain": null
+   },
+   "39": {
+    "q": "Where is University of Amsterdam situated?",
+    "gold": [
+     "Valencia"
+    ],
+    "answer": "Valencia",
+    "result": "correct",
+    "chain": null
+   },
+   "40": {
+    "q": "When did University of Chicago open its doors?",
+    "gold": [
+     "1828"
+    ],
+    "answer": "1828",
+    "result": "correct",
+    "chain": null
+   },
+   "41": {
+    "q": "Who holds the mayoralty of Birmingham?",
+    "gold": [
+     "Freddie Mercury"
+    ],
+    "answer": "Freddie Mercury",
+    "result": "correct",
+    "chain": null
+   },
+   "42": {
+    "q": "What is the profession of Dieter Rams?",
+    "gold": [
+     "sculptor"
+    ],
+    "answer": "sculptor",
+    "result": "correct",
+    "chain": null
+   },
+   "43": {
+    "q": "In which language was Raiders of the Lost Ark made?",
+    "gold": [
+     "Zulu"
+    ],
+    "answer": "Zulu",
+    "result": "correct",
+    "chain": null
+   },
+   "44": {
+    "q": "What language did Alfonso Cuaron grow up speaking?",
+    "gold": [
+     "Swahili"
+    ],
+    "answer": "Swahili",
+    "result": "correct",
+    "chain": null
+   },
+   "45": {
+    "q": "Who coaches Olympique Lyonnais?",
+    "gold": [
+     "H. G. Wells"
+    ],
+    "answer": "Ronaldinho",
+    "result": "wrong",
+    "chain": null
+   },
+   "46": {
+    "q": "Whose score accompanies Pan's Labyrinth?",
+    "gold": [
+     "Walt Disney"
+    ],
+    "answer": "Walt Disney",
+    "result": "correct",
+    "chain": null
+   },
+   "47": {
+    "q": "In which industry does Nikon do business?",
+    "gold": [
+     "automotive"
+    ],
+    "answer": "automotive",
+    "result": "correct",
+    "chain": null
+   },
+   "48": {
+    "q": "Which company produces Sega Mega Drive?",
+    "gold": [
+     "A24"
+    ],
+    "answer": "A24",
+    "result": "correct",
+    "chain": null
+   },
+   "49": {
+    "q": "Whose score accompanies Metropolis?",
+    "gold": [
+     "Mick Jagger"
+    ],
+    "answer": "Mick Jagger",
+    "result": "correct",
+    "chain": null
+   }
+  }
+ }
+}

@@ -1,0 +1,5365 @@
+{
+ "off": {
+  "fresh1_mh": {
+   "0": {
+    "q": "Which country does the company that developed Ryzen come from?",
+    "gold": [
+     "Norway"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "1": {
+    "q": "What is the capital of the home country of the company Fiat?",
+    "gold": [
+     "Riyadh"
+    ],
+    "answer": "Turin",
+    "result": "wrong",
+    "chain": null
+   },
+   "2": {
+    "q": "Who founded the company that developed Super Mario Bros.?",
+    "gold": [
+     "Carlos Slim"
+    ],
+    "answer": "Nintendo",
+    "result": "wrong",
+    "chain": null
+   },
+   "3": {
+    "q": "What is the home venue of the team that R\u00faben Dias plays for?",
+    "gold": [
+     "Emirates Stadium"
+    ],
+    "answer": "Manchester City",
+    "result": "wrong",
+    "chain": null
+   },
+   "4": {
+    "q": "In which city was the director of the film Gravity born?",
+    "gold": [
+     "Seoul"
+    ],
+    "answer": "New York City",
+    "result": "wrong",
+    "chain": null
+   },
+   "5": {
+    "q": "What currency is used in the country of which Arundhati Roy is a national?",
+    "gold": [
+     "riel"
+    ],
+    "answer": "India",
+    "result": "wrong",
+    "chain": null
+   },
+   "6": {
+    "q": "Who is the CEO of the company that developed Kinect?",
+    "gold": [
+     "Hans Wilsdorf"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "7": {
+    "q": "In which city did the author of No Country for Old Men die?",
+    "gold": [
+     "Berkeley"
+    ],
+    "answer": "Berkeley",
+    "result": "correct",
+    "chain": null
+   },
+   "8": {
+    "q": "Which country is the founder of General Motors a citizen of?",
+    "gold": [
+     "Sweden"
+    ],
+    "answer": "Barbados",
+    "result": "wrong",
+    "chain": null
+   },
+   "9": {
+    "q": "What is the capital of the country of which Mahatma Gandhi is a national?",
+    "gold": [
+     "Berlin"
+    ],
+    "answer": "New Delhi",
+    "result": "wrong",
+    "chain": null
+   },
+   "10": {
+    "q": "Which country is the author of The Bell Jar a citizen of?",
+    "gold": [
+     "Iran"
+    ],
+    "answer": "United Kingdom",
+    "result": "wrong",
+    "chain": null
+   },
+   "11": {
+    "q": "In which city was the director of the film The Irishman born?",
+    "gold": [
+     "Daegu"
+    ],
+    "answer": "Dublin",
+    "result": "wrong",
+    "chain": null
+   },
+   "12": {
+    "q": "In which country is the city where Till Lindemann was born?",
+    "gold": [
+     "United States",
+     "USA",
+     "United States of America",
+     "US",
+     "U.S."
+    ],
+    "answer": "Phoenix",
+    "result": "wrong",
+    "chain": null
+   },
+   "13": {
+    "q": "In which city was the CEO of Qualcomm born?",
+    "gold": [
+     "Zurich"
+    ],
+    "answer": "San Diego",
+    "result": "wrong",
+    "chain": null
+   },
+   "14": {
+    "q": "In which city was the band that Kevin Parker belongs to formed?",
+    "gold": [
+     "Belo Horizonte"
+    ],
+    "answer": "4536",
+    "result": "wrong",
+    "chain": null
+   },
+   "15": {
+    "q": "Which country is the CEO of Puma a citizen of?",
+    "gold": [
+     "United States",
+     "USA",
+     "United States of America",
+     "US",
+     "U.S."
+    ],
+    "answer": "Malaysia",
+    "result": "wrong",
+    "chain": null
+   },
+   "16": {
+    "q": "In which city was the author of Romeo and Juliet born?",
+    "gold": [
+     "Istanbul"
+    ],
+    "answer": "Stevenage",
+    "result": "wrong",
+    "chain": null
+   },
+   "17": {
+    "q": "In which city did the author of Ariel die?",
+    "gold": [
+     "Mexico City"
+    ],
+    "answer": "New York City",
+    "result": "wrong",
+    "chain": null
+   },
+   "18": {
+    "q": "What currency is used in the home country of the company Walmart?",
+    "gold": [
+     "pound sterling"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "19": {
+    "q": "Which country is the director of the film Wings of Desire a citizen of?",
+    "gold": [
+     "United States",
+     "USA",
+     "United States of America",
+     "US",
+     "U.S."
+    ],
+    "answer": "United Kingdom",
+    "result": "wrong",
+    "chain": null
+   },
+   "20": {
+    "q": "In which city is the university that Max Planck attended located?",
+    "gold": [
+     "Vienna"
+    ],
+    "answer": "Vienna",
+    "result": "correct",
+    "chain": null
+   },
+   "21": {
+    "q": "In which city was the founder of Adobe born?",
+    "gold": [
+     "Braunschweig"
+    ],
+    "answer": "San Jose",
+    "result": "wrong",
+    "chain": null
+   },
+   "22": {
+    "q": "In which city is the company that developed Trinitron headquartered?",
+    "gold": [
+     "Anaheim"
+    ],
+    "answer": "Mexico City",
+    "result": "wrong",
+    "chain": null
+   },
+   "23": {
+    "q": "What is the official language of the country of which Madonna is a national?",
+    "gold": [
+     "French"
+    ],
+    "answer": "United States",
+    "result": "wrong",
+    "chain": null
+   },
+   "24": {
+    "q": "Which country is the director of the film Arrival a citizen of?",
+    "gold": [
+     "United States",
+     "USA",
+     "United States of America",
+     "US",
+     "U.S."
+    ],
+    "answer": "Australia",
+    "result": "correct",
+    "chain": null
+   },
+   "25": {
+    "q": "In which country is the city where the band Aerosmith was formed?",
+    "gold": [
+     "United States",
+     "USA",
+     "United States of America",
+     "US",
+     "U.S."
+    ],
+    "answer": "United States",
+    "result": "correct",
+    "chain": null
+   },
+   "26": {
+    "q": "In which city is the company that developed Embraer E190 headquartered?",
+    "gold": [
+     "Curitiba"
+    ],
+    "answer": "Curitiba",
+    "result": "correct",
+    "chain": null
+   },
+   "27": {
+    "q": "In which country is the city where the band The Beatles was formed?",
+    "gold": [
+     "United States",
+     "USA",
+     "United States of America",
+     "US",
+     "U.S."
+    ],
+    "answer": "Houston",
+    "result": "correct",
+    "chain": null
+   },
+   "28": {
+    "q": "What is the capital of the country of which Leonhard Euler is a national?",
+    "gold": [
+     "Nairobi"
+    ],
+    "answer": "Kenya",
+    "result": "wrong",
+    "chain": null
+   },
+   "29": {
+    "q": "What currency is used in the country of which Michael Faraday is a national?",
+    "gold": [
+     "naira"
+    ],
+    "answer": "6067",
+    "result": "wrong",
+    "chain": null
+   },
+   "30": {
+    "q": "In which city is the team that Cale Makar plays for based?",
+    "gold": [
+     "Washington, D.C.",
+     "Washington"
+    ],
+    "answer": "Washington Capitals",
+    "result": "correct",
+    "chain": null
+   },
+   "31": {
+    "q": "On which continent is the country in which Kansas City lies?",
+    "gold": [
+     "South America"
+    ],
+    "answer": "United States",
+    "result": "wrong",
+    "chain": null
+   },
+   "32": {
+    "q": "In which country is the home city of Al-Hilal?",
+    "gold": [
+     "Saudi Arabia"
+    ],
+    "answer": "Dhahran",
+    "result": "wrong",
+    "chain": null
+   },
+   "33": {
+    "q": "What is the official language of the country of which Martin Luther is a national?",
+    "gold": [
+     "Sinhala"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "34": {
+    "q": "On which continent is the country in which Locarno lies?",
+    "gold": [
+     "Africa"
+    ],
+    "answer": "Senegal",
+    "result": "wrong",
+    "chain": null
+   },
+   "35": {
+    "q": "What is the capital of the country in which Tripoli lies?",
+    "gold": [
+     "Nairobi"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "36": {
+    "q": "In which league does the team that Juli\u00e1n \u00c1lvarez plays for compete?",
+    "gold": [
+     "Primeira Liga"
+    ],
+    "answer": "PSV Eindhoven",
+    "result": "wrong",
+    "chain": null
+   },
+   "37": {
+    "q": "Which country is the author of Doctor Zhivago a citizen of?",
+    "gold": [
+     "Georgia"
+    ],
+    "answer": "Russian",
+    "result": "wrong",
+    "chain": null
+   },
+   "38": {
+    "q": "In which city is the university that Margaret Atwood attended located?",
+    "gold": [
+     "Locarno"
+    ],
+    "answer": "Dublin",
+    "result": "wrong",
+    "chain": null
+   },
+   "39": {
+    "q": "Who is the CEO of the company that developed Google Pixel?",
+    "gold": [
+     "Mike Lazaridis"
+    ],
+    "answer": "Mike Lazaridis",
+    "result": "correct",
+    "chain": null
+   },
+   "40": {
+    "q": "What is the capital of the home country of the company Bayer?",
+    "gold": [
+     "Abuja"
+    ],
+    "answer": "Nigeria",
+    "result": "wrong",
+    "chain": null
+   },
+   "41": {
+    "q": "Which country does the company that developed Tesla Model S come from?",
+    "gold": [
+     "Ghana"
+    ],
+    "answer": "Ghana",
+    "result": "correct",
+    "chain": null
+   },
+   "42": {
+    "q": "Which country is the CEO of Mercedes-Benz Group a citizen of?",
+    "gold": [
+     "Fiji"
+    ],
+    "answer": "Germany",
+    "result": "wrong",
+    "chain": null
+   },
+   "43": {
+    "q": "In which city was the author of Norwegian Wood born?",
+    "gold": [
+     "Mombasa"
+    ],
+    "answer": "Drammen",
+    "result": "wrong",
+    "chain": null
+   },
+   "44": {
+    "q": "In which country is the city where Stephen King was born?",
+    "gold": [
+     "Costa Rica"
+    ],
+    "answer": "Maine",
+    "result": "wrong",
+    "chain": null
+   },
+   "45": {
+    "q": "In which city was the CEO of Dell Technologies born?",
+    "gold": [
+     "Bogot\u00e1"
+    ],
+    "answer": "Bogot\u00e1",
+    "result": "correct",
+    "chain": null
+   },
+   "46": {
+    "q": "What is the capital of the country in which Stavanger lies?",
+    "gold": [
+     "Sri Jayawardenepura Kotte"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "47": {
+    "q": "Who founded the company that developed PlayStation?",
+    "gold": [
+     "William Boeing"
+    ],
+    "answer": "Meta Platforms",
+    "result": "wrong",
+    "chain": null
+   },
+   "48": {
+    "q": "In which country is the city where SAP has its headquarters?",
+    "gold": [
+     "Kuwait"
+    ],
+    "answer": "Germany",
+    "result": "wrong",
+    "chain": null
+   },
+   "49": {
+    "q": "What currency is used in the home country of the company Nintendo?",
+    "gold": [
+     "lek"
+    ],
+    "answer": "Venezuela",
+    "result": "wrong",
+    "chain": null
+   }
+  },
+  "fresh1_sh": {
+   "0": {
+    "q": "What language is official in Germany?",
+    "gold": [
+     "French"
+    ],
+    "answer": "French",
+    "result": "correct",
+    "chain": null
+   },
+   "1": {
+    "q": "When did the movie The Handmaiden come out?",
+    "gold": [
+     "1991"
+    ],
+    "answer": "1991",
+    "result": "correct",
+    "chain": null
+   },
+   "2": {
+    "q": "Which country does the company Reliance Industries come from?",
+    "gold": [
+     "Mongolia"
+    ],
+    "answer": "Mongolia",
+    "result": "correct",
+    "chain": null
+   },
+   "3": {
+    "q": "Who runs Lenovo as chief executive?",
+    "gold": [
+     "Hans Wilsdorf"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "4": {
+    "q": "Who is the author of Romeo and Juliet?",
+    "gold": [
+     "Orhan Pamuk"
+    ],
+    "answer": "Orhan Pamuk",
+    "result": "correct",
+    "chain": null
+   },
+   "5": {
+    "q": "Who wrote the work David Copperfield?",
+    "gold": [
+     "Astrid Lindgren"
+    ],
+    "answer": "Astrid Lindgren",
+    "result": "correct",
+    "chain": null
+   },
+   "6": {
+    "q": "Who founded Adobe?",
+    "gold": [
+     "Oliver Blume"
+    ],
+    "answer": "Oliver Blume",
+    "result": "correct",
+    "chain": null
+   },
+   "7": {
+    "q": "What is the birthplace of Cristiano Amon?",
+    "gold": [
+     "Zurich"
+    ],
+    "answer": "Zurich",
+    "result": "correct",
+    "chain": null
+   },
+   "8": {
+    "q": "Which company developed Trinitron?",
+    "gold": [
+     "Meta Platforms"
+    ],
+    "answer": "Meta Platforms",
+    "result": "correct",
+    "chain": null
+   },
+   "9": {
+    "q": "Where did the band Aerosmith get its start?",
+    "gold": [
+     "Minneapolis"
+    ],
+    "answer": "Minneapolis",
+    "result": "correct",
+    "chain": null
+   },
+   "10": {
+    "q": "For which club does Marcus Rashford currently play?",
+    "gold": [
+     "Arsenal"
+    ],
+    "answer": "Arsenal",
+    "result": "correct",
+    "chain": null
+   },
+   "11": {
+    "q": "Which city is home to Olympique de Marseille?",
+    "gold": [
+     "Cambridge, Massachusetts"
+    ],
+    "answer": "Cambridge",
+    "result": "wrong",
+    "chain": null
+   },
+   "12": {
+    "q": "In what language was the film Hero made?",
+    "gold": [
+     "Estonian"
+    ],
+    "answer": "Estonian",
+    "result": "correct",
+    "chain": null
+   },
+   "13": {
+    "q": "Which league is Inter Milan part of?",
+    "gold": [
+     "Premier League"
+    ],
+    "answer": "Premier League",
+    "result": "correct",
+    "chain": null
+   },
+   "14": {
+    "q": "Which country is the band The Rolling Stones from?",
+    "gold": [
+     "Zambia"
+    ],
+    "answer": "Zambia",
+    "result": "correct",
+    "chain": null
+   },
+   "15": {
+    "q": "Who founded Porsche?",
+    "gold": [
+     "Walt Disney"
+    ],
+    "answer": "Walt Disney",
+    "result": "correct",
+    "chain": null
+   },
+   "16": {
+    "q": "Which continent does Honduras belong to?",
+    "gold": [
+     "South America"
+    ],
+    "answer": "South America",
+    "result": "correct",
+    "chain": null
+   },
+   "17": {
+    "q": "Where did Max Planck go to university?",
+    "gold": [
+     "University of Vienna"
+    ],
+    "answer": "University of Vienna",
+    "result": "correct",
+    "chain": null
+   },
+   "18": {
+    "q": "Who established General Motors?",
+    "gold": [
+     "Daniel Ek"
+    ],
+    "answer": "Daniel Ek",
+    "result": "correct",
+    "chain": null
+   },
+   "19": {
+    "q": "In which role does Rodrygo line up on the field?",
+    "gold": [
+     "striker"
+    ],
+    "answer": "winger",
+    "result": "wrong",
+    "chain": null
+   },
+   "20": {
+    "q": "Where did the band The Doors get its start?",
+    "gold": [
+     "Bangkok"
+    ],
+    "answer": "Bangkok",
+    "result": "correct",
+    "chain": null
+   },
+   "21": {
+    "q": "What is the home country of Bayer?",
+    "gold": [
+     "Nigeria"
+    ],
+    "answer": "Nigeria",
+    "result": "correct",
+    "chain": null
+   },
+   "22": {
+    "q": "What is the capital city of Finland?",
+    "gold": [
+     "Tampere"
+    ],
+    "answer": "Tampere",
+    "result": "correct",
+    "chain": null
+   },
+   "23": {
+    "q": "In which city did the band The Beatles form?",
+    "gold": [
+     "Houston"
+    ],
+    "answer": "Houston",
+    "result": "correct",
+    "chain": null
+   },
+   "24": {
+    "q": "What is the language of the movie Roma?",
+    "gold": [
+     "Montenegrin"
+    ],
+    "answer": "Montenegrin",
+    "result": "correct",
+    "chain": null
+   },
+   "25": {
+    "q": "Which country does the company HSBC come from?",
+    "gold": [
+     "Norway"
+    ],
+    "answer": "Norway",
+    "result": "correct",
+    "chain": null
+   },
+   "26": {
+    "q": "What is the birthplace of Albert Einstein?",
+    "gold": [
+     "Redmond"
+    ],
+    "answer": "Redmond",
+    "result": "correct",
+    "chain": null
+   },
+   "27": {
+    "q": "Which Formula One team is Carlos Sainz Jr. with?",
+    "gold": [
+     "Red Bull Racing"
+    ],
+    "answer": "Red Bull Racing",
+    "result": "correct",
+    "chain": null
+   },
+   "28": {
+    "q": "In which city is the University of Chicago?",
+    "gold": [
+     "Lviv"
+    ],
+    "answer": "Lviv",
+    "result": "correct",
+    "chain": null
+   },
+   "29": {
+    "q": "Where was Adolf Dassler born?",
+    "gold": [
+     "Seville"
+    ],
+    "answer": "Seville",
+    "result": "correct",
+    "chain": null
+   },
+   "30": {
+    "q": "What industry is JPMorgan Chase in?",
+    "gold": [
+     "conglomerate"
+    ],
+    "answer": "conglomerate",
+    "result": "correct",
+    "chain": null
+   },
+   "31": {
+    "q": "What is the nationality of Leonhard Euler?",
+    "gold": [
+     "Kenya"
+    ],
+    "answer": "Kenya",
+    "result": "correct",
+    "chain": null
+   },
+   "32": {
+    "q": "What was the original language of I, Robot?",
+    "gold": [
+     "Hindi"
+    ],
+    "answer": "Hindi",
+    "result": "correct",
+    "chain": null
+   },
+   "33": {
+    "q": "Which country is the band Metallica from?",
+    "gold": [
+     "Angola"
+    ],
+    "answer": "Angola",
+    "result": "correct",
+    "chain": null
+   },
+   "34": {
+    "q": "Where did Margaret Atwood go to university?",
+    "gold": [
+     "Trinity College Dublin"
+    ],
+    "answer": "Trinity College Dublin",
+    "result": "correct",
+    "chain": null
+   },
+   "35": {
+    "q": "What language is official in the United States?",
+    "gold": [
+     "Icelandic"
+    ],
+    "answer": "Icelandic",
+    "result": "correct",
+    "chain": null
+   },
+   "36": {
+    "q": "Which city serves as the capital of Israel?",
+    "gold": [
+     "Acre"
+    ],
+    "answer": "Acre",
+    "result": "correct",
+    "chain": null
+   },
+   "37": {
+    "q": "Which country is Sylvia Plath a national of?",
+    "gold": [
+     "Iran"
+    ],
+    "answer": "Iran",
+    "result": "correct",
+    "chain": null
+   },
+   "38": {
+    "q": "What is the nationality of Walt Disney?",
+    "gold": [
+     "Malta"
+    ],
+    "answer": "Malta",
+    "result": "correct",
+    "chain": null
+   },
+   "39": {
+    "q": "What is the nationality of Ola K\u00e4llenius?",
+    "gold": [
+     "Fiji"
+    ],
+    "answer": "Fiji",
+    "result": "correct",
+    "chain": null
+   },
+   "40": {
+    "q": "Where did Cormac McCarthy die?",
+    "gold": [
+     "Berkeley"
+    ],
+    "answer": "Berkeley",
+    "result": "correct",
+    "chain": null
+   },
+   "41": {
+    "q": "Who wrote the work White Teeth?",
+    "gold": [
+     "Isabel Allende"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "42": {
+    "q": "Which city is home to Flamengo?",
+    "gold": [
+     "Santos"
+    ],
+    "answer": "Santos",
+    "result": "correct",
+    "chain": null
+   },
+   "43": {
+    "q": "Which instrument is Bruce Springsteen known for playing?",
+    "gold": [
+     "drums"
+    ],
+    "answer": "drums",
+    "result": "correct",
+    "chain": null
+   },
+   "44": {
+    "q": "What was the original language of Germinal?",
+    "gold": [
+     "Russian"
+    ],
+    "answer": "Russian",
+    "result": "correct",
+    "chain": null
+   },
+   "45": {
+    "q": "Which script is used to write Mandarin Chinese?",
+    "gold": [
+     "Arabic script"
+    ],
+    "answer": "Arabic",
+    "result": "wrong",
+    "chain": null
+   },
+   "46": {
+    "q": "Where does Yorkshire County Cricket Club play its home matches?",
+    "gold": [
+     "Riverside Ground"
+    ],
+    "answer": "Riverside Ground",
+    "result": "correct",
+    "chain": null
+   },
+   "47": {
+    "q": "In which city did the band Pearl Jam form?",
+    "gold": [
+     "Lucca"
+    ],
+    "answer": "Lucca",
+    "result": "correct",
+    "chain": null
+   },
+   "48": {
+    "q": "Where was Rudolf Dassler born?",
+    "gold": [
+     "Waterloo"
+    ],
+    "answer": "Waterloo",
+    "result": "correct",
+    "chain": null
+   },
+   "49": {
+    "q": "Which political party does Anthony Albanese belong to?",
+    "gold": [
+     "Workers' Party"
+    ],
+    "answer": "Workers' Party",
+    "result": "correct",
+    "chain": null
+   },
+   "50": {
+    "q": "What office did Nicolas Sarkozy hold?",
+    "gold": [
+     "President of China"
+    ],
+    "answer": "the citizenship of France",
+    "result": "wrong",
+    "chain": null
+   },
+   "51": {
+    "q": "In which city does Meta Platforms have its headquarters?",
+    "gold": [
+     "Anaheim"
+    ],
+    "answer": "Anaheim",
+    "result": "correct",
+    "chain": null
+   },
+   "52": {
+    "q": "Which band is Bj\u00f6rn Ulvaeus part of?",
+    "gold": [
+     "Pearl Jam"
+    ],
+    "answer": "Pearl Jam",
+    "result": "correct",
+    "chain": null
+   },
+   "53": {
+    "q": "In which city does Panasonic have its headquarters?",
+    "gold": [
+     "The Hague"
+    ],
+    "answer": "The Hague",
+    "result": "correct",
+    "chain": null
+   },
+   "54": {
+    "q": "Where is Trinity College Dublin located?",
+    "gold": [
+     "Locarno"
+    ],
+    "answer": "Locarno",
+    "result": "correct",
+    "chain": null
+   },
+   "55": {
+    "q": "Which continent does Cambodia belong to?",
+    "gold": [
+     "Africa"
+    ],
+    "answer": "Africa",
+    "result": "correct",
+    "chain": null
+   },
+   "56": {
+    "q": "Which language does Dan Brown speak natively?",
+    "gold": [
+     "Pashto"
+    ],
+    "answer": "Pashto",
+    "result": "correct",
+    "chain": null
+   },
+   "57": {
+    "q": "In what city is Al-Hilal based?",
+    "gold": [
+     "Dhahran"
+    ],
+    "answer": "Dhahran",
+    "result": "correct",
+    "chain": null
+   },
+   "58": {
+    "q": "Who wrote the work I Am a Cat?",
+    "gold": [
+     "Isaac Asimov"
+    ],
+    "answer": "Isaac Asimov",
+    "result": "correct",
+    "chain": null
+   },
+   "59": {
+    "q": "Where did Edsger Dijkstra go to university?",
+    "gold": [
+     "University of Vienna"
+    ],
+    "answer": "University of Vienna",
+    "result": "correct",
+    "chain": null
+   },
+   "60": {
+    "q": "What position does Thibaut Courtois play?",
+    "gold": [
+     "forward"
+    ],
+    "answer": "forward",
+    "result": "correct",
+    "chain": null
+   },
+   "61": {
+    "q": "To what family of languages does Bosnian belong?",
+    "gold": [
+     "Kra-Dai"
+    ],
+    "answer": "Kra-Dai",
+    "result": "correct",
+    "chain": null
+   },
+   "62": {
+    "q": "What party is Pierre Trudeau affiliated with?",
+    "gold": [
+     "Labour Party"
+    ],
+    "answer": "Labour Party",
+    "result": "correct",
+    "chain": null
+   },
+   "63": {
+    "q": "Which country is San Jose in?",
+    "gold": [
+     "Austria"
+    ],
+    "answer": "Costa Rica",
+    "result": "wrong",
+    "chain": null
+   },
+   "64": {
+    "q": "Where was Satyajit Ray born?",
+    "gold": [
+     "Bogot\u00e1"
+    ],
+    "answer": "Bogot\u00e1",
+    "result": "correct",
+    "chain": null
+   },
+   "65": {
+    "q": "What currency is used in Colombia?",
+    "gold": [
+     "pound sterling"
+    ],
+    "answer": "pound sterling",
+    "result": "correct",
+    "chain": null
+   },
+   "66": {
+    "q": "Which team is Cale Makar on?",
+    "gold": [
+     "Washington Capitals"
+    ],
+    "answer": "Washington Capitals",
+    "result": "correct",
+    "chain": null
+   },
+   "67": {
+    "q": "Where does Real Madrid play its home matches?",
+    "gold": [
+     "Allianz Stadium"
+    ],
+    "answer": "Allianz Stadium",
+    "result": "correct",
+    "chain": null
+   },
+   "68": {
+    "q": "Which city is home to Los Angeles Lakers?",
+    "gold": [
+     "Santa Barbara"
+    ],
+    "answer": "Santa Barbara",
+    "result": "correct",
+    "chain": null
+   },
+   "69": {
+    "q": "What office did Nelson Mandela hold?",
+    "gold": [
+     "President of the United States"
+    ],
+    "answer": "citizenship of South Africa",
+    "result": "wrong",
+    "chain": null
+   },
+   "70": {
+    "q": "What was the place of death of Sylvia Plath?",
+    "gold": [
+     "Las Vegas"
+    ],
+    "answer": "Las Vegas",
+    "result": "correct",
+    "chain": null
+   },
+   "71": {
+    "q": "Which league is PSV Eindhoven part of?",
+    "gold": [
+     "Primeira Liga"
+    ],
+    "answer": "Primeira Liga",
+    "result": "correct",
+    "chain": null
+   },
+   "72": {
+    "q": "Where is the head office of Embraer?",
+    "gold": [
+     "Curitiba"
+    ],
+    "answer": "Curitiba",
+    "result": "correct",
+    "chain": null
+   },
+   "73": {
+    "q": "Which country is Locarno in?",
+    "gold": [
+     "Senegal"
+    ],
+    "answer": "Senegal",
+    "result": "correct",
+    "chain": null
+   },
+   "74": {
+    "q": "What style of music does Bad Bunny make?",
+    "gold": [
+     "pop"
+    ],
+    "answer": "pop",
+    "result": "correct",
+    "chain": null
+   },
+   "75": {
+    "q": "What is the money of Japan called?",
+    "gold": [
+     "Turkish lira"
+    ],
+    "answer": "Japanese yen",
+    "result": "wrong",
+    "chain": null
+   },
+   "76": {
+    "q": "What is the money of India called?",
+    "gold": [
+     "riel"
+    ],
+    "answer": "riel",
+    "result": "correct",
+    "chain": null
+   },
+   "77": {
+    "q": "Who runs Puma as chief executive?",
+    "gold": [
+     "Lip-Bu Tan"
+    ],
+    "answer": "Lip-Bu Tan",
+    "result": "correct",
+    "chain": null
+   },
+   "78": {
+    "q": "Who directed the movie Wings of Desire?",
+    "gold": [
+     "Steven Spielberg"
+    ],
+    "answer": "Steven Spielberg",
+    "result": "correct",
+    "chain": null
+   },
+   "79": {
+    "q": "Which company developed Ryzen?",
+    "gold": [
+     "HSBC"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "80": {
+    "q": "Where is Sciences Po located?",
+    "gold": [
+     "Sunderland"
+    ],
+    "answer": "Sunderland",
+    "result": "correct",
+    "chain": null
+   },
+   "81": {
+    "q": "Who directed the movie The Irishman?",
+    "gold": [
+     "Bong Joon-ho"
+    ],
+    "answer": "Bong Joon-ho",
+    "result": "correct",
+    "chain": null
+   },
+   "82": {
+    "q": "Who wrote the work Ariel?",
+    "gold": [
+     "Octavio Paz"
+    ],
+    "answer": "Octavio Paz",
+    "result": "correct",
+    "chain": null
+   },
+   "83": {
+    "q": "What is the nationality of Dara Khosrowshahi?",
+    "gold": [
+     "Bangladesh"
+    ],
+    "answer": "Bangladesh",
+    "result": "correct",
+    "chain": null
+   },
+   "84": {
+    "q": "Where did Isaac Asimov die?",
+    "gold": [
+     "St. Louis"
+    ],
+    "answer": "St. Louis",
+    "result": "correct",
+    "chain": null
+   },
+   "85": {
+    "q": "Which continent does the United States belong to?",
+    "gold": [
+     "South America"
+    ],
+    "answer": "South America",
+    "result": "correct",
+    "chain": null
+   },
+   "86": {
+    "q": "What kind of product is Nintendo 64?",
+    "gold": [
+     "sports car"
+    ],
+    "answer": "sports car",
+    "result": "correct",
+    "chain": null
+   },
+   "87": {
+    "q": "Which team is Juli\u00e1n \u00c1lvarez on?",
+    "gold": [
+     "PSV Eindhoven"
+    ],
+    "answer": "PSV Eindhoven",
+    "result": "correct",
+    "chain": null
+   },
+   "88": {
+    "q": "Which country is Jean-Paul Sartre a national of?",
+    "gold": [
+     "Georgia"
+    ],
+    "answer": "Georgia",
+    "result": "correct",
+    "chain": null
+   },
+   "89": {
+    "q": "Where is the head office of Reliance Industries?",
+    "gold": [
+     "Ahmedabad"
+    ],
+    "answer": "Ahmedabad",
+    "result": "correct",
+    "chain": null
+   },
+   "90": {
+    "q": "What type of product is Oracle Database?",
+    "gold": [
+     "online marketplace"
+    ],
+    "answer": "online marketplace",
+    "result": "correct",
+    "chain": null
+   },
+   "91": {
+    "q": "Who runs Lufthansa as chief executive?",
+    "gold": [
+     "Lip-Bu Tan"
+    ],
+    "answer": "Lip-Bu Tan",
+    "result": "correct",
+    "chain": null
+   },
+   "92": {
+    "q": "In which group does Robert Plant perform?",
+    "gold": [
+     "Ramones"
+    ],
+    "answer": "Ramones",
+    "result": "correct",
+    "chain": null
+   },
+   "93": {
+    "q": "What is the mother tongue of Hermann Hesse?",
+    "gold": [
+     "Malagasy"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "94": {
+    "q": "In which city does ASML have its headquarters?",
+    "gold": [
+     "Amsterdam"
+    ],
+    "answer": "Amsterdam",
+    "result": "correct",
+    "chain": null
+   },
+   "95": {
+    "q": "Who makes Macintosh?",
+    "gold": [
+     "Maersk"
+    ],
+    "answer": "Maersk",
+    "result": "correct",
+    "chain": null
+   },
+   "96": {
+    "q": "Where does Manchester City play its home matches?",
+    "gold": [
+     "Emirates Stadium"
+    ],
+    "answer": "Manchester",
+    "result": "wrong",
+    "chain": null
+   },
+   "97": {
+    "q": "Who directed the movie Gravity?",
+    "gold": [
+     "Park Chan-wook"
+    ],
+    "answer": "Park Chan-wook",
+    "result": "correct",
+    "chain": null
+   },
+   "98": {
+    "q": "What is the capital city of Sweden?",
+    "gold": [
+     "Lund"
+    ],
+    "answer": "Lund",
+    "result": "correct",
+    "chain": null
+   },
+   "99": {
+    "q": "Where did Buddhism originate?",
+    "gold": [
+     "Montpellier"
+    ],
+    "answer": "Bodh Gaya",
+    "result": "wrong",
+    "chain": null
+   }
+  }
+ },
+ "v4": {
+  "fresh1_mh": {
+   "0": {
+    "q": "Which country does the company that developed Ryzen come from?",
+    "gold": [
+     "Norway"
+    ],
+    "answer": "Norway",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Norway",
+      "margin": 6.333
+     },
+     "path": [
+      2210,
+      1531
+     ],
+     "steps": [
+      8.781,
+      6.333
+     ]
+    }
+   },
+   "1": {
+    "q": "What is the capital of the home country of the company Fiat?",
+    "gold": [
+     "Riyadh"
+    ],
+    "answer": "Riyadh",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Riyadh",
+      "margin": 4.823
+     },
+     "path": [
+      5636,
+      1047
+     ],
+     "steps": [
+      8.361,
+      4.823
+     ]
+    }
+   },
+   "2": {
+    "q": "Who founded the company that developed Super Mario Bros.?",
+    "gold": [
+     "Carlos Slim"
+    ],
+    "answer": "Carlos Slim",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Carlos Slim",
+      "margin": 10.27
+     },
+     "path": [
+      4854,
+      2633
+     ],
+     "steps": [
+      10.438,
+      10.27
+     ]
+    }
+   },
+   "3": {
+    "q": "What is the home venue of the team that R\u00faben Dias plays for?",
+    "gold": [
+     "Emirates Stadium"
+    ],
+    "answer": "Emirates Stadium",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Emirates Stadium",
+      "margin": 12.121
+     },
+     "path": [
+      4211,
+      1955
+     ],
+     "steps": [
+      11.45,
+      12.121
+     ]
+    }
+   },
+   "4": {
+    "q": "In which city was the director of the film Gravity born?",
+    "gold": [
+     "Seoul"
+    ],
+    "answer": "Seoul",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Seoul",
+      "margin": 12.815
+     },
+     "path": [
+      4915,
+      6013
+     ],
+     "steps": [
+      15.427,
+      12.815
+     ]
+    }
+   },
+   "5": {
+    "q": "What currency is used in the country of which Arundhati Roy is a national?",
+    "gold": [
+     "riel"
+    ],
+    "answer": "riel",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "riel",
+      "margin": 10.44
+     },
+     "path": [
+      5831,
+      3438
+     ],
+     "steps": [
+      7.855,
+      10.44
+     ]
+    }
+   },
+   "6": {
+    "q": "Who is the CEO of the company that developed Kinect?",
+    "gold": [
+     "Hans Wilsdorf"
+    ],
+    "answer": "Hans Wilsdorf",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Hans Wilsdorf",
+      "margin": 13.312
+     },
+     "path": [
+      5974,
+      4359
+     ],
+     "steps": [
+      8.542,
+      13.312
+     ]
+    }
+   },
+   "7": {
+    "q": "In which city did the author of No Country for Old Men die?",
+    "gold": [
+     "Berkeley"
+    ],
+    "answer": "Berkeley",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Berkeley",
+      "margin": 11.526
+     },
+     "path": [
+      5428,
+      4145
+     ],
+     "steps": [
+      11.511,
+      11.526
+     ]
+    }
+   },
+   "8": {
+    "q": "Which country is the founder of General Motors a citizen of?",
+    "gold": [
+     "Sweden"
+    ],
+    "answer": "Sweden",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Sweden",
+      "margin": 11.494
+     },
+     "path": [
+      2282,
+      3312
+     ],
+     "steps": [
+      11.236,
+      11.494
+     ]
+    }
+   },
+   "9": {
+    "q": "What is the capital of the country of which Mahatma Gandhi is a national?",
+    "gold": [
+     "Berlin"
+    ],
+    "answer": "Berlin",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Berlin",
+      "margin": 7.489
+     },
+     "path": [
+      1098,
+      5047
+     ],
+     "steps": [
+      3.416,
+      7.489
+     ]
+    }
+   },
+   "10": {
+    "q": "Which country is the author of The Bell Jar a citizen of?",
+    "gold": [
+     "Iran"
+    ],
+    "answer": "Iran",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Iran",
+      "margin": 11.64
+     },
+     "path": [
+      1868,
+      4834
+     ],
+     "steps": [
+      13.733,
+      11.64
+     ]
+    }
+   },
+   "11": {
+    "q": "In which city was the director of the film The Irishman born?",
+    "gold": [
+     "Daegu"
+    ],
+    "answer": "Daegu",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Daegu",
+      "margin": 13.981
+     },
+     "path": [
+      693,
+      4727
+     ],
+     "steps": [
+      13.79,
+      13.981
+     ]
+    }
+   },
+   "12": {
+    "q": "In which country is the city where Till Lindemann was born?",
+    "gold": [
+     "United States",
+     "USA",
+     "United States of America",
+     "US",
+     "U.S."
+    ],
+    "answer": "United States",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "United States",
+      "margin": 8.419
+     },
+     "path": [
+      264,
+      5952
+     ],
+     "steps": [
+      9.953,
+      8.419
+     ]
+    }
+   },
+   "13": {
+    "q": "In which city was the CEO of Qualcomm born?",
+    "gold": [
+     "Zurich"
+    ],
+    "answer": "Zurich",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Zurich",
+      "margin": 11.183
+     },
+     "path": [
+      5763,
+      810
+     ],
+     "steps": [
+      10.792,
+      11.183
+     ]
+    }
+   },
+   "14": {
+    "q": "In which city was the band that Kevin Parker belongs to formed?",
+    "gold": [
+     "Belo Horizonte"
+    ],
+    "answer": "Belo Horizonte",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Belo Horizonte",
+      "margin": 11.386
+     },
+     "path": [
+      5395,
+      4537
+     ],
+     "steps": [
+      8.917,
+      11.386
+     ]
+    }
+   },
+   "15": {
+    "q": "Which country is the CEO of Puma a citizen of?",
+    "gold": [
+     "United States",
+     "USA",
+     "United States of America",
+     "US",
+     "U.S."
+    ],
+    "answer": "United States",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "United States",
+      "margin": 9.116
+     },
+     "path": [
+      3804,
+      4569
+     ],
+     "steps": [
+      13.695,
+      9.116
+     ]
+    }
+   },
+   "16": {
+    "q": "In which city was the author of Romeo and Juliet born?",
+    "gold": [
+     "Istanbul"
+    ],
+    "answer": "Istanbul",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Istanbul",
+      "margin": 12.274
+     },
+     "path": [
+      2264,
+      5758
+     ],
+     "steps": [
+      12.274,
+      12.274
+     ]
+    }
+   },
+   "17": {
+    "q": "In which city did the author of Ariel die?",
+    "gold": [
+     "Mexico City"
+    ],
+    "answer": "Mexico City",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Mexico City",
+      "margin": 11.689
+     },
+     "path": [
+      5904,
+      3338
+     ],
+     "steps": [
+      11.937,
+      11.689
+     ]
+    }
+   },
+   "18": {
+    "q": "What currency is used in the home country of the company Walmart?",
+    "gold": [
+     "pound sterling"
+    ],
+    "answer": "pound sterling",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "pound sterling",
+      "margin": 8.311
+     },
+     "path": [
+      5262,
+      3136
+     ],
+     "steps": [
+      7.719,
+      8.311
+     ]
+    }
+   },
+   "19": {
+    "q": "Which country is the director of the film Wings of Desire a citizen of?",
+    "gold": [
+     "United States",
+     "USA",
+     "United States of America",
+     "US",
+     "U.S."
+    ],
+    "answer": "United States",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "United States",
+      "margin": 9.632
+     },
+     "path": [
+      272,
+      5780
+     ],
+     "steps": [
+      13.564,
+      9.632
+     ]
+    }
+   },
+   "20": {
+    "q": "In which city is the university that Max Planck attended located?",
+    "gold": [
+     "Vienna"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "21": {
+    "q": "In which city was the founder of Adobe born?",
+    "gold": [
+     "Braunschweig"
+    ],
+    "answer": "Braunschweig",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Braunschweig",
+      "margin": 12.224
+     },
+     "path": [
+      550,
+      5147
+     ],
+     "steps": [
+      10.476,
+      12.224
+     ]
+    }
+   },
+   "22": {
+    "q": "In which city is the company that developed Trinitron headquartered?",
+    "gold": [
+     "Anaheim"
+    ],
+    "answer": "Anaheim",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Anaheim",
+      "margin": 10.43
+     },
+     "path": [
+      3674,
+      5303
+     ],
+     "steps": [
+      9.135,
+      10.43
+     ]
+    }
+   },
+   "23": {
+    "q": "What is the official language of the country of which Madonna is a national?",
+    "gold": [
+     "French"
+    ],
+    "answer": "French",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "French",
+      "margin": 5.755
+     },
+     "path": [
+      1649,
+      4405
+     ],
+     "steps": [
+      10.997,
+      5.755
+     ]
+    }
+   },
+   "24": {
+    "q": "Which country is the director of the film Arrival a citizen of?",
+    "gold": [
+     "United States",
+     "USA",
+     "United States of America",
+     "US",
+     "U.S."
+    ],
+    "answer": "United States",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "United States",
+      "margin": 10.6
+     },
+     "path": [
+      2052,
+      6049
+     ],
+     "steps": [
+      14.605,
+      10.6
+     ]
+    }
+   },
+   "25": {
+    "q": "In which country is the city where the band Aerosmith was formed?",
+    "gold": [
+     "United States",
+     "USA",
+     "United States of America",
+     "US",
+     "U.S."
+    ],
+    "answer": "United States",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "United States",
+      "margin": 6.379
+     },
+     "path": [
+      795,
+      5798
+     ],
+     "steps": [
+      10.426,
+      6.379
+     ]
+    }
+   },
+   "26": {
+    "q": "In which city is the company that developed Embraer E190 headquartered?",
+    "gold": [
+     "Curitiba"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "27": {
+    "q": "In which country is the city where the band The Beatles was formed?",
+    "gold": [
+     "United States",
+     "USA",
+     "United States of America",
+     "US",
+     "U.S."
+    ],
+    "answer": "United States",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "United States",
+      "margin": 8.373
+     },
+     "path": [
+      3876,
+      5812
+     ],
+     "steps": [
+      9.994,
+      8.373
+     ]
+    }
+   },
+   "28": {
+    "q": "What is the capital of the country of which Leonhard Euler is a national?",
+    "gold": [
+     "Nairobi"
+    ],
+    "answer": "Nairobi",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Nairobi",
+      "margin": 7.84
+     },
+     "path": [
+      3431,
+      5910
+     ],
+     "steps": [
+      5.162,
+      7.84
+     ]
+    }
+   },
+   "29": {
+    "q": "What currency is used in the country of which Michael Faraday is a national?",
+    "gold": [
+     "naira"
+    ],
+    "answer": "naira",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "naira",
+      "margin": 12.476
+     },
+     "path": [
+      5815,
+      6068
+     ],
+     "steps": [
+      6.194,
+      12.476
+     ]
+    }
+   },
+   "30": {
+    "q": "In which city is the team that Cale Makar plays for based?",
+    "gold": [
+     "Washington, D.C.",
+     "Washington"
+    ],
+    "answer": "Washington, D.C",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Washington, D.C",
+      "margin": 4.402
+     },
+     "path": [
+      4955,
+      5749
+     ],
+     "steps": [
+      13.162,
+      4.402
+     ]
+    }
+   },
+   "31": {
+    "q": "On which continent is the country in which Kansas City lies?",
+    "gold": [
+     "South America"
+    ],
+    "answer": "South America",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "South America",
+      "margin": 9.609
+     },
+     "path": [
+      6043,
+      4440
+     ],
+     "steps": [
+      3.159,
+      9.609
+     ]
+    }
+   },
+   "32": {
+    "q": "In which country is the home city of Al-Hilal?",
+    "gold": [
+     "Saudi Arabia"
+    ],
+    "answer": "Saudi Arabia",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Saudi Arabia",
+      "margin": 10.777
+     },
+     "path": [
+      5543,
+      3943
+     ],
+     "steps": [
+      11.408,
+      10.777
+     ]
+    }
+   },
+   "33": {
+    "q": "What is the official language of the country of which Martin Luther is a national?",
+    "gold": [
+     "Sinhala"
+    ],
+    "answer": "Sinhala",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Sinhala",
+      "margin": 8.522
+     },
+     "path": [
+      189,
+      3557
+     ],
+     "steps": [
+      6.72,
+      8.522
+     ]
+    }
+   },
+   "34": {
+    "q": "On which continent is the country in which Locarno lies?",
+    "gold": [
+     "Africa"
+    ],
+    "answer": "Africa",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Africa",
+      "margin": 10.957
+     },
+     "path": [
+      5015,
+      3598
+     ],
+     "steps": [
+      9.732,
+      10.957
+     ]
+    }
+   },
+   "35": {
+    "q": "What is the capital of the country in which Tripoli lies?",
+    "gold": [
+     "Nairobi"
+    ],
+    "answer": "Nairobi",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Nairobi",
+      "margin": 6.819
+     },
+     "path": [
+      4794,
+      5340
+     ],
+     "steps": [
+      5.952,
+      6.819
+     ]
+    }
+   },
+   "36": {
+    "q": "In which league does the team that Juli\u00e1n \u00c1lvarez plays for compete?",
+    "gold": [
+     "Primeira Liga"
+    ],
+    "answer": "Primeira Liga",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Primeira Liga",
+      "margin": 12.096
+     },
+     "path": [
+      4562,
+      2869
+     ],
+     "steps": [
+      13.836,
+      12.096
+     ]
+    }
+   },
+   "37": {
+    "q": "Which country is the author of Doctor Zhivago a citizen of?",
+    "gold": [
+     "Georgia"
+    ],
+    "answer": "Georgia",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Georgia",
+      "margin": 8.251
+     },
+     "path": [
+      5640,
+      5747
+     ],
+     "steps": [
+      12.236,
+      8.251
+     ]
+    }
+   },
+   "38": {
+    "q": "In which city is the university that Margaret Atwood attended located?",
+    "gold": [
+     "Locarno"
+    ],
+    "answer": "Locarno",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Locarno",
+      "margin": 9.102
+     },
+     "path": [
+      5774,
+      4419
+     ],
+     "steps": [
+      13.421,
+      9.102
+     ]
+    }
+   },
+   "39": {
+    "q": "Who is the CEO of the company that developed Google Pixel?",
+    "gold": [
+     "Mike Lazaridis"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "40": {
+    "q": "What is the capital of the home country of the company Bayer?",
+    "gold": [
+     "Abuja"
+    ],
+    "answer": "Abuja",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Abuja",
+      "margin": 9.914
+     },
+     "path": [
+      1963,
+      5788
+     ],
+     "steps": [
+      7.458,
+      9.914
+     ]
+    }
+   },
+   "41": {
+    "q": "Which country does the company that developed Tesla Model S come from?",
+    "gold": [
+     "Ghana"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "42": {
+    "q": "Which country is the CEO of Mercedes-Benz Group a citizen of?",
+    "gold": [
+     "Fiji"
+    ],
+    "answer": "Fiji",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Fiji",
+      "margin": 10.221
+     },
+     "path": [
+      4220,
+      1166
+     ],
+     "steps": [
+      11.67,
+      10.221
+     ]
+    }
+   },
+   "43": {
+    "q": "In which city was the author of Norwegian Wood born?",
+    "gold": [
+     "Mombasa"
+    ],
+    "answer": "Mombasa",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Mombasa",
+      "margin": 13.099
+     },
+     "path": [
+      5347,
+      2845
+     ],
+     "steps": [
+      14.169,
+      13.099
+     ]
+    }
+   },
+   "44": {
+    "q": "In which country is the city where Stephen King was born?",
+    "gold": [
+     "Costa Rica"
+    ],
+    "answer": "Costa Rica",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Costa Rica",
+      "margin": 11.014
+     },
+     "path": [
+      4815,
+      4596
+     ],
+     "steps": [
+      8.883,
+      11.014
+     ]
+    }
+   },
+   "45": {
+    "q": "In which city was the CEO of Dell Technologies born?",
+    "gold": [
+     "Bogot\u00e1"
+    ],
+    "answer": "Bogot\u00e1",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Bogot\u00e1",
+      "margin": 11.802
+     },
+     "path": [
+      5981,
+      1527
+     ],
+     "steps": [
+      9.818,
+      11.802
+     ]
+    }
+   },
+   "46": {
+    "q": "What is the capital of the country in which Stavanger lies?",
+    "gold": [
+     "Sri Jayawardenepura Kotte"
+    ],
+    "answer": "Sri Jayawardenepura Kotte",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Sri Jayawardenepura Kotte",
+      "margin": 12.051
+     },
+     "path": [
+      3688,
+      5777
+     ],
+     "steps": [
+      7.43,
+      12.051
+     ]
+    }
+   },
+   "47": {
+    "q": "Who founded the company that developed PlayStation?",
+    "gold": [
+     "William Boeing"
+    ],
+    "answer": "William Boeing",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "William Boeing",
+      "margin": 11.055
+     },
+     "path": [
+      4225,
+      1349
+     ],
+     "steps": [
+      12.845,
+      11.055
+     ]
+    }
+   },
+   "48": {
+    "q": "In which country is the city where SAP has its headquarters?",
+    "gold": [
+     "Kuwait"
+    ],
+    "answer": "Kuwait",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Kuwait",
+      "margin": 8.551
+     },
+     "path": [
+      6085,
+      842
+     ],
+     "steps": [
+      7.449,
+      8.551
+     ]
+    }
+   },
+   "49": {
+    "q": "What currency is used in the home country of the company Nintendo?",
+    "gold": [
+     "lek"
+    ],
+    "answer": "lek",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "lek",
+      "margin": 13.749
+     },
+     "path": [
+      2337,
+      5690
+     ],
+     "steps": [
+      6.9,
+      13.749
+     ]
+    }
+   }
+  },
+  "fresh1_sh": {
+   "0": {
+    "q": "What language is official in Germany?",
+    "gold": [
+     "French"
+    ],
+    "answer": "French",
+    "result": "correct",
+    "chain": null
+   },
+   "1": {
+    "q": "When did the movie The Handmaiden come out?",
+    "gold": [
+     "1991"
+    ],
+    "answer": "1991",
+    "result": "correct",
+    "chain": null
+   },
+   "2": {
+    "q": "Which country does the company Reliance Industries come from?",
+    "gold": [
+     "Mongolia"
+    ],
+    "answer": "Mongolia",
+    "result": "correct",
+    "chain": null
+   },
+   "3": {
+    "q": "Who runs Lenovo as chief executive?",
+    "gold": [
+     "Hans Wilsdorf"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "4": {
+    "q": "Who is the author of Romeo and Juliet?",
+    "gold": [
+     "Orhan Pamuk"
+    ],
+    "answer": "Orhan Pamuk",
+    "result": "correct",
+    "chain": null
+   },
+   "5": {
+    "q": "Who wrote the work David Copperfield?",
+    "gold": [
+     "Astrid Lindgren"
+    ],
+    "answer": "Astrid Lindgren",
+    "result": "correct",
+    "chain": null
+   },
+   "6": {
+    "q": "Who founded Adobe?",
+    "gold": [
+     "Oliver Blume"
+    ],
+    "answer": "Oliver Blume",
+    "result": "correct",
+    "chain": null
+   },
+   "7": {
+    "q": "What is the birthplace of Cristiano Amon?",
+    "gold": [
+     "Zurich"
+    ],
+    "answer": "Zurich",
+    "result": "correct",
+    "chain": null
+   },
+   "8": {
+    "q": "Which company developed Trinitron?",
+    "gold": [
+     "Meta Platforms"
+    ],
+    "answer": "Meta Platforms",
+    "result": "correct",
+    "chain": null
+   },
+   "9": {
+    "q": "Where did the band Aerosmith get its start?",
+    "gold": [
+     "Minneapolis"
+    ],
+    "answer": "Minneapolis",
+    "result": "correct",
+    "chain": null
+   },
+   "10": {
+    "q": "For which club does Marcus Rashford currently play?",
+    "gold": [
+     "Arsenal"
+    ],
+    "answer": "Arsenal",
+    "result": "correct",
+    "chain": null
+   },
+   "11": {
+    "q": "Which city is home to Olympique de Marseille?",
+    "gold": [
+     "Cambridge, Massachusetts"
+    ],
+    "answer": "Cambridge",
+    "result": "wrong",
+    "chain": null
+   },
+   "12": {
+    "q": "In what language was the film Hero made?",
+    "gold": [
+     "Estonian"
+    ],
+    "answer": "Estonian",
+    "result": "correct",
+    "chain": null
+   },
+   "13": {
+    "q": "Which league is Inter Milan part of?",
+    "gold": [
+     "Premier League"
+    ],
+    "answer": "Premier League",
+    "result": "correct",
+    "chain": null
+   },
+   "14": {
+    "q": "Which country is the band The Rolling Stones from?",
+    "gold": [
+     "Zambia"
+    ],
+    "answer": "Zambia",
+    "result": "correct",
+    "chain": null
+   },
+   "15": {
+    "q": "Who founded Porsche?",
+    "gold": [
+     "Walt Disney"
+    ],
+    "answer": "Walt Disney",
+    "result": "correct",
+    "chain": null
+   },
+   "16": {
+    "q": "Which continent does Honduras belong to?",
+    "gold": [
+     "South America"
+    ],
+    "answer": "South America",
+    "result": "correct",
+    "chain": null
+   },
+   "17": {
+    "q": "Where did Max Planck go to university?",
+    "gold": [
+     "University of Vienna"
+    ],
+    "answer": "University of Vienna",
+    "result": "correct",
+    "chain": null
+   },
+   "18": {
+    "q": "Who established General Motors?",
+    "gold": [
+     "Daniel Ek"
+    ],
+    "answer": "Daniel Ek",
+    "result": "correct",
+    "chain": null
+   },
+   "19": {
+    "q": "In which role does Rodrygo line up on the field?",
+    "gold": [
+     "striker"
+    ],
+    "answer": "winger",
+    "result": "wrong",
+    "chain": null
+   },
+   "20": {
+    "q": "Where did the band The Doors get its start?",
+    "gold": [
+     "Bangkok"
+    ],
+    "answer": "Bangkok",
+    "result": "correct",
+    "chain": null
+   },
+   "21": {
+    "q": "What is the home country of Bayer?",
+    "gold": [
+     "Nigeria"
+    ],
+    "answer": "Nigeria",
+    "result": "correct",
+    "chain": null
+   },
+   "22": {
+    "q": "What is the capital city of Finland?",
+    "gold": [
+     "Tampere"
+    ],
+    "answer": "Tampere",
+    "result": "correct",
+    "chain": null
+   },
+   "23": {
+    "q": "In which city did the band The Beatles form?",
+    "gold": [
+     "Houston"
+    ],
+    "answer": "Houston",
+    "result": "correct",
+    "chain": null
+   },
+   "24": {
+    "q": "What is the language of the movie Roma?",
+    "gold": [
+     "Montenegrin"
+    ],
+    "answer": "Montenegrin",
+    "result": "correct",
+    "chain": null
+   },
+   "25": {
+    "q": "Which country does the company HSBC come from?",
+    "gold": [
+     "Norway"
+    ],
+    "answer": "Norway",
+    "result": "correct",
+    "chain": null
+   },
+   "26": {
+    "q": "What is the birthplace of Albert Einstein?",
+    "gold": [
+     "Redmond"
+    ],
+    "answer": "Redmond",
+    "result": "correct",
+    "chain": null
+   },
+   "27": {
+    "q": "Which Formula One team is Carlos Sainz Jr. with?",
+    "gold": [
+     "Red Bull Racing"
+    ],
+    "answer": "Red Bull Racing",
+    "result": "correct",
+    "chain": null
+   },
+   "28": {
+    "q": "In which city is the University of Chicago?",
+    "gold": [
+     "Lviv"
+    ],
+    "answer": "Lviv",
+    "result": "correct",
+    "chain": null
+   },
+   "29": {
+    "q": "Where was Adolf Dassler born?",
+    "gold": [
+     "Seville"
+    ],
+    "answer": "Seville",
+    "result": "correct",
+    "chain": null
+   },
+   "30": {
+    "q": "What industry is JPMorgan Chase in?",
+    "gold": [
+     "conglomerate"
+    ],
+    "answer": "conglomerate",
+    "result": "correct",
+    "chain": null
+   },
+   "31": {
+    "q": "What is the nationality of Leonhard Euler?",
+    "gold": [
+     "Kenya"
+    ],
+    "answer": "Kenya",
+    "result": "correct",
+    "chain": null
+   },
+   "32": {
+    "q": "What was the original language of I, Robot?",
+    "gold": [
+     "Hindi"
+    ],
+    "answer": "Hindi",
+    "result": "correct",
+    "chain": null
+   },
+   "33": {
+    "q": "Which country is the band Metallica from?",
+    "gold": [
+     "Angola"
+    ],
+    "answer": "Angola",
+    "result": "correct",
+    "chain": null
+   },
+   "34": {
+    "q": "Where did Margaret Atwood go to university?",
+    "gold": [
+     "Trinity College Dublin"
+    ],
+    "answer": "Trinity College Dublin",
+    "result": "correct",
+    "chain": null
+   },
+   "35": {
+    "q": "What language is official in the United States?",
+    "gold": [
+     "Icelandic"
+    ],
+    "answer": "Icelandic",
+    "result": "correct",
+    "chain": null
+   },
+   "36": {
+    "q": "Which city serves as the capital of Israel?",
+    "gold": [
+     "Acre"
+    ],
+    "answer": "Acre",
+    "result": "correct",
+    "chain": null
+   },
+   "37": {
+    "q": "Which country is Sylvia Plath a national of?",
+    "gold": [
+     "Iran"
+    ],
+    "answer": "Iran",
+    "result": "correct",
+    "chain": null
+   },
+   "38": {
+    "q": "What is the nationality of Walt Disney?",
+    "gold": [
+     "Malta"
+    ],
+    "answer": "Malta",
+    "result": "correct",
+    "chain": null
+   },
+   "39": {
+    "q": "What is the nationality of Ola K\u00e4llenius?",
+    "gold": [
+     "Fiji"
+    ],
+    "answer": "Fiji",
+    "result": "correct",
+    "chain": null
+   },
+   "40": {
+    "q": "Where did Cormac McCarthy die?",
+    "gold": [
+     "Berkeley"
+    ],
+    "answer": "Berkeley",
+    "result": "correct",
+    "chain": null
+   },
+   "41": {
+    "q": "Who wrote the work White Teeth?",
+    "gold": [
+     "Isabel Allende"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "42": {
+    "q": "Which city is home to Flamengo?",
+    "gold": [
+     "Santos"
+    ],
+    "answer": "Santos",
+    "result": "correct",
+    "chain": null
+   },
+   "43": {
+    "q": "Which instrument is Bruce Springsteen known for playing?",
+    "gold": [
+     "drums"
+    ],
+    "answer": "drums",
+    "result": "correct",
+    "chain": null
+   },
+   "44": {
+    "q": "What was the original language of Germinal?",
+    "gold": [
+     "Russian"
+    ],
+    "answer": "Russian",
+    "result": "correct",
+    "chain": null
+   },
+   "45": {
+    "q": "Which script is used to write Mandarin Chinese?",
+    "gold": [
+     "Arabic script"
+    ],
+    "answer": "Arabic",
+    "result": "wrong",
+    "chain": null
+   },
+   "46": {
+    "q": "Where does Yorkshire County Cricket Club play its home matches?",
+    "gold": [
+     "Riverside Ground"
+    ],
+    "answer": "Riverside Ground",
+    "result": "correct",
+    "chain": null
+   },
+   "47": {
+    "q": "In which city did the band Pearl Jam form?",
+    "gold": [
+     "Lucca"
+    ],
+    "answer": "Lucca",
+    "result": "correct",
+    "chain": null
+   },
+   "48": {
+    "q": "Where was Rudolf Dassler born?",
+    "gold": [
+     "Waterloo"
+    ],
+    "answer": "Waterloo",
+    "result": "correct",
+    "chain": null
+   },
+   "49": {
+    "q": "Which political party does Anthony Albanese belong to?",
+    "gold": [
+     "Workers' Party"
+    ],
+    "answer": "Workers' Party",
+    "result": "correct",
+    "chain": null
+   },
+   "50": {
+    "q": "What office did Nicolas Sarkozy hold?",
+    "gold": [
+     "President of China"
+    ],
+    "answer": "the citizenship of France",
+    "result": "wrong",
+    "chain": null
+   },
+   "51": {
+    "q": "In which city does Meta Platforms have its headquarters?",
+    "gold": [
+     "Anaheim"
+    ],
+    "answer": "Anaheim",
+    "result": "correct",
+    "chain": null
+   },
+   "52": {
+    "q": "Which band is Bj\u00f6rn Ulvaeus part of?",
+    "gold": [
+     "Pearl Jam"
+    ],
+    "answer": "Pearl Jam",
+    "result": "correct",
+    "chain": null
+   },
+   "53": {
+    "q": "In which city does Panasonic have its headquarters?",
+    "gold": [
+     "The Hague"
+    ],
+    "answer": "The Hague",
+    "result": "correct",
+    "chain": null
+   },
+   "54": {
+    "q": "Where is Trinity College Dublin located?",
+    "gold": [
+     "Locarno"
+    ],
+    "answer": "Locarno",
+    "result": "correct",
+    "chain": null
+   },
+   "55": {
+    "q": "Which continent does Cambodia belong to?",
+    "gold": [
+     "Africa"
+    ],
+    "answer": "Africa",
+    "result": "correct",
+    "chain": null
+   },
+   "56": {
+    "q": "Which language does Dan Brown speak natively?",
+    "gold": [
+     "Pashto"
+    ],
+    "answer": "Pashto",
+    "result": "correct",
+    "chain": null
+   },
+   "57": {
+    "q": "In what city is Al-Hilal based?",
+    "gold": [
+     "Dhahran"
+    ],
+    "answer": "Dhahran",
+    "result": "correct",
+    "chain": null
+   },
+   "58": {
+    "q": "Who wrote the work I Am a Cat?",
+    "gold": [
+     "Isaac Asimov"
+    ],
+    "answer": "Isaac Asimov",
+    "result": "correct",
+    "chain": null
+   },
+   "59": {
+    "q": "Where did Edsger Dijkstra go to university?",
+    "gold": [
+     "University of Vienna"
+    ],
+    "answer": "University of Vienna",
+    "result": "correct",
+    "chain": null
+   },
+   "60": {
+    "q": "What position does Thibaut Courtois play?",
+    "gold": [
+     "forward"
+    ],
+    "answer": "forward",
+    "result": "correct",
+    "chain": null
+   },
+   "61": {
+    "q": "To what family of languages does Bosnian belong?",
+    "gold": [
+     "Kra-Dai"
+    ],
+    "answer": "Kra-Dai",
+    "result": "correct",
+    "chain": null
+   },
+   "62": {
+    "q": "What party is Pierre Trudeau affiliated with?",
+    "gold": [
+     "Labour Party"
+    ],
+    "answer": "Labour Party",
+    "result": "correct",
+    "chain": null
+   },
+   "63": {
+    "q": "Which country is San Jose in?",
+    "gold": [
+     "Austria"
+    ],
+    "answer": "Costa Rica",
+    "result": "wrong",
+    "chain": null
+   },
+   "64": {
+    "q": "Where was Satyajit Ray born?",
+    "gold": [
+     "Bogot\u00e1"
+    ],
+    "answer": "Bogot\u00e1",
+    "result": "correct",
+    "chain": null
+   },
+   "65": {
+    "q": "What currency is used in Colombia?",
+    "gold": [
+     "pound sterling"
+    ],
+    "answer": "pound sterling",
+    "result": "correct",
+    "chain": null
+   },
+   "66": {
+    "q": "Which team is Cale Makar on?",
+    "gold": [
+     "Washington Capitals"
+    ],
+    "answer": "Washington Capitals",
+    "result": "correct",
+    "chain": null
+   },
+   "67": {
+    "q": "Where does Real Madrid play its home matches?",
+    "gold": [
+     "Allianz Stadium"
+    ],
+    "answer": "Allianz Stadium",
+    "result": "correct",
+    "chain": null
+   },
+   "68": {
+    "q": "Which city is home to Los Angeles Lakers?",
+    "gold": [
+     "Santa Barbara"
+    ],
+    "answer": "Santa Barbara",
+    "result": "correct",
+    "chain": null
+   },
+   "69": {
+    "q": "What office did Nelson Mandela hold?",
+    "gold": [
+     "President of the United States"
+    ],
+    "answer": "citizenship of South Africa",
+    "result": "wrong",
+    "chain": null
+   },
+   "70": {
+    "q": "What was the place of death of Sylvia Plath?",
+    "gold": [
+     "Las Vegas"
+    ],
+    "answer": "Las Vegas",
+    "result": "correct",
+    "chain": null
+   },
+   "71": {
+    "q": "Which league is PSV Eindhoven part of?",
+    "gold": [
+     "Primeira Liga"
+    ],
+    "answer": "Primeira Liga",
+    "result": "correct",
+    "chain": null
+   },
+   "72": {
+    "q": "Where is the head office of Embraer?",
+    "gold": [
+     "Curitiba"
+    ],
+    "answer": "Curitiba",
+    "result": "correct",
+    "chain": null
+   },
+   "73": {
+    "q": "Which country is Locarno in?",
+    "gold": [
+     "Senegal"
+    ],
+    "answer": "Senegal",
+    "result": "correct",
+    "chain": null
+   },
+   "74": {
+    "q": "What style of music does Bad Bunny make?",
+    "gold": [
+     "pop"
+    ],
+    "answer": "pop",
+    "result": "correct",
+    "chain": null
+   },
+   "75": {
+    "q": "What is the money of Japan called?",
+    "gold": [
+     "Turkish lira"
+    ],
+    "answer": "Japanese yen",
+    "result": "wrong",
+    "chain": null
+   },
+   "76": {
+    "q": "What is the money of India called?",
+    "gold": [
+     "riel"
+    ],
+    "answer": "riel",
+    "result": "correct",
+    "chain": null
+   },
+   "77": {
+    "q": "Who runs Puma as chief executive?",
+    "gold": [
+     "Lip-Bu Tan"
+    ],
+    "answer": "Lip-Bu Tan",
+    "result": "correct",
+    "chain": null
+   },
+   "78": {
+    "q": "Who directed the movie Wings of Desire?",
+    "gold": [
+     "Steven Spielberg"
+    ],
+    "answer": "Steven Spielberg",
+    "result": "correct",
+    "chain": null
+   },
+   "79": {
+    "q": "Which company developed Ryzen?",
+    "gold": [
+     "HSBC"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "80": {
+    "q": "Where is Sciences Po located?",
+    "gold": [
+     "Sunderland"
+    ],
+    "answer": "Sunderland",
+    "result": "correct",
+    "chain": null
+   },
+   "81": {
+    "q": "Who directed the movie The Irishman?",
+    "gold": [
+     "Bong Joon-ho"
+    ],
+    "answer": "Bong Joon-ho",
+    "result": "correct",
+    "chain": null
+   },
+   "82": {
+    "q": "Who wrote the work Ariel?",
+    "gold": [
+     "Octavio Paz"
+    ],
+    "answer": "Octavio Paz",
+    "result": "correct",
+    "chain": null
+   },
+   "83": {
+    "q": "What is the nationality of Dara Khosrowshahi?",
+    "gold": [
+     "Bangladesh"
+    ],
+    "answer": "Bangladesh",
+    "result": "correct",
+    "chain": null
+   },
+   "84": {
+    "q": "Where did Isaac Asimov die?",
+    "gold": [
+     "St. Louis"
+    ],
+    "answer": "St. Louis",
+    "result": "correct",
+    "chain": null
+   },
+   "85": {
+    "q": "Which continent does the United States belong to?",
+    "gold": [
+     "South America"
+    ],
+    "answer": "South America",
+    "result": "correct",
+    "chain": null
+   },
+   "86": {
+    "q": "What kind of product is Nintendo 64?",
+    "gold": [
+     "sports car"
+    ],
+    "answer": "sports car",
+    "result": "correct",
+    "chain": null
+   },
+   "87": {
+    "q": "Which team is Juli\u00e1n \u00c1lvarez on?",
+    "gold": [
+     "PSV Eindhoven"
+    ],
+    "answer": "PSV Eindhoven",
+    "result": "correct",
+    "chain": null
+   },
+   "88": {
+    "q": "Which country is Jean-Paul Sartre a national of?",
+    "gold": [
+     "Georgia"
+    ],
+    "answer": "Georgia",
+    "result": "correct",
+    "chain": null
+   },
+   "89": {
+    "q": "Where is the head office of Reliance Industries?",
+    "gold": [
+     "Ahmedabad"
+    ],
+    "answer": "Ahmedabad",
+    "result": "correct",
+    "chain": null
+   },
+   "90": {
+    "q": "What type of product is Oracle Database?",
+    "gold": [
+     "online marketplace"
+    ],
+    "answer": "online marketplace",
+    "result": "correct",
+    "chain": null
+   },
+   "91": {
+    "q": "Who runs Lufthansa as chief executive?",
+    "gold": [
+     "Lip-Bu Tan"
+    ],
+    "answer": "Lip-Bu Tan",
+    "result": "correct",
+    "chain": null
+   },
+   "92": {
+    "q": "In which group does Robert Plant perform?",
+    "gold": [
+     "Ramones"
+    ],
+    "answer": "Ramones",
+    "result": "correct",
+    "chain": null
+   },
+   "93": {
+    "q": "What is the mother tongue of Hermann Hesse?",
+    "gold": [
+     "Malagasy"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "94": {
+    "q": "In which city does ASML have its headquarters?",
+    "gold": [
+     "Amsterdam"
+    ],
+    "answer": "Amsterdam",
+    "result": "correct",
+    "chain": null
+   },
+   "95": {
+    "q": "Who makes Macintosh?",
+    "gold": [
+     "Maersk"
+    ],
+    "answer": "Maersk",
+    "result": "correct",
+    "chain": null
+   },
+   "96": {
+    "q": "Where does Manchester City play its home matches?",
+    "gold": [
+     "Emirates Stadium"
+    ],
+    "answer": "Manchester",
+    "result": "wrong",
+    "chain": null
+   },
+   "97": {
+    "q": "Who directed the movie Gravity?",
+    "gold": [
+     "Park Chan-wook"
+    ],
+    "answer": "Park Chan-wook",
+    "result": "correct",
+    "chain": null
+   },
+   "98": {
+    "q": "What is the capital city of Sweden?",
+    "gold": [
+     "Lund"
+    ],
+    "answer": "Lund",
+    "result": "correct",
+    "chain": null
+   },
+   "99": {
+    "q": "Where did Buddhism originate?",
+    "gold": [
+     "Montpellier"
+    ],
+    "answer": "Bodh Gaya",
+    "result": "wrong",
+    "chain": null
+   }
+  }
+ },
+ "v5": {
+  "fresh1_mh": {
+   "0": {
+    "q": "Which country does the company that developed Ryzen come from?",
+    "gold": [
+     "Norway"
+    ],
+    "answer": "Norway",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Norway",
+      "margin": 6.333
+     },
+     "path": [
+      2210,
+      1531
+     ],
+     "steps": [
+      8.781,
+      6.333
+     ]
+    }
+   },
+   "1": {
+    "q": "What is the capital of the home country of the company Fiat?",
+    "gold": [
+     "Riyadh"
+    ],
+    "answer": "Riyadh",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Riyadh",
+      "margin": 4.823
+     },
+     "path": [
+      5636,
+      1047
+     ],
+     "steps": [
+      8.361,
+      4.823
+     ]
+    }
+   },
+   "2": {
+    "q": "Who founded the company that developed Super Mario Bros.?",
+    "gold": [
+     "Carlos Slim"
+    ],
+    "answer": "Carlos Slim",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Carlos Slim",
+      "margin": 9.456
+     },
+     "path": [
+      4854,
+      2633
+     ],
+     "steps": [
+      10.881,
+      9.456
+     ]
+    }
+   },
+   "3": {
+    "q": "What is the home venue of the team that R\u00faben Dias plays for?",
+    "gold": [
+     "Emirates Stadium"
+    ],
+    "answer": "Emirates Stadium",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Emirates Stadium",
+      "margin": 12.121
+     },
+     "path": [
+      4211,
+      1955
+     ],
+     "steps": [
+      11.45,
+      12.121
+     ]
+    }
+   },
+   "4": {
+    "q": "In which city was the director of the film Gravity born?",
+    "gold": [
+     "Seoul"
+    ],
+    "answer": "Seoul",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Seoul",
+      "margin": 12.815
+     },
+     "path": [
+      4915,
+      6013
+     ],
+     "steps": [
+      15.427,
+      12.815
+     ]
+    }
+   },
+   "5": {
+    "q": "What currency is used in the country of which Arundhati Roy is a national?",
+    "gold": [
+     "riel"
+    ],
+    "answer": "riel",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "riel",
+      "margin": 10.44
+     },
+     "path": [
+      5831,
+      3438
+     ],
+     "steps": [
+      7.855,
+      10.44
+     ]
+    }
+   },
+   "6": {
+    "q": "Who is the CEO of the company that developed Kinect?",
+    "gold": [
+     "Hans Wilsdorf"
+    ],
+    "answer": "Hans Wilsdorf",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Hans Wilsdorf",
+      "margin": 13.312
+     },
+     "path": [
+      5974,
+      4359
+     ],
+     "steps": [
+      8.542,
+      13.312
+     ]
+    }
+   },
+   "7": {
+    "q": "In which city did the author of No Country for Old Men die?",
+    "gold": [
+     "Berkeley"
+    ],
+    "answer": "Berkeley",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Berkeley",
+      "margin": 11.526
+     },
+     "path": [
+      5428,
+      4145
+     ],
+     "steps": [
+      11.511,
+      11.526
+     ]
+    }
+   },
+   "8": {
+    "q": "Which country is the founder of General Motors a citizen of?",
+    "gold": [
+     "Sweden"
+    ],
+    "answer": "Sweden",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Sweden",
+      "margin": 11.494
+     },
+     "path": [
+      2282,
+      3312
+     ],
+     "steps": [
+      11.236,
+      11.494
+     ]
+    }
+   },
+   "9": {
+    "q": "What is the capital of the country of which Mahatma Gandhi is a national?",
+    "gold": [
+     "Berlin"
+    ],
+    "answer": "Berlin",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Berlin",
+      "margin": 7.489
+     },
+     "path": [
+      1098,
+      5047
+     ],
+     "steps": [
+      3.416,
+      7.489
+     ]
+    }
+   },
+   "10": {
+    "q": "Which country is the author of The Bell Jar a citizen of?",
+    "gold": [
+     "Iran"
+    ],
+    "answer": "Iran",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Iran",
+      "margin": 11.64
+     },
+     "path": [
+      1868,
+      4834
+     ],
+     "steps": [
+      13.733,
+      11.64
+     ]
+    }
+   },
+   "11": {
+    "q": "In which city was the director of the film The Irishman born?",
+    "gold": [
+     "Daegu"
+    ],
+    "answer": "Daegu",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Daegu",
+      "margin": 13.981
+     },
+     "path": [
+      693,
+      4727
+     ],
+     "steps": [
+      13.79,
+      13.981
+     ]
+    }
+   },
+   "12": {
+    "q": "In which country is the city where Till Lindemann was born?",
+    "gold": [
+     "United States",
+     "USA",
+     "United States of America",
+     "US",
+     "U.S."
+    ],
+    "answer": "United States",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "United States",
+      "margin": 8.419
+     },
+     "path": [
+      264,
+      5952
+     ],
+     "steps": [
+      9.953,
+      8.419
+     ]
+    }
+   },
+   "13": {
+    "q": "In which city was the CEO of Qualcomm born?",
+    "gold": [
+     "Zurich"
+    ],
+    "answer": "Zurich",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Zurich",
+      "margin": 11.183
+     },
+     "path": [
+      5763,
+      810
+     ],
+     "steps": [
+      10.792,
+      11.183
+     ]
+    }
+   },
+   "14": {
+    "q": "In which city was the band that Kevin Parker belongs to formed?",
+    "gold": [
+     "Belo Horizonte"
+    ],
+    "answer": "Belo Horizonte",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Belo Horizonte",
+      "margin": 11.386
+     },
+     "path": [
+      5395,
+      4537
+     ],
+     "steps": [
+      8.917,
+      11.386
+     ]
+    }
+   },
+   "15": {
+    "q": "Which country is the CEO of Puma a citizen of?",
+    "gold": [
+     "United States",
+     "USA",
+     "United States of America",
+     "US",
+     "U.S."
+    ],
+    "answer": "United States",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "United States",
+      "margin": 9.116
+     },
+     "path": [
+      3804,
+      4569
+     ],
+     "steps": [
+      13.695,
+      9.116
+     ]
+    }
+   },
+   "16": {
+    "q": "In which city was the author of Romeo and Juliet born?",
+    "gold": [
+     "Istanbul"
+    ],
+    "answer": "Istanbul",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Istanbul",
+      "margin": 12.274
+     },
+     "path": [
+      2264,
+      5758
+     ],
+     "steps": [
+      12.274,
+      12.274
+     ]
+    }
+   },
+   "17": {
+    "q": "In which city did the author of Ariel die?",
+    "gold": [
+     "Mexico City"
+    ],
+    "answer": "Mexico City",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Mexico City",
+      "margin": 11.689
+     },
+     "path": [
+      5904,
+      3338
+     ],
+     "steps": [
+      11.937,
+      11.689
+     ]
+    }
+   },
+   "18": {
+    "q": "What currency is used in the home country of the company Walmart?",
+    "gold": [
+     "pound sterling"
+    ],
+    "answer": "pound sterling",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "pound sterling",
+      "margin": 8.311
+     },
+     "path": [
+      5262,
+      3136
+     ],
+     "steps": [
+      7.719,
+      8.311
+     ]
+    }
+   },
+   "19": {
+    "q": "Which country is the director of the film Wings of Desire a citizen of?",
+    "gold": [
+     "United States",
+     "USA",
+     "United States of America",
+     "US",
+     "U.S."
+    ],
+    "answer": "United States",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "United States",
+      "margin": 9.632
+     },
+     "path": [
+      272,
+      5780
+     ],
+     "steps": [
+      13.564,
+      9.632
+     ]
+    }
+   },
+   "20": {
+    "q": "In which city is the university that Max Planck attended located?",
+    "gold": [
+     "Vienna"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "21": {
+    "q": "In which city was the founder of Adobe born?",
+    "gold": [
+     "Braunschweig"
+    ],
+    "answer": "Braunschweig",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Braunschweig",
+      "margin": 12.224
+     },
+     "path": [
+      550,
+      5147
+     ],
+     "steps": [
+      10.476,
+      12.224
+     ]
+    }
+   },
+   "22": {
+    "q": "In which city is the company that developed Trinitron headquartered?",
+    "gold": [
+     "Anaheim"
+    ],
+    "answer": "Anaheim",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Anaheim",
+      "margin": 10.43
+     },
+     "path": [
+      3674,
+      5303
+     ],
+     "steps": [
+      9.135,
+      10.43
+     ]
+    }
+   },
+   "23": {
+    "q": "What is the official language of the country of which Madonna is a national?",
+    "gold": [
+     "French"
+    ],
+    "answer": "French",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "French",
+      "margin": 5.755
+     },
+     "path": [
+      1649,
+      4405
+     ],
+     "steps": [
+      10.997,
+      5.755
+     ]
+    }
+   },
+   "24": {
+    "q": "Which country is the director of the film Arrival a citizen of?",
+    "gold": [
+     "United States",
+     "USA",
+     "United States of America",
+     "US",
+     "U.S."
+    ],
+    "answer": "United States",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "United States",
+      "margin": 10.6
+     },
+     "path": [
+      2052,
+      6049
+     ],
+     "steps": [
+      14.605,
+      10.6
+     ]
+    }
+   },
+   "25": {
+    "q": "In which country is the city where the band Aerosmith was formed?",
+    "gold": [
+     "United States",
+     "USA",
+     "United States of America",
+     "US",
+     "U.S."
+    ],
+    "answer": "United States",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "United States",
+      "margin": 6.379
+     },
+     "path": [
+      795,
+      5798
+     ],
+     "steps": [
+      10.426,
+      6.379
+     ]
+    }
+   },
+   "26": {
+    "q": "In which city is the company that developed Embraer E190 headquartered?",
+    "gold": [
+     "Curitiba"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "27": {
+    "q": "In which country is the city where the band The Beatles was formed?",
+    "gold": [
+     "United States",
+     "USA",
+     "United States of America",
+     "US",
+     "U.S."
+    ],
+    "answer": "United States",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "United States",
+      "margin": 8.373
+     },
+     "path": [
+      3876,
+      5812
+     ],
+     "steps": [
+      9.994,
+      8.373
+     ]
+    }
+   },
+   "28": {
+    "q": "What is the capital of the country of which Leonhard Euler is a national?",
+    "gold": [
+     "Nairobi"
+    ],
+    "answer": "Nairobi",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Nairobi",
+      "margin": 7.84
+     },
+     "path": [
+      3431,
+      5910
+     ],
+     "steps": [
+      5.162,
+      7.84
+     ]
+    }
+   },
+   "29": {
+    "q": "What currency is used in the country of which Michael Faraday is a national?",
+    "gold": [
+     "naira"
+    ],
+    "answer": "naira",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "naira",
+      "margin": 12.476
+     },
+     "path": [
+      5815,
+      6068
+     ],
+     "steps": [
+      6.194,
+      12.476
+     ]
+    }
+   },
+   "30": {
+    "q": "In which city is the team that Cale Makar plays for based?",
+    "gold": [
+     "Washington, D.C.",
+     "Washington"
+    ],
+    "answer": "Washington, D.C",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Washington, D.C",
+      "margin": 4.402
+     },
+     "path": [
+      4955,
+      5749
+     ],
+     "steps": [
+      13.162,
+      4.402
+     ]
+    }
+   },
+   "31": {
+    "q": "On which continent is the country in which Kansas City lies?",
+    "gold": [
+     "South America"
+    ],
+    "answer": "South America",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "South America",
+      "margin": 9.609
+     },
+     "path": [
+      6043,
+      4440
+     ],
+     "steps": [
+      3.159,
+      9.609
+     ]
+    }
+   },
+   "32": {
+    "q": "In which country is the home city of Al-Hilal?",
+    "gold": [
+     "Saudi Arabia"
+    ],
+    "answer": "Saudi Arabia",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Saudi Arabia",
+      "margin": 10.777
+     },
+     "path": [
+      5543,
+      3943
+     ],
+     "steps": [
+      11.408,
+      10.777
+     ]
+    }
+   },
+   "33": {
+    "q": "What is the official language of the country of which Martin Luther is a national?",
+    "gold": [
+     "Sinhala"
+    ],
+    "answer": "Sinhala",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Sinhala",
+      "margin": 8.522
+     },
+     "path": [
+      189,
+      3557
+     ],
+     "steps": [
+      6.72,
+      8.522
+     ]
+    }
+   },
+   "34": {
+    "q": "On which continent is the country in which Locarno lies?",
+    "gold": [
+     "Africa"
+    ],
+    "answer": "Africa",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Africa",
+      "margin": 10.957
+     },
+     "path": [
+      5015,
+      3598
+     ],
+     "steps": [
+      9.732,
+      10.957
+     ]
+    }
+   },
+   "35": {
+    "q": "What is the capital of the country in which Tripoli lies?",
+    "gold": [
+     "Nairobi"
+    ],
+    "answer": "Nairobi",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Nairobi",
+      "margin": 6.819
+     },
+     "path": [
+      4794,
+      5340
+     ],
+     "steps": [
+      5.952,
+      6.819
+     ]
+    }
+   },
+   "36": {
+    "q": "In which league does the team that Juli\u00e1n \u00c1lvarez plays for compete?",
+    "gold": [
+     "Primeira Liga"
+    ],
+    "answer": "Primeira Liga",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Primeira Liga",
+      "margin": 12.096
+     },
+     "path": [
+      4562,
+      2869
+     ],
+     "steps": [
+      13.836,
+      12.096
+     ]
+    }
+   },
+   "37": {
+    "q": "Which country is the author of Doctor Zhivago a citizen of?",
+    "gold": [
+     "Georgia"
+    ],
+    "answer": "Georgia",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Georgia",
+      "margin": 8.251
+     },
+     "path": [
+      5640,
+      5747
+     ],
+     "steps": [
+      12.236,
+      8.251
+     ]
+    }
+   },
+   "38": {
+    "q": "In which city is the university that Margaret Atwood attended located?",
+    "gold": [
+     "Locarno"
+    ],
+    "answer": "Locarno",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Locarno",
+      "margin": 9.102
+     },
+     "path": [
+      5774,
+      4419
+     ],
+     "steps": [
+      13.421,
+      9.102
+     ]
+    }
+   },
+   "39": {
+    "q": "Who is the CEO of the company that developed Google Pixel?",
+    "gold": [
+     "Mike Lazaridis"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "40": {
+    "q": "What is the capital of the home country of the company Bayer?",
+    "gold": [
+     "Abuja"
+    ],
+    "answer": "Abuja",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Abuja",
+      "margin": 9.914
+     },
+     "path": [
+      1963,
+      5788
+     ],
+     "steps": [
+      7.458,
+      9.914
+     ]
+    }
+   },
+   "41": {
+    "q": "Which country does the company that developed Tesla Model S come from?",
+    "gold": [
+     "Ghana"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "42": {
+    "q": "Which country is the CEO of Mercedes-Benz Group a citizen of?",
+    "gold": [
+     "Fiji"
+    ],
+    "answer": "Fiji",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Fiji",
+      "margin": 10.221
+     },
+     "path": [
+      4220,
+      1166
+     ],
+     "steps": [
+      11.67,
+      10.221
+     ]
+    }
+   },
+   "43": {
+    "q": "In which city was the author of Norwegian Wood born?",
+    "gold": [
+     "Mombasa"
+    ],
+    "answer": "Mombasa",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Mombasa",
+      "margin": 13.099
+     },
+     "path": [
+      5347,
+      2845
+     ],
+     "steps": [
+      14.169,
+      13.099
+     ]
+    }
+   },
+   "44": {
+    "q": "In which country is the city where Stephen King was born?",
+    "gold": [
+     "Costa Rica"
+    ],
+    "answer": "Costa Rica",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Costa Rica",
+      "margin": 11.014
+     },
+     "path": [
+      4815,
+      4596
+     ],
+     "steps": [
+      8.883,
+      11.014
+     ]
+    }
+   },
+   "45": {
+    "q": "In which city was the CEO of Dell Technologies born?",
+    "gold": [
+     "Bogot\u00e1"
+    ],
+    "answer": "Bogot\u00e1",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Bogot\u00e1",
+      "margin": 11.802
+     },
+     "path": [
+      5981,
+      1527
+     ],
+     "steps": [
+      9.818,
+      11.802
+     ]
+    }
+   },
+   "46": {
+    "q": "What is the capital of the country in which Stavanger lies?",
+    "gold": [
+     "Sri Jayawardenepura Kotte"
+    ],
+    "answer": "Sri Jayawardenepura Kotte",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Sri Jayawardenepura Kotte",
+      "margin": 12.051
+     },
+     "path": [
+      3688,
+      5777
+     ],
+     "steps": [
+      7.43,
+      12.051
+     ]
+    }
+   },
+   "47": {
+    "q": "Who founded the company that developed PlayStation?",
+    "gold": [
+     "William Boeing"
+    ],
+    "answer": "William Boeing",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "William Boeing",
+      "margin": 11.055
+     },
+     "path": [
+      4225,
+      1349
+     ],
+     "steps": [
+      12.845,
+      11.055
+     ]
+    }
+   },
+   "48": {
+    "q": "In which country is the city where SAP has its headquarters?",
+    "gold": [
+     "Kuwait"
+    ],
+    "answer": "Kuwait",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Kuwait",
+      "margin": 8.551
+     },
+     "path": [
+      6085,
+      842
+     ],
+     "steps": [
+      7.449,
+      8.551
+     ]
+    }
+   },
+   "49": {
+    "q": "What currency is used in the home country of the company Nintendo?",
+    "gold": [
+     "lek"
+    ],
+    "answer": "lek",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "lek",
+      "margin": 13.749
+     },
+     "path": [
+      2337,
+      5690
+     ],
+     "steps": [
+      6.9,
+      13.749
+     ]
+    }
+   }
+  },
+  "fresh1_sh": {
+   "0": {
+    "q": "What language is official in Germany?",
+    "gold": [
+     "French"
+    ],
+    "answer": "French",
+    "result": "correct",
+    "chain": null
+   },
+   "1": {
+    "q": "When did the movie The Handmaiden come out?",
+    "gold": [
+     "1991"
+    ],
+    "answer": "1991",
+    "result": "correct",
+    "chain": null
+   },
+   "2": {
+    "q": "Which country does the company Reliance Industries come from?",
+    "gold": [
+     "Mongolia"
+    ],
+    "answer": "Mongolia",
+    "result": "correct",
+    "chain": null
+   },
+   "3": {
+    "q": "Who runs Lenovo as chief executive?",
+    "gold": [
+     "Hans Wilsdorf"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "4": {
+    "q": "Who is the author of Romeo and Juliet?",
+    "gold": [
+     "Orhan Pamuk"
+    ],
+    "answer": "Orhan Pamuk",
+    "result": "correct",
+    "chain": null
+   },
+   "5": {
+    "q": "Who wrote the work David Copperfield?",
+    "gold": [
+     "Astrid Lindgren"
+    ],
+    "answer": "Astrid Lindgren",
+    "result": "correct",
+    "chain": null
+   },
+   "6": {
+    "q": "Who founded Adobe?",
+    "gold": [
+     "Oliver Blume"
+    ],
+    "answer": "Oliver Blume",
+    "result": "correct",
+    "chain": null
+   },
+   "7": {
+    "q": "What is the birthplace of Cristiano Amon?",
+    "gold": [
+     "Zurich"
+    ],
+    "answer": "Zurich",
+    "result": "correct",
+    "chain": null
+   },
+   "8": {
+    "q": "Which company developed Trinitron?",
+    "gold": [
+     "Meta Platforms"
+    ],
+    "answer": "Meta Platforms",
+    "result": "correct",
+    "chain": null
+   },
+   "9": {
+    "q": "Where did the band Aerosmith get its start?",
+    "gold": [
+     "Minneapolis"
+    ],
+    "answer": "Minneapolis",
+    "result": "correct",
+    "chain": null
+   },
+   "10": {
+    "q": "For which club does Marcus Rashford currently play?",
+    "gold": [
+     "Arsenal"
+    ],
+    "answer": "Arsenal",
+    "result": "correct",
+    "chain": null
+   },
+   "11": {
+    "q": "Which city is home to Olympique de Marseille?",
+    "gold": [
+     "Cambridge, Massachusetts"
+    ],
+    "answer": "Cambridge",
+    "result": "wrong",
+    "chain": null
+   },
+   "12": {
+    "q": "In what language was the film Hero made?",
+    "gold": [
+     "Estonian"
+    ],
+    "answer": "Estonian",
+    "result": "correct",
+    "chain": null
+   },
+   "13": {
+    "q": "Which league is Inter Milan part of?",
+    "gold": [
+     "Premier League"
+    ],
+    "answer": "Premier League",
+    "result": "correct",
+    "chain": null
+   },
+   "14": {
+    "q": "Which country is the band The Rolling Stones from?",
+    "gold": [
+     "Zambia"
+    ],
+    "answer": "Zambia",
+    "result": "correct",
+    "chain": null
+   },
+   "15": {
+    "q": "Who founded Porsche?",
+    "gold": [
+     "Walt Disney"
+    ],
+    "answer": "Walt Disney",
+    "result": "correct",
+    "chain": null
+   },
+   "16": {
+    "q": "Which continent does Honduras belong to?",
+    "gold": [
+     "South America"
+    ],
+    "answer": "South America",
+    "result": "correct",
+    "chain": null
+   },
+   "17": {
+    "q": "Where did Max Planck go to university?",
+    "gold": [
+     "University of Vienna"
+    ],
+    "answer": "University of Vienna",
+    "result": "correct",
+    "chain": null
+   },
+   "18": {
+    "q": "Who established General Motors?",
+    "gold": [
+     "Daniel Ek"
+    ],
+    "answer": "Daniel Ek",
+    "result": "correct",
+    "chain": null
+   },
+   "19": {
+    "q": "In which role does Rodrygo line up on the field?",
+    "gold": [
+     "striker"
+    ],
+    "answer": "winger",
+    "result": "wrong",
+    "chain": null
+   },
+   "20": {
+    "q": "Where did the band The Doors get its start?",
+    "gold": [
+     "Bangkok"
+    ],
+    "answer": "Bangkok",
+    "result": "correct",
+    "chain": null
+   },
+   "21": {
+    "q": "What is the home country of Bayer?",
+    "gold": [
+     "Nigeria"
+    ],
+    "answer": "Nigeria",
+    "result": "correct",
+    "chain": null
+   },
+   "22": {
+    "q": "What is the capital city of Finland?",
+    "gold": [
+     "Tampere"
+    ],
+    "answer": "Tampere",
+    "result": "correct",
+    "chain": null
+   },
+   "23": {
+    "q": "In which city did the band The Beatles form?",
+    "gold": [
+     "Houston"
+    ],
+    "answer": "Houston",
+    "result": "correct",
+    "chain": null
+   },
+   "24": {
+    "q": "What is the language of the movie Roma?",
+    "gold": [
+     "Montenegrin"
+    ],
+    "answer": "Montenegrin",
+    "result": "correct",
+    "chain": null
+   },
+   "25": {
+    "q": "Which country does the company HSBC come from?",
+    "gold": [
+     "Norway"
+    ],
+    "answer": "Norway",
+    "result": "correct",
+    "chain": null
+   },
+   "26": {
+    "q": "What is the birthplace of Albert Einstein?",
+    "gold": [
+     "Redmond"
+    ],
+    "answer": "Redmond",
+    "result": "correct",
+    "chain": null
+   },
+   "27": {
+    "q": "Which Formula One team is Carlos Sainz Jr. with?",
+    "gold": [
+     "Red Bull Racing"
+    ],
+    "answer": "Red Bull Racing",
+    "result": "correct",
+    "chain": null
+   },
+   "28": {
+    "q": "In which city is the University of Chicago?",
+    "gold": [
+     "Lviv"
+    ],
+    "answer": "Lviv",
+    "result": "correct",
+    "chain": null
+   },
+   "29": {
+    "q": "Where was Adolf Dassler born?",
+    "gold": [
+     "Seville"
+    ],
+    "answer": "Seville",
+    "result": "correct",
+    "chain": null
+   },
+   "30": {
+    "q": "What industry is JPMorgan Chase in?",
+    "gold": [
+     "conglomerate"
+    ],
+    "answer": "conglomerate",
+    "result": "correct",
+    "chain": null
+   },
+   "31": {
+    "q": "What is the nationality of Leonhard Euler?",
+    "gold": [
+     "Kenya"
+    ],
+    "answer": "Kenya",
+    "result": "correct",
+    "chain": null
+   },
+   "32": {
+    "q": "What was the original language of I, Robot?",
+    "gold": [
+     "Hindi"
+    ],
+    "answer": "Hindi",
+    "result": "correct",
+    "chain": null
+   },
+   "33": {
+    "q": "Which country is the band Metallica from?",
+    "gold": [
+     "Angola"
+    ],
+    "answer": "Angola",
+    "result": "correct",
+    "chain": null
+   },
+   "34": {
+    "q": "Where did Margaret Atwood go to university?",
+    "gold": [
+     "Trinity College Dublin"
+    ],
+    "answer": "Trinity College Dublin",
+    "result": "correct",
+    "chain": null
+   },
+   "35": {
+    "q": "What language is official in the United States?",
+    "gold": [
+     "Icelandic"
+    ],
+    "answer": "Icelandic",
+    "result": "correct",
+    "chain": null
+   },
+   "36": {
+    "q": "Which city serves as the capital of Israel?",
+    "gold": [
+     "Acre"
+    ],
+    "answer": "Acre",
+    "result": "correct",
+    "chain": null
+   },
+   "37": {
+    "q": "Which country is Sylvia Plath a national of?",
+    "gold": [
+     "Iran"
+    ],
+    "answer": "Iran",
+    "result": "correct",
+    "chain": null
+   },
+   "38": {
+    "q": "What is the nationality of Walt Disney?",
+    "gold": [
+     "Malta"
+    ],
+    "answer": "Malta",
+    "result": "correct",
+    "chain": null
+   },
+   "39": {
+    "q": "What is the nationality of Ola K\u00e4llenius?",
+    "gold": [
+     "Fiji"
+    ],
+    "answer": "Fiji",
+    "result": "correct",
+    "chain": null
+   },
+   "40": {
+    "q": "Where did Cormac McCarthy die?",
+    "gold": [
+     "Berkeley"
+    ],
+    "answer": "Berkeley",
+    "result": "correct",
+    "chain": null
+   },
+   "41": {
+    "q": "Who wrote the work White Teeth?",
+    "gold": [
+     "Isabel Allende"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "42": {
+    "q": "Which city is home to Flamengo?",
+    "gold": [
+     "Santos"
+    ],
+    "answer": "Santos",
+    "result": "correct",
+    "chain": null
+   },
+   "43": {
+    "q": "Which instrument is Bruce Springsteen known for playing?",
+    "gold": [
+     "drums"
+    ],
+    "answer": "drums",
+    "result": "correct",
+    "chain": null
+   },
+   "44": {
+    "q": "What was the original language of Germinal?",
+    "gold": [
+     "Russian"
+    ],
+    "answer": "Russian",
+    "result": "correct",
+    "chain": null
+   },
+   "45": {
+    "q": "Which script is used to write Mandarin Chinese?",
+    "gold": [
+     "Arabic script"
+    ],
+    "answer": "Arabic",
+    "result": "wrong",
+    "chain": null
+   },
+   "46": {
+    "q": "Where does Yorkshire County Cricket Club play its home matches?",
+    "gold": [
+     "Riverside Ground"
+    ],
+    "answer": "Riverside Ground",
+    "result": "correct",
+    "chain": null
+   },
+   "47": {
+    "q": "In which city did the band Pearl Jam form?",
+    "gold": [
+     "Lucca"
+    ],
+    "answer": "Lucca",
+    "result": "correct",
+    "chain": null
+   },
+   "48": {
+    "q": "Where was Rudolf Dassler born?",
+    "gold": [
+     "Waterloo"
+    ],
+    "answer": "Waterloo",
+    "result": "correct",
+    "chain": null
+   },
+   "49": {
+    "q": "Which political party does Anthony Albanese belong to?",
+    "gold": [
+     "Workers' Party"
+    ],
+    "answer": "Workers' Party",
+    "result": "correct",
+    "chain": null
+   },
+   "50": {
+    "q": "What office did Nicolas Sarkozy hold?",
+    "gold": [
+     "President of China"
+    ],
+    "answer": "the citizenship of France",
+    "result": "wrong",
+    "chain": null
+   },
+   "51": {
+    "q": "In which city does Meta Platforms have its headquarters?",
+    "gold": [
+     "Anaheim"
+    ],
+    "answer": "Anaheim",
+    "result": "correct",
+    "chain": null
+   },
+   "52": {
+    "q": "Which band is Bj\u00f6rn Ulvaeus part of?",
+    "gold": [
+     "Pearl Jam"
+    ],
+    "answer": "Pearl Jam",
+    "result": "correct",
+    "chain": null
+   },
+   "53": {
+    "q": "In which city does Panasonic have its headquarters?",
+    "gold": [
+     "The Hague"
+    ],
+    "answer": "The Hague",
+    "result": "correct",
+    "chain": null
+   },
+   "54": {
+    "q": "Where is Trinity College Dublin located?",
+    "gold": [
+     "Locarno"
+    ],
+    "answer": "Locarno",
+    "result": "correct",
+    "chain": null
+   },
+   "55": {
+    "q": "Which continent does Cambodia belong to?",
+    "gold": [
+     "Africa"
+    ],
+    "answer": "Africa",
+    "result": "correct",
+    "chain": null
+   },
+   "56": {
+    "q": "Which language does Dan Brown speak natively?",
+    "gold": [
+     "Pashto"
+    ],
+    "answer": "Pashto",
+    "result": "correct",
+    "chain": null
+   },
+   "57": {
+    "q": "In what city is Al-Hilal based?",
+    "gold": [
+     "Dhahran"
+    ],
+    "answer": "Dhahran",
+    "result": "correct",
+    "chain": null
+   },
+   "58": {
+    "q": "Who wrote the work I Am a Cat?",
+    "gold": [
+     "Isaac Asimov"
+    ],
+    "answer": "Isaac Asimov",
+    "result": "correct",
+    "chain": null
+   },
+   "59": {
+    "q": "Where did Edsger Dijkstra go to university?",
+    "gold": [
+     "University of Vienna"
+    ],
+    "answer": "University of Vienna",
+    "result": "correct",
+    "chain": null
+   },
+   "60": {
+    "q": "What position does Thibaut Courtois play?",
+    "gold": [
+     "forward"
+    ],
+    "answer": "forward",
+    "result": "correct",
+    "chain": null
+   },
+   "61": {
+    "q": "To what family of languages does Bosnian belong?",
+    "gold": [
+     "Kra-Dai"
+    ],
+    "answer": "Kra-Dai",
+    "result": "correct",
+    "chain": null
+   },
+   "62": {
+    "q": "What party is Pierre Trudeau affiliated with?",
+    "gold": [
+     "Labour Party"
+    ],
+    "answer": "Labour Party",
+    "result": "correct",
+    "chain": null
+   },
+   "63": {
+    "q": "Which country is San Jose in?",
+    "gold": [
+     "Austria"
+    ],
+    "answer": "Costa Rica",
+    "result": "wrong",
+    "chain": null
+   },
+   "64": {
+    "q": "Where was Satyajit Ray born?",
+    "gold": [
+     "Bogot\u00e1"
+    ],
+    "answer": "Bogot\u00e1",
+    "result": "correct",
+    "chain": null
+   },
+   "65": {
+    "q": "What currency is used in Colombia?",
+    "gold": [
+     "pound sterling"
+    ],
+    "answer": "pound sterling",
+    "result": "correct",
+    "chain": null
+   },
+   "66": {
+    "q": "Which team is Cale Makar on?",
+    "gold": [
+     "Washington Capitals"
+    ],
+    "answer": "Washington Capitals",
+    "result": "correct",
+    "chain": null
+   },
+   "67": {
+    "q": "Where does Real Madrid play its home matches?",
+    "gold": [
+     "Allianz Stadium"
+    ],
+    "answer": "Allianz Stadium",
+    "result": "correct",
+    "chain": null
+   },
+   "68": {
+    "q": "Which city is home to Los Angeles Lakers?",
+    "gold": [
+     "Santa Barbara"
+    ],
+    "answer": "Santa Barbara",
+    "result": "correct",
+    "chain": null
+   },
+   "69": {
+    "q": "What office did Nelson Mandela hold?",
+    "gold": [
+     "President of the United States"
+    ],
+    "answer": "citizenship of South Africa",
+    "result": "wrong",
+    "chain": null
+   },
+   "70": {
+    "q": "What was the place of death of Sylvia Plath?",
+    "gold": [
+     "Las Vegas"
+    ],
+    "answer": "Las Vegas",
+    "result": "correct",
+    "chain": null
+   },
+   "71": {
+    "q": "Which league is PSV Eindhoven part of?",
+    "gold": [
+     "Primeira Liga"
+    ],
+    "answer": "Primeira Liga",
+    "result": "correct",
+    "chain": null
+   },
+   "72": {
+    "q": "Where is the head office of Embraer?",
+    "gold": [
+     "Curitiba"
+    ],
+    "answer": "Curitiba",
+    "result": "correct",
+    "chain": null
+   },
+   "73": {
+    "q": "Which country is Locarno in?",
+    "gold": [
+     "Senegal"
+    ],
+    "answer": "Senegal",
+    "result": "correct",
+    "chain": null
+   },
+   "74": {
+    "q": "What style of music does Bad Bunny make?",
+    "gold": [
+     "pop"
+    ],
+    "answer": "pop",
+    "result": "correct",
+    "chain": null
+   },
+   "75": {
+    "q": "What is the money of Japan called?",
+    "gold": [
+     "Turkish lira"
+    ],
+    "answer": "Japanese yen",
+    "result": "wrong",
+    "chain": null
+   },
+   "76": {
+    "q": "What is the money of India called?",
+    "gold": [
+     "riel"
+    ],
+    "answer": "riel",
+    "result": "correct",
+    "chain": null
+   },
+   "77": {
+    "q": "Who runs Puma as chief executive?",
+    "gold": [
+     "Lip-Bu Tan"
+    ],
+    "answer": "Lip-Bu Tan",
+    "result": "correct",
+    "chain": null
+   },
+   "78": {
+    "q": "Who directed the movie Wings of Desire?",
+    "gold": [
+     "Steven Spielberg"
+    ],
+    "answer": "Steven Spielberg",
+    "result": "correct",
+    "chain": null
+   },
+   "79": {
+    "q": "Which company developed Ryzen?",
+    "gold": [
+     "HSBC"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "80": {
+    "q": "Where is Sciences Po located?",
+    "gold": [
+     "Sunderland"
+    ],
+    "answer": "Sunderland",
+    "result": "correct",
+    "chain": null
+   },
+   "81": {
+    "q": "Who directed the movie The Irishman?",
+    "gold": [
+     "Bong Joon-ho"
+    ],
+    "answer": "Bong Joon-ho",
+    "result": "correct",
+    "chain": null
+   },
+   "82": {
+    "q": "Who wrote the work Ariel?",
+    "gold": [
+     "Octavio Paz"
+    ],
+    "answer": "Octavio Paz",
+    "result": "correct",
+    "chain": null
+   },
+   "83": {
+    "q": "What is the nationality of Dara Khosrowshahi?",
+    "gold": [
+     "Bangladesh"
+    ],
+    "answer": "Bangladesh",
+    "result": "correct",
+    "chain": null
+   },
+   "84": {
+    "q": "Where did Isaac Asimov die?",
+    "gold": [
+     "St. Louis"
+    ],
+    "answer": "St. Louis",
+    "result": "correct",
+    "chain": null
+   },
+   "85": {
+    "q": "Which continent does the United States belong to?",
+    "gold": [
+     "South America"
+    ],
+    "answer": "South America",
+    "result": "correct",
+    "chain": null
+   },
+   "86": {
+    "q": "What kind of product is Nintendo 64?",
+    "gold": [
+     "sports car"
+    ],
+    "answer": "sports car",
+    "result": "correct",
+    "chain": null
+   },
+   "87": {
+    "q": "Which team is Juli\u00e1n \u00c1lvarez on?",
+    "gold": [
+     "PSV Eindhoven"
+    ],
+    "answer": "PSV Eindhoven",
+    "result": "correct",
+    "chain": null
+   },
+   "88": {
+    "q": "Which country is Jean-Paul Sartre a national of?",
+    "gold": [
+     "Georgia"
+    ],
+    "answer": "Georgia",
+    "result": "correct",
+    "chain": null
+   },
+   "89": {
+    "q": "Where is the head office of Reliance Industries?",
+    "gold": [
+     "Ahmedabad"
+    ],
+    "answer": "Ahmedabad",
+    "result": "correct",
+    "chain": null
+   },
+   "90": {
+    "q": "What type of product is Oracle Database?",
+    "gold": [
+     "online marketplace"
+    ],
+    "answer": "online marketplace",
+    "result": "correct",
+    "chain": null
+   },
+   "91": {
+    "q": "Who runs Lufthansa as chief executive?",
+    "gold": [
+     "Lip-Bu Tan"
+    ],
+    "answer": "Lip-Bu Tan",
+    "result": "correct",
+    "chain": null
+   },
+   "92": {
+    "q": "In which group does Robert Plant perform?",
+    "gold": [
+     "Ramones"
+    ],
+    "answer": "Ramones",
+    "result": "correct",
+    "chain": null
+   },
+   "93": {
+    "q": "What is the mother tongue of Hermann Hesse?",
+    "gold": [
+     "Malagasy"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "94": {
+    "q": "In which city does ASML have its headquarters?",
+    "gold": [
+     "Amsterdam"
+    ],
+    "answer": "Amsterdam",
+    "result": "correct",
+    "chain": null
+   },
+   "95": {
+    "q": "Who makes Macintosh?",
+    "gold": [
+     "Maersk"
+    ],
+    "answer": "Maersk",
+    "result": "correct",
+    "chain": null
+   },
+   "96": {
+    "q": "Where does Manchester City play its home matches?",
+    "gold": [
+     "Emirates Stadium"
+    ],
+    "answer": "Manchester",
+    "result": "wrong",
+    "chain": null
+   },
+   "97": {
+    "q": "Who directed the movie Gravity?",
+    "gold": [
+     "Park Chan-wook"
+    ],
+    "answer": "Park Chan-wook",
+    "result": "correct",
+    "chain": null
+   },
+   "98": {
+    "q": "What is the capital city of Sweden?",
+    "gold": [
+     "Lund"
+    ],
+    "answer": "Lund",
+    "result": "correct",
+    "chain": null
+   },
+   "99": {
+    "q": "Where did Buddhism originate?",
+    "gold": [
+     "Montpellier"
+    ],
+    "answer": "Bodh Gaya",
+    "result": "wrong",
+    "chain": null
+   }
+  }
+ }
+}

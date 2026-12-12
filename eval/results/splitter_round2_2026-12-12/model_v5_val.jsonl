@@ -1,0 +1,6 @@
+{"file": "val_seen.jsonl", "n": 2000, "with_phrase": 1003, "exact": 996, "missed": 0, "other_phrase": 7, "no_phrase": 997, "false_phrase": 3, "who_what_right": 1002, "who_what_of": 1003}
+{"file": "val_unseen.jsonl", "n": 2000, "with_phrase": 1522, "exact": 1499, "missed": 0, "other_phrase": 23, "no_phrase": 478, "false_phrase": 4, "who_what_right": 1438, "who_what_of": 1522}
+{"file": "val_spec_seen.jsonl", "n": 2000, "with_phrase": 1086, "exact": 1082, "missed": 0, "other_phrase": 4, "no_phrase": 914, "false_phrase": 1, "who_what_right": 1083, "who_what_of": 1086}
+{"file": "val_spec_unseen.jsonl", "n": 2000, "with_phrase": 1495, "exact": 1468, "missed": 0, "other_phrase": 27, "no_phrase": 505, "false_phrase": 19, "who_what_right": 1409, "who_what_of": 1495}
+{"file": "dev_fresh.jsonl", "n": 529, "with_phrase": 119, "exact": 118, "missed": 0, "other_phrase": 1, "no_phrase": 410, "false_phrase": 0, "who_what_right": 0, "who_what_of": 0}
+{"file": "dev6.jsonl", "n": 180, "with_phrase": 120, "exact": 120, "missed": 0, "other_phrase": 0, "no_phrase": 60, "false_phrase": 0, "who_what_right": 87, "who_what_of": 120}

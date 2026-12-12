@@ -194,3 +194,31 @@ Set 6, own answer, split off -> on: multi-hop 5/88/27 -> 46/42/32 of 120 (correc
 51/4/5 -> 47/6/7 of 60. Multi-hop wrong fell, but four single-hop answers got worse (2 wrong, 2 declined: one-step
 questions read as two steps), so by the rule above `recall.split` is not offered as an opt-in and stays unreleased.
 Details: eval/results/splitter_set6_2026-12-12/README.md. Set 6 is development data from here on.
+
+## Amendment 8: splitter round two, tested on fresh set 7 (2026-12-12, written before set 7 exists)
+
+Fresh set 6 is now development data. Changes since amendment 7, all built on dev only (fresh sets 1-6;
+eval/results/splitter_round2_2026-12-12): two engine rules (`recall.split.lead_sentence`: an opening sentence that
+only introduces a phrase is dropped once answered and the answer replaces "that <noun>";
+`recall.split.whole_question`: a marked phrase that is all a "who / what / which ... is" question asks is one step),
+and splitter v5, trained on 105,000 questions (the earlier 60,000 plus questions from relation spec files: set 6's
+wordings and 160 relations written by Gemini; 15% of spec relations held out). Dev, own answer
+correct/wrong/declined, off -> on: multi-hop sets 1-4 20/172/58 -> 212/25/13 of 250, set 5 4/86/30 -> 93/19/8,
+set 6 5/88/27 -> 84/21/15 of 120; single-hop identical on all six sets. Phrase marking on held-out relations: 1,468
+of 1,495 exact, 19 of 505 one-step questions wrongly marked.
+
+- **Frozen before the set exists:** repo commit `9e134c95`, default `recall.split` settings, splitter v5 weights
+  (`splitter.pt` sha256 `638e8762128c317c...`). No code, model or setting changes between now and the run.
+- **Data:** `eval/data/fresh/memoryagentbench/set7.json`, written by another separate agent under the same
+  instructions as set 6 (the benchmark's format; told nothing about Recallic's code, rules, the splitter, its training
+  data or results; not allowed to read them or sets 1-6), with entities, relations and question wording of its own.
+  Same sizes as set 6. Not looked at by us before the run beyond counting facts and questions. Caveat stated in
+  advance: the writer is the same kind of model that wrote set 6, so its wording may resemble set 6's, which is now
+  in the training data; the result may flatter the splitter for that reason.
+- **Run:** as amendment 7: one fact per message, top 10, run_recallic.py fact arm, bge-small; two arms, each once:
+  current config (`recall.split` off) and `RECALLIC_SPLIT=1` with the v5 weights. Own answer (no LLM),
+  correct / wrong / declined per hop count; recall median ms.
+- **Published whichever way it falls**, in eval/results/splitter_set7_2026-12-12. Same rule as amendment 7:
+  `recall.split` is offered as an opt-in only if, on set 7, no single-hop answer gets worse (correct does not drop,
+  wrong does not rise) and multi-hop wrong answers do not rise; otherwise it stays unreleased. Off by default either
+  way.

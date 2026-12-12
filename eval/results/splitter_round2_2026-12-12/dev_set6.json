@@ -1,0 +1,7584 @@
+{
+ "off": {
+  "fresh6_mh": {
+   "0": {
+    "q": "Where is the academy that regulates the official language of Bulgaria based?",
+    "gold": [
+     "Houston"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "1": {
+    "q": "Tell me, who is the biggest competitor of the parent company of the company that first published The Bell Jar?",
+    "gold": [
+     "Pixar"
+    ],
+    "answer": "Uber",
+    "result": "wrong",
+    "chain": null
+   },
+   "2": {
+    "q": "Which prize was given to the last private owner of Liberty Leading the People?",
+    "gold": [
+     "Sakharov Prize"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "3": {
+    "q": "Which film does the person who runs the Metropolitan Museum of Art like best?",
+    "gold": [
+     "Jurassic Park"
+    ],
+    "answer": "Apocalypse Now",
+    "result": "wrong",
+    "chain": null
+   },
+   "4": {
+    "q": "Let's look at the busiest airline at the airport of Valencia. What is the country of registration of that airline?",
+    "gold": [
+     "Nigeria"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "5": {
+    "q": "Who is the mentor of JPMorgan Chase's chief executive?",
+    "gold": [
+     "Miles Davis"
+    ],
+    "answer": "Indra Nooyi",
+    "result": "wrong",
+    "chain": null
+   },
+   "6": {
+    "q": "Who established the university that Heidelberg University runs an exchange programme with?",
+    "gold": [
+     "Michael Phelps"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "7": {
+    "q": "I have a question about the lead actor of the film Confucius likes best. What is the country of citizenship of that person?",
+    "gold": [
+     "Finland"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "8": {
+    "q": "Who is Simone Biles's mentor married to?",
+    "gold": [
+     "William Shakespeare"
+    ],
+    "answer": "David Beckham",
+    "result": "wrong",
+    "chain": null
+   },
+   "9": {
+    "q": "Which person founded the biggest competitor of the company that produced Dune?",
+    "gold": [
+     "Diego Maradona"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "10": {
+    "q": "Of which country is the chancellor of the University of Copenhagen a citizen?",
+    "gold": [
+     "Algeria"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "11": {
+    "q": "In which city does the busiest airline at the airport of Reykjavik have its main hub?",
+    "gold": [
+     "Chicago"
+    ],
+    "answer": "Quebec City",
+    "result": "wrong",
+    "chain": null
+   },
+   "12": {
+    "q": "Which company is the proprietor of the newspaper Marie Curie writes a column for?",
+    "gold": [
+     "Huawei"
+    ],
+    "answer": "The Times of India",
+    "result": "wrong",
+    "chain": null
+   },
+   "13": {
+    "q": "Which city hosts the academy that regulates the mother tongue of the chancellor of Cornell University?",
+    "gold": [
+     "Alexandria"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "14": {
+    "q": "Start with the birthplace of the person who runs the Kunsthistorisches Museum. Who employs the most people in that city?",
+    "gold": [
+     "Canon"
+    ],
+    "answer": "Beyonc\u00e9",
+    "result": "wrong",
+    "chain": null
+   },
+   "15": {
+    "q": "Take the most celebrated writer in Latin. Who is that person married to?",
+    "gold": [
+     "Virat Kohli"
+    ],
+    "answer": "Virat Kohli",
+    "result": "correct",
+    "chain": null
+   },
+   "16": {
+    "q": "What is the oldest university in the city that saw the first emergence of the genre of the music of Black Sabbath?",
+    "gold": [
+     "Leiden University"
+    ],
+    "answer": "Cairo University",
+    "result": "wrong",
+    "chain": null
+   },
+   "17": {
+    "q": "In which country is the source of the longest river in the country of origin of fencing?",
+    "gold": [
+     "Ireland"
+    ],
+    "answer": "Algeria",
+    "result": "wrong",
+    "chain": null
+   },
+   "18": {
+    "q": "What is the favourite dish of the person who founded Melbourne?",
+    "gold": [
+     "tiramisu"
+    ],
+    "answer": "Laksa",
+    "result": "wrong",
+    "chain": null
+   },
+   "19": {
+    "q": "I have a question about the city that is home to Yale University. By whom was that city founded?",
+    "gold": [
+     "Akbar"
+    ],
+    "answer": "Tina Turner",
+    "result": "wrong",
+    "chain": null
+   },
+   "20": {
+    "q": "Think about the head coach of the team Barack Obama supports. In which city does that person live?",
+    "gold": [
+     "Manila"
+    ],
+    "answer": "Bordeaux",
+    "result": "wrong",
+    "chain": null
+   },
+   "21": {
+    "q": "What river flows past the largest city in the country of origin of sailing?",
+    "gold": [
+     "Orinoco"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "22": {
+    "q": "Consider the country where Finnair is registered. What is the currency of that country?",
+    "gold": [
+     "shekel"
+    ],
+    "answer": "koruna",
+    "result": "wrong",
+    "chain": null
+   },
+   "23": {
+    "q": "What is the signature dish of the city that hosts the yearly presentation of the Palme d'Or?",
+    "gold": [
+     "pho"
+    ],
+    "answer": "pavlova",
+    "result": "wrong",
+    "chain": null
+   },
+   "24": {
+    "q": "What is the favourite book of the mayor of Lagos?",
+    "gold": [
+     "Great Expectations"
+    ],
+    "answer": "Anna Karenina",
+    "result": "wrong",
+    "chain": null
+   },
+   "25": {
+    "q": "On which continent is the country where the Yellow River has its source?",
+    "gold": [
+     "Africa"
+    ],
+    "answer": "Venezuela",
+    "result": "wrong",
+    "chain": null
+   },
+   "26": {
+    "q": "Tell me, who is the manager of the band Stephen King likes most?",
+    "gold": [
+     "Gordon Ramsay"
+    ],
+    "answer": "Martin Luther King Jr",
+    "result": "wrong",
+    "chain": null
+   },
+   "27": {
+    "q": "One thing I need to check: who founded the company that produced the screen adaptation of The Remains of the Day?",
+    "gold": [
+     "Babe Ruth"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "28": {
+    "q": "Think about the team sponsored by Dell. What company employs the head coach of that team?",
+    "gold": [
+     "Montblanc"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "29": {
+    "q": "Who is the most celebrated writer in the language in which lectures are given at McGill University?",
+    "gold": [
+     "Johnny Cash"
+    ],
+    "answer": "Welsh",
+    "result": "wrong",
+    "chain": null
+   },
+   "30": {
+    "q": "Which city is the birthplace of the person considered the finest player of the harp in history?",
+    "gold": [
+     "Vancouver"
+    ],
+    "answer": "4652",
+    "result": "wrong",
+    "chain": null
+   },
+   "31": {
+    "q": "By which company is the prize awarded to Anton Chekhov funded?",
+    "gold": [
+     "Boeing"
+    ],
+    "answer": "Tata Steel",
+    "result": "wrong",
+    "chain": null
+   },
+   "32": {
+    "q": "I have a question about the favourite dish of Elon Musk. By whom was that dish made famous?",
+    "gold": [
+     "Rembrandt"
+    ],
+    "answer": "750",
+    "result": "wrong",
+    "chain": null
+   },
+   "33": {
+    "q": "Where did the person who leads Aerom\u00e9xico study?",
+    "gold": [
+     "Yale University"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "34": {
+    "q": "What painting is most admired by the founder of the largest city in Luxembourg?",
+    "gold": [
+     "The Hay Wain"
+    ],
+    "answer": "Las Meninas",
+    "result": "wrong",
+    "chain": null
+   },
+   "35": {
+    "q": "Which language is official in the country where the cello was invented?",
+    "gold": [
+     "Polish"
+    ],
+    "answer": "Hindi",
+    "result": "wrong",
+    "chain": null
+   },
+   "36": {
+    "q": "Start with the city where the Turing Award is presented each year. Who runs the most visited museum in that city?",
+    "gold": [
+     "Frank Sinatra"
+    ],
+    "answer": "Reykjavik",
+    "result": "wrong",
+    "chain": null
+   },
+   "37": {
+    "q": "What sport is the fiercest rival of the Boston Celtics known for playing?",
+    "gold": [
+     "cricket"
+    ],
+    "answer": "Hanshin Tigers",
+    "result": "wrong",
+    "chain": null
+   },
+   "38": {
+    "q": "Start with the lead singer of Tame Impala. What musical instrument does that person play?",
+    "gold": [
+     "ukulele"
+    ],
+    "answer": "ukulele",
+    "result": "correct",
+    "chain": null
+   },
+   "39": {
+    "q": "Think about the city where the Getty Center can be visited. What is the most visited museum in that city?",
+    "gold": [
+     "Rodin Museum"
+    ],
+    "answer": "Lisbon",
+    "result": "wrong",
+    "chain": null
+   },
+   "40": {
+    "q": "Consider the mentor of Carl Jung. At which university did that person study?",
+    "gold": [
+     "Jawaharlal Nehru University"
+    ],
+    "answer": "Carl Sagan",
+    "result": "wrong",
+    "chain": null
+   },
+   "41": {
+    "q": "Consider the most celebrated writer in the original language of To Kill a Mockingbird. What is that person's usual airline?",
+    "gold": [
+     "Egyptair"
+    ],
+    "answer": "Sim\u00f3n Bol\u00edvar",
+    "result": "wrong",
+    "chain": null
+   },
+   "42": {
+    "q": "Let's look at the person who received the dedication of Dracula. What painting is most admired by that person?",
+    "gold": [
+     "The Raft of the Medusa"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "43": {
+    "q": "What is the home city of the lead singer of AC/DC?",
+    "gold": [
+     "Vancouver"
+    ],
+    "answer": "Adelaide",
+    "result": "wrong",
+    "chain": null
+   },
+   "44": {
+    "q": "Which museum holds the most famous work on display at the museum that gets the most visitors in Lahore?",
+    "gold": [
+     "Museum of Modern Art"
+    ],
+    "answer": "Egyptian Museum",
+    "result": "wrong",
+    "chain": null
+   },
+   "45": {
+    "q": "Tell me, what is the flag carrier of the country whose citizenship Tim Berners-Lee holds?",
+    "gold": [
+     "Air India"
+    ],
+    "answer": "Cathay Pacific",
+    "result": "wrong",
+    "chain": null
+   },
+   "46": {
+    "q": "Consider the largest employer in the city where the recipe for haggis was first written down. Which team is sponsored by that company?",
+    "gold": [
+     "Corinthians"
+    ],
+    "answer": "Pfizer",
+    "result": "wrong",
+    "chain": null
+   },
+   "47": {
+    "q": "Think about the fiercest rival of Corinthians. Which company is the owner of that team?",
+    "gold": [
+     "Puma"
+    ],
+    "answer": "Green Bay Packers",
+    "result": "wrong",
+    "chain": null
+   },
+   "48": {
+    "q": "Consider the genre of the music of Nirvana. In which city did that genre first emerge?",
+    "gold": [
+     "Mexico City"
+    ],
+    "answer": "Mexico City",
+    "result": "correct",
+    "chain": null
+   },
+   "49": {
+    "q": "I have a question about the city where the recipe for the favourite dish of Tenzing Norgay was first written down. Which company is the largest employer in that city?",
+    "gold": [
+     "Tencent"
+    ],
+    "answer": "Istanbul",
+    "result": "wrong",
+    "chain": null
+   },
+   "50": {
+    "q": "Think about the employer of John F. Kennedy. What is the first language of the founder of that company?",
+    "gold": [
+     "Korean"
+    ],
+    "answer": "Zulu",
+    "result": "wrong",
+    "chain": null
+   },
+   "51": {
+    "q": "Where does the editor-in-chief of The Boston Globe live?",
+    "gold": [
+     "Kathmandu"
+    ],
+    "answer": "Kyiv",
+    "result": "wrong",
+    "chain": null
+   },
+   "52": {
+    "q": "Think about the person considered the finest player of the guitar in history. What newspaper carries that person's weekly column?",
+    "gold": [
+     "South China Morning Post"
+    ],
+    "answer": "South China Morning Post",
+    "result": "correct",
+    "chain": null
+   },
+   "53": {
+    "q": "Let's look at Linus Pauling's birthplace. What is the most visited museum in that city?",
+    "gold": [
+     "Munch Museum"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "54": {
+    "q": "What is the favourite dish of the head of state of the country that contains Cusco?",
+    "gold": [
+     "mole poblano"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "55": {
+    "q": "What is the signature dish of the city where the person who wrote The Picture of Dorian Gray was born?",
+    "gold": [
+     "shawarma"
+    ],
+    "answer": "pavlova",
+    "result": "wrong",
+    "chain": null
+   },
+   "56": {
+    "q": "In which city is the headquarters of the company that owns the company that produced Some Like It Hot?",
+    "gold": [
+     "Bucharest"
+    ],
+    "answer": "Riyadh",
+    "result": "wrong",
+    "chain": null
+   },
+   "57": {
+    "q": "Which city hosts the world governing body of the favourite sport of the person who established Princeton University?",
+    "gold": [
+     "Boston"
+    ],
+    "answer": "Bordeaux",
+    "result": "wrong",
+    "chain": null
+   },
+   "58": {
+    "q": "Consider the genre of the music of the band Friedrich Nietzsche likes most. Who is the pioneer of that genre?",
+    "gold": [
+     "Victor Hugo"
+    ],
+    "answer": "Guns N' Roses",
+    "result": "wrong",
+    "chain": null
+   },
+   "59": {
+    "q": "What is the first language of the chief executive of the company that funds the Nobel Prize in Chemistry?",
+    "gold": [
+     "Russian"
+    ],
+    "answer": "Persian",
+    "result": "wrong",
+    "chain": null
+   },
+   "60": {
+    "q": "What was the original language of the book Thomas Edison loves most?",
+    "gold": [
+     "Latin"
+    ],
+    "answer": "German",
+    "result": "wrong",
+    "chain": null
+   },
+   "61": {
+    "q": "In which country does the river that flows past Timbuktu have its source?",
+    "gold": [
+     "France"
+    ],
+    "answer": "Germany",
+    "result": "wrong",
+    "chain": null
+   },
+   "62": {
+    "q": "What is the most famous work on display at the museum that gets the most visitors in the city that is home to the Picasso Museum?",
+    "gold": [
+     "Nighthawks"
+    ],
+    "answer": "The Scream",
+    "result": "wrong",
+    "chain": null
+   },
+   "63": {
+    "q": "I have a question about the head coach of the Los Angeles Lakers. Which airline does that person fly with most often?",
+    "gold": [
+     "Etihad Airways"
+    ],
+    "answer": "Costco",
+    "result": "wrong",
+    "chain": null
+   },
+   "64": {
+    "q": "Think about the city where The Hindu is published. On the banks of which river does that city lie?",
+    "gold": [
+     "Missouri"
+    ],
+    "answer": "Amsterdam",
+    "result": "wrong",
+    "chain": null
+   },
+   "65": {
+    "q": "I have a question about the city where Mitsubishi Electric is headquartered. Which city saw the first written recipe for the dish that city is best known for?",
+    "gold": [
+     "Seattle"
+    ],
+    "answer": "Casablanca",
+    "result": "wrong",
+    "chain": null
+   },
+   "66": {
+    "q": "One thing I need to check: who serves as mayor of the city where the academy that regulates Swahili is based?",
+    "gold": [
+     "Michelangelo"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "67": {
+    "q": "Start with the captain of Chelsea FC. Who is the chancellor of the alma mater of that person?",
+    "gold": [
+     "Babe Ruth"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "68": {
+    "q": "Which dish is the national dish of the country of origin of table tennis?",
+    "gold": [
+     "gazpacho"
+    ],
+    "answer": "South Korea",
+    "result": "wrong",
+    "chain": null
+   },
+   "69": {
+    "q": "In which city is the home ground of the fiercest rival of Rangers FC?",
+    "gold": [
+     "Miami"
+    ],
+    "answer": "Madrid",
+    "result": "wrong",
+    "chain": null
+   },
+   "70": {
+    "q": "Consider the university where Virat Kohli studied. Where is that university located?",
+    "gold": [
+     "Bucharest"
+    ],
+    "answer": "ETH Zurich",
+    "result": "wrong",
+    "chain": null
+   },
+   "71": {
+    "q": "I keep forgetting: by whom was the national dish of New Zealand made famous?",
+    "gold": [
+     "Charlie Chaplin"
+    ],
+    "answer": "John Lennon",
+    "result": "wrong",
+    "chain": null
+   },
+   "72": {
+    "q": "Take the newspaper Leonardo DiCaprio writes a column for. What language are the articles in that newspaper written in?",
+    "gold": [
+     "German"
+    ],
+    "answer": "Dutch",
+    "result": "wrong",
+    "chain": null
+   },
+   "73": {
+    "q": "Start with the company that employs Usain Bolt. Who is the biggest competitor of that company?",
+    "gold": [
+     "HarperCollins"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "74": {
+    "q": "Which team has the support of the person who made the signature dish of Kuala Lumpur famous?",
+    "gold": [
+     "Manchester United"
+    ],
+    "answer": "Boca Juniors",
+    "result": "wrong",
+    "chain": null
+   },
+   "75": {
+    "q": "Start with the city near which the Mekong reaches the sea. What is the oldest university in that city?",
+    "gold": [
+     "University of Oxford",
+     "Oxford University"
+    ],
+    "answer": "Jackson",
+    "result": "wrong",
+    "chain": null
+   },
+   "76": {
+    "q": "Let's look at the city that hosts the headquarters of Philips. What is the oldest university in that city?",
+    "gold": [
+     "Georgetown University"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "77": {
+    "q": "Who founded the city where HSBC is headquartered?",
+    "gold": [
+     "Billie Jean King"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "78": {
+    "q": "I have a question about the flag carrier of the Netherlands. What is the country of registration of that airline?",
+    "gold": [
+     "Brazil"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "79": {
+    "q": "Which instrument is played by the chief executive of the employer of Jacques Cousteau?",
+    "gold": [
+     "harpsichord"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "80": {
+    "q": "At which university did the creator of the Presidential Medal of Freedom study?",
+    "gold": [
+     "National University of Singapore"
+    ],
+    "answer": "University of Chicago",
+    "result": "wrong",
+    "chain": null
+   },
+   "81": {
+    "q": "Let's look at the city near which the Congo reaches the sea. Who is the mayor of that city?",
+    "gold": [
+     "Phil Knight"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "82": {
+    "q": "I have a question about the country where Ben Nevis rises. Which sport is the national sport of that country?",
+    "gold": [
+     "snooker"
+    ],
+    "answer": "Algeria",
+    "result": "wrong",
+    "chain": null
+   },
+   "83": {
+    "q": "Consider the company that made the car driven by Jacques Cousteau. Who is the chief executive of that company?",
+    "gold": [
+     "Alexander the Great"
+    ],
+    "answer": "Nestl\u00e9",
+    "result": "wrong",
+    "chain": null
+   },
+   "84": {
+    "q": "Start with the company that is the biggest competitor of the company Oasis signed a recording contract with. Which person founded that company?",
+    "gold": [
+     "Edvard Munch"
+    ],
+    "answer": "Philips",
+    "result": "wrong",
+    "chain": null
+   },
+   "85": {
+    "q": "Which city hosts the academy that regulates the language in which the articles in The Times of India are written?",
+    "gold": [
+     "Lahore"
+    ],
+    "answer": "Naples",
+    "result": "wrong",
+    "chain": null
+   },
+   "86": {
+    "q": "One thing I need to check: in which city is the newspaper that carries the weekly column of Zaha Hadid published?",
+    "gold": [
+     "New York City",
+     "New York",
+     "NYC"
+    ],
+    "answer": "Corriere della Sera",
+    "result": "wrong",
+    "chain": null
+   },
+   "87": {
+    "q": "Take the person who directed Taxi Driver. What is the favourite book of that person?",
+    "gold": [
+     "Norwegian Wood"
+    ],
+    "answer": "Oliver Twist",
+    "result": "wrong",
+    "chain": null
+   },
+   "88": {
+    "q": "Which instrument does the person who leads Korean Air play?",
+    "gold": [
+     "viola"
+    ],
+    "answer": "banjo",
+    "result": "wrong",
+    "chain": null
+   },
+   "89": {
+    "q": "Quick question: which city is the main hub of the busiest airline at the airport of the city where El Pa\u00eds is published?",
+    "gold": [
+     "Bangalore"
+    ],
+    "answer": "Havana",
+    "result": "wrong",
+    "chain": null
+   },
+   "90": {
+    "q": "Think about the last private owner of The School of Athens. Which band does that person like most?",
+    "gold": [
+     "Green Day"
+    ],
+    "answer": "The Kiss",
+    "result": "wrong",
+    "chain": null
+   },
+   "91": {
+    "q": "Who is regarded as the greatest champion in the history of the sport Mark Twain likes best?",
+    "gold": [
+     "Tina Turner"
+    ],
+    "answer": "Aristotle",
+    "result": "wrong",
+    "chain": null
+   },
+   "92": {
+    "q": "For which newspaper does the mentor of Brad Pitt write a weekly column?",
+    "gold": [
+     "China Daily"
+    ],
+    "answer": "Die Zeit",
+    "result": "wrong",
+    "chain": null
+   },
+   "93": {
+    "q": "Start with the head coach of Arsenal. Which university gave that person an honorary doctorate?",
+    "gold": [
+     "King's College London"
+    ],
+    "answer": "King's College London",
+    "result": "correct",
+    "chain": null
+   },
+   "94": {
+    "q": "Which team does the spouse of Edgar Allan Poe support?",
+    "gold": [
+     "Los Angeles Lakers"
+    ],
+    "answer": "Sevilla FC",
+    "result": "wrong",
+    "chain": null
+   },
+   "95": {
+    "q": "Take the twin city of the city where the Right Livelihood Award is presented each year. What is that city's twin city?",
+    "gold": [
+     "Perth"
+    ],
+    "answer": "Ulaanbaatar",
+    "result": "wrong",
+    "chain": null
+   },
+   "96": {
+    "q": "Start with the prize awarded to Le Corbusier. In which city is that award presented each year?",
+    "gold": [
+     "Paris"
+    ],
+    "answer": "Adelaide",
+    "result": "wrong",
+    "chain": null
+   },
+   "97": {
+    "q": "Remind me, which company is the biggest competitor of the owner of Real Madrid?",
+    "gold": [
+     "Canon"
+    ],
+    "answer": "Mitsubishi Motors",
+    "result": "wrong",
+    "chain": null
+   },
+   "98": {
+    "q": "Which airline is the busiest at the airport of the city that is home to the university Georgia O'Keeffe graduated from?",
+    "gold": [
+     "American Airlines"
+    ],
+    "answer": "Turkish Airlines",
+    "result": "wrong",
+    "chain": null
+   },
+   "99": {
+    "q": "By whom is the museum that gets the most visitors in Bucharest run?",
+    "gold": [
+     "Arundhati Roy"
+    ],
+    "answer": "Victoria and Albert Museum",
+    "result": "wrong",
+    "chain": null
+   },
+   "100": {
+    "q": "Think about the company that gave a recording contract to Nirvana. Which team is sponsored by that company?",
+    "gold": [
+     "Rangers FC"
+    ],
+    "answer": "Infosys",
+    "result": "wrong",
+    "chain": null
+   },
+   "101": {
+    "q": "Who is in charge of the busiest airline at the airport of the capital city of Tunisia?",
+    "gold": [
+     "Salman Rushdie"
+    ],
+    "answer": "KLM",
+    "result": "wrong",
+    "chain": null
+   },
+   "102": {
+    "q": "Think about the city where the story of The Divine Comedy is set. Which company made the car driven by the founder of that city?",
+    "gold": [
+     "LVMH"
+    ],
+    "answer": "Montevideo",
+    "result": "wrong",
+    "chain": null
+   },
+   "103": {
+    "q": "Let's look at the museum that holds Las Meninas. Where can that museum be visited?",
+    "gold": [
+     "S\u00e3o Paulo",
+     "Sao Paulo"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "104": {
+    "q": "What is the favourite book of the person who founded the city that is the main hub of Southwest Airlines?",
+    "gold": [
+     "War and Peace"
+    ],
+    "answer": "The Kite Runner",
+    "result": "wrong",
+    "chain": null
+   },
+   "105": {
+    "q": "Let's look at the editor-in-chief of the Asahi Shimbun. Who is the spouse of that person?",
+    "gold": [
+     "Ferdinand Magellan"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "106": {
+    "q": "Which museum gets the most visitors in the city where the leading daily newspaper in Addis Ababa is published?",
+    "gold": [
+     "National Palace Museum"
+    ],
+    "answer": "Metropolitan Museum of Art",
+    "result": "wrong",
+    "chain": null
+   },
+   "107": {
+    "q": "I have a question about the dish Lisbon is best known for. What painting is most admired by the person who made that dish famous?",
+    "gold": [
+     "The Ambassadors"
+    ],
+    "answer": "4858",
+    "result": "wrong",
+    "chain": null
+   },
+   "108": {
+    "q": "Start with Bangladesh's head of state. Which company made the car that person drives?",
+    "gold": [
+     "Philips"
+    ],
+    "answer": "Gazprom",
+    "result": "wrong",
+    "chain": null
+   },
+   "109": {
+    "q": "Start with the country that served as the filming location of Forrest Gump. What is the official language of that country?",
+    "gold": [
+     "Arabic"
+    ],
+    "answer": "Russian",
+    "result": "wrong",
+    "chain": null
+   },
+   "110": {
+    "q": "Let's look at the company that first published The Kite Runner. Which country contains the city that hosts the headquarters of that company?",
+    "gold": [
+     "Austria"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "111": {
+    "q": "Think about the favourite sport of Jacinda Ardern. Which country is the birthplace of that sport?",
+    "gold": [
+     "Brazil"
+    ],
+    "answer": "badminton",
+    "result": "wrong",
+    "chain": null
+   },
+   "112": {
+    "q": "Consider the city where the story of The Grapes of Wrath is set. What is that city's signature dish?",
+    "gold": [
+     "pho"
+    ],
+    "answer": "pavlova",
+    "result": "wrong",
+    "chain": null
+   },
+   "113": {
+    "q": "I have a question about the team supported by Martin Luther King Jr. Which team is the fiercest rival of that team?",
+    "gold": [
+     "New York Yankees"
+    ],
+    "answer": "Montreal Canadiens",
+    "result": "wrong",
+    "chain": null
+   },
+   "114": {
+    "q": "What is the largest employer in the city where The Boston Globe is published?",
+    "gold": [
+     "SoftBank"
+    ],
+    "answer": "Kyiv",
+    "result": "wrong",
+    "chain": null
+   },
+   "115": {
+    "q": "Who is the captain of the team supported by J. K. Rowling?",
+    "gold": [
+     "Martina Navratilova"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "116": {
+    "q": "What is the mother tongue of the pioneer of heavy metal?",
+    "gold": [
+     "Sanskrit"
+    ],
+    "answer": "Maori",
+    "result": "wrong",
+    "chain": null
+   },
+   "117": {
+    "q": "On the banks of which river does the city that is home to the University of Chicago lie?",
+    "gold": [
+     "Seine"
+    ],
+    "answer": "Lisbon",
+    "result": "wrong",
+    "chain": null
+   },
+   "118": {
+    "q": "Start with the person who founded the company that funds the Princess of Asturias Award. Which company made the car that person drives?",
+    "gold": [
+     "Danone"
+    ],
+    "answer": "ExxonMobil",
+    "result": "wrong",
+    "chain": null
+   },
+   "119": {
+    "q": "Think about the person considered the finest player of the mandolin in history. Which team has the support of that person?",
+    "gold": [
+     "Hanshin Tigers"
+    ],
+    "answer": "Akira Kurosawa",
+    "result": "wrong",
+    "chain": null
+   }
+  },
+  "fresh6_sh": {
+   "0": {
+    "q": "Which company did the Sex Pistols sign a recording contract with?",
+    "gold": [
+     "American Express"
+    ],
+    "answer": "American Express",
+    "result": "correct",
+    "chain": null
+   },
+   "1": {
+    "q": "What is the largest city in Luxembourg?",
+    "gold": [
+     "Dublin"
+    ],
+    "answer": "Bruges",
+    "result": "wrong",
+    "chain": null
+   },
+   "2": {
+    "q": "Quick question: who is the captain of Al Ahly?",
+    "gold": [
+     "Lionel Messi"
+    ],
+    "answer": "Lionel Messi",
+    "result": "correct",
+    "chain": null
+   },
+   "3": {
+    "q": "What prize was Anton Chekhov awarded?",
+    "gold": [
+     "Lasker Award"
+    ],
+    "answer": "Lasker Award",
+    "result": "correct",
+    "chain": null
+   },
+   "4": {
+    "q": "In which city was the recipe for hummus first written down?",
+    "gold": [
+     "Istanbul"
+    ],
+    "answer": "Istanbul",
+    "result": "correct",
+    "chain": null
+   },
+   "5": {
+    "q": "Tell me, which team is the fiercest rival of Rangers FC?",
+    "gold": [
+     "Atl\u00e9tico Madrid",
+     "Atletico Madrid"
+    ],
+    "answer": "Atl\u00e9tico Madrid",
+    "result": "correct",
+    "chain": null
+   },
+   "6": {
+    "q": "What is Mitsubishi Motors's biggest competitor?",
+    "gold": [
+     "Canon"
+    ],
+    "answer": "Canon",
+    "result": "correct",
+    "chain": null
+   },
+   "7": {
+    "q": "What is Thomas Edison's favourite book?",
+    "gold": [
+     "The Godfather"
+    ],
+    "answer": "The Godfather",
+    "result": "correct",
+    "chain": null
+   },
+   "8": {
+    "q": "What is the signature dish of Colombo?",
+    "gold": [
+     "nasi goreng"
+    ],
+    "answer": "nasi goreng",
+    "result": "correct",
+    "chain": null
+   },
+   "9": {
+    "q": "One thing I need to check: who plays the lead role in Seven Samurai?",
+    "gold": [
+     "Whitney Houston"
+    ],
+    "answer": "Whitney Houston",
+    "result": "correct",
+    "chain": null
+   },
+   "10": {
+    "q": "Remind me, in which country is the source of the Elbe?",
+    "gold": [
+     "France"
+    ],
+    "answer": "France",
+    "result": "correct",
+    "chain": null
+   },
+   "11": {
+    "q": "Who mentored Brad Pitt?",
+    "gold": [
+     "Gustav Klimt"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "12": {
+    "q": "I keep forgetting: what is Charles Dickens's city of birth?",
+    "gold": [
+     "Valencia"
+    ],
+    "answer": "Valencia",
+    "result": "correct",
+    "chain": null
+   },
+   "13": {
+    "q": "What is the national sport of Australia?",
+    "gold": [
+     "snooker"
+    ],
+    "answer": "snooker",
+    "result": "correct",
+    "chain": null
+   },
+   "14": {
+    "q": "What is the screen adaptation of Lolita?",
+    "gold": [
+     "No Country for Old Men"
+    ],
+    "answer": "No Country for Old Men",
+    "result": "correct",
+    "chain": null
+   },
+   "15": {
+    "q": "Who was the first person to climb Aconcagua?",
+    "gold": [
+     "Ratan Tata"
+    ],
+    "answer": "Ratan Tata",
+    "result": "correct",
+    "chain": null
+   },
+   "16": {
+    "q": "Which person is the head coach of Tottenham Hotspur?",
+    "gold": [
+     "Leonardo da Vinci"
+    ],
+    "answer": "Leonardo da Vinci",
+    "result": "correct",
+    "chain": null
+   },
+   "17": {
+    "q": "In which city was the recipe for wiener schnitzel first written down?",
+    "gold": [
+     "Montreal"
+    ],
+    "answer": "Montreal",
+    "result": "correct",
+    "chain": null
+   },
+   "18": {
+    "q": "To which company does The Economist belong?",
+    "gold": [
+     "Google"
+    ],
+    "answer": "Google",
+    "result": "correct",
+    "chain": null
+   },
+   "19": {
+    "q": "Quick question: which sports team has General Dynamics as its main sponsor?",
+    "gold": [
+     "Manchester United"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "20": {
+    "q": "Who was the founder of Vancouver?",
+    "gold": [
+     "Kazuo Ishiguro"
+    ],
+    "answer": "Kazuo Ishiguro",
+    "result": "correct",
+    "chain": null
+   },
+   "21": {
+    "q": "Which company is the largest employer in Kathmandu?",
+    "gold": [
+     "Philips"
+    ],
+    "answer": "Philips",
+    "result": "correct",
+    "chain": null
+   },
+   "22": {
+    "q": "Which city is the place of publication of Le Monde?",
+    "gold": [
+     "Milan"
+    ],
+    "answer": "Milan",
+    "result": "correct",
+    "chain": null
+   },
+   "23": {
+    "q": "Which city is the largest in Bolivia?",
+    "gold": [
+     "San Francisco"
+    ],
+    "answer": "San Francisco",
+    "result": "correct",
+    "chain": null
+   },
+   "24": {
+    "q": "Tell me, on which continent is Luxembourg?",
+    "gold": [
+     "Antarctica"
+    ],
+    "answer": "Italian",
+    "result": "wrong",
+    "chain": null
+   },
+   "25": {
+    "q": "What is the occupation of Claude Monet?",
+    "gold": [
+     "botanist"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "26": {
+    "q": "Remind me, which genre is the music of Black Sabbath classified as?",
+    "gold": [
+     "bossa nova"
+    ],
+    "answer": "bossa nova",
+    "result": "correct",
+    "chain": null
+   },
+   "27": {
+    "q": "Which painting does Chinua Achebe admire most?",
+    "gold": [
+     "The Raft of the Medusa"
+    ],
+    "answer": "The Raft of the Medusa",
+    "result": "correct",
+    "chain": null
+   },
+   "28": {
+    "q": "What is the largest city in Costa Rica?",
+    "gold": [
+     "Antwerp"
+    ],
+    "answer": "Seattle",
+    "result": "wrong",
+    "chain": null
+   },
+   "29": {
+    "q": "Which actor has the lead role in The Terminator?",
+    "gold": [
+     "Simone Biles"
+    ],
+    "answer": "Simone Biles",
+    "result": "correct",
+    "chain": null
+   },
+   "30": {
+    "q": "Who is HarperCollins's chief executive?",
+    "gold": [
+     "Akbar"
+    ],
+    "answer": "Akbar",
+    "result": "correct",
+    "chain": null
+   },
+   "31": {
+    "q": "Who is the pioneer of grunge?",
+    "gold": [
+     "Stanley Kubrick"
+    ],
+    "answer": "Stanley Kubrick",
+    "result": "correct",
+    "chain": null
+   },
+   "32": {
+    "q": "Which university gave Enzo Ferrari an honorary doctorate?",
+    "gold": [
+     "King's College London"
+    ],
+    "answer": "King's College London",
+    "result": "correct",
+    "chain": null
+   },
+   "33": {
+    "q": "Tell me, which sport is the national sport of Ecuador?",
+    "gold": [
+     "darts"
+    ],
+    "answer": "darts",
+    "result": "correct",
+    "chain": null
+   },
+   "34": {
+    "q": "Who is David Beckham married to?",
+    "gold": [
+     "William Shakespeare"
+    ],
+    "answer": "William Shakespeare",
+    "result": "correct",
+    "chain": null
+   },
+   "35": {
+    "q": "One thing I need to check: which language does Martin Luther King Jr speak natively?",
+    "gold": [
+     "Polish"
+    ],
+    "answer": "Havana",
+    "result": "wrong",
+    "chain": null
+   },
+   "36": {
+    "q": "What is Whitney Houston's favourite sport?",
+    "gold": [
+     "kabaddi"
+    ],
+    "answer": "Kabaddi",
+    "result": "correct",
+    "chain": null
+   },
+   "37": {
+    "q": "Who was the first person to climb Popocat\u00e9petl?",
+    "gold": [
+     "Mary Shelley"
+    ],
+    "answer": "Mary Shelley",
+    "result": "correct",
+    "chain": null
+   },
+   "38": {
+    "q": "What is the favourite book of Queen Victoria?",
+    "gold": [
+     "Macbeth"
+    ],
+    "answer": "Macbeth",
+    "result": "correct",
+    "chain": null
+   },
+   "39": {
+    "q": "What prize was Sofia Coppola awarded?",
+    "gold": [
+     "Sakharov Prize"
+    ],
+    "answer": "The Sakharov Prize",
+    "result": "correct",
+    "chain": null
+   },
+   "40": {
+    "q": "Who edits El Pa\u00eds?",
+    "gold": [
+     "Antoni Gaud\u00ed",
+     "Antoni Gaudi"
+    ],
+    "answer": "Antoni Gaud\u00ed",
+    "result": "correct",
+    "chain": null
+   },
+   "41": {
+    "q": "Quick question: in which city can the Getty Center be visited?",
+    "gold": [
+     "Kolkata"
+    ],
+    "answer": "Kolkata",
+    "result": "correct",
+    "chain": null
+   },
+   "42": {
+    "q": "One thing I need to check: what is Bruce Lee's usual airline?",
+    "gold": [
+     "Etihad Airways"
+    ],
+    "answer": "Etihad Airways",
+    "result": "correct",
+    "chain": null
+   },
+   "43": {
+    "q": "Quick question: which city is the capital of New Zealand?",
+    "gold": [
+     "Havana"
+    ],
+    "answer": "Havana",
+    "result": "correct",
+    "chain": null
+   },
+   "44": {
+    "q": "One thing I need to check: which city hosts the headquarters of Reliance Industries?",
+    "gold": [
+     "Milan"
+    ],
+    "answer": "Milan",
+    "result": "correct",
+    "chain": null
+   },
+   "45": {
+    "q": "Tell me, who serves as chancellor of the University of Copenhagen?",
+    "gold": [
+     "Aristotle"
+    ],
+    "answer": "Aristotle",
+    "result": "correct",
+    "chain": null
+   },
+   "46": {
+    "q": "What is the home city of Alan Turing?",
+    "gold": [
+     "Vancouver"
+    ],
+    "answer": "Vancouver",
+    "result": "correct",
+    "chain": null
+   },
+   "47": {
+    "q": "One thing I need to check: where does The Persistence of Memory hang?",
+    "gold": [
+     "Tokyo National Museum"
+    ],
+    "answer": "Tokyo National Museum",
+    "result": "correct",
+    "chain": null
+   },
+   "48": {
+    "q": "Who founded Dublin?",
+    "gold": [
+     "Morgan Freeman"
+    ],
+    "answer": "Morgan Freeman",
+    "result": "correct",
+    "chain": null
+   },
+   "49": {
+    "q": "Which team is the fiercest rival of Boca Juniors?",
+    "gold": [
+     "New York Yankees"
+    ],
+    "answer": "New York Yankees",
+    "result": "correct",
+    "chain": null
+   },
+   "50": {
+    "q": "Remind me, what is New Zealand's national dish?",
+    "gold": [
+     "Peking duck"
+    ],
+    "answer": "Peking duck",
+    "result": "correct",
+    "chain": null
+   },
+   "51": {
+    "q": "One thing I need to check: where does Las Meninas hang?",
+    "gold": [
+     "Uffizi Gallery"
+    ],
+    "answer": "Uffizi Gallery",
+    "result": "correct",
+    "chain": null
+   },
+   "52": {
+    "q": "Who is the spouse of Edgar Allan Poe?",
+    "gold": [
+     "Julia Child"
+    ],
+    "answer": "Julia Child",
+    "result": "correct",
+    "chain": null
+   },
+   "53": {
+    "q": "Who is Bangladesh's head of state?",
+    "gold": [
+     "Gustav Klimt"
+    ],
+    "answer": "Gustav Klimt",
+    "result": "correct",
+    "chain": null
+   },
+   "54": {
+    "q": "What is the first language of Enrico Fermi?",
+    "gold": [
+     "Amharic"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "55": {
+    "q": "Who pioneered heavy metal?",
+    "gold": [
+     "Cate Blanchett"
+    ],
+    "answer": "Cate Blanchett",
+    "result": "correct",
+    "chain": null
+   },
+   "56": {
+    "q": "What is the leading daily newspaper in Tashkent?",
+    "gold": [
+     "The Economist"
+    ],
+    "answer": "The Economist",
+    "result": "correct",
+    "chain": null
+   },
+   "57": {
+    "q": "Which writer is the most celebrated in Mandarin?",
+    "gold": [
+     "Franz Kafka"
+    ],
+    "answer": "Franz Kafka",
+    "result": "correct",
+    "chain": null
+   },
+   "58": {
+    "q": "What prize was Le Corbusier awarded?",
+    "gold": [
+     "Kyoto Prize"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "59": {
+    "q": "At which university did J. K. Rowling study?",
+    "gold": [
+     "Duke University"
+    ],
+    "answer": "Duke University",
+    "result": "correct",
+    "chain": null
+   }
+  }
+ },
+ "v4": {
+  "fresh6_mh": {
+   "0": {
+    "q": "Where is the academy that regulates the official language of Bulgaria based?",
+    "gold": [
+     "Houston"
+    ],
+    "answer": "Houston",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Houston",
+      "margin": 10.07
+     },
+     "path": [
+      2157,
+      5408
+     ],
+     "steps": [
+      3.83,
+      10.07
+     ]
+    }
+   },
+   "1": {
+    "q": "Tell me, who is the biggest competitor of the parent company of the company that first published The Bell Jar?",
+    "gold": [
+     "Pixar"
+    ],
+    "answer": "Pixar",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Pixar",
+      "margin": 9.715
+     },
+     "path": [
+      4502,
+      2215,
+      5436
+     ],
+     "steps": [
+      11.247,
+      8.162,
+      9.715
+     ]
+    }
+   },
+   "2": {
+    "q": "Which prize was given to the last private owner of Liberty Leading the People?",
+    "gold": [
+     "Sakharov Prize"
+    ],
+    "answer": "The Ballon d'Or",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "The Ballon d'Or",
+      "margin": 15.188
+     },
+     "path": [
+      5342,
+      662
+     ],
+     "steps": [
+      13.47,
+      15.188
+     ]
+    }
+   },
+   "3": {
+    "q": "Which film does the person who runs the Metropolitan Museum of Art like best?",
+    "gold": [
+     "Jurassic Park"
+    ],
+    "answer": "Jurassic Park",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Jurassic Park",
+      "margin": 10.779
+     },
+     "path": [
+      2320,
+      3378
+     ],
+     "steps": [
+      11.636,
+      10.779
+     ]
+    }
+   },
+   "4": {
+    "q": "Let's look at the busiest airline at the airport of Valencia. What is the country of registration of that airline?",
+    "gold": [
+     "Nigeria"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "5": {
+    "q": "Who is the mentor of JPMorgan Chase's chief executive?",
+    "gold": [
+     "Miles Davis"
+    ],
+    "answer": "Miles Davis",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Miles Davis",
+      "margin": 7.946
+     },
+     "path": [
+      2353,
+      2475
+     ],
+     "steps": [
+      13.23,
+      7.946
+     ]
+    }
+   },
+   "6": {
+    "q": "Who established the university that Heidelberg University runs an exchange programme with?",
+    "gold": [
+     "Michael Phelps"
+    ],
+    "answer": "Michael Phelps",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Michael Phelps",
+      "margin": 10.394
+     },
+     "path": [
+      2143,
+      5701
+     ],
+     "steps": [
+      10.87,
+      10.394
+     ]
+    }
+   },
+   "7": {
+    "q": "I have a question about the lead actor of the film Confucius likes best. What is the country of citizenship of that person?",
+    "gold": [
+     "Finland"
+    ],
+    "answer": "Finland",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Finland",
+      "margin": 11.727
+     },
+     "path": [
+      5663,
+      4609,
+      5571
+     ],
+     "steps": [
+      10.391,
+      11.264,
+      11.727
+     ]
+    }
+   },
+   "8": {
+    "q": "Who is Simone Biles's mentor married to?",
+    "gold": [
+     "William Shakespeare"
+    ],
+    "answer": "William Shakespeare",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "William Shakespeare",
+      "margin": 8.707
+     },
+     "path": [
+      5463,
+      2684
+     ],
+     "steps": [
+      12.707,
+      8.707
+     ]
+    }
+   },
+   "9": {
+    "q": "Which person founded the biggest competitor of the company that produced Dune?",
+    "gold": [
+     "Diego Maradona"
+    ],
+    "answer": "Diego Maradona",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Diego Maradona",
+      "margin": 13.303
+     },
+     "path": [
+      2517,
+      2723,
+      1841
+     ],
+     "steps": [
+      12.581,
+      12.444,
+      13.303
+     ]
+    }
+   },
+   "10": {
+    "q": "Of which country is the chancellor of the University of Copenhagen a citizen?",
+    "gold": [
+     "Algeria"
+    ],
+    "answer": "Algeria",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Algeria",
+      "margin": 11.603
+     },
+     "path": [
+      1367,
+      5292
+     ],
+     "steps": [
+      6.642,
+      11.603
+     ]
+    }
+   },
+   "11": {
+    "q": "In which city does the busiest airline at the airport of Reykjavik have its main hub?",
+    "gold": [
+     "Chicago"
+    ],
+    "answer": "Lisbon",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Lisbon",
+      "margin": 8.551
+     },
+     "path": [
+      1081,
+      750
+     ],
+     "steps": [
+      13.518,
+      8.551
+     ]
+    }
+   },
+   "12": {
+    "q": "Which company is the proprietor of the newspaper Marie Curie writes a column for?",
+    "gold": [
+     "Huawei"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "13": {
+    "q": "Which city hosts the academy that regulates the mother tongue of the chancellor of Cornell University?",
+    "gold": [
+     "Alexandria"
+    ],
+    "answer": "Alexandria",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Alexandria",
+      "margin": 11.02
+     },
+     "path": [
+      3482,
+      4858,
+      2751
+     ],
+     "steps": [
+      10.432,
+      9.16,
+      11.02
+     ]
+    }
+   },
+   "14": {
+    "q": "Start with the birthplace of the person who runs the Kunsthistorisches Museum. Who employs the most people in that city?",
+    "gold": [
+     "Canon"
+    ],
+    "answer": "Canon",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Canon",
+      "margin": 10.723
+     },
+     "path": [
+      3691,
+      2192,
+      3559
+     ],
+     "steps": [
+      7.816,
+      11.941,
+      10.723
+     ]
+    }
+   },
+   "15": {
+    "q": "Take the most celebrated writer in Latin. Who is that person married to?",
+    "gold": [
+     "Virat Kohli"
+    ],
+    "answer": "Virat Kohli",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Virat Kohli",
+      "margin": 12.268
+     },
+     "path": [
+      4619,
+      4410
+     ],
+     "steps": [
+      11.47,
+      12.268
+     ]
+    }
+   },
+   "16": {
+    "q": "What is the oldest university in the city that saw the first emergence of the genre of the music of Black Sabbath?",
+    "gold": [
+     "Leiden University"
+    ],
+    "answer": "Leiden University",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Leiden University",
+      "margin": 12.08
+     },
+     "path": [
+      3933,
+      1087,
+      4962
+     ],
+     "steps": [
+      13.335,
+      11.64,
+      12.08
+     ]
+    }
+   },
+   "17": {
+    "q": "In which country is the source of the longest river in the country of origin of fencing?",
+    "gold": [
+     "Ireland"
+    ],
+    "answer": "Algeria",
+    "result": "wrong",
+    "chain": null
+   },
+   "18": {
+    "q": "What is the favourite dish of the person who founded Melbourne?",
+    "gold": [
+     "tiramisu"
+    ],
+    "answer": "Laksa",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Tiramisu",
+      "margin": 14.759
+     },
+     "path": [
+      2600,
+      3751
+     ],
+     "steps": [
+      11.731,
+      14.759
+     ]
+    }
+   },
+   "19": {
+    "q": "I have a question about the city that is home to Yale University. By whom was that city founded?",
+    "gold": [
+     "Akbar"
+    ],
+    "answer": "Angelina Jolie",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Angelina Jolie",
+      "margin": 12.778
+     },
+     "path": [
+      2535,
+      3851
+     ],
+     "steps": [
+      5.884,
+      12.778
+     ]
+    }
+   },
+   "20": {
+    "q": "Think about the head coach of the team Barack Obama supports. In which city does that person live?",
+    "gold": [
+     "Manila"
+    ],
+    "answer": "Manila",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Manila",
+      "margin": 10.14
+     },
+     "path": [
+      2585,
+      3233,
+      5949
+     ],
+     "steps": [
+      12.377,
+      5.806,
+      10.14
+     ]
+    }
+   },
+   "21": {
+    "q": "What river flows past the largest city in the country of origin of sailing?",
+    "gold": [
+     "Orinoco"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "22": {
+    "q": "Consider the country where Finnair is registered. What is the currency of that country?",
+    "gold": [
+     "shekel"
+    ],
+    "answer": "shekel",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "shekel",
+      "margin": 5.062
+     },
+     "path": [
+      1619,
+      2566
+     ],
+     "steps": [
+      9.85,
+      5.062
+     ]
+    }
+   },
+   "23": {
+    "q": "What is the signature dish of the city that hosts the yearly presentation of the Palme d'Or?",
+    "gold": [
+     "pho"
+    ],
+    "answer": "pho",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "pho",
+      "margin": 14.212
+     },
+     "path": [
+      5461,
+      4302
+     ],
+     "steps": [
+      12.763,
+      14.212
+     ]
+    }
+   },
+   "24": {
+    "q": "What is the favourite book of the mayor of Lagos?",
+    "gold": [
+     "Great Expectations"
+    ],
+    "answer": "Great Expectations",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Great Expectations",
+      "margin": 14.215
+     },
+     "path": [
+      4292,
+      321
+     ],
+     "steps": [
+      14.207,
+      14.215
+     ]
+    }
+   },
+   "25": {
+    "q": "On which continent is the country where the Yellow River has its source?",
+    "gold": [
+     "Africa"
+    ],
+    "answer": "Africa",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Africa",
+      "margin": 9.275
+     },
+     "path": [
+      5274,
+      4658
+     ],
+     "steps": [
+      10.51,
+      9.275
+     ]
+    }
+   },
+   "26": {
+    "q": "Tell me, who is the manager of the band Stephen King likes most?",
+    "gold": [
+     "Gordon Ramsay"
+    ],
+    "answer": "Gordon Ramsay",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Gordon Ramsay",
+      "margin": 12.334
+     },
+     "path": [
+      4975,
+      5918
+     ],
+     "steps": [
+      11.464,
+      12.334
+     ]
+    }
+   },
+   "27": {
+    "q": "One thing I need to check: who founded the company that produced the screen adaptation of The Remains of the Day?",
+    "gold": [
+     "Babe Ruth"
+    ],
+    "answer": "Babe Ruth",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Babe Ruth",
+      "margin": 10.187
+     },
+     "path": [
+      3626,
+      3615,
+      1246
+     ],
+     "steps": [
+      6.558,
+      12.437,
+      10.187
+     ]
+    }
+   },
+   "28": {
+    "q": "Think about the team sponsored by Dell. What company employs the head coach of that team?",
+    "gold": [
+     "Montblanc"
+    ],
+    "answer": "Montblanc",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Montblanc",
+      "margin": 8.799
+     },
+     "path": [
+      1311,
+      3375,
+      4452
+     ],
+     "steps": [
+      7.858,
+      10.499,
+      8.799
+     ]
+    }
+   },
+   "29": {
+    "q": "Who is the most celebrated writer in the language in which lectures are given at McGill University?",
+    "gold": [
+     "Johnny Cash"
+    ],
+    "answer": "Johnny Cash",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Johnny Cash",
+      "margin": 7.41
+     },
+     "path": [
+      3361,
+      6
+     ],
+     "steps": [
+      9.903,
+      7.41
+     ]
+    }
+   },
+   "30": {
+    "q": "Which city is the birthplace of the person considered the finest player of the harp in history?",
+    "gold": [
+     "Vancouver"
+    ],
+    "answer": "4652",
+    "result": "wrong",
+    "chain": null
+   },
+   "31": {
+    "q": "By which company is the prize awarded to Anton Chekhov funded?",
+    "gold": [
+     "Boeing"
+    ],
+    "answer": "Boeing",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Boeing",
+      "margin": 12.351
+     },
+     "path": [
+      5158,
+      5282
+     ],
+     "steps": [
+      12.543,
+      12.351
+     ]
+    }
+   },
+   "32": {
+    "q": "I have a question about the favourite dish of Elon Musk. By whom was that dish made famous?",
+    "gold": [
+     "Rembrandt"
+    ],
+    "answer": "Rembrandt",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Rembrandt",
+      "margin": 12.461
+     },
+     "path": [
+      3379,
+      5048
+     ],
+     "steps": [
+      14.455,
+      12.461
+     ]
+    }
+   },
+   "33": {
+    "q": "Where did the person who leads Aerom\u00e9xico study?",
+    "gold": [
+     "Yale University"
+    ],
+    "answer": "Yale University",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Yale University",
+      "margin": 6.124
+     },
+     "path": [
+      4176,
+      1126
+     ],
+     "steps": [
+      11.112,
+      6.124
+     ]
+    }
+   },
+   "34": {
+    "q": "What painting is most admired by the founder of the largest city in Luxembourg?",
+    "gold": [
+     "The Hay Wain"
+    ],
+    "answer": "The Hay Wain",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "The Hay Wain",
+      "margin": 14.69
+     },
+     "path": [
+      5267,
+      5963,
+      639
+     ],
+     "steps": [
+      4.723,
+      11.042,
+      14.69
+     ]
+    }
+   },
+   "35": {
+    "q": "Which language is official in the country where the cello was invented?",
+    "gold": [
+     "Polish"
+    ],
+    "answer": "Hindi",
+    "result": "wrong",
+    "chain": null
+   },
+   "36": {
+    "q": "Start with the city where the Turing Award is presented each year. Who runs the most visited museum in that city?",
+    "gold": [
+     "Frank Sinatra"
+    ],
+    "answer": "Frank Sinatra",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Frank Sinatra",
+      "margin": 8.459
+     },
+     "path": [
+      3645,
+      1235,
+      5082
+     ],
+     "steps": [
+      9.975,
+      13.727,
+      8.459
+     ]
+    }
+   },
+   "37": {
+    "q": "What sport is the fiercest rival of the Boston Celtics known for playing?",
+    "gold": [
+     "cricket"
+    ],
+    "answer": "cricket",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "cricket",
+      "margin": 10.692
+     },
+     "path": [
+      4509,
+      5376
+     ],
+     "steps": [
+      7.117,
+      10.692
+     ]
+    }
+   },
+   "38": {
+    "q": "Start with the lead singer of Tame Impala. What musical instrument does that person play?",
+    "gold": [
+     "ukulele"
+    ],
+    "answer": "ukulele",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "ukulele",
+      "margin": 14.797
+     },
+     "path": [
+      4267,
+      4185
+     ],
+     "steps": [
+      8.965,
+      14.797
+     ]
+    }
+   },
+   "39": {
+    "q": "Think about the city where the Getty Center can be visited. What is the most visited museum in that city?",
+    "gold": [
+     "Rodin Museum"
+    ],
+    "answer": "Rodin Museum",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Rodin Museum",
+      "margin": 14.196
+     },
+     "path": [
+      1762,
+      1785
+     ],
+     "steps": [
+      10.956,
+      14.196
+     ]
+    }
+   },
+   "40": {
+    "q": "Consider the mentor of Carl Jung. At which university did that person study?",
+    "gold": [
+     "Jawaharlal Nehru University"
+    ],
+    "answer": "Jawaharlal Nehru University",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Jawaharlal Nehru University",
+      "margin": 8.557
+     },
+     "path": [
+      3370,
+      2981
+     ],
+     "steps": [
+      10.588,
+      8.557
+     ]
+    }
+   },
+   "41": {
+    "q": "Consider the most celebrated writer in the original language of To Kill a Mockingbird. What is that person's usual airline?",
+    "gold": [
+     "Egyptair"
+    ],
+    "answer": "Egyptair",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Egyptair",
+      "margin": 9.537
+     },
+     "path": [
+      3647,
+      4035,
+      3211
+     ],
+     "steps": [
+      9.704,
+      12.017,
+      9.537
+     ]
+    }
+   },
+   "42": {
+    "q": "Let's look at the person who received the dedication of Dracula. What painting is most admired by that person?",
+    "gold": [
+     "The Raft of the Medusa"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "43": {
+    "q": "What is the home city of the lead singer of AC/DC?",
+    "gold": [
+     "Vancouver"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "44": {
+    "q": "Which museum holds the most famous work on display at the museum that gets the most visitors in Lahore?",
+    "gold": [
+     "Museum of Modern Art"
+    ],
+    "answer": "Museum of Modern Art",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Museum of Modern Art",
+      "margin": 14.639
+     },
+     "path": [
+      3216,
+      5954,
+      4299
+     ],
+     "steps": [
+      13.028,
+      15.097,
+      14.639
+     ]
+    }
+   },
+   "45": {
+    "q": "Tell me, what is the flag carrier of the country whose citizenship Tim Berners-Lee holds?",
+    "gold": [
+     "Air India"
+    ],
+    "answer": "S\u00e3o Paulo",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "S\u00e3o Paulo",
+      "margin": 0.645
+     },
+     "path": [
+      5288,
+      908
+     ],
+     "steps": [
+      10.4,
+      0.645
+     ]
+    }
+   },
+   "46": {
+    "q": "Consider the largest employer in the city where the recipe for haggis was first written down. Which team is sponsored by that company?",
+    "gold": [
+     "Corinthians"
+    ],
+    "answer": "Pfizer",
+    "result": "wrong",
+    "chain": null
+   },
+   "47": {
+    "q": "Think about the fiercest rival of Corinthians. Which company is the owner of that team?",
+    "gold": [
+     "Puma"
+    ],
+    "answer": "Puma",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Puma",
+      "margin": 11.511
+     },
+     "path": [
+      1797,
+      2841
+     ],
+     "steps": [
+      6.344,
+      11.511
+     ]
+    }
+   },
+   "48": {
+    "q": "Consider the genre of the music of Nirvana. In which city did that genre first emerge?",
+    "gold": [
+     "Mexico City"
+    ],
+    "answer": "Mexico City",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Mexico City",
+      "margin": 13.047
+     },
+     "path": [
+      2538,
+      3293
+     ],
+     "steps": [
+      9.985,
+      13.047
+     ]
+    }
+   },
+   "49": {
+    "q": "I have a question about the city where the recipe for the favourite dish of Tenzing Norgay was first written down. Which company is the largest employer in that city?",
+    "gold": [
+     "Tencent"
+    ],
+    "answer": "Tencent",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Tencent",
+      "margin": 10.508
+     },
+     "path": [
+      3304,
+      3571,
+      5297
+     ],
+     "steps": [
+      12.834,
+      10.792,
+      10.508
+     ]
+    }
+   },
+   "50": {
+    "q": "Think about the employer of John F. Kennedy. What is the first language of the founder of that company?",
+    "gold": [
+     "Korean"
+    ],
+    "answer": "Korean",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Korean",
+      "margin": 9.92
+     },
+     "path": [
+      4768,
+      3740,
+      1640
+     ],
+     "steps": [
+      9.381,
+      9.205,
+      9.92
+     ]
+    }
+   },
+   "51": {
+    "q": "Where does the editor-in-chief of The Boston Globe live?",
+    "gold": [
+     "Kathmandu"
+    ],
+    "answer": "Kathmandu",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Kathmandu",
+      "margin": 9.485
+     },
+     "path": [
+      4827,
+      1538
+     ],
+     "steps": [
+      13.418,
+      9.485
+     ]
+    }
+   },
+   "52": {
+    "q": "Think about the person considered the finest player of the guitar in history. What newspaper carries that person's weekly column?",
+    "gold": [
+     "South China Morning Post"
+    ],
+    "answer": "South China Morning Post",
+    "result": "correct",
+    "chain": null
+   },
+   "53": {
+    "q": "Let's look at Linus Pauling's birthplace. What is the most visited museum in that city?",
+    "gold": [
+     "Munch Museum"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "54": {
+    "q": "What is the favourite dish of the head of state of the country that contains Cusco?",
+    "gold": [
+     "mole poblano"
+    ],
+    "answer": "Mole poblano",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Mole poblano",
+      "margin": 15.055
+     },
+     "path": [
+      4931,
+      3103,
+      3791
+     ],
+     "steps": [
+      9.816,
+      9.278,
+      15.055
+     ]
+    }
+   },
+   "55": {
+    "q": "What is the signature dish of the city where the person who wrote The Picture of Dorian Gray was born?",
+    "gold": [
+     "shawarma"
+    ],
+    "answer": "shawarma",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "shawarma",
+      "margin": 13.045
+     },
+     "path": [
+      1843,
+      4512,
+      3779
+     ],
+     "steps": [
+      9.144,
+      8.583,
+      13.045
+     ]
+    }
+   },
+   "56": {
+    "q": "In which city is the headquarters of the company that owns the company that produced Some Like It Hot?",
+    "gold": [
+     "Bucharest"
+    ],
+    "answer": "Bucharest",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Bucharest",
+      "margin": 7.354
+     },
+     "path": [
+      4513,
+      5616,
+      1893
+     ],
+     "steps": [
+      13.288,
+      8.636,
+      7.354
+     ]
+    }
+   },
+   "57": {
+    "q": "Which city hosts the world governing body of the favourite sport of the person who established Princeton University?",
+    "gold": [
+     "Boston"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "58": {
+    "q": "Consider the genre of the music of the band Friedrich Nietzsche likes most. Who is the pioneer of that genre?",
+    "gold": [
+     "Victor Hugo"
+    ],
+    "answer": "Victor Hugo",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Victor Hugo",
+      "margin": 11.643
+     },
+     "path": [
+      4181,
+      4001,
+      687
+     ],
+     "steps": [
+      12.402,
+      13.588,
+      11.643
+     ]
+    }
+   },
+   "59": {
+    "q": "What is the first language of the chief executive of the company that funds the Nobel Prize in Chemistry?",
+    "gold": [
+     "Russian"
+    ],
+    "answer": "Russian",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Russian",
+      "margin": 0.198
+     },
+     "path": [
+      2879,
+      5021,
+      5062
+     ],
+     "steps": [
+      8.601,
+      10.82,
+      0.198
+     ]
+    }
+   },
+   "60": {
+    "q": "What was the original language of the book Thomas Edison loves most?",
+    "gold": [
+     "Latin"
+    ],
+    "answer": "Latin",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Latin",
+      "margin": 10.931
+     },
+     "path": [
+      1604,
+      4852
+     ],
+     "steps": [
+      12.707,
+      10.931
+     ]
+    }
+   },
+   "61": {
+    "q": "In which country does the river that flows past Timbuktu have its source?",
+    "gold": [
+     "France"
+    ],
+    "answer": "France",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "France",
+      "margin": 10.704
+     },
+     "path": [
+      833,
+      1690
+     ],
+     "steps": [
+      6.244,
+      10.704
+     ]
+    }
+   },
+   "62": {
+    "q": "What is the most famous work on display at the museum that gets the most visitors in the city that is home to the Picasso Museum?",
+    "gold": [
+     "Nighthawks"
+    ],
+    "answer": "Nighthawks",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Nighthawks",
+      "margin": 12.127
+     },
+     "path": [
+      781,
+      4034,
+      4615
+     ],
+     "steps": [
+      8.776,
+      12.426,
+      12.127
+     ]
+    }
+   },
+   "63": {
+    "q": "I have a question about the head coach of the Los Angeles Lakers. Which airline does that person fly with most often?",
+    "gold": [
+     "Etihad Airways"
+    ],
+    "answer": "Etihad Airways",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Etihad Airways",
+      "margin": 15.242
+     },
+     "path": [
+      5958,
+      4167
+     ],
+     "steps": [
+      10.997,
+      15.242
+     ]
+    }
+   },
+   "64": {
+    "q": "Think about the city where The Hindu is published. On the banks of which river does that city lie?",
+    "gold": [
+     "Missouri"
+    ],
+    "answer": "Missouri",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Missouri",
+      "margin": 10.54
+     },
+     "path": [
+      4992,
+      56
+     ],
+     "steps": [
+      11.473,
+      10.54
+     ]
+    }
+   },
+   "65": {
+    "q": "I have a question about the city where Mitsubishi Electric is headquartered. Which city saw the first written recipe for the dish that city is best known for?",
+    "gold": [
+     "Seattle"
+    ],
+    "answer": "Lagos",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Lagos",
+      "margin": 5.73
+     },
+     "path": [
+      1342,
+      1269,
+      3713
+     ],
+     "steps": [
+      6.402,
+      15.543,
+      5.73
+     ]
+    }
+   },
+   "66": {
+    "q": "One thing I need to check: who serves as mayor of the city where the academy that regulates Swahili is based?",
+    "gold": [
+     "Michelangelo"
+    ],
+    "answer": "Michelangelo",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Michelangelo",
+      "margin": 10.021
+     },
+     "path": [
+      4972,
+      3752
+     ],
+     "steps": [
+      8.643,
+      10.021
+     ]
+    }
+   },
+   "67": {
+    "q": "Start with the captain of Chelsea FC. Who is the chancellor of the alma mater of that person?",
+    "gold": [
+     "Babe Ruth"
+    ],
+    "answer": "Babe Ruth",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Babe Ruth",
+      "margin": 2.402
+     },
+     "path": [
+      4648,
+      3469,
+      5157
+     ],
+     "steps": [
+      6.888,
+      8.551,
+      2.402
+     ]
+    }
+   },
+   "68": {
+    "q": "Which dish is the national dish of the country of origin of table tennis?",
+    "gold": [
+     "gazpacho"
+    ],
+    "answer": "South Korea",
+    "result": "wrong",
+    "chain": null
+   },
+   "69": {
+    "q": "In which city is the home ground of the fiercest rival of Rangers FC?",
+    "gold": [
+     "Miami"
+    ],
+    "answer": "Prague",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Prague",
+      "margin": 6.047
+     },
+     "path": [
+      2976,
+      2850,
+      2268
+     ],
+     "steps": [
+      7.082,
+      6.245,
+      6.047
+     ]
+    }
+   },
+   "70": {
+    "q": "Consider the university where Virat Kohli studied. Where is that university located?",
+    "gold": [
+     "Bucharest"
+    ],
+    "answer": "Bucharest",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Bucharest",
+      "margin": 7.793
+     },
+     "path": [
+      707,
+      2959
+     ],
+     "steps": [
+      11.15,
+      7.793
+     ]
+    }
+   },
+   "71": {
+    "q": "I keep forgetting: by whom was the national dish of New Zealand made famous?",
+    "gold": [
+     "Charlie Chaplin"
+    ],
+    "answer": "Charlie Chaplin",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Charlie Chaplin",
+      "margin": 9.443
+     },
+     "path": [
+      3643,
+      4000
+     ],
+     "steps": [
+      10.633,
+      9.443
+     ]
+    }
+   },
+   "72": {
+    "q": "Take the newspaper Leonardo DiCaprio writes a column for. What language are the articles in that newspaper written in?",
+    "gold": [
+     "German"
+    ],
+    "answer": "German",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "German",
+      "margin": 12.371
+     },
+     "path": [
+      2581,
+      2715
+     ],
+     "steps": [
+      1.799,
+      12.371
+     ]
+    }
+   },
+   "73": {
+    "q": "Start with the company that employs Usain Bolt. Who is the biggest competitor of that company?",
+    "gold": [
+     "HarperCollins"
+    ],
+    "answer": "HarperCollins",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "HarperCollins",
+      "margin": 6.941
+     },
+     "path": [
+      1254,
+      3115
+     ],
+     "steps": [
+      12.215,
+      6.941
+     ]
+    }
+   },
+   "74": {
+    "q": "Which team has the support of the person who made the signature dish of Kuala Lumpur famous?",
+    "gold": [
+     "Manchester United"
+    ],
+    "answer": "Ajax",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Ajax",
+      "margin": 12.56
+     },
+     "path": [
+      3069,
+      5797,
+      83
+     ],
+     "steps": [
+      14.549,
+      2.216,
+      12.56
+     ]
+    }
+   },
+   "75": {
+    "q": "Start with the city near which the Mekong reaches the sea. What is the oldest university in that city?",
+    "gold": [
+     "University of Oxford",
+     "Oxford University"
+    ],
+    "answer": "University of Oxford",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "University of Oxford",
+      "margin": 11.867
+     },
+     "path": [
+      107,
+      492
+     ],
+     "steps": [
+      8.127,
+      11.867
+     ]
+    }
+   },
+   "76": {
+    "q": "Let's look at the city that hosts the headquarters of Philips. What is the oldest university in that city?",
+    "gold": [
+     "Georgetown University"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "77": {
+    "q": "Who founded the city where HSBC is headquartered?",
+    "gold": [
+     "Billie Jean King"
+    ],
+    "answer": "Johann Wolfgang von Goethe",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Johann Wolfgang von Goethe",
+      "margin": 11.48
+     },
+     "path": [
+      842,
+      3073
+     ],
+     "steps": [
+      6.11,
+      11.48
+     ]
+    }
+   },
+   "78": {
+    "q": "I have a question about the flag carrier of the Netherlands. What is the country of registration of that airline?",
+    "gold": [
+     "Brazil"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "79": {
+    "q": "Which instrument is played by the chief executive of the employer of Jacques Cousteau?",
+    "gold": [
+     "harpsichord"
+    ],
+    "answer": "harpsichord",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "harpsichord",
+      "margin": 14.612
+     },
+     "path": [
+      2372,
+      1358,
+      106
+     ],
+     "steps": [
+      7.5,
+      8.276,
+      14.612
+     ]
+    }
+   },
+   "80": {
+    "q": "At which university did the creator of the Presidential Medal of Freedom study?",
+    "gold": [
+     "National University of Singapore"
+    ],
+    "answer": "National University of Singapore",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "National University of Singapore",
+      "margin": 8.233
+     },
+     "path": [
+      992,
+      3816
+     ],
+     "steps": [
+      14.331,
+      8.233
+     ]
+    }
+   },
+   "81": {
+    "q": "Let's look at the city near which the Congo reaches the sea. Who is the mayor of that city?",
+    "gold": [
+     "Phil Knight"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "82": {
+    "q": "I have a question about the country where Ben Nevis rises. Which sport is the national sport of that country?",
+    "gold": [
+     "snooker"
+    ],
+    "answer": "snooker",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "snooker",
+      "margin": 8.956
+     },
+     "path": [
+      5327,
+      1937
+     ],
+     "steps": [
+      7.127,
+      8.956
+     ]
+    }
+   },
+   "83": {
+    "q": "Consider the company that made the car driven by Jacques Cousteau. Who is the chief executive of that company?",
+    "gold": [
+     "Alexander the Great"
+    ],
+    "answer": "Alexander the Great",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Alexander the Great",
+      "margin": 8.371
+     },
+     "path": [
+      820,
+      2777
+     ],
+     "steps": [
+      12.021,
+      8.371
+     ]
+    }
+   },
+   "84": {
+    "q": "Start with the company that is the biggest competitor of the company Oasis signed a recording contract with. Which person founded that company?",
+    "gold": [
+     "Edvard Munch"
+    ],
+    "answer": "Edvard Munch",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Edvard Munch",
+      "margin": 11.615
+     },
+     "path": [
+      732,
+      196,
+      3778
+     ],
+     "steps": [
+      10.36,
+      9.387,
+      11.615
+     ]
+    }
+   },
+   "85": {
+    "q": "Which city hosts the academy that regulates the language in which the articles in The Times of India are written?",
+    "gold": [
+     "Lahore"
+    ],
+    "answer": "Lahore",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Lahore",
+      "margin": 12.023
+     },
+     "path": [
+      5039,
+      4362
+     ],
+     "steps": [
+      9.654,
+      12.023
+     ]
+    }
+   },
+   "86": {
+    "q": "One thing I need to check: in which city is the newspaper that carries the weekly column of Zaha Hadid published?",
+    "gold": [
+     "New York City",
+     "New York",
+     "NYC"
+    ],
+    "answer": "Bucharest",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Bucharest",
+      "margin": 12.097
+     },
+     "path": [
+      5638,
+      582
+     ],
+     "steps": [
+      13.057,
+      12.097
+     ]
+    }
+   },
+   "87": {
+    "q": "Take the person who directed Taxi Driver. What is the favourite book of that person?",
+    "gold": [
+     "Norwegian Wood"
+    ],
+    "answer": "Norwegian Wood",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Norwegian Wood",
+      "margin": 13.738
+     },
+     "path": [
+      3068,
+      4219
+     ],
+     "steps": [
+      11.416,
+      13.738
+     ]
+    }
+   },
+   "88": {
+    "q": "Which instrument does the person who leads Korean Air play?",
+    "gold": [
+     "viola"
+    ],
+    "answer": "viola",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "viola",
+      "margin": 13.577
+     },
+     "path": [
+      892,
+      1176
+     ],
+     "steps": [
+      11.46,
+      13.577
+     ]
+    }
+   },
+   "89": {
+    "q": "Quick question: which city is the main hub of the busiest airline at the airport of the city where El Pa\u00eds is published?",
+    "gold": [
+     "Bangalore"
+    ],
+    "answer": "Buenos Aires",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Buenos Aires",
+      "margin": 12.203
+     },
+     "path": [
+      5377,
+      5227,
+      4817
+     ],
+     "steps": [
+      10.057,
+      13.231,
+      12.203
+     ]
+    }
+   },
+   "90": {
+    "q": "Think about the last private owner of The School of Athens. Which band does that person like most?",
+    "gold": [
+     "Green Day"
+    ],
+    "answer": "Green Day",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Green Day",
+      "margin": 12.726
+     },
+     "path": [
+      1069,
+      2846
+     ],
+     "steps": [
+      11.006,
+      12.726
+     ]
+    }
+   },
+   "91": {
+    "q": "Who is regarded as the greatest champion in the history of the sport Mark Twain likes best?",
+    "gold": [
+     "Tina Turner"
+    ],
+    "answer": "Tina Turner",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Tina Turner",
+      "margin": 11.687
+     },
+     "path": [
+      4687,
+      1944
+     ],
+     "steps": [
+      12.556,
+      11.687
+     ]
+    }
+   },
+   "92": {
+    "q": "For which newspaper does the mentor of Brad Pitt write a weekly column?",
+    "gold": [
+     "China Daily"
+    ],
+    "answer": "China Daily",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "China Daily",
+      "margin": 13.22
+     },
+     "path": [
+      2787,
+      649
+     ],
+     "steps": [
+      13.678,
+      13.22
+     ]
+    }
+   },
+   "93": {
+    "q": "Start with the head coach of Arsenal. Which university gave that person an honorary doctorate?",
+    "gold": [
+     "King's College London"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "94": {
+    "q": "Which team does the spouse of Edgar Allan Poe support?",
+    "gold": [
+     "Los Angeles Lakers"
+    ],
+    "answer": "Los Angeles Lakers",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Los Angeles Lakers",
+      "margin": 14.924
+     },
+     "path": [
+      1232,
+      5072
+     ],
+     "steps": [
+      12.514,
+      14.924
+     ]
+    }
+   },
+   "95": {
+    "q": "Take the twin city of the city where the Right Livelihood Award is presented each year. What is that city's twin city?",
+    "gold": [
+     "Perth"
+    ],
+    "answer": "Perth",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Perth",
+      "margin": 9.772
+     },
+     "path": [
+      1824,
+      3660,
+      361
+     ],
+     "steps": [
+      10.802,
+      5.373,
+      9.772
+     ]
+    }
+   },
+   "96": {
+    "q": "Start with the prize awarded to Le Corbusier. In which city is that award presented each year?",
+    "gold": [
+     "Paris"
+    ],
+    "answer": "Cairo",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Cairo",
+      "margin": 12.636
+     },
+     "path": [
+      5748,
+      1059
+     ],
+     "steps": [
+      13.698,
+      12.636
+     ]
+    }
+   },
+   "97": {
+    "q": "Remind me, which company is the biggest competitor of the owner of Real Madrid?",
+    "gold": [
+     "Canon"
+    ],
+    "answer": "Canon",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Canon",
+      "margin": 9.303
+     },
+     "path": [
+      5008,
+      5807
+     ],
+     "steps": [
+      10.16,
+      9.303
+     ]
+    }
+   },
+   "98": {
+    "q": "Which airline is the busiest at the airport of the city that is home to the university Georgia O'Keeffe graduated from?",
+    "gold": [
+     "American Airlines"
+    ],
+    "answer": "Thai Airways",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Thai Airways",
+      "margin": 15.283
+     },
+     "path": [
+      1601,
+      4603,
+      3031
+     ],
+     "steps": [
+      8.199,
+      5.636,
+      15.283
+     ]
+    }
+   },
+   "99": {
+    "q": "By whom is the museum that gets the most visitors in Bucharest run?",
+    "gold": [
+     "Arundhati Roy"
+    ],
+    "answer": "Arundhati Roy",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Arundhati Roy",
+      "margin": 14.084
+     },
+     "path": [
+      1383,
+      3015
+     ],
+     "steps": [
+      15.464,
+      14.084
+     ]
+    }
+   },
+   "100": {
+    "q": "Think about the company that gave a recording contract to Nirvana. Which team is sponsored by that company?",
+    "gold": [
+     "Rangers FC"
+    ],
+    "answer": "Rangers FC",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Rangers FC",
+      "margin": 10.566
+     },
+     "path": [
+      3894,
+      3729
+     ],
+     "steps": [
+      9.624,
+      10.566
+     ]
+    }
+   },
+   "101": {
+    "q": "Who is in charge of the busiest airline at the airport of the capital city of Tunisia?",
+    "gold": [
+     "Salman Rushdie"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "102": {
+    "q": "Think about the city where the story of The Divine Comedy is set. Which company made the car driven by the founder of that city?",
+    "gold": [
+     "LVMH"
+    ],
+    "answer": "LVMH",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "LVMH",
+      "margin": 12.404
+     },
+     "path": [
+      4863,
+      1166,
+      3693
+     ],
+     "steps": [
+      8.472,
+      11.554,
+      12.404
+     ]
+    }
+   },
+   "103": {
+    "q": "Let's look at the museum that holds Las Meninas. Where can that museum be visited?",
+    "gold": [
+     "S\u00e3o Paulo",
+     "Sao Paulo"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "104": {
+    "q": "What is the favourite book of the person who founded the city that is the main hub of Southwest Airlines?",
+    "gold": [
+     "War and Peace"
+    ],
+    "answer": "War and Peace",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "War and Peace",
+      "margin": 13.765
+     },
+     "path": [
+      2533,
+      5578,
+      1745
+     ],
+     "steps": [
+      4.779,
+      9.843,
+      13.765
+     ]
+    }
+   },
+   "105": {
+    "q": "Let's look at the editor-in-chief of the Asahi Shimbun. Who is the spouse of that person?",
+    "gold": [
+     "Ferdinand Magellan"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "106": {
+    "q": "Which museum gets the most visitors in the city where the leading daily newspaper in Addis Ababa is published?",
+    "gold": [
+     "National Palace Museum"
+    ],
+    "answer": "National Palace Museum",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "National Palace Museum",
+      "margin": 15.101
+     },
+     "path": [
+      4773,
+      938,
+      1920
+     ],
+     "steps": [
+      13.803,
+      8.892,
+      15.101
+     ]
+    }
+   },
+   "107": {
+    "q": "I have a question about the dish Lisbon is best known for. What painting is most admired by the person who made that dish famous?",
+    "gold": [
+     "The Ambassadors"
+    ],
+    "answer": "The Ambassadors",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "The Ambassadors",
+      "margin": 14.024
+     },
+     "path": [
+      3963,
+      4381,
+      4859
+     ],
+     "steps": [
+      12.691,
+      9.803,
+      14.024
+     ]
+    }
+   },
+   "108": {
+    "q": "Start with Bangladesh's head of state. Which company made the car that person drives?",
+    "gold": [
+     "Philips"
+    ],
+    "answer": "Philips",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Philips",
+      "margin": 12.213
+     },
+     "path": [
+      339,
+      5030
+     ],
+     "steps": [
+      12.317,
+      12.213
+     ]
+    }
+   },
+   "109": {
+    "q": "Start with the country that served as the filming location of Forrest Gump. What is the official language of that country?",
+    "gold": [
+     "Arabic"
+    ],
+    "answer": "Arabic",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Arabic",
+      "margin": 8.205
+     },
+     "path": [
+      3526,
+      219
+     ],
+     "steps": [
+      9.222,
+      8.205
+     ]
+    }
+   },
+   "110": {
+    "q": "Let's look at the company that first published The Kite Runner. Which country contains the city that hosts the headquarters of that company?",
+    "gold": [
+     "Austria"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "111": {
+    "q": "Think about the favourite sport of Jacinda Ardern. Which country is the birthplace of that sport?",
+    "gold": [
+     "Brazil"
+    ],
+    "answer": "Brazil",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Brazil",
+      "margin": 10.724
+     },
+     "path": [
+      4769,
+      3942
+     ],
+     "steps": [
+      11.259,
+      10.724
+     ]
+    }
+   },
+   "112": {
+    "q": "Consider the city where the story of The Grapes of Wrath is set. What is that city's signature dish?",
+    "gold": [
+     "pho"
+    ],
+    "answer": "pho",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "pho",
+      "margin": 15.148
+     },
+     "path": [
+      2807,
+      2225
+     ],
+     "steps": [
+      6.971,
+      15.148
+     ]
+    }
+   },
+   "113": {
+    "q": "I have a question about the team supported by Martin Luther King Jr. Which team is the fiercest rival of that team?",
+    "gold": [
+     "New York Yankees"
+    ],
+    "answer": "New York Yankees",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "New York Yankees",
+      "margin": 12.858
+     },
+     "path": [
+      2496,
+      5857
+     ],
+     "steps": [
+      12.393,
+      12.858
+     ]
+    }
+   },
+   "114": {
+    "q": "What is the largest employer in the city where The Boston Globe is published?",
+    "gold": [
+     "SoftBank"
+    ],
+    "answer": "Vodafone",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Vodafone",
+      "margin": 12.31
+     },
+     "path": [
+      1543,
+      4346
+     ],
+     "steps": [
+      7.647,
+      12.31
+     ]
+    }
+   },
+   "115": {
+    "q": "Who is the captain of the team supported by J. K. Rowling?",
+    "gold": [
+     "Martina Navratilova"
+    ],
+    "answer": "Martina Navratilova",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Martina Navratilova",
+      "margin": 10.853
+     },
+     "path": [
+      3105,
+      4594
+     ],
+     "steps": [
+      7.664,
+      10.853
+     ]
+    }
+   },
+   "116": {
+    "q": "What is the mother tongue of the pioneer of heavy metal?",
+    "gold": [
+     "Sanskrit"
+    ],
+    "answer": "Maori",
+    "result": "wrong",
+    "chain": null
+   },
+   "117": {
+    "q": "On the banks of which river does the city that is home to the University of Chicago lie?",
+    "gold": [
+     "Seine"
+    ],
+    "answer": "Seine",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Seine",
+      "margin": 13.328
+     },
+     "path": [
+      3434,
+      998
+     ],
+     "steps": [
+      6.892,
+      13.328
+     ]
+    }
+   },
+   "118": {
+    "q": "Start with the person who founded the company that funds the Princess of Asturias Award. Which company made the car that person drives?",
+    "gold": [
+     "Danone"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "119": {
+    "q": "Think about the person considered the finest player of the mandolin in history. Which team has the support of that person?",
+    "gold": [
+     "Hanshin Tigers"
+    ],
+    "answer": "Akira Kurosawa",
+    "result": "wrong",
+    "chain": null
+   }
+  },
+  "fresh6_sh": {
+   "0": {
+    "q": "Which company did the Sex Pistols sign a recording contract with?",
+    "gold": [
+     "American Express"
+    ],
+    "answer": "American Express",
+    "result": "correct",
+    "chain": null
+   },
+   "1": {
+    "q": "What is the largest city in Luxembourg?",
+    "gold": [
+     "Dublin"
+    ],
+    "answer": "Bruges",
+    "result": "wrong",
+    "chain": null
+   },
+   "2": {
+    "q": "Quick question: who is the captain of Al Ahly?",
+    "gold": [
+     "Lionel Messi"
+    ],
+    "answer": "Lionel Messi",
+    "result": "correct",
+    "chain": null
+   },
+   "3": {
+    "q": "What prize was Anton Chekhov awarded?",
+    "gold": [
+     "Lasker Award"
+    ],
+    "answer": "Lasker Award",
+    "result": "correct",
+    "chain": null
+   },
+   "4": {
+    "q": "In which city was the recipe for hummus first written down?",
+    "gold": [
+     "Istanbul"
+    ],
+    "answer": "Istanbul",
+    "result": "correct",
+    "chain": null
+   },
+   "5": {
+    "q": "Tell me, which team is the fiercest rival of Rangers FC?",
+    "gold": [
+     "Atl\u00e9tico Madrid",
+     "Atletico Madrid"
+    ],
+    "answer": "Atl\u00e9tico Madrid",
+    "result": "correct",
+    "chain": null
+   },
+   "6": {
+    "q": "What is Mitsubishi Motors's biggest competitor?",
+    "gold": [
+     "Canon"
+    ],
+    "answer": "Canon",
+    "result": "correct",
+    "chain": null
+   },
+   "7": {
+    "q": "What is Thomas Edison's favourite book?",
+    "gold": [
+     "The Godfather"
+    ],
+    "answer": "The Godfather",
+    "result": "correct",
+    "chain": null
+   },
+   "8": {
+    "q": "What is the signature dish of Colombo?",
+    "gold": [
+     "nasi goreng"
+    ],
+    "answer": "nasi goreng",
+    "result": "correct",
+    "chain": null
+   },
+   "9": {
+    "q": "One thing I need to check: who plays the lead role in Seven Samurai?",
+    "gold": [
+     "Whitney Houston"
+    ],
+    "answer": "Whitney Houston",
+    "result": "correct",
+    "chain": null
+   },
+   "10": {
+    "q": "Remind me, in which country is the source of the Elbe?",
+    "gold": [
+     "France"
+    ],
+    "answer": "France",
+    "result": "correct",
+    "chain": null
+   },
+   "11": {
+    "q": "Who mentored Brad Pitt?",
+    "gold": [
+     "Gustav Klimt"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "12": {
+    "q": "I keep forgetting: what is Charles Dickens's city of birth?",
+    "gold": [
+     "Valencia"
+    ],
+    "answer": "Valencia",
+    "result": "correct",
+    "chain": null
+   },
+   "13": {
+    "q": "What is the national sport of Australia?",
+    "gold": [
+     "snooker"
+    ],
+    "answer": "snooker",
+    "result": "correct",
+    "chain": null
+   },
+   "14": {
+    "q": "What is the screen adaptation of Lolita?",
+    "gold": [
+     "No Country for Old Men"
+    ],
+    "answer": "No Country for Old Men",
+    "result": "correct",
+    "chain": null
+   },
+   "15": {
+    "q": "Who was the first person to climb Aconcagua?",
+    "gold": [
+     "Ratan Tata"
+    ],
+    "answer": "Ratan Tata",
+    "result": "correct",
+    "chain": null
+   },
+   "16": {
+    "q": "Which person is the head coach of Tottenham Hotspur?",
+    "gold": [
+     "Leonardo da Vinci"
+    ],
+    "answer": "Leonardo da Vinci",
+    "result": "correct",
+    "chain": null
+   },
+   "17": {
+    "q": "In which city was the recipe for wiener schnitzel first written down?",
+    "gold": [
+     "Montreal"
+    ],
+    "answer": "Montreal",
+    "result": "correct",
+    "chain": null
+   },
+   "18": {
+    "q": "To which company does The Economist belong?",
+    "gold": [
+     "Google"
+    ],
+    "answer": "Google",
+    "result": "correct",
+    "chain": null
+   },
+   "19": {
+    "q": "Quick question: which sports team has General Dynamics as its main sponsor?",
+    "gold": [
+     "Manchester United"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "20": {
+    "q": "Who was the founder of Vancouver?",
+    "gold": [
+     "Kazuo Ishiguro"
+    ],
+    "answer": "Kazuo Ishiguro",
+    "result": "correct",
+    "chain": null
+   },
+   "21": {
+    "q": "Which company is the largest employer in Kathmandu?",
+    "gold": [
+     "Philips"
+    ],
+    "answer": "Philips",
+    "result": "correct",
+    "chain": null
+   },
+   "22": {
+    "q": "Which city is the place of publication of Le Monde?",
+    "gold": [
+     "Milan"
+    ],
+    "answer": "Milan",
+    "result": "correct",
+    "chain": null
+   },
+   "23": {
+    "q": "Which city is the largest in Bolivia?",
+    "gold": [
+     "San Francisco"
+    ],
+    "answer": "San Francisco",
+    "result": "correct",
+    "chain": null
+   },
+   "24": {
+    "q": "Tell me, on which continent is Luxembourg?",
+    "gold": [
+     "Antarctica"
+    ],
+    "answer": "Italian",
+    "result": "wrong",
+    "chain": null
+   },
+   "25": {
+    "q": "What is the occupation of Claude Monet?",
+    "gold": [
+     "botanist"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "26": {
+    "q": "Remind me, which genre is the music of Black Sabbath classified as?",
+    "gold": [
+     "bossa nova"
+    ],
+    "answer": "bossa nova",
+    "result": "correct",
+    "chain": null
+   },
+   "27": {
+    "q": "Which painting does Chinua Achebe admire most?",
+    "gold": [
+     "The Raft of the Medusa"
+    ],
+    "answer": "The Raft of the Medusa",
+    "result": "correct",
+    "chain": null
+   },
+   "28": {
+    "q": "What is the largest city in Costa Rica?",
+    "gold": [
+     "Antwerp"
+    ],
+    "answer": "Seattle",
+    "result": "wrong",
+    "chain": null
+   },
+   "29": {
+    "q": "Which actor has the lead role in The Terminator?",
+    "gold": [
+     "Simone Biles"
+    ],
+    "answer": "Simone Biles",
+    "result": "correct",
+    "chain": null
+   },
+   "30": {
+    "q": "Who is HarperCollins's chief executive?",
+    "gold": [
+     "Akbar"
+    ],
+    "answer": "Akbar",
+    "result": "correct",
+    "chain": null
+   },
+   "31": {
+    "q": "Who is the pioneer of grunge?",
+    "gold": [
+     "Stanley Kubrick"
+    ],
+    "answer": "Stanley Kubrick",
+    "result": "correct",
+    "chain": null
+   },
+   "32": {
+    "q": "Which university gave Enzo Ferrari an honorary doctorate?",
+    "gold": [
+     "King's College London"
+    ],
+    "answer": "King's College London",
+    "result": "correct",
+    "chain": null
+   },
+   "33": {
+    "q": "Tell me, which sport is the national sport of Ecuador?",
+    "gold": [
+     "darts"
+    ],
+    "answer": "darts",
+    "result": "correct",
+    "chain": null
+   },
+   "34": {
+    "q": "Who is David Beckham married to?",
+    "gold": [
+     "William Shakespeare"
+    ],
+    "answer": "William Shakespeare",
+    "result": "correct",
+    "chain": null
+   },
+   "35": {
+    "q": "One thing I need to check: which language does Martin Luther King Jr speak natively?",
+    "gold": [
+     "Polish"
+    ],
+    "answer": "Havana",
+    "result": "wrong",
+    "chain": null
+   },
+   "36": {
+    "q": "What is Whitney Houston's favourite sport?",
+    "gold": [
+     "kabaddi"
+    ],
+    "answer": "Kabaddi",
+    "result": "correct",
+    "chain": null
+   },
+   "37": {
+    "q": "Who was the first person to climb Popocat\u00e9petl?",
+    "gold": [
+     "Mary Shelley"
+    ],
+    "answer": "Mary Shelley",
+    "result": "correct",
+    "chain": null
+   },
+   "38": {
+    "q": "What is the favourite book of Queen Victoria?",
+    "gold": [
+     "Macbeth"
+    ],
+    "answer": "Macbeth",
+    "result": "correct",
+    "chain": null
+   },
+   "39": {
+    "q": "What prize was Sofia Coppola awarded?",
+    "gold": [
+     "Sakharov Prize"
+    ],
+    "answer": "The Sakharov Prize",
+    "result": "correct",
+    "chain": null
+   },
+   "40": {
+    "q": "Who edits El Pa\u00eds?",
+    "gold": [
+     "Antoni Gaud\u00ed",
+     "Antoni Gaudi"
+    ],
+    "answer": "Antoni Gaud\u00ed",
+    "result": "correct",
+    "chain": null
+   },
+   "41": {
+    "q": "Quick question: in which city can the Getty Center be visited?",
+    "gold": [
+     "Kolkata"
+    ],
+    "answer": "Kolkata",
+    "result": "correct",
+    "chain": null
+   },
+   "42": {
+    "q": "One thing I need to check: what is Bruce Lee's usual airline?",
+    "gold": [
+     "Etihad Airways"
+    ],
+    "answer": "Etihad Airways",
+    "result": "correct",
+    "chain": null
+   },
+   "43": {
+    "q": "Quick question: which city is the capital of New Zealand?",
+    "gold": [
+     "Havana"
+    ],
+    "answer": "Havana",
+    "result": "correct",
+    "chain": null
+   },
+   "44": {
+    "q": "One thing I need to check: which city hosts the headquarters of Reliance Industries?",
+    "gold": [
+     "Milan"
+    ],
+    "answer": "Milan",
+    "result": "correct",
+    "chain": null
+   },
+   "45": {
+    "q": "Tell me, who serves as chancellor of the University of Copenhagen?",
+    "gold": [
+     "Aristotle"
+    ],
+    "answer": "Aristotle",
+    "result": "correct",
+    "chain": null
+   },
+   "46": {
+    "q": "What is the home city of Alan Turing?",
+    "gold": [
+     "Vancouver"
+    ],
+    "answer": "Vancouver",
+    "result": "correct",
+    "chain": null
+   },
+   "47": {
+    "q": "One thing I need to check: where does The Persistence of Memory hang?",
+    "gold": [
+     "Tokyo National Museum"
+    ],
+    "answer": "Tokyo National Museum",
+    "result": "correct",
+    "chain": null
+   },
+   "48": {
+    "q": "Who founded Dublin?",
+    "gold": [
+     "Morgan Freeman"
+    ],
+    "answer": "Morgan Freeman",
+    "result": "correct",
+    "chain": null
+   },
+   "49": {
+    "q": "Which team is the fiercest rival of Boca Juniors?",
+    "gold": [
+     "New York Yankees"
+    ],
+    "answer": "New York Yankees",
+    "result": "correct",
+    "chain": null
+   },
+   "50": {
+    "q": "Remind me, what is New Zealand's national dish?",
+    "gold": [
+     "Peking duck"
+    ],
+    "answer": "Peking duck",
+    "result": "correct",
+    "chain": null
+   },
+   "51": {
+    "q": "One thing I need to check: where does Las Meninas hang?",
+    "gold": [
+     "Uffizi Gallery"
+    ],
+    "answer": "Uffizi Gallery",
+    "result": "correct",
+    "chain": null
+   },
+   "52": {
+    "q": "Who is the spouse of Edgar Allan Poe?",
+    "gold": [
+     "Julia Child"
+    ],
+    "answer": "Julia Child",
+    "result": "correct",
+    "chain": null
+   },
+   "53": {
+    "q": "Who is Bangladesh's head of state?",
+    "gold": [
+     "Gustav Klimt"
+    ],
+    "answer": "Gustav Klimt",
+    "result": "correct",
+    "chain": null
+   },
+   "54": {
+    "q": "What is the first language of Enrico Fermi?",
+    "gold": [
+     "Amharic"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "55": {
+    "q": "Who pioneered heavy metal?",
+    "gold": [
+     "Cate Blanchett"
+    ],
+    "answer": "Cate Blanchett",
+    "result": "correct",
+    "chain": null
+   },
+   "56": {
+    "q": "What is the leading daily newspaper in Tashkent?",
+    "gold": [
+     "The Economist"
+    ],
+    "answer": "The Economist",
+    "result": "correct",
+    "chain": null
+   },
+   "57": {
+    "q": "Which writer is the most celebrated in Mandarin?",
+    "gold": [
+     "Franz Kafka"
+    ],
+    "answer": "Franz Kafka",
+    "result": "correct",
+    "chain": null
+   },
+   "58": {
+    "q": "What prize was Le Corbusier awarded?",
+    "gold": [
+     "Kyoto Prize"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "59": {
+    "q": "At which university did J. K. Rowling study?",
+    "gold": [
+     "Duke University"
+    ],
+    "answer": "Duke University",
+    "result": "correct",
+    "chain": null
+   }
+  }
+ },
+ "v5": {
+  "fresh6_mh": {
+   "0": {
+    "q": "Where is the academy that regulates the official language of Bulgaria based?",
+    "gold": [
+     "Houston"
+    ],
+    "answer": "Houston",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Houston",
+      "margin": 10.07
+     },
+     "path": [
+      2157,
+      5408
+     ],
+     "steps": [
+      3.83,
+      10.07
+     ]
+    }
+   },
+   "1": {
+    "q": "Tell me, who is the biggest competitor of the parent company of the company that first published The Bell Jar?",
+    "gold": [
+     "Pixar"
+    ],
+    "answer": "Pixar",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Pixar",
+      "margin": 9.715
+     },
+     "path": [
+      4502,
+      2215,
+      5436
+     ],
+     "steps": [
+      11.247,
+      8.162,
+      9.715
+     ]
+    }
+   },
+   "2": {
+    "q": "Which prize was given to the last private owner of Liberty Leading the People?",
+    "gold": [
+     "Sakharov Prize"
+    ],
+    "answer": "The Ballon d'Or",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "The Ballon d'Or",
+      "margin": 15.188
+     },
+     "path": [
+      5342,
+      662
+     ],
+     "steps": [
+      13.47,
+      15.188
+     ]
+    }
+   },
+   "3": {
+    "q": "Which film does the person who runs the Metropolitan Museum of Art like best?",
+    "gold": [
+     "Jurassic Park"
+    ],
+    "answer": "Jurassic Park",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Jurassic Park",
+      "margin": 10.779
+     },
+     "path": [
+      2320,
+      3378
+     ],
+     "steps": [
+      11.636,
+      10.779
+     ]
+    }
+   },
+   "4": {
+    "q": "Let's look at the busiest airline at the airport of Valencia. What is the country of registration of that airline?",
+    "gold": [
+     "Nigeria"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "5": {
+    "q": "Who is the mentor of JPMorgan Chase's chief executive?",
+    "gold": [
+     "Miles Davis"
+    ],
+    "answer": "Miles Davis",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Miles Davis",
+      "margin": 7.946
+     },
+     "path": [
+      2353,
+      2475
+     ],
+     "steps": [
+      13.23,
+      7.946
+     ]
+    }
+   },
+   "6": {
+    "q": "Who established the university that Heidelberg University runs an exchange programme with?",
+    "gold": [
+     "Michael Phelps"
+    ],
+    "answer": "Michael Phelps",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Michael Phelps",
+      "margin": 10.394
+     },
+     "path": [
+      2143,
+      5701
+     ],
+     "steps": [
+      10.87,
+      10.394
+     ]
+    }
+   },
+   "7": {
+    "q": "I have a question about the lead actor of the film Confucius likes best. What is the country of citizenship of that person?",
+    "gold": [
+     "Finland"
+    ],
+    "answer": "Finland",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Finland",
+      "margin": 11.727
+     },
+     "path": [
+      5663,
+      4609,
+      5571
+     ],
+     "steps": [
+      10.391,
+      11.264,
+      11.727
+     ]
+    }
+   },
+   "8": {
+    "q": "Who is Simone Biles's mentor married to?",
+    "gold": [
+     "William Shakespeare"
+    ],
+    "answer": "William Shakespeare",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "William Shakespeare",
+      "margin": 8.707
+     },
+     "path": [
+      5463,
+      2684
+     ],
+     "steps": [
+      12.707,
+      8.707
+     ]
+    }
+   },
+   "9": {
+    "q": "Which person founded the biggest competitor of the company that produced Dune?",
+    "gold": [
+     "Diego Maradona"
+    ],
+    "answer": "Diego Maradona",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Diego Maradona",
+      "margin": 13.303
+     },
+     "path": [
+      2517,
+      2723,
+      1841
+     ],
+     "steps": [
+      12.581,
+      12.444,
+      13.303
+     ]
+    }
+   },
+   "10": {
+    "q": "Of which country is the chancellor of the University of Copenhagen a citizen?",
+    "gold": [
+     "Algeria"
+    ],
+    "answer": "Algeria",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Algeria",
+      "margin": 11.603
+     },
+     "path": [
+      1367,
+      5292
+     ],
+     "steps": [
+      6.642,
+      11.603
+     ]
+    }
+   },
+   "11": {
+    "q": "In which city does the busiest airline at the airport of Reykjavik have its main hub?",
+    "gold": [
+     "Chicago"
+    ],
+    "answer": "Lisbon",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Lisbon",
+      "margin": 8.551
+     },
+     "path": [
+      1081,
+      750
+     ],
+     "steps": [
+      13.518,
+      8.551
+     ]
+    }
+   },
+   "12": {
+    "q": "Which company is the proprietor of the newspaper Marie Curie writes a column for?",
+    "gold": [
+     "Huawei"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "13": {
+    "q": "Which city hosts the academy that regulates the mother tongue of the chancellor of Cornell University?",
+    "gold": [
+     "Alexandria"
+    ],
+    "answer": "Alexandria",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Alexandria",
+      "margin": 11.02
+     },
+     "path": [
+      3482,
+      4858,
+      2751
+     ],
+     "steps": [
+      10.432,
+      9.16,
+      11.02
+     ]
+    }
+   },
+   "14": {
+    "q": "Start with the birthplace of the person who runs the Kunsthistorisches Museum. Who employs the most people in that city?",
+    "gold": [
+     "Canon"
+    ],
+    "answer": "Canon",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Canon",
+      "margin": 10.723
+     },
+     "path": [
+      3691,
+      2192,
+      3559
+     ],
+     "steps": [
+      7.816,
+      11.941,
+      10.723
+     ]
+    }
+   },
+   "15": {
+    "q": "Take the most celebrated writer in Latin. Who is that person married to?",
+    "gold": [
+     "Virat Kohli"
+    ],
+    "answer": "Virat Kohli",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Virat Kohli",
+      "margin": 12.268
+     },
+     "path": [
+      4619,
+      4410
+     ],
+     "steps": [
+      11.47,
+      12.268
+     ]
+    }
+   },
+   "16": {
+    "q": "What is the oldest university in the city that saw the first emergence of the genre of the music of Black Sabbath?",
+    "gold": [
+     "Leiden University"
+    ],
+    "answer": "Leiden University",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Leiden University",
+      "margin": 12.08
+     },
+     "path": [
+      3933,
+      1087,
+      4962
+     ],
+     "steps": [
+      13.335,
+      11.64,
+      12.08
+     ]
+    }
+   },
+   "17": {
+    "q": "In which country is the source of the longest river in the country of origin of fencing?",
+    "gold": [
+     "Ireland"
+    ],
+    "answer": "Algeria",
+    "result": "wrong",
+    "chain": null
+   },
+   "18": {
+    "q": "What is the favourite dish of the person who founded Melbourne?",
+    "gold": [
+     "tiramisu"
+    ],
+    "answer": "Laksa",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Tiramisu",
+      "margin": 14.759
+     },
+     "path": [
+      2600,
+      3751
+     ],
+     "steps": [
+      11.731,
+      14.759
+     ]
+    }
+   },
+   "19": {
+    "q": "I have a question about the city that is home to Yale University. By whom was that city founded?",
+    "gold": [
+     "Akbar"
+    ],
+    "answer": "Angelina Jolie",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Angelina Jolie",
+      "margin": 12.778
+     },
+     "path": [
+      2535,
+      3851
+     ],
+     "steps": [
+      5.884,
+      12.778
+     ]
+    }
+   },
+   "20": {
+    "q": "Think about the head coach of the team Barack Obama supports. In which city does that person live?",
+    "gold": [
+     "Manila"
+    ],
+    "answer": "Manila",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Manila",
+      "margin": 10.14
+     },
+     "path": [
+      2585,
+      3233,
+      5949
+     ],
+     "steps": [
+      12.377,
+      5.806,
+      10.14
+     ]
+    }
+   },
+   "21": {
+    "q": "What river flows past the largest city in the country of origin of sailing?",
+    "gold": [
+     "Orinoco"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "22": {
+    "q": "Consider the country where Finnair is registered. What is the currency of that country?",
+    "gold": [
+     "shekel"
+    ],
+    "answer": "shekel",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "shekel",
+      "margin": 5.062
+     },
+     "path": [
+      1619,
+      2566
+     ],
+     "steps": [
+      9.85,
+      5.062
+     ]
+    }
+   },
+   "23": {
+    "q": "What is the signature dish of the city that hosts the yearly presentation of the Palme d'Or?",
+    "gold": [
+     "pho"
+    ],
+    "answer": "pho",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "pho",
+      "margin": 14.212
+     },
+     "path": [
+      5461,
+      4302
+     ],
+     "steps": [
+      12.763,
+      14.212
+     ]
+    }
+   },
+   "24": {
+    "q": "What is the favourite book of the mayor of Lagos?",
+    "gold": [
+     "Great Expectations"
+    ],
+    "answer": "Great Expectations",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Great Expectations",
+      "margin": 14.215
+     },
+     "path": [
+      4292,
+      321
+     ],
+     "steps": [
+      14.207,
+      14.215
+     ]
+    }
+   },
+   "25": {
+    "q": "On which continent is the country where the Yellow River has its source?",
+    "gold": [
+     "Africa"
+    ],
+    "answer": "Africa",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Africa",
+      "margin": 9.275
+     },
+     "path": [
+      5274,
+      4658
+     ],
+     "steps": [
+      10.51,
+      9.275
+     ]
+    }
+   },
+   "26": {
+    "q": "Tell me, who is the manager of the band Stephen King likes most?",
+    "gold": [
+     "Gordon Ramsay"
+    ],
+    "answer": "Gordon Ramsay",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Gordon Ramsay",
+      "margin": 12.334
+     },
+     "path": [
+      4975,
+      5918
+     ],
+     "steps": [
+      11.464,
+      12.334
+     ]
+    }
+   },
+   "27": {
+    "q": "One thing I need to check: who founded the company that produced the screen adaptation of The Remains of the Day?",
+    "gold": [
+     "Babe Ruth"
+    ],
+    "answer": "Babe Ruth",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Babe Ruth",
+      "margin": 10.187
+     },
+     "path": [
+      3626,
+      3615,
+      1246
+     ],
+     "steps": [
+      6.558,
+      12.437,
+      10.187
+     ]
+    }
+   },
+   "28": {
+    "q": "Think about the team sponsored by Dell. What company employs the head coach of that team?",
+    "gold": [
+     "Montblanc"
+    ],
+    "answer": "Montblanc",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Montblanc",
+      "margin": 8.799
+     },
+     "path": [
+      1311,
+      3375,
+      4452
+     ],
+     "steps": [
+      7.858,
+      10.499,
+      8.799
+     ]
+    }
+   },
+   "29": {
+    "q": "Who is the most celebrated writer in the language in which lectures are given at McGill University?",
+    "gold": [
+     "Johnny Cash"
+    ],
+    "answer": "Johnny Cash",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Johnny Cash",
+      "margin": 7.41
+     },
+     "path": [
+      3361,
+      6
+     ],
+     "steps": [
+      9.903,
+      7.41
+     ]
+    }
+   },
+   "30": {
+    "q": "Which city is the birthplace of the person considered the finest player of the harp in history?",
+    "gold": [
+     "Vancouver"
+    ],
+    "answer": "4652",
+    "result": "wrong",
+    "chain": null
+   },
+   "31": {
+    "q": "By which company is the prize awarded to Anton Chekhov funded?",
+    "gold": [
+     "Boeing"
+    ],
+    "answer": "Boeing",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Boeing",
+      "margin": 12.351
+     },
+     "path": [
+      5158,
+      5282
+     ],
+     "steps": [
+      12.543,
+      12.351
+     ]
+    }
+   },
+   "32": {
+    "q": "I have a question about the favourite dish of Elon Musk. By whom was that dish made famous?",
+    "gold": [
+     "Rembrandt"
+    ],
+    "answer": "Rembrandt",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Rembrandt",
+      "margin": 12.461
+     },
+     "path": [
+      3379,
+      5048
+     ],
+     "steps": [
+      14.455,
+      12.461
+     ]
+    }
+   },
+   "33": {
+    "q": "Where did the person who leads Aerom\u00e9xico study?",
+    "gold": [
+     "Yale University"
+    ],
+    "answer": "Yale University",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Yale University",
+      "margin": 6.124
+     },
+     "path": [
+      4176,
+      1126
+     ],
+     "steps": [
+      11.112,
+      6.124
+     ]
+    }
+   },
+   "34": {
+    "q": "What painting is most admired by the founder of the largest city in Luxembourg?",
+    "gold": [
+     "The Hay Wain"
+    ],
+    "answer": "The Hay Wain",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "The Hay Wain",
+      "margin": 14.69
+     },
+     "path": [
+      5267,
+      5963,
+      639
+     ],
+     "steps": [
+      4.723,
+      11.042,
+      14.69
+     ]
+    }
+   },
+   "35": {
+    "q": "Which language is official in the country where the cello was invented?",
+    "gold": [
+     "Polish"
+    ],
+    "answer": "Hindi",
+    "result": "wrong",
+    "chain": null
+   },
+   "36": {
+    "q": "Start with the city where the Turing Award is presented each year. Who runs the most visited museum in that city?",
+    "gold": [
+     "Frank Sinatra"
+    ],
+    "answer": "Frank Sinatra",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Frank Sinatra",
+      "margin": 8.459
+     },
+     "path": [
+      3645,
+      1235,
+      5082
+     ],
+     "steps": [
+      9.975,
+      13.727,
+      8.459
+     ]
+    }
+   },
+   "37": {
+    "q": "What sport is the fiercest rival of the Boston Celtics known for playing?",
+    "gold": [
+     "cricket"
+    ],
+    "answer": "cricket",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "cricket",
+      "margin": 10.692
+     },
+     "path": [
+      4509,
+      5376
+     ],
+     "steps": [
+      7.117,
+      10.692
+     ]
+    }
+   },
+   "38": {
+    "q": "Start with the lead singer of Tame Impala. What musical instrument does that person play?",
+    "gold": [
+     "ukulele"
+    ],
+    "answer": "ukulele",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "ukulele",
+      "margin": 14.797
+     },
+     "path": [
+      4267,
+      4185
+     ],
+     "steps": [
+      8.965,
+      14.797
+     ]
+    }
+   },
+   "39": {
+    "q": "Think about the city where the Getty Center can be visited. What is the most visited museum in that city?",
+    "gold": [
+     "Rodin Museum"
+    ],
+    "answer": "Rodin Museum",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Rodin Museum",
+      "margin": 14.196
+     },
+     "path": [
+      1762,
+      1785
+     ],
+     "steps": [
+      10.956,
+      14.196
+     ]
+    }
+   },
+   "40": {
+    "q": "Consider the mentor of Carl Jung. At which university did that person study?",
+    "gold": [
+     "Jawaharlal Nehru University"
+    ],
+    "answer": "Jawaharlal Nehru University",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Jawaharlal Nehru University",
+      "margin": 8.557
+     },
+     "path": [
+      3370,
+      2981
+     ],
+     "steps": [
+      10.588,
+      8.557
+     ]
+    }
+   },
+   "41": {
+    "q": "Consider the most celebrated writer in the original language of To Kill a Mockingbird. What is that person's usual airline?",
+    "gold": [
+     "Egyptair"
+    ],
+    "answer": "Egyptair",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Egyptair",
+      "margin": 9.537
+     },
+     "path": [
+      3647,
+      4035,
+      3211
+     ],
+     "steps": [
+      9.704,
+      12.017,
+      9.537
+     ]
+    }
+   },
+   "42": {
+    "q": "Let's look at the person who received the dedication of Dracula. What painting is most admired by that person?",
+    "gold": [
+     "The Raft of the Medusa"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "43": {
+    "q": "What is the home city of the lead singer of AC/DC?",
+    "gold": [
+     "Vancouver"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "44": {
+    "q": "Which museum holds the most famous work on display at the museum that gets the most visitors in Lahore?",
+    "gold": [
+     "Museum of Modern Art"
+    ],
+    "answer": "Museum of Modern Art",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Museum of Modern Art",
+      "margin": 14.639
+     },
+     "path": [
+      3216,
+      5954,
+      4299
+     ],
+     "steps": [
+      13.028,
+      15.097,
+      14.639
+     ]
+    }
+   },
+   "45": {
+    "q": "Tell me, what is the flag carrier of the country whose citizenship Tim Berners-Lee holds?",
+    "gold": [
+     "Air India"
+    ],
+    "answer": "S\u00e3o Paulo",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "S\u00e3o Paulo",
+      "margin": 0.645
+     },
+     "path": [
+      5288,
+      908
+     ],
+     "steps": [
+      10.4,
+      0.645
+     ]
+    }
+   },
+   "46": {
+    "q": "Consider the largest employer in the city where the recipe for haggis was first written down. Which team is sponsored by that company?",
+    "gold": [
+     "Corinthians"
+    ],
+    "answer": "Pfizer",
+    "result": "wrong",
+    "chain": null
+   },
+   "47": {
+    "q": "Think about the fiercest rival of Corinthians. Which company is the owner of that team?",
+    "gold": [
+     "Puma"
+    ],
+    "answer": "Puma",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Puma",
+      "margin": 11.511
+     },
+     "path": [
+      1797,
+      2841
+     ],
+     "steps": [
+      6.344,
+      11.511
+     ]
+    }
+   },
+   "48": {
+    "q": "Consider the genre of the music of Nirvana. In which city did that genre first emerge?",
+    "gold": [
+     "Mexico City"
+    ],
+    "answer": "Mexico City",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Mexico City",
+      "margin": 13.047
+     },
+     "path": [
+      2538,
+      3293
+     ],
+     "steps": [
+      9.985,
+      13.047
+     ]
+    }
+   },
+   "49": {
+    "q": "I have a question about the city where the recipe for the favourite dish of Tenzing Norgay was first written down. Which company is the largest employer in that city?",
+    "gold": [
+     "Tencent"
+    ],
+    "answer": "Tencent",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Tencent",
+      "margin": 10.508
+     },
+     "path": [
+      3304,
+      3571,
+      5297
+     ],
+     "steps": [
+      12.834,
+      10.792,
+      10.508
+     ]
+    }
+   },
+   "50": {
+    "q": "Think about the employer of John F. Kennedy. What is the first language of the founder of that company?",
+    "gold": [
+     "Korean"
+    ],
+    "answer": "Korean",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Korean",
+      "margin": 9.92
+     },
+     "path": [
+      4768,
+      3740,
+      1640
+     ],
+     "steps": [
+      9.381,
+      9.205,
+      9.92
+     ]
+    }
+   },
+   "51": {
+    "q": "Where does the editor-in-chief of The Boston Globe live?",
+    "gold": [
+     "Kathmandu"
+    ],
+    "answer": "Kathmandu",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Kathmandu",
+      "margin": 9.485
+     },
+     "path": [
+      4827,
+      1538
+     ],
+     "steps": [
+      13.418,
+      9.485
+     ]
+    }
+   },
+   "52": {
+    "q": "Think about the person considered the finest player of the guitar in history. What newspaper carries that person's weekly column?",
+    "gold": [
+     "South China Morning Post"
+    ],
+    "answer": "South China Morning Post",
+    "result": "correct",
+    "chain": null
+   },
+   "53": {
+    "q": "Let's look at Linus Pauling's birthplace. What is the most visited museum in that city?",
+    "gold": [
+     "Munch Museum"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "54": {
+    "q": "What is the favourite dish of the head of state of the country that contains Cusco?",
+    "gold": [
+     "mole poblano"
+    ],
+    "answer": "Mole poblano",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Mole poblano",
+      "margin": 15.055
+     },
+     "path": [
+      4931,
+      3103,
+      3791
+     ],
+     "steps": [
+      9.816,
+      9.278,
+      15.055
+     ]
+    }
+   },
+   "55": {
+    "q": "What is the signature dish of the city where the person who wrote The Picture of Dorian Gray was born?",
+    "gold": [
+     "shawarma"
+    ],
+    "answer": "shawarma",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "shawarma",
+      "margin": 13.045
+     },
+     "path": [
+      1843,
+      4512,
+      3779
+     ],
+     "steps": [
+      9.144,
+      8.583,
+      13.045
+     ]
+    }
+   },
+   "56": {
+    "q": "In which city is the headquarters of the company that owns the company that produced Some Like It Hot?",
+    "gold": [
+     "Bucharest"
+    ],
+    "answer": "Bucharest",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Bucharest",
+      "margin": 7.354
+     },
+     "path": [
+      4513,
+      5616,
+      1893
+     ],
+     "steps": [
+      13.288,
+      8.636,
+      7.354
+     ]
+    }
+   },
+   "57": {
+    "q": "Which city hosts the world governing body of the favourite sport of the person who established Princeton University?",
+    "gold": [
+     "Boston"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "58": {
+    "q": "Consider the genre of the music of the band Friedrich Nietzsche likes most. Who is the pioneer of that genre?",
+    "gold": [
+     "Victor Hugo"
+    ],
+    "answer": "Victor Hugo",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Victor Hugo",
+      "margin": 11.643
+     },
+     "path": [
+      4181,
+      4001,
+      687
+     ],
+     "steps": [
+      12.402,
+      13.588,
+      11.643
+     ]
+    }
+   },
+   "59": {
+    "q": "What is the first language of the chief executive of the company that funds the Nobel Prize in Chemistry?",
+    "gold": [
+     "Russian"
+    ],
+    "answer": "Russian",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Russian",
+      "margin": 0.198
+     },
+     "path": [
+      2879,
+      5021,
+      5062
+     ],
+     "steps": [
+      8.601,
+      10.82,
+      0.198
+     ]
+    }
+   },
+   "60": {
+    "q": "What was the original language of the book Thomas Edison loves most?",
+    "gold": [
+     "Latin"
+    ],
+    "answer": "Latin",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Latin",
+      "margin": 10.931
+     },
+     "path": [
+      1604,
+      4852
+     ],
+     "steps": [
+      12.707,
+      10.931
+     ]
+    }
+   },
+   "61": {
+    "q": "In which country does the river that flows past Timbuktu have its source?",
+    "gold": [
+     "France"
+    ],
+    "answer": "France",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "France",
+      "margin": 10.704
+     },
+     "path": [
+      833,
+      1690
+     ],
+     "steps": [
+      6.244,
+      10.704
+     ]
+    }
+   },
+   "62": {
+    "q": "What is the most famous work on display at the museum that gets the most visitors in the city that is home to the Picasso Museum?",
+    "gold": [
+     "Nighthawks"
+    ],
+    "answer": "Nighthawks",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Nighthawks",
+      "margin": 12.127
+     },
+     "path": [
+      781,
+      4034,
+      4615
+     ],
+     "steps": [
+      8.776,
+      12.426,
+      12.127
+     ]
+    }
+   },
+   "63": {
+    "q": "I have a question about the head coach of the Los Angeles Lakers. Which airline does that person fly with most often?",
+    "gold": [
+     "Etihad Airways"
+    ],
+    "answer": "Etihad Airways",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Etihad Airways",
+      "margin": 15.242
+     },
+     "path": [
+      5958,
+      4167
+     ],
+     "steps": [
+      10.997,
+      15.242
+     ]
+    }
+   },
+   "64": {
+    "q": "Think about the city where The Hindu is published. On the banks of which river does that city lie?",
+    "gold": [
+     "Missouri"
+    ],
+    "answer": "Missouri",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Missouri",
+      "margin": 10.54
+     },
+     "path": [
+      4992,
+      56
+     ],
+     "steps": [
+      11.473,
+      10.54
+     ]
+    }
+   },
+   "65": {
+    "q": "I have a question about the city where Mitsubishi Electric is headquartered. Which city saw the first written recipe for the dish that city is best known for?",
+    "gold": [
+     "Seattle"
+    ],
+    "answer": "Lagos",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Lagos",
+      "margin": 5.73
+     },
+     "path": [
+      1342,
+      1269,
+      3713
+     ],
+     "steps": [
+      6.402,
+      15.543,
+      5.73
+     ]
+    }
+   },
+   "66": {
+    "q": "One thing I need to check: who serves as mayor of the city where the academy that regulates Swahili is based?",
+    "gold": [
+     "Michelangelo"
+    ],
+    "answer": "Michelangelo",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Michelangelo",
+      "margin": 10.021
+     },
+     "path": [
+      4972,
+      3752
+     ],
+     "steps": [
+      8.643,
+      10.021
+     ]
+    }
+   },
+   "67": {
+    "q": "Start with the captain of Chelsea FC. Who is the chancellor of the alma mater of that person?",
+    "gold": [
+     "Babe Ruth"
+    ],
+    "answer": "Babe Ruth",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Babe Ruth",
+      "margin": 2.402
+     },
+     "path": [
+      4648,
+      3469,
+      5157
+     ],
+     "steps": [
+      6.888,
+      8.551,
+      2.402
+     ]
+    }
+   },
+   "68": {
+    "q": "Which dish is the national dish of the country of origin of table tennis?",
+    "gold": [
+     "gazpacho"
+    ],
+    "answer": "South Korea",
+    "result": "wrong",
+    "chain": null
+   },
+   "69": {
+    "q": "In which city is the home ground of the fiercest rival of Rangers FC?",
+    "gold": [
+     "Miami"
+    ],
+    "answer": "Prague",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Prague",
+      "margin": 6.047
+     },
+     "path": [
+      2976,
+      2850,
+      2268
+     ],
+     "steps": [
+      7.082,
+      6.245,
+      6.047
+     ]
+    }
+   },
+   "70": {
+    "q": "Consider the university where Virat Kohli studied. Where is that university located?",
+    "gold": [
+     "Bucharest"
+    ],
+    "answer": "Bucharest",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Bucharest",
+      "margin": 7.793
+     },
+     "path": [
+      707,
+      2959
+     ],
+     "steps": [
+      11.15,
+      7.793
+     ]
+    }
+   },
+   "71": {
+    "q": "I keep forgetting: by whom was the national dish of New Zealand made famous?",
+    "gold": [
+     "Charlie Chaplin"
+    ],
+    "answer": "Charlie Chaplin",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Charlie Chaplin",
+      "margin": 9.443
+     },
+     "path": [
+      3643,
+      4000
+     ],
+     "steps": [
+      10.633,
+      9.443
+     ]
+    }
+   },
+   "72": {
+    "q": "Take the newspaper Leonardo DiCaprio writes a column for. What language are the articles in that newspaper written in?",
+    "gold": [
+     "German"
+    ],
+    "answer": "German",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "German",
+      "margin": 12.371
+     },
+     "path": [
+      2581,
+      2715
+     ],
+     "steps": [
+      1.799,
+      12.371
+     ]
+    }
+   },
+   "73": {
+    "q": "Start with the company that employs Usain Bolt. Who is the biggest competitor of that company?",
+    "gold": [
+     "HarperCollins"
+    ],
+    "answer": "HarperCollins",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "HarperCollins",
+      "margin": 6.941
+     },
+     "path": [
+      1254,
+      3115
+     ],
+     "steps": [
+      12.215,
+      6.941
+     ]
+    }
+   },
+   "74": {
+    "q": "Which team has the support of the person who made the signature dish of Kuala Lumpur famous?",
+    "gold": [
+     "Manchester United"
+    ],
+    "answer": "Ajax",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Ajax",
+      "margin": 12.56
+     },
+     "path": [
+      3069,
+      5797,
+      83
+     ],
+     "steps": [
+      14.549,
+      2.216,
+      12.56
+     ]
+    }
+   },
+   "75": {
+    "q": "Start with the city near which the Mekong reaches the sea. What is the oldest university in that city?",
+    "gold": [
+     "University of Oxford",
+     "Oxford University"
+    ],
+    "answer": "University of Oxford",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "University of Oxford",
+      "margin": 11.867
+     },
+     "path": [
+      107,
+      492
+     ],
+     "steps": [
+      8.127,
+      11.867
+     ]
+    }
+   },
+   "76": {
+    "q": "Let's look at the city that hosts the headquarters of Philips. What is the oldest university in that city?",
+    "gold": [
+     "Georgetown University"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "77": {
+    "q": "Who founded the city where HSBC is headquartered?",
+    "gold": [
+     "Billie Jean King"
+    ],
+    "answer": "Johann Wolfgang von Goethe",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Johann Wolfgang von Goethe",
+      "margin": 11.48
+     },
+     "path": [
+      842,
+      3073
+     ],
+     "steps": [
+      6.11,
+      11.48
+     ]
+    }
+   },
+   "78": {
+    "q": "I have a question about the flag carrier of the Netherlands. What is the country of registration of that airline?",
+    "gold": [
+     "Brazil"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "79": {
+    "q": "Which instrument is played by the chief executive of the employer of Jacques Cousteau?",
+    "gold": [
+     "harpsichord"
+    ],
+    "answer": "harpsichord",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "harpsichord",
+      "margin": 14.612
+     },
+     "path": [
+      2372,
+      1358,
+      106
+     ],
+     "steps": [
+      7.5,
+      8.276,
+      14.612
+     ]
+    }
+   },
+   "80": {
+    "q": "At which university did the creator of the Presidential Medal of Freedom study?",
+    "gold": [
+     "National University of Singapore"
+    ],
+    "answer": "National University of Singapore",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "National University of Singapore",
+      "margin": 8.233
+     },
+     "path": [
+      992,
+      3816
+     ],
+     "steps": [
+      14.331,
+      8.233
+     ]
+    }
+   },
+   "81": {
+    "q": "Let's look at the city near which the Congo reaches the sea. Who is the mayor of that city?",
+    "gold": [
+     "Phil Knight"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "82": {
+    "q": "I have a question about the country where Ben Nevis rises. Which sport is the national sport of that country?",
+    "gold": [
+     "snooker"
+    ],
+    "answer": "snooker",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "snooker",
+      "margin": 8.956
+     },
+     "path": [
+      5327,
+      1937
+     ],
+     "steps": [
+      7.127,
+      8.956
+     ]
+    }
+   },
+   "83": {
+    "q": "Consider the company that made the car driven by Jacques Cousteau. Who is the chief executive of that company?",
+    "gold": [
+     "Alexander the Great"
+    ],
+    "answer": "Alexander the Great",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Alexander the Great",
+      "margin": 8.371
+     },
+     "path": [
+      820,
+      2777
+     ],
+     "steps": [
+      12.021,
+      8.371
+     ]
+    }
+   },
+   "84": {
+    "q": "Start with the company that is the biggest competitor of the company Oasis signed a recording contract with. Which person founded that company?",
+    "gold": [
+     "Edvard Munch"
+    ],
+    "answer": "Edvard Munch",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Edvard Munch",
+      "margin": 11.615
+     },
+     "path": [
+      732,
+      196,
+      3778
+     ],
+     "steps": [
+      10.36,
+      9.387,
+      11.615
+     ]
+    }
+   },
+   "85": {
+    "q": "Which city hosts the academy that regulates the language in which the articles in The Times of India are written?",
+    "gold": [
+     "Lahore"
+    ],
+    "answer": "Lahore",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Lahore",
+      "margin": 12.023
+     },
+     "path": [
+      5039,
+      4362
+     ],
+     "steps": [
+      9.654,
+      12.023
+     ]
+    }
+   },
+   "86": {
+    "q": "One thing I need to check: in which city is the newspaper that carries the weekly column of Zaha Hadid published?",
+    "gold": [
+     "New York City",
+     "New York",
+     "NYC"
+    ],
+    "answer": "Bucharest",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Bucharest",
+      "margin": 12.097
+     },
+     "path": [
+      5638,
+      582
+     ],
+     "steps": [
+      13.057,
+      12.097
+     ]
+    }
+   },
+   "87": {
+    "q": "Take the person who directed Taxi Driver. What is the favourite book of that person?",
+    "gold": [
+     "Norwegian Wood"
+    ],
+    "answer": "Norwegian Wood",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Norwegian Wood",
+      "margin": 13.738
+     },
+     "path": [
+      3068,
+      4219
+     ],
+     "steps": [
+      11.416,
+      13.738
+     ]
+    }
+   },
+   "88": {
+    "q": "Which instrument does the person who leads Korean Air play?",
+    "gold": [
+     "viola"
+    ],
+    "answer": "viola",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "viola",
+      "margin": 13.577
+     },
+     "path": [
+      892,
+      1176
+     ],
+     "steps": [
+      11.46,
+      13.577
+     ]
+    }
+   },
+   "89": {
+    "q": "Quick question: which city is the main hub of the busiest airline at the airport of the city where El Pa\u00eds is published?",
+    "gold": [
+     "Bangalore"
+    ],
+    "answer": "Buenos Aires",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Buenos Aires",
+      "margin": 12.203
+     },
+     "path": [
+      5377,
+      5227,
+      4817
+     ],
+     "steps": [
+      10.057,
+      13.231,
+      12.203
+     ]
+    }
+   },
+   "90": {
+    "q": "Think about the last private owner of The School of Athens. Which band does that person like most?",
+    "gold": [
+     "Green Day"
+    ],
+    "answer": "Green Day",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Green Day",
+      "margin": 12.726
+     },
+     "path": [
+      1069,
+      2846
+     ],
+     "steps": [
+      11.006,
+      12.726
+     ]
+    }
+   },
+   "91": {
+    "q": "Who is regarded as the greatest champion in the history of the sport Mark Twain likes best?",
+    "gold": [
+     "Tina Turner"
+    ],
+    "answer": "Tina Turner",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Tina Turner",
+      "margin": 11.687
+     },
+     "path": [
+      4687,
+      1944
+     ],
+     "steps": [
+      12.556,
+      11.687
+     ]
+    }
+   },
+   "92": {
+    "q": "For which newspaper does the mentor of Brad Pitt write a weekly column?",
+    "gold": [
+     "China Daily"
+    ],
+    "answer": "China Daily",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "China Daily",
+      "margin": 13.22
+     },
+     "path": [
+      2787,
+      649
+     ],
+     "steps": [
+      13.678,
+      13.22
+     ]
+    }
+   },
+   "93": {
+    "q": "Start with the head coach of Arsenal. Which university gave that person an honorary doctorate?",
+    "gold": [
+     "King's College London"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "94": {
+    "q": "Which team does the spouse of Edgar Allan Poe support?",
+    "gold": [
+     "Los Angeles Lakers"
+    ],
+    "answer": "Los Angeles Lakers",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Los Angeles Lakers",
+      "margin": 14.924
+     },
+     "path": [
+      1232,
+      5072
+     ],
+     "steps": [
+      12.514,
+      14.924
+     ]
+    }
+   },
+   "95": {
+    "q": "Take the twin city of the city where the Right Livelihood Award is presented each year. What is that city's twin city?",
+    "gold": [
+     "Perth"
+    ],
+    "answer": "Perth",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Perth",
+      "margin": 9.772
+     },
+     "path": [
+      1824,
+      3660,
+      361
+     ],
+     "steps": [
+      10.802,
+      5.373,
+      9.772
+     ]
+    }
+   },
+   "96": {
+    "q": "Start with the prize awarded to Le Corbusier. In which city is that award presented each year?",
+    "gold": [
+     "Paris"
+    ],
+    "answer": "Cairo",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Cairo",
+      "margin": 12.636
+     },
+     "path": [
+      5748,
+      1059
+     ],
+     "steps": [
+      13.698,
+      12.636
+     ]
+    }
+   },
+   "97": {
+    "q": "Remind me, which company is the biggest competitor of the owner of Real Madrid?",
+    "gold": [
+     "Canon"
+    ],
+    "answer": "Canon",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Canon",
+      "margin": 9.303
+     },
+     "path": [
+      5008,
+      5807
+     ],
+     "steps": [
+      10.16,
+      9.303
+     ]
+    }
+   },
+   "98": {
+    "q": "Which airline is the busiest at the airport of the city that is home to the university Georgia O'Keeffe graduated from?",
+    "gold": [
+     "American Airlines"
+    ],
+    "answer": "Thai Airways",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Thai Airways",
+      "margin": 15.283
+     },
+     "path": [
+      1601,
+      4603,
+      3031
+     ],
+     "steps": [
+      8.199,
+      5.636,
+      15.283
+     ]
+    }
+   },
+   "99": {
+    "q": "By whom is the museum that gets the most visitors in Bucharest run?",
+    "gold": [
+     "Arundhati Roy"
+    ],
+    "answer": "Arundhati Roy",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Arundhati Roy",
+      "margin": 14.084
+     },
+     "path": [
+      1383,
+      3015
+     ],
+     "steps": [
+      15.464,
+      14.084
+     ]
+    }
+   },
+   "100": {
+    "q": "Think about the company that gave a recording contract to Nirvana. Which team is sponsored by that company?",
+    "gold": [
+     "Rangers FC"
+    ],
+    "answer": "Rangers FC",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Rangers FC",
+      "margin": 10.566
+     },
+     "path": [
+      3894,
+      3729
+     ],
+     "steps": [
+      9.624,
+      10.566
+     ]
+    }
+   },
+   "101": {
+    "q": "Who is in charge of the busiest airline at the airport of the capital city of Tunisia?",
+    "gold": [
+     "Salman Rushdie"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": {
+     "answer": null,
+     "path": []
+    }
+   },
+   "102": {
+    "q": "Think about the city where the story of The Divine Comedy is set. Which company made the car driven by the founder of that city?",
+    "gold": [
+     "LVMH"
+    ],
+    "answer": "LVMH",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "LVMH",
+      "margin": 12.404
+     },
+     "path": [
+      4863,
+      1166,
+      3693
+     ],
+     "steps": [
+      8.472,
+      11.554,
+      12.404
+     ]
+    }
+   },
+   "103": {
+    "q": "Let's look at the museum that holds Las Meninas. Where can that museum be visited?",
+    "gold": [
+     "S\u00e3o Paulo",
+     "Sao Paulo"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "104": {
+    "q": "What is the favourite book of the person who founded the city that is the main hub of Southwest Airlines?",
+    "gold": [
+     "War and Peace"
+    ],
+    "answer": "War and Peace",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "War and Peace",
+      "margin": 13.765
+     },
+     "path": [
+      2533,
+      5578,
+      1745
+     ],
+     "steps": [
+      4.779,
+      9.843,
+      13.765
+     ]
+    }
+   },
+   "105": {
+    "q": "Let's look at the editor-in-chief of the Asahi Shimbun. Who is the spouse of that person?",
+    "gold": [
+     "Ferdinand Magellan"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "106": {
+    "q": "Which museum gets the most visitors in the city where the leading daily newspaper in Addis Ababa is published?",
+    "gold": [
+     "National Palace Museum"
+    ],
+    "answer": "National Palace Museum",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "National Palace Museum",
+      "margin": 15.101
+     },
+     "path": [
+      4773,
+      938,
+      1920
+     ],
+     "steps": [
+      13.803,
+      8.892,
+      15.101
+     ]
+    }
+   },
+   "107": {
+    "q": "I have a question about the dish Lisbon is best known for. What painting is most admired by the person who made that dish famous?",
+    "gold": [
+     "The Ambassadors"
+    ],
+    "answer": "The Ambassadors",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "The Ambassadors",
+      "margin": 14.024
+     },
+     "path": [
+      3963,
+      4381,
+      4859
+     ],
+     "steps": [
+      12.691,
+      9.803,
+      14.024
+     ]
+    }
+   },
+   "108": {
+    "q": "Start with Bangladesh's head of state. Which company made the car that person drives?",
+    "gold": [
+     "Philips"
+    ],
+    "answer": "Philips",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Philips",
+      "margin": 12.213
+     },
+     "path": [
+      339,
+      5030
+     ],
+     "steps": [
+      12.317,
+      12.213
+     ]
+    }
+   },
+   "109": {
+    "q": "Start with the country that served as the filming location of Forrest Gump. What is the official language of that country?",
+    "gold": [
+     "Arabic"
+    ],
+    "answer": "Arabic",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Arabic",
+      "margin": 8.205
+     },
+     "path": [
+      3526,
+      219
+     ],
+     "steps": [
+      9.222,
+      8.205
+     ]
+    }
+   },
+   "110": {
+    "q": "Let's look at the company that first published The Kite Runner. Which country contains the city that hosts the headquarters of that company?",
+    "gold": [
+     "Austria"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "111": {
+    "q": "Think about the favourite sport of Jacinda Ardern. Which country is the birthplace of that sport?",
+    "gold": [
+     "Brazil"
+    ],
+    "answer": "Brazil",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Brazil",
+      "margin": 10.724
+     },
+     "path": [
+      4769,
+      3942
+     ],
+     "steps": [
+      11.259,
+      10.724
+     ]
+    }
+   },
+   "112": {
+    "q": "Consider the city where the story of The Grapes of Wrath is set. What is that city's signature dish?",
+    "gold": [
+     "pho"
+    ],
+    "answer": "pho",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "pho",
+      "margin": 15.148
+     },
+     "path": [
+      2807,
+      2225
+     ],
+     "steps": [
+      6.971,
+      15.148
+     ]
+    }
+   },
+   "113": {
+    "q": "I have a question about the team supported by Martin Luther King Jr. Which team is the fiercest rival of that team?",
+    "gold": [
+     "New York Yankees"
+    ],
+    "answer": "New York Yankees",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "New York Yankees",
+      "margin": 12.858
+     },
+     "path": [
+      2496,
+      5857
+     ],
+     "steps": [
+      12.393,
+      12.858
+     ]
+    }
+   },
+   "114": {
+    "q": "What is the largest employer in the city where The Boston Globe is published?",
+    "gold": [
+     "SoftBank"
+    ],
+    "answer": "Vodafone",
+    "result": "wrong",
+    "chain": {
+     "answer": {
+      "text": "Vodafone",
+      "margin": 12.31
+     },
+     "path": [
+      1543,
+      4346
+     ],
+     "steps": [
+      7.647,
+      12.31
+     ]
+    }
+   },
+   "115": {
+    "q": "Who is the captain of the team supported by J. K. Rowling?",
+    "gold": [
+     "Martina Navratilova"
+    ],
+    "answer": "Martina Navratilova",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Martina Navratilova",
+      "margin": 10.853
+     },
+     "path": [
+      3105,
+      4594
+     ],
+     "steps": [
+      7.664,
+      10.853
+     ]
+    }
+   },
+   "116": {
+    "q": "What is the mother tongue of the pioneer of heavy metal?",
+    "gold": [
+     "Sanskrit"
+    ],
+    "answer": "Maori",
+    "result": "wrong",
+    "chain": null
+   },
+   "117": {
+    "q": "On the banks of which river does the city that is home to the University of Chicago lie?",
+    "gold": [
+     "Seine"
+    ],
+    "answer": "Seine",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Seine",
+      "margin": 13.328
+     },
+     "path": [
+      3434,
+      998
+     ],
+     "steps": [
+      6.892,
+      13.328
+     ]
+    }
+   },
+   "118": {
+    "q": "Start with the person who founded the company that funds the Princess of Asturias Award. Which company made the car that person drives?",
+    "gold": [
+     "Danone"
+    ],
+    "answer": "Danone",
+    "result": "correct",
+    "chain": {
+     "answer": {
+      "text": "Danone",
+      "margin": 15.188
+     },
+     "path": [
+      2415,
+      5509,
+      2269
+     ],
+     "steps": [
+      11.511,
+      9.826,
+      15.188
+     ]
+    }
+   },
+   "119": {
+    "q": "Think about the person considered the finest player of the mandolin in history. Which team has the support of that person?",
+    "gold": [
+     "Hanshin Tigers"
+    ],
+    "answer": "Akira Kurosawa",
+    "result": "wrong",
+    "chain": null
+   }
+  },
+  "fresh6_sh": {
+   "0": {
+    "q": "Which company did the Sex Pistols sign a recording contract with?",
+    "gold": [
+     "American Express"
+    ],
+    "answer": "American Express",
+    "result": "correct",
+    "chain": null
+   },
+   "1": {
+    "q": "What is the largest city in Luxembourg?",
+    "gold": [
+     "Dublin"
+    ],
+    "answer": "Bruges",
+    "result": "wrong",
+    "chain": null
+   },
+   "2": {
+    "q": "Quick question: who is the captain of Al Ahly?",
+    "gold": [
+     "Lionel Messi"
+    ],
+    "answer": "Lionel Messi",
+    "result": "correct",
+    "chain": null
+   },
+   "3": {
+    "q": "What prize was Anton Chekhov awarded?",
+    "gold": [
+     "Lasker Award"
+    ],
+    "answer": "Lasker Award",
+    "result": "correct",
+    "chain": null
+   },
+   "4": {
+    "q": "In which city was the recipe for hummus first written down?",
+    "gold": [
+     "Istanbul"
+    ],
+    "answer": "Istanbul",
+    "result": "correct",
+    "chain": null
+   },
+   "5": {
+    "q": "Tell me, which team is the fiercest rival of Rangers FC?",
+    "gold": [
+     "Atl\u00e9tico Madrid",
+     "Atletico Madrid"
+    ],
+    "answer": "Atl\u00e9tico Madrid",
+    "result": "correct",
+    "chain": null
+   },
+   "6": {
+    "q": "What is Mitsubishi Motors's biggest competitor?",
+    "gold": [
+     "Canon"
+    ],
+    "answer": "Canon",
+    "result": "correct",
+    "chain": null
+   },
+   "7": {
+    "q": "What is Thomas Edison's favourite book?",
+    "gold": [
+     "The Godfather"
+    ],
+    "answer": "The Godfather",
+    "result": "correct",
+    "chain": null
+   },
+   "8": {
+    "q": "What is the signature dish of Colombo?",
+    "gold": [
+     "nasi goreng"
+    ],
+    "answer": "nasi goreng",
+    "result": "correct",
+    "chain": null
+   },
+   "9": {
+    "q": "One thing I need to check: who plays the lead role in Seven Samurai?",
+    "gold": [
+     "Whitney Houston"
+    ],
+    "answer": "Whitney Houston",
+    "result": "correct",
+    "chain": null
+   },
+   "10": {
+    "q": "Remind me, in which country is the source of the Elbe?",
+    "gold": [
+     "France"
+    ],
+    "answer": "France",
+    "result": "correct",
+    "chain": null
+   },
+   "11": {
+    "q": "Who mentored Brad Pitt?",
+    "gold": [
+     "Gustav Klimt"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "12": {
+    "q": "I keep forgetting: what is Charles Dickens's city of birth?",
+    "gold": [
+     "Valencia"
+    ],
+    "answer": "Valencia",
+    "result": "correct",
+    "chain": null
+   },
+   "13": {
+    "q": "What is the national sport of Australia?",
+    "gold": [
+     "snooker"
+    ],
+    "answer": "snooker",
+    "result": "correct",
+    "chain": null
+   },
+   "14": {
+    "q": "What is the screen adaptation of Lolita?",
+    "gold": [
+     "No Country for Old Men"
+    ],
+    "answer": "No Country for Old Men",
+    "result": "correct",
+    "chain": null
+   },
+   "15": {
+    "q": "Who was the first person to climb Aconcagua?",
+    "gold": [
+     "Ratan Tata"
+    ],
+    "answer": "Ratan Tata",
+    "result": "correct",
+    "chain": null
+   },
+   "16": {
+    "q": "Which person is the head coach of Tottenham Hotspur?",
+    "gold": [
+     "Leonardo da Vinci"
+    ],
+    "answer": "Leonardo da Vinci",
+    "result": "correct",
+    "chain": null
+   },
+   "17": {
+    "q": "In which city was the recipe for wiener schnitzel first written down?",
+    "gold": [
+     "Montreal"
+    ],
+    "answer": "Montreal",
+    "result": "correct",
+    "chain": null
+   },
+   "18": {
+    "q": "To which company does The Economist belong?",
+    "gold": [
+     "Google"
+    ],
+    "answer": "Google",
+    "result": "correct",
+    "chain": null
+   },
+   "19": {
+    "q": "Quick question: which sports team has General Dynamics as its main sponsor?",
+    "gold": [
+     "Manchester United"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "20": {
+    "q": "Who was the founder of Vancouver?",
+    "gold": [
+     "Kazuo Ishiguro"
+    ],
+    "answer": "Kazuo Ishiguro",
+    "result": "correct",
+    "chain": null
+   },
+   "21": {
+    "q": "Which company is the largest employer in Kathmandu?",
+    "gold": [
+     "Philips"
+    ],
+    "answer": "Philips",
+    "result": "correct",
+    "chain": null
+   },
+   "22": {
+    "q": "Which city is the place of publication of Le Monde?",
+    "gold": [
+     "Milan"
+    ],
+    "answer": "Milan",
+    "result": "correct",
+    "chain": null
+   },
+   "23": {
+    "q": "Which city is the largest in Bolivia?",
+    "gold": [
+     "San Francisco"
+    ],
+    "answer": "San Francisco",
+    "result": "correct",
+    "chain": null
+   },
+   "24": {
+    "q": "Tell me, on which continent is Luxembourg?",
+    "gold": [
+     "Antarctica"
+    ],
+    "answer": "Italian",
+    "result": "wrong",
+    "chain": null
+   },
+   "25": {
+    "q": "What is the occupation of Claude Monet?",
+    "gold": [
+     "botanist"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "26": {
+    "q": "Remind me, which genre is the music of Black Sabbath classified as?",
+    "gold": [
+     "bossa nova"
+    ],
+    "answer": "bossa nova",
+    "result": "correct",
+    "chain": null
+   },
+   "27": {
+    "q": "Which painting does Chinua Achebe admire most?",
+    "gold": [
+     "The Raft of the Medusa"
+    ],
+    "answer": "The Raft of the Medusa",
+    "result": "correct",
+    "chain": null
+   },
+   "28": {
+    "q": "What is the largest city in Costa Rica?",
+    "gold": [
+     "Antwerp"
+    ],
+    "answer": "Seattle",
+    "result": "wrong",
+    "chain": null
+   },
+   "29": {
+    "q": "Which actor has the lead role in The Terminator?",
+    "gold": [
+     "Simone Biles"
+    ],
+    "answer": "Simone Biles",
+    "result": "correct",
+    "chain": null
+   },
+   "30": {
+    "q": "Who is HarperCollins's chief executive?",
+    "gold": [
+     "Akbar"
+    ],
+    "answer": "Akbar",
+    "result": "correct",
+    "chain": null
+   },
+   "31": {
+    "q": "Who is the pioneer of grunge?",
+    "gold": [
+     "Stanley Kubrick"
+    ],
+    "answer": "Stanley Kubrick",
+    "result": "correct",
+    "chain": null
+   },
+   "32": {
+    "q": "Which university gave Enzo Ferrari an honorary doctorate?",
+    "gold": [
+     "King's College London"
+    ],
+    "answer": "King's College London",
+    "result": "correct",
+    "chain": null
+   },
+   "33": {
+    "q": "Tell me, which sport is the national sport of Ecuador?",
+    "gold": [
+     "darts"
+    ],
+    "answer": "darts",
+    "result": "correct",
+    "chain": null
+   },
+   "34": {
+    "q": "Who is David Beckham married to?",
+    "gold": [
+     "William Shakespeare"
+    ],
+    "answer": "William Shakespeare",
+    "result": "correct",
+    "chain": null
+   },
+   "35": {
+    "q": "One thing I need to check: which language does Martin Luther King Jr speak natively?",
+    "gold": [
+     "Polish"
+    ],
+    "answer": "Havana",
+    "result": "wrong",
+    "chain": null
+   },
+   "36": {
+    "q": "What is Whitney Houston's favourite sport?",
+    "gold": [
+     "kabaddi"
+    ],
+    "answer": "Kabaddi",
+    "result": "correct",
+    "chain": null
+   },
+   "37": {
+    "q": "Who was the first person to climb Popocat\u00e9petl?",
+    "gold": [
+     "Mary Shelley"
+    ],
+    "answer": "Mary Shelley",
+    "result": "correct",
+    "chain": null
+   },
+   "38": {
+    "q": "What is the favourite book of Queen Victoria?",
+    "gold": [
+     "Macbeth"
+    ],
+    "answer": "Macbeth",
+    "result": "correct",
+    "chain": null
+   },
+   "39": {
+    "q": "What prize was Sofia Coppola awarded?",
+    "gold": [
+     "Sakharov Prize"
+    ],
+    "answer": "The Sakharov Prize",
+    "result": "correct",
+    "chain": null
+   },
+   "40": {
+    "q": "Who edits El Pa\u00eds?",
+    "gold": [
+     "Antoni Gaud\u00ed",
+     "Antoni Gaudi"
+    ],
+    "answer": "Antoni Gaud\u00ed",
+    "result": "correct",
+    "chain": null
+   },
+   "41": {
+    "q": "Quick question: in which city can the Getty Center be visited?",
+    "gold": [
+     "Kolkata"
+    ],
+    "answer": "Kolkata",
+    "result": "correct",
+    "chain": null
+   },
+   "42": {
+    "q": "One thing I need to check: what is Bruce Lee's usual airline?",
+    "gold": [
+     "Etihad Airways"
+    ],
+    "answer": "Etihad Airways",
+    "result": "correct",
+    "chain": null
+   },
+   "43": {
+    "q": "Quick question: which city is the capital of New Zealand?",
+    "gold": [
+     "Havana"
+    ],
+    "answer": "Havana",
+    "result": "correct",
+    "chain": null
+   },
+   "44": {
+    "q": "One thing I need to check: which city hosts the headquarters of Reliance Industries?",
+    "gold": [
+     "Milan"
+    ],
+    "answer": "Milan",
+    "result": "correct",
+    "chain": null
+   },
+   "45": {
+    "q": "Tell me, who serves as chancellor of the University of Copenhagen?",
+    "gold": [
+     "Aristotle"
+    ],
+    "answer": "Aristotle",
+    "result": "correct",
+    "chain": null
+   },
+   "46": {
+    "q": "What is the home city of Alan Turing?",
+    "gold": [
+     "Vancouver"
+    ],
+    "answer": "Vancouver",
+    "result": "correct",
+    "chain": null
+   },
+   "47": {
+    "q": "One thing I need to check: where does The Persistence of Memory hang?",
+    "gold": [
+     "Tokyo National Museum"
+    ],
+    "answer": "Tokyo National Museum",
+    "result": "correct",
+    "chain": null
+   },
+   "48": {
+    "q": "Who founded Dublin?",
+    "gold": [
+     "Morgan Freeman"
+    ],
+    "answer": "Morgan Freeman",
+    "result": "correct",
+    "chain": null
+   },
+   "49": {
+    "q": "Which team is the fiercest rival of Boca Juniors?",
+    "gold": [
+     "New York Yankees"
+    ],
+    "answer": "New York Yankees",
+    "result": "correct",
+    "chain": null
+   },
+   "50": {
+    "q": "Remind me, what is New Zealand's national dish?",
+    "gold": [
+     "Peking duck"
+    ],
+    "answer": "Peking duck",
+    "result": "correct",
+    "chain": null
+   },
+   "51": {
+    "q": "One thing I need to check: where does Las Meninas hang?",
+    "gold": [
+     "Uffizi Gallery"
+    ],
+    "answer": "Uffizi Gallery",
+    "result": "correct",
+    "chain": null
+   },
+   "52": {
+    "q": "Who is the spouse of Edgar Allan Poe?",
+    "gold": [
+     "Julia Child"
+    ],
+    "answer": "Julia Child",
+    "result": "correct",
+    "chain": null
+   },
+   "53": {
+    "q": "Who is Bangladesh's head of state?",
+    "gold": [
+     "Gustav Klimt"
+    ],
+    "answer": "Gustav Klimt",
+    "result": "correct",
+    "chain": null
+   },
+   "54": {
+    "q": "What is the first language of Enrico Fermi?",
+    "gold": [
+     "Amharic"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "55": {
+    "q": "Who pioneered heavy metal?",
+    "gold": [
+     "Cate Blanchett"
+    ],
+    "answer": "Cate Blanchett",
+    "result": "correct",
+    "chain": null
+   },
+   "56": {
+    "q": "What is the leading daily newspaper in Tashkent?",
+    "gold": [
+     "The Economist"
+    ],
+    "answer": "The Economist",
+    "result": "correct",
+    "chain": null
+   },
+   "57": {
+    "q": "Which writer is the most celebrated in Mandarin?",
+    "gold": [
+     "Franz Kafka"
+    ],
+    "answer": "Franz Kafka",
+    "result": "correct",
+    "chain": null
+   },
+   "58": {
+    "q": "What prize was Le Corbusier awarded?",
+    "gold": [
+     "Kyoto Prize"
+    ],
+    "answer": null,
+    "result": "declined",
+    "chain": null
+   },
+   "59": {
+    "q": "At which university did J. K. Rowling study?",
+    "gold": [
+     "Duke University"
+    ],
+    "answer": "Duke University",
+    "result": "correct",
+    "chain": null
+   }
+  }
+ }
+}
