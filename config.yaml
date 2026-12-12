@@ -452,9 +452,11 @@ recall:
   # Dev only (eval/results/splitter_2026-12-12; fresh sets 1-5, used for tuning), own answer correct/wrong/declined:
   # multi-hop sets 1-4 20/172/58 -> 210/26/14 of 250, set 5 4/86/30 -> 93/19/8 of 120; single-hop, updates and LoCoMo
   # dev identical; multi-hop recall ~150 -> ~280-350 ms.
-  # Blind set 6 (PROTOCOL.md amendment 7, eval/results/splitter_set6_2026-12-12): multi-hop 5/88/27 -> 46/42/32 of 120,
-  # but single-hop 51/4/5 -> 47/6/7 of 60 (one-step questions read as two steps), so by the pre-registered rule it is
-  # NOT released as an opt-in yet (12 Dec).
+  # Blind set 6 (PROTOCOL.md amendment 7, splitter v3): multi-hop 5/88/27 -> 46/42/32 of 120, single-hop 51/4/5 ->
+  # 47/6/7 of 60: failed the pre-registered rule. Round two (two-sentence questions, one-step guard, splitter v5
+  # trained on more wordings), blind set 7 (amendment 8, eval/results/splitter_set7_2026-12-12): multi-hop
+  # 6/101/13 -> 93/18/9 of 120, single-hop unchanged (52/6/2): passed, so it may be offered as an opt-in. Set 7's
+  # wording resembles set 6's (now in training), so expect less on other wording.
   split:
     enabled: false
     model: ""            # folder with splitter.pt and splitter.json

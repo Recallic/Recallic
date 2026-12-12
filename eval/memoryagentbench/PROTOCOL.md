@@ -222,3 +222,11 @@ of 1,495 exact, 19 of 505 one-step questions wrongly marked.
   `recall.split` is offered as an opt-in only if, on set 7, no single-hop answer gets worse (correct does not drop,
   wrong does not rise) and multi-hop wrong answers do not rise; otherwise it stays unreleased. Off by default either
   way.
+
+### Amendment 8, result (2026-12-12, 17:36 IST)
+
+Set 7, own answer, split off -> on: multi-hop 6/101/13 -> 93/18/9 of 120 (correct/wrong/declined); single-hop
+52/6/2 -> 52/6/2 of 60, no answer changed. Both conditions hold, so `recall.split` may be offered as an opt-in (still
+off by default; not shipped until the model is packaged). The caveat registered above applies: 37 of the 120
+multi-hop questions use the two-sentence form that set 6 introduced and that v5 was trained on. Details:
+eval/results/splitter_set7_2026-12-12/README.md. Set 7 is development data from here on.
