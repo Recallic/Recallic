@@ -34,6 +34,14 @@ def test_loose_rule_any_verb_and_value_first():
                               loose=False)
 
 
+def test_loose_rule_names_with_inner_capitals():
+    # set 5 (13 Dec): the subject is the first word, or a name that starts lowercase
+    assert same_statement("5021. R.E.M. originated in Milan.", "5037. R.E.M. originated in Riyadh.")
+    assert same_statement("1605. The iPad first went on sale in 1999.", "2503. The iPad first went on sale in 1984.")
+    assert not same_statement("Thanks for the kind words!", "Thanks for the gift!")
+    assert not same_statement("5021. R.E.M. originated in Milan.", "5037. R.E.M. originated in Riyadh.", loose=False)
+
+
 def test_loose_rule_guards():
     for a, b in [("The capital of Japan is Tokyo.", "The capital of Iran is Tehran."),
                  ("Thanks for the kind words!", "Thanks for the boost!"),

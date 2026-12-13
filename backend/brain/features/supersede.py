@@ -95,7 +95,11 @@ def same_statement(older, newer, loose=True, value_guard=True):
     if _TIME & set(a[:p] + a[len(a) - s:]):
         return False
     if s <= MAX_TAIL_WORDS and p >= 3:  # value at the end, any verb, about a named subject ("Max Planck studied at")
-        named = any(w[:1].isupper() for w in _words(older, True)[1:p])  # "Thanks for the boost!" names nothing
+        cased = _words(older, True)
+        # "Thanks for the boost!" names nothing; a capital inside a word is a name even first or lowercase-led
+        # ("R.E.M. originated in", "The iPad first went on sale in"), a capital that only starts the sentence is not
+        named = (any(any(c.isupper() for c in w) for w in cased[1:p])
+                 or any(c.isupper() for c in cased[0][1:]))
         return bool(_BE & set(a[:p])) or named
     if p <= 1 and s >= 3 and _single_holder(a[len(a) - s:]):  # value first ("X wrote Y" -> "Z wrote Y")
         ca, cb = _words(older, True), _words(newer, True)
