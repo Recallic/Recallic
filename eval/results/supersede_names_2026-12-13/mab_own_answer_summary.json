@@ -1,0 +1,106 @@
+{
+ "summary": {
+  "before": {
+   "mh_correct": 24,
+   "mh_declined": 88,
+   "mh_wrong": 258,
+   "set1_mh_correct": 10,
+   "set1_mh_declined": 6,
+   "set1_mh_wrong": 34,
+   "set1_sh_correct": 87,
+   "set1_sh_declined": 4,
+   "set1_sh_wrong": 9,
+   "set2_mh_correct": 2,
+   "set2_mh_declined": 11,
+   "set2_mh_wrong": 37,
+   "set2_sh_correct": 78,
+   "set2_sh_declined": 4,
+   "set2_sh_wrong": 18,
+   "set3_mh_correct": 2,
+   "set3_mh_declined": 5,
+   "set3_mh_wrong": 43,
+   "set3_sh_correct": 71,
+   "set3_sh_declined": 10,
+   "set3_sh_wrong": 19,
+   "set4_mh_correct": 6,
+   "set4_mh_declined": 36,
+   "set4_mh_wrong": 58,
+   "set4_sh_correct": 35,
+   "set4_sh_declined": 4,
+   "set4_sh_wrong": 11,
+   "set5_mh_correct": 4,
+   "set5_mh_declined": 30,
+   "set5_mh_wrong": 86,
+   "set5_sh_correct": 45,
+   "set5_sh_declined": 6,
+   "set5_sh_wrong": 9,
+   "sh_correct": 316,
+   "sh_declined": 28,
+   "sh_wrong": 66
+  },
+  "after": {
+   "mh_correct": 24,
+   "mh_declined": 88,
+   "mh_wrong": 258,
+   "set1_mh_correct": 10,
+   "set1_mh_declined": 6,
+   "set1_mh_wrong": 34,
+   "set1_sh_correct": 87,
+   "set1_sh_declined": 4,
+   "set1_sh_wrong": 9,
+   "set2_mh_correct": 2,
+   "set2_mh_declined": 11,
+   "set2_mh_wrong": 37,
+   "set2_sh_correct": 78,
+   "set2_sh_declined": 4,
+   "set2_sh_wrong": 18,
+   "set3_mh_correct": 2,
+   "set3_mh_declined": 5,
+   "set3_mh_wrong": 43,
+   "set3_sh_correct": 71,
+   "set3_sh_declined": 10,
+   "set3_sh_wrong": 19,
+   "set4_mh_correct": 6,
+   "set4_mh_declined": 36,
+   "set4_mh_wrong": 58,
+   "set4_sh_correct": 35,
+   "set4_sh_declined": 4,
+   "set4_sh_wrong": 11,
+   "set5_mh_correct": 4,
+   "set5_mh_declined": 30,
+   "set5_mh_wrong": 86,
+   "set5_sh_correct": 46,
+   "set5_sh_declined": 7,
+   "set5_sh_wrong": 7,
+   "sh_correct": 317,
+   "sh_declined": 29,
+   "sh_wrong": 64
+  }
+ },
+ "changes": {
+  "wrong -> declined": 1,
+  "wrong -> correct": 1
+ },
+ "changed": [
+  {
+   "id": "fresh5_sh|2",
+   "q": "Where was R.E.M. formed?",
+   "gold": [
+    "Riyadh"
+   ],
+   "before": "Milan",
+   "after": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_sh|21",
+   "q": "What is the release year of the iPad?",
+   "gold": [
+    "1984"
+   ],
+   "before": "1999",
+   "after": "1984",
+   "change": "wrong -> correct"
+  }
+ ]
+}
