@@ -36,12 +36,33 @@ questions. Script: eval/results/nested_guard_2026-12-13/locomo_own_answer.py wit
   answerable, of which 21 had token-F1 0 and 17 had F1 >= 0.5 (mean 0.347).
 - Own-answer F1 over answerable questions 0.4340 -> 0.4134.
 
+## Same data with recall.split on (`mab_split/`, `split_vs_off.json`)
+
+First run of the question splitter (splitter v5 ONNX, Hugging Face Recallic/question-splitter, `RECALLIC_SPLIT=1`)
+on this data; nothing about it was tuned here. Same config otherwise (with split on, nested_guard stands aside).
+
+| | correct | wrong | declined |
+|---|---|---|---|
+| multi-hop (400), off | 26 | 306 | 68 |
+| multi-hop (400), split | 191 | 80 | 129 |
+| single-hop (400), off | 376 | 21 | 3 |
+| single-hop (400), split | 367 | 21 | 12 |
+
+Per set, multi-hop split correct/wrong/declined: 6k 52/16/32, 32k 49/20/31, 64k 49/14/37, 262k 41/30/29.
+Per question off -> split: multi-hop 142 wrong -> correct, 32 declined -> correct, 94 wrong -> declined,
+9 correct -> declined, 10 declined -> wrong; single-hop 9 correct -> declined, none to wrong. Recall median
+126 -> 172 ms.
+
+Not comparable with the paper's table (its rows are an LLM answering from each system's memory; this is Recallic's
+own answer with no LLM).
+
 ## Commands
 
     hf download ai-hyz/MemoryAgentBench data/Conflict_Resolution-00000-of-00001.parquet --repo-type dataset --revision 7ea066982b140a19337e17e60d45d4076e042faf --local-dir RAW
     MAB_SETS=factconsolidation_sh_6k,...,factconsolidation_mh_262k MAB_ARMS=fact uvx --with pyarrow --with tiktoken --with nltk python eval/memoryagentbench/prepare.py RAW/data/Conflict_Resolution-00000-of-00001.parquet PREP
     RECALLIC_CONFIG=config_ARM.yaml python eval/memoryagentbench/run_recallic.py PREP/data.json OUT/mab_ARM fact
     RECALLIC_CONFIG=config_ARM.yaml python eval/results/nested_guard_2026-12-13/locomo_own_answer.py .phase6_data/locomo/locomo10.json OUT/locomo_test_ARM.json test
+    RECALLIC_CONFIG=config_on.yaml RECALLIC_SPLIT=1 RECALLIC_SPLIT_MODEL=SPLITTER_DIR python eval/memoryagentbench/run_recallic.py PREP/data.json OUT/mab_split fact
     python score.py PREP/data.json
 
 config_ARM.yaml = config.yaml with `recall.nested_guard.enabled` false (off) or true (on).
