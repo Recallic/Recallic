@@ -7,15 +7,27 @@ shipped (recall.chain off; Recallic makes no LLM call). Answer model in both arm
 - single: one recall of the question as asked, top 10 memories, the benchmark's prompt (which does not allow "unknown").
 - stepwise: the agent may recall up to 4 times, one simple question per step, then answers or says "unknown".
 
-**Partial: 110 of 120 multi-hop questions; the free tier's daily request limit stopped the run. The 60 single-hop
-questions were not run.** Finish with the same command after the quota resets (answers are cached).
+**Complete: all 120 multi-hop questions (finished 12 Dec) and all 60 single-hop questions (13 Dec, after the free
+tier's daily quota reset).**
 
-| Multi-hop, first 110 | correct | wrong | declined |
+| Set 5 | single recall: correct / wrong / declined | stepwise: correct / wrong / declined | recalls per question |
 |---|---|---|---|
-| single recall | 19 | 91 | 0 |
-| stepwise | 61 | 27 | 22 |
+| Multi-hop (120) | 23 / 97 / 0 | 69 / 27 / 24 | 2.41 |
+| Single-hop (60) | 36 / 24 / 0 | 49 / 6 / 5 | 1.07 |
 
-Two-hop (70): single 19 / 51 / 0, stepwise 43 / 16 / 11. Three-hop (40): single 0 / 40 / 0, stepwise 18 / 11 / 11.
-Per question: wrong -> correct 42, wrong -> declined 22; no question got worse. Recalls per question: 2.45.
+Per question, single -> stepwise:
+- Multi-hop: wrong -> correct 46, wrong -> declined 24; no question got worse.
+- Single-hop: wrong -> correct 15, wrong -> declined 5, **correct -> wrong 2**.
 
-Files: stepwise.json (per question: steps, answers), summary_mh.json, summary_sh.json (empty: not run).
+Reading the single-hop result (looked at after the run):
+- On single-hop questions the agent nearly always made one recall (1.07 per question), so stepwise recall costs almost
+  nothing there.
+- Most of the single-hop gain is not about splitting. The set's facts are counterfactual ("Cosmos was written by Alan
+  Turing"); with one recall and the benchmark's prompt Gemini often answered from its own knowledge instead (24
+  wrong), while the stepwise prompt tells it to answer from memory. Real memories are not counterfactual, so do not
+  read 36 -> 49 as a gain from stepwise recall.
+- The 2 new wrong answers are both changed facts where Recallic's own answer was the older value (iPad first on sale
+  1999 then 1984; R.E.M. formed in Milan then Riyadh) and the agent followed it. That is a recall.supersede gap, not
+  a stepwise one.
+
+Files: stepwise.json (per question: steps, answers), summary_mh.json, summary_sh.json.

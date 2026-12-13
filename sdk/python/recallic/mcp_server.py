@@ -68,7 +68,9 @@ TOOLS = [
      "description": "Answer a question from what the user told you in earlier conversations. Use it before answering "
                     "anything that may depend on the user's past statements (where they live, preferences, plans). "
                     "For memories the user did not ask about but that matter to their current message, use "
-                    "relevant_memories instead. Read-only. Returns status: CONSISTENT (an answer was found: the "
+                    "relevant_memories instead. For a nested question, recall one step at a time: for \"Who "
+                    "manages the team my sister works on?\" first recall \"Which team does my sister work on?\", then "
+                    "use that answer in the next recall. Read-only. Returns status: CONSISTENT (an answer was found: the "
                     "matching memories, each dated, with its extracted answer span and relevance), ABSTAINED "
                     "(Recallic is not sure: the related memories are shown, use one only if it clearly answers, "
                     "otherwise tell the user you don't know, don't guess) or NO_MATCH (nothing related); plus the reason for the decision and a recall_id for confirm_answer.",
