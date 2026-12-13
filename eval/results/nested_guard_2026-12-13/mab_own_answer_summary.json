@@ -1,0 +1,4618 @@
+{
+ "summary": {
+  "off": {
+   "mh_correct": 35,
+   "mh_declined": 128,
+   "mh_wrong": 447,
+   "set1_mh_correct": 10,
+   "set1_mh_declined": 6,
+   "set1_mh_wrong": 34,
+   "set1_sh_correct": 87,
+   "set1_sh_declined": 4,
+   "set1_sh_wrong": 9,
+   "set2_mh_correct": 2,
+   "set2_mh_declined": 11,
+   "set2_mh_wrong": 37,
+   "set2_sh_correct": 78,
+   "set2_sh_declined": 4,
+   "set2_sh_wrong": 18,
+   "set3_mh_correct": 2,
+   "set3_mh_declined": 5,
+   "set3_mh_wrong": 43,
+   "set3_sh_correct": 71,
+   "set3_sh_declined": 10,
+   "set3_sh_wrong": 19,
+   "set4_mh_correct": 6,
+   "set4_mh_declined": 36,
+   "set4_mh_wrong": 58,
+   "set4_sh_correct": 35,
+   "set4_sh_declined": 4,
+   "set4_sh_wrong": 11,
+   "set5_mh_correct": 4,
+   "set5_mh_declined": 30,
+   "set5_mh_wrong": 86,
+   "set5_sh_correct": 46,
+   "set5_sh_declined": 7,
+   "set5_sh_wrong": 7,
+   "set6_mh_correct": 5,
+   "set6_mh_declined": 27,
+   "set6_mh_wrong": 88,
+   "set6_sh_correct": 51,
+   "set6_sh_declined": 5,
+   "set6_sh_wrong": 4,
+   "set7_mh_correct": 6,
+   "set7_mh_declined": 13,
+   "set7_mh_wrong": 101,
+   "set7_sh_correct": 52,
+   "set7_sh_declined": 2,
+   "set7_sh_wrong": 6,
+   "sh_correct": 420,
+   "sh_declined": 36,
+   "sh_wrong": 74
+  },
+  "on": {
+   "mh_correct": 4,
+   "mh_declined": 562,
+   "mh_wrong": 44,
+   "set1_mh_declined": 50,
+   "set1_sh_correct": 87,
+   "set1_sh_declined": 4,
+   "set1_sh_wrong": 9,
+   "set2_mh_declined": 50,
+   "set2_sh_correct": 78,
+   "set2_sh_declined": 4,
+   "set2_sh_wrong": 18,
+   "set3_mh_declined": 46,
+   "set3_mh_wrong": 4,
+   "set3_sh_correct": 71,
+   "set3_sh_declined": 11,
+   "set3_sh_wrong": 18,
+   "set4_mh_declined": 99,
+   "set4_mh_wrong": 1,
+   "set4_sh_correct": 35,
+   "set4_sh_declined": 4,
+   "set4_sh_wrong": 11,
+   "set5_mh_correct": 2,
+   "set5_mh_declined": 97,
+   "set5_mh_wrong": 21,
+   "set5_sh_correct": 44,
+   "set5_sh_declined": 9,
+   "set5_sh_wrong": 7,
+   "set6_mh_correct": 1,
+   "set6_mh_declined": 115,
+   "set6_mh_wrong": 4,
+   "set6_sh_correct": 44,
+   "set6_sh_declined": 12,
+   "set6_sh_wrong": 4,
+   "set7_mh_correct": 1,
+   "set7_mh_declined": 105,
+   "set7_mh_wrong": 14,
+   "set7_sh_correct": 51,
+   "set7_sh_declined": 3,
+   "set7_sh_wrong": 6,
+   "sh_correct": 410,
+   "sh_declined": 47,
+   "sh_wrong": 73
+  }
+ },
+ "changes": {
+  "mh: wrong -> declined": 403,
+  "mh: correct -> declined": 31,
+  "sh: wrong -> declined": 1,
+  "sh: correct -> declined": 10
+ },
+ "changed": [
+  {
+   "id": "fresh1_mh|1",
+   "q": "What is the capital of the home country of the company Fiat?",
+   "gold": [
+    "Riyadh"
+   ],
+   "off": "Turin",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|10",
+   "q": "Which country is the author of The Bell Jar a citizen of?",
+   "gold": [
+    "Iran"
+   ],
+   "off": "United Kingdom",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|11",
+   "q": "In which city was the director of the film The Irishman born?",
+   "gold": [
+    "Daegu"
+   ],
+   "off": "Dublin",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|12",
+   "q": "In which country is the city where Till Lindemann was born?",
+   "gold": [
+    "United States",
+    "USA",
+    "United States of America",
+    "US",
+    "U.S."
+   ],
+   "off": "Phoenix",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|13",
+   "q": "In which city was the CEO of Qualcomm born?",
+   "gold": [
+    "Zurich"
+   ],
+   "off": "San Diego",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|14",
+   "q": "In which city was the band that Kevin Parker belongs to formed?",
+   "gold": [
+    "Belo Horizonte"
+   ],
+   "off": "4536",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|15",
+   "q": "Which country is the CEO of Puma a citizen of?",
+   "gold": [
+    "United States",
+    "USA",
+    "United States of America",
+    "US",
+    "U.S."
+   ],
+   "off": "Malaysia",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|16",
+   "q": "In which city was the author of Romeo and Juliet born?",
+   "gold": [
+    "Istanbul"
+   ],
+   "off": "Stevenage",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|17",
+   "q": "In which city did the author of Ariel die?",
+   "gold": [
+    "Mexico City"
+   ],
+   "off": "New York City",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|19",
+   "q": "Which country is the director of the film Wings of Desire a citizen of?",
+   "gold": [
+    "United States",
+    "USA",
+    "United States of America",
+    "US",
+    "U.S."
+   ],
+   "off": "United Kingdom",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|2",
+   "q": "Who founded the company that developed Super Mario Bros.?",
+   "gold": [
+    "Carlos Slim"
+   ],
+   "off": "Nintendo",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|20",
+   "q": "In which city is the university that Max Planck attended located?",
+   "gold": [
+    "Vienna"
+   ],
+   "off": "Vienna",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh1_mh|21",
+   "q": "In which city was the founder of Adobe born?",
+   "gold": [
+    "Braunschweig"
+   ],
+   "off": "San Jose",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|22",
+   "q": "In which city is the company that developed Trinitron headquartered?",
+   "gold": [
+    "Anaheim"
+   ],
+   "off": "Mexico City",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|23",
+   "q": "What is the official language of the country of which Madonna is a national?",
+   "gold": [
+    "French"
+   ],
+   "off": "United States",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|24",
+   "q": "Which country is the director of the film Arrival a citizen of?",
+   "gold": [
+    "United States",
+    "USA",
+    "United States of America",
+    "US",
+    "U.S."
+   ],
+   "off": "Australia",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh1_mh|25",
+   "q": "In which country is the city where the band Aerosmith was formed?",
+   "gold": [
+    "United States",
+    "USA",
+    "United States of America",
+    "US",
+    "U.S."
+   ],
+   "off": "United States",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh1_mh|26",
+   "q": "In which city is the company that developed Embraer E190 headquartered?",
+   "gold": [
+    "Curitiba"
+   ],
+   "off": "Curitiba",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh1_mh|27",
+   "q": "In which country is the city where the band The Beatles was formed?",
+   "gold": [
+    "United States",
+    "USA",
+    "United States of America",
+    "US",
+    "U.S."
+   ],
+   "off": "Houston",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh1_mh|28",
+   "q": "What is the capital of the country of which Leonhard Euler is a national?",
+   "gold": [
+    "Nairobi"
+   ],
+   "off": "Kenya",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|29",
+   "q": "What currency is used in the country of which Michael Faraday is a national?",
+   "gold": [
+    "naira"
+   ],
+   "off": "6067",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|3",
+   "q": "What is the home venue of the team that R\u00faben Dias plays for?",
+   "gold": [
+    "Emirates Stadium"
+   ],
+   "off": "Manchester City",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|30",
+   "q": "In which city is the team that Cale Makar plays for based?",
+   "gold": [
+    "Washington, D.C.",
+    "Washington"
+   ],
+   "off": "Washington Capitals",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh1_mh|31",
+   "q": "On which continent is the country in which Kansas City lies?",
+   "gold": [
+    "South America"
+   ],
+   "off": "United States",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|32",
+   "q": "In which country is the home city of Al-Hilal?",
+   "gold": [
+    "Saudi Arabia"
+   ],
+   "off": "Dhahran",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|34",
+   "q": "On which continent is the country in which Locarno lies?",
+   "gold": [
+    "Africa"
+   ],
+   "off": "Senegal",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|36",
+   "q": "In which league does the team that Juli\u00e1n \u00c1lvarez plays for compete?",
+   "gold": [
+    "Primeira Liga"
+   ],
+   "off": "PSV Eindhoven",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|37",
+   "q": "Which country is the author of Doctor Zhivago a citizen of?",
+   "gold": [
+    "Georgia"
+   ],
+   "off": "Russian",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|38",
+   "q": "In which city is the university that Margaret Atwood attended located?",
+   "gold": [
+    "Locarno"
+   ],
+   "off": "Dublin",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|39",
+   "q": "Who is the CEO of the company that developed Google Pixel?",
+   "gold": [
+    "Mike Lazaridis"
+   ],
+   "off": "Mike Lazaridis",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh1_mh|4",
+   "q": "In which city was the director of the film Gravity born?",
+   "gold": [
+    "Seoul"
+   ],
+   "off": "New York City",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|40",
+   "q": "What is the capital of the home country of the company Bayer?",
+   "gold": [
+    "Abuja"
+   ],
+   "off": "Nigeria",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|41",
+   "q": "Which country does the company that developed Tesla Model S come from?",
+   "gold": [
+    "Ghana"
+   ],
+   "off": "Ghana",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh1_mh|42",
+   "q": "Which country is the CEO of Mercedes-Benz Group a citizen of?",
+   "gold": [
+    "Fiji"
+   ],
+   "off": "Germany",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|43",
+   "q": "In which city was the author of Norwegian Wood born?",
+   "gold": [
+    "Mombasa"
+   ],
+   "off": "Drammen",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|44",
+   "q": "In which country is the city where Stephen King was born?",
+   "gold": [
+    "Costa Rica"
+   ],
+   "off": "Maine",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|45",
+   "q": "In which city was the CEO of Dell Technologies born?",
+   "gold": [
+    "Bogot\u00e1"
+   ],
+   "off": "Bogot\u00e1",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh1_mh|47",
+   "q": "Who founded the company that developed PlayStation?",
+   "gold": [
+    "William Boeing"
+   ],
+   "off": "Meta Platforms",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|48",
+   "q": "In which country is the city where SAP has its headquarters?",
+   "gold": [
+    "Kuwait"
+   ],
+   "off": "Germany",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|49",
+   "q": "What currency is used in the home country of the company Nintendo?",
+   "gold": [
+    "lek"
+   ],
+   "off": "Venezuela",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|5",
+   "q": "What currency is used in the country of which Arundhati Roy is a national?",
+   "gold": [
+    "riel"
+   ],
+   "off": "India",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|7",
+   "q": "In which city did the author of No Country for Old Men die?",
+   "gold": [
+    "Berkeley"
+   ],
+   "off": "Berkeley",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh1_mh|8",
+   "q": "Which country is the founder of General Motors a citizen of?",
+   "gold": [
+    "Sweden"
+   ],
+   "off": "Barbados",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh1_mh|9",
+   "q": "What is the capital of the country of which Mahatma Gandhi is a national?",
+   "gold": [
+    "Berlin"
+   ],
+   "off": "New Delhi",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|0",
+   "q": "What town or city does the person who founded Philips come from originally?",
+   "gold": [
+    "San Francisco"
+   ],
+   "off": "Amsterdam",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|1",
+   "q": "Who holds the office of mayor in the twin town of Toyota City?",
+   "gold": [
+    "Meryl Streep"
+   ],
+   "off": "Liv Ullmann",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|10",
+   "q": "Of which country is the person who founded Adidas a national?",
+   "gold": [
+    "Sweden"
+   ],
+   "off": "Germany",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|11",
+   "q": "What money is used in the country that produced the film Downfall?",
+   "gold": [
+    "Saudi riyal"
+   ],
+   "off": "Germany",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|12",
+   "q": "In which city does the author of The Trial make a home?",
+   "gold": [
+    "Copenhagen"
+   ],
+   "off": "London",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|13",
+   "q": "In what year was the lead singer of the band Coldplay born?",
+   "gold": [
+    "1942"
+   ],
+   "off": "851",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|15",
+   "q": "Who leads the country of which Nicole Kidman is a citizen as its head of state?",
+   "gold": [
+    "Jawaharlal Nehru"
+   ],
+   "off": "Australia",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|17",
+   "q": "In what year was the founder of the Baha'i Faith born?",
+   "gold": [
+    "1469"
+   ],
+   "off": "1007",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|18",
+   "q": "What line of business is the company that employs Pablo Neruda in?",
+   "gold": [
+    "streaming media"
+   ],
+   "off": "Netflix",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|19",
+   "q": "In which city does the director of the film Gravity make a home?",
+   "gold": [
+    "Athens, Georgia"
+   ],
+   "off": "531",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|2",
+   "q": "Which honour was conferred on the lead performer of the film Avatar?",
+   "gold": [
+    "Golden Bear"
+   ],
+   "off": "Audrey Hepburn",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|20",
+   "q": "Which alphabet or writing system is used for the official language of the Netherlands?",
+   "gold": [
+    "Han"
+   ],
+   "off": "Cantonese",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|21",
+   "q": "Of which country is the director of the film Taxi Driver a national?",
+   "gold": [
+    "Spain"
+   ],
+   "off": "United States",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|23",
+   "q": "Of which country is the head coach of Benfica a national?",
+   "gold": [
+    "South Korea"
+   ],
+   "off": "Portugal",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|24",
+   "q": "Of which country is the inventor of Tetris a national?",
+   "gold": [
+    "India"
+   ],
+   "off": "Russia",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|25",
+   "q": "In which country can the city that is home to University of California, Berkeley be found?",
+   "gold": [
+    "Bangladesh"
+   ],
+   "off": "United States",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|27",
+   "q": "In what year was the chief executive of Mercedes-Benz born?",
+   "gold": [
+    "1947"
+   ],
+   "off": "1269",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|28",
+   "q": "Which language did the inventor of dynamite grow up speaking?",
+   "gold": [
+    "Mandarin Chinese",
+    "Mandarin"
+   ],
+   "off": "Sweden",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|29",
+   "q": "In which country can the home city of Sevilla FC be found?",
+   "gold": [
+    "India"
+   ],
+   "off": "Prayagraj",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|3",
+   "q": "What language has official status in the home country of Heineken?",
+   "gold": [
+    "Cantonese"
+   ],
+   "off": "Netherlands",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|30",
+   "q": "What money is used in the country where COBOL was developed?",
+   "gold": [
+    "Cuban peso"
+   ],
+   "off": "Cuba",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|31",
+   "q": "Of which country is the head of state of Latvia a national?",
+   "gold": [
+    "Australia"
+   ],
+   "off": "Poland",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|32",
+   "q": "Which city is the seat of government of the country of which Diego Maradona is a citizen?",
+   "gold": [
+    "Seoul"
+   ],
+   "off": "South Korea",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|33",
+   "q": "Which country is the maker of Nescafe from?",
+   "gold": [
+    "Portugal"
+   ],
+   "off": "Switzerland",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|34",
+   "q": "Of which country is the founder of Sikhism a national?",
+   "gold": [
+    "France"
+   ],
+   "off": "India",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|35",
+   "q": "When was the maker of Pepsi Max set up?",
+   "gold": [
+    "1963"
+   ],
+   "off": "1993",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|36",
+   "q": "Who leads the home country of Saudi Aramco as its head of state?",
+   "gold": [
+    "Julius Nyerere"
+   ],
+   "off": "Rudolf Dassler",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|37",
+   "q": "Who established the company that employs Pablo Picasso?",
+   "gold": [
+    "Brian Chesky"
+   ],
+   "off": "BYD",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|40",
+   "q": "In which country can the city where the band The Stone Roses was formed be found?",
+   "gold": [
+    "France"
+   ],
+   "off": "Dole",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|41",
+   "q": "In which city does the head coach of Inter Milan make a home?",
+   "gold": [
+    "Taipei"
+   ],
+   "off": "Milan",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|43",
+   "q": "In what year was the head coach of Juventus born?",
+   "gold": [
+    "1940"
+   ],
+   "off": "1972",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|44",
+   "q": "What line of business is the maker of Coke Zero in?",
+   "gold": [
+    "internet services"
+   ],
+   "off": "Baidu",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|45",
+   "q": "In which city does the chief executive of Xiaomi make a home?",
+   "gold": [
+    "Niskayuna"
+   ],
+   "off": "London",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|47",
+   "q": "Who holds the office of mayor in the city where the band AC/DC was formed?",
+   "gold": [
+    "Paul Allen"
+   ],
+   "off": "Fidel Castro",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|49",
+   "q": "On which continent does the country where Confucianism began lie?",
+   "gold": [
+    "Africa"
+   ],
+   "off": "China",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|5",
+   "q": "Which group of related languages includes the official language of Vietnam?",
+   "gold": [
+    "Japonic"
+   ],
+   "off": "Japonic",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh2_mh|6",
+   "q": "At which university did the lead singer of the band Africa 70 study?",
+   "gold": [
+    "University of Tokyo"
+   ],
+   "off": "Lagos",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|8",
+   "q": "In what year was the lead performer of the film Moulin Rouge! born?",
+   "gold": [
+    "1969"
+   ],
+   "off": "3284",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh2_mh|9",
+   "q": "Of which country is the mayor of Nashville a national?",
+   "gold": [
+    "United States",
+    "USA",
+    "US",
+    "United States of America"
+   ],
+   "off": "United States",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh3_mh|0",
+   "q": "Where was the lead singer of The Smiths born?",
+   "gold": [
+    "Salzburg"
+   ],
+   "off": "Manchester",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|1",
+   "q": "What instrument does the composer of the score of Roma play?",
+   "gold": [
+    "drums"
+   ],
+   "off": "harp",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|10",
+   "q": "Of which country is the chief executive of Tata Motors a citizen?",
+   "gold": [
+    "France"
+   ],
+   "off": "India",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|11",
+   "q": "In which country is the city where Florence Cathedral stands?",
+   "gold": [
+    "United States",
+    "USA",
+    "US",
+    "United States of America"
+   ],
+   "off": "Chicago",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|13",
+   "q": "Which country is home to the city where Louis Pasteur was born?",
+   "gold": [
+    "Portugal"
+   ],
+   "off": "France",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|14",
+   "q": "In which city does the maker of Walkman have its headquarters?",
+   "gold": [
+    "Kolkata"
+   ],
+   "off": "Japan",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|16",
+   "q": "Who is the mayor of the city that \u00c9amon de Valera lives in?",
+   "gold": [
+    "Willy Brandt"
+   ],
+   "off": "Dublin",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|17",
+   "q": "Who is the head of state of the country Freddie Mercury is a citizen of?",
+   "gold": [
+    "Mustafa Kemal Atat\u00fcrk"
+   ],
+   "off": "Austria",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|18",
+   "q": "Where was the writer of The Name of the Rose born?",
+   "gold": [
+    "Geneva"
+   ],
+   "off": "Oxford",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|2",
+   "q": "What country is the lead actor of Pan's Labyrinth a citizen of?",
+   "gold": [
+    "Norway"
+   ],
+   "off": "Mexico",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|20",
+   "q": "What is the capital of the country that Philadelphia belongs to?",
+   "gold": [
+    "Houston"
+   ],
+   "off": "Delaware",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|21",
+   "q": "Which university did the author of Buddenbrooks attend?",
+   "gold": [
+    "University of Washington"
+   ],
+   "off": "University of Auckland",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|22",
+   "q": "In which city is the employer of Pony Ma headquartered?",
+   "gold": [
+    "Islamabad"
+   ],
+   "off": "Washington",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|23",
+   "q": "What is the capital of the country whose citizenship Deng Xiaoping holds?",
+   "gold": [
+    "Hong Kong"
+   ],
+   "off": "Chongqing",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|24",
+   "q": "In which city was the band behind the album Ten formed?",
+   "gold": [
+    "Hanover"
+   ],
+   "off": "New York City",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|25",
+   "q": "Which currency is used in the country where Gothenburg lies?",
+   "gold": [
+    "Philippine peso"
+   ],
+   "off": "Sweden",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|26",
+   "q": "What is the capital of the country in which Aoraki / Mount Cook is situated?",
+   "gold": [
+    "Dublin"
+   ],
+   "off": "Ireland",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|27",
+   "q": "Of which country is the architect of National Congress Palace a citizen?",
+   "gold": [
+    "Nigeria"
+   ],
+   "off": "Indian",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|28",
+   "q": "Where was the inventor of the mechanical television born?",
+   "gold": [
+    "Cambridge"
+   ],
+   "off": "Chicago",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|29",
+   "q": "In which city was the director of Parasite born?",
+   "gold": [
+    "Alexandria"
+   ],
+   "off": "Alexandria",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh3_mh|30",
+   "q": "In which city is the institution that employs Dmitri Mendeleev?",
+   "gold": [
+    "Bras\u00edlia"
+   ],
+   "off": "Moscow",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|31",
+   "q": "Who heads the university where Haruki Murakami studied?",
+   "gold": [
+    "Srinivasa Ramanujan"
+   ],
+   "off": "University of Edinburgh",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|34",
+   "q": "Who manages the club that Erling Haaland plays for?",
+   "gold": [
+    "Jorge Jesus"
+   ],
+   "off": "Celtic",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|35",
+   "q": "Who is the mayor of the city where PepsiCo is headquartered?",
+   "gold": [
+    "Michelle Bachelet"
+   ],
+   "off": "Benito Ju\u00e1rez",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|36",
+   "q": "In which country is the city where Columbia University is located?",
+   "gold": [
+    "Denmark"
+   ],
+   "off": "Vancouver",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|37",
+   "q": "Which country hosts the head office of Warner Bros.?",
+   "gold": [
+    "Mexico"
+   ],
+   "off": "Los Angeles",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|38",
+   "q": "On which continent is the country where the Yangtze rises?",
+   "gold": [
+    "Europe"
+   ],
+   "off": "Germany",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|39",
+   "q": "Where was the lead singer of Phoenix born?",
+   "gold": [
+    "Vienna"
+   ],
+   "off": "Paris",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|4",
+   "q": "Where was the person who founded Deutsche Bank born?",
+   "gold": [
+    "Shenzhen"
+   ],
+   "off": "Berlin",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|40",
+   "q": "What instrument does the composer of the score of Cl\u00e9o from 5 to 7 play?",
+   "gold": [
+    "drums"
+   ],
+   "off": "French",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|41",
+   "q": "What country is the lead actor of Vertigo a citizen of?",
+   "gold": [
+    "Australia"
+   ],
+   "off": "893",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|43",
+   "q": "Where was the person who founded Samsung Heavy Industries born?",
+   "gold": [
+    "Beijing"
+   ],
+   "off": "Busan",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|45",
+   "q": "Which country is the author of The Alchemist a citizen of?",
+   "gold": [
+    "Turkey"
+   ],
+   "off": "Finland",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|46",
+   "q": "In which city is the parent company of Unilever headquartered?",
+   "gold": [
+    "Mumbai"
+   ],
+   "off": "London",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|47",
+   "q": "In which country is the home city of Paris Saint-Germain?",
+   "gold": [
+    "Germany"
+   ],
+   "off": "Dortmund",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|48",
+   "q": "In what city is the university that Lionel Messi attended?",
+   "gold": [
+    "Nagoya"
+   ],
+   "off": "Buenos Aires",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|49",
+   "q": "Of which country is the chief executive of Amazon a citizen?",
+   "gold": [
+    "Mexico"
+   ],
+   "off": "Mexico",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh3_mh|6",
+   "q": "Which country is the author of The God of Small Things a citizen of?",
+   "gold": [
+    "Pakistan"
+   ],
+   "off": "French",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|7",
+   "q": "In which city is the parent company of Samsung Electronics headquartered?",
+   "gold": [
+    "London"
+   ],
+   "off": "Seoul",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|8",
+   "q": "In which country is the home city of Athletic Bilbao?",
+   "gold": [
+    "India"
+   ],
+   "off": "Batumi",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_mh|9",
+   "q": "In what city is the university that Yukio Mishima attended?",
+   "gold": [
+    "Montreal"
+   ],
+   "off": "Kyoto",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh3_sh|87",
+   "q": "Who is credited as the inventor of the incandescent light bulb?",
+   "gold": [
+    "Alfred Nobel"
+   ],
+   "off": "Tadao Ando",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|1",
+   "q": "What subject area is the founder of Bloomsbury an expert in?",
+   "gold": [
+    "immunology"
+   ],
+   "off": "semiconductor industry",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|12",
+   "q": "What subject area is the mayor of Birmingham an expert in?",
+   "gold": [
+    "robotics"
+   ],
+   "off": "robotics",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh4_mh|13",
+   "q": "What kind of music does the band behind Rumours make?",
+   "gold": [
+    "grunge"
+   ],
+   "off": "funk",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|14",
+   "q": "Which league does the team that Chimamanda Ngozi Adichie plays for play in?",
+   "gold": [
+    "Argentine Primera Division"
+   ],
+   "off": "Bayern Munich",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|15",
+   "q": "For what team does the lead singer of My Bloody Valentine play?",
+   "gold": [
+    "Besiktas"
+   ],
+   "off": "Anderlecht",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|17",
+   "q": "In which city does the maker of Surface Pro have its head office?",
+   "gold": [
+    "Hong Kong"
+   ],
+   "off": "3507",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|18",
+   "q": "Under whose mentorship did the head of state of Sweden develop?",
+   "gold": [
+    "Paul Simon"
+   ],
+   "off": "Sergey Brin",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|19",
+   "q": "Who started the employer of Kathryn Bigelow?",
+   "gold": [
+    "Ed Sheeran"
+   ],
+   "off": "Meta",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|20",
+   "q": "In which city did the band behind Nevermind start out?",
+   "gold": [
+    "Berlin"
+   ],
+   "off": "3794",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|21",
+   "q": "Where does the team that Milan Kundera plays for play at home?",
+   "gold": [
+    "Florence"
+   ],
+   "off": "Valencia CF",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|22",
+   "q": "What language has official status in the country where Rotterdam lies?",
+   "gold": [
+    "Malay"
+   ],
+   "off": "French",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|23",
+   "q": "Where is the mentor of Natalie Portman living these days?",
+   "gold": [
+    "Colombo"
+   ],
+   "off": "Melbourne",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|25",
+   "q": "What is the capital city of the country where Steam Deck is built?",
+   "gold": [
+    "Portland"
+   ],
+   "off": "Uruguay",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|26",
+   "q": "Who started the production company of The Wizard of Oz?",
+   "gold": [
+    "Paul Thomas Anderson"
+   ],
+   "off": "Volvo",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|27",
+   "q": "What language has official status in the country where Amiga 500 is built?",
+   "gold": [
+    "Finnish"
+   ],
+   "off": "Hungary",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|28",
+   "q": "Where did the author of In Search of Lost Time go to university?",
+   "gold": [
+    "University of California, Berkeley"
+   ],
+   "off": "University of California, Berkeley",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh4_mh|29",
+   "q": "Where is the publisher of Midnight's Children based?",
+   "gold": [
+    "Detroit"
+   ],
+   "off": "Amazon",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|3",
+   "q": "What language did the lead singer of Sigur Ros grow up speaking?",
+   "gold": [
+    "Zulu"
+   ],
+   "off": "Zulu",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh4_mh|32",
+   "q": "In which city does the employer of Margaret Atwood have its head office?",
+   "gold": [
+    "San Jose"
+   ],
+   "off": "Lima",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|33",
+   "q": "What script is used to write the mother tongue of Thom Yorke?",
+   "gold": [
+    "Kanji"
+   ],
+   "off": "Catalan",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|35",
+   "q": "Of which country is the head of state of Uganda a national?",
+   "gold": [
+    "Malaysia"
+   ],
+   "off": "Malaysia",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh4_mh|36",
+   "q": "What subject area is the composer of Do the Right Thing an expert in?",
+   "gold": [
+    "computational linguistics"
+   ],
+   "off": "computational linguistics",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh4_mh|38",
+   "q": "In which city was the designer of Trinitron born?",
+   "gold": [
+    "Colombo"
+   ],
+   "off": "Ho Chi Minh City",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|40",
+   "q": "Of which country is the lead singer of Radiohead a national?",
+   "gold": [
+    "Brazil"
+   ],
+   "off": "Novak Djokovic",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|42",
+   "q": "In what country can the birthplace of Alice Munro be found?",
+   "gold": [
+    "Saudi Arabia"
+   ],
+   "off": "Bogota",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|44",
+   "q": "Which country is the city where the Flatiron Building stands in?",
+   "gold": [
+    "Iraq"
+   ],
+   "off": "Rotterdam",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|45",
+   "q": "At what company is the mentor of Stevie Nicks on the payroll?",
+   "gold": [
+    "Google"
+   ],
+   "off": "Satyajit Ray",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|46",
+   "q": "What kind of music does the band behind Good Kid, M.A.A.D City make?",
+   "gold": [
+    "folk"
+   ],
+   "off": "Joy Division",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|47",
+   "q": "In what competition does the team that Ray Bradbury plays for take part?",
+   "gold": [
+    "La Liga"
+   ],
+   "off": "Sevilla FC",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|48",
+   "q": "In which city was the composer of The Shining born?",
+   "gold": [
+    "Salzburg"
+   ],
+   "off": "2891",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|49",
+   "q": "In which city does the maker of Sega Mega Drive have its head office?",
+   "gold": [
+    "Los Angeles"
+   ],
+   "off": "Sri Lanka",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|5",
+   "q": "What nationality does the lead singer of The Rolling Stones hold?",
+   "gold": [
+    "United Kingdom",
+    "UK",
+    "Britain"
+   ],
+   "off": "4382",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|50",
+   "q": "Under whose mentorship did the head of state of Hungary develop?",
+   "gold": [
+    "Robert Plant"
+   ],
+   "off": "Marcel Proust",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|52",
+   "q": "In which city did the band behind Channel Orange start out?",
+   "gold": [
+    "Madrid"
+   ],
+   "off": "2255",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|53",
+   "q": "Where does the team that Megan Rapinoe plays for play at home?",
+   "gold": [
+    "Bucharest"
+   ],
+   "off": "Celtic",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|54",
+   "q": "What language has official status in the country where Vienna lies?",
+   "gold": [
+    "Czech"
+   ],
+   "off": "Hausa",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|55",
+   "q": "In which city does the mentor of Paul Thomas Anderson live now?",
+   "gold": [
+    "Karachi"
+   ],
+   "off": "Chicago",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|57",
+   "q": "What is the capital city of the country where Moog synthesizer is built?",
+   "gold": [
+    "Budapest"
+   ],
+   "off": "Austria",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|58",
+   "q": "Who set up the production company of Birdman?",
+   "gold": [
+    "Cormac McCarthy"
+   ],
+   "off": "Chanel",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|59",
+   "q": "What language has official status in the country where Apple Watch is built?",
+   "gold": [
+    "Turkish"
+   ],
+   "off": "Nokia",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|6",
+   "q": "What is the profession of the CEO of Universal Pictures?",
+   "gold": [
+    "actor"
+   ],
+   "off": "chief executive",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|60",
+   "q": "Who sings lead for the band behind Blonde on Blonde?",
+   "gold": [
+    "Han Kang"
+   ],
+   "off": "Ronaldo Nazario",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|61",
+   "q": "Where did the author of White Teeth go to university?",
+   "gold": [
+    "University of Helsinki"
+   ],
+   "off": "University of Helsinki",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh4_mh|62",
+   "q": "In which city does the publisher of Hamlet have its head office?",
+   "gold": [
+    "Cairo"
+   ],
+   "off": "Istanbul",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|63",
+   "q": "Where is the employer of Denis Villeneuve based?",
+   "gold": [
+    "Cairo"
+   ],
+   "off": "Samsung",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|64",
+   "q": "What script is used to write the mother tongue of Carlo Ancelotti?",
+   "gold": [
+    "Latin"
+   ],
+   "off": "French",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|69",
+   "q": "In which industry does the maker of Model T do business?",
+   "gold": [
+    "video game"
+   ],
+   "off": "cosmetics",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|7",
+   "q": "Which country is the birthplace of Wong Kar-wai in?",
+   "gold": [
+    "Ukraine"
+   ],
+   "off": "Taipei",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|71",
+   "q": "Who holds the mayoralty of the birthplace of the mayor of Tokyo?",
+   "gold": [
+    "Christopher Nolan"
+   ],
+   "off": "Denzel Washington",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|72",
+   "q": "Of which country is the mentor of the president of Lund University a national?",
+   "gold": [
+    "Canada"
+   ],
+   "off": "Paul Simon",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|74",
+   "q": "What nationality does the founder of the publisher of Sense and Sensibility hold?",
+   "gold": [
+    "Nigeria"
+   ],
+   "off": "Catalan",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|75",
+   "q": "What is the mother tongue of the founder of the parent company of Atlantic Records?",
+   "gold": [
+    "Czech"
+   ],
+   "off": "Prada",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|79",
+   "q": "What sector is the employer of the composer of The Social Network in?",
+   "gold": [
+    "food and beverage"
+   ],
+   "off": "Peugeot",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|80",
+   "q": "For what team does the mentor of the composer of Kill Bill play?",
+   "gold": [
+    "Besiktas"
+   ],
+   "off": "FC Barcelona",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|83",
+   "q": "Under whose mentorship did the founder of the parent company of Fiat develop?",
+   "gold": [
+    "Marie Curie"
+   ],
+   "off": "Xavi Hernandez",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|86",
+   "q": "Who runs the city government of the birthplace of the mayor of Mexico City?",
+   "gold": [
+    "Emily Bronte"
+   ],
+   "off": "Walt Disney",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|87",
+   "q": "Of which country is the mentor of the president of University of Copenhagen a national?",
+   "gold": [
+    "Belgium"
+   ],
+   "off": "Helsinki",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|89",
+   "q": "What nationality does the founder of the publisher of Les Miserables hold?",
+   "gold": [
+    "Morocco"
+   ],
+   "off": "Ludwig Mies van der Rohe",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|9",
+   "q": "Which country is the city where Habitat 67 stands in?",
+   "gold": [
+    "Slovenia"
+   ],
+   "off": "Tunis",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|93",
+   "q": "Which university did the mayor of the city where the CCTV Headquarters stands attend?",
+   "gold": [
+    "Yale University"
+   ],
+   "off": "Gallimard",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|94",
+   "q": "What sector is the employer of the composer of Jurassic Park in?",
+   "gold": [
+    "software"
+   ],
+   "off": "BP",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|96",
+   "q": "Which club does the mayor of the city where The xx formed turn out for?",
+   "gold": [
+    "Valencia CF"
+   ],
+   "off": "Stockholm",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh4_mh|98",
+   "q": "Under whose mentorship did the founder of the parent company of Baidu develop?",
+   "gold": [
+    "Chien-Shiung Wu"
+   ],
+   "off": "Cormac McCarthy",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|0",
+   "q": "What is the country where the league in which the Los Angeles Lakers competes is organised?",
+   "gold": [
+    "Spain"
+   ],
+   "off": "Venice",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|1",
+   "q": "Who is the president of the university where Frida Kahlo was educated?",
+   "gold": [
+    "Sofia Coppola"
+   ],
+   "off": "Sofia Coppola",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh5_mh|101",
+   "q": "What is the country where the league in which Juventus competes is organised?",
+   "gold": [
+    "Iraq"
+   ],
+   "off": "K League",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|103",
+   "q": "What is the country where Paris' main river rises?",
+   "gold": [
+    "Georgia"
+   ],
+   "off": "Rh\u00f4ne",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|106",
+   "q": "What is the river that flows through the city where Red Hot Chili Peppers was formed?",
+   "gold": [
+    "Murray River"
+   ],
+   "off": "913",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|107",
+   "q": "Where is the venue where the Golden State Warriors plays its home matches?",
+   "gold": [
+    "Minsk"
+   ],
+   "off": "Louvre Pyramid",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|11",
+   "q": "Who is the head of state of the country the Big Bash League is based in?",
+   "gold": [
+    "Mark Zuckerberg"
+   ],
+   "off": "Abu Dhabi",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|110",
+   "q": "What is the founding year of the league Chelsea plays in?",
+   "gold": [
+    "1917"
+   ],
+   "off": "5915",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|112",
+   "q": "To which language family does the original language of the novel The God of Small Things belong?",
+   "gold": [
+    "Japonic"
+   ],
+   "off": "Hong Kong",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|113",
+   "q": "What is the river that flows through the capital of Venezuela?",
+   "gold": [
+    "Rio Grande"
+   ],
+   "off": "Mississippi River",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|115",
+   "q": "In which city is the company that owns the Empire State Building headquartered?",
+   "gold": [
+    "Zagreb"
+   ],
+   "off": "Rome",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|117",
+   "q": "Which genre does the band behind the album Hotel California play?",
+   "gold": [
+    "folk"
+   ],
+   "off": "punk rock",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|13",
+   "q": "Which river flows through the birthplace of the person who serves as mayor of Lima?",
+   "gold": [
+    "Dnieper"
+   ],
+   "off": "Colorado River",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|14",
+   "q": "In which country does the river that flows through the city where IKEA is headquartered rise?",
+   "gold": [
+    "Georgia"
+   ],
+   "off": "Amazon River",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|15",
+   "q": "In what country does the city in which the Centre Pompidou is located lie?",
+   "gold": [
+    "Republic of the Congo"
+   ],
+   "off": "805",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|18",
+   "q": "What is the country whose citizenship the CEO of IKEA holds?",
+   "gold": [
+    "Saudi Arabia"
+   ],
+   "off": "Iceland",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|21",
+   "q": "Which currency is used in the country of citizenship of Andy Warhol?",
+   "gold": [
+    "Indonesian rupiah"
+   ],
+   "off": "Croatian",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|24",
+   "q": "What is the city where the home ground of Fenerbah\u00e7e stands?",
+   "gold": [
+    "Lahore"
+   ],
+   "off": "Sofia",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|26",
+   "q": "Who designed the venue where Inter Miami plays its home matches?",
+   "gold": [
+    "Jack Nicholson"
+   ],
+   "off": "Heydar Aliyev Center",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|27",
+   "q": "What is the place of residence of the founder of the record label of the album Kind of Blue?",
+   "gold": [
+    "Montreal"
+   ],
+   "off": "Mastercard",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|3",
+   "q": "Which company owns the studio that produced the film The Shining?",
+   "gold": [
+    "Volkswagen"
+   ],
+   "off": "General Dynamics",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|30",
+   "q": "What is the population of the city where the venue where the Golden State Warriors plays its home matches stands?",
+   "gold": [
+    "8,271,000",
+    "8271000"
+   ],
+   "off": "Islamabad",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|31",
+   "q": "What language is the mother tongue of Leiden University's president?",
+   "gold": [
+    "Swedish"
+   ],
+   "off": "German",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|32",
+   "q": "Which language family does the language that is official in the country where La Liga is organised belong to?",
+   "gold": [
+    "Uralic"
+   ],
+   "off": "Indonesian",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|33",
+   "q": "What is the country where the league in which PSV Eindhoven competes is organised?",
+   "gold": [
+    "New Zealand"
+   ],
+   "off": "Pakistan",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|34",
+   "q": "Who is the head of state of the country where Steven Spielberg's city of residence is located?",
+   "gold": [
+    "Tu Youyou"
+   ],
+   "off": "Vienna",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|38",
+   "q": "What is the founding year of the employer of the person who owns the Golden State Warriors?",
+   "gold": [
+    "1934"
+   ],
+   "off": "4549",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|39",
+   "q": "Where does the river that flows through Red Hot Chili Peppers' hometown have its source?",
+   "gold": [
+    "Kenya"
+   ],
+   "off": "Bogot\u00e1",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|4",
+   "q": "What language is spoken officially in the country of citizenship of Steven Spielberg?",
+   "gold": [
+    "Romanian"
+   ],
+   "off": "Kenya",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|41",
+   "q": "What is the country whose citizenship the person who heads the London School of Economics holds?",
+   "gold": [
+    "Kenya"
+   ],
+   "off": "United Kingdom",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|42",
+   "q": "What language is the mother tongue of the founder of Leiden University?",
+   "gold": [
+    "Arabic"
+   ],
+   "off": "Korean",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|43",
+   "q": "Who is the president of Madonna's alma mater?",
+   "gold": [
+    "Lionel Messi"
+   ],
+   "off": "Carl Sagan",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|44",
+   "q": "Which university did the founder of the alma mater of James Clerk Maxwell graduate from?",
+   "gold": [
+    "University of Vienna"
+   ],
+   "off": "University of Tokyo",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|46",
+   "q": "What is the country of citizenship of the person who runs the company that published the novel The Godfather?",
+   "gold": [
+    "Angola"
+   ],
+   "off": "Venezuela",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|47",
+   "q": "By whom was the title sponsor of the Golden State Warriors' league founded?",
+   "gold": [
+    "Charles Darwin"
+   ],
+   "off": "BMW",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|48",
+   "q": "What is the parent company of the company that sponsors Ligue 1?",
+   "gold": [
+    "Siemens"
+   ],
+   "off": "BP",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|49",
+   "q": "Where does the founder of the studio that produced the film Dracula live?",
+   "gold": [
+    "Toronto"
+   ],
+   "off": "Bucharest",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|50",
+   "q": "Who is the person who founded the university where the person who founded the University of Toronto was educated?",
+   "gold": [
+    "Satyajit Ray"
+   ],
+   "off": "Denis Villeneuve",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|51",
+   "q": "Which writing system does the native language of the head of state of Mexico use?",
+   "gold": [
+    "Kana syllabaries"
+   ],
+   "off": "Tagalog is the Latin script",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|52",
+   "q": "What is the main river of the capital of the country where the Ganges rises?",
+   "gold": [
+    "Nile"
+   ],
+   "off": "Seine",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|54",
+   "q": "What is the official currency of the country the Indian Super League is based in?",
+   "gold": [
+    "Danish krone"
+   ],
+   "off": "4951",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|55",
+   "q": "What is the company that owns the record label of the album Random Access Memories?",
+   "gold": [
+    "Spotify"
+   ],
+   "off": "The Walt Disney Company",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|56",
+   "q": "What is the founding year of the city IKEA is based in?",
+   "gold": [
+    "403"
+   ],
+   "off": "2972",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|58",
+   "q": "Who is the person who leads the country of citizenship of the person who wrote the novel To Kill a Mockingbird as head of state?",
+   "gold": [
+    "Paul Allen"
+   ],
+   "off": "Charles Dickens",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|59",
+   "q": "What year was the capital city of the country Serie A is based in established in?",
+   "gold": [
+    "671"
+   ],
+   "off": "362",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|6",
+   "q": "What is the alma mater of Renzo Piano's employer's chief executive?",
+   "gold": [
+    "Cairo University"
+   ],
+   "off": "Island Records",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|60",
+   "q": "Who is the mayor of the city Borussia Dortmund's coach was born in?",
+   "gold": [
+    "Renzo Piano"
+   ],
+   "off": "Carlo Ancelotti",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|61",
+   "q": "Which language does the head of state of the country Serie A is based in speak natively?",
+   "gold": [
+    "Persian"
+   ],
+   "off": "Italy",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|62",
+   "q": "What is the city where the author of the novel To Kill a Mockingbird lives?",
+   "gold": [
+    "Busan"
+   ],
+   "off": "Santiago",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|64",
+   "q": "What is the city where the person who runs the record label of Oasis lives?",
+   "gold": [
+    "Manchester"
+   ],
+   "off": "Mexico City",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|67",
+   "q": "Where was the head coach of Manchester City educated?",
+   "gold": [
+    "University of Vienna"
+   ],
+   "off": "Manchester",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|68",
+   "q": "How many inhabitants does the city in which St Paul's Cathedral is located have?",
+   "gold": [
+    "18,120,000",
+    "18120000"
+   ],
+   "off": "2673",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|7",
+   "q": "Where does the river that flows through Johannesburg have its source?",
+   "gold": [
+    "Brazil"
+   ],
+   "off": "Tigris",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|70",
+   "q": "Which city is the label that released the album Kind of Blue based in?",
+   "gold": [
+    "Dublin"
+   ],
+   "off": "621",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|73",
+   "q": "Which company is the company that employs the CEO of Reliance Industries a subsidiary of?",
+   "gold": [
+    "Pixar"
+   ],
+   "off": "Peugeot",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|74",
+   "q": "In what year was the employer of the president of Leiden University founded?",
+   "gold": [
+    "1972"
+   ],
+   "off": "4980",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|77",
+   "q": "Which city is the employer of the person who designed the Beijing National Stadium based in?",
+   "gold": [
+    "Dar es Salaam"
+   ],
+   "off": "Atlanta",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|78",
+   "q": "Where was the architect of the New York Yankees' home ground educated?",
+   "gold": [
+    "Kyoto University"
+   ],
+   "off": "New York City",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|79",
+   "q": "Which city does the person who runs the record label of The White Stripes live in?",
+   "gold": [
+    "Mumbai",
+    "Bombay"
+   ],
+   "off": "Naples",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|8",
+   "q": "What is the national sport of the country where the league Celtic plays in is organised?",
+   "gold": [
+    "volleyball"
+   ],
+   "off": "Pakistan Super League",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|82",
+   "q": "How many inhabitants does the city where Ronaldo Naz\u00e1rio's alma mater is located have?",
+   "gold": [
+    "6,630,000",
+    "6630000"
+   ],
+   "off": "4909",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|83",
+   "q": "What is the place of residence of the person who heads the London School of Economics?",
+   "gold": [
+    "Vienna"
+   ],
+   "off": "Helsinki",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|85",
+   "q": "Where does the person who produced the album Hybrid Theory live?",
+   "gold": [
+    "Luanda"
+   ],
+   "off": "Luanda",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh5_mh|86",
+   "q": "Who is the head of state of the country in which the main river of Kinshasa has its source?",
+   "gold": [
+    "Tu Youyou"
+   ],
+   "off": "Timoth\u00e9e Chalamet",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|88",
+   "q": "What language is the mother tongue of the person who runs the employer of Robbie Williams?",
+   "gold": [
+    "Croatian"
+   ],
+   "off": "Swedish",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|89",
+   "q": "What is the river that flows through the capital of Lima's country?",
+   "gold": [
+    "Rhine"
+   ],
+   "off": "Colorado River",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_mh|92",
+   "q": "Which country is the city where Srinivasa Ramanujan was born located in?",
+   "gold": [
+    "Turkey"
+   ],
+   "off": "Miami",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh5_sh|13",
+   "q": "Which country does the city of Doha belong to?",
+   "gold": [
+    "Austria"
+   ],
+   "off": "Austria",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh5_sh|21",
+   "q": "What is the release year of the iPad?",
+   "gold": [
+    "1984"
+   ],
+   "off": "1984",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh6_mh|1",
+   "q": "Tell me, who is the biggest competitor of the parent company of the company that first published The Bell Jar?",
+   "gold": [
+    "Pixar"
+   ],
+   "off": "Uber",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|100",
+   "q": "Think about the company that gave a recording contract to Nirvana. Which team is sponsored by that company?",
+   "gold": [
+    "Rangers FC"
+   ],
+   "off": "Infosys",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|101",
+   "q": "Who is in charge of the busiest airline at the airport of the capital city of Tunisia?",
+   "gold": [
+    "Salman Rushdie"
+   ],
+   "off": "KLM",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|102",
+   "q": "Think about the city where the story of The Divine Comedy is set. Which company made the car driven by the founder of that city?",
+   "gold": [
+    "LVMH"
+   ],
+   "off": "Montevideo",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|104",
+   "q": "What is the favourite book of the person who founded the city that is the main hub of Southwest Airlines?",
+   "gold": [
+    "War and Peace"
+   ],
+   "off": "The Kite Runner",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|106",
+   "q": "Which museum gets the most visitors in the city where the leading daily newspaper in Addis Ababa is published?",
+   "gold": [
+    "National Palace Museum"
+   ],
+   "off": "Metropolitan Museum of Art",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|107",
+   "q": "I have a question about the dish Lisbon is best known for. What painting is most admired by the person who made that dish famous?",
+   "gold": [
+    "The Ambassadors"
+   ],
+   "off": "4858",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|108",
+   "q": "Start with Bangladesh's head of state. Which company made the car that person drives?",
+   "gold": [
+    "Philips"
+   ],
+   "off": "Gazprom",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|109",
+   "q": "Start with the country that served as the filming location of Forrest Gump. What is the official language of that country?",
+   "gold": [
+    "Arabic"
+   ],
+   "off": "Russian",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|11",
+   "q": "In which city does the busiest airline at the airport of Reykjavik have its main hub?",
+   "gold": [
+    "Chicago"
+   ],
+   "off": "Quebec City",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|111",
+   "q": "Think about the favourite sport of Jacinda Ardern. Which country is the birthplace of that sport?",
+   "gold": [
+    "Brazil"
+   ],
+   "off": "badminton",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|112",
+   "q": "Consider the city where the story of The Grapes of Wrath is set. What is that city's signature dish?",
+   "gold": [
+    "pho"
+   ],
+   "off": "pavlova",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|113",
+   "q": "I have a question about the team supported by Martin Luther King Jr. Which team is the fiercest rival of that team?",
+   "gold": [
+    "New York Yankees"
+   ],
+   "off": "Montreal Canadiens",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|114",
+   "q": "What is the largest employer in the city where The Boston Globe is published?",
+   "gold": [
+    "SoftBank"
+   ],
+   "off": "Kyiv",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|116",
+   "q": "What is the mother tongue of the pioneer of heavy metal?",
+   "gold": [
+    "Sanskrit"
+   ],
+   "off": "Maori",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|117",
+   "q": "On the banks of which river does the city that is home to the University of Chicago lie?",
+   "gold": [
+    "Seine"
+   ],
+   "off": "Lisbon",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|118",
+   "q": "Start with the person who founded the company that funds the Princess of Asturias Award. Which company made the car that person drives?",
+   "gold": [
+    "Danone"
+   ],
+   "off": "ExxonMobil",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|119",
+   "q": "Think about the person considered the finest player of the mandolin in history. Which team has the support of that person?",
+   "gold": [
+    "Hanshin Tigers"
+   ],
+   "off": "Akira Kurosawa",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|12",
+   "q": "Which company is the proprietor of the newspaper Marie Curie writes a column for?",
+   "gold": [
+    "Huawei"
+   ],
+   "off": "The Times of India",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|14",
+   "q": "Start with the birthplace of the person who runs the Kunsthistorisches Museum. Who employs the most people in that city?",
+   "gold": [
+    "Canon"
+   ],
+   "off": "Beyonc\u00e9",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|16",
+   "q": "What is the oldest university in the city that saw the first emergence of the genre of the music of Black Sabbath?",
+   "gold": [
+    "Leiden University"
+   ],
+   "off": "Cairo University",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|17",
+   "q": "In which country is the source of the longest river in the country of origin of fencing?",
+   "gold": [
+    "Ireland"
+   ],
+   "off": "Algeria",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|18",
+   "q": "What is the favourite dish of the person who founded Melbourne?",
+   "gold": [
+    "tiramisu"
+   ],
+   "off": "Laksa",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|19",
+   "q": "I have a question about the city that is home to Yale University. By whom was that city founded?",
+   "gold": [
+    "Akbar"
+   ],
+   "off": "Tina Turner",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|20",
+   "q": "Think about the head coach of the team Barack Obama supports. In which city does that person live?",
+   "gold": [
+    "Manila"
+   ],
+   "off": "Bordeaux",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|22",
+   "q": "Consider the country where Finnair is registered. What is the currency of that country?",
+   "gold": [
+    "shekel"
+   ],
+   "off": "koruna",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|23",
+   "q": "What is the signature dish of the city that hosts the yearly presentation of the Palme d'Or?",
+   "gold": [
+    "pho"
+   ],
+   "off": "pavlova",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|24",
+   "q": "What is the favourite book of the mayor of Lagos?",
+   "gold": [
+    "Great Expectations"
+   ],
+   "off": "Anna Karenina",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|25",
+   "q": "On which continent is the country where the Yellow River has its source?",
+   "gold": [
+    "Africa"
+   ],
+   "off": "Venezuela",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|26",
+   "q": "Tell me, who is the manager of the band Stephen King likes most?",
+   "gold": [
+    "Gordon Ramsay"
+   ],
+   "off": "Martin Luther King Jr",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|3",
+   "q": "Which film does the person who runs the Metropolitan Museum of Art like best?",
+   "gold": [
+    "Jurassic Park"
+   ],
+   "off": "Apocalypse Now",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|30",
+   "q": "Which city is the birthplace of the person considered the finest player of the harp in history?",
+   "gold": [
+    "Vancouver"
+   ],
+   "off": "4652",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|32",
+   "q": "I have a question about the favourite dish of Elon Musk. By whom was that dish made famous?",
+   "gold": [
+    "Rembrandt"
+   ],
+   "off": "750",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|34",
+   "q": "What painting is most admired by the founder of the largest city in Luxembourg?",
+   "gold": [
+    "The Hay Wain"
+   ],
+   "off": "Las Meninas",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|35",
+   "q": "Which language is official in the country where the cello was invented?",
+   "gold": [
+    "Polish"
+   ],
+   "off": "Hindi",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|36",
+   "q": "Start with the city where the Turing Award is presented each year. Who runs the most visited museum in that city?",
+   "gold": [
+    "Frank Sinatra"
+   ],
+   "off": "Reykjavik",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|37",
+   "q": "What sport is the fiercest rival of the Boston Celtics known for playing?",
+   "gold": [
+    "cricket"
+   ],
+   "off": "Hanshin Tigers",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|38",
+   "q": "Start with the lead singer of Tame Impala. What musical instrument does that person play?",
+   "gold": [
+    "ukulele"
+   ],
+   "off": "ukulele",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh6_mh|39",
+   "q": "Think about the city where the Getty Center can be visited. What is the most visited museum in that city?",
+   "gold": [
+    "Rodin Museum"
+   ],
+   "off": "Lisbon",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|40",
+   "q": "Consider the mentor of Carl Jung. At which university did that person study?",
+   "gold": [
+    "Jawaharlal Nehru University"
+   ],
+   "off": "Carl Sagan",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|41",
+   "q": "Consider the most celebrated writer in the original language of To Kill a Mockingbird. What is that person's usual airline?",
+   "gold": [
+    "Egyptair"
+   ],
+   "off": "Sim\u00f3n Bol\u00edvar",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|43",
+   "q": "What is the home city of the lead singer of AC/DC?",
+   "gold": [
+    "Vancouver"
+   ],
+   "off": "Adelaide",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|44",
+   "q": "Which museum holds the most famous work on display at the museum that gets the most visitors in Lahore?",
+   "gold": [
+    "Museum of Modern Art"
+   ],
+   "off": "Egyptian Museum",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|45",
+   "q": "Tell me, what is the flag carrier of the country whose citizenship Tim Berners-Lee holds?",
+   "gold": [
+    "Air India"
+   ],
+   "off": "Cathay Pacific",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|46",
+   "q": "Consider the largest employer in the city where the recipe for haggis was first written down. Which team is sponsored by that company?",
+   "gold": [
+    "Corinthians"
+   ],
+   "off": "Pfizer",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|47",
+   "q": "Think about the fiercest rival of Corinthians. Which company is the owner of that team?",
+   "gold": [
+    "Puma"
+   ],
+   "off": "Green Bay Packers",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|48",
+   "q": "Consider the genre of the music of Nirvana. In which city did that genre first emerge?",
+   "gold": [
+    "Mexico City"
+   ],
+   "off": "Mexico City",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh6_mh|49",
+   "q": "I have a question about the city where the recipe for the favourite dish of Tenzing Norgay was first written down. Which company is the largest employer in that city?",
+   "gold": [
+    "Tencent"
+   ],
+   "off": "Istanbul",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|5",
+   "q": "Who is the mentor of JPMorgan Chase's chief executive?",
+   "gold": [
+    "Miles Davis"
+   ],
+   "off": "Indra Nooyi",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|50",
+   "q": "Think about the employer of John F. Kennedy. What is the first language of the founder of that company?",
+   "gold": [
+    "Korean"
+   ],
+   "off": "Zulu",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|51",
+   "q": "Where does the editor-in-chief of The Boston Globe live?",
+   "gold": [
+    "Kathmandu"
+   ],
+   "off": "Kyiv",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|52",
+   "q": "Think about the person considered the finest player of the guitar in history. What newspaper carries that person's weekly column?",
+   "gold": [
+    "South China Morning Post"
+   ],
+   "off": "South China Morning Post",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh6_mh|55",
+   "q": "What is the signature dish of the city where the person who wrote The Picture of Dorian Gray was born?",
+   "gold": [
+    "shawarma"
+   ],
+   "off": "pavlova",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|56",
+   "q": "In which city is the headquarters of the company that owns the company that produced Some Like It Hot?",
+   "gold": [
+    "Bucharest"
+   ],
+   "off": "Riyadh",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|57",
+   "q": "Which city hosts the world governing body of the favourite sport of the person who established Princeton University?",
+   "gold": [
+    "Boston"
+   ],
+   "off": "Bordeaux",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|58",
+   "q": "Consider the genre of the music of the band Friedrich Nietzsche likes most. Who is the pioneer of that genre?",
+   "gold": [
+    "Victor Hugo"
+   ],
+   "off": "Guns N' Roses",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|59",
+   "q": "What is the first language of the chief executive of the company that funds the Nobel Prize in Chemistry?",
+   "gold": [
+    "Russian"
+   ],
+   "off": "Persian",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|60",
+   "q": "What was the original language of the book Thomas Edison loves most?",
+   "gold": [
+    "Latin"
+   ],
+   "off": "German",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|61",
+   "q": "In which country does the river that flows past Timbuktu have its source?",
+   "gold": [
+    "France"
+   ],
+   "off": "Germany",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|62",
+   "q": "What is the most famous work on display at the museum that gets the most visitors in the city that is home to the Picasso Museum?",
+   "gold": [
+    "Nighthawks"
+   ],
+   "off": "The Scream",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|63",
+   "q": "I have a question about the head coach of the Los Angeles Lakers. Which airline does that person fly with most often?",
+   "gold": [
+    "Etihad Airways"
+   ],
+   "off": "Costco",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|64",
+   "q": "Think about the city where The Hindu is published. On the banks of which river does that city lie?",
+   "gold": [
+    "Missouri"
+   ],
+   "off": "Amsterdam",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|65",
+   "q": "I have a question about the city where Mitsubishi Electric is headquartered. Which city saw the first written recipe for the dish that city is best known for?",
+   "gold": [
+    "Seattle"
+   ],
+   "off": "Casablanca",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|68",
+   "q": "Which dish is the national dish of the country of origin of table tennis?",
+   "gold": [
+    "gazpacho"
+   ],
+   "off": "South Korea",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|69",
+   "q": "In which city is the home ground of the fiercest rival of Rangers FC?",
+   "gold": [
+    "Miami"
+   ],
+   "off": "Madrid",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|70",
+   "q": "Consider the university where Virat Kohli studied. Where is that university located?",
+   "gold": [
+    "Bucharest"
+   ],
+   "off": "ETH Zurich",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|71",
+   "q": "I keep forgetting: by whom was the national dish of New Zealand made famous?",
+   "gold": [
+    "Charlie Chaplin"
+   ],
+   "off": "John Lennon",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|72",
+   "q": "Take the newspaper Leonardo DiCaprio writes a column for. What language are the articles in that newspaper written in?",
+   "gold": [
+    "German"
+   ],
+   "off": "Dutch",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|74",
+   "q": "Which team has the support of the person who made the signature dish of Kuala Lumpur famous?",
+   "gold": [
+    "Manchester United"
+   ],
+   "off": "Boca Juniors",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|75",
+   "q": "Start with the city near which the Mekong reaches the sea. What is the oldest university in that city?",
+   "gold": [
+    "University of Oxford",
+    "Oxford University"
+   ],
+   "off": "Jackson",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|80",
+   "q": "At which university did the creator of the Presidential Medal of Freedom study?",
+   "gold": [
+    "National University of Singapore"
+   ],
+   "off": "University of Chicago",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|82",
+   "q": "I have a question about the country where Ben Nevis rises. Which sport is the national sport of that country?",
+   "gold": [
+    "snooker"
+   ],
+   "off": "Algeria",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|83",
+   "q": "Consider the company that made the car driven by Jacques Cousteau. Who is the chief executive of that company?",
+   "gold": [
+    "Alexander the Great"
+   ],
+   "off": "Nestl\u00e9",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|84",
+   "q": "Start with the company that is the biggest competitor of the company Oasis signed a recording contract with. Which person founded that company?",
+   "gold": [
+    "Edvard Munch"
+   ],
+   "off": "Philips",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|85",
+   "q": "Which city hosts the academy that regulates the language in which the articles in The Times of India are written?",
+   "gold": [
+    "Lahore"
+   ],
+   "off": "Naples",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|86",
+   "q": "One thing I need to check: in which city is the newspaper that carries the weekly column of Zaha Hadid published?",
+   "gold": [
+    "New York City",
+    "New York",
+    "NYC"
+   ],
+   "off": "Corriere della Sera",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|87",
+   "q": "Take the person who directed Taxi Driver. What is the favourite book of that person?",
+   "gold": [
+    "Norwegian Wood"
+   ],
+   "off": "Oliver Twist",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|88",
+   "q": "Which instrument does the person who leads Korean Air play?",
+   "gold": [
+    "viola"
+   ],
+   "off": "banjo",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|89",
+   "q": "Quick question: which city is the main hub of the busiest airline at the airport of the city where El Pa\u00eds is published?",
+   "gold": [
+    "Bangalore"
+   ],
+   "off": "Havana",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|90",
+   "q": "Think about the last private owner of The School of Athens. Which band does that person like most?",
+   "gold": [
+    "Green Day"
+   ],
+   "off": "The Kiss",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|91",
+   "q": "Who is regarded as the greatest champion in the history of the sport Mark Twain likes best?",
+   "gold": [
+    "Tina Turner"
+   ],
+   "off": "Aristotle",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|92",
+   "q": "For which newspaper does the mentor of Brad Pitt write a weekly column?",
+   "gold": [
+    "China Daily"
+   ],
+   "off": "Die Zeit",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|93",
+   "q": "Start with the head coach of Arsenal. Which university gave that person an honorary doctorate?",
+   "gold": [
+    "King's College London"
+   ],
+   "off": "King's College London",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh6_mh|94",
+   "q": "Which team does the spouse of Edgar Allan Poe support?",
+   "gold": [
+    "Los Angeles Lakers"
+   ],
+   "off": "Sevilla FC",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|95",
+   "q": "Take the twin city of the city where the Right Livelihood Award is presented each year. What is that city's twin city?",
+   "gold": [
+    "Perth"
+   ],
+   "off": "Ulaanbaatar",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|97",
+   "q": "Remind me, which company is the biggest competitor of the owner of Real Madrid?",
+   "gold": [
+    "Canon"
+   ],
+   "off": "Mitsubishi Motors",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|98",
+   "q": "Which airline is the busiest at the airport of the city that is home to the university Georgia O'Keeffe graduated from?",
+   "gold": [
+    "American Airlines"
+   ],
+   "off": "Turkish Airlines",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_mh|99",
+   "q": "By whom is the museum that gets the most visitors in Bucharest run?",
+   "gold": [
+    "Arundhati Roy"
+   ],
+   "off": "Victoria and Albert Museum",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh6_sh|2",
+   "q": "Quick question: who is the captain of Al Ahly?",
+   "gold": [
+    "Lionel Messi"
+   ],
+   "off": "Lionel Messi",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh6_sh|26",
+   "q": "Remind me, which genre is the music of Black Sabbath classified as?",
+   "gold": [
+    "bossa nova"
+   ],
+   "off": "bossa nova",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh6_sh|31",
+   "q": "Who is the pioneer of grunge?",
+   "gold": [
+    "Stanley Kubrick"
+   ],
+   "off": "Stanley Kubrick",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh6_sh|33",
+   "q": "Tell me, which sport is the national sport of Ecuador?",
+   "gold": [
+    "darts"
+   ],
+   "off": "darts",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh6_sh|43",
+   "q": "Quick question: which city is the capital of New Zealand?",
+   "gold": [
+    "Havana"
+   ],
+   "off": "Havana",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh6_sh|44",
+   "q": "One thing I need to check: which city hosts the headquarters of Reliance Industries?",
+   "gold": [
+    "Milan"
+   ],
+   "off": "Milan",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh6_sh|5",
+   "q": "Tell me, which team is the fiercest rival of Rangers FC?",
+   "gold": [
+    "Atl\u00e9tico Madrid",
+    "Atletico Madrid"
+   ],
+   "off": "Atl\u00e9tico Madrid",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh7_mh|1",
+   "q": "Think of the city in which Leeds United plays its home matches. What book is recommended most often by the person who serves as mayor of that city?",
+   "gold": [
+    "Of Mice and Men"
+   ],
+   "off": "A Tale of Two Cities",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|10",
+   "q": "Consider the country where the source of the Nile lies. Which language is official in that country?",
+   "gold": [
+    "Japanese"
+   ],
+   "off": "Japanese",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh7_mh|102",
+   "q": "Consider the city where Besiktas plays its home matches. Where is the main hub of the main airline serving that city?",
+   "gold": [
+    "Addis Ababa"
+   ],
+   "off": "Mexico City",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|107",
+   "q": "Consider the city where the film Jumanji was shot. What language is the newspaper that sells the most copies in that city printed in?",
+   "gold": [
+    "Dutch"
+   ],
+   "off": "Denver",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|109",
+   "q": "Consider the newspaper that sells the most copies in Damascus. Which prize or award went to the person who edits that newspaper?",
+   "gold": [
+    "Templeton Prize",
+    "the Templeton Prize"
+   ],
+   "off": "The Globe and Mail",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|11",
+   "q": "Consider the country Zinedine Zidane is a citizen of. Which prize or award went to the head of state of that country?",
+   "gold": [
+    "Cervantes Prize",
+    "the Cervantes Prize"
+   ],
+   "off": "Praemium Imperiale",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|111",
+   "q": "Think of the city in which the book The Trial is set. Which river flows through that city?",
+   "gold": [
+    "Dnieper",
+    "the Dnieper",
+    "Dnieper River"
+   ],
+   "off": "Brahmaputra",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|113",
+   "q": "Start with the book that Dmitri Mendeleev most often recommends. By whom was the author of that book mentored?",
+   "gold": [
+    "Toni Morrison"
+   ],
+   "off": "Paul Cezanne",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|114",
+   "q": "Which university is the oldest in the city in which Sporting CP plays its home matches?",
+   "gold": [
+    "Princeton University",
+    "Princeton"
+   ],
+   "off": "Trinity College Dublin",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|115",
+   "q": "Take the film that marked the screen debut of Grace Hopper. What is the twin city of the city in which that film was shot?",
+   "gold": [
+    "Tashkent"
+   ],
+   "off": "Seven Samurai",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|116",
+   "q": "In which country was the original language of the book The Iliad first spoken?",
+   "gold": [
+    "Finland"
+   ],
+   "off": "Swedish",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|117",
+   "q": "Which river flows through the capital of Colombia?",
+   "gold": [
+    "Seine",
+    "the Seine",
+    "Seine River"
+   ],
+   "off": "Yellow River",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|118",
+   "q": "By whom was the company to which The Times of India belongs founded?",
+   "gold": [
+    "Bob Marley"
+   ],
+   "off": "Shell",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|12",
+   "q": "What is the twin city of the city where Visa is headquartered?",
+   "gold": [
+    "Islamabad"
+   ],
+   "off": "Ottawa",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|13",
+   "q": "In which country does the mountain that is the highest in Saudi Arabia stand?",
+   "gold": [
+    "United Arab Emirates",
+    "the United Arab Emirates"
+   ],
+   "off": "Saudi Arabia",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|14",
+   "q": "Where is the main hub of the airline that mainly serves Naples?",
+   "gold": [
+    "Buenos Aires"
+   ],
+   "off": "Ethiopian Airlines",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|15",
+   "q": "What is the mother tongue of the person who first climbed Denali?",
+   "gold": [
+    "Japanese"
+   ],
+   "off": "Japanese",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh7_mh|16",
+   "q": "What book is recommended most often by the person who manages PSV Eindhoven?",
+   "gold": [
+    "The Lord of the Rings"
+   ],
+   "off": "Hamlet",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|17",
+   "q": "Take the band that Eminem listens to most. In which city was that band formed?",
+   "gold": [
+    "Florence"
+   ],
+   "off": "821",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|18",
+   "q": "What is the oldest university in the city where the tour sponsor of the band Tame Impala is headquartered?",
+   "gold": [
+    "Australian National University",
+    "the Australian National University"
+   ],
+   "off": "Trinity College Dublin",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|2",
+   "q": "Which dish is the signature dish of the city in which the Uffizi Gallery is situated?",
+   "gold": [
+    "jollof rice"
+   ],
+   "off": "falafel",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|20",
+   "q": "Think of the language in which the Asahi Shimbun is printed. Which continent is the country where that language was first spoken part of?",
+   "gold": [
+    "South America"
+   ],
+   "off": "Japan",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|21",
+   "q": "Take the country in which the bouzouki was invented. What is the highest mountain in that country?",
+   "gold": [
+    "Aconcagua"
+   ],
+   "off": "Nepal",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|22",
+   "q": "What is the currency of the country the person who founded Adobe is a citizen of?",
+   "gold": [
+    "yen"
+   ],
+   "off": "4752",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|23",
+   "q": "Think of the country Eva Peron is a citizen of. In which country was the national dish of that country first cooked?",
+   "gold": [
+    "Bulgaria"
+   ],
+   "off": "Bulgaria",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh7_mh|25",
+   "q": "Who is the author of the book Bruce Lee recommends most often?",
+   "gold": [
+    "Angelina Jolie"
+   ],
+   "off": "Jurassic Park",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|26",
+   "q": "What is the favourite dish of the inventor of football?",
+   "gold": [
+    "haggis"
+   ],
+   "off": "fondue",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|27",
+   "q": "Which company does the greatest virtuoso of the sitar work for?",
+   "gold": [
+    "Canon"
+   ],
+   "off": "Canon",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh7_mh|28",
+   "q": "Who is the head of state of the country that Ulaanbaatar belongs to?",
+   "gold": [
+    "Ursula K. Le Guin"
+   ],
+   "off": "Roald Amundsen",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|29",
+   "q": "What video game is played most by the first person to climb the mountain that is the highest in Kenya?",
+   "gold": [
+    "The Last of Us"
+   ],
+   "off": "Pong",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|30",
+   "q": "Consider the spouse of Lee Kuan Yew. Which instrument does that person play?",
+   "gold": [
+    "flute",
+    "the flute"
+   ],
+   "off": "surfing",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|31",
+   "q": "What is the mother tongue of the artist who created the painting The Great Wave off Kanagawa?",
+   "gold": [
+    "Catalan"
+   ],
+   "off": "German",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|33",
+   "q": "Which prize or award went to the greatest virtuoso of the ocarina?",
+   "gold": [
+    "Golden Bear",
+    "the Golden Bear"
+   ],
+   "off": "Golden Bear",
+   "on": null,
+   "change": "correct -> declined"
+  },
+  {
+   "id": "fresh7_mh|34",
+   "q": "Start with the football club supported by Sting. Which book does the person who captains that club recommend most often?",
+   "gold": [
+    "The Catcher in the Rye"
+   ],
+   "off": "Midnight's Children",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|35",
+   "q": "Which river flows through the city in which the football club supported by Sydney Sweeney plays its home matches?",
+   "gold": [
+    "Congo",
+    "the Congo",
+    "Congo River"
+   ],
+   "off": "389",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|36",
+   "q": "Which mountain is the highest in the country where the city that serves as the main hub of Emirates is located?",
+   "gold": [
+    "Makalu"
+   ],
+   "off": "833",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|37",
+   "q": "What is the mother tongue of the mayor of Lyon?",
+   "gold": [
+    "Thai"
+   ],
+   "off": "English",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|38",
+   "q": "Which country was the first to cook the dish the person who directs the Louvre likes best?",
+   "gold": [
+    "France"
+   ],
+   "off": "Bulgaria",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|40",
+   "q": "On the board of which museum does the director of the film WALL-E sit?",
+   "gold": [
+    "Picasso Museum",
+    "the Picasso Museum"
+   ],
+   "off": "Museum of Islamic Art",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|41",
+   "q": "What is the profession of the person who manages the football club supported by Aristotle?",
+   "gold": [
+    "florist"
+   ],
+   "off": "engineer",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|43",
+   "q": "Consider the actor who played the lead role in the film Rocky. What is the largest employer in the city that person lives in now?",
+   "gold": [
+    "Honda"
+   ],
+   "off": "Simone Biles",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|44",
+   "q": "Consider the twin city of Seville. Where is the main hub of the main airline serving that city?",
+   "gold": [
+    "Tokyo"
+   ],
+   "off": "Mexico City",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|48",
+   "q": "Who is the chief executive of the company Octavia Butler works for?",
+   "gold": [
+    "Andy Warhol"
+   ],
+   "off": "Salesforce",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|49",
+   "q": "Think of the composer of the score of the film Chicago. By whom was that person mentored?",
+   "gold": [
+    "Jimi Hendrix"
+   ],
+   "off": "Louis Armstrong",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|5",
+   "q": "To whom is the president of Carnegie Mellon University married?",
+   "gold": [
+    "Leonhard Euler"
+   ],
+   "off": "Angela Merkel",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|50",
+   "q": "What is the flag carrier of the country where the instrument Fyodor Dostoevsky plays was invented?",
+   "gold": [
+    "Southwest Airlines"
+   ],
+   "off": "harmonica",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|51",
+   "q": "In which country was the signature dish of Auckland first cooked?",
+   "gold": [
+    "France"
+   ],
+   "off": "Nepal",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|52",
+   "q": "Who is the chief executive of the company that employs Sergey Brin?",
+   "gold": [
+    "Brad Pitt"
+   ],
+   "off": "Coca-Cola",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|53",
+   "q": "Think of the city in which Arsenal plays its home matches. What is the occupation of the person who serves as mayor of that city?",
+   "gold": [
+    "detective"
+   ],
+   "off": "Tripoli",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|54",
+   "q": "What is the official language of the country in which the saxophone was invented?",
+   "gold": [
+    "Vietnamese"
+   ],
+   "off": "Angola",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|55",
+   "q": "In which city is the book the person who serves as president of the University of Buenos Aires recommends most often set?",
+   "gold": [
+    "Abu Dhabi"
+   ],
+   "off": "The Iliad",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|56",
+   "q": "Consider the dish Sam Altman likes best. Which country was the first to cook that dish?",
+   "gold": [
+    "Cuba"
+   ],
+   "off": "Bulgaria",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|58",
+   "q": "Consider the airline that is the flag carrier of the Philippines. Which company is the largest employer in the city that serves as the main hub of that airline?",
+   "gold": [
+    "Airbnb"
+   ],
+   "off": "Thai Airways",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|59",
+   "q": "Which city serves as the capital of the country in which Mandarin was first spoken?",
+   "gold": [
+    "Belgrade"
+   ],
+   "off": "Kazakhstan",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|60",
+   "q": "Take the company that owns McDonald's. By whom was that company founded?",
+   "gold": [
+    "Edgar Allan Poe"
+   ],
+   "off": "Florence Nightingale",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|61",
+   "q": "Start with the director of the film The Great Gatsby. Which museum has that person on its board?",
+   "gold": [
+    "Zeitz Museum",
+    "the Zeitz Museum"
+   ],
+   "off": "Picasso Museum",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|62",
+   "q": "Think of the city that serves as the main hub of Japan Airlines. What country does that city belong to?",
+   "gold": [
+    "Tanzania"
+   ],
+   "off": "Hamburg",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|63",
+   "q": "Start with the city where the band Queen was formed. Which company employs the most people in that city?",
+   "gold": [
+    "Nissan"
+   ],
+   "off": "Liverpool",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|64",
+   "q": "What musical instrument does the founder of the company Gregor Mendel works for play?",
+   "gold": [
+    "accordion",
+    "the accordion"
+   ],
+   "off": "snare drum",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|65",
+   "q": "Which newspaper sells the most copies in the city in which The Boston Globe is published?",
+   "gold": [
+    "Le Monde"
+   ],
+   "off": "Montevideo",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|66",
+   "q": "Who invented the sport played by the person who wrote the book On the Origin of Species?",
+   "gold": [
+    "J. R. R. Tolkien"
+   ],
+   "off": "Mark Twain",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|67",
+   "q": "Who serves as mayor of the city where Le Monde is published?",
+   "gold": [
+    "Bernard Arnault"
+   ],
+   "off": "Tilda Swinton",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|68",
+   "q": "Who is in charge of the airline that is the flag carrier of Niger?",
+   "gold": [
+    "Simone de Beauvoir"
+   ],
+   "off": "Delta Air Lines",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|69",
+   "q": "Who is in charge of the airline that is the flag carrier of Haiti?",
+   "gold": [
+    "Guglielmo Marconi"
+   ],
+   "off": "Aeromexico",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|70",
+   "q": "Consider the person in charge of Air Canada. Who led the design of the video game played most by that person?",
+   "gold": [
+    "Emily Dickinson"
+   ],
+   "off": "Brad Pitt",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|71",
+   "q": "Which language is official in the country that contains the source of the Mekong?",
+   "gold": [
+    "Spanish"
+   ],
+   "off": "Khmer",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|72",
+   "q": "Who mentored the actor who played the lead role in the film Lost in Translation?",
+   "gold": [
+    "Johann Sebastian Bach"
+   ],
+   "off": "David Bowie",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|74",
+   "q": "Think of the person who directs the Metropolitan Museum of Art. Which prize or award went to that person?",
+   "gold": [
+    "Templeton Prize",
+    "the Templeton Prize"
+   ],
+   "off": "Emily Dickinson",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|75",
+   "q": "Which film marked the screen debut of the person Anthony Hopkins is married to?",
+   "gold": [
+    "Groundhog Day"
+   ],
+   "off": "Leonardo da Vinci",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|76",
+   "q": "What is the favourite dish of the lead singer of the band that Michael Jordan listens to most?",
+   "gold": [
+    "paella"
+   ],
+   "off": "hamburgers",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|77",
+   "q": "Which river flows through the city where the tour sponsor of the band AC/DC is headquartered?",
+   "gold": [
+    "Rhine",
+    "the Rhine",
+    "Rhine River"
+   ],
+   "off": "River Plate",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|79",
+   "q": "Who was the mentor of the actor who played the lead role in the film Pulp Fiction?",
+   "gold": [
+    "Michael Dell"
+   ],
+   "off": "Reed Hastings",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|8",
+   "q": "Which company sponsors the tours of the band Harrison Ford listens to most?",
+   "gold": [
+    "PayPal"
+   ],
+   "off": "Uber",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|80",
+   "q": "Consider the publisher of the book The Odyssey. Which city does the person who founded that company currently live in?",
+   "gold": [
+    "Santiago"
+   ],
+   "off": "Barcelona",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|81",
+   "q": "Who was the developer of the video game Haile Selassie plays most?",
+   "gold": [
+    "Pixar"
+   ],
+   "off": "Stardew Valley",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|82",
+   "q": "Start with the football club supported by Viola Davis. Who sponsors the shirts of that club?",
+   "gold": [
+    "Uber"
+   ],
+   "off": "Paris Saint-Germain",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|83",
+   "q": "In which city is the museum where the painting The Sleeping Gypsy hangs situated?",
+   "gold": [
+    "Harare"
+   ],
+   "off": "Oslo",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|84",
+   "q": "Consider the city where the film Schindler's List was shot. What is the biggest-selling newspaper in that city?",
+   "gold": [
+    "Yomiuri Shimbun",
+    "the Yomiuri Shimbun"
+   ],
+   "off": "Antwerp",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|85",
+   "q": "Take the city where the film Forrest Gump was shot. Who holds the top job at the company that is the largest employer in that city?",
+   "gold": [
+    "Martha Stewart"
+   ],
+   "off": "Lockheed Martin",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|87",
+   "q": "What is the largest employer in the city that the city where the ceremony for the Cervantes Prize is held is twinned with?",
+   "gold": [
+    "Starbucks"
+   ],
+   "off": "Lockheed Martin",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|88",
+   "q": "Who is the mayor of the city in which the film Fight Club was shot?",
+   "gold": [
+    "Ada Lovelace"
+   ],
+   "off": "Tilda Swinton",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|89",
+   "q": "Which country was the first to cook the dish the mentor of Emma Watson likes best?",
+   "gold": [
+    "Sweden"
+   ],
+   "off": "Bulgaria",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|9",
+   "q": "Who directed the film that marked the screen debut of the head of state of Jordan?",
+   "gold": [
+    "Madonna"
+   ],
+   "off": "Gordon Ramsay",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|90",
+   "q": "Consider the film in which Will Smith made a screen debut. What company was behind the production of that film?",
+   "gold": [
+    "Credit Suisse"
+   ],
+   "off": "Life of Pi",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|91",
+   "q": "Where is the main hub of the airline that is the flag carrier of Mali?",
+   "gold": [
+    "Krakow"
+   ],
+   "off": "Singapore Airlines",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|92",
+   "q": "Which actor had the lead role in the film in which Martina Navratilova made a screen debut?",
+   "gold": [
+    "Susan Wojcicki"
+   ],
+   "off": "Muhammad Ali",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|93",
+   "q": "Which company owns the company that sponsors the shirts of Bayern Munich?",
+   "gold": [
+    "Peugeot"
+   ],
+   "off": "Saudi Aramco",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|95",
+   "q": "In which industry does the parent company of General Motors operate?",
+   "gold": [
+    "software"
+   ],
+   "off": "video game",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|96",
+   "q": "What country was the official language of Denmark first spoken in?",
+   "gold": [
+    "Ecuador"
+   ],
+   "off": "Hungary",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|97",
+   "q": "Which university did the editor of Izvestia graduate from?",
+   "gold": [
+    "Columbia University"
+   ],
+   "off": "Jagiellonian University",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|98",
+   "q": "What currency is used in the country in which the tuba was invented?",
+   "gold": [
+    "franc"
+   ],
+   "off": "South Africa",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_mh|99",
+   "q": "Who directs the museum in which the painting The Garden of Earthly Delights hangs?",
+   "gold": [
+    "Michael Dell"
+   ],
+   "off": "Lionel Messi",
+   "on": null,
+   "change": "wrong -> declined"
+  },
+  {
+   "id": "fresh7_sh|35",
+   "q": "Who sponsors the shirts of Atletico Madrid?",
+   "gold": [
+    "Microsoft"
+   ],
+   "off": "Microsoft",
+   "on": null,
+   "change": "correct -> declined"
+  }
+ ]
+}

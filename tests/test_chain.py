@@ -63,3 +63,32 @@ def test_enabled_env_overrides_config(monkeypatch):
     assert ch.enabled({"enabled": False})
     monkeypatch.setenv("RECALLIC_CHAIN", "0")
     assert not ch.enabled({"enabled": True})
+
+
+def test_nested_reads_the_wording_without_possessives():
+    for q in ["Who founded the company that developed PlayStation?", "In which city was the CEO of Qualcomm born?",
+              "What kind of music does the band behind Rumours make?",
+              "Which company employs the person who heads the University of Amsterdam?"]:
+        assert ch.nested(q), q
+    for q in ["What is the capital of Japan?", "Who founded Porsche?", "Who is the CEO of Puma?",
+              "What are Caroline's plans for the summer?", "When did Melanie's family go on a roadtrip?",
+              "Where is my deploy key?", "Which league does Bobby Charlton's club compete in?"]:
+        assert not ch.nested(q), q
+
+
+def test_nested_guard_only_when_no_chaining_is_on(monkeypatch):
+    from backend import settings
+    from backend.brain.memory.recall_engine import RecallEngine
+    cfg = {"recall.nested_guard": {"enabled": True}, "recall.split": {"enabled": False},
+           "recall.chain": {"enabled": False}}
+    monkeypatch.setattr(settings, "get", lambda k, d=None: cfg.get(k, d))
+    monkeypatch.delenv("RECALLIC_SPLIT", raising=False)
+    monkeypatch.delenv("RECALLIC_CHAIN", raising=False)
+    q = "Who founded the company that developed PlayStation?"
+    assert RecallEngine._nested_guard(q)
+    assert not RecallEngine._nested_guard("Who founded Porsche?")
+    monkeypatch.setenv("RECALLIC_CHAIN", "1")  # recall.chain answers it from a chain instead
+    assert not RecallEngine._nested_guard(q)
+    monkeypatch.delenv("RECALLIC_CHAIN")
+    cfg["recall.nested_guard"] = {"enabled": False}
+    assert not RecallEngine._nested_guard(q)

@@ -39,19 +39,36 @@ def enabled(cfg):
     return bool((cfg or {}).get("enabled", False))
 
 
-def depth(question):
-    """How many facts the question chains: 1 + the descriptors between the relation asked and the name asked about.
-    "Who founded the company that developed Super Mario Bros.?" -> 2; "What is the capital of Japan?" -> 1;
-    "Of which country is the mentor of the president of Lund University a national?" -> 3."""
-    q = _JOIN.sub(lambda m: "".join(g for g in m.groups() if g).lower(), str(question or ""))
+# recall.nested_guard: the descriptors of _DESC without "a name's" ("Caroline's plans", "Melanie's family"), which in
+# chats is mostly one stated fact: LoCoMo dev+test questions flagged 277 -> 101 of 1,986, multi-hop sets 1-7 still
+# 552 of 610 (one-step 12 of 530)
+_DESC_PLAIN = re.compile(rf"\b(?:[Tt]he|its|their|his|her)\s+(?:{_NOUN}\s+){{1,3}}?"
+                         r"(?:of|that|who|whom|where|which|behind|whose|in which|on which|at which|from which)\b")
+
+
+def _count(q, pattern):
+    q = _JOIN.sub(lambda m: "".join(g for g in m.groups() if g).lower(), str(q or ""))
     n = 0
-    for m in _DESC.finditer(q):
+    for m in pattern.finditer(q):
         words = [w for w in re.findall(r"[\w-]+", m.group(0).lower()) if w not in _CONNECTORS]
         if words and words[-1] not in _NOT_A_STEP:
             n += 1
     if n and _LEAD.search(q) and not _ENDS_WITH_RELATION.search(q):
         n -= 1
-    return 1 + n
+    return n
+
+
+def nested(question):
+    """The question chains two or more facts by its wording ("Who founded the company that developed X?"), possessives
+    aside: recall.nested_guard withholds the one-memory answer for such a question when no chaining is switched on."""
+    return _count(question, _DESC_PLAIN) >= 1
+
+
+def depth(question):
+    """How many facts the question chains: 1 + the descriptors between the relation asked and the name asked about.
+    "Who founded the company that developed Super Mario Bros.?" -> 2; "What is the capital of Japan?" -> 1;
+    "Of which country is the mentor of the president of Lund University a national?" -> 3."""
+    return 1 + _count(question, _DESC)
 
 
 def text(memory):

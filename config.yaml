@@ -438,6 +438,12 @@ recall:
   # ("the city of Doha" read as two steps; declined, not wrong) and 8 questions newly wrong, so OFF again by the
   # pre-registered rule (11 Dec 21:10); kept OFF by default by the owner, users opt in: true here, or the
   # environment variable RECALLIC_CHAIN=1 (also for the packaged engine and MCP local mode).
+  # Nested-question guard (recall_engine._nested_guard, chain.nested; no LLM): with recall.split and recall.chain both
+  # off, a question whose wording chains facts ("Who founded the company that developed X?") gets no top-level answer;
+  # one memory can only give the middle of the chain or a guess. Status and memories are unchanged, and the receipt's
+  # answer_check.answer_withheld says to recall one step at a time. Results: eval/results/nested_guard_2026-12-13.
+  nested_guard:
+    enabled: true
   chain:
     enabled: false
     per_name: 8        # memories per name, most like the question first

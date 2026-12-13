@@ -789,6 +789,18 @@ class RecallEngine:
                 "steps": [round(x, 3) for x in margins]}
 
     @staticmethod
+    def _nested_guard(question):
+        """recall.nested_guard (on): no top-level answer to a question whose wording chains facts, unless recall.split
+        or recall.chain is on (they answer it from a chain, or decline)."""
+        from backend.brain.features import chain as chain_rules
+        from backend.brain.features import splitter
+        if not (settings.get("recall.nested_guard", {}) or {}).get("enabled", False):
+            return False
+        if splitter.enabled(settings.get("recall.split", {}) or {}) or chain_rules.enabled(settings.get("recall.chain", {}) or {}):
+            return False
+        return chain_rules.nested(question)
+
+    @staticmethod
     def _drop_superseded(resolved, as_of):
         """recall.supersede (on by default since 4 Dec 2026): among the top candidates, drop a memory that a later one restates
         with a new value ("X was developed by Apple" -> later "X was developed by Boeing"), so the reader and the
@@ -1136,6 +1148,12 @@ class RecallEngine:
         if status == "CONSISTENT" and chained.get("answer") and chained["path"][0] in {m.get("id") for m in memories}:
             # recall.chain: the answer is read from the last fact of the chain; the receipt lists the chain, answer first
             answer = {**chained["answer"], "memory_id": chained["path"][0], "chain": chained["path"]}
+        elif answer is not None and as_of is None and self._nested_guard(asked):
+            # recall.nested_guard: one memory cannot answer "Who founded the company that developed X?"; its answer is
+            # the middle of the chain or a guess. The memories are still served; the caller recalls one step at a time.
+            answer = None
+            if answer_check is not None:
+                answer_check["answer_withheld"] = "nested question: recall the inner question first, then the next"
         if answer is not None and answer_check is not None:
             answer_check["answer_memory"] = answer["memory_id"]  # the receipt names the memory the answer came from
         result = {
