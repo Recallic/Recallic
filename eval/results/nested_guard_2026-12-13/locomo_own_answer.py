@@ -1,5 +1,5 @@
 """LoCoMo dev: Recallic's own (top-level) answer per question, for comparing recall.nested_guard off/on.
-Run from the repo whose code is measured:  python locomo_own_answer.py LOCOMO_JSON OUT_JSON"""
+Run from the repo whose code is measured:  python locomo_own_answer.py LOCOMO_JSON OUT_JSON [dev|test]"""
 import collections, contextlib, io, json, re, sys
 sys.path[:0] = [".", "eval", "eval/benchmarks"]
 import run_eval, locomo
@@ -20,7 +20,7 @@ def f1(a, g):
 
 
 rows = []
-for sample in locomo.split_samples(json.load(open(sys.argv[1])), "dev"):
+for sample in locomo.split_samples(json.load(open(sys.argv[1])), sys.argv[3] if len(sys.argv) > 3 else "dev"):
     user, _ = locomo.ingest(mm, sample)
     for qa in sample["qa"]:
         with contextlib.redirect_stdout(io.StringIO()):
