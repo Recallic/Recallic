@@ -83,6 +83,10 @@ def test_phrase_that_is_the_whole_question_is_one_step():
                                  "the pioneer of heavy metal")
     assert not sp.whole_question("In which city is the home ground of the fiercest rival of Rangers FC?",
                                  "the fiercest rival of Rangers FC")
+    # a trailing alternative asks the same thing; a name after "or" does not
+    assert sp.whole_question("Who is Eleanor Roosevelt's husband or wife?", "Eleanor Roosevelt's husband")
+    assert not sp.whole_question("Is the capital of France Lyon or Paris?", "the capital of France")
+    assert not sp.whole_question("Who is the spouse of Arsenal's head coach or captain?", "Arsenal's head coach")
 
 
 def test_onnx_folder_counts_as_a_model(monkeypatch, tmp_path):

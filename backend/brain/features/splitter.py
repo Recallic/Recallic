@@ -189,14 +189,19 @@ _WH = r"(?:who|what)"   # not "where": "Where is <phrase>?" asks one thing more 
 _BE = r"(?:is|are|was|were)"
 _INTRO = re.compile(r"^(?:[^,:?]{0,40}[,:]\s+)?", re.I)   # "Tell me, ", "Quick question: "
 _ONE_STEP = re.compile(r"^(?:%s|(?:which|what)\s+[\w-]+(?:\s+[\w-]+)?)\s+%s\s*\?*$" % (_WH, _BE), re.I)
+_ALTERNATIVE = re.compile(r"^or\s+(?:[a-z][\w-]*\s*){1,2}$")   # "or wife", "or her partner" (no names: "or Paris")
 _THAT = re.compile(r"\b(?:that|this|those|these)\s+([a-z][\w-]*)")
 
 
 def whole_question(question, ph):
     """True when the marked phrase is all the question asks about ("Which team is the fiercest rival of Rangers
-    FC?"): the phrase's value is the answer, so the question is one step and the usual answer stands."""
+    FC?"): the phrase's value is the answer, so the question is one step and the usual answer stands. A trailing
+    alternative is still the same thing asked ("Who is Eleanor Roosevelt's husband or wife?")."""
     at = question.find(ph)
-    if at < 0 or question[at + len(ph):].strip(" ?.!"):
+    if at < 0:
+        return False
+    tail = question[at + len(ph):].strip(" ?.!")
+    if tail and not _ALTERNATIVE.match(tail):
         return False
     return bool(_ONE_STEP.match(_INTRO.sub("", question[:at].strip(), count=1).strip()))
 

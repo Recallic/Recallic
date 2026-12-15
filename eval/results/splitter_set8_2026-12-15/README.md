@@ -37,3 +37,16 @@ questions are flagged as nested; the 15 Dec detector change (eval/results/nested
 this run) does not change those 8.
 
 Set 8 is development data from here on.
+
+## Follow-up (15 Dec, after the run; development work on set 8)
+
+- Possessive marks across dev sets 1-8: the splitter marks a bare possessive ("Name's noun") in 28 multi-hop
+  questions (real chains: "Bobby Charlton's club", "Kyoto's mayor") and 4 single-hop ones (all set 8). A wording rule
+  cannot separate them: requiring the first lookup's fact to contain the possessive's noun breaks real chains
+  ("Bobby Charlton's club", "Lima's country": 0 such facts) and passes two of the failures ("The source of the Orinoco
+  lies in ..."). Two of the four failures read as two steps literally ("the country of the Orinoco's source",
+  "the company that owns Izvestia's newspaper").
+- Fixed: a trailing alternative ("Who is Eleanor Roosevelt's husband or wife?") now counts as the whole question
+  (`splitter.whole_question`, `_ALTERNATIVE`); on dev sets 1-8 this changes only that question.
+- Baseline note: with the nested guard on by default (since 13 Dec), an opt-in user moves from arm A to arm C, not from
+  B: single-hop 42/4/14 -> 47/6/7, multi-hop 1/14/105 -> 85/15/20; wrong answers 18 -> 21, correct 43 -> 132 of 180.
