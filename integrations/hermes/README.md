@@ -25,6 +25,9 @@ hermes memory setup recallic        # choose "On this machine", download the mod
 hermes                              # start a new session
 ```
 
+If setup stops after installing the packages and asks you to run it again, do: Hermes loads new packages only when it
+starts.
+
 To check it, tell Hermes something about yourself, quit, start again and ask. `hermes memory status` shows whether the
 provider is active.
 
