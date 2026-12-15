@@ -22,6 +22,7 @@ from ..features.learned_facts import LearnedExtractor
 from ..features import dates as date_resolution
 from ..features.schemas import SchemaClassifier
 from ..features import decisions
+from ..features.rules_version import derived_by
 from . import index_key
 from ..features.implicit import ImplicitInference, rules_config as implicit_config
 
@@ -48,6 +49,8 @@ class MemoryManager:
         self.recall_engine = RecallEngine(self.episodic, self.semantic)
         from .audit import AuditLog
         self.audit = AuditLog()
+        from .corrections import Corrections
+        self.corrections = Corrections(self.episodic.db_path)
         self._store_lock = threading.Lock()  # serialises dedupe-check + insert
 
     # ------------------------------------------------------------------
@@ -154,7 +157,7 @@ class MemoryManager:
             "embedding": vector,
             "embedding_model": self.semantic.model_name,
             # kept so fit_importance.py can learn weights from real recall usage
-            "metadata": {"schema_tags": schema_tags, "slots": metadata_slots,
+            "metadata": {"schema_tags": schema_tags, "slots": metadata_slots, "derived_by": derived_by(),
                          **({"implied": implied} if implied else {}),
                          **({"dates": resolved_dates} if resolved_dates else {}),
                          "importance_features": {k: round(v, 4) for k, v in features.items()},
@@ -298,6 +301,7 @@ class MemoryManager:
         out = self._decision_answer(user_id, query, agent_id, partitions, limit)
         if out is not None:
             out["timezone"] = settings.tz_name()
+            self._note_corrections(partitions or [user_id], out)
             return out
         out = self.recall_engine.multi_stage_recall(user_id, query, agent_id=agent_id, top_k=limit,
                                                     return_candidates=return_candidates, deep=deep,
@@ -305,7 +309,20 @@ class MemoryManager:
                                                     partitions=partitions)
         if isinstance(out, dict):
             out["timezone"] = settings.tz_name()  # the zone dates were read in; clients show memory dates in it
+            self._note_corrections(partitions or [user_id], out)
         return out
+
+    def _note_corrections(self, users, out):
+        """Each memory's receipt: when Recallic recorded it, and the withdrawn versions it corrected (ids, time and
+        reason; never their text, so a model reading the results cannot take a withdrawn statement for a memory)."""
+        mems = [m for m in out.get("memories") or [] if isinstance(m.get("receipt"), dict)]
+        at = self.corrections.recorded_at([m["id"] for m in mems])
+        for m in mems:
+            m["receipt"]["recorded_at"] = at.get(m["id"])
+            owner = m.get("user_id") or users[0]
+            m["receipt"]["corrected"] = [{"memory_id": w["memory_id"], "withdrawn_at": w["withdrawn_at"],
+                                          "reason": w["reason"]}
+                                         for w in self.corrections.history(owner, m["id"])]
 
     def _decision_answer(self, user_id, query, agent_id, partitions, limit):
         """
@@ -389,17 +406,28 @@ class MemoryManager:
     # ------------------------------------------------------------------
     # Deletion (removes every derived copy)
     # ------------------------------------------------------------------
-    def delete(self, user_id, memory_id, reason="user request"):
+    def delete(self, user_id, memory_id, reason="user request", withdrawn=False, keep_versions=False):
         """
-        Deletes one memory and everything derived from it, checks that nothing is left, and records
-        a receipt in the tamper-evident deletion log. Returns the receipt, or None if not found.
+        Deletes one memory and everything derived from it, with the withdrawn versions behind it (corrections.py),
+        checks that nothing is left, and records a receipt in the tamper-evident deletion log. A withdrawn version can
+        be deleted by its own id. Returns the receipt, or None if not found.
+        withdrawn: its text was just kept as a withdrawn version (a correction); the receipt says so.
+        keep_versions: leave the versions behind it (an edit, which relinks them).
         """
         import sqlite3
         from .audit import deletion_receipt
         mid = int(memory_id)
         found = self.episodic.get_many(user_id, [mid])
         if mid not in found:
-            return None
+            old = self.corrections.get(user_id, mid)
+            if old is None:
+                return None
+            self.corrections.remove(user_id, [mid])
+            self.corrections.relink(user_id, mid, old["replaced_by"])
+            return self.audit.record(user_id, deletion_receipt(
+                mid, old["content"], {"withdrawn_version": 1},
+                {"withdrawn_version": self.corrections.get(user_id, mid) is None}, reason))
+        versions = [] if keep_versions else self.corrections.chain(user_id, mid)
         content = found[mid].get("content", "")
         vector = self.episodic.get_embeddings([mid], self.semantic.model_name).get(mid)
 
@@ -413,6 +441,10 @@ class MemoryManager:
             with sqlite3.connect(self.timeline.db_path) as c:
                 out["timeline_entry"] = c.execute("SELECT COUNT(*) FROM events WHERE user_id = ? AND memory_id = ?", (user_id, mid)).fetchone()[0]
             out.update(self.recall_engine.recall_log.forget_memory(user_id, mid, count_only=True))
+            out["recent_messages"] = sum(s.forget(user_id, content, count_only=True) for s in (self.working, self.sensory))
+            out["withdrawn_versions"] = sum(self.corrections.get(user_id, v) is not None for v in versions)
+            if withdrawn:
+                out["withdrawn_copy"] = int(self.corrections.get(user_id, mid) is not None)
             return out
 
         before = counts()
@@ -421,8 +453,11 @@ class MemoryManager:
         self.long_term.delete_by_source(user_id, mid)
         self.timeline.delete_by_memory(user_id, mid)
         self.recall_engine.recall_log.forget_memory(user_id, mid)
+        self.working.forget(user_id, content)
+        self.sensory.forget(user_id, content)
+        self.corrections.remove(user_id, versions)
         after = counts()
-        removed = {k: v for k, v in before.items() if v}
+        removed = {k: v for k, v in before.items() if v and k != "withdrawn_copy"}
         absent = {k: after[k] == 0 for k in before}
         removed["vector"] = int(bool(vector_removed))
         if vector is not None:  # the vector must no longer be the nearest match to itself
@@ -430,7 +465,8 @@ class MemoryManager:
             absent["vector"] = not any(h[0] == mid for h in hits)
         return self.audit.record(user_id, deletion_receipt(mid, content, removed, absent, reason))
 
-    def edit(self, user_id, memory_id, content, metadata=None, timestamp=None, agent_id=None):
+    def edit(self, user_id, memory_id, content, metadata=None, timestamp=None, agent_id=None,
+             keep_previous=False, reason=None):
         """
         Replaces a memory's text (a user fixing "Pune" to "Mumbai"). The new text goes through the normal store
         pipeline with the original time, agent, type and client metadata (or the given ones), so its facts, topics
@@ -439,6 +475,8 @@ class MemoryManager:
         {"status": "edited" | "unchanged" | "merged", "memory_id", "previous_memory_id", "conflicts", "receipt"}
         ("merged": the new text is identical to another memory, which is kept instead).
         agent_id: who the new version is recorded as written by (default: the original writer).
+        keep_previous: the old version was believed and turned out wrong, and that is worth knowing later. It is kept
+        as withdrawn, with `reason`, linked to the new one (self.corrections), and never used to answer.
         """
         mid = int(memory_id)
         old = self.episodic.get_many(user_id, [mid]).get(mid)
@@ -453,25 +491,39 @@ class MemoryManager:
         client = meta.get("client") if metadata is None else metadata
         ts = float(old["timestamp"]) if timestamp is None else float(timestamp)
         if content == old["content"] and metadata is None and timestamp is None:
-            return {"status": "unchanged", "memory_id": mid, "previous_memory_id": mid, "conflicts": [], "receipt": None}
-        receipt = self.delete(user_id, mid, reason="edited")  # first, so the old text is not a conflict or duplicate
+            return {"status": "unchanged", "memory_id": mid, "previous_memory_id": mid, "conflicts": [], "receipt": None,
+                    "previous_kept": False}
+        if keep_previous and decisions.of(old) is not None:
+            raise ValueError("a decision keeps its own history: record the new decision instead")
+        if keep_previous:
+            self.corrections.withdraw(user_id, mid, by=agent_id or old["agent_id"], reason=reason)
+        # deleted first, so the old text is not a conflict or duplicate
+        receipt = self.delete(user_id, mid, reason="corrected" if keep_previous else "edited", withdrawn=keep_previous,
+                              keep_versions=True)
         try:
             out = self.store(user_id, content, agent_id=agent_id or old["agent_id"], memory_type=old["memory_type"],
                              client_metadata=client, timestamp=ts)
         except Exception:
             # never lose the memory: put the old text back (new id), then report the failure
-            self.store(user_id, old["content"], agent_id=old["agent_id"], memory_type=old["memory_type"],
-                       client_metadata=meta.get("client"), timestamp=float(old["timestamp"]))
+            back = self.store(user_id, old["content"], agent_id=old["agent_id"], memory_type=old["memory_type"],
+                              client_metadata=meta.get("client"), timestamp=float(old["timestamp"]))
+            self.corrections.remove(user_id, [mid])
+            self.corrections.relink(user_id, mid, back["memory_id"])
             raise
+        if keep_previous:
+            self.corrections.replaced(user_id, mid, out["memory_id"])
+        else:
+            self.corrections.relink(user_id, mid, out["memory_id"])
         return {"status": "edited" if out["status"] == "stored" else "merged", "memory_id": out["memory_id"],
-                "previous_memory_id": mid, "conflicts": out.get("conflicts") or [], "receipt": receipt}
+                "previous_memory_id": mid, "conflicts": out.get("conflicts") or [], "receipt": receipt,
+                "previous_kept": bool(keep_previous)}
 
     def clear_user(self, user_id):
         """Deletes all of one user's data in every store and their vector index."""
         n = self.episodic.clear_user(user_id)
         self.semantic.drop_user(user_id)
         for store in (self.long_term, self.reflective, self.timeline, self.state_inference,
-                      self.working, self.sensory, self.archive, self.recall_engine.recall_log):
+                      self.working, self.sensory, self.archive, self.recall_engine.recall_log, self.corrections):
             store.clear_user(user_id)
         return n
 
@@ -479,6 +531,6 @@ class MemoryManager:
         n = self.episodic.clear_all()
         self.semantic.drop_all()
         for store in (self.long_term, self.reflective, self.timeline, self.state_inference,
-                      self.working, self.sensory, self.archive, self.recall_engine.recall_log):
+                      self.working, self.sensory, self.archive, self.recall_engine.recall_log, self.corrections):
             store.clear_all()
         return n

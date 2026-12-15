@@ -60,6 +60,7 @@ def _record(row):
         "memory_type": row["memory_type"], "content": content,
         "speaker": (meta.get("client") or {}).get("speaker"),
         "facts": sorted(facts, key=lambda f: (f["fact"] or "", f["value"] or "")),
+        "derived_by": meta.get("derived_by"),  # not part of diff(): the same facts from newer rules are the same facts
         "schemas": sorted(meta.get("schema_tags") or []),
         "importance": round(float(row["importance"] or 0.0), IMPORTANCE_DECIMALS),
     }

@@ -224,14 +224,31 @@ class Memory:
             "format": format, "data": data, "agent_id": agent_id, "memory_type": memory_type, "user_id": user_id})
 
     def update(self, memory_id: int, content: str, user_id: Optional[str] = None, metadata: Optional[Dict] = None,
-               timestamp: Optional[float] = None) -> Dict[str, Any]:
+               timestamp: Optional[float] = None, keep_previous: bool = False,
+               reason: Optional[str] = None) -> Dict[str, Any]:
         """
         Replaces a memory's text (server 0.2.7+). It is re-processed like a new store with its original time
         (or `timestamp`) and metadata (or `metadata`); the old version is deleted with a receipt.
         Returns {"status": "edited" | "unchanged" | "merged", "memory_id" (new), "previous_memory_id", ...}.
+        keep_previous: the old version turned out to be wrong and is worth remembering as such: it is kept as
+        withdrawn, with `reason`, and never used to answer (see `corrections`). `previous_kept` in the result says whether it
+        was kept: a server older than this option ignores it and deletes the old version.
         """
-        return self.client.request("PUT", f"/memory/{memory_id}", data={
-            "content": content, "user_id": user_id, "metadata": metadata, "timestamp": timestamp})
+        data = {"content": content, "user_id": user_id, "metadata": metadata, "timestamp": timestamp}
+        if keep_previous:
+            data.update(keep_previous=True, reason=reason)
+        return self.client.request("PUT", f"/memory/{memory_id}", data=data)
+
+    def corrections(self, memory_id: Optional[int] = None, user_id: Optional[str] = None,
+                    limit: int = 100) -> List[Dict[str, Any]]:
+        """Withdrawn statements, latest first: what was believed, when it was said, recorded and withdrawn, why, and
+        what replaced it. memory_id: only the versions behind that memory."""
+        return self.client.request("GET", "/memory/corrections", params=_params(
+            memory_id=memory_id, user_id=user_id, limit=limit))
+
+    def known(self, at: float, user_id: Optional[str] = None, limit: int = 1000) -> Dict[str, Any]:
+        """What was on record at `at` (Unix seconds), statements withdrawn since included and marked."""
+        return self.client.request("GET", "/memory/known", params=_params(at=at, user_id=user_id, limit=limit))
 
     def delete(self, memory_id: int, user_id: Optional[str] = None) -> Dict[str, Any]:
         return self.client.request("DELETE", f"/memory/{memory_id}", params={"user_id": user_id} if user_id else None)

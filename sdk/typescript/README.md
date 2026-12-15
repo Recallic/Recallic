@@ -40,6 +40,7 @@ Correcting a memory keeps when it was said; the memory gets a new id (server 0.2
 
 ```ts
 await mem.update(memoryId, "I moved to Mumbai in March.");
+// keep the wrong version as withdrawn (never used to answer): update(..., { keepPrevious: true, reason: "typo" }), then mem.corrections()
 ```
 
 With an LLM: `context()` gives the recalled memories as prompt text, and `answer()` combines your LLM with

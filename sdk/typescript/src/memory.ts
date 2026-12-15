@@ -301,10 +301,24 @@ export class Memory {
      * Replace a memory's text (server 0.2.7+). It is re-processed like a new store with its original time and
      * metadata (unless given); the old version is deleted with a receipt. The result's `memory_id` is the new id.
      */
-    update(memoryId: number, content: string, opts: { userId?: string; metadata?: Record<string, unknown>; timestamp?: number } = {}) {
+    update(memoryId: number, content: string, opts: {
+        userId?: string; metadata?: Record<string, unknown>; timestamp?: number; keepPrevious?: boolean; reason?: string;
+    } = {}) {
         return this.client.request("PUT", `/memory/${memoryId}`, {
             content, user_id: opts.userId, metadata: opts.metadata, timestamp: opts.timestamp,
+            ...(opts.keepPrevious ? { keep_previous: true, reason: opts.reason } : {}),
         });
+    }
+
+    /** Withdrawn statements (update with keepPrevious), latest first; memoryId: only the versions behind that memory. */
+    corrections(opts: { memoryId?: number; userId?: string; limit?: number } = {}) {
+        return this.client.request("GET", `/memory/corrections${q({
+            memory_id: opts.memoryId, user_id: opts.userId, limit: opts.limit ?? 100 })}`);
+    }
+
+    /** What was on record at `at` (Unix seconds), statements withdrawn since included and marked. */
+    known(at: number, opts: { userId?: string; limit?: number } = {}) {
+        return this.client.request("GET", `/memory/known${q({ at, user_id: opts.userId, limit: opts.limit ?? 1000 })}`);
     }
 
     delete(memoryId: number, userId?: string) {

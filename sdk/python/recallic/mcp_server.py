@@ -161,12 +161,18 @@ TOOLS = [
     {"name": "update_memory",
      "description": "Correct a memory the user says is wrong or out of date (e.g. 'it was Mumbai, not Pune'): find "
                     "it with recall_memory, then replace its text. It keeps the date it was originally said; the old "
-                    "version is deleted.",
+                    "version is deleted. If the old version was believed and acted on, and the user may later ask why "
+                    "('why did I think it was Monday?'), set keep_previous: it is kept as withdrawn and never used to "
+                    "answer.",
      "annotations": {"title": "Update memory", "readOnlyHint": False, "destructiveHint": True,
                      "idempotentHint": True, "openWorldHint": False},
      "inputSchema": {"type": "object", "properties": {
          "memory_id": {"type": "integer", "description": "The [memory N] id from recall_memory."},
-         "content": {"type": "string", "description": "The corrected memory, written as the user would say it."}},
+         "content": {"type": "string", "description": "The corrected memory, written as the user would say it."},
+         "keep_previous": {"type": "boolean", "default": False,
+                           "description": "Keep the old version as a withdrawn record. Leave false when the user "
+                                          "wants the old text gone."},
+         "reason": {"type": "string", "description": "With keep_previous: why it was wrong, in a few words."}},
          "required": ["memory_id", "content"]}},
     {"name": "forget_memory",
      "description": "Permanently delete one memory, only when the user asks you to forget it. It also removes the "
@@ -369,9 +375,14 @@ class RecallicMCP:
         rows = self.memory.proactive(message, agent_id=self.agent_id, **self._u)
         return "\n".join(f"- [memory {r['memory_id']}] {r['content']} ({r['why']})" for r in rows) or "nothing relevant"
 
-    def _update(self, memory_id, content):
-        out = self.memory.update(int(memory_id), content, **self._u)
-        return f"{out.get('status')}: memory {memory_id} is now memory {out.get('memory_id')}"
+    def _update(self, memory_id, content, keep_previous=False, reason=None):
+        extra = {"keep_previous": True, "reason": reason} if keep_previous else {}
+        out = self.memory.update(int(memory_id), content, **extra, **self._u)
+        note = ""
+        if keep_previous and out.get("status") != "unchanged":
+            note = ("; the old version is kept as withdrawn" if out.get("previous_kept")
+                    else "; the old version was deleted (this server cannot keep withdrawn versions)")
+        return f"{out.get('status')}: memory {memory_id} is now memory {out.get('memory_id')}{note}"
 
     def _forget(self, memory_id):
         self.memory.delete(int(memory_id), **self._u)

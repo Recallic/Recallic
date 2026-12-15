@@ -34,25 +34,28 @@ MAX_IMPORT_ITEMS = 5000
 def export_user(mm, user_id):
     from backend.brain.features.facts import EXTRACTOR_VERSION
     conn = sqlite3.connect(mm.episodic.db_path)
-    rows = conn.execute("SELECT content, timestamp, agent_id, memory_type, importance, metadata FROM episodic_events "
+    rows = conn.execute("SELECT content, timestamp, agent_id, memory_type, importance, metadata, recorded_at FROM episodic_events "
                         "WHERE user_id = ? ORDER BY timestamp, id", (user_id,)).fetchall()
     conn.close()
     memories = []
-    for content, ts, agent_id, memory_type, importance, metadata in rows:
+    for content, ts, agent_id, memory_type, importance, metadata, recorded_at in rows:
         try:
             meta = json.loads(metadata or "{}")
         except ValueError:
             meta = {}
         memories.append({
-            "content": content, "timestamp": ts, "agent_id": agent_id, "memory_type": memory_type,
+            "content": content, "timestamp": ts, "recorded_at": recorded_at, "agent_id": agent_id, "memory_type": memory_type,
             "metadata": meta.get("client") or {},
             "derived": {"facts": [{"fact": s.get("slot_id"), "value": s.get("value")} for s in meta.get("slots") or []],
-                        "topics": meta.get("schema_tags") or [], "importance": importance},
+                        "topics": meta.get("schema_tags") or [], "importance": importance,
+                        "derived_by": meta.get("derived_by")},
         })
     return {"format": FORMAT, "version": VERSION,
             "exported_at": _dt.datetime.now(_dt.timezone.utc).isoformat(timespec="seconds"),
             "user_id": user_id, "extractor": EXTRACTOR_VERSION, "embedding_model": mm.semantic.model_name,
-            "memories": memories}
+            "memories": memories,
+            # withdrawn statements (corrections.py), for the user's own copy; an import does not read them back
+            "withdrawn": mm.corrections.history(user_id, limit=-1)}
 
 
 def _timestamp(value, fallback):

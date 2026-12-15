@@ -33,6 +33,7 @@ from ..features import modes
 from ..features.reranker import Reranker
 from ..features.implicit import ImplicitInference, rules_config as implicit_config
 from ..features.facts import EXTRACTOR_VERSION
+from ..features.rules_version import replacement_version
 from . import freshness
 from ..features import trust
 from ..features.supersede import fold_key, replaced_by, superseded
@@ -1659,6 +1660,7 @@ class RecallEngine:
                           "quote": content[span[0]:span[1]] if span else None, "extractor": src.get("extractor")})
         return {"memory_id": m.get("id"), "stored_at": m.get("timestamp"), "agent_id": m.get("agent_id"),
                 "memory_type": m.get("memory_type"), "speaker": memory_speaker(m) or None, "facts": facts,
+                "derived_by": meta.get("derived_by"),  # the rules that read it, also when they found no fact; None: not recorded
                 "confirmed_for": m.get("confirmed_for"),
                 "inferred": m.get("inferred"),
                 "answer": m.get("answer") or None, "answer_margin": m.get("answer_margin")}
@@ -1732,7 +1734,8 @@ class RecallEngine:
             "trust": None,
             "guarantee": (answer_check or {}).get("guarantee"),
             "versions": {"ranker": Ranker.model().get("source", ""), "embedding": self.semantic.model_name,
-                         "extractor": EXTRACTOR_VERSION, "answer_check": (answer_check or {}).get("model"),
+                         "extractor": EXTRACTOR_VERSION, "replacement": replacement_version(),
+                         "answer_check": (answer_check or {}).get("model"),
                          "aggregation_check": (aggregation or {}).get("model")},
         }
 

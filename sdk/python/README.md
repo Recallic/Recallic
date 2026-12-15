@@ -44,6 +44,7 @@ Correcting a memory keeps when it was said; the memory gets a new id (server 0.2
 
 ```python
 mem.update(memory_id, "I moved to Mumbai in March.")
+# keep the wrong version as withdrawn (never used to answer): update(..., keep_previous=True, reason="typo"), then mem.corrections()
 ```
 
 With an LLM: `context()` gives the recalled memories as prompt text, and `answer()` combines your LLM with

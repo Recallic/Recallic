@@ -218,7 +218,20 @@ A memory-test spec looks like this (see `tests/memory/example.yaml`):
 
 Every recall also returns a `receipt`: why it answered or declined, the versions of the
 ranker, embedding model, extraction rules and answer check involved, the calibration
-guarantee in force, and for each memory where its facts came from (rule and exact quote).
+guarantee in force, and for each memory where its facts came from (rule and exact quote). `versions.replacement`
+covers the rules that decide which memory replaces which, and their settings. Every message also keeps the version of
+the rules that read it (`derived_by`), even when they found no fact in it.
+
+**Corrections.** "It was Tuesday, not Monday" does not mean Monday used to be true. Keep the wrong version as withdrawn:
+
+```python
+new = mem.update(memory_id, "The launch review is on Tuesday.", keep_previous=True, reason="misread the invite")
+mem.corrections(new["memory_id"])   # why did we think it was Monday? what was said, when, and why it was withdrawn
+mem.known(at=1772524800)            # what was on record on 3 March 2026
+```
+
+Withdrawn versions are never searched or used to answer. Without `keep_previous` the old text is deleted. Recallic does
+not guess from wording that a message is a correction; the caller says so.
 
 ## 8. Your memory, anywhere
 

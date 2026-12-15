@@ -386,6 +386,10 @@ class EditRequest(BaseModel):
     # None keeps the memory's own metadata / original time
     metadata: Metadata = None
     timestamp: Optional[float] = Field(default=None, ge=0)
+    # The old version was believed and turned out wrong: keep it as withdrawn (GET /memory/corrections), with the
+    # reason. Off by default: people also edit to remove something, and then the old text must go.
+    keep_previous: bool = False
+    reason: Optional[str] = Field(default=None, max_length=500)
 
 
 @router.put("/{memory_id}")
@@ -393,16 +397,23 @@ def edit_memory(memory_id: int, request: EditRequest, auth=Depends(verify_api_ke
     """
     Replaces a memory's text. It is re-processed like a new store (facts, topics, embedding) with its original
     time, and the old version is deleted with a receipt (reason "edited"). The memory gets a new `memory_id`.
+    keep_previous: the old version is kept as withdrawn instead (receipt reason "corrected"); it never answers.
     """
     uid = acting_user(auth, request.user_id, write=True)
     rate_limit_writes(uid)
     if request.timestamp is not None and request.timestamp > time.time() + 86400:
         raise HTTPException(status_code=422, detail="timestamp is more than a day in the future")
+    if request.reason and not request.keep_previous:
+        raise HTTPException(status_code=422, detail="reason is only kept with keep_previous")
     audit.note(memory_ids=memory_id)
     # per-space keys: the new version is recorded as written by the editor
-    out = get_memory_manager().edit(uid, memory_id, request.content, metadata=request.metadata,
-                                    timestamp=request.timestamp,
-                                    agent_id=auth["user_id"] if access.scoped(auth) else None)
+    try:
+        out = get_memory_manager().edit(uid, memory_id, request.content, metadata=request.metadata,
+                                        timestamp=request.timestamp,
+                                        agent_id=auth["user_id"] if access.scoped(auth) else None,
+                                        keep_previous=request.keep_previous, reason=request.reason)
+    except ValueError as e:  # a decision keeps its own history
+        raise HTTPException(status_code=422, detail=str(e))
     if out:
         audit.note(memory_ids=out.get("memory_id"))
     if out is None:
@@ -414,6 +425,26 @@ def edit_memory(memory_id: int, request: EditRequest, auth=Depends(verify_api_ke
 def deletion_receipts(user_id: Optional[str] = None, limit: int = Query(100, ge=1, le=1000), auth=Depends(verify_api_key)):
     """This user's deletion receipts from the tamper-evident log (newest first)."""
     return envelope(get_memory_manager().audit.receipts(acting_user(auth, user_id), limit))
+
+
+@router.get("/corrections")
+def get_corrections(user_id: Optional[str] = None, memory_id: Optional[int] = Query(None, ge=1),
+                    limit: int = Query(100, ge=1, le=1000), auth=Depends(verify_api_key)):
+    """Statements withdrawn by a correction (PUT with keep_previous), latest first: what was believed, when it was
+    said, recorded and withdrawn, why, and what replaced it. memory_id: only the versions behind that memory."""
+    out = get_memory_manager().corrections.history(acting_user(auth, user_id), memory_id, limit)
+    audit.note(memory_ids=[w["memory_id"] for w in out])
+    return envelope(out)
+
+
+@router.get("/known")
+def get_known(at: float = Query(..., ge=0), user_id: Optional[str] = None, limit: int = Query(1000, ge=1, le=5000),
+              auth=Depends(verify_api_key)):
+    """What was on record at a past moment (Unix seconds), statements withdrawn since included and marked. Memories
+    deleted, or edited without keep_previous, are gone and not listed."""
+    out = get_memory_manager().corrections.known(acting_user(auth, user_id), at, limit)
+    audit.note(count=len(out["memories"]))
+    return envelope(out)
 
 
 @router.get("/timeline")

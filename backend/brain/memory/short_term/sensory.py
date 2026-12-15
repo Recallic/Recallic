@@ -24,6 +24,15 @@ class SensoryMemory:
         with self._lock:
             return [m for m in self.memories.get(user_id, ()) if now - m["timestamp"] < self.ttl]
 
+    def forget(self, user_id, message, count_only=False):
+        """Removes a deleted message from the buffer; returns how many copies it held."""
+        with self._lock:
+            held = self.memories.get(user_id, ())
+            kept = [m for m in held if m["content"] != message]
+            if len(kept) != len(held) and not count_only:
+                self.memories[user_id] = deque(kept, maxlen=self.size)
+            return len(held) - len(kept)
+
     def clear_user(self, user_id):
         with self._lock:
             self.memories.pop(user_id, None)

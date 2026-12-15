@@ -84,7 +84,8 @@ class EpisodicMemory:
 
         # Migrations (idempotent)
         columns = {row[1] for row in cursor.execute("PRAGMA table_info(episodic_events)")}
-        for name, ddl in (("embedding", "BLOB"), ("embedding_model", "TEXT"), ("content_hash", "TEXT")):
+        for name, ddl in (("embedding", "BLOB"), ("embedding_model", "TEXT"), ("content_hash", "TEXT"),
+                          ("recorded_at", "REAL")):  # when Recallic stored it; empty for rows from before the column
             if name not in columns:
                 cursor.execute(f"ALTER TABLE episodic_events ADD COLUMN {name} {ddl}")
         for (mid, content) in cursor.execute(
@@ -186,12 +187,13 @@ class EpisodicMemory:
             cur = conn.execute("""
                 INSERT INTO episodic_events
                 (user_id, agent_id, memory_type, content, timestamp, importance, reinforcement_score,
-                 retrieval_count, metadata, entity_id, relation_type, status, embedding, embedding_model, content_hash)
-                VALUES (?, ?, ?, ?, ?, ?, ?, 0, ?, ?, ?, 'ACTIVE', ?, ?, ?)
+                 retrieval_count, metadata, entity_id, relation_type, status, embedding, embedding_model, content_hash,
+                 recorded_at)
+                VALUES (?, ?, ?, ?, ?, ?, ?, 0, ?, ?, ?, 'ACTIVE', ?, ?, ?, ?)
             """, (event["user_id"], event.get("agent_id", "default_agent"), event.get("memory_type", "private"),
                   event["content"], event.get("timestamp", time.time()), event.get("importance", 5.0),
                   event.get("reinforcement_score", 1.0), json.dumps(metadata), entity_id, relation_type,
-                  blob, event.get("embedding_model") if blob else None, content_hash(event["content"])))
+                  blob, event.get("embedding_model") if blob else None, content_hash(event["content"]), time.time()))
             memory_id = cur.lastrowid
             conn.execute("INSERT INTO episodic_fts (rowid, content_id, content, user_id, utok) VALUES (?, ?, ?, ?, ?)",
                          (memory_id, memory_id, event["content"], event["user_id"], user_token(event["user_id"])))

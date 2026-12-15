@@ -61,6 +61,22 @@ class WorkingMemory:
         history = json.loads(row[0]) if row else []
         return {"history": history, "summary": " | ".join(history)}
 
+    def forget(self, user_id, message, count_only=False):
+        """Removes a deleted message from the window; returns how many copies it held."""
+        conn = sqlite3.connect(self.db_path, timeout=30)
+        try:
+            with conn:
+                if not count_only:
+                    conn.execute("BEGIN IMMEDIATE")  # lock before the read, or a concurrent store could be lost
+                row = conn.execute("SELECT history FROM working_memory WHERE user_id = ?", (user_id,)).fetchone()
+                history = json.loads(row[0]) if row else []
+                kept = [m for m in history if m != message]
+                if len(kept) != len(history) and not count_only:
+                    conn.execute("UPDATE working_memory SET history = ? WHERE user_id = ?", (json.dumps(kept), user_id))
+                return len(history) - len(kept)
+        finally:
+            conn.close()
+
     def clear_user(self, user_id):
         conn = sqlite3.connect(self.db_path, timeout=30)
         with conn:

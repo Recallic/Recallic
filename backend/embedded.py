@@ -135,12 +135,25 @@ class LocalMemory:
             return {"embedder": semantic.model_name if semantic.embed("warm up") is not None else None,
                     "answer_check": AnswerChecker.from_config() is not None}
 
-    def update(self, memory_id, content, user_id=None, metadata=None, timestamp=None):
+    def update(self, memory_id, content, user_id=None, metadata=None, timestamp=None, keep_previous=False,
+               reason=None):
         """Replaces a memory's text, keeping its original time (or the given one). The new version gets a new id:
-        {"status": "edited" | "unchanged" | "merged", "memory_id", "previous_memory_id", ...}; None if not found."""
+        {"status": "edited" | "unchanged" | "merged", "memory_id", "previous_memory_id", ...}; None if not found.
+        keep_previous: keep the old version as withdrawn, with `reason` (see corrections); never used to answer."""
         uid = self._uid(user_id)
         with self._folder.writing(uid) as mm:
-            return mm.edit(uid, memory_id, content, metadata=metadata, timestamp=timestamp)
+            return mm.edit(uid, memory_id, content, metadata=metadata, timestamp=timestamp,
+                           keep_previous=keep_previous, reason=reason)
+
+    def corrections(self, memory_id=None, user_id=None, limit=100):
+        """Withdrawn statements, latest first; memory_id: only the versions behind that memory."""
+        with self._folder.active():
+            return self._folder.mm.corrections.history(self._uid(user_id), memory_id, limit)
+
+    def known(self, at, user_id=None, limit=1000):
+        """What was on record at `at` (Unix seconds), statements withdrawn since included and marked."""
+        with self._folder.active():
+            return self._folder.mm.corrections.known(self._uid(user_id), at, limit)
 
     def delete(self, memory_id, user_id=None):
         uid = self._uid(user_id)
