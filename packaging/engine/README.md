@@ -19,7 +19,10 @@ folder at a time; for several processes or apps, run the server.
 Optional, off by default: set `RECALLIC_SPLIT=1` to answer nested questions ("Where was the head coach of Arsenal
 born?") one lookup at a time. It uses a fourth small model,
 [Recallic/question-splitter](https://huggingface.co/Recallic/question-splitter) (133 MB, downloaded on first use, no
-LLM). Results and limits are on the model's page.
+LLM). On a blind test worded by a different kind of model (180 questions), against the default it gave 89 more correct
+answers and 3 more wrong ones (multi-hop correct 1 -> 85 of 120; single-hop wrong 4 -> 6 of 60, from possessives
+read as nested), so it stays off by default
+([results](https://github.com/Recallic/Recallic/blob/main/eval/results/splitter_set8_2026-12-15/README.md)).
 
 Licence: Functional Source License 1.1, ALv2 Future License (FSL-1.1-ALv2): use it for anything except offering it,
 or something substantially similar, as a competing commercial product or service; each version becomes Apache 2.0
