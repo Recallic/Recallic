@@ -1,0 +1,27 @@
+{
+ "one_step/plain": {
+  "n": 80,
+  "current": 4,
+  "candidate": 4
+ },
+ "one_step/opening": {
+  "n": 80,
+  "current": 24,
+  "candidate": 4
+ },
+ "nested/plain": {
+  "n": 80,
+  "current": 49,
+  "candidate": 61
+ },
+ "nested/opening": {
+  "n": 81,
+  "current": 71,
+  "candidate": 72
+ },
+ "rule_one_step_flagged_falls": true,
+ "rule_nested_flagged_does_not_fall": true,
+ "applied": true,
+ "nested_lost_per_question": 2,
+ "one_step_newly_flagged": 0
+}

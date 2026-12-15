@@ -1,0 +1,1587 @@
+[
+ {
+  "q": "Who is the CEO of Spotify?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "What is the capital city of Argentina?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Where was Albert Einstein born?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Which river flows through Budapest?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the author of 'To Kill a Mockingbird'?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "What is the main language spoken in Morocco?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Who painted the Mona Lisa?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "What is the official currency of South Korea?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Who founded Tesla, Inc.?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Which club won the 2022 UEFA Champions League?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the lead singer of Coldplay?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "What genre of music is Taylor Swift known for?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the current monarch of the United Kingdom?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Where is the headquarters of the United Nations located?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "What year was Google founded?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Who directed the movie 'Inception'?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Which mountain is the highest in Africa?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "What is the nickname of New York City?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the captain of the French national football team?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "What is the largest lake in Canada?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Which company developed the video game Fortnite?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Who wrote 'The Catcher in the Rye'?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "What is the main ingredient in guacamole?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Where did the band U2 originate?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the Prime Minister of New Zealand?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "What is the chemical symbol for gold?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Who designed the Eiffel Tower?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Which city is home to the Colosseum?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "What planet is known as the Red Planet?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the composer of 'Swan Lake'?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Where were the 2016 Summer Olympics held?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "What animal represents the World Wildlife Fund logo?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Who discovered penicillin?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "What is the largest island in the Mediterranean Sea?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Which book series was written by J.K. Rowling?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "What is the highest-grossing film of all time?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Who is Hermione Granger's actress in the Harry Potter films?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Where is the Sahara Desert located?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the founder of Facebook?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "What is the tallest building in the world?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the founder of Twitter?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "What is the capital of Brazil?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Where is the Louvre Museum located?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Who wrote 'To Kill a Mockingbird'?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Which river flows through Cairo?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "What genre is the band Queen known for?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the CEO of Microsoft?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Which country is Mount Kilimanjaro in?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the main character in 'Breaking Bad'?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "What is the official language of Belgium?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Which year was Apple Inc. founded?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the captain of Liverpool FC?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "What color is the flag of Italy?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Where is the headquarters of the United Nations?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Which city hosted the 2012 Summer Olympics?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "What is the population of Tokyo?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "What currency is used in South Korea?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Who painted 'Starry Night'?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Which animal is the symbol of WWF?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "What is the largest planet in our solar system?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Who directed 'Inception'?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "What is the capital of Canada?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Where is the Great Barrier Reef located?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Who is Batman’s arch-nemesis?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Which band released 'Bohemian Rhapsody'?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "What programming language was created by Guido van Rossum?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the author of 'The Hobbit'?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Which company makes the PlayStation console?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "What is the national sport of Brazil?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Who won the Nobel Peace Prize in 2022?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Which city is known as the City of Light?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Where was Pablo Picasso from?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the mascot of the Chicago Bulls?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "What is the largest lake in Africa?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Which team won the 2020 UEFA Champions League?",
+  "kind": "one_step",
+  "style": "plain"
+ },
+ {
+  "q": "Quick question: Who wrote 'Brave New World'?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Hey, do you know: What’s the capital of South Korea?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "I'm curious: Who founded Instagram?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "By the way: Which river runs through Budapest?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Tell me this: Who is the CEO of Boeing?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Wondering: What’s the official language of Kenya?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Could you remind me: Who painted the Mona Lisa?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Just checking: Where was Elon Musk born?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "I'd like to know: What genre is Radiohead known for?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "One thing: Who directed 'Pulp Fiction'?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Help me out: What’s the largest city in Brazil?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Hey there, what club does Erling Haaland play for?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "So, who is the current captain of the New York Yankees?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "On a related note: Which company makes the Galaxy smartphones?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Little trivia: Who is the antagonist in 'Sherlock Holmes' stories?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Real quick: Where’s Mount Kilimanjaro located?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Can you tell me: Who created Spider-Man?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Just wondering: What is the national animal of Canada?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Refresh my memory: Which planet is closest to the Sun?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Tell me: Who discovered penicillin?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Need to know: What’s the currency of Norway?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Remind me, who is the lead singer of Maroon 5?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "What’s the name of the longest river in Europe?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "By chance: Which year did Apple release the first iPhone?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Which city is home to the Louvre Museum?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Who won the FIFA World Cup in 2018?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Who's the villain in 'Harry Potter and the Chamber of Secrets'?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Do you know: What’s the main ingredient in guacamole?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Quick one: Who was the first person to land on the Moon?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Can you say, where was Shakespeare born?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Out of curiosity: What sport does Serena Williams play?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Got a fact: Who is currently the president of France?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "What’s the largest island in the Mediterranean Sea?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Could you tell me: Who won the Oscar for Best Actor in 2023?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "What's the headquarters location of Twitter?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Any idea: Which artist sings 'Shape of You'?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Little help: In which country is the city of Casablanca?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "I wanna know: What’s the highest mountain in South America?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Just for fun: Who invented the World Wide Web?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Do you remember: Which novel features Atticus Finch?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Quick one: What's the capital of Morocco?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Hey, who founded Tesla Motors?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Tell me, where was J.K. Rowling born?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Random question: Which river runs through Vienna?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Do you know who is the current captain of Manchester United?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Out of curiosity: What year was Google established?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Let me check: Who painted the Mona Lisa?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Just wondering, what genre is Metallica known for?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Could you tell me the headquarters location of Samsung?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Remind me, what's the population of Osaka?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "I’m curious: Who wrote 'To Kill a Mockingbird'?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Do you have: What is the national animal of Canada?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Tell me please, who's the CEO of Netflix?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Maybe you know: What language do they speak in Belgium?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Refresh my memory: Who is Atletico Madrid's main rival?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Another quick one: Which mountain is the tallest in New Zealand?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Just asking, who discovered penicillin?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Do you recall: What city is Stanford University located in?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "I want to know: Who was the first astronaut on the moon?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Update me, what is the currency used in Sweden?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Mind telling me: What band is Dave Grohl in?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Check this: Who directed 'The Grand Budapest Hotel'?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Any idea who won the 2018 FIFA World Cup?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Name for me: Who is the author of 'Norwegian Wood'?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Can you say: Where is Fort Knox situated?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Looking for info: What’s the main ingredient in guacamole?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Quick check: Who is the Prime Minister of Canada?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Could you tell me who founded SpaceX?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "For reference, where is the Louvre Museum?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Small detail: What's the longest river in Italy?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Help me out: What’s the mascot of Georgia Tech?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "On that note, which US state is Philadelphia in?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Just curious: Who is the lead singer of U2?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Remind me please, what's the nickname for New Orleans?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Let me check: Who wrote 'Pride and Prejudice'?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Do you know which ocean borders Portugal?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Quick question: What is Harvard University's motto?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Tell me, what car company makes the Camry?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Which island is Mount Etna on?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Final one: Who played Tony Stark in the Marvel movies?",
+  "kind": "one_step",
+  "style": "opening"
+ },
+ {
+  "q": "Who is the owner of the building where the Eiffel Tower is located?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the main ingredient in the signature dish of the restaurant Noma?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the director of the movie that won the first Oscar for Universal Pictures?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the population of the capital city of Canada?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Which city is home to the university where Albert Einstein taught?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the author of the book that inspired the movie The Godfather?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the official language of the country where Machu Picchu can be found?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who designed the car model that Tesla released in 2012?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the birth year of the lead singer for the band Queen?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the mascot of the sports team owned by Jerry Jones?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Which river flows through the city that hosts Oktoberfest?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the slogan of the company founded by Bill Gates?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Where is the headquarters of the airline that operates Air Force One?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the highest peak in the mountain range visible from Denver?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the mayor of the capital of the state where Silicon Valley is located?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the flagship product manufactured by the company that owns Ben & Jerry's?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Which writer won the Nobel Prize in Literature for a novel set in Yoknapatawpha County?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the currency used in the country where the Pyramids of Giza stand?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the captain of the soccer team based in Madrid?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the national sport of the country where the city Mumbai is located?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the largest employer in the city home to the Golden Gate Bridge?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the CEO of the tech company that developed the iPhone?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Which cafe inspired the setting of the sitcom Friends?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the largest island in the country ruled by Queen Elizabeth II?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Which festival is celebrated in the city that hosts Mardi Gras?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who was the first architect to design a building for the Louvre Museum?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What breed is the dog featured in the movie Lassie Come Home?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the official flower of the state where Mount Rushmore is located?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the editor-in-chief of the magazine that publishes Vogue?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Which actor played the lead role in the first film adaptation of Dracula?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the main export of the country that produces Camembert cheese?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who invented the engine in the first car manufactured by Mercedes-Benz?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the graduation rate at the university located in Cambridge, Massachusetts?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the reigning monarch of the country that hosts the Sydney Opera House?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Which chef founded the restaurant where Julia Child dined in Paris?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the longest river in the state where Nashville is located?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Which planet is the namesake of the element discovered by Marie Curie?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the motto of the high school attended by Barack Obama?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who painted the mural in the library of the city where Amazon was founded?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Which galaxy contains the star system nearest to the Sun?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the flavor of the ice cream created by Haagen-Dazs for its 50th anniversary?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who wrote the theme song for the TV series that stars Emilia Clarke?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What year was the painting that hangs in the main hall of the Louvre made?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Which city is the headquarters of the company that publishes the Harry Potter books?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the CEO of the tech startup that created the Beeply smart speaker?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What style of architecture is used in the cathedral featured in Dan Brown's novel?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the editor of the newspaper that first broke the story about Celestial Electronics?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Which university awarded the Nobel Prize to the scientist who discovered Grovite?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who directed the movie that is an adaptation of Peter Jennings' novel?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the population of the capital city of the country where Lindt chocolate is made?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the voice actor for the main character in the video game produced by Pixel Forge Studio?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What chemical element is the main ingredient in the fertilizer used by Greenfields Farm?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who was the principal designer of the park that surrounds Castle Sommerset?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the largest shareholder of the company that produces Fresco bottled water?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Which river runs through the city depicted in Monet's painting 'Sunset Over Tiville'?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the signature dish at the restaurant owned by chef Maria Schneider?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the author of the book that inspired the movie starring Zoe Lee?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What genre is the album released by the band behind 'Dreaming Skies'?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the official language of the country where Otto's Bakery originated?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the president of the club that organizes the annual Maple Festival in Greendale?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Which planet is featured in the documentary narrated by Professor Alan Stewart?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who invented the technology behind the Everseer security camera?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the annual attendance for the festival held in the town where Misty Lake is located?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the curator of the art museum displaying Leslie Hampton's latest exhibit?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What animal is the mascot of the sports team sponsored by Crestview Motors?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the architect behind the skyscraper used as headquarters by Novatel Corporation?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the theme of the charity event hosted each year by the Veridian Foundation?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who managed the music group that performed the hit song 'Late Night Avenue'?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Which university hosts the literary prize won by Henry Malick's novel 'Stone Light'?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the main export of the region where Lavender Hill Vineyard operates?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who wrote the screenplay for the film produced by Luna Pictures featuring Maya Donovan?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Which orchestra performed the score for the video game designed by Orion Interactive?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the main ingredient of the perfume sold under the brand Amelie's Dream?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who succeeded the founder as CEO of Clearway Logistics?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Which publication featured the first serialized version of Jules Marchand's 'Timeless Winds'?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the birth city of the artist who painted 'Blue Gardens' on display at the Arbott Gallery?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who is the owner of the football club that plays at Wilton Stadium?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What is the primary material in the furniture crafted by Barton & Sons Workshop?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Who directed the ballet performed by the New Aurora Dance Company at the Grand Theater?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Which genre is the podcast hosted by Elise Tran from Echo Media?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "What district is the historic home of novelist Carmen Rivera located in?",
+  "kind": "nested",
+  "style": "plain"
+ },
+ {
+  "q": "Hey, can you tell me: Who's the current CEO of the league that owns the Miami Heat?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Quick question: What city is home to the university that awarded Toni Morrison her Nobel Prize?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Just wondering, which country hosts the headquarters of the company that manufactures Nutella?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Could you tell me: Who invented the technology used in the phones produced by Samsung?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "I’m curious, what's the population of the capital city in the country where Angkor Wat is located?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Got a sec: Who leads the orchestra that performed the score for the movie 'Inception'?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Do you know, who painted the mural in the hall of the museum named after Frida Kahlo?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Out of interest: Which continent is the mountain range found near Machu Picchu located on?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Could you say, who is the author of the book that inspired the musical 'Wicked'?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Any idea: Where is the headquarters of the company that publishes 'The New York Times'?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Can you check: Who was president during the time the Eiffel Tower was completed?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Random question: What's the main ingredient in the signature dish served at Nobu in Tokyo?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "For a trivia night, who composed the theme for the video game produced by Naughty Dog?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "By the way, what's the tallest building in the city where the Golden State Warriors play?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Can you share: Who directed the film that won the Academy Award for Best Picture in 2016?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Tell me: What’s the primary language spoken in the country where IKEA originated?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Do you know who currently manages the soccer team that plays at Santiago Bernabéu Stadium?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Hey, what’s the currency of the country where Ramen Ichiraku (the original one) is located?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Small question: Who is the president of the company that owns the fashion brand Off-White?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "I'm interested, what’s the mascot of the university that awarded Lin-Manuel Miranda his degree?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Tell me if you know: When was the flag of the country where Mount Kilimanjaro is found adopted?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Can you help, who choreographed the latest tour for the singer whose debut album was 'Future Nostalgia'?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Let me know: What river runs through the capital of the nation hosting Oktoberfest?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Hoping you know, who edited the magazine that's published by Condé Nast in London?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "In case you know: What's the main color in the logo of the airline based at Dubai International Airport?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Do you happen to know: Who voiced the main character in the animated movie from Pixar set in Italy?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "If possible, what’s the scientific name of the tree that's the national symbol of Canada?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Wondering here: Who scored the winning goal for the club that calls Old Trafford home in 1999?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Could you look up: Which state produces the most blueberries in the country where Mount Rushmore is located?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "I'm curious to learn: What is the largest lake in the region governed by Nicola Sturgeon?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Question for you: Who wrote the soundtrack for the film directed by Wong Kar-wai in 2000?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Real quick: What's the name of the stadium where the team sponsored by Emirates plays?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Help me out: Which animal is featured on the flag of the country whose main port is Rotterdam?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Need to know: What’s the capital of the region named after Catherine the Great?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Might you know: Who is the current monarch in the country where ABBA originated?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Can you answer: What year was the painting in the Louvre by Leonardo da Vinci completed?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Just wanted to ask: Who discovered the element used for lightbulb filaments that was first isolated in Norway?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Could you say: What’s the official language of the country that borders both Peru and Brazil?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "For my notes, who founded the tech startup that created the app Clubhouse?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Do you have info on: What genre of music is primarily played at the festival held in Newport each August?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Quick one: Who is the author of the book that won the Pulitzer Prize for Fiction in 2022?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Just checking, what is the capital city of the country where the Sahara Desert is located?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Tell me, what's the main ingredient in the dish served at Le Bernardin restaurant in New York?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "By the way, who is the CEO of the company that owns Instagram?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Could you tell me: What is the mascot of the university where Neil Armstrong studied?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "I'm curious, what is the native language of the current president of Mexico?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Hey, do you know which country produces the wine brand Château Margaux?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "One more: What is the population of the city where the Eiffel Tower is found?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Just wondering, who wrote the anthem sung at the opening of the Tokyo Olympics?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Tell me, which river runs through the town where Shakespeare was born?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Can you help, what's the largest museum in the city where the Mona Lisa is displayed?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Do you have any idea who directed the movie that won Best Picture at the 2018 Oscars?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Another thing: Who painted the mural in the city hall of Diego Rivera’s hometown?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "I'm wondering, what's the official language spoken in the country Lionel Messi was born in?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Real quick, what's the national animal of the country where Mount Everest is situated?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Could you check, what currency is used in the country where the Dead Sea is located?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Remind me, what instrument does the lead singer of Coldplay play?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Before I forget, who invented the vaccine used primarily against polio?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "On another note, what year was the company founded that makes the iPhone?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Just curious, which continent is home to the largest lake that borders Uganda?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Can you find out, what sport is held at Wimbledon every summer?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Hey, do you know who is the mayor of the city where the Golden Gate Bridge stands?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Let me ask, what programming language was first used at Google?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Small question: Which author wrote the book that inspired the Netflix series 'Bridgerton'?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Do you know, what's the capital of the country where the Amazon River starts?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Not sure if you know, but who is the main character in the novel J.K. Rowling wrote before Harry Potter?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Out of curiosity, what is the largest mountain in the country where Machu Picchu is located?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Just to check, what food is traditionally eaten at Oktoberfest in Munich?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Another query: What species is the famous pet of Queen Elizabeth II?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "I was thinking, what is the tallest building in the city where the Burj Khalifa is found?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "While we're at it, which actor plays James Bond in the movie that comes after 'Casino Royale'?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Quick check, what genre does the song by Ed Sheeran that topped charts in 2017 belong to?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Just interested, who owns the football team that plays at Anfield?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Can you remind me, which airport is the main hub for flights leaving from Atlanta, Georgia?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "If you know, what is the scientific name for the flower that is Japan’s national symbol?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Could you let me know, which planet is known for its Great Red Spot and orbits after Mars?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Can you check, who is the current monarch of the country where Windsor Castle is located?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Just asking, what programming framework was created by Facebook and is used for web interfaces?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "What about, who is the protagonist in the movie that was the first Marvel release in 2021?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Almost forgot, what animal is on the national emblem of the country where Copenhagen is the capital?",
+  "kind": "nested",
+  "style": "opening"
+ },
+ {
+  "q": "Help me out, what time zone is used in the city where Sydney Opera House is located?",
+  "kind": "nested",
+  "style": "opening"
+ }
+]

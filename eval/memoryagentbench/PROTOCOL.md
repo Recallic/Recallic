@@ -230,3 +230,31 @@ Set 7, own answer, split off -> on: multi-hop 6/101/13 -> 93/18/9 of 120 (correc
 off by default; not shipped until the model is packaged). The caveat registered above applies: 37 of the 120
 multi-hop questions use the two-sentence form that set 6 introduced and that v5 was trained on. Details:
 eval/results/splitter_set7_2026-12-12/README.md. Set 7 is development data from here on.
+
+## Amendment 9: splitter v5 on fresh set 8, a different kind of writer (2026-12-15, written before set 8 exists)
+
+Why: set 7 passed amendment 8's rule, but its writer was the same kind of model as set 6's (whose wordings v5 was
+trained on), and v5's training data also holds 160 Gemini-written relations. Set 8's question wording comes from a
+writer of another kind: an OpenAI GPT model (synthetic data only, through the benchmark-only key).
+
+- **Frozen before the set exists:** repo commit `cd96cfec` (backend and config.yaml unchanged at run time), splitter
+  v5 as released (`splitter.RELEASE`, Hugging Face `Recallic/question-splitter` revision `53c89958`), default
+  `recall.split` settings. No code, model or setting changes between now and the run.
+- **Data:** `eval/data/fresh/memoryagentbench/set8.json`, built by `generate8.py`: set 7's generator machinery
+  (entity tables, relations, fact sentences, chain building, distractors, serials, validation) with a new seed, and
+  with every question template, single-hop question template, noun-phrase (nesting) template and lead-in sentence
+  replaced by ones the GPT model wrote (`gpt_templates8.json`). The model is given only each relation's id, types and
+  fact sentence; it is told nothing about Recallic, the splitter, its training data, earlier sets or results.
+  Checks on its templates are automatic (placeholders, punctuation, counts); we do not read the templates or the
+  questions before the run beyond counts. Same sizes as set 7. Caveats stated in advance: the entities, relations and
+  fact sentences are set 7's (set 7 is development data, but v5 was trained before set 7 existed); the way phrases
+  are nested and the two-sentence form are set 7's machinery, only the words are new.
+- **Run:** as amendment 8 (one fact per message, top 10, run_recallic.py fact arm, bge-small, own answer, no LLM),
+  three arms, each once: A current default (`recall.nested_guard` on, split off); B guard off, split off
+  (amendment 8's "off" arm); C `RECALLIC_SPLIT=1` with v5 (the guard does not act when split is on).
+- **Rules (published whichever way it falls, in eval/results/splitter_set8_2026-12-15):**
+  1. Opt-in stands (C vs B, amendment 8's rule): no single-hop answer gets worse (correct does not drop, wrong does
+     not rise) and multi-hop wrong answers do not rise. If it fails, the opt-in is withdrawn from the docs.
+  2. Default-on (C vs A), per the project's rule that a trade adding wrong answers ships off by default: single-hop
+     as in 1, and multi-hop wrong under C not above A. (Expected to fail: the public MemoryAgentBench run already
+     shows C adding wrong answers against A; recorded so the result is read against the right baseline.)

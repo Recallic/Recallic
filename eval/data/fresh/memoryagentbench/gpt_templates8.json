@@ -1,0 +1,1241 @@
+{
+ "model": "gpt-4.1",
+ "relations": {
+  "p_born": {
+   "q": [
+    "In which city was {x} born?",
+    "Where did {x} come into the world?",
+    "What is the birthplace of {x}?"
+   ],
+   "q1": [
+    "What city is {x}'s birthplace?"
+   ],
+   "np": [
+    "the city where {x} was born",
+    "the birthplace of {x}"
+   ]
+  },
+  "p_lives": {
+   "q": [
+    "In what city does {x} currently live?",
+    "Where is {x} living now?",
+    "What city is home to {x} at present?"
+   ],
+   "q1": [
+    "Which city does {x} live in?"
+   ],
+   "np": [
+    "the city where {x} currently lives",
+    "the current city of residence of {x}"
+   ]
+  },
+  "p_citizen": {
+   "q": [
+    "Of which country is {x} a citizen?",
+    "What country does {x} hold citizenship in?",
+    "Which nation is {x} associated with as a citizen?"
+   ],
+   "q1": [
+    "What is {x}'s country of citizenship?"
+   ],
+   "np": [
+    "the country where {x} is a citizen",
+    "the nation of citizenship for {x}"
+   ]
+  },
+  "p_employer": {
+   "q": [
+    "What is the name of the company that employs {x}?",
+    "Which organization is {x} working for?",
+    "Who is {x} employed by?"
+   ],
+   "q1": [
+    "What company is {x}'s employer?"
+   ],
+   "np": [
+    "the company that employs {x}",
+    "the employer of {x}"
+   ]
+  },
+  "p_alma": {
+   "q": [
+    "From which university did {x} graduate?",
+    "What is the alma mater of {x}?",
+    "Where did {x} receive a degree?"
+   ],
+   "q1": [
+    "Which university is {x}'s alma mater?"
+   ],
+   "np": [
+    "the university that {x} graduated from",
+    "the alma mater of {x}"
+   ]
+  },
+  "p_sport": {
+   "q": [
+    "Which sport does {x} play?",
+    "What is the athletic discipline of {x}?",
+    "In what sport is {x} active?"
+   ],
+   "q1": [
+    "What sport is {x}'s main activity?"
+   ],
+   "np": [
+    "the sport that {x} plays",
+    "the athletic discipline of {x}"
+   ]
+  },
+  "p_lang": {
+   "q": [
+    "What is the native language of {x}?",
+    "Which language is {x}'s mother tongue?",
+    "In what language did {x} first learn to speak?"
+   ],
+   "q1": [
+    "What is {x}'s first language?"
+   ],
+   "np": [
+    "the mother tongue of {x}",
+    "the native language spoken by {x}"
+   ]
+  },
+  "p_spouse": {
+   "q": [
+    "Who is married to {x}?",
+    "Who is the spouse of {x}?",
+    "Who is {x}'s husband or wife?"
+   ],
+   "q1": [
+    "Who is {x}'s spouse?"
+   ],
+   "np": [
+    "the spouse of {x}",
+    "the person married to {x}"
+   ]
+  },
+  "p_instr": {
+   "q": [
+    "What musical instrument does {x} play?",
+    "Which instrument is played by {x}?",
+    "What is the main instrument of {x}?"
+   ],
+   "q1": [
+    "Which instrument is {x}'s specialty?"
+   ],
+   "np": [
+    "the instrument that {x} plays",
+    "the main musical instrument of {x}"
+   ]
+  },
+  "p_occ": {
+   "q": [
+    "What is the occupation of {x}?",
+    "What type of work does {x} do?",
+    "In which profession does {x} work?"
+   ],
+   "q1": [
+    "What is {x}'s occupation?"
+   ],
+   "np": []
+  },
+  "p_club": {
+   "q": [
+    "Which club does {x} support?",
+    "What is the favorite club of {x}?",
+    "To which sports club is {x} a supporter?"
+   ],
+   "q1": [
+    "What club is {x}'s favorite?"
+   ],
+   "np": [
+    "the club supported by {x}",
+    "the favorite club of {x}"
+   ]
+  },
+  "p_mentor": {
+   "q": [
+    "Who was the mentor of {x}?",
+    "By whom was {x} mentored?",
+    "Who helped guide {x} as a mentor?"
+   ],
+   "q1": [
+    "Who is {x}'s mentor?"
+   ],
+   "np": [
+    "the mentor of {x}",
+    "the person who mentored {x}"
+   ]
+  },
+  "p_book": {
+   "q": [
+    "What book does {x} recommend most frequently?",
+    "Which book is most often suggested by {x}?",
+    "What is the book that {x} tends to recommend the most?"
+   ],
+   "q1": [
+    "What is {x}'s most recommended book?"
+   ],
+   "np": [
+    "the book most often recommended by {x}",
+    "the book that {x} suggests most frequently"
+   ]
+  },
+  "p_film": {
+   "q": [
+    "In which film did {x} make a screen debut?",
+    "What was the first film appearance of {x}?",
+    "Which movie marked the screen debut of {x}?"
+   ],
+   "q1": [
+    "What film was {x}'s screen debut?"
+   ],
+   "np": [
+    "the film where {x} made a screen debut",
+    "the movie in which {x} first appeared"
+   ]
+  },
+  "p_dish": {
+   "q": [
+    "What dish is the favourite of {x}?",
+    "Which dish does {x} like most?",
+    "What is the top favorite dish for {x}?"
+   ],
+   "q1": [
+    "What is {x}'s favourite dish?"
+   ],
+   "np": [
+    "the dish most liked by {x}",
+    "the favourite dish of {x}"
+   ]
+  },
+  "p_award": {
+   "q": [
+    "Which award has been received by {x}?",
+    "What is an award that was given to {x}?",
+    "Which award was awarded to {x}?"
+   ],
+   "q1": [
+    "What award did {x} receive?"
+   ],
+   "np": [
+    "the award received by {x}",
+    "the award given to {x}"
+   ]
+  },
+  "p_paper": {
+   "q": [
+    "For which newspaper does {x} write a column?",
+    "What newspaper features columns by {x}?",
+    "Which paper does {x} contribute a regular column to?"
+   ],
+   "q1": [
+    "Which newspaper is {x}'s column published in?"
+   ],
+   "np": [
+    "the newspaper where {x} writes a column",
+    "the paper featuring {x}'s column"
+   ]
+  },
+  "p_game": {
+   "q": [
+    "What video game does {x} play the most?",
+    "Which game is most frequently played by {x}?",
+    "What is the video game that {x} spends the most time on?"
+   ],
+   "q1": [
+    "What is {x}'s most played video game?"
+   ],
+   "np": [
+    "the video game most played by {x}",
+    "the game that {x} plays most frequently"
+   ]
+  },
+  "p_museum": {
+   "q": [
+    "On the board of which museum does {x} serve?",
+    "Which museum has {x} as a board member?",
+    "What is the museum whose board includes {x}?"
+   ],
+   "q1": [
+    "Which museum's board does {x} sit on?"
+   ],
+   "np": [
+    "the museum whose board includes {x}",
+    "the museum where {x} is a board member"
+   ]
+  },
+  "p_band": {
+   "q": [
+    "Which band does {x} listen to the most?",
+    "What band is most frequently listened to by {x}?",
+    "What is {x}'s most listened-to band?"
+   ],
+   "q1": [
+    "What band does {x} listen to most often?"
+   ],
+   "np": [
+    "the band most listened to by {x}",
+    "the band that {x} listens to the most"
+   ]
+  },
+  "c_country": {
+   "q": [
+    "In which country is {x} located?",
+    "What country is {x} a city in?",
+    "Which country contains the city of {x}?"
+   ],
+   "q1": [
+    "What country is {x} in?"
+   ],
+   "np": [
+    "the country where {x} is located",
+    "the country containing {x}"
+   ]
+  },
+  "c_mayor": {
+   "q": [
+    "Who is the mayor of {x}?",
+    "Which person currently serves as mayor in {x}?",
+    "Who holds the office of mayor in {x}?"
+   ],
+   "q1": [
+    "Who is {x}'s mayor?"
+   ],
+   "np": [
+    "the mayor of {x}",
+    "the person who serves as mayor for {x}"
+   ]
+  },
+  "c_twin": {
+   "q": [
+    "With which city is {x} twinned?",
+    "What is a twin city of {x}?",
+    "Which city has a sister-city relationship with {x}?"
+   ],
+   "q1": [
+    "What city is {x}'s twin city?"
+   ],
+   "np": [
+    "the city twinned with {x}",
+    "the sister city of {x}"
+   ]
+  },
+  "c_employer": {
+   "q": [
+    "What is the largest employer in {x}?",
+    "Which company employs the most people in {x}?",
+    "Who is the biggest employer located in {x}?"
+   ],
+   "q1": [
+    "Who is {x}'s largest employer?"
+   ],
+   "np": [
+    "the largest employer in {x}",
+    "the company that employs the most people in {x}"
+   ]
+  },
+  "c_river": {
+   "q": [
+    "Which river runs through {x}?",
+    "What is the name of the river that flows in {x}?",
+    "Through which river does {x} pass?"
+   ],
+   "q1": [
+    "What is the main river running through {x}'s city center?"
+   ],
+   "np": [
+    "the river flowing through {x}",
+    "the river that passes through {x}"
+   ]
+  },
+  "c_univ": {
+   "q": [
+    "What is the oldest university in {x}?",
+    "Which university has the longest history in {x}?",
+    "Can you name the most ancient university located in {x}?"
+   ],
+   "q1": [
+    "What is {x}'s oldest university?"
+   ],
+   "np": [
+    "the oldest university in {x}",
+    "the most historic university in {x}"
+   ]
+  },
+  "c_paper": {
+   "q": [
+    "What is the best-selling newspaper in {x}?",
+    "Which newspaper has the largest circulation in {x}?",
+    "Which newspaper is the most widely read in {x}?"
+   ],
+   "q1": [
+    "What is {x}'s biggest-selling newspaper?"
+   ],
+   "np": [
+    "the best-selling newspaper in {x}",
+    "the biggest newspaper in {x}"
+   ]
+  },
+  "c_airline": {
+   "q": [
+    "Which airline is the primary carrier serving {x}?",
+    "What is the main airline that operates in {x}?",
+    "What is the principal airline servicing {x}?"
+   ],
+   "q1": [
+    "What is {x}'s main airline?"
+   ],
+   "np": [
+    "the main airline serving {x}",
+    "the primary airline operating in {x}"
+   ]
+  },
+  "c_dish": {
+   "q": [
+    "What is the signature dish of {x}?",
+    "Which food is considered the specialty of {x}?",
+    "What dish is most closely associated with {x}?"
+   ],
+   "q1": [
+    "What is {x}'s signature dish?"
+   ],
+   "np": [
+    "the signature dish of {x}",
+    "the best-known specialty of {x}"
+   ]
+  },
+  "n_capital": {
+   "q": [
+    "What is the capital city of {x}?",
+    "Which city serves as the capital of {x}?",
+    "Can you name the capital of {x}?"
+   ],
+   "q1": [
+    "What is {x}'s capital?"
+   ],
+   "np": [
+    "the capital city of {x}",
+    "the seat of government of {x}"
+   ]
+  },
+  "n_lang": {
+   "q": [
+    "What is the official language of {x}?",
+    "Which language is primarily spoken in {x}?",
+    "Which language has official status in {x}?"
+   ],
+   "q1": [
+    "What is {x}'s official language?"
+   ],
+   "np": [
+    "the official language of {x}",
+    "the language officially used in {x}"
+   ]
+  },
+  "n_head": {
+   "q": [
+    "Who is the head of state of {x}?",
+    "Who currently leads {x} as head of state?",
+    "Who holds the position of head of state in {x}?"
+   ],
+   "q1": [
+    "Who is {x}'s head of state?"
+   ],
+   "np": [
+    "the head of state of {x}",
+    "the leader of {x}"
+   ]
+  },
+  "n_currency": {
+   "q": [
+    "What currency does {x} use?",
+    "Which form of money is official in {x}?",
+    "What is the name of the currency circulated in {x}?"
+   ],
+   "q1": [
+    "What is {x}'s currency?"
+   ],
+   "np": []
+  },
+  "n_continent": {
+   "q": [
+    "On which continent is {x} located?",
+    "What continent does {x} belong to?",
+    "Which continent is {x} a part of?"
+   ],
+   "q1": [
+    "What is {x}'s continent?"
+   ],
+   "np": []
+  },
+  "n_sport": {
+   "q": [
+    "What is the national sport of {x}?",
+    "Which sport is recognized as the national sport in {x}?",
+    "What sport is officially celebrated in {x}?"
+   ],
+   "q1": [
+    "What is {x}'s national sport?"
+   ],
+   "np": [
+    "the national sport of {x}",
+    "the official sport of {x}"
+   ]
+  },
+  "n_animal": {
+   "q": [
+    "What is the national animal of {x}?",
+    "Which animal represents {x} nationally?",
+    "What animal is recognized as the national symbol of {x}?"
+   ],
+   "q1": [
+    "What is {x}'s national animal?"
+   ],
+   "np": []
+  },
+  "n_mountain": {
+   "q": [
+    "What is the highest mountain in {x}?",
+    "Which mountain has the greatest elevation in {x}?",
+    "In {x}, what is considered the tallest mountain?"
+   ],
+   "q1": [
+    "What is {x}'s highest mountain?"
+   ],
+   "np": [
+    "the highest mountain in {x}",
+    "the tallest peak of {x}"
+   ]
+  },
+  "n_dish": {
+   "q": [
+    "What is the national dish of {x}?",
+    "Which dish is most closely associated with {x} as a national symbol?",
+    "In {x}, what food is considered the signature national dish?"
+   ],
+   "q1": [
+    "What is {x}'s national dish?"
+   ],
+   "np": [
+    "the national dish of {x}",
+    "the signature food representing {x}"
+   ]
+  },
+  "n_airline": {
+   "q": [
+    "What is the flag carrier airline of {x}?",
+    "Which airline represents {x} as its national carrier?",
+    "Which company is recognized as the main airline of {x}?"
+   ],
+   "q1": [
+    "What is {x}'s flag carrier airline?"
+   ],
+   "np": [
+    "the flag carrier of {x}",
+    "the principal airline of {x}"
+   ]
+  },
+  "n_river": {
+   "q": [
+    "What is the longest river in {x}?",
+    "Which river runs the greatest length in {x}?",
+    "In {x}, what is the name of the longest river?"
+   ],
+   "q1": [
+    "What is {x}'s longest river?"
+   ],
+   "np": [
+    "the longest river in {x}",
+    "the river with the greatest length in {x}"
+   ]
+  },
+  "co_hq": {
+   "q": [
+    "In what city is {x} headquartered?",
+    "Where is the main office of {x} located?",
+    "What city serves as the headquarters for {x}?"
+   ],
+   "q1": [
+    "What city is {x}'s headquarters in?"
+   ],
+   "np": [
+    "the city where {x} is headquartered",
+    "the headquarters location of {x}"
+   ]
+  },
+  "co_ceo": {
+   "q": [
+    "Who is the chief executive officer of {x}?",
+    "Who currently serves as CEO of {x}?",
+    "Who leads {x} as its chief executive?"
+   ],
+   "q1": [
+    "Who is {x}'s CEO?"
+   ],
+   "np": [
+    "the chief executive of {x}",
+    "the CEO of {x}"
+   ]
+  },
+  "co_founder": {
+   "q": [
+    "Who founded {x}?",
+    "Who is the founder of {x}?",
+    "By whom was {x} established?"
+   ],
+   "q1": [
+    "Who is {x}'s founder?"
+   ],
+   "np": [
+    "the founder of {x}",
+    "the person who established {x}"
+   ]
+  },
+  "co_industry": {
+   "q": [
+    "In which industry does {x} operate?",
+    "What field or industry is {x} involved in?",
+    "What is the main sector of business for {x}?"
+   ],
+   "q1": [
+    "What is {x}'s industry?"
+   ],
+   "np": []
+  },
+  "co_owner": {
+   "q": [
+    "Who owns {x}?",
+    "Which company is the parent of {x}?",
+    "What is the name of the company that owns {x}?"
+   ],
+   "q1": [
+    "Who is {x}'s owner?"
+   ],
+   "np": [
+    "the owner of {x}",
+    "the parent company of {x}"
+   ]
+  },
+  "u_city": {
+   "q": [
+    "In which city is {x} located?",
+    "Where is {x} situated?",
+    "What city is home to {x}?"
+   ],
+   "q1": [
+    "What city is {x} in?"
+   ],
+   "np": [
+    "the city where {x} is located",
+    "the city that hosts {x}"
+   ]
+  },
+  "u_pres": {
+   "q": [
+    "Who serves as president of {x}?",
+    "Who is currently president of {x}?",
+    "Who holds the position of president at {x}?"
+   ],
+   "q1": [
+    "Who is {x}'s president?"
+   ],
+   "np": [
+    "the president of {x}",
+    "the person serving as president of {x}"
+   ]
+  },
+  "u_mascot": {
+   "q": [
+    "What is the mascot of {x}?",
+    "Which animal represents {x} as its mascot?",
+    "What animal serves as the symbol for {x}?"
+   ],
+   "q1": [
+    "What is {x}'s mascot?"
+   ],
+   "np": []
+  },
+  "b_author": {
+   "q": [
+    "Who wrote {x}?",
+    "Who is the author of {x}?",
+    "By whom was {x} written?"
+   ],
+   "q1": [
+    "Who is {x}'s author?"
+   ],
+   "np": [
+    "the author of {x}",
+    "the person who wrote {x}"
+   ]
+  },
+  "b_lang": {
+   "q": [
+    "What was the original language of {x}?",
+    "In which language was {x} first written?",
+    "What language was {x} originally published in?"
+   ],
+   "q1": [
+    "What is {x}'s original language?"
+   ],
+   "np": [
+    "the original language of {x}",
+    "the language in which {x} was first published"
+   ]
+  },
+  "b_pub": {
+   "q": [
+    "Who published {x}?",
+    "Which company is the publisher of {x}?",
+    "What publishing house released {x}?"
+   ],
+   "q1": [
+    "Who is {x}'s publisher?"
+   ],
+   "np": [
+    "the publisher of {x}",
+    "the company that published {x}"
+   ]
+  },
+  "b_setting": {
+   "q": [
+    "In which city is {x} set?",
+    "Where does the story of {x} take place?",
+    "What is the main city setting for {x}?"
+   ],
+   "q1": [
+    "What city is the setting of {x}?"
+   ],
+   "np": [
+    "the city where {x} is set",
+    "the city in which {x} takes place"
+   ]
+  },
+  "f_dir": {
+   "q": [
+    "Who directed {x}?",
+    "Who is the director of {x}?",
+    "By whom was {x} directed?"
+   ],
+   "q1": [
+    "Who is {x}'s director?"
+   ],
+   "np": [
+    "the director of {x}",
+    "the person who directed {x}"
+   ]
+  },
+  "f_star": {
+   "q": [
+    "Who played the lead role in {x}?",
+    "Who was the main actor in {x}?",
+    "Who starred as the lead in {x}?"
+   ],
+   "q1": [
+    "Who is {x}'s lead actor?"
+   ],
+   "np": [
+    "the lead actor in {x}",
+    "the person who starred in {x}"
+   ]
+  },
+  "f_studio": {
+   "q": [
+    "Who produced {x}?",
+    "Which company was behind the production of {x}?",
+    "What studio produced {x}?"
+   ],
+   "q1": [
+    "What is {x}'s production company?"
+   ],
+   "np": [
+    "the company that produced {x}",
+    "the studio responsible for {x}"
+   ]
+  },
+  "f_loc": {
+   "q": [
+    "In what city was {x} filmed?",
+    "Where was {x} shot?",
+    "Which city served as the filming location for {x}?"
+   ],
+   "q1": [
+    "What is {x}'s filming city?"
+   ],
+   "np": [
+    "the city where {x} was filmed",
+    "the city in which {x} was shot"
+   ]
+  },
+  "f_composer": {
+   "q": [
+    "Who composed the score for {x}?",
+    "Who wrote the music for {x}?",
+    "Who was the composer for the film {x}?"
+   ],
+   "q1": [
+    "Who is {x}'s composer?"
+   ],
+   "np": [
+    "the composer of the score for {x}",
+    "the person who wrote the music for {x}"
+   ]
+  },
+  "s_country": {
+   "q": [
+    "In which country did {x} originate?",
+    "Where did {x} come from?",
+    "What country is the birthplace of {x}?"
+   ],
+   "q1": [
+    "What is {x}'s country of origin?"
+   ],
+   "np": [
+    "the country where {x} originated",
+    "the country that is home to {x}"
+   ]
+  },
+  "s_inventor": {
+   "q": [
+    "Who invented {x}?",
+    "Who is credited with inventing {x}?",
+    "Who was the creator of {x}?"
+   ],
+   "q1": [
+    "Who is {x}'s inventor?"
+   ],
+   "np": [
+    "the inventor of {x}",
+    "the person who created {x}"
+   ]
+  },
+  "l_country": {
+   "q": [
+    "In which country was {x} first spoken?",
+    "Where did {x} originate?",
+    "What country is the original home of {x}?"
+   ],
+   "q1": [
+    "What is {x}'s country of origin?"
+   ],
+   "np": [
+    "the country where {x} was first spoken",
+    "the country of origin of {x}"
+   ]
+  },
+  "l_poet": {
+   "q": [
+    "Who is the most celebrated poet writing in {x}?",
+    "Which poet is most renowned for composing works in {x}?",
+    "Who stands out as the greatest poet of {x}?"
+   ],
+   "q1": [
+    "Who is {x}'s most celebrated poet?"
+   ],
+   "np": [
+    "the most celebrated poet writing in {x}",
+    "the most famous poet associated with {x}"
+   ]
+  },
+  "fc_city": {
+   "q": [
+    "In which city does {x} play its home matches?",
+    "Where is {x} based for its home games?",
+    "Which city serves as the home ground for {x}?"
+   ],
+   "q1": [
+    "What city is {x}'s home?"
+   ],
+   "np": [
+    "the city where {x} plays its home matches",
+    "the city serving as home for {x}"
+   ]
+  },
+  "fc_manager": {
+   "q": [
+    "Who is the manager of {x}?",
+    "Who is in charge of managing {x}?",
+    "Who currently manages {x}?"
+   ],
+   "q1": [
+    "Who is {x}'s manager?"
+   ],
+   "np": [
+    "the manager of {x}",
+    "the person managing {x}"
+   ]
+  },
+  "fc_sponsor": {
+   "q": [
+    "Which company sponsors the shirts of {x}?",
+    "Who is the shirt sponsor for {x}?",
+    "What company appears on the shirts of {x}?"
+   ],
+   "q1": [
+    "Who is {x}'s shirt sponsor?"
+   ],
+   "np": [
+    "the shirt sponsor of {x}",
+    "the company whose logo appears on the shirts of {x}"
+   ]
+  },
+  "fc_captain": {
+   "q": [
+    "Who serves as captain for {x}?",
+    "Who is the team captain of {x}?",
+    "Who leads {x} as captain?"
+   ],
+   "q1": [
+    "Who is {x}'s captain?"
+   ],
+   "np": [
+    "the captain of {x}",
+    "the person who leads {x} on the field"
+   ]
+  },
+  "bd_singer": {
+   "q": [
+    "Who is the lead singer of {x}?",
+    "Who performs as the vocalist for {x}?",
+    "Who sings lead for {x}?"
+   ],
+   "q1": [
+    "Who is {x}'s lead singer?"
+   ],
+   "np": [
+    "the lead singer of {x}",
+    "the main vocalist of {x}"
+   ]
+  },
+  "bd_city": {
+   "q": [
+    "In which city was {x} formed?",
+    "Where did {x} originate?",
+    "Which city is the birthplace of {x}?"
+   ],
+   "q1": [
+    "What city was {x} founded in?"
+   ],
+   "np": [
+    "the city where {x} was formed",
+    "the city of origin for {x}"
+   ]
+  },
+  "bd_sponsor": {
+   "q": [
+    "Which company sponsors the tours of {x}?",
+    "Who is the tour sponsor for {x}?",
+    "What company backs the tours of {x}?"
+   ],
+   "q1": [
+    "Who is {x}'s tour sponsor?"
+   ],
+   "np": [
+    "the sponsor of {x}'s tours",
+    "the company that supports the tours of {x}"
+   ]
+  },
+  "bd_drummer": {
+   "q": [
+    "Who is the drummer for {x}?",
+    "Who plays drums in {x}?",
+    "Who handles the drumming for {x}?"
+   ],
+   "q1": [
+    "Who is {x}'s drummer?"
+   ],
+   "np": [
+    "the drummer of {x}",
+    "the person who plays drums for {x}"
+   ]
+  },
+  "mu_city": {
+   "q": [
+    "In which city is {x} located?",
+    "Where can you find {x}?",
+    "Which city is home to {x}?"
+   ],
+   "q1": [
+    "What is the city where {x} is situated?"
+   ],
+   "np": [
+    "the city where {x} is situated",
+    "the city that hosts {x}"
+   ]
+  },
+  "mu_dir": {
+   "q": [
+    "Who is the director of {x}?",
+    "Who leads {x} as director?",
+    "Who holds the position of director at {x}?"
+   ],
+   "q1": [
+    "Who is {x}'s director?"
+   ],
+   "np": [
+    "the director of {x}",
+    "the person directing {x}"
+   ]
+  },
+  "pa_artist": {
+   "q": [
+    "Who created {x}?",
+    "Who is the artist behind {x}?",
+    "By whom was {x} painted?"
+   ],
+   "q1": [
+    "Who is {x}'s artist?"
+   ],
+   "np": [
+    "the artist who created {x}",
+    "the creator of {x}"
+   ]
+  },
+  "pa_museum": {
+   "q": [
+    "Which museum displays {x}?",
+    "Where can you find {x} hanging?",
+    "In what museum is {x} exhibited?"
+   ],
+   "q1": [
+    "What museum houses {x}'s painting?"
+   ],
+   "np": [
+    "the museum where {x} is on display",
+    "the institution that holds {x}"
+   ]
+  },
+  "al_hub": {
+   "q": [
+    "What is the main hub city for {x}?",
+    "Where is the primary base of {x} located?",
+    "Which city serves as the central hub for {x}?"
+   ],
+   "q1": [
+    "What is {x}'s main hub?"
+   ],
+   "np": [
+    "the city that serves as the hub for {x}",
+    "the main operating base of {x}"
+   ]
+  },
+  "al_head": {
+   "q": [
+    "Who leads {x}?",
+    "Who is in charge of {x}?",
+    "Who serves as the head of {x}?"
+   ],
+   "q1": [
+    "Who is {x}'s leader?"
+   ],
+   "np": [
+    "the current head of {x}",
+    "the person responsible for running {x}"
+   ]
+  },
+  "np_city": {
+   "q": [
+    "In which city is {x} published?",
+    "Where does {x} come out?",
+    "Which city is home to the publication of {x}?"
+   ],
+   "q1": [
+    "What city is {x}'s newspaper published in?"
+   ],
+   "np": [
+    "the city where {x} is published",
+    "the publication location of {x}"
+   ]
+  },
+  "np_editor": {
+   "q": [
+    "Who is the editor of {x}?",
+    "Who currently edits {x}?",
+    "Who holds the editorial role at {x}?"
+   ],
+   "q1": [
+    "Who is {x}'s editor?"
+   ],
+   "np": [
+    "the editor in charge of {x}",
+    "the person who edits {x}"
+   ]
+  },
+  "np_owner": {
+   "q": [
+    "Which company owns {x}?",
+    "Who is the publisher of {x}?",
+    "What company is the proprietor of {x}?"
+   ],
+   "q1": [
+    "What company owns {x}'s newspaper?"
+   ],
+   "np": [
+    "the company that owns {x}",
+    "the owner of {x}"
+   ]
+  },
+  "np_lang": {
+   "q": [
+    "In what language is {x} printed?",
+    "Which language is used by {x}?",
+    "What language does {x} publish in?"
+   ],
+   "q1": [
+    "What is {x}'s language of publication?"
+   ],
+   "np": [
+    "the language used by {x}",
+    "the language in which {x} appears"
+   ]
+  },
+  "g_dev": {
+   "q": [
+    "Which company developed {x}?",
+    "Who created {x}?",
+    "What company is behind the development of {x}?"
+   ],
+   "q1": [
+    "What is {x}'s developer?"
+   ],
+   "np": [
+    "the company responsible for developing {x}",
+    "the developer of {x}"
+   ]
+  },
+  "g_designer": {
+   "q": [
+    "Who was the lead designer of {x}?",
+    "Which person designed {x}?",
+    "Who is credited as the chief designer of {x}?"
+   ],
+   "q1": [
+    "Who is {x}'s main designer?"
+   ],
+   "np": [
+    "the lead designer of {x}",
+    "the person who designed {x}"
+   ]
+  },
+  "r_country": {
+   "q": [
+    "In which country does {x} have its source?",
+    "Where does {x} begin?",
+    "Which country is the origin of {x}'s source?"
+   ],
+   "q1": [
+    "What is the country of {x}'s source?"
+   ],
+   "np": [
+    "the country where {x} originates",
+    "the nation containing the source of {x}"
+   ]
+  },
+  "m_climber": {
+   "q": [
+    "Who first climbed {x}?",
+    "Who made the initial ascent of {x}?",
+    "Who was the first person to reach the summit of {x}?"
+   ],
+   "q1": [
+    "Who was {x}'s first climber?"
+   ],
+   "np": [
+    "the first person to climb {x}",
+    "the individual who made the first ascent of {x}"
+   ]
+  },
+  "m_country": {
+   "q": [
+    "In which country is {x} located?",
+    "Where can {x} be found?",
+    "Which country is home to {x}?"
+   ],
+   "q1": [
+    "What country is {x}'s mountain in?"
+   ],
+   "np": [
+    "the country where {x} stands",
+    "the nation in which {x} is located"
+   ]
+  },
+  "i_country": {
+   "q": [
+    "In what country was {x} invented?",
+    "Which country can claim the invention of {x}?",
+    "Where did {x} originate?"
+   ],
+   "q1": [
+    "What country is the birthplace of {x}?"
+   ],
+   "np": [
+    "the country where {x} was invented",
+    "the nation that first developed {x}"
+   ]
+  },
+  "i_virtuoso": {
+   "q": [
+    "Who is considered the greatest virtuoso of {x}?",
+    "Which person is most famous for playing {x} at an exceptional level?",
+    "Who is the top master of {x}?"
+   ],
+   "q1": [
+    "Who is regarded as {x}'s greatest virtuoso?"
+   ],
+   "np": [
+    "the greatest virtuoso of {x}",
+    "the most renowned performer of {x}"
+   ]
+  },
+  "d_country": {
+   "q": [
+    "In which country was the dish known as {x} first cooked?",
+    "What country is credited with creating {x}?",
+    "Where did the dish {x} originate?"
+   ],
+   "q1": [
+    "What is {x}'s country of origin?"
+   ],
+   "np": [
+    "the country where {x} was first cooked",
+    "the nation that created {x}"
+   ]
+  },
+  "aw_city": {
+   "q": [
+    "In which city is the ceremony for {x} held?",
+    "Which city hosts the main event for {x}?",
+    "Where does the award ceremony for {x} take place?"
+   ],
+   "q1": [
+    "What city is the location of {x}'s ceremony?"
+   ],
+   "np": [
+    "the city where the ceremony for {x} is held",
+    "the host city for {x}"
+   ]
+  },
+  "aw_funder": {
+   "q": [
+    "Which company provides funding for {x}?",
+    "Who funds the award known as {x}?",
+    "Which organization is responsible for funding {x}?"
+   ],
+   "q1": [
+    "What company is {x}'s funder?"
+   ],
+   "np": [
+    "the company that funds {x}",
+    "the organization providing financial support for {x}"
+   ]
+  }
+ },
+ "leads": [
+  "Consider {np}.",
+  "Take {np} as an example.",
+  "Let's focus on {np}.",
+  "Imagine {np} in your mind.",
+  "Reflect for a moment on {np}.",
+  "We're going to look at {np}."
+ ]
+}

@@ -1,0 +1,703 @@
+# ============================================================================
+# Recallic Configuration
+# ============================================================================
+# This is the single source of truth for all model and infrastructure settings.
+# Edit this file to switch between providers, models, or tune performance.
+#
+# MODELS:
+#   - Set "provider" to choose your LLM backend.
+#   - Under each provider, specify the model names you want to use.
+#   - You can use ANY Ollama model (e.g. "phi3", "gemma2:2b", "codellama")
+#     or ANY API provider by adding your key below.
+#
+# To add a new Ollama model, just change the name:
+#   smart_model: "deepseek-r1:8b"
+#
+# To switch to an API provider, change provider and fill in the key:
+#   provider: "openai"
+# ============================================================================
+
+models:
+  # The memory pipeline (store/recall/workers) makes NO LLM calls; it only needs
+  # embeddings. `provider` is used only by scripts that drive LLM agents
+  # (e.g. examples/multi_agent_handover.py).
+  # Which provider to use: "ollama", "openai", "anthropic", "groq", "nvidia", or "custom"
+  provider: "nvidia"
+  # Embeddings: "local" (in-process sentence-transformers, fully offline; needs requirements-local.txt),
+  # "ollama", or any OpenAI-compatible provider below. The shipped ranking, answer-check and trust
+  # fits were made with the local default model; with another model, refit (eval/README.md).
+  # Env RECALLIC_EMBEDDING_PROVIDER overrides.
+  embedding_provider: "local"
+
+  # --- Local (in-process, offline) ---
+  local:
+    embedding_model: "BAAI/bge-small-en-v1.5"   # 384-d, ~130 MB; chosen on dev data (eval/results/embedder_comparison)
+
+  # --- Ollama (Local) ---
+  # Any model pulled via `ollama pull <name>` works here.
+  # Audited defaults: llama3.1:8b, mistral:latest, mxbai-embed-large
+  ollama:
+    base_url: "http://localhost:11434"
+    fast_model: "mistral:latest"        # Used for: compression, summarization, intent detection
+    smart_model: "llama3.1:8b"          # Used for: reasoning, reflection, schema discovery
+    embedding_model: "mxbai-embed-large" # Used for: 128D vector embeddings
+
+  # --- OpenAI (API) ---
+  openai:
+    api_key: "${OPENAI_API_KEY}"
+    base_url: "https://api.openai.com/v1"
+    fast_model: "gpt-4o-mini"
+    smart_model: "gpt-4o"
+    embedding_model: "text-embedding-3-small"
+
+  # --- Anthropic (API) ---
+  anthropic:
+    api_key: "${ANTHROPIC_API_KEY}"
+    base_url: "https://api.anthropic.com"
+    fast_model: "claude-3-5-haiku-20241022"
+    smart_model: "claude-sonnet-4-20250514"
+
+  # --- Groq (API) ---
+  groq:
+    api_key: "${GROQ_API_KEY}"
+    base_url: "https://api.groq.com/openai/v1"
+    fast_model: "llama-3.1-8b-instant"
+    smart_model: "llama-3.3-70b-versatile"
+
+  # --- NVIDIA (API) ---
+  nvidia:
+    api_key: "${NVIDIA_API_KEY}"
+    base_url: "https://integrate.api.nvidia.com/v1"
+    fast_model: "nvidia/nemotron-nano-12b-v2-vl"
+    smart_model: "nvidia/nvidia-nemotron-nano-9b-v2"
+    embedding_model: "nvidia/nv-embedqa-e5-v5"
+
+  # --- Custom (Any OpenAI-compatible API) ---
+  custom:
+    api_key: ""
+    base_url: ""                         # e.g. "https://your-server.com/v1"
+    fast_model: ""
+    smart_model: ""
+    embedding_model: ""
+
+# ============================================================================
+# Time zone dates are read and shown in ("last week", "in March 2024", the day a memory was said), as an IANA name,
+# e.g. "Asia/Kolkata". Recall reports it, and the SDKs and MCP server show dates in it. Env RECALLIC_TIMEZONE overrides.
+# ============================================================================
+time:
+  zone: "UTC"
+
+# ============================================================================
+# Storage (SQLite databases, API key hashes, learned model files)
+# ============================================================================
+storage:
+  root: "backend/storage"   # relative to the project root; env RECALLIC_STORAGE_ROOT overrides
+
+# ============================================================================
+# Vector engine (C++ service, backend/infra_cpp)
+# The shared secret is NOT configured here: set RECALLIC_INTERNAL_KEY in the
+# environment / .env (python -m backend.tools.setup_env creates one).
+# ============================================================================
+engine:
+  url: "http://127.0.0.1:8080"   # env RECALLIC_ENGINE_URL overrides
+  timeout_seconds: 10
+  bulk_batch_size: 1000          # vectors per request when rebuilding an index
+
+# ============================================================================
+# HNSW Index Parameters (pushed to the engine at startup; changing M or
+# ef_construction triggers a rebuild of every index on next start)
+# ============================================================================
+hnsw:
+  M: 16                   # Max neighbors per node per layer
+  ef_construction: 100    # Construction beam width (higher = better graph, slower build)
+  ef_search: 50           # Search beam width (higher = better recall, slower search)
+
+# ============================================================================
+# Memory tiers
+# ============================================================================
+memory:
+  # Relative dates resolved at store time against the memory's timestamp: "yesterday" said on 8 May 2023 is
+  # kept as "yesterday [7 May 2023]" for the answer check and in recall results (content_resolved). Rules only;
+  # vague words ("lately", "recently") are left alone (features/dates.py). LoCoMo dev (real session dates):
+  # the answer check's answer matches the gold on time questions 13/156 -> 54/156; time-question recall@10
+  # 0.769 -> 0.782; declines unchanged (eval/results/date_resolution/).
+  resolve_dates:
+    enabled: true
+  # What each memory is embedded under (brain/memory/index_key.py). Off: the message itself. speaker: first-person
+  # statements rewritten with the recorded speaker ("I adopted a puppy" by Melanie -> "Melanie adopted a puppy");
+  # dates: relative dates resolved inline; facts: the rule-extracted facts appended. Only the embedding changes,
+  # not the stored text. Takes effect for memories stored after the change (re-embed with replay to apply it to
+  # old ones). Off until measured (eval/results/index_key).
+  index_key:
+    speaker: false
+    dates: false
+    facts: false
+  # Change verbs as facts (features/facts.py): "joined Zoho", "got a job at Swiggy", "I'm now at Razorpay", "we
+  # relocated to Chennai", "I'm based in Kolkata"; the company / city must be capitalised. With recall.as_of,
+  # a change makes the new value the current one ("Where do I work?" after "I joined Zoho last week").
+  # On 3 Dec 2026 (eval/results/as_of): own update scenarios unchanged; as-of dev 31/6/1 -> 32/4/2 with it.
+  facts:
+    change_verbs: true
+  long_term_min_importance: 8.0  # importance (1-10) at which a memory is promoted to long-term
+  decay_unit_hours: 24            # time unit of the Ebbinghaus stability for long-term facts
+  sensory_ttl_seconds: 60
+  sensory_size: 10
+  working_window: 15              # messages kept in working memory per user
+
+# ============================================================================
+# Recall
+# ============================================================================
+recall:
+  # How readily recall answers (backend/brain/features/modes.py); also per request ("mode" in /memory/recall).
+  #   balanced  default: the answer check as configured.
+  #   cautious  read with Recallic's own reader at a stricter cut-off (recall.answer_check.cautious below); declines far
+  #             more trick questions and refuses more real ones. Measured in eval/results/cautious_reader and modes.py.
+  #             For high-stakes use where "I don't know" is far better than a wrong answer. Also runs the update
+  #             classifier (recall.updates.classifier): fewer stale answers when facts change.
+  #   cautious_lite  cautious, plus one re-ranked retry before declining (recall.adaptive.cautious_lite): refuses far
+  #             fewer real questions than cautious, still declines most trick questions. LoCoMo test (held out):
+  #             real wrongly declined 170 -> 103 of 778, trick declined 142 -> 112 of 209 (cautious -> cautious_lite).
+  #   helpful   also rescue declined counting / ordering / time questions (aggregation_check, rescue). LongMemEval_S
+  #             wrongly declined 78 -> 55 of 470, unanswerable declined 16 -> 17 of 30; LoCoMo dev 60 -> 56 of 760.
+  mode: balanced
+  # helpful also lowers the answer check's threshold by this much (balanced and cautious never do). Development
+  # data (eval/results/helpful_threshold), helpful with 0.8 vs 0: LoCoMo dev real questions wrongly declined
+  # 56 -> 45 of 760, trick questions declined 77 -> 68 of 237; Gemini update scenarios correct 57 -> 61 of 90
+  # (wrong 5 -> 5); Gemini retrieval traps declined 28 -> 27 of 30. Set 0 to keep helpful's old behaviour.
+  helpful_threshold_offset: 0.8
+  # Questions about a past time (features/as_of.py, first-person questions only): "Where did I work in 2024?",
+  # "Who was my manager before Arjun?", "Where did I use to live?", "my previous manager". Keeps per fact the
+  # value true at that time instead of the newest; "Since March I've been in Lisbon" counts from March. No LLM.
+  # Measured 3 Dec 2026 (eval/results/as_of, correct / wrong / declined): held out 1 12/4/19 -> 27/4/4, held out 2
+  # 24/11/25 -> 49/10/1; LoCoMo test wrongly declined 33 -> 34 of 778, trick declined same; LongMemEval identical.
+  as_of:
+    enabled: true
+    # 6 Dec 2026 (eval/results/as_of/past_answer, amendment 14): an update ("gave up on japanese, switching to korean")
+    # outdates the old value only from when it was said, and when every answer found was said after the time asked
+    # about, the recall declines instead of answering with no answer. Fresh set 7: 51/7/26 -> 55/7/22 (correct /
+    # wrong / declined); as-of development 527 questions 369/55/87 -> 376/55/79; LoCoMo dev identical.
+    # future_starts / relative_starts (9 Dec 2026, eval/results/as_of/future_starts): a start date said relative to the
+    # message. future: "I'm joining Freshworks on March 3", "moving to Hyderabad next month" count from that date, and
+    # a question about now asked before it ("Where do I work?") still gets the earlier value. relative: "joined
+    # Zomato last week", "moved to Bengaluru last month" count from then. Held-out set 8 (62 q, run once): OFF
+    # 37/16/8 -> future_starts 38/13/10 (correct / wrong / declined), relative_starts changed nothing; dev sets, update
+    # sets and LoCoMo dev identical. future_starts ON since 9 Dec 2026 (owner's decision).
+    # Set 9 (83 q, run once, eval/results/as_of/set9): more phrasings ("kicks in", "N months from now", "back in
+    # December", "since last March"); old 33/7 -> new rules 34/6 -> + relative_starts 39/5 (correct / wrong), nothing
+    # worse. relative_starts ON since 9 Dec 2026 (owner's decision). Known dev cost: a message naming old and new values
+    # is backdated whole ("moved to Porto 3 years ago... lived in Lisbon before").
+    future_starts: true
+    relative_starts: true
+    # date_questions / dated_changes (10 Dec 2026, eval/results/as_of/reader_fixes): "on 20 May 2022" in a question is
+    # that day ("early 2023" ends in April); and a later message that dates a change of the user's situation replaces
+    # the earlier value even when the reader is unsure of it (not someone else's, not "same role", not a cancelled
+    # plan). Held-out set 10 (91 q, run once, correction group apart): old 29/18 -> date_questions 46/17 ->
+    # + dated_changes 48/14 (correct / wrong); traps 16/2 both. dated_changes ON since 10 Dec 2026 (owner's decision).
+    # Known cost: corrections ("I said Kestrel, typo, it's Kessel") answer the mistaken value; date_questions turns 4
+    # such declines into wrong answers (correction group 3/5 -> 2/10).
+    date_questions: true
+    dated_changes: true
+    # corrections: "oops earlier i said Kestrel, it's Kessel" holds from the start and the mistake never answers
+    # (eval/results/as_of/corrections). OFF: held-out set 11 (74 q) 38/16 -> 42/13 overall, but 2 new wrong answers
+    # in the trap groups (real changes worded like corrections: "i was wrong about bogota... moved to Medellin").
+    # v2 (dated changes excluded, more wordings): held-out set 12 (71 q) 38/17 -> 38/16, traps 1 -> 2 wrong; a
+    # wording list does not generalise. Still OFF.
+    corrections: false
+    # durations: "worked at Infosys for three years", "moved here two years ago" count from when the fact began.
+    # OFF: on fresh set 7 it added 3 correct and 1 wrong ("moved to Porto 3 years ago... lived in Lisbon before" ->
+    # "Lisbon" for 2024).
+    durations: false
+    decline_without_answer: true
+  # "Same statement, new value" for any subject (backend/brain/features/supersede.py): among the top `window`
+  # candidates, a memory that a later one restates with a different value is dropped. On since 4 Dec 2026:
+  # MemoryAgentBench FactConsolidation dev single-hop 52/64/60 -> 93/86/95, 262k 51 -> 82; fired 0 times on 1.79M
+  # message pairs of LoCoMo and the dev sets (eval/results/memoryagentbench/supersede-2026-12-04).
+  supersede:
+    enabled: true
+    window: 50
+    # loose (4 Dec evening): any verb when the subject is named, and "X wrote Y" -> "Z wrote Y"; still no questions,
+    # no times, "to be" only for I / you / we. false = the strict morning rule. Fresh set 2 (clean): 64 -> 74.
+    loose: false
+    # value_guard (4 Dec): a value holds no relation ("produced in India" vs "shot in English" are two statements).
+    # Fresh set 3 (clean): single-hop 65 -> 83 with it; 0 firings on the safety pairs.
+    value_guard: true
+    # mark_loose (11 Dec): with loose off, the loose rule still MARKS a memory a later one probably replaces
+    # ("Service X listens on port 8080" / later "... on port 9090"): it stays served, with `may_be_replaced_by`
+    # naming the newer memory, so a wrong match never removes the right answer; a marked memory never gives the
+    # top-level answer while the newer one is served. ON since 11 Dec (dev only, eval/results/mark_fold_2026-12-11):
+    # MemoryAgentBench fresh 1-4 single-hop own answer 243/89 -> 271/57 correct/wrong, 0 new wrong; updates dev and
+    # LoCoMo dev unchanged. Not yet tested on a held-out set.
+    mark_loose: true
+  # Fold word-for-word repeats (11 Dec): a memory whose words match an earlier-ranked one (case, spacing and the
+  # punctuation around words ignored; same speaker) is folded into it (`repeats` on the kept one), so one fact said
+  # three times takes one served slot. Punctuation inside words counts ("3.5" vs "35"). ON since 11 Dec, with
+  # mark_loose (same runs; repeats are rare in those sets, so its own effect is not measured there).
+  fold_duplicates:
+    enabled: true
+  # Decision memory (backend/brain/features/decisions.py): decisions recorded through POST /memory/decision answer
+  # "why did we pick X?", "are we still on Y?", "what did we use before Z?" from the decision and its history; other
+  # questions, and decision questions no recorded decision names, use ordinary recall.
+  decisions:
+    enabled: true
+    # Pick decisions up from plain messages too ("we decided to use X for Y because Z"), by rules. OFF until a
+    # fresh, independently written batch shows wrong pick-ups are rare (eval/decisions_text_eval.py; dev set
+    # eval/data/dev/decisions, fresh batches eval/data/fresh/decisions).
+    from_text: false
+    # A looser second tier for decision questions: plainer wordings ("what's the queue now?"), a choice named by one
+    # distinctive word, its initials or a prefix ("SQS", "RN", "postgres"), half a subject's words; guarded (one
+    # subject must win; no unexplained words; no one else's decision; no "who" questions). ON 7 Dec on gemini_e2e2;
+    # off 8 Dec after gemini_e2e3 (1 wrong answer, 2 answers to personal-memory questions), fixed on dev data. ON
+    # again since 8 Dec: fresh gemini_e2e4 (Jakarta payments team, scored once) 64/102 right vs 26 strict, 0 wrong,
+    # 0 other, 25/25 not-in-log questions refused, 0 answers to 93,075 personal-memory questions
+    # (eval/data/fresh/decisions_e2e/README.md). false = strict tier only.
+    loose: true
+  candidate_pool: 200       # max candidates from each of lexical and vector search
+  backfill_per_query: 50     # max legacy rows embedded lazily per query
+  # Abstention: recall returns nothing when the best match's relevance is below a threshold.
+  # The fitter sets it so that at most this share of answerable dev questions is refused
+  # (a wrongly refused question is treated as costlier than a missed trap; raise it to refuse more).
+  max_false_abstain_rate: 0.05
+  # Answer-level check (needs requirements-local.txt): a small extractive QA model trained on
+  # SQuAD 2.0 reads the served memories; recall abstains if none of them contains an answer.
+  # No LLM. threshold: null = value chosen on dev data for this model (answer_check.default.json),
+  # else the model's own answer/no-answer boundary.
+  answer_check:
+    enabled: true
+    model: "deepset/roberta-base-squad2"   # chosen on dev data (eval/run_eval.py --fit-answer-check); must match answer_check.default.json
+    # Cautious mode (recall.mode / per request) reads with Recallic's own reader (roberta-base-squad2 trained further
+    # on lowercased and single-sentence SQuAD 2.0 examples, training/reader) at a stricter cut-off, and does not run
+    # the verifier (it added nothing over the reader's margin): eval/results/cautious_reader. Much safer against
+    # trick questions; with the update classifier (on in this mode) also safer on fact updates (modes.py).
+    cautious:
+      model: "Recallic/recallic-reader"
+      revision: "bf611f013e6ad0c83fd873b1735dfdc88ae9fd7d"   # pinned Hugging Face commit; change only after re-measuring
+      threshold: 0.0
+      verify: false          # true: also run the answer verifier (verify below) in cautious mode
+    max_length: 384
+    stride: 128
+    device: null           # null: a GPU if there is one (CUDA, then Apple), else the CPU; or "cpu" / "cuda" / "mps"
+    max_answer_tokens: 30
+    threshold: null
+    rerank: true       # serve memories in which an answer was found first (dev: LoCoMo hit@1 0.29 -> 0.37)
+    # Read all-lowercase (texting-style) memories with sentence case restored; text with any capital
+    # is read unchanged (features/answer_check.py restore_case). OFF by default (owner's decision:
+    # wrong answers cost more than refusals). Gemini batches 1-2 (development): right memory recognised
+    # 44/50 -> 49/50. Unseen batch 3: +1 answered, but traps wrongly answered 0/10 -> 2/10.
+    restore_case: false
+    # Calculation questions ("how many times ...", "how many months passed between ...", "how long
+    # has it been since ..."): the answer is a count or a difference across memories, never a phrase
+    # inside one, so the reader cannot confirm it and used to decline. For these the relevance
+    # threshold decides instead, and debug.answer_check.needs_calculation says the answer still has
+    # to be worked out from the memories. "How many employees ..." / "how much rent ..." are single
+    # facts and still go to the reader. Measured (eval/results/retrieval_fixes): answerable questions
+    # wrongly declined 52 -> 49 of 760 on LoCoMo dev and 9 -> 5 of 123 on conv-44; trap questions
+    # declined unchanged on LoCoMo dev (56/237), the Gemini batches (28/30) and our dev set (8/8).
+    calculation_questions: true
+    # A memory whose facts are a location (lives, moved, city) does not answer a question about another relation
+    # (ranker feature relation_conflict) when another candidate has the asked relation: "I moved to Pune" never answers
+    # "Where am I working now?" next to "I joined Zoho" (dogfooding, 6 Dec 2026). The question then goes to the next
+    # memory or declines. Kept to location facts in "where" questions: slot extraction is not reliable enough to block
+    # more ("Moved to Razorpay" is read as a location and must still answer "Which company am I at?").
+    relation_conflict: true
+    # Answer verification (features/answer_verify.py): a QNLI cross-encoder (qnli-electra-base, 110M, Apache 2.0)
+    # checks that a memory the reader answered from actually answers the question ("<speaker> said: <message>").
+    # Catches trick answers such as "your new hair color looks amazing" for "Why did Joanna choose her hair color?".
+    # Threshold chosen on LoCoMo dev answered questions: 0.001 keeps 350 of 379 answers from evidence and
+    # declines 53 of 160 answered trick questions. Off until confirmed on held-out data.
+    verify:
+      enabled: false
+      model: cross-encoder/qnli-electra-base
+      threshold: 0.001
+    # Answers that are not statements about the asked person: the reader's span lies only inside a
+    # question ("Wow, that looks amazing! What inspired it?"), or is a speaker's name used to address
+    # them ("Thanks, Melanie!"), or comes from the asked person's own message that speaks only to the
+    # listener ("you/your", no "I/my": it is about the listener). Such a memory does not count as
+    # answering; the reader moves on to the next one. Measured on LoCoMo dev
+    # (eval/results/retrieval_fixes): trap questions declined 56 -> 77 of 237; answerable questions
+    # declined 49 -> 60 of 760, of which 9 had accepted a non-answer ("Melanie", "reach a goal") and
+    # 2 lost a right one; our dev set and the Gemini batches unchanged.
+    reject_non_statements: true
+    # Read each memory without clauses whose subject is another person the question does not ask
+    # about ("roommate liam failed his organic chemistry midterm" cannot answer "What is my major?").
+    # A memory entirely about someone else then cannot answer (memory/updates.py without_other_people).
+    other_people:
+      enabled: true
+      asked_relation: true   # a question about a relative or pet ("What is my dog's name?", "Where does my brother live?")
+                             # is answered only from memories that mention them
+      named_subjects: true   # also drop clauses whose subject is a lowercase name ("neha works out of manyata") for
+                             # first-person questions; eval/results/attribution
+    # "Who said what": when a question names one of the speakers, a memory counts as answering
+    # only if the reader finds the answer more strongly for that person than for every other
+    # speaker (contrast > min_contrast). LoCoMo dev (999 questions): adversarial questions
+    # declined 23.2% -> 28.3%, answerable wrongly declined 7.48% -> 7.61%, recall@10 unchanged.
+    subject_contrast:
+      enabled: true
+      min_contrast: 0.0      # principled default: support the asked person more than anyone else
+      max_alternatives: 3    # other speakers to compare against (one reader pass each)
+  # Aggregation check (features/aggregation_check.py; needs requirements-local.txt). Counting, ordering and
+  # time-between questions ("How many weddings did I attend?", "Which came first, A or B?", "How many days
+  # after X did Y happen?") have no answer phrase inside one memory, so the extractive answer check cannot
+  # judge them. Instead the question is rewritten into the events it takes for granted ("I did attend
+  # weddings.") and an entailment model (NLI cross-encoder, Apache 2.0, no LLM) checks that some ranked memory
+  # supports each one. All supported: the memories are served and debug.aggregation_check.needs_calculation
+  # says the answer must be worked out. One unsupported (never mentioned, only planned, someone else's):
+  # decline. Other questions are untouched. When on, it replaces answer_check.calculation_questions for the
+  # questions it recognises.
+  # mode: rescue (default) only turns a decline of the usual answer check into an answer when every event is
+  # supported; it never declines anything itself. On held-out LongMemEval_S (eval/results/aggregation_check):
+  # answerable wrongly declined 78 -> 55 of 470, unanswerable declined unchanged (16 of 30); on our own sets it
+  # also answers a few traps the usual path declined, so it is opt-in. mode: decide lets the check alone answer
+  # or decline these questions: better on our sets, worse on LongMemEval (89 of 470 wrongly declined).
+  aggregation_check:
+    enabled: false
+    mode: rescue
+    # compute: for time-between and ordering questions whose every event is supported at compute_min_support by a
+    # distinct memory, return `computed_answer` (days between, or the order) worked out from those memories' dates,
+    # with the working in the receipt. Counting is never computed. Never changes the answer-or-decline decision.
+    compute: true
+    compute_min_support: 0.9
+    model: cross-encoder/nli-deberta-v3-base   # 184M parameters; nli-deberta-v3-xsmall is ~4x faster and weaker
+    threshold: 0.5         # P(entailment) a presupposed event needs from its best memory
+    memories: 10           # how many ranked memories are read
+    max_length: 256
+    device: null
+  # Re-ranker / deep recall (features/reranker.py): a small cross-encoder (22M parameters, not an
+  # LLM) reads the question and each of the `candidates` memories after the first `keep` together and
+  # reorders them; `context` also reads each memory after the message before it (the better score
+  # counts). It runs after recall has decided to answer, so it cannot change an answer into a decline.
+  # Measured on LoCoMo dev (eval/results/retrieval_fixes), with the second pass: served evidence
+  # recall@10 0.706 -> 0.748, multi-hop 0.376 -> 0.458, temporal 0.817 -> 0.865, single-hop
+  # 0.821 -> 0.852, open-domain 0.280 -> 0.286; declines and traps unchanged; our dev set and the
+  # Gemini batches unchanged. Cost (Apple M4 CPU, conv-44): median recall 140 ms -> ~610 ms
+  # (~450 ms on the Mac GPU). So by default it runs only for recalls that ask for it (`deep: true`
+  # in /memory/recall, `mem.recall(..., deep=True)`); `enabled: true` runs it on every recall.
+  rerank:
+    enabled: false
+    model: cross-encoder/ms-marco-MiniLM-L-6-v2
+    candidates: 100     # 50 -> 100 on 2 Dec 2026: LoCoMo test (held out) recall@10 0.744 -> 0.764, declines unchanged;
+                        # ~1.6x recall time where re-ranking runs (eval/results/ranking/README.md)
+    keep: 3
+    context: true
+    context_gap_minutes: 60
+    context_max_words: null    # read with the previous message only messages up to this many words (null: all)
+    max_length: 256
+    threads: null         # torch CPU threads for this model (null = torch default)
+    device: null          # null = GPU if available (cuda / Apple mps), else CPU
+    preload: true         # load at startup (one ~90 MB download on first start) so deep recalls are not slow
+    # first: re-rank the top `candidates` with this model BEFORE the answer check reads them (the adaptive retry's
+    # rerank_first, on the first pass). true: every recall; chat: only when the top candidates are mostly messages
+    # between named people (speaker recorded at store time, not user / assistant); false: never. Measured
+    # (eval/results/ranking): true helps conversations between people (LoCoMo test recall@10 0.659 -> 0.744) but not
+    # user / assistant chats (LongMemEval_S: 4 more of 30 unanswerable questions answered). About 4x recall time.
+    # Default chat since 2026-12-01: same as true on LoCoMo, identical to false on LongMemEval and our own sets.
+    first: chat
+    # auto: deep recall without being asked for questions that look spread out ("what kinds of...",
+    # "what has she done...", "X and Y", "in common"). LoCoMo dev: multi-hop 0.375 -> 0.400 (deep on
+    # every recall: 0.444), mean recall 207 -> 279 ms. Off: the pattern misses most such questions.
+    auto: false
+
+  # Adaptive effort (recall_engine.adaptive_config): a normal recall first, retried once with more effort only
+  # when it needs it — it declined after the answer check read its memories (the retry reads `limit` memories,
+  # so an answer further down can be found; the answer check still decides), or it answered with a top trust
+  # score below `trust_below`. Easy questions keep normal-recall latency. No LLM calls. Per request: adaptive.
+  # Off by default until measured (eval/results/adaptive).
+  adaptive:
+    # Mode cautious_lite (features/modes.py) always uses this retry, whatever `enabled` says: on decline only,
+    # re-rank the candidates, the answer check reads the new top 10. LoCoMo test (held out, run once), against
+    # cautious: real wrongly declined 170 -> 103 of 778, trick declined 142 -> 112 of 209
+    # (eval/results/bench_locomo/adaptive_conv44).
+    cautious_lite:
+      limit: 10
+      deep: false
+      rerank_first: true
+    enabled: false
+    limit: 20             # memories the retry reads and returns
+    deep: true            # the retry re-ranks what it serves (recall.rerank)
+    on_decline: true
+    trust_below: null     # e.g. 0.5; null: never retry an answered recall
+    rerank_first: false   # the retry re-ranks before the answer check reads (LoCoMo dev: 30 more answered, 24 more traps)
+
+  # Bridge hop (recall_engine._bridge; LLM-free): the last `slots` of the places the answer check reads go to
+  # candidates further down that mention a name the top `seeds` results mention and the question does not
+  # (by: entities; or by: meaning, closeness alone), ranked by closeness to the question plus those results.
+  # For multi-hop questions. Off until measured (eval/results/ranking).
+  # Multi-hop (recall_engine._multi_hop; LLM-free): names the top results add to the question become a second search;
+  # hits whose subject is that name take the last `slots` places. On since 5 Dec 2026: clean fresh set 4 multi-hop
+  # 1 -> 30 of 100, single-hop 74 -> 74 (Gemini); LoCoMo dev unchanged in every category
+  # (eval/results/memoryagentbench/multihop-2026-12-05). With `fast` (5 Dec): recall +5% on chats, ~1.3x on fact
+  # lists, multi-hop top-10 291 vs 295 of 550 (eval/results/memoryagentbench/multihop-fast-2026-12-05).
+  # Chained answering (recall_engine._chain, features/chain.py; LLM-free): a nested question ("Who founded the company
+  # that developed X?", depth read from its wording) is answered from the last fact of a chain of exactly that many
+  # facts, followed name by name (newest value of each), or declined; never with the middle of the chain. Questions
+  # that are not nested, and those whose names no memory mentions, are unchanged. Chains follow only stated facts (no
+  # recorded speaker, no "[date] Name:", no I / we / you). ON since 11 Dec 2026 (owner's decision). Dev only
+  # (eval/results/chain_2026-12-11; MemoryAgentBench fresh sets 1-4, used for tuning): multi-hop own answer
+  # 20/172/58 -> 107/59/84 of 250 (correct/wrong/declined), 11 questions newly wrong; single-hop, updates and LoCoMo dev
+  # identical; multi-hop recall ~148 -> ~262 ms. Held-out fresh set 5 (PROTOCOL.md amendment 6,
+  # eval/results/chain_set5_2026-12-11): multi-hop 4/86/30 -> 18/52/50 of 120, but single-hop 45 -> 44 correct of 60
+  # ("the city of Doha" read as two steps; declined, not wrong) and 8 questions newly wrong, so OFF again by the
+  # pre-registered rule (11 Dec 21:10); kept OFF by default by the owner, users opt in: true here, or the
+  # environment variable RECALLIC_CHAIN=1 (also for the packaged engine and MCP local mode).
+  # Nested-question guard (recall_engine._nested_guard, chain.nested; no LLM): with recall.split and recall.chain both
+  # off, a question whose wording chains facts ("Who founded the company that developed X?") gets no top-level answer;
+  # one memory can only give the middle of the chain or a guess. Status and memories are unchanged, and the receipt's
+  # answer_check.answer_withheld says to recall one step at a time. Results: eval/results/nested_guard_2026-12-13.
+  nested_guard:
+    enabled: false
+  chain:
+    enabled: false
+    per_name: 8        # memories per name, most like the question first
+    seeds: 3           # first facts (per name in the question) followed further
+    pool: 500          # keyword-search pool per name
+    threshold: 0.0     # reader margin the chain's answer must reach
+  # Question splitter (recall_engine._split, features/splitter.py, training/splitter; no LLM): a small model of our
+  # own marks the innermost nested phrase of a question, the reader answers it from the newest stated facts about
+  # the names in it, the answer takes its place, and the question is read again. One-step questions (nothing
+  # marked) are unchanged. OFF by default; needs a model folder (model below or RECALLIC_SPLIT_MODEL); switch on
+  # here or with RECALLIC_SPLIT=1. Goes before recall.chain when both are on.
+  # Dev only (eval/results/splitter_2026-12-12; fresh sets 1-5, used for tuning), own answer correct/wrong/declined:
+  # multi-hop sets 1-4 20/172/58 -> 210/26/14 of 250, set 5 4/86/30 -> 93/19/8 of 120; single-hop, updates and LoCoMo
+  # dev identical; multi-hop recall ~150 -> ~280-350 ms.
+  # Blind set 6 (PROTOCOL.md amendment 7, splitter v3): multi-hop 5/88/27 -> 46/42/32 of 120, single-hop 51/4/5 ->
+  # 47/6/7 of 60: failed the pre-registered rule. Round two (two-sentence questions, one-step guard, splitter v5
+  # trained on more wordings), blind set 7 (amendment 8, eval/results/splitter_set7_2026-12-12): multi-hop
+  # 6/101/13 -> 93/18/9 of 120, single-hop unchanged (52/6/2): passed, so it may be offered as an opt-in. Set 7's
+  # wording resembles set 6's (now in training), so expect less on other wording.
+  split:
+    enabled: false
+    model: ""            # folder with model.onnx (or splitter.pt) and splitter.json; empty = the published model,
+                         # downloaded on first use (Recallic/question-splitter on the Hugging Face Hub, 133 MB)
+    margin: 0.0          # how far a phrase must beat "no phrase"
+    per_name: 12         # facts read per name, most like the step's question first
+    beams: 2             # answers carried forward per step
+    steps: 3             # lookups before the final question
+    pool: 500            # keyword-search pool per name
+    step_threshold: 0.0  # reader margin a step's answer must reach
+    threshold: 0.0       # reader margin the final answer must reach
+    who: false           # a step is asked "Who is ...?" when the model says the phrase is a person; false = always
+                         # "What is ...?"; both = ask both ways and keep the surer answer
+    loose: true          # among a name's facts, recall.supersede's loose rule picks the current value
+    same_sentence: true  # and so does the same sentence with one name or number changed (later one is current)
+    score: sum           # which chain wins: the reader's margins added up (sum), the weakest step (min), or final
+    lead_sentence: true  # "Start with X's coach. Which club did that person play for?": once the opening sentence is
+                         # answered it is dropped and the answer takes the place of "that person"
+    whole_question: true # a marked phrase that is all the question asks ("Which team is the biggest rival of X?")
+                         # is one step: the usual answer stands
+  multi_hop:
+    enabled: true
+    seeds: 3
+    terms: 4
+    per_term: 2
+    slots: 4
+    rounds: 2
+    subject_only: true   # only hits whose subject is the name ("Mozart was born in ..."); quiet in chats
+    fast: true           # keyword search for the name + score only lines about it (no extra embedding/vector search)
+    # Set 4, Gemini answers (6 Dec, eval/results/memoryagentbench/multihop-fast-2026-12-05): fast 28 multi-hop / 72%
+    # single-hop, recall 126 ms; false (full search per name) 30 / 74%, 335 ms. Choose false for accuracy over speed.
+  # Recommendation questions ("Any podcast for my drive?"): the person's own like/dislike statements that the search
+  # already ranked in the first `window` places move to the front (at most `slots`; only those at least
+  # `min_similarity` as close in meaning to the question as the closest candidate; never the assistant's turns; no new
+  # search). Dev (eval/results/preference_chats, 6 Dec): long chats with assistant turns and other people's sessions,
+  # all evidence served 2 -> 13 of 39; short one-line chats 26 -> 24 of 49 and one more trap answered. Fresh set (6 Dec,
+  # 17 questions): NOT confirmed (all evidence 4 -> 3, answers 9 -> 8). OFF.
+  preferences:
+    enabled: false
+    window: 20
+    slots: 6
+    min_similarity: 0.75
+  bridge:
+    enabled: false
+    by: entities
+    slots: 2
+    seeds: 3
+    weight: 0.5
+    pool: 50
+  # Context turns (recall_engine._attach_context_turns): each served memory also carries the messages just
+  # before / after it in the same conversation (context_before / context_after), for the AI that writes the
+  # answer: a reply only makes sense next to what it answers. Ranking and declines unchanged. Off until measured.
+  context_turns:
+    enabled: false
+    before: 1
+    after: 1
+    max_gap_minutes: 60
+
+  # Second pass: the first `keep` results stay exactly as ranked (so does any later one the reader
+  # found the answer in). Of the places after them, `search` go to the memories closest in meaning to
+  # the question and the top results together (finds a second fact that shares few words with the
+  # question), then come the messages stored right around the best-ranked result (`neighbours` on
+  # each side, within `max_gap_minutes` of it: the answer is often one line away), then the rest.
+  # It runs after recall has decided to answer, so it cannot change an answer into a decline or back.
+  # Measured (eval/results/retrieval_fixes, with calculation_questions): evidence recall@10 of what
+  # is served 0.649 -> 0.706 on LoCoMo dev (multi-hop 0.362 -> 0.376, temporal 0.782 -> 0.817,
+  # single-hop 0.734 -> 0.821, open-domain 0.292 -> 0.280 = half a question of 44) and 0.606 -> 0.667
+  # on conv-44; first-answer accuracy and trap declines unchanged everywhere (by construction).
+  # Cost: about 20 ms per recall of more than `keep` results. No effect when limit <= keep.
+  second_pass:
+    enabled: true
+    keep: 5
+    search: 2
+    seeds: 3              # top results whose meaning is added to the question for the second search
+    weight: 0.5           # how much they count next to the question
+    neighbours: 2
+    max_gap_minutes: 60
+  # Implicit facts: ATOMIC 2020 commonsense proposes what a memory implies; an NLI model verifies
+  # it (backend/brain/features/implicit.py; build the index with backend/tools/build_inference_rules).
+  # OFF: measured precision of verified inferences on eval/data/implicit (119 sentences, 71
+  # inferences, labelled) was 51% at question-time and 71% at store-time settings, below the 90%
+  # bar for shipping on. The NLI verifier accepts likely-but-not-entailed consequences.
+  implicit:
+    enabled: false
+    rules_dir: inference_rules
+    rule_embedder: sentence-transformers/all-MiniLM-L6-v2
+    nli_model: MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli
+    max_patterns: 3
+    pattern_similarity: 0.55
+    store_pattern_similarity: 0.7
+    store_min_entailment: 0.95
+    question_min_entailment: 0.9
+    max_restatement_similarity: 0.8
+  # Decline questions about a named person ("Where does Morgan work?") whom no memory mentions
+  # and who never spoke, instead of returning the user's own facts (found by the memory fuzzer).
+  unknown_person_check:
+    enabled: true
+  # Updates beat originals, without needing an extracted fact: a later memory that announces a
+  # change ("rescheduled to", "instead", "update:", "moving X from A to B") about the same thing
+  # as a higher-ranked earlier one is ranked just above it (backend/brain/memory/updates.py).
+  # Measured with user_perspective below (MiniLM embedder): dev hit@1 0.86 -> 0.93; Gemini batch 1
+  # (development data, guards tuned on it) 0.76 -> 0.88; LoCoMo dev unchanged (few change cues);
+  # legacy retention 7/8 unchanged. Unseen Gemini batch 2: hit@1 0.80 with or without (no gain;
+  # one more trap declined). Quantity ("dropped retainer to 4000") and purchase ("returned ... and
+  # bought") cues added on batch 2 (development); LoCoMo dev unchanged. To be confirmed on batch 3.
+  updates:
+    enabled: true
+    # Updates without a cue word (memory/update_classifier.py): a cross-encoder reads the question and two memories
+    # and scores whether the later one replaces the earlier one; at or above `threshold` it counts as an update like
+    # a cue word would. ON IN CAUTIOUS MODE (owner's decision 2026-12-01): there, on 240 independent Gemini update
+    # scenarios, wrong answers 26 -> 11 and right answers 162 -> 165 (unseen batch 8 in balanced mode: 5 -> 1 wrong).
+    # Off in balanced/helpful (a ~740 MB model and slower recall on CPU); `enabled: true` turns it on everywhere.
+    # Results: eval/results/update_classifier.
+    classifier:
+      enabled: false         # true: on in every mode
+      modes: [cautious, cautious_lite]      # on for recalls in these modes
+      model: "Recallic/recallic-update-classifier"   # a Hugging Face id or a local folder
+      revision: "49a0e51d88897354543c9a1fefbcd61ba60f9841"   # pinned Hugging Face commit; change only after re-measuring
+      threshold: 0.8
+      questions: not_history   # which questions it acts on: not_history (no "was", "did", "used to", "originally", ...),
+                               # now (first-person questions about the present only) or all
+      require_shared_word: false   # true: also apply the cue route's same-subject guards
+      veto_below: null       # a number: a cue-word update the classifier scores below it is not treated as one
+      device: null
+  # Questions about the user in the third person ("Which hospital does she work at?", "the
+  # user's job") are searched as first person ("do I work", "my job") unless they name someone
+  # else first. The answer check still reads the question as asked.
+  user_perspective:
+    enabled: true
+  # Updates without a cue word: the answer checker reads the top `read` served memories; when two
+  # about the same thing give different answers, the later is served first (the earlier when the
+  # question asks "originally", "previously", ...). memory/updates.py resolve_answer_conflicts.
+  answer_conflicts:
+    enabled: true
+    read: 3
+    # The recall's top-level `answer`: "confidence" = the reader's most confident accepted span (a
+    # later, different answer found by this check is added as answer.later_answer); "conflict" = the
+    # later answer. LoCoMo dev answer token-F1 0.339 (conflict) -> 0.375 (confidence); dev set and
+    # Gemini batches identical either way (eval/results/retrieval_fixes).
+    best_answer: confidence
+    # First-person questions about now ("Where do I live?"): a later answer replaces the reader's most confident one
+    # only if it is stated about the user and its margin is at least this (acceptance is answer_check's threshold,
+    # much lower). Set on development data (eval/results/update_set): -0.5 keeps "found a flat in pune" (-0.34) and
+    # rejects "I moved to Mumbai" for "Where do I work?" (-1.10).
+    override_min_margin: -0.5
+  # Fact half-lives: every fact in a recall receipt carries the probability it is still true,
+  # from how often this user's facts of the same kind were replaced (exponential survival model,
+  # Gamma prior: prior_events replacements per prior_days; see backend/brain/memory/freshness.py).
+  freshness:
+    enabled: true
+    prior_events: 1.0
+    prior_days: 365.0
+  # Recall-time distillation: when feedback confirms a memory answered a question, similar later
+  # questions (embedding cosine >= min_similarity) always consider that memory. Ranking unchanged.
+  distillation:
+    enabled: true
+    min_similarity: 0.9
+  # Runtime override of the learned relevance threshold (null = the fitted ranker model's threshold).
+  abstain_threshold: null
+  # A decline (status ABSTAINED) still returns the ranked results, marked low-confidence (answer null),
+  # instead of none. The decision itself is unchanged. Per request: keep_on_decline (true/false);
+  # this is the default for requests that omit it. Leave off: callers that ignore `status` would
+  # answer from low-confidence results.
+  keep_results_on_decline: false
+
+
+# ============================================================================
+# Facts: learned extractor (phase6/) — a small token tagger distilled offline from an
+# open-weight teacher LLM; complements the rule grammar. No LLM at runtime. Off until a
+# trained model is installed under the storage root and its evaluation justifies it.
+# ============================================================================
+facts:
+  learned_extractor:
+    enabled: false
+    path: models/fact_extractor
+
+# ============================================================================
+# Access hook (backend/access.py): which memory partition each request reads and writes. Unset = Recallic's own rule
+# (a key acts as its own user; service and admin keys may name another). Recallic Spaces plugs in here.
+# ============================================================================
+access:
+  provider: null   # or env RECALLIC_ACCESS_PROVIDER, e.g. "recallic_spaces.access:SpacesAccess"
+  audit_required: false   # or env RECALLIC_AUDIT_REQUIRED=1: refuse (503) any request the provider's audit log
+                          # cannot record; false = an audit failure is printed and the request still goes through
+
+# ============================================================================
+# HTTP API
+# ============================================================================
+api:
+  cors_allowed_origins: ["http://localhost:3000", "http://127.0.0.1:3000"]   # env CORS_ALLOWED_ORIGINS overrides
+  writes_per_second_per_user: 50   # store requests above this get HTTP 429
+  reads_per_second_per_user: 20    # recalls above this get HTTP 429 (a deep recall counts as 4)
+  max_request_bytes: 1048576       # larger request bodies get HTTP 413
+  max_import_bytes: 10485760       # POST /memory/import and /memory/store_batch
+  max_import_items: 5000           # memories per import; one import per user at a time
+  max_batch_items: 100             # messages per POST /memory/store_batch (one bulk write per user at a time)
+  max_metadata_bytes: 16384        # a memory's metadata, as JSON
+
+# ============================================================================
+# Background jobs (run inside the API process)
+# ============================================================================
+# Learning from use (backend/brain/memory_ranking/self_improve.py): every workers.learning_hours the
+# ranker is refitted from the feedback this deployment collected (POST /memory/feedback, mem.used()).
+# A share of the feedback is set aside, and the new fit replaces the model in use only if it ranks
+# better on that share and does not decline answerable questions more often. The replaced model is
+# kept (POST /internal/learning/rollback); every attempt is logged (GET /internal/learning).
+# Nothing happens without feedback, and nothing leaves the server.
+learning:
+  enabled: true
+  min_recalls: 30      # recalls with feedback before the first attempt
+  min_new: 20          # new recalls with feedback before trying again
+  holdout: 0.2         # share set aside to judge a new fit
+  min_holdout: 6       # answerable held-out recalls needed to judge at all
+  # The answer check's decline threshold, learned from feedback (backend/brain/features/answer_check_learning.py).
+  # Off by default: where most questions are answerable it answers more of them, which also answers some
+  # questions that should have been declined. Feedback on declined recalls needs keep_on_decline.
+  answer_check:
+    enabled: false
+    wrong_answer_cost: 3       # a wrong answer counts as this many refusals
+    min_answerable: 50         # recalls whose feedback used a memory the answer check read
+    min_unanswerable: 20       # recalls whose feedback used nothing ("none_used")
+    min_new: 20                # new labelled recalls before trying again
+
+workers:
+  enabled: true
+  active_user_days: 30           # jobs only process users with memories this recent
+  state_inference_minutes: 15    # world-state from fact slots + schema shares
+  prediction_minutes: 30         # Markov next-topic prediction
+  replay_hours: 6                # reflections from long-term facts
+  forgetting_hours: 24           # memory forgetting policy (below)
+  learning_hours: 24             # refit the ranker from feedback (`learning` below)
+  forgetting:
+    enabled: true
+    delete_max_importance: 3.0   # delete never-recalled memories at or below this importance ...
+    delete_min_age_days: 7       # ... once older than this
+    archive_max_importance: 5.0  # archive (move to archive DB) at or below this importance ...
+    archive_min_age_days: 30     # ... once older than this
+    protect_min_importance: 8.0  # never forget memories at or above this importance
