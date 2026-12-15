@@ -72,7 +72,7 @@ mem.decisions(subject="orders database")        # every decision, with its histo
 
 * **0.3.11**: `update(..., keep_previous=True, reason=...)` keeps a wrong statement as withdrawn instead of deleting it
   (never used to answer); `corrections()` lists them and `known(at)` shows what was on record at a past moment. Also in
-  the MCP `update_memory` tool and in `LocalMemory`. Needs a server from 16 December 2026 or later; check
+  the MCP `update_memory` tool and in `LocalMemory`. Needs server 0.2.8+; check
   `previous_kept` in the result.
 * **0.3.7**: `decide()`, `decisions()` and `why()`; the MCP server has `record_decision` and `why` tools.
   `RECALLIC_LOCAL_DIR` runs the MCP server on `LocalMemory` (no server, no key); `recallic-mcp --warmup` downloads the
