@@ -32,7 +32,7 @@ provider is active.
 `Recallic/roberta-base-squad2-onnx` (checks whether a memory answers the question). Setup offers to do it; otherwise
 the first session does it in the background, and Hermes works without memory until it is done. What you say in the
 meantime is stored once the models are ready. After that nothing leaves your machine for memory: no calls, no
-telemetry.
+telemetry. Hermes needs about 500 MB more memory while the models are loaded.
 
 **Where things are.** Memories are in `$HERMES_HOME/recallic-data` (included in `hermes backup`); models are in
 `$HERMES_HOME/cache/recallic-models` (not in the backup; downloaded again if missing).
@@ -99,7 +99,7 @@ Secrets go in the profile's `.env`; other settings in `$HERMES_HOME/recallic.jso
 | `base_url` | `RECALLIC_URL` | `http://localhost:8000` | Server: its URL. |
 | `user_id` | `RECALLIC_USER_ID` | gateway user's id, then `hermes-user` | Whose memory. Set a fixed id to share one memory across gateways. |
 | `agent_id` | `RECALLIC_AGENT_ID` | `hermes` | Recallic agent id; each agent reads back what it wrote (and what any agent shared). |
-| `mode` | `RECALLIC_MODE` | `balanced` (the server's `recall.mode`) | `cautious` declines more (more "I don't know"); `helpful` answers more counting, ordering and "how long between" questions. |
+| `mode` | `RECALLIC_MODE` | `balanced` (the server's `recall.mode`) | `cautious` declines more (more "I don't know"); `helpful` answers more counting, ordering and "how long between" questions. `cautious_lite` needs a third model locally (90 MB, downloaded on first use). |
 | `limit` | | 5 | Memories added to the user's message per turn (1 to 50). |
 | `memory_type` | | `private` | `shared` makes stored memories visible to the user's other Recallic agents too. |
 | `store_turns` | | `true` | Store the user's message after each turn. |
@@ -127,7 +127,7 @@ Notes:
 * Each profile has its own memory folder, also when one gateway serves several profiles (they share the loaded models).
 * After five failed calls in a row the provider pauses for two minutes, so a stopped server does not slow every
   turn; turns go ahead without memory meanwhile.
-* A server needs to be Recallic 0.2.7 or newer.
+* A server needs to be Recallic 0.2.7 or newer. Tested with Hermes Agent v0.23.5, v1.0.0 and v1.0.4 on macOS.
 * Licences: this plugin and the `recallic` client are Apache-2.0; `recallic-engine`, which runs inside Hermes in local
   mode, is source-available under FSL-1.1-ALv2.
 
