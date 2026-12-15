@@ -66,8 +66,10 @@ const all = await mem.decisions({ subject: "orders database" });
 
 ## Changes
 
-* **Unreleased**: `decide()`, `decisions()` and `why()`, with the `Decision` and `DecisionGroup` types.
-
+* **0.3.5**: `decide()`, `decisions()` and `why()`, with the `Decision` and `DecisionGroup` types.
+  `update(id, content, { keepPrevious: true, reason })` keeps a wrong statement as withdrawn instead of deleting it (never
+  used to answer); `corrections()` lists them and `known(at)` shows what was on record at a past moment. Needs a server
+  from 16 December 2026 or later; check `previous_kept` in the result.
 * **0.3.3**: `context()` and `answer()` (above), plus `formatContext()` and `combine()` for your own prompts.
 * **0.3.0**: renamed from `recallix` to **`recallic`**: `npm install recallic`, `import { Memory } from "recallic"`.
   Nothing else changed.
