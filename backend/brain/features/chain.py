@@ -58,10 +58,51 @@ def _count(q, pattern):
     return n
 
 
+# nested() only (eval/results/nested_openings_2026-12-15): a short chat opening before the question ("Quick question:",
+# "Tell me,", "Do you know who ..."), contractions ("What's the capital of Morocco?") and participle steps ("the
+# airline based at Dubai International Airport", "the region named after Catherine the Great")
+_OPENING = re.compile(r"^\s*(?:(?:[A-Za-z'’]+[\s-]+){0,5}?[A-Za-z'’]+\s*[:,]\s+"
+                      r"|(?:do\s+you\s+know|(?:can|could)\s+you\s+tell\s+me|tell\s+me|i\s+wonder)\s+)"
+                      r"(?=(?:what|who|whom|whose|where|which|when|how|the)\b)", re.I)
+_CONTRACTION = re.compile(r"\b(what|who|where|which)['’]s\b", re.I)
+_PARTICIPLE = re.compile(rf"\b(?:[Tt]he|its|their|his|her)\s+(?:{_NOUN}\s+){{1,3}}?"
+                         r"(?:based|named|located|founded|made|owned|run|led|built|written|directed|produced|released|"
+                         r"developed|created|designed|headquartered|published|sung|played|coached|managed)\s+"
+                         r"(?:in|at|by|after|on|from|for)\b")
+
+
+def _plain_question(q):
+    q = _CONTRACTION.sub(lambda m: m.group(1) + " is", str(q or ""))
+    m = _OPENING.match(q)
+    if m and not _DESC.search(m.group(0)):
+        q = q[m.end():]
+        q = q[:1].upper() + q[1:]
+    return _JOIN.sub(lambda m: "".join(g for g in m.groups() if g).lower(), q)
+
+
+def _nested_steps(question):
+    q = _plain_question(question)
+    starts = set()
+    for pattern in (_DESC_PLAIN, _PARTICIPLE):
+        for m in pattern.finditer(q):
+            words = [w for w in re.findall(r"[\w-]+", m.group(0).lower()) if w not in _CONNECTORS]
+            if pattern is _PARTICIPLE or (words and words[-1] not in _NOT_A_STEP):
+                starts.add(m.start())
+    n = len(starts)
+    lead = _LEAD.search(q)
+    if n and lead and not _ENDS_WITH_RELATION.search(q):
+        # the lead's own descriptor is the relation asked ("What is the capital of ..."), or a word like "name" that
+        # is no step; a lead whose descriptor was never counted ("Who is the protagonist in the movie that ...") is not
+        lead_word = re.match(r"[\w-]+", q[lead.end() - 1:]).group(0).lower()
+        if min(starts) <= lead.end() or lead_word in _NOT_A_STEP:
+            n -= 1
+    return n
+
+
 def nested(question):
     """The question chains two or more facts by its wording ("Who founded the company that developed X?"), possessives
     aside: recall.nested_guard withholds the one-memory answer for such a question when no chaining is switched on."""
-    return _count(question, _DESC_PLAIN) >= 1
+    return _nested_steps(question) >= 1
 
 
 def depth(question):

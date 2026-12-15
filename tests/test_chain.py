@@ -76,6 +76,20 @@ def test_nested_reads_the_wording_without_possessives():
         assert not ch.nested(q), q
 
 
+def test_nested_reads_past_chat_openings_and_contractions():
+    for q in ["Quick question: which city is the capital of New Zealand?", "Tell me, who is the CEO of Boeing?",
+              "What's the capital of Morocco?", "Remind me, who's the lead singer of U2?",
+              "Do you know who is the current captain of Manchester United?",
+              "What is the name of the pup that was adopted by James?"]:
+        assert not ch.nested(q), q
+    for q in ["Quick question: who founded the company that developed PlayStation?",
+              "What's the main color in the logo of the airline based at Dubai International Airport?",
+              "What is the capital of the region named after Catherine the Great?",
+              "Who is the protagonist in the movie that was the first Marvel release in 2021?"]:
+        assert ch.nested(q), q
+    assert ch.depth("Who founded the company that developed PlayStation?") == 2   # recall.chain's count unchanged
+
+
 def test_nested_guard_only_when_no_chaining_is_on(monkeypatch):
     from backend import settings
     from backend.brain.memory.recall_engine import RecallEngine

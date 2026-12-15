@@ -258,3 +258,11 @@ writer of another kind: an OpenAI GPT model (synthetic data only, through the be
   2. Default-on (C vs A), per the project's rule that a trade adding wrong answers ships off by default: single-hop
      as in 1, and multi-hop wrong under C not above A. (Expected to fail: the public MemoryAgentBench run already
      shows C adding wrong answers against A; recorded so the result is read against the right baseline.)
+
+### Amendment 9, result (2026-12-15, 12:40 IST)
+
+Set 8 (GPT-4.1 wording), own answer correct/wrong/declined: single-hop A 42/4/14, B 50/4/6, C 47/6/7; multi-hop A
+1/14/105, B 3/91/26, C 85/15/20 of 120. Rule 1 (opt-in, C vs B) FAILED: single-hop correct 50 -> 47, wrong 4 -> 6
+(four possessive one-step wordings read as nested). Rule 2 (default-on, C vs A) FAILED. Per rule 1 the opt-in is to be
+withdrawn from the docs. Details: eval/results/splitter_set8_2026-12-15/README.md. Set 8 is development data from here
+on.
