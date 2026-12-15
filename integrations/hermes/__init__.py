@@ -271,9 +271,7 @@ class RecallicMemoryProvider(MemoryProvider):
         print(f"\n  ✓ Memory provider: {self.name} ({storage})")
         if storage == "local":
             print(f"  Memories are kept in {cfg['local_dir']}")
-            if not _engine_installed():
-                print(f"  {self.unavailable_reason()}")
-            elif download:
+            if download:
                 try:
                     load_engine(cfg["local_dir"], cfg["models_dir"], progress=True)
                     print("  ✓ Models ready")
@@ -281,6 +279,8 @@ class RecallicMemoryProvider(MemoryProvider):
                     print(f"  Models not ready ({e or 'stopped'}); Hermes downloads them in the background instead.")
             else:
                 print(f"  The first session downloads the models in the background (about {DOWNLOAD_MB} MB, once).")
+        if storage == "local" and not _engine_installed():  # installed a moment ago, or declined
+            print("  If `hermes memory status` then says it is not available, run `hermes plugins enable recallic`.")
         print("  Start a new session to use it.\n")
 
     def save_config(self, values: Dict[str, Any], hermes_home: str) -> None:
