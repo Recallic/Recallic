@@ -20,6 +20,7 @@ Environment variables:
 """
 import os
 import threading
+from contextvars import ContextVar
 from functools import lru_cache
 from pathlib import Path
 
@@ -95,8 +96,12 @@ def _zone(name):
 # ---------------------------------------------------------------------------
 # Storage
 # ---------------------------------------------------------------------------
+# Embedded mode with several data folders in one process: the folder the current call works on (backend/embedded.py).
+current_root = ContextVar("recallic_storage_root", default=None)
+
+
 def storage_root():
-    root = os.environ.get("RECALLIC_STORAGE_ROOT") or get("storage.root", "backend/storage")
+    root = current_root.get() or os.environ.get("RECALLIC_STORAGE_ROOT") or get("storage.root", "backend/storage")
     root = Path(root)
     return root if root.is_absolute() else PROJECT_ROOT / root
 

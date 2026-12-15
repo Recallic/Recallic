@@ -109,6 +109,13 @@ class AnswerChecker:
         self._infer_lock = threading.Lock()
 
     @classmethod
+    def retry_failed(cls):
+        """Forget failed loads, so that the next from_config() tries again (LocalMemory.warm_up)."""
+        with cls._lock:
+            for key in [k for k, v in cls._instances.items() if v is None]:
+                del cls._instances[key]
+
+    @classmethod
     def from_config(cls):
         """The configured checker, or None if disabled or unavailable (logged once)."""
         cfg = _cfg()

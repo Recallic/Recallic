@@ -48,6 +48,7 @@ class AuditLog:
         conn = sqlite3.connect(self.db_path, timeout=30)
         try:
             with conn:  # one transaction: read the head and append atomically
+                conn.execute("BEGIN IMMEDIATE")  # write lock before the read, or two writers could share a head
                 row = conn.execute("SELECT entry_hash FROM deletions ORDER BY idx DESC LIMIT 1").fetchone()
                 prev = row[0] if row else GENESIS
                 body = {**receipt, "user_hash": self.user_hash(user_id)}

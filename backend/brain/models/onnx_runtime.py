@@ -54,6 +54,18 @@ _APPROX_MB = {"BAAI/bge-small-en-v1.5": 130, "cross-encoder/ms-marco-MiniLM-L-6-
               "deepset/roberta-base-squad2": 500}
 
 
+def _link_or_copy(src, dst):
+    """`dst` as a hard link to the file in the Hugging Face cache, so a 500 MB model is not kept twice; a copy where
+    links are not possible (another disk, some filesystems)."""
+    import shutil
+    if os.path.lexists(dst):
+        os.remove(dst)
+    try:
+        os.link(os.path.realpath(src), dst)
+    except OSError:
+        shutil.copyfile(src, dst)
+
+
 def _download(model_name, path):
     """Fills `path` with model.onnx + tokenizer files from the Hugging Face Hub (first use only; models.onnx.download)."""
     spec = DOWNLOADS.get(model_name)
@@ -65,7 +77,7 @@ def _download(model_name, path):
     from huggingface_hub import hf_hub_download, snapshot_download
     repo, rev, onnx_file, tok_repo, tok_rev, pooling = spec
     os.makedirs(path, exist_ok=True)
-    tmp = os.path.join(path, "model.onnx.part")
+    tmp = os.path.join(path, f"model.onnx.part{os.getpid()}")  # two processes may download at the same time
     size = _APPROX_MB.get(model_name)
     print(f"Recallic: downloading {model_name}{f' (about {size} MB)' if size else ''} from the Hugging Face Hub. "
           f"First use only; saved under {path}.", file=sys.stderr, flush=True)
@@ -76,7 +88,7 @@ def _download(model_name, path):
     level = hub_log.level
     hub_log.setLevel(logging.ERROR)
     try:
-        shutil.copyfile(hf_hub_download(repo, onnx_file, revision=rev), tmp)
+        _link_or_copy(hf_hub_download(repo, onnx_file, revision=rev), tmp)
         tok = snapshot_download(tok_repo or repo, revision=tok_rev if tok_repo else rev,
                                 allow_patterns=["tokenizer*", "vocab*", "merges.txt", "special_tokens_map.json",
                                                 "config.json"])

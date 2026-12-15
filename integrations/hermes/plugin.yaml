@@ -1,6 +1,7 @@
 name: recallic
-version: 0.1.2
+version: 0.2.0
 requires_hermes: ">=0.23.5"   # the release it was tested with (catalog rule 14: declare the floor here too)
-description: "Recallic: self-hosted long-term memory with no LLM calls for memory; says when it has no record instead of guessing."
-requires_env:
+description: "Recallic: long-term memory that runs inside Hermes (no server, no key) or on your own server, with no LLM calls for memory; says when it has no record instead of guessing."
+optional_env:   # only for memory on a Recallic server
   - RECALLIC_API_KEY
+  - RECALLIC_URL

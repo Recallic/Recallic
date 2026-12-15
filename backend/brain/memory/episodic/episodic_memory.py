@@ -462,6 +462,16 @@ class EpisodicMemory:
         finally:
             conn.close()
 
+    def embedding_ids(self, user_id, model):
+        """Ids of this user's ACTIVE memories with an embedding from `model` (the ones the vector index holds)."""
+        conn = self._connect()
+        try:
+            return {r[0] for r in conn.execute(
+                "SELECT id FROM episodic_events WHERE user_id = ? AND status = 'ACTIVE' "
+                "AND embedding IS NOT NULL AND embedding_model = ?", (user_id, model))}
+        finally:
+            conn.close()
+
     def embedding_dims(self, model):
         """{user_id: vector dimension} of the stored embeddings from `model`."""
         conn = self._connect()

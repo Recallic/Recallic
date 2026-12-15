@@ -27,8 +27,10 @@ except ImportError:
 
 @pytest.fixture(scope="module")
 def plugin():
-    spec = importlib.util.spec_from_file_location("hermes_recallic_under_test", PLUGIN_DIR / "__init__.py")
+    spec = importlib.util.spec_from_file_location("hermes_recallic_under_test", PLUGIN_DIR / "__init__.py",
+                                                  submodule_search_locations=[str(PLUGIN_DIR)])
     module = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = module  # for its `from .local import ...`
     spec.loader.exec_module(module)
     return module
 

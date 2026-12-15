@@ -1,20 +1,25 @@
 """Recallic memory provider for Hermes Agent (MemoryProvider interface).
 
-Long-term memory backed by a self-hosted Recallic server. Storing and recalling make no LLM calls. When Recallic is
+Long-term memory on this machine (the engine runs inside Hermes: no server, no key) or on a self-hosted Recallic
+server. Storing and recalling make no LLM calls. When Recallic is
 not sure its memories answer the message, the model still gets them (each dated) with a note to say it has no record
 if none does (keep_on_decline, on by default); when no memory comes back at all, the model is told there is no record.
 
-Secrets live in $HERMES_HOME/.env (RECALLIC_API_KEY, optionally RECALLIC_URL); other settings in
-$HERMES_HOME/recallic.json via `hermes memory setup recallic`: base_url, user_id (unset -> gateway-native id), agent_id,
-mode, limit, memory_type, keep_on_decline. RECALLIC_* env vars are the defaults; non-empty file settings override them.
+With a RECALLIC_API_KEY or RECALLIC_URL the server is used, without either the local engine (local.py); `storage`
+("local" or "server") decides it explicitly. Secrets live in $HERMES_HOME/.env (RECALLIC_API_KEY); other settings in
+$HERMES_HOME/recallic.json: storage, local_dir, base_url, user_id (unset -> gateway-native id), agent_id, mode, limit,
+memory_type, keep_on_decline. RECALLIC_* env vars are the defaults; non-empty file settings override them.
 """
 
 from __future__ import annotations
 
 import atexit
+import importlib.util
 import json
 import logging
+import os
 import queue
+import sys
 import threading
 import time
 from datetime import datetime, timezone
@@ -26,6 +31,8 @@ from agent.secret_scope import get_secret
 from tools.registry import tool_error
 from utils import atomic_json_write, read_json_or_empty
 
+from .local import DOWNLOAD_MB, NotReady, load_engine, open_client
+
 logger = logging.getLogger(__name__)
 
 # After _BREAKER_THRESHOLD consecutive failures, pause calls for _BREAKER_COOLDOWN_SECS (a down server must not
@@ -36,6 +43,7 @@ _DEFAULT_USER_ID = "hermes-user"
 _DEFAULTS = {"base_url": "http://localhost:8000", "agent_id": "hermes", "limit": 5, "memory_type": "private",
              "prefetch_wait_secs": 5.0, "timeout": 30.0, "store_turns": True, "tell_model_on_decline": True,
              "keep_on_decline": True}
+_STORAGE = ("local", "server")
 _MODES = ("cautious", "cautious_lite", "balanced", "helpful")
 _SHUTDOWN_MARGIN_SECS = 5.0  # shutdown waits for queued stores at most the network timeout plus this
 _MAX_QUERY_CHARS, _MAX_STORE_CHARS = 2000, 20000
@@ -69,7 +77,20 @@ def _load_config(hermes_home: Optional[str] = None) -> dict:
     config.update({k: v for k, v in file_cfg.items() if v is not None and v != ""})
     if not config.get("api_key"):
         config["api_key"] = get_secret("RECALLIC_API_KEY", "") or ""
+    local_dir = config.get("local_dir") or get_secret("RECALLIC_LOCAL_DIR", "")
+    storage = str(config.get("storage") or "").strip().lower()
+    if storage not in _STORAGE:  # not chosen: a configured server is used as before, else this machine
+        server = config["api_key"] or file_cfg.get("base_url") or get_secret("RECALLIC_URL", "")
+        storage = "server" if server and not local_dir else "local"
+    config["storage"] = storage
+    config["local_dir"] = os.path.abspath(os.path.join(hermes_home, os.path.expanduser(local_dir or "recallic-data")))
+    # cache/ is what `hermes backup` leaves out: the memories are backed up, the downloaded models are not
+    config["models_dir"] = os.path.join(hermes_home, "cache", "recallic-models")
     return config
+
+
+def _engine_installed() -> bool:
+    return importlib.util.find_spec("recallic_engine") is not None
 
 
 def _when(ts: Any) -> str:
@@ -158,7 +179,7 @@ _PROMPT_BODY = (
 
 
 class RecallicMemoryProvider(MemoryProvider):
-    """Recallic memory: self-hosted, no LLM calls for memory, declines instead of returning near-misses."""
+    """Recallic memory: on this machine or self-hosted, no LLM calls for memory, says when it has no record."""
 
     def __init__(self, client: Any = None):
         self._client = client  # a recallic.Memory (tests may inject one); built in initialize() otherwise
@@ -178,6 +199,8 @@ class RecallicMemoryProvider(MemoryProvider):
         self._last_recall_count: Optional[int] = None
         self._writes: "queue.Queue[Optional[tuple]]" = queue.Queue()
         self._writer: Optional[threading.Thread] = None
+        self._local: Any = None  # the LocalClient when the engine runs in this process (then also self._client)
+        self._closing = threading.Event()
         self._atexit_registered = False
         self._consecutive_failures, self._breaker_open_until = 0, 0.0
         self._breaker_lock, self._prefetch_lock, self._writer_lock = threading.Lock(), threading.Lock(), threading.Lock()
@@ -188,22 +211,77 @@ class RecallicMemoryProvider(MemoryProvider):
 
     # -- config / setup ------------------------------------------------------
 
-    def is_available(self) -> bool:
-        return self._injected_client or bool(_load_config().get("api_key"))  # config only, no network
+    def is_available(self) -> bool:  # config and installed packages only, no network
+        if self._injected_client:
+            return True
+        cfg = _load_config()
+        return _engine_installed() if cfg["storage"] == "local" else bool(cfg.get("api_key"))
 
     def unavailable_reason(self) -> str:
+        if _load_config()["storage"] == "local":
+            return ("Recallic's engine is not installed in Hermes's environment: run `hermes plugins enable recallic` and "
+                    "answer y to its dependencies, then restart Hermes.")
         return ("Set RECALLIC_API_KEY (a Recallic key with role `service`) in this profile's .env, or run "
                 "`hermes memory setup recallic`.")
 
     def get_config_schema(self) -> List[Dict[str, Any]]:
+        server = {"storage": "server"}
         return [
-            {"key": "api_key", "description": "Recallic API key (role `service`)", "secret": True, "required": True,
-             "env_var": "RECALLIC_API_KEY", "url": "https://www.recallic.com"},
+            {"key": "storage", "description": "Where memories are kept: local (this machine, no server or key) or server",
+             "choices": list(_STORAGE), "default": "local"},
+            {"key": "api_key", "description": "Recallic API key (role `service`)", "secret": True,
+             "env_var": "RECALLIC_API_KEY", "url": "https://www.recallic.com", "when": server},
             {"key": "base_url", "description": "Recallic server URL", "default": _DEFAULTS["base_url"],
-             "env_var": "RECALLIC_URL"},
+             "env_var": "RECALLIC_URL", "when": server},
             {"key": "user_id", "description": "User identifier", "default": _DEFAULT_USER_ID},
             {"key": "agent_id", "description": "Agent identifier", "default": _DEFAULTS["agent_id"]},
-        ]  # mode, limit, memory_type and the rest: recallic.json (see README)
+        ]  # local_dir, mode, limit, memory_type and the rest: recallic.json (see README)
+
+    def post_setup(self, hermes_home: str, config: dict) -> None:
+        """`hermes memory setup recallic`: asks where to keep memories, offers the model download, activates. Without a
+        terminal it asks nothing and activates what is configured (by default: this machine)."""
+        from hermes_cli.config import load_config, save_config, save_env_value
+        cfg = _load_config(hermes_home)
+        storage, ask = cfg["storage"], sys.stdin is not None and sys.stdin.isatty()
+        try:
+            if ask:
+                print("\n  Where should Recallic keep memories?")
+                print("    1) On this machine: no server, no key")
+                print("    2) On a Recallic server you run")
+                default = "1" if storage == "local" else "2"
+                storage = "server" if (input(f"  Choice [{default}]: ").strip() or default) == "2" else "local"
+            values = {"storage": storage}
+            if ask and storage == "server":
+                values["base_url"] = input(f"  Server URL [{cfg['base_url']}]: ").strip() or cfg["base_url"]
+                from getpass import getpass
+                kept = " (Enter keeps the current one)" if cfg.get("api_key") else ""
+                if key := getpass(f"  API key, role `service`{kept}: ").strip():
+                    save_env_value("RECALLIC_API_KEY", key)
+            download = storage == "local" and ask and _engine_installed() and input(
+                f"  Download the models now (about {DOWNLOAD_MB} MB, once)? [Y/n]: ").strip().lower() not in ("n", "no")
+        except (EOFError, KeyboardInterrupt):
+            print("\n  Setup cancelled; nothing was changed.\n")
+            return
+        self.save_config(values, hermes_home)
+        current = load_config()  # read again: the questions may have taken a while
+        if not isinstance(current.get("memory"), dict):
+            current["memory"] = {}
+        current["memory"]["provider"] = self.name
+        save_config(current)
+        print(f"\n  ✓ Memory provider: {self.name} ({storage})")
+        if storage == "local":
+            print(f"  Memories are kept in {cfg['local_dir']}")
+            if not _engine_installed():
+                print(f"  {self.unavailable_reason()}")
+            elif download:
+                try:
+                    load_engine(cfg["local_dir"], cfg["models_dir"], progress=True)
+                    print("  ✓ Models ready")
+                except (Exception, KeyboardInterrupt) as e:
+                    print(f"  Models not ready ({e or 'stopped'}); Hermes downloads them in the background instead.")
+            else:
+                print(f"  The first session downloads the models in the background (about {DOWNLOAD_MB} MB, once).")
+        print("  Start a new session to use it.\n")
 
     def save_config(self, values: Dict[str, Any], hermes_home: str) -> None:
         """Merge-write non-secret settings to $HERMES_HOME/recallic.json."""
@@ -242,7 +320,11 @@ class RecallicMemoryProvider(MemoryProvider):
             self._timeout = max(0.1, float(cfg.get("timeout") or _DEFAULTS["timeout"]))
         except (TypeError, ValueError):
             self._timeout = _DEFAULTS["timeout"]
-        if not self._injected_client:
+        self._closing.clear()
+        if not self._injected_client and cfg["storage"] == "local":
+            self._client = self._local = open_client(cfg["local_dir"], cfg["models_dir"])
+        elif not self._injected_client:
+            self._local = None
             try:
                 from recallic import Memory
                 self._client = Memory(api_key=cfg.get("api_key", ""), base_url=str(cfg.get("base_url")),
@@ -280,6 +362,9 @@ class RecallicMemoryProvider(MemoryProvider):
     def _try(self, call, what: str):
         try:
             result = call()
+        except NotReady as e:  # still loading: not a failure, the turn goes ahead without memory
+            logger.info("Recallic %s skipped: %s", what, e)
+            return None
         except Exception as e:
             self._record(False)
             logger.warning("Recallic %s failed: %s", what, e)
@@ -302,6 +387,8 @@ class RecallicMemoryProvider(MemoryProvider):
             return
 
         def _run():
+            if self._local is not None:
+                self._local.wait_for_load(self._prefetch_wait)
             out = self._try(lambda: self._recall(query), "recall")
             body = "" if out is None else format_memories(out, self._limit, self._tell_on_decline)
             count = len(out["memories"][:self._limit]) if _has_memories(out) else 0
@@ -345,10 +432,33 @@ class RecallicMemoryProvider(MemoryProvider):
 
     # -- writes (sync_turn) --------------------------------------------------
 
+    def _store_args(self, content: str, source: str, timestamp: Optional[float] = None) -> dict:
+        return {"content": content[:_MAX_STORE_CHARS], "agent_id": self._agent_id, "memory_type": self._memory_type,
+                "user_id": self._user_id, "timestamp": timestamp,
+                "metadata": {"speaker": "User", "source": source, "channel": self._channel}}
+
     def _store(self, content: str, source: str, timestamp: Optional[float] = None) -> dict:
-        metadata = {"speaker": "User", "source": source, "channel": self._channel}
-        return self._client.store(content[:_MAX_STORE_CHARS], agent_id=self._agent_id, memory_type=self._memory_type,
-                                  user_id=self._user_id, metadata=metadata, timestamp=timestamp)
+        return self._client.store(**self._store_args(content, source, timestamp))
+
+    def _keep_unstored(self, item: tuple) -> bool:
+        """Local engine only: waits until it has loaded. False: ready, store normally. True: Hermes is closing first, so
+        this message and the ones queued after it were written to disk for the next start."""
+        if self._local is None:
+            return False
+        while not self._local.wait(0.2):
+            if self._closing.is_set():
+                items = [item]
+                while True:
+                    try:
+                        queued = self._writes.get_nowait()
+                    except queue.Empty:
+                        break
+                    self._writes.task_done()
+                    if queued is not None:
+                        items.append(queued)
+                self._local.keep_for_later([self._store_args(text, "hermes", ts) for text, ts in items])
+                return True
+        return False
 
     def _writer_loop(self) -> None:
         while True:
@@ -356,9 +466,13 @@ class RecallicMemoryProvider(MemoryProvider):
             try:
                 if item is None:
                     return
+                if self._keep_unstored(item):
+                    return
                 content, timestamp = item
                 if self._client is not None and not self._breaker_open():
                     self._try(lambda: self._store(content, "hermes", timestamp), "store")
+            except Exception as e:  # the disk is full, say: never end the writer over one message
+                logger.warning("Recallic could not keep a message: %s", e)
             finally:
                 self._writes.task_done()
 
@@ -451,8 +565,12 @@ class RecallicMemoryProvider(MemoryProvider):
                 int(args["top_k"])
         except (TypeError, ValueError):
             return tool_error("memory_id and top_k must be integers")
+        if self._local is not None:
+            self._local.wait_for_load(self._prefetch_wait)
         try:
             result = body(self, args)
+        except NotReady as e:
+            return tool_error(str(e))
         except Exception as e:
             status = getattr(e, "status", None)
             if status in (403, 404) and "memory_id" in args:
@@ -468,7 +586,9 @@ class RecallicMemoryProvider(MemoryProvider):
     def shutdown(self) -> None:
         """Finish queued stores, then stop the writer. The wait is bounded (the client's network timeout plus a
         small margin), so a long queue against a slow server cannot stall exit; stores still queued then are
-        dropped (the writer is a daemon thread) and logged."""
+        dropped (the writer is a daemon thread) and logged. A local engine that has not loaded yet is not waited for:
+        its queue is written to disk and stored at the next start."""
+        self._closing.set()
         thread = self._prefetch_thread
         if thread and thread.is_alive():
             thread.join(timeout=self._prefetch_wait)

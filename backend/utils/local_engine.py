@@ -10,6 +10,7 @@ SQLite stays the source of truth: index_sync.sync() fills this index from episod
 exactly as it rebuilds the C++ engine after a restart. Nothing extra is written to disk.
 """
 import threading
+from contextvars import ContextVar
 
 import numpy as np
 
@@ -50,6 +51,12 @@ class LocalEngine:
         if path in ("/status", "/health"):
             return {"status": "online", "instance": INSTANCE, "mode": "embedded"}
         raise ValueError(f"unknown engine path {path}")
+
+    def ids(self, namespace):
+        """The memory ids indexed for one user (backend/embedded.py compares them with SQLite)."""
+        with self._lock:
+            space = self._spaces.get(namespace)
+            return {int(i) for i in space.vectors} if space else set()
 
     # ------------------------------------------------------------------ handlers
     def _configure(self, body):
@@ -116,12 +123,17 @@ class LocalEngine:
         return {"dropped": n}
 
 
+# Set while a call works on a data folder that has an index of its own (backend/embedded.py: several folders, one process).
+current_engine = ContextVar("recallic_local_engine", default=None)
 _engine = None
 _engine_lock = threading.Lock()
 
 
 def engine():
     global _engine
+    own = current_engine.get()
+    if own is not None:
+        return own
     if _engine is None:
         with _engine_lock:
             if _engine is None:

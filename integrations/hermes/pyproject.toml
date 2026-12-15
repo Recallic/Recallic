@@ -3,13 +3,14 @@
 # deliberately no [build-system]: with one, Hermes would also try to build and install this directory as a package.
 [project]
 name = "hermes-plugin-recallic"
-version = "0.1.2"
-description = "Recallic as the Hermes Agent memory provider: self-hosted, no LLM calls for memory, says when it has no record."
+version = "0.2.0"
+description = "Recallic as the Hermes Agent memory provider: on this machine or self-hosted, no LLM calls for memory, says when it has no record."
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.11"
 # Upper bound kept: Hermes refuses a plugin whose requirements cannot resolve against its own exact pins.
-dependencies = ["recallic>=0.3.4,<1"]
+# recallic-engine is what runs inside Hermes (no torch: onnxruntime); 0.1.15 is the first with LocalMemory.update.
+dependencies = ["recallic[local]>=0.3.10,<1", "recallic-engine>=0.1.15,<1"]
 
 [project.urls]
 Homepage = "https://www.recallic.com"
